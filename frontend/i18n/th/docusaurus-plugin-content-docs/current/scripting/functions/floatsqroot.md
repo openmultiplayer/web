@@ -9,9 +9,9 @@ tags: ["math", "floating-point"]
 
 Calculates the [square root](https://en.wikipedia.org/wiki/Square_root) of given value.
 
-| Name  | Description                                |
-| ----- | ------------------------------------------ |
-| value | The value to calculate the square root of. |
+| Name        | Description                                |
+| ----------- | ------------------------------------------ |
+| Float:value | The value to calculate the square root of. |
 
 ## ส่งคืน
 

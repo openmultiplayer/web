@@ -13,9 +13,9 @@ Przyczepia tekst 3D do gracza.
 | ------------- | ---------------------------------------------------------------- |
 | Text3D:textid | ID tekstu 3D do przyczepienia. Zwracane przez Create3DTextLabel. |
 | playerid      | ID gracza, do którego tekst 3D ma zostać przyczepiony.           |
-| OffsetX       | Offset X gracza.                                                 |
-| OffsetY       | Offset Y gracza.                                                 |
-| OffsetZ       | Offset Z gracza.                                                 |
+| Float:OffsetX | Offset X gracza.                                                 |
+| Float:OffsetY | Offset Y gracza.                                                 |
+| Float:OffsetZ | Offset Z gracza.                                                 |
 
 ## Zwracane wartości
 

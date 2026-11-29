@@ -15,9 +15,9 @@ Obtém o deslocamento de navegação para um NPC.
 | Nome | Descrição |
 | ----- | ----------------------------------------------------- |
 | npcid | O ID do NPC |
-| &x | Uma variável para armazenar o deslocamento X, passada por referência |
-| &y | Uma variável para armazenar o deslocamento Y, passada por referência |
-| &z | Uma variável para armazenar o deslocamento Z, passada por referência |
+| &Float:x | Uma variável para armazenar o deslocamento X, passada por referência |
+| &Float:y | Uma variável para armazenar o deslocamento Y, passada por referência |
+| &Float:z | Uma variável para armazenar o deslocamento Z, passada por referência |
 
 ## Retornos
 

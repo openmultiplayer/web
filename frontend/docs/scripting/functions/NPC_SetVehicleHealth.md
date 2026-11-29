@@ -11,10 +11,10 @@ tags: ["npc", "vehicle", "health"]
 
 Sets the health of an NPC's vehicle.
 
-| Name   | Description                   |
-| ------ | ----------------------------- |
-| npcid  | The ID of the NPC             |
-| health | The health value (0.0-1000.0) |
+| Name         | Description                   |
+| ------------ | ----------------------------- |
+| npcid        | The ID of the NPC             |
+| Float:health | The health value (0.0-1000.0) |
 
 ## Returns
 

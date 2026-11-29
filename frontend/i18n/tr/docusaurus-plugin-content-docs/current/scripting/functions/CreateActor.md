@@ -11,13 +11,13 @@ tags: ["actor"]
 
 Statik 'aktör' oluşturun. Aktörler NPC'lere benzer, ancak işlevleri sınırlıdır. Aktörler oyuncu slotlarını doldurmazlar.
 
-| Parametre | Açıklama                              |
-| --------- | ------------------------------------- |
-| modelid   | Aktöre ait olacak model (Skin) ID'si. |
-| x         | Aktörün oluşturulacağı X koordinatı.  |
-| y         | Aktörün oluşturulacağı Y koordinatı.  |
-| z         | Aktörün oluşturulacağı Z koordinatı.  |
-| Rotation  | Aktöre ait olan açı.                  |
+| Parametre      | Açıklama                              |
+| -------------- | ------------------------------------- |
+| modelid        | Aktöre ait olacak model (Skin) ID'si. |
+| Float:x        | Aktörün oluşturulacağı X koordinatı.  |
+| Float:y        | Aktörün oluşturulacağı Y koordinatı.  |
+| Float:z        | Aktörün oluşturulacağı Z koordinatı.  |
+| Float:Rotation | Aktöre ait olan açı.                  |
 
 ## Çalışınca Vereceği Sonuçlar
 

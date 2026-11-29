@@ -14,9 +14,9 @@ Aktörün koordinat değerlerini kontrol etme.
 | Parametre | Description                                                        |
 | --------- | ------------------------------------------------------------------ |
 | actorid   | Koordinat değerleri kontrol edilecek aktörün ID'si.                |
-| X         | Aktör'e ait olan X koordinatının saklanması için gerekli değişken. |
-| Y         | Aktör'e ait olan Y koordinatının saklanması için gerekli değişken. |
-| Z         | Aktör'e ait olan Z koordinatının saklanması için gerekli değişken. |
+| &Float:X  | Aktör'e ait olan X koordinatının saklanması için gerekli değişken. |
+| &Float:Y  | Aktör'e ait olan Y koordinatının saklanması için gerekli değişken. |
+| &Float:Z  | Aktör'e ait olan Z koordinatının saklanması için gerekli değişken. |
 
 ## Çalışınca Vereceği Sonuçlar
 

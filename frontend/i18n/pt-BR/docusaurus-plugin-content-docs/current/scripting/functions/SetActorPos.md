@@ -14,9 +14,9 @@ Define a posição de um ator.
 | Nome    | Descrição                                                                    |
 | ------- | ---------------------------------------------------------------------------- |
 | actorid | O ID do ator a definir a posição. Retornado pelo [CreateActor](CreateActor). |
-| X       | A coordenada X na qual posicionar o ator.                                    |
-| Y       | A coordenada Y na qual posicionar o ator.                                    |
-| Z       | A coordenada Z na qual posicionar o ator.                                    |
+| Float:X | A coordenada X na qual posicionar o ator.                                    |
+| Float:Y | A coordenada Y na qual posicionar o ator.                                    |
+| Float:Z | A coordenada Z na qual posicionar o ator.                                    |
 
 ## Retorno
 

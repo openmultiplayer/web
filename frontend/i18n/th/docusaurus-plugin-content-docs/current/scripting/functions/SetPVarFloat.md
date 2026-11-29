@@ -9,11 +9,11 @@ tags: ["player variable", "pvar"]
 
 Set a float player variable's value.
 
-| Name        | Description                                             |
-| ----------- | ------------------------------------------------------- |
-| playerid    | The ID of the player whose player variable will be set. |
-| varname     | The name of the player variable.                        |
-| float_value | The float you want to save in the player variable.      |
+| Name              | Description                                             |
+| ----------------- | ------------------------------------------------------- |
+| playerid          | The ID of the player whose player variable will be set. |
+| varname           | The name of the player variable.                        |
+| Float:float_value | The float you want to save in the player variable.      |
 
 ## ส่งคืน
 

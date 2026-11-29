@@ -18,9 +18,9 @@ Postavi poziciju aktora.
 | Ime     | Deskripcija                                                                       |
 | ------- | --------------------------------------------------------------------------------- |
 | actorid | ID aktora za postaviti poziciju. Returnovan/vraćen od [CreateActor](CreateActor). |
-| X       | X kordinata za pozicionirati aktora.                                              |
-| Y       | Y kordinata za pozicionirati aktora.                                              |
-| Z       | Z kordinata za pozicionirati aktora.                                              |
+| Float:X | X kordinata za pozicionirati aktora.                                              |
+| Float:Y | Y kordinata za pozicionirati aktora.                                              |
+| Float:Z | Z kordinata za pozicionirati aktora.                                              |
 
 ## Returns
 

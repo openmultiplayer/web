@@ -11,17 +11,17 @@ tags: ["npc", "回放", "录制"]
 
 使用预加载的录制 ID 为 NPC 开始回放，支持扩展选项。
 
-| 参数       | 说明                    |
-| ---------- | ----------------------- |
-| npcid      | NPC 的 ID               |
-| recordId   | 预加载的录制 ID         |
-| autoUnload | 回放完成后是否自动卸载  |
-| startX     | 相对于录制位置的 X 偏移 |
-| startY     | 相对于录制位置的 Y 偏移 |
-| startZ     | 相对于录制位置的 Z 偏移 |
-| rotX       | X 旋转偏移              |
-| rotY       | Y 旋转偏移              |
-| rotZ       | Z 旋转偏移              |
+| 参数            | 说明                    |
+| --------------- | ----------------------- |
+| npcid           | NPC 的 ID               |
+| recordId        | 预加载的录制 ID         |
+| bool:autoUnload | 回放完成后是否自动卸载  |
+| Float:startX    | 相对于录制位置的 X 偏移 |
+| Float:startY    | 相对于录制位置的 Y 偏移 |
+| Float:startZ    | 相对于录制位置的 Z 偏移 |
+| Float:rotX      | X 旋转偏移              |
+| Float:rotY      | Y 旋转偏移              |
+| Float:rotZ      | Z 旋转偏移              |
 
 ## 返回值
 

@@ -15,7 +15,7 @@ Define a integridade do veículo de um NPC.
 | Nome | Descrição |
 | ------ | ----------------------------- |
 | npcid | O ID do NPC |
-| health | O valor de saúde (0.0-1000.0) |
+| Float:health | O valor de saúde (0.0-1000.0) |
 
 ## Retornos
 

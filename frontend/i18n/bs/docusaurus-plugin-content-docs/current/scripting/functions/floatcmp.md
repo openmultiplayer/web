@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 floatcmp se može koristiti za međusobno uspoređivanje vrijednosti plutajućeg stanja, kako bi se potvrdila usporedba.
 
-| Ime   | Deskripcija                          |
-| ----- | ------------------------------------ |
-| oper1 | Prva float vrijednost za usporedbu.  |
-| oper2 | Druga float vrijednost za usporedbu. |
+| Ime         | Deskripcija                          |
+| ----------- | ------------------------------------ |
+| Float:oper1 | Prva float vrijednost za usporedbu.  |
+| Float:oper2 | Druga float vrijednost za usporedbu. |
 
 ## Returns
 

@@ -13,9 +13,9 @@ Naglalagay ng 3D Text Label sa isang partikular na sasakyan.
 | ------------- | ----------------------------------------------------------------------------- |
 | Text3D:textid | Ang 3D Text Label na gusto mong ilagay.                                       |
 | vehicleid     | Ang sasakyan kung saan mo gustong ilagay ang 3D Text Label.                   |
-| OffsetX       | Ang Offset-X coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
-| OffsetY       | Ang Offset-Y coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
-| OffsetZ       | Ang Offset-Z coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
+| Float:OffsetX | Ang Offset-X coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
+| Float:OffsetY | Ang Offset-Y coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
+| Float:OffsetZ | Ang Offset-Z coordinate ng player na sasakyan (ang sasakyan ay 0.0,0.0,0.0).. |
 
 ## Returns
 

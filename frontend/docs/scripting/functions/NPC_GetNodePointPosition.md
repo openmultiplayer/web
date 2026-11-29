@@ -11,12 +11,12 @@ tags: ["npc", "node", "navigation", "position"]
 
 Gets the position of the current point in an NPC node.
 
-| Name   | Description                        |
-| ------ | ---------------------------------- |
-| nodeid | The ID of the node                 |
-| &x     | Variable to store the X coordinate |
-| &y     | Variable to store the Y coordinate |
-| &z     | Variable to store the Z coordinate |
+| Name     | Description                        |
+| -------- | ---------------------------------- |
+| nodeid   | The ID of the node                 |
+| &Float:x | Variable to store the X coordinate |
+| &Float:y | Variable to store the Y coordinate |
+| &Float:z | Variable to store the Z coordinate |
 
 ## Returns
 

@@ -11,12 +11,12 @@ tags: ["npc", "surfing"]
 
 Sets the surfing offset for an NPC.
 
-| Name  | Description       |
-| ----- | ----------------- |
-| npcid | The ID of the NPC |
-| x     | The X offset      |
-| y     | The Y offset      |
-| z     | The Z offset      |
+| Name    | Description       |
+| ------- | ----------------- |
+| npcid   | The ID of the NPC |
+| Float:x | The X offset      |
+| Float:y | The Y offset      |
+| Float:z | The Z offset      |
 
 ## Returns
 

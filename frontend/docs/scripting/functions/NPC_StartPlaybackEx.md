@@ -11,17 +11,17 @@ tags: ["npc", "playback", "recording"]
 
 Starts playback for an NPC using a pre-loaded recording ID with extended options.
 
-| Name       | Description                                    |
-| ---------- | ---------------------------------------------- |
-| npcid      | The ID of the NPC                              |
-| recordId   | The pre-loaded recording ID                    |
-| autoUnload | Whether to automatically unload after playback |
-| startX     | X offset from recording position               |
-| startY     | Y offset from recording position               |
-| startZ     | Z offset from recording position               |
-| rotX       | X rotation offset                              |
-| rotY       | Y rotation offset                              |
-| rotZ       | Z rotation offset                              |
+| Name            | Description                                    |
+| --------------- | ---------------------------------------------- |
+| npcid           | The ID of the NPC                              |
+| recordId        | The pre-loaded recording ID                    |
+| bool:autoUnload | Whether to automatically unload after playback |
+| Float:startX    | X offset from recording position               |
+| Float:startY    | Y offset from recording position               |
+| Float:startZ    | Z offset from recording position               |
+| Float:rotX      | X rotation offset                              |
+| Float:rotY      | Y rotation offset                              |
+| Float:rotZ      | Z rotation offset                              |
 
 ## Returns
 

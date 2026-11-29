@@ -14,12 +14,12 @@ Bu fonksiyon, oyuncunun istemcisi sürmediği bir aracın konumunu güncellediğ
 | vehicleid      | Konumu güncellenen aracın ID'si.                                                                                     |
 | playerid       | Araç konumunu güncellemesini gönderen oyuncunun ID'si.                                                               |
 | passenger_seat | Oyuncu bir yolcu ise koltuğun ID'si. 0=araçta değil, 1=ön koltuk, 2=arka sol, 3=arka sağ, 4+ otobüs vb araçlar için. |
-| new_x          | Aracın yeni X koordinatı.                                                                                            |
-| new_y          | Aracın yeni Y koordinatı.                                                                                            |
-| new_z          | Aracın yeni Z koordinatı.                                                                                            |
-| vel_x          | Aracın yeni vektörel X koordinatı.                                                                                   |
-| vel_y          | Aracın yeni vektörel Y koordinatı.                                                                                   |
-| vel_z          | Aracın yeni vektörel Z koordinatı.                                                                                   |
+| Float:new_x    | Aracın yeni X koordinatı.                                                                                            |
+| Float:new_y    | Aracın yeni Y koordinatı.                                                                                            |
+| Float:new_z    | Aracın yeni Z koordinatı.                                                                                            |
+| Float:vel_x    | Aracın yeni vektörel X koordinatı.                                                                                   |
+| Float:vel_y    | Aracın yeni vektörel Y koordinatı.                                                                                   |
+| Float:vel_z    | Aracın yeni vektörel Z koordinatı.                                                                                   |
 
 ## Çalışınca Vereceği Sonuçlar
 

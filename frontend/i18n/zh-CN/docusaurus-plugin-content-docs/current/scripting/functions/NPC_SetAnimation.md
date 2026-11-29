@@ -15,11 +15,11 @@ tags: ["npc", "动画"]
 | ----------- | -------------------------------------- |
 | npcid       | NPC 的 ID                              |
 | animationid | 要设置的动画 ID                        |
-| delta       | 动画速度（通常为 4.1）                 |
-| loop        | 动画是否循环                           |
-| lockX       | 动画期间锁定 X 轴移动                  |
-| lockY       | 动画期间锁定 Y 轴移动                  |
-| freeze      | 动画后冻结 NPC                         |
+| Float:delta | 动画速度（通常为 4.1）                 |
+| bool:loop   | 动画是否循环                           |
+| bool:lockX  | 动画期间锁定 X 轴移动                  |
+| bool:lockY  | 动画期间锁定 Y 轴移动                  |
+| bool:freeze | 动画后冻结 NPC                         |
 | time        | 动画持续时间，以毫秒为单位（0 = 无限） |
 
 ## 返回值

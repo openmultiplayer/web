@@ -15,10 +15,10 @@ Ova funkcija je dodana u SA-MP 0.3.7 R2 i ne radi u nižim verzijama!
 
 Postavi float server varijablu.
 
-| Ime         | Deskripcija           |
-| ----------- | --------------------- |
-| varname[]   | Ime server varijable. |
-| float_value | Float za postaviti.   |
+| Ime               | Deskripcija           |
+| ----------------- | --------------------- |
+| varname[]         | Ime server varijable. |
+| Float:float_value | Float za postaviti.   |
 
 ## Returns
 

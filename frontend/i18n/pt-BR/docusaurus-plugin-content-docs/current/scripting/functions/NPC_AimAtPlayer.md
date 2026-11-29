@@ -16,15 +16,15 @@ Faz um NPC mirar em um jogador.
 | ------------------- | --------------------------------------------- |
 | npcid | O ID do NPC |
 | playerid | O ID do jogador a ser mirado |
-| shoot | Seja para atirar enquanto mira |
+| bool:shoot | Seja para atirar enquanto mira |
 | shootDelay | Atraso entre disparos em milissegundos |
-| updateAngle | Se deve atualizar o ângulo de visão do NPC |
-| offsetX | O deslocamento X da posição do alvo |
-| offsetY | O deslocamento Y da posição do alvo |
-| offsetZ | O deslocamento Z da posição do alvo |
-| offsetFromX | O deslocamento X da posição de disparo do NPC |
-| offsetFromY | O deslocamento Y da posição de disparo do NPC |
-| offsetFromZ | O deslocamento Z da posição de disparo do NPC |
+| bool:updateAngle | Se deve atualizar o ângulo de visão do NPC |
+| Float:offsetX | O deslocamento X da posição do alvo |
+| Float:offsetY | O deslocamento Y da posição do alvo |
+| Float:offsetZ | O deslocamento Z da posição do alvo |
+| Float:offsetFromX | O deslocamento X da posição de disparo do NPC |
+| Float:offsetFromY | O deslocamento Y da posição de disparo do NPC |
+| Float:offsetFromZ | O deslocamento Z da posição de disparo do NPC |
 | checkInBetweenFlags | Sinalizadores de verificação de entidade para detecção de colisão |
 
 ## Retornos

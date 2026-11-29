@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 floatcmp can be used to compare float values to each other, to validate the comparison.
 
-| Name  | Description                        |
-| ----- | ---------------------------------- |
-| oper1 | The first float value to compare.  |
-| oper2 | The second float value to compare. |
+| Name        | Description                        |
+| ----------- | ---------------------------------- |
+| Float:oper1 | The first float value to compare.  |
+| Float:oper2 | The second float value to compare. |
 
 ## ส่งคืน
 

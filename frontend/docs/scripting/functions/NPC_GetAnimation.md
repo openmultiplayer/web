@@ -15,11 +15,11 @@ Gets the current animation data of an NPC.
 | ------------ | ----------------------------------------- |
 | npcid        | The ID of the NPC                         |
 | &animationId | Variable to store the animation ID        |
-| &delta       | Variable to store the animation speed     |
-| &loop        | Variable to store whether animation loops |
-| &lockX       | Variable to store X-axis lock state       |
-| &lockY       | Variable to store Y-axis lock state       |
-| &freeze      | Variable to store freeze state at end     |
+| &Float:delta | Variable to store the animation speed     |
+| &bool:loop   | Variable to store whether animation loops |
+| &bool:lockX  | Variable to store X-axis lock state       |
+| &bool:lockY  | Variable to store Y-axis lock state       |
+| &bool:freeze | Variable to store freeze state at end     |
 | &time        | Variable to store animation time          |
 
 ## Returns

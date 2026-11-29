@@ -9,9 +9,9 @@ tags: ["math", "floating-point"]
 
 Nabavite razlomljeni dio floata. To znači vrijednost brojeva nakon decimalne točke.
 
-| Ime   | Deskripcija                            |
-| ----- | -------------------------------------- |
-| value | Float za dobivanje frakcijskog dijela. |
+| Ime         | Deskripcija                            |
+| ----------- | -------------------------------------- |
+| Float:value | Float za dobivanje frakcijskog dijela. |
 
 ## Returns
 

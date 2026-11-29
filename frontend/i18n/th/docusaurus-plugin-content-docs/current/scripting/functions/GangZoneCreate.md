@@ -9,12 +9,12 @@ tags: ["gangzone"]
 
 Create a gangzone (colored radar area).
 
-| Name | Description                                          |
-| ---- | ---------------------------------------------------- |
-| minx | The X coordinate for the west side of the gangzone.  |
-| miny | The Y coordinate for the south side of the gangzone. |
-| maxx | The X coordinate for the east side of the gangzone.  |
-| maxy | The Y coordinate for the north side of the gangzone. |
+| Name       | Description                                          |
+| ---------- | ---------------------------------------------------- |
+| Float:minx | The X coordinate for the west side of the gangzone.  |
+| Float:miny | The Y coordinate for the south side of the gangzone. |
+| Float:maxx | The X coordinate for the east side of the gangzone.  |
+| Float:maxy | The Y coordinate for the north side of the gangzone. |
 
 ## ส่งคืน
 

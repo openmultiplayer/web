@@ -11,10 +11,10 @@ tags: ["npc", "vehicle", "train", "speed"]
 
 Sets the speed of an NPC's train vehicle.
 
-| Name  | Description            |
-| ----- | ---------------------- |
-| npcid | The ID of the NPC      |
-| speed | The train speed to set |
+| Name        | Description            |
+| ----------- | ---------------------- |
+| npcid       | The ID of the NPC      |
+| Float:speed | The train speed to set |
 
 ## Returns
 

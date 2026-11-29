@@ -16,12 +16,12 @@ Cela arrive en dehors du véhicule ou quand le joueur est en passager et qu'il n
 | `int` vehicleid      | ID du véhicule dont la position est mise à jour                                                                                           |
 | `int` playerid       | ID du joueur                                                                                                                              |
 | `int` passenger_seat | ID du siège si le joueur est passager. 0=pas dans le véhicule, 1=passager avant, 2=arrière-gauche 3=arrière-droit, 4+= pour les bus, etc. |
-| `int` new_x          | Nouvelle coordonnée X du véhicule                                                                                                         |
-| `int` new_y          | Nouvelle coordonnée Y du véhicule                                                                                                         |
-| `int` new_z          | Nouvelle coordonnée Z du véhicule                                                                                                         |
-| `int` vel_x          | Nouvelle vélocité X du véhicule                                                                                                           |
-| `int` vel_y          | Nouvelle vélocité Y du véhicule                                                                                                           |
-| `int` vel_z          | Nouvelle vélocité Z du véhicule                                                                                                           |
+| `float` Float:new_x  | Nouvelle coordonnée X du véhicule                                                                                                         |
+| `float` Float:new_y  | Nouvelle coordonnée Y du véhicule                                                                                                         |
+| `float` Float:new_z  | Nouvelle coordonnée Z du véhicule                                                                                                         |
+| `float` Float:vel_x  | Nouvelle vélocité X du véhicule                                                                                                           |
+| `float` Float:vel_y  | Nouvelle vélocité Y du véhicule                                                                                                           |
+| `float` Float:vel_z  | Nouvelle vélocité Z du véhicule                                                                                                           |
 
 ## Valeur de retour
 

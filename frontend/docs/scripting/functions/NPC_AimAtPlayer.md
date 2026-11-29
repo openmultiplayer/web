@@ -15,15 +15,15 @@ Makes an NPC aim at a player.
 | ------------------- | --------------------------------------------- |
 | npcid               | The ID of the NPC                             |
 | playerid            | The ID of the player to aim at                |
-| shoot               | Whether to shoot while aiming                 |
+| bool:shoot          | Whether to shoot while aiming                 |
 | shootDelay          | Delay between shots in milliseconds           |
-| updateAngle         | Whether to update the NPC's facing angle      |
-| offsetX             | The X offset from the target's position       |
-| offsetY             | The Y offset from the target's position       |
-| offsetZ             | The Z offset from the target's position       |
-| offsetFromX         | The X offset from the NPC's shooting position |
-| offsetFromY         | The Y offset from the NPC's shooting position |
-| offsetFromZ         | The Z offset from the NPC's shooting position |
+| bool:updateAngle    | Whether to update the NPC's facing angle      |
+| Float:offsetX       | The X offset from the target's position       |
+| Float:offsetY       | The Y offset from the target's position       |
+| Float:offsetZ       | The Z offset from the target's position       |
+| Float:offsetFromX   | The X offset from the NPC's shooting position |
+| Float:offsetFromY   | The Y offset from the NPC's shooting position |
+| Float:offsetFromZ   | The Z offset from the NPC's shooting position |
 | checkInBetweenFlags | Entity check flags for collision detection    |
 
 ## Returns
