@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← கூட்டாளர் சேவையகங்களுக்குத் திரும்பவும்"
   },
-  "serverInfo.quickJoin": {
-    "message": "விரைவாக இணையவும்"
-  },
-  "serverInfo.playersOnline": {
-    "message": "இணையத்திலுள்ள வீரர்கள்"
-  },
   "serverInfo.language": {
     "message": "மொழி"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "அனைத்து மொழிகளும்",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "சேவையகம் சேர்க்கும் உரையாடலை மூடவும்",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "முந்தையது",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "வேறு தேடல் சொல்லைப் பயன்படுத்தவும்.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "மூடு",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "இணை",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "மகிழ்ந்து விளையாடுங்கள்!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "உங்கள் துவக்கி இப்போது விளையாட்டைத் திறக்க வேண்டும். San Andreas-இல் சந்திப்போம்!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "எதுவும் நடக்கவில்லையா? இங்கிருந்து இணைய {link} தேவை.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp துவக்கி",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "open.mp-ஐ விட்டு வெளியேறுகிறீர்கள்",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "இந்த இணைப்பை {server} சேர்த்துள்ளது. இது open.mp நடத்தாத, சரிபார்க்காத ஒரு தளத்திற்குச் செல்கிறது.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "விண்ணப்பங்கள், பிரிவுகள், தடைகள் போன்ற இந்தச் சேவையகம் பற்றிய எதற்கும், அதன் சொந்த நிர்வாகக் குழுவிடம் கேளுங்கள். அவற்றில் open.mp உதவ முடியாது.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "பின்செல்",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "தளத்தைப் பார்வையிடு",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp-இல் {server}: இணைப்பிலுள்ள வீரர்கள், விளையாட்டு முறை, விதிகள் மற்றும் இணைவதற்கான முகவரி.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "கூட்டாளர்",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "கடவுச்சொல்",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} வீரர்கள்",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "வானிலை ID-ஐக் காட்டு",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "இணையதளம்",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "மொழி",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "வரிசைப்படுத்து",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "முந்தையது",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "அடுத்தது",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "முந்தைய சேவையகம்: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "அடுத்த சேவையகம்: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "பிற சேவையகங்கள்",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "ஸ்லைடுகளை இயக்கு",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "ஸ்லைடுகளை இடைநிறுத்து",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "மொபைல் துவக்கி",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "சேவையகங்களைத் தேடு",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "கிளையன்ட் விரைவில்",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "புதியது",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "open.mp குழுவின் செய்திகள், வெளியீடுகள் மற்றும் திரைக்குப் பின்னால்.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS ஊட்டம்",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "பழைய இடுகைகள்",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← வலைப்பதிவுக்குத் திரும்பு",
+    "description": "Link from a blog post back to the blog index"
   }
 }

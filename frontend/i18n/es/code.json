@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Volver a los servidores asociados"
   },
-  "serverInfo.quickJoin": {
-    "message": "Unirse rápidamente"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Jugadores en línea"
-  },
   "serverInfo.language": {
     "message": "Idioma"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Todos los idiomas",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Cerrar el cuadro para añadir un servidor",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Anterior",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Prueba con otro término de búsqueda.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Cerrar",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Unirse",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "¡Diviértete!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Tu lanzador debería estar abriendo el juego. ¡Nos vemos en San Andreas!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "¿No pasó nada? Para unirte desde aquí necesitas el {link}.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "lanzador de open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Saliendo de open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Este enlace lo añadió {server}. Lleva a un sitio que open.mp no gestiona ni revisa.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Para cualquier cosa sobre este servidor, como solicitudes, facciones o baneos, pregunta al staff del propio servidor. open.mp no puede ayudarte con eso.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Volver",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Visitar sitio",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} en open.mp: jugadores en línea, modo de juego, reglas y la dirección para unirse.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Socio",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Contraseña",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} jugadores",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Mostrar el ID del clima",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Sitio web",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Idioma",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Ordenar por",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Anterior",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Siguiente",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Servidor anterior: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Servidor siguiente: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Otros servidores",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Reproducir presentación",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Pausar presentación",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Lanzador móvil",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Buscar servidores",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Cliente próximamente",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Lo último",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Noticias, lanzamientos y entresijos del equipo de open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Feed RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Publicaciones anteriores",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Volver al blog",
+    "description": "Link from a blog post back to the blog index"
   }
 }

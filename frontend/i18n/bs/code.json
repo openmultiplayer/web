@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Nazad na partnerske servere"
   },
-  "serverInfo.quickJoin": {
-    "message": "Brzo pridruživanje"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Igrači na mreži"
-  },
   "serverInfo.language": {
     "message": "Jezik"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Svi jezici",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Zatvori prozor za dodavanje servera",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Prethodno",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Pokušaj s drugim pojmom za pretragu.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Zatvori",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Pridruži se",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Dobra zabava!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Pokretač bi sada trebao otvarati igru. Vidimo se u San Andreasu!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "Ništa se nije desilo? Za pridruživanje odavde treba ti {link}.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp pokretač",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Napuštaš open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Ovaj link je dodao {server}. Vodi na stranicu koju open.mp ne vodi niti provjerava.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Za sve u vezi s ovim serverom, poput prijava, frakcija ili banova, obrati se osoblju servera. open.mp tu ne može pomoći.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Nazad",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Posjeti stranicu",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} na open.mp: igrači online, mod igre, pravila i adresa za pridruživanje.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Partner",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Lozinka",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} igrača",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Prikaži ID vremena",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Web stranica",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Jezik",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Sortiraj po",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Prethodni",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Sljedeći",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Prethodni server: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Sljedeći server: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Drugi serveri",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Pokreni prezentaciju",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Pauziraj prezentaciju",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Mobilni pokretač",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Pretraži servere",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Klijent uskoro stiže",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Najnovije",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Novosti, izdanja i priče iza kulisa od open.mp tima.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS feed",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Starije objave",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Nazad na blog",
+    "description": "Link from a blog post back to the blog index"
   }
 }

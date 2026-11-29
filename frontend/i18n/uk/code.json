@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Назад до серверів-партнерів"
   },
-  "serverInfo.quickJoin": {
-    "message": "Швидкий вхід"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Гравці онлайн"
-  },
   "serverInfo.language": {
     "message": "Мова"
   },
@@ -446,10 +440,6 @@
   "servers.language.all": {
     "message": "Усі мови",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Закрити вікно додавання сервера",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "Цей колбек також може викликатися NPC.",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Спробуйте інший пошуковий запит.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Закрити",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Грати",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Гарної гри!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Лаунчер зараз має запустити гру. Побачимося в San Andreas!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "Нічого не сталося? Щоб приєднатися звідси, потрібен {link}.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "лаунчер open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Перехід з open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Це посилання додав сервер {server}. Воно веде на сайт, яким open.mp не керує і який не перевіряє.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "З усіх питань цього сервера, як-от заявки, фракції чи бани, звертайтеся до адміністрації самого сервера. open.mp тут не допоможе.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Назад",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Перейти на сайт",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} на open.mp: гравці онлайн, режим гри, правила й адреса для підключення.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Партнер",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "З паролем",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} гравців",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Показати ID погоди",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Сайт",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Мова",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Сортувати за",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Назад",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Далі",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Попередній сервер: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Наступний сервер: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Інші сервери",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Запустити слайд-шоу",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Призупинити слайд-шоу",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Мобільний лаунчер",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Пошук серверів",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Клієнт незабаром",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Нове",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Новини, релізи та закулісся від команди open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS-стрічка",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Старіші дописи",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Назад до блогу",
+    "description": "Link from a blog post back to the blog index"
   }
 }

@@ -1,6 +1,6 @@
 import { translate } from "@docusaurus/Translate";
 import React, { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { FiChevronLeft, FiChevronRight, FiPause, FiPlay } from "react-icons/fi";
 
 const sideOf = (el: HTMLElement): 1 | -1 => (getComputedStyle(el).direction === "rtl" ? -1 : 1);
 
@@ -75,13 +75,20 @@ export const Carousel = ({
   // visitor is pointing at, touching or focused in the row, while the row is off screen or
   // the tab is hidden, and never runs for people who asked for reduced motion. Using the
   // arrows or swiping restarts the wait, so it never moves right after they did.
+  // The pause button stops it until play is pressed again (WCAG 2.2.2: anything that
+  // moves by itself must be pausable).
   const held = useRef(false);
   const visible = useRef(false);
   const lastMove = useRef(0);
+  const [autoplay, setAutoplay] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const pausedRef = useRef(false);
+  pausedRef.current = paused;
   useEffect(() => {
     const el = row.current;
     if (!el || interval <= 0) return undefined;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+    setAutoplay(true);
 
     const seen = new IntersectionObserver(([entry]) => {
       visible.current = entry.isIntersecting && entry.intersectionRatio >= 0.5;
@@ -90,7 +97,7 @@ export const Carousel = ({
     seen.observe(el);
 
     const timer = window.setInterval(() => {
-      if (held.current || !visible.current || document.hidden) return;
+      if (pausedRef.current || held.current || !visible.current || document.hidden) return;
       if (Date.now() - lastMove.current < interval) return;
       lastMove.current = Date.now();
       const side = sideOf(el);
@@ -127,6 +134,23 @@ export const Carousel = ({
         {children}
       </div>
       <div className="omp-carousel-nav">
+        {autoplay && (
+          <button
+            type="button"
+            className="omp-carousel-pause"
+            onClick={() => {
+              lastMove.current = Date.now();
+              setPaused((value) => !value);
+            }}
+            aria-label={
+              paused
+                ? translate({ id: "carousel.play", message: "Play slideshow", description: "Carousel button that restarts the automatic slides" })
+                : translate({ id: "carousel.pause", message: "Pause slideshow", description: "Carousel button that stops the automatic slides" })
+            }
+          >
+            {paused ? <FiPlay aria-hidden="true" /> : <FiPause aria-hidden="true" />}
+          </button>
+        )}
         <button
           type="button"
           disabled={atStart}

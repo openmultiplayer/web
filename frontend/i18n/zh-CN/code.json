@@ -226,14 +226,6 @@
     "message": "← 返回合作伙伴服务器",
     "description": "Back to partners link"
   },
-  "serverInfo.quickJoin": {
-    "message": "快速加入",
-    "description": "Quick join button"
-  },
-  "serverInfo.playersOnline": {
-    "message": "在线玩家",
-    "description": "Players online label"
-  },
   "serverInfo.language": {
     "message": "语言",
     "description": "Language label"
@@ -397,10 +389,6 @@
   "servers.add.modalTitle": {
     "message": "添加服务器",
     "description": "Add server modal title"
-  },
-  "servers.add.closeModal": {
-    "message": "关闭添加服务器模态框",
-    "description": "Accessible label for closing the add server modal"
   },
   "servers.add.addressLabel": {
     "message": "IP 或域名",
@@ -1431,5 +1419,141 @@
   "noscript.servers": {
     "message": "服务器列表为实时加载，需要启用 JavaScript。你也可以在 {link} 查看 JSON 数据。",
     "description": "Shown on the servers page when JavaScript is off"
+  },
+  "modal.close": {
+    "message": "关闭",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "加入",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "玩得开心！",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "启动器现在应该正在打开游戏。圣安地列斯见！",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "没有反应？从这里加入需要 {link}。",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp 启动器",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "即将离开 open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "此链接由 {server} 添加，指向一个不由 open.mp 运营或审核的网站。",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "有关此服务器的任何事务，例如申请、帮派或封禁，请咨询该服务器自己的管理团队。open.mp 无法处理这些问题。",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "返回",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "访问网站",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp 上的 {server}：在线玩家、游戏模式、规则以及加入地址。",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "合作伙伴",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "有密码",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} 名玩家",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "显示天气 ID",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "网站",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "语言",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "排序方式",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "上一个",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "下一个",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "上一个服务器：{server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "下一个服务器：{server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "其他服务器",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "播放幻灯片",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "暂停幻灯片",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "移动启动器",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "搜索服务器",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "客户端即将推出",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "最新",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "来自 open.mp 团队的新闻、版本发布与幕后故事。",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS 订阅",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "更早的文章",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← 返回博客",
+    "description": "Link from a blog post back to the blog index"
   }
 }

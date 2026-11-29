@@ -54,13 +54,9 @@ const ServerRow = ({ server, from }: { server: CoreServerData; from?: string }) 
           />
         )}
         {server.pr && (
-          <img
-            src="/images/assets/partners.png"
-            width={18}
-            height={18}
-            alt={partnerLabel}
-            title={partnerLabel}
-          />
+          <span className="server-row-partner" role="img" aria-label={partnerLabel} title={partnerLabel}>
+            <Icon name="partner" size={16} />
+          </span>
         )}
         <span title={server.hn}>{server.hn}</span>
       </Link>

@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Назад к партнёрским серверам"
   },
-  "serverInfo.quickJoin": {
-    "message": "Быстрое подключение"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Игроки онлайн"
-  },
   "serverInfo.language": {
     "message": "Язык"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Все языки",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Закрыть окно добавления сервера",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Предыдущая страница",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Попробуй другой поисковый запрос.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Закрыть",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Играть",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Приятной игры!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Лаунчер сейчас должен запустить игру. Увидимся в San Andreas!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "Ничего не произошло? Чтобы подключиться отсюда, нужен {link}.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "лаунчер open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Переход с open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Эту ссылку добавил сервер {server}. Она ведёт на сайт, которым open.mp не управляет и который не проверяет.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "По любым вопросам этого сервера, например заявкам, фракциям или банам, обращайтесь к администрации самого сервера. open.mp с этим не поможет.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Назад",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Перейти на сайт",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} на open.mp: игроки онлайн, режим игры, правила и адрес для подключения.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Партнёр",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "С паролем",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} игроков",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Показать ID погоды",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Сайт",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Язык",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Сортировка",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Назад",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Далее",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Предыдущий сервер: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Следующий сервер: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Другие серверы",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Запустить слайд-шоу",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Приостановить слайд-шоу",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Мобильный лаунчер",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Поиск серверов",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Клиент скоро выйдет",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Новое",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Новости, релизы и закулисье от команды open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS-лента",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Более ранние записи",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Назад в блог",
+    "description": "Link from a blog post back to the blog index"
   }
 }

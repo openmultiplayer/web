@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← İş Ortağı Sunuculara Dön"
   },
-  "serverInfo.quickJoin": {
-    "message": "Hızlı Katıl"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Çevrimiçi oyuncular"
-  },
   "serverInfo.language": {
     "message": "Dil"
   },
@@ -446,10 +440,6 @@
   "servers.language.all": {
     "message": "Tüm diller",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Sunucu ekleme penceresini kapat",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "Bu callback NPC'ler tarafından da çağrılabilir.",
@@ -1080,5 +1070,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Farklı bir arama terimi deneyin.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Kapat",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Katıl",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "İyi eğlenceler!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Başlatıcın şu anda oyunu açıyor olmalı. San Andreas'ta görüşürüz!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "Bir şey olmadı mı? Buradan katılmak için {link} gerekir.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp başlatıcısı",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "open.mp'den ayrılıyorsun",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Bu bağlantıyı {server} ekledi. open.mp'nin yönetmediği ve denetlemediği bir siteye gidiyor.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Başvurular, oluşumlar veya yasaklar gibi bu sunucuyla ilgili her konuda sunucunun kendi yetkililerine sor. open.mp bu konularda yardımcı olamaz.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Geri dön",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Siteyi ziyaret et",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp'de {server}: çevrim içi oyuncular, oyun modu, kurallar ve katılma adresi.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Partner",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Şifreli",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} oyuncu",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Hava durumu ID'sini göster",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Web sitesi",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Dil",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Sırala",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Önceki",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Sonraki",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Önceki sunucu: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Sonraki sunucu: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Diğer sunucular",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Slayt gösterisini oynat",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Slayt gösterisini duraklat",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Mobil başlatıcı",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Sunucu ara",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "İstemci çok yakında",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "En yeni",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "open.mp ekibinden haberler, sürümler ve perde arkası.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS akışı",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Eski yazılar",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Bloga dön",
+    "description": "Link from a blog post back to the blog index"
   }
 }

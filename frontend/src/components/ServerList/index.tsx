@@ -4,9 +4,12 @@ import React, { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 import { API_ADDRESS } from "../../constants";
+import { checkLanguage, languageFilters } from "../../lib/languages";
+import { saveServerOrder } from "../../lib/serverOrder";
 import { CoreServerData, ServerAllData } from "../../types";
 import ServerRow from "../ServerRow";
 import { showToast } from "../Toast";
+import Modal from "../ui/Modal";
 
 // The one server list. The servers page and the partners page both render this,
 // differing only by `partners`.
@@ -42,49 +45,6 @@ type Query = {
   showPassworded: boolean;
   language: string;
   sort: SortBy;
-};
-
-type LanguageFilter = {
-  name: string;
-  keywords: string[];
-};
-
-const languageFilters: LanguageFilter[] = [
-  { name: "English", keywords: ["English", "EN", "Eng"] },
-  { name: "Arabic", keywords: ["Arabic", "العربية"] },
-  { name: "Czech", keywords: ["Czech", "CZ", "Čeština"] },
-  { name: "Chinese", keywords: ["Chinese", "CN", "ZH", "中文"] },
-  { name: "Dutch", keywords: ["Dutch", "NL", "Nederlands"] },
-  { name: "French", keywords: ["French", "FR", "Français"] },
-  { name: "German", keywords: ["German", "DE", "GER", "Deutsch"] },
-  { name: "Hungarian", keywords: ["Hungarian", "HU", "Magyar"] },
-  { name: "Indonesian", keywords: ["Indonesian", "ID", "Bahasa Indonesia"] },
-  { name: "Italian", keywords: ["Italian", "IT", "Italiano"] },
-  { name: "Polish", keywords: ["Polish", "PL", "Polski"] },
-  { name: "Portuguese", keywords: ["Portuguese", "PT", "Português"] },
-  { name: "Romanian", keywords: ["Romanian", "RO", "Română"] },
-  { name: "Russian", keywords: ["Russian", "RU", "RUS", "Русский"] },
-  { name: "Spanish", keywords: ["Spanish", "ES", "Español"] },
-  { name: "Turkish", keywords: ["Turkish", "TR", "Türkçe"] },
-  { name: "Ukrainian", keywords: ["Ukrainian", "UK", "Українська"] },
-  { name: "Vietnamese", keywords: ["Vietnamese", "VI", "Viet Nam", "Tiếng Việt"] },
-];
-
-const checkLanguage = (serverLanguage: string, filterName: string) => {
-  if (!filterName) {
-    return true;
-  }
-
-  const filter = languageFilters.find((item) => item.name === filterName);
-
-  if (!filter) {
-    return true;
-  }
-
-  const normalizedLanguage = serverLanguage.toLowerCase();
-  return filter.keywords.some((keyword) =>
-    normalizedLanguage.includes(keyword.toLowerCase()),
-  );
 };
 
 // Filters data
@@ -372,6 +332,11 @@ const ServerList = ({
     return filterServers(scoped, query);
   }, [data, partners, query]);
 
+  // Server pages step through this same order with their previous/next buttons.
+  useEffect(() => {
+    saveServerOrder(filteredData);
+  }, [filteredData]);
+
   const pageCount = Math.max(1, Math.ceil(filteredData.length / PAGE_SIZE));
   const currentPage = Math.min(page, pageCount);
   const pageServers = filteredData.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
@@ -408,10 +373,12 @@ const ServerList = ({
             onChange={(e) => setQuery((q) => ({ ...q, search: e.target.value }))}
             className="omp-input"
           />
+          <div className="server-select-group">
           <select
             value={query.sort}
             onChange={(e) => setQuery((q) => ({ ...q, sort: e.target.value as SortBy }))}
             className="omp-select"
+            aria-label={translate({ id: "servers.sort.label", message: "Sort by", description: "Accessible label for the server list sort menu" })}
           >
             <option value="relevance">
               {translate({ id: "servers.sort.relevance", message: "Relevance", description: "Sort by relevance" })}
@@ -433,6 +400,7 @@ const ServerList = ({
             value={query.language}
             onChange={(e) => setQuery((q) => ({ ...q, language: e.target.value }))}
             className="omp-select"
+            aria-label={translate({ id: "servers.language.label", message: "Language", description: "Accessible label for the server list language menu" })}
           >
             <option value="">
               {translate({ id: "servers.language.all", message: "All languages", description: "All languages filter option" })}
@@ -443,6 +411,7 @@ const ServerList = ({
               </option>
             ))}
           </select>
+          </div>
           {!partners && (
             <button type="button" onClick={() => setIsModalOpen(true)} className="button button--primary">
               <Translate id="servers.add.openModal" description="Button that opens the add server modal">
@@ -463,6 +432,7 @@ const ServerList = ({
             {/* Partners have their own page, so there's no partners filter here. */}
             {!partners && (
               <FilterCheck checked={query.showOmpOnly} onChange={(showOmpOnly) => setQuery((q) => ({ ...q, showOmpOnly }))}>
+                <img src="/images/launcher/omp.png" width={16} height={16} alt="" />
                 <Translate id="servers.filter.showOmpOnly" description="Checkbox label to show only open.mp servers">open.mp only</Translate>
               </FilterCheck>
             )}
@@ -488,40 +458,24 @@ const ServerList = ({
       <Pagination page={currentPage} total={pageCount} onChange={goToPage} />
 
       {isModalOpen && (
-        <div className="omp-modal" onClick={() => setIsModalOpen(false)}>
-          <div className="omp-modal-box" role="dialog" aria-modal="true" onClick={(e) => e.stopPropagation()}>
-            <div className="omp-modal-head">
-              <h2>
-                <Translate id="servers.add.modalTitle" description="Add server modal title">Add Server</Translate>
-              </h2>
-              <button
-                type="button"
-                onClick={() => setIsModalOpen(false)}
-                className="omp-modal-close"
-                aria-label={translate({
-                  id: "servers.add.closeModal",
-                  message: "Close add server modal",
-                  description: "Accessible label for closing the add server modal",
-                })}
-              >
-                ×
-              </button>
-            </div>
-            <label className="omp-field-label">
-              <Translate id="servers.add.addressLabel" description="Add server address field label">Server address</Translate>
-            </label>
-            <AddServer onAdd={() => setIsModalOpen(false)} />
-            <p className="omp-page-subtitle">
-              <Translate
-                id="servers.add.addressHelp"
-                description="Help text explaining the required server address format"
-                values={{ format: <strong>ip:port</strong> }}
-              >
-                {"Use {format}"}
-              </Translate>
-            </p>
-          </div>
-        </div>
+        <Modal
+          title={<Translate id="servers.add.modalTitle" description="Add server modal title">Add Server</Translate>}
+          onClose={() => setIsModalOpen(false)}
+        >
+          <label className="omp-field-label">
+            <Translate id="servers.add.addressLabel" description="Add server address field label">Server address</Translate>
+          </label>
+          <AddServer onAdd={() => setIsModalOpen(false)} />
+          <p className="omp-page-subtitle">
+            <Translate
+              id="servers.add.addressHelp"
+              description="Help text explaining the required server address format"
+              values={{ format: <strong>ip:port</strong> }}
+            >
+              {"Use {format}"}
+            </Translate>
+          </p>
+        </Modal>
       )}
     </div>
   );

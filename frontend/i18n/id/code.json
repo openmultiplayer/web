@@ -184,12 +184,6 @@
   "serverInfo.backToPartners": {
     "message": "← Kembali ke Server Mitra"
   },
-  "serverInfo.quickJoin": {
-    "message": "Bergabung Cepat"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Pemain Online"
-  },
   "serverInfo.language": {
     "message": "Bahasa"
   },
@@ -497,10 +491,6 @@
   "servers.language.all": {
     "message": "Semua bahasa",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Tutup jendela tambah server",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "Callback ini juga dapat dipanggil oleh NPC.",
@@ -1067,5 +1057,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Coba kata kunci lain.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Tutup",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Gabung",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Selamat bermain!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "Launcher-mu seharusnya sedang membuka game. Sampai jumpa di San Andreas!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "Tidak terjadi apa-apa? Untuk bergabung dari sini, kamu perlu {link}.",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "launcher open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Meninggalkan open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Tautan ini ditambahkan oleh {server}. Tautan ini menuju situs yang tidak dikelola atau diperiksa oleh open.mp.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Untuk urusan server ini, seperti pendaftaran, faksi, atau ban, tanyakan ke staf server itu sendiri. open.mp tidak bisa membantu soal itu.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Kembali",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Kunjungi situs",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} di open.mp: pemain online, mode permainan, aturan, dan alamat untuk bergabung.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Mitra",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Kata sandi",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} pemain",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Tampilkan ID cuaca",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Situs web",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Bahasa",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Urutkan menurut",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Sebelumnya",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Berikutnya",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Server sebelumnya: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Server berikutnya: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Server lainnya",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Putar tayangan slide",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Jeda tayangan slide",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Launcher seluler",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Cari server",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Klien segera hadir",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Terbaru",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Berita, rilis, dan cerita di balik layar dari tim open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Umpan RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Postingan lama",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Kembali ke blog",
+    "description": "Link from a blog post back to the blog index"
   }
 }

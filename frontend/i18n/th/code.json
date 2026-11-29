@@ -184,12 +184,6 @@
   "serverInfo.backToPartners": {
     "message": "← กลับไปที่เซิร์ฟเวอร์พันธมิตร"
   },
-  "serverInfo.quickJoin": {
-    "message": "เข้าร่วมอย่างรวดเร็ว"
-  },
-  "serverInfo.playersOnline": {
-    "message": "ผู้เล่นออนไลน์"
-  },
   "serverInfo.language": {
     "message": "ภาษา"
   },
@@ -497,10 +491,6 @@
   "servers.language.all": {
     "message": "ทุกภาษา",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "ปิดหน้าต่างเพิ่มเซิร์ฟเวอร์",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "คอลแบ็กนี้สามารถถูกเรียกโดย NPC ได้เช่นกัน",
@@ -1067,5 +1057,141 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "ลองใช้คำค้นหาอื่น",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "ปิด",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "เข้าร่วม",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "ขอให้สนุก!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.body": {
+    "message": "ตัวเรียกใช้ควรกำลังเปิดเกมอยู่ แล้วเจอกันที่ San Andreas!",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.noLauncher": {
+    "message": "ไม่มีอะไรเกิดขึ้นใช่ไหม? การเข้าร่วมจากที่นี่ต้องใช้{link}",
+    "description": "Shown after pressing Join. {link} links to the launcher download page."
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "ตัวเรียกใช้ open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "กำลังออกจาก open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "ลิงก์นี้เพิ่มโดย {server} และพาไปยังเว็บไซต์ที่ open.mp ไม่ได้ดูแลหรือตรวจสอบ",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "เรื่องใดก็ตามเกี่ยวกับเซิร์ฟเวอร์นี้ เช่น การสมัคร แฟคชั่น หรือการแบน ให้สอบถามทีมงานของเซิร์ฟเวอร์โดยตรง open.mp ช่วยเรื่องเหล่านี้ไม่ได้",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "ย้อนกลับ",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "ไปที่เว็บไซต์",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} บน open.mp: ผู้เล่นออนไลน์ โหมดเกม กฎ และที่อยู่สำหรับเข้าร่วม",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "พันธมิตร",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "มีรหัสผ่าน",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "ผู้เล่น {count}/{max} คน",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "แสดง ID สภาพอากาศ",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "เว็บไซต์",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "ภาษา",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "เรียงตาม",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "ก่อนหน้า",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "ถัดไป",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "เซิร์ฟเวอร์ก่อนหน้า: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "เซิร์ฟเวอร์ถัดไป: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "เซิร์ฟเวอร์อื่น",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "เล่นสไลด์โชว์",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "หยุดสไลด์โชว์ชั่วคราว",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "ตัวเรียกใช้บนมือถือ",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "ค้นหาเซิร์ฟเวอร์",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "ไคลเอนต์เร็ว ๆ นี้",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "ล่าสุด",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "ข่าวสาร การปล่อยเวอร์ชัน และเบื้องหลังจากทีม open.mp",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "ฟีด RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "โพสต์ก่อนหน้า",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← กลับไปที่บล็อก",
+    "description": "Link from a blog post back to the blog index"
   }
 }

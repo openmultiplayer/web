@@ -23,6 +23,10 @@ const config: Config = {
 
   // Set the production url of your site here
   url: process.env.SITE_URL || "https://open.mp/",
+  // Set OMP_API_ADDRESS to try the site against a local or staging API.
+  customFields: {
+    apiAddress: process.env.OMP_API_ADDRESS || "https://api.open.mp",
+  },
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
@@ -193,6 +197,10 @@ const config: Config = {
         },
         blog: {
           showReadingTime: true,
+          // The index lists every post itself (src/theme/BlogListPage), so there is no
+          // sidebar of recent posts and no paging.
+          blogSidebarCount: 0,
+          postsPerPage: "ALL",
           feedOptions: {
             type: ["rss", "atom"],
             xslt: true,

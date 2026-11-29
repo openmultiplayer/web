@@ -23,6 +23,7 @@ import LauncherSim, {
   SAMPLE_SERVERS,
 } from "../components/LauncherSim";
 import JoinPrompt from "../components/LauncherSim/JoinPrompt";
+import MobileLauncherSim from "../components/MobileLauncherSim";
 import PhoneFrame, { SHOW_PHONE } from "../components/PhoneFrame";
 import { Carousel } from "../components/ui/Carousel";
 import { useScrollReveal } from "../components/ui/useScrollReveal";
@@ -242,13 +243,13 @@ const Hero = () => {
             </Translate>
           </p>
           <div className={clsx(styles.heroActions, "omp-enter")} style={enter(3)}>
-            <a className={"button button--primary button--lg"} href="#launcher">
+            <Link className={"button button--primary button--lg"} to="/downloads/launcher">
               <Translate id="homepage.hero.startPlaying" description="Homepage hero button to download the launcher and play">Start playing</Translate>
               <FiArrowRight aria-hidden="true" />
-            </a>
-            <a className={"button button--secondary button--lg"} href="#run-a-server">
+            </Link>
+            <Link className={"button button--secondary button--lg"} to="/downloads/server">
               <Translate id="homepage.hero.runServer" description="Homepage hero link to the server section">Run a server</Translate>
-            </a>
+            </Link>
           </div>
           <p className={clsx(styles.liveStats, "omp-enter")} style={enter(4)} aria-live="polite">
             {totals && (
@@ -273,7 +274,9 @@ const Hero = () => {
             <FittedLauncher />
             {SHOW_PHONE && (
               <div className={styles.devicePhone} aria-hidden="true">
-                <PhoneFrame />
+                <PhoneFrame>
+                  <MobileLauncherSim />
+                </PhoneFrame>
               </div>
             )}
           </div>

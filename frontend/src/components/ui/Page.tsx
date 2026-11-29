@@ -15,16 +15,19 @@ export const Page = ({
 
 export const PageHeader = ({
   title,
+  meta,
   subtitle,
   actions,
 }: {
   title: ReactNode;
+  meta?: ReactNode;
   subtitle?: ReactNode;
   actions?: ReactNode;
 }): React.ReactElement => (
   <header className="omp-page-head omp-enter">
     <div className="omp-page-head-text">
       <h1 className="omp-page-title">{title}</h1>
+      {meta && <div className="omp-page-meta">{meta}</div>}
       {subtitle && <p className="omp-page-subtitle">{subtitle}</p>}
     </div>
     {actions && <div className="omp-page-actions">{actions}</div>}
