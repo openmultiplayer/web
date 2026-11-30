@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- All velocity parameters are passed by reference and will be modified
+All velocity parameters are passed by reference and will be modified
 
 :::
 
