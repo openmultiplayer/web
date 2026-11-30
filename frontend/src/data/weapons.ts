@@ -457,7 +457,7 @@ export const WEAPONS: Weapon[] = [
     slot: 12,
     model: 364,
     notes:
-      "Given automatically when players throw a satchel charge (see ID 39) (omit from anti-cheat checks). It also detonates bombs thrown by other players",
+      "Given automatically when players throw a satchel charge (see ID 39). It also detonates bombs thrown by other players",
   },
   {
     id: 41,
@@ -495,7 +495,7 @@ export const WEAPONS: Weapon[] = [
     clip: "36",
     interchangeable: "No",
     notes:
-      "Saves photos to player's gallery if enabled via pause menu (My Documents\\GTA San Andreas User Files\\Gallery)",
+      "Saves photos to player's gallery if enabled via pause menu (`My Documents\GTA San Andreas User Files\Gallery`)",
   },
   {
     id: 44,
