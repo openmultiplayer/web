@@ -21,7 +21,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

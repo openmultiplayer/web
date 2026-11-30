@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Ang function na ito ay nagdaragdag ng 'static' pickup sa laro.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Description
@@ -26,7 +26,7 @@ Ang function na ito ay nagdaragdag ng 'static' pickup sa laro. Sinusuportahan ng
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Gumawa ng pickup para sa armor
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

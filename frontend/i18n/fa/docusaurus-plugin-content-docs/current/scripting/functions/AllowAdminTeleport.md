@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: این تابع تعیین می‌کند که آیا ادمین‌های RCON هنگام تنظیم waypoint به آن تله‌پورت خواهند شد یا خیر.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(true);

@@ -22,7 +22,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

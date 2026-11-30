@@ -21,7 +21,7 @@ It is always called first in filterscripts.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Jucătorul a intrat într-un vehicul ca șofer
@@ -33,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

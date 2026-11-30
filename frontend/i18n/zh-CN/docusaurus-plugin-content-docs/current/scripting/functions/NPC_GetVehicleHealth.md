@@ -21,7 +21,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehealth", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 不在车辆中则返回 0.0
 - 车辆生命值通常范围在 0.0 到 1000.0 之间

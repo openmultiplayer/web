@@ -22,7 +22,7 @@ Postavlja koje oružje (koje igrač posjeduje) igrač trenutno drži.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     SetPlayerArmedWeapon(playerid, 0); // onemogućuje oružja
@@ -30,7 +30,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-```c
+```pawn
 // SMG driveby by [03]Garsino
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -47,7 +47,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

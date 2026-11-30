@@ -2,7 +2,7 @@
 title: ClearAnimations
 sidebar_label: ClearAnimations
 description: Clears all animations for the given player.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function always returns **1**, even when the player specified is not connec
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

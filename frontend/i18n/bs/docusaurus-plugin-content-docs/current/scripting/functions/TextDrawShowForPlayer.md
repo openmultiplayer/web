@@ -22,7 +22,7 @@ Prikazuje [textdraw](TextDrawCreate) za određenog igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text: textId = TextDrawCreate(100.0, 100.0, "Dobrodosao!");
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

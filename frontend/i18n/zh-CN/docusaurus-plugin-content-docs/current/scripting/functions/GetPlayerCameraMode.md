@@ -19,7 +19,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 /* 当玩家在聊天框输入'cameramode'时，将显示此信息 */
 public OnPlayerText(playerid, text[])
 {

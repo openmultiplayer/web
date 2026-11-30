@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Callback ini akan terpanggil ketika pemain memasuki atau keluar dari mod shop.
-tags: []
+tags: ["player"]
 ---
 
 ## Deskripsi
@@ -21,7 +21,7 @@ Ini akan selalu terpanggil pertama di filterscripts
 
 ## Contoh
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Jika enterexit bernilai 0, tandanya mereka sudah keluar
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

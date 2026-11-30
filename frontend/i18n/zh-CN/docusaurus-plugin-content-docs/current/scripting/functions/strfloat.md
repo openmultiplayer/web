@@ -23,7 +23,7 @@ tags: ["字符串", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new string[4] = "6.9"; // 存储浮点数的字符串
 
 new Float:value = strfloat(string);
@@ -31,7 +31,7 @@ new Float:value = strfloat(string);
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -20,7 +20,7 @@ La callback est toujours appelée en premier dans les filterscripts, donc return
 
 ## Exemple
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 

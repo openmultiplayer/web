@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -32,7 +32,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

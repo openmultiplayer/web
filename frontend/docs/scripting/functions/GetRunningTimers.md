@@ -2,7 +2,7 @@
 title: GetRunningTimers
 sidebar_label: GetRunningTimers
 description: Get the running timers.
-tags: []
+tags: ["timer"]
 ---
 
 :::warning
@@ -21,7 +21,7 @@ Returns the amount of running timers.
 
 ## Examples
 
-```c
+```pawn
 printf("Running timers: %d", GetRunningTimers());
 ```
 

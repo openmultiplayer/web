@@ -9,7 +9,11 @@ tags: ["player", "vehicle"]
 
 This function gets the ID of the vehicle the player is currently in.
 
-**Note:** **NOT** the model id of the vehicle. See [GetVehicleModel](GetVehicleModel) for that.
+:::note
+
+**NOT** the model id of the vehicle. See [GetVehicleModel](GetVehicleModel) for that.
+
+:::
 
 | Name     | Description                                                        |
 | -------- | ------------------------------------------------------------------ |
@@ -21,7 +25,7 @@ ID of the vehicle or **0** if not in a vehicle
 
 ## Examples
 
-```c
+```pawn
 // Add 10x Nitro if the player is in a car. Might be called on a command.
 new vehicleId = GetPlayerVehicleID(playerid);
 if (vehicleId != 0)

@@ -22,7 +22,7 @@ tags: ["npc", "皮肤", "模型"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setskin ", true, 9))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 无效的皮肤 ID 可能会导致视觉故障
 

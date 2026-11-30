@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

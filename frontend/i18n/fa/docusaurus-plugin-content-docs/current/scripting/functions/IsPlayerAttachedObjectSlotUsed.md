@@ -22,7 +22,7 @@ tags: ["player", "object", "attachment"]
 
 ## مثال‌ها
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

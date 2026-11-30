@@ -20,10 +20,10 @@ A raiz quadrada do valor de entrada, como um ponto flutuante.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // Retorna 5.0, porque 5x5 = 25
 ```
-## Notas
+## Bom saber
 
 :::note
 

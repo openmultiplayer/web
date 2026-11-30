@@ -21,7 +21,7 @@ The length of the new destination string.
 
 ## Examples
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

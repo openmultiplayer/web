@@ -23,7 +23,7 @@ Obtém os dados anexados ao rótulo de texto 3D do jogador.
 
 Um exemplo para **parentPlayerid**:
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new attachedplayer = 37; // Anexar ao ID do jogador 37
@@ -39,7 +39,7 @@ GetPlayer3DTextLabelAttachedData(playerid, playerTextId, parentPlayerid, parentV
 ```
 Um exemplo para **parentVehicleid**:
 
-```c
+```pawn
 new PlayerText3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 

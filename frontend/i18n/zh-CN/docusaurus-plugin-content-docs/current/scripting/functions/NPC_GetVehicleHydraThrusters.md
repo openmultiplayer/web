@@ -21,7 +21,7 @@ tags: ["npc", "车辆", "九头蛇战机"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehydra", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅适用于 九头蛇战机（模型 520）
 - 若 NPC 不在 九头蛇战机 中或不在车辆中则返回-1

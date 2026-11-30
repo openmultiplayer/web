@@ -21,7 +21,7 @@ Returns `true` if the NPC is playing a node, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkplayingnode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns `false` if the NPC is not valid
 

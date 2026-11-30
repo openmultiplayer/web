@@ -21,7 +21,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // تعریف "some_enum"
 enum _:some_enum
 {
@@ -56,7 +56,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

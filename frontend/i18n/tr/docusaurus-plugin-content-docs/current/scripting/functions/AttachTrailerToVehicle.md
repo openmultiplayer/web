@@ -20,14 +20,14 @@ Bu fonksiyon römork işlevi görecek olan araç yaratılmamış/geçersiz olsa 
 
 ## Örnekler
 
-```c
+```pawn
 new vehicleId = CreateVehicle(...);
 new trailerId = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

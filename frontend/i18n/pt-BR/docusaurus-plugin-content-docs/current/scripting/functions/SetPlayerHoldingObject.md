@@ -28,14 +28,14 @@ Anexa um objeto a um osso.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerHoldingObject(playerid, 1609, 2); //Anexe uma tartaruga à cabeça do playerid!
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

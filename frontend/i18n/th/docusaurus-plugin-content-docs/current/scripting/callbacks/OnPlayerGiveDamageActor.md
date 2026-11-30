@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: This callback is called when a player gives damage to an actor.
-tags: ["player"]
+tags: ["player", "actor"]
 ---
 
 :::warning
@@ -33,7 +33,7 @@ It is always called first in filterscripts so returning 1 there blocks other fil
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], attacker[MAX_PLAYER_NAME];
@@ -47,7 +47,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

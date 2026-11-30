@@ -22,7 +22,7 @@ Retorna o modelo de visualização do textdraw 3D.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

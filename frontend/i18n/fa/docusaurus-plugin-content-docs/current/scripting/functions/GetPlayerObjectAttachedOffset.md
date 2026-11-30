@@ -30,7 +30,7 @@ tags: ["player", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

@@ -14,7 +14,7 @@ Obtém o veículo mais alto atualmente em uso no servidor. Observe que em SA:MP 
 
 ## Exemplos
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // veículosids começam em 1

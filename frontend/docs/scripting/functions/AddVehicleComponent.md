@@ -22,7 +22,7 @@ Adds a 'component' (often referred to as a 'mod' (modification)) to a vehicle. V
 
 ## Examples
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

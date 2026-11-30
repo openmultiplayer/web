@@ -21,7 +21,7 @@ tags: ["npc", "节点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcresumenode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 的节点导航之前被暂停时有效
 - NPC 将从暂停的位置继续

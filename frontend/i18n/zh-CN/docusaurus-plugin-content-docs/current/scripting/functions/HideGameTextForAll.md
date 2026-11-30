@@ -21,7 +21,7 @@ tags: ["玩家", "游戏文本"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hidegametext3", true))

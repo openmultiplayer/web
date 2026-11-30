@@ -22,7 +22,7 @@ tags: ["演员"]
 
 ## 示例
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## 注意
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

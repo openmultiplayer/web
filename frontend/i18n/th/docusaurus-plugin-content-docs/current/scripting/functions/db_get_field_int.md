@@ -20,7 +20,7 @@ Retrieved value as integer (number).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -95,7 +95,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -146,7 +146,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

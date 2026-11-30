@@ -22,7 +22,7 @@ tags: ["player", "3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:x, Float:y, Float:z;
 new colour;

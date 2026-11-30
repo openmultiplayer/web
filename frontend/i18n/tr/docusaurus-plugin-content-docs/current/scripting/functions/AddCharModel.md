@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: İndirmek için yeni bir özel karakter modeli ekler.
-tags: []
+tags: ["custom skin", "char model"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Bu işlev SA-MP 0.3.DL R1'e eklenmiştir ve önceki sürümlerde çalışmayacak
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

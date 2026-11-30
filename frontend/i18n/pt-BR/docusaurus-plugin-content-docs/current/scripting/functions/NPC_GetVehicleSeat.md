@@ -22,7 +22,7 @@ Retorna o assento ID ou -1 se não estiver em um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicleseat", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3 | Passageiro traseiro direito |
 | 4+ | Assentos de passageiros (autocarro, etc.) |
 
-## Notas
+## Bom saber
 
 - Retorna -1 se NPC não estiver em nenhum veículo
 - O assento 0 é sempre o assento do motorista

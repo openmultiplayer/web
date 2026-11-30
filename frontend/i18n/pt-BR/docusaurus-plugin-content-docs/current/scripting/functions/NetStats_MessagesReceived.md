@@ -22,7 +22,7 @@ Esta função retorna o número de mensagens que o servidor recebeu do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgs"))

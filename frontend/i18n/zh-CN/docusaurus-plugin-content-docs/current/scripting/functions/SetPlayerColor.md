@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 // 红色，使用十六进制表示：
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,7 +28,7 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

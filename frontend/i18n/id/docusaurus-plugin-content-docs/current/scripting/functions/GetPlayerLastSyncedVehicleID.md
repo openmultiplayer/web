@@ -29,7 +29,7 @@ Mengembalikan ID Kendaraan yang digunakan player
 
 ## Contoh
 
-```c
+```pawn
 new lastVehicleID = GetPlayerLastSyncedVehicleID(playerid);
 ```
 

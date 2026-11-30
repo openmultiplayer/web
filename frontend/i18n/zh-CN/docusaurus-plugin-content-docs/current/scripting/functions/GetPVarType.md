@@ -27,7 +27,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 stock PrintPVar(playerid, varname[])
 {
     switch (GetPVarType(playerid, varname))

@@ -19,13 +19,13 @@ ID vozila prikolice ili 0 ako nije prikvačena prikolica.
 
 ## Primjeri
 
-```c
+```pawn
 new
     trailerId = GetVehicleTrailer(vehicleid);
 DetachTrailerFromVehicle(trailerId);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

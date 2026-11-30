@@ -30,7 +30,7 @@ Beállítja a jármű X, Y és Z szögsebességét
 
 ## Példák
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/spin", cmdtext))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Megjegyzések
+## Jó tudni
 
 :::warning
 

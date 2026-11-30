@@ -19,7 +19,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     printf("Player %d left a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

@@ -2,7 +2,7 @@
 title: EditAttachedObject
 sidebar_label: EditAttachedObject
 description: Enter edition mode for an attached object.
-tags: []
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ Enter edition mode for an attached object.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

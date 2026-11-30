@@ -29,7 +29,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/getanim", true))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Isso não retornará dados se usado com [NPC_SetAnimation](NPC_SetAnimation)
 - Todos os parâmetros exceto npcid são passados por referência e serão modificados

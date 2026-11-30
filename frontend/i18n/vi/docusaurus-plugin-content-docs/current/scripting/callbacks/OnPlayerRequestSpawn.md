@@ -19,7 +19,7 @@ Nó luôn được gọi đầu tiên trong filterscripts nên trả về **0** 
 
 ## Ví dụ
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 // 将玩家设为默认室内场景（室外）
 SetPlayerInterior(playerid, 0);
 ```

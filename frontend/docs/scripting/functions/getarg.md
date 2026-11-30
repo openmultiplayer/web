@@ -20,7 +20,7 @@ The value of the argument.
 
 ## Examples
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));

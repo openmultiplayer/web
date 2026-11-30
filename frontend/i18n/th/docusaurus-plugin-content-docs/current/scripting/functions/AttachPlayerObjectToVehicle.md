@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToVehicle
 sidebar_label: AttachPlayerObjectToVehicle
 description: Attach a player object to a vehicle.
-tags: ["player", "vehicle"]
+tags: ["player", "object", "playerobject", "vehicle"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // If player enters vehicle
@@ -40,7 +40,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Dodaje klasu na listu selekcije klasa.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripcija
@@ -31,7 +31,7 @@ Dodaje klasu na listu selekcije klasa. Klase se koriste da se igrači spawnaju s
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Igrači mogu da se spawnaju i sa CJ (0) ili Truth (1) skinom.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

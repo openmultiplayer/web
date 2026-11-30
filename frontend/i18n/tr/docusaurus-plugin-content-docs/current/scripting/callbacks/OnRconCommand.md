@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Bu fonksiyon, RCON oturumu açmış oyuncu RCON komutu kullandığında çağrılır.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle *
 
 ## Örnek
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: '/rcon %s' komutu girildi!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "merhaba", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

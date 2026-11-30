@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: Postavite vrijeme (weather) za sve igrače.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/sandstorm", true))
 {
     SetWeather(19);
@@ -27,7 +27,7 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

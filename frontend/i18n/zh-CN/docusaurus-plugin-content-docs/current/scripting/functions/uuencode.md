@@ -22,7 +22,7 @@ tags: ["字符串处理", "加密"]
 
 ## 示例
 
-```c
+```pawn
 uuencode(encodedString, normalString, 45); // 将普通字符串编码为UU格式
 ```
 

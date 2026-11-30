@@ -32,7 +32,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -82,7 +82,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

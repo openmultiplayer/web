@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu: gTestMenu;
 
 // U ovom su meniju dva reda
@@ -34,7 +34,7 @@ AddMenuItem(gTestMenu, 0, "Row1 Item1");
 AddMenuItem(gTestMenu, 1, "Row2 Item1");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

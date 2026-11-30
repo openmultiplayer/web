@@ -39,7 +39,7 @@ Opcionalmente, você pode colocar um número entre `%` e a letra do código do e
 
 ## Exemplos
 
-```c
+```pawn
 new number = 42;
 printf("The number is %d.", number);  // O número é 42.
 
@@ -49,7 +49,7 @@ printf("This is a %s containing the number %d.", string, number); // Esta é uma
 new character = 64;
 printf("I'm %c home", character); // Estou em casa
 ```
-## Notas
+## Bom saber
 
 :::warning
 

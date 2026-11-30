@@ -21,7 +21,7 @@ Returns **false** if there is no checkpoint currently shown, otherwise returns *
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCheckpointActive(playerid))

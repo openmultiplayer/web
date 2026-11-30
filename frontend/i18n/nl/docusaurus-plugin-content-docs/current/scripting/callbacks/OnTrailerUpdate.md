@@ -24,7 +24,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

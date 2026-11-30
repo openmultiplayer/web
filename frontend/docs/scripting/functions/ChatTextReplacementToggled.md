@@ -2,7 +2,7 @@
 title: ChatTextReplacementToggled
 sidebar_label: ChatTextReplacementToggled
 description: Checks if the chat input filtering is enabled or disabled.
-tags: []
+tags: ["chat"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ false: Disable.
 
 ## Examples
 
-```c
+```pawn
 printf("Chat input filter is %s", ChatTextReplacementToggled() ? "Enable" : "Disable");
 ```
 

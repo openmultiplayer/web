@@ -2,6 +2,7 @@
 title: Tipos de Race Checkpoint
 sidebar_label: Tipos de Race Checkpoint
 description: Definições de race checkpoints.
+tags: ["checkpoint", "racecheckpoint"]
 ---
 
 :::note

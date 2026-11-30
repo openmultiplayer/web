@@ -14,7 +14,7 @@ description: Pawn语言变量入门指南
 
 以下是变量声明的语法：
 
-```c
+```pawn
 // 创建（更准确地说，「声明」）一个名为'myVariable'的变量
 
 new myVariable;
@@ -26,7 +26,7 @@ new myVariable;
 
 通过查看一些示例可以更好地理解声明语法：
 
-```c
+```pawn
 new var;
 new ammo;
 new score;
@@ -36,13 +36,13 @@ new topScore;
 
 上述每个已定义的变量都有一个默认值，即零。有多种方法可以为变量赋值。其中一种方法是在声明时直接为变量赋值：
 
-```c
+```pawn
 new letters = 25;
 ```
 
 在上述示例中，声明了一个名为「letters」的变量，其值为 25。你会注意到等号是一个简单的赋值运算符，可用于为变量赋值。它会计算右侧的表达式，并将结果值赋给左侧引用的变量。除了在声明时直接赋值外，你也可以在代码的后续部分进行赋值：
 
-```c
+```pawn
 new letters;
 
 letters = 25;
@@ -52,7 +52,7 @@ letters = 25;
 
 只有在引用变量的代码部分位于该变量的作用域内时，才能修改变量的值。变量的作用域取决于声明该变量的代码块或位置。例如，在任何代码块外部声明的变量（通常在脚本开头）具有「全局」作用域，可以从脚本内的任何位置访问：
 
-```c
+```pawn
 #include <open.mp>
 
 new g_var = 5;
@@ -84,7 +84,7 @@ public OnPlayerConnect(playerid)
 
 除了「全局」（作用域）变量外，还有「局部」或「私有」变量，这些变量只能从声明它们的代码块内部访问：
 
-```c
+```pawn
 #include <open.mp>
 
 public OnFilterScriptInit()
@@ -108,7 +108,7 @@ public OnPlayerConnect(playerid)
 
 需要注意的重要一点是，如果变量的作用域相互交叉，则不能声明同名变量。例如，如果你在全局作用域中已有一个名为「score」的变量，则不能在全局作用域或局部作用域中创建另一个名为「score」的变量，反之亦然（如果已存在局部变量，请避免声明同名的全局变量）：
 
-```c
+```pawn
 #include <open.mp>
 
 new g_score;
@@ -131,7 +131,7 @@ public OnFilterScriptInit()
 
 #### 示例：
 
-```c
+```pawn
 new new; // 错误：使用保留字
 new _new; // 正确
 
@@ -150,7 +150,7 @@ new Internet; // 正确
 
 接下来，让我们看看可以在变量中存储哪些类型的数据以及如何存储：
 
-```c
+```pawn
 new letter = 'M';
 
 
@@ -173,7 +173,7 @@ new sentence = "This is a sentence";
 
 变量能够保存字符、整数值、布尔值（真或假）和浮点值（小数值）。上述代码中的注释显示，在变量中存储字符串会导致错误（因为字符串只能存储在*数组*中）。除此之外，为变量赋浮点值会导致编译器警告，这可以通过添加「标签」来避免。没有正确的标签，脚本在编译时会显示警告，但仍是可执行的。标签告诉编译器打算存储在变量中的数据类型，如果我们代码中出现破坏程序的错误，这反过来会以错误或警告的形式通知我们。标签示例：
 
-```c
+```pawn
 new decimalValue = 1.0; // 错误
 new bool:decimalValue = 1.0 // 错误
 new Float:decimalValue = 1.0; // 正确
@@ -187,7 +187,7 @@ new bool:switchOn = true; // 正确
 
 Pawn 作为一种无类型语言，允许我们在同一个变量中存储不同类型的数据，这在某些情况下可能有用，但在其他情况下可能带来麻烦，因此不建议这样使用变量：
 
-```c
+```pawn
 #include <open.mp>
 
 public OnFilterScriptInit()

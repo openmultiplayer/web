@@ -11,13 +11,13 @@ Retorna o número máximo de jogadores que podem entrar no servidor, conforme de
 
 ## Exemplos
 
-```c
+```pawn
 new str[128];
 format(str, sizeof(str), "Existem %i slots neste servidor!", GetMaxPlayers());
 SendClientMessage(playerid, 0xFFFFFFFF, str);
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

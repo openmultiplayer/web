@@ -27,7 +27,7 @@ tags: ["npc"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetMyPos(x, y, z);
 printf("我现在位于 %f, %f, %f!", x, y, z);

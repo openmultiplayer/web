@@ -25,7 +25,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(true); // 启用管理员传送功能

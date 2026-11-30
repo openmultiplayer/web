@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, oldstate, newstate)
 {
     if (newstate == PLAYER_STATE_DRIVER && GetPlayerDrunkLevel(playerid) > 1999)

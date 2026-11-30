@@ -1,17 +1,25 @@
-# SA-MP Wiki ve open.mp Dokümanı
+---
+tags: ["getting started"]
+---
 
-Geniş SA-MP topluluğu ve open.mp ekibi tarafından geliştirilen SA-MP wiki'ye hoşgeldiniz!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Bu site, SA-MP ve neticede open.mp için kolay erişilebilmeyi, doküman kaynağına kolay katkı sağlamayı hedefliyor.
+# open.mp belgeleri
 
-## SA-MP wiki artık yok
+Sunucu çalıştırma, Pawn ile script yazma ve open.mp'de oynama hakkında her şey; open.mp ekibi ve topluluk tarafından güncel tutulan SA-MP wikisinin tamamı dahil.
 
-Maalesef SA-MP wiki Eylül ayının sonlarına doğru kapatıldı. Buna rağmen bir çok SA-MP wiki içeriği halka açık internet arşivlerinde bulunabilir durumda.
+<DocsIntroCards />
 
-Eyvah, eski wiki içeriğini yeni evine yani buraya taşımaya yardım edecek bir topluluğa ihtiyaç duyuyoruz.
+## SA-MP'den mi geliyorsun?
 
-Eğer ilgilenirseniz, daha fazla bilgi için [bu sayfaya](/docs/meta/Contributing) bakabilirsiniz.
+open.mp, SA-MP ile geriye dönük uyumludur: gamemode'un, filterscript'lerin ve oyuncuların istemcileri çalışmaya devam eder. [Kurulum rehberi](/docs/server/Installation) bir SA-MP sunucusunu nasıl taşıyacağını gösterir, [open.mp fonksiyonları](/docs/server/omp-functions) ise yenilikleri listeler.
 
-Eğer daha önce GitHub kullanmadıysanız ya da HTML'e dönüştürmeyi deneyimlemediyseniz endişelenmeyin! Bize karşılaştığınız sorunlar hakkında bilgi vererek (Discord Burgershot veya sosyal medya aracılığıyla) yardımcı olabilirsiniz ve tabiki en önemlisi: _duyurmak!_ bu yüzden bu siteye yer işareti koyduğunuzdan emin olun ve SA-MP Wiki'nin nereye gittiğini merak eden tüm tanıdıklarınızla paylaşın.
+Belirli bir şey mi arıyorsun? Tüm sayfalarda aramak için <kbd>Ctrl</kbd> + <kbd>K</kbd> tuşlarına bas.
 
-Biz, dokümantasyonu, aynı şekilde öğreticileri, basit oyun modları inşa etmek, yaygın kütüphaneler ve eklentiler için rehberleri geliştirmek amacıyla yapılan katkıları memnuniyetle karşılıyoruz. Eğer katkı sağlamakla ilgileniyorsanız [GitHub page](https://github.com/openmultiplayer/web) adresine gidin.
+## SA-MP wikisine ne oldu
+
+Orijinal SA-MP wikisi Eylül 2020'de kapandı ve yalnızca salt okunur bir arşiv olarak geri döndü. İçeriği artık burada; topluluk tarafından taşındı ve düzeltilip genişletilmeye devam ediyor.
+
+## Belgeleri geliştirmeye yardım et
+
+Buradaki her sayfa düzenlenebilir. Başlamak için [Katkıda bulunma](/docs/meta/Contributing) sayfasına bak ya da herhangi bir sayfada **GitHub'da düzenle** butonunu kullan. GitHub kullanmıyor musun? Hataları [Discord](https://discord.gg/samp) ya da [forumda](https://forum.open.mp) bildirmek de aynı derecede yardımcı olur. Sık yapılan işler için rehberler özellikle memnuniyetle karşılanır.

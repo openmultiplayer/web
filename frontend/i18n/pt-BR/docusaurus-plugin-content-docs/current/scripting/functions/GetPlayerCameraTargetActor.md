@@ -22,7 +22,7 @@ O ID do ator que o jogador está olhando.
 
 ## Exemplos
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerUpdate(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

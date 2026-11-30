@@ -20,7 +20,7 @@ Retrieved value as floating point number.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -55,7 +55,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -106,7 +106,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

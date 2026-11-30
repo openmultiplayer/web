@@ -2,7 +2,7 @@
 title: fwrite
 sidebar_label: fwrite
 description: Write text into a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The length of the written string as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,7 +42,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -73,7 +73,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -95,7 +95,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

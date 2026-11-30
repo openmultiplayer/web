@@ -21,7 +21,7 @@ IP و port بازیکن در آرایه مشخص شده ذخیره می‌شود
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ipandport"))

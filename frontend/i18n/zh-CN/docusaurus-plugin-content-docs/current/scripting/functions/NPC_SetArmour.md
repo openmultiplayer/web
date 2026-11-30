@@ -22,7 +22,7 @@ tags: ["npc", "护甲值", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setarmour ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 护甲值范围从 0.0（无护甲）到 100.0（满护甲）
 - 护甲在生命值受影响前吸收伤害

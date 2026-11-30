@@ -21,11 +21,11 @@ ID منوی نمایش داده شده فعلی بازیکن، یا `INVALID_MEN
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // Store the player's current menu in 'CurrentMenu'
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

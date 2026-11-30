@@ -1,6 +1,7 @@
 ---
 title: "Anahtar Kelimeler: Direktifler"
 sidebar_label: "Anahtar Kelimeler: Direktifler"
+tags: ["pawn", "language"]
 ---
 
 Direktifler, derleyiciye kaynak kodunuzu nasıl yorumlaması gerektiğini kontrol etmek için iletilen talimatlardır.
@@ -9,21 +10,21 @@ Direktifler, derleyiciye kaynak kodunuzu nasıl yorumlaması gerektiğini kontro
 
 Bu, sabit ifadenin doğru olup olmadığını kontrol eder ve doğru değilse derlemeyi duraklatır.
 
-```c
+```pawn
 #define MOO 10
 #assert MOO > 5
 ```
 
 Bu sorunsuz derlenir.
 
-```c
+```pawn
 #define MOO 1
 #assert MOO > 5
 ```
 
 Bu derlenmez ve bir ölümcül hata verir. Bu, aşağıdakiyle benzerdir:
 
-```c
+```pawn
 #define MOO 1
 #if MOO <= 5
     #error MOO check failed
@@ -48,20 +49,20 @@ Hangisi daha faydalı olabilir veya olmayabilir.
 
 `#define`, bir metin değiştirme direktifidir; define'in ilk sembolü her nerede bulunursa, geri kalanı yerine konacaktır.
 
-```c
+```pawn
 #define MOO 7
 printf("%d", MOO);
 ```
 
 Aşağıdaki gibi değiştirilecektir:
 
-```c
+```pawn
 printf("%d", 7);
 ```
 
 Bu nedenle, tüm tanımlamaların dekompilasyonda kaybolduğu bir durumdur (tüm direktifler önceden işlenir). Define'lerin sayıları içermesi gerekmez:
 
-```c
+```pawn
 #define PL new i = 0; i < MAX_PLAYERS; i++) if (IsPlayerConnected(i)
 
 for (PL) printf("%d connected", i);
@@ -71,7 +72,7 @@ Bu, hepimizin (nefret ettiğimiz) oyuncu döngüsüne derlenir. Burada parantezl
 
 Define'lerin çok satırlı olabileceğini, yeni satıra kaçarak yapabileceğinizi bilmek ilginçtir. Genellikle yeni satır tanımı sonlandırır, ancak aşağıdaki geçerlidir:
 
-```c
+```pawn
 #define PL \
         new i = 0; i < MAX_PLAYERS; i++) \
                 if (IsPlayerConnected(i)
@@ -82,7 +83,7 @@ for (PL)
 }
 ```
 
-```c
+```pawn
 #define MOO(%0) \
         ((%0) * 7)
 
@@ -91,19 +92,19 @@ printf("%d", MOO(6));
 
 Bu, 42 çıktısını verecektir (rastgele seçilmedi). Define içindeki aşırı parantezlere dikkat edin. Define'lar düz metin değiştirmeleri olduğundan, bu, şöyle derlenir:
 
-```c
+```pawn
 printf("%d", ((6) * 7));
 ```
 
 Bu durumda her şey yolunda, ancak bu örneği ele alalım:
 
-```c
+```pawn
 printf("%d", MOO(5 + 6));
 ```
 
 Bunu 77 ((5 + 6) \* 7) çıktısına derlenmesini beklersiniz ve parantezlerle birlikte bu şekilde derlenir, ancak parantez olmadan şu şekildedir:
 
-```c
+```pawn
 #define MOO(%0) \
         %0 * 7
 
@@ -112,13 +113,13 @@ printf("%d", MOO(5 + 6));
 
 Bu, şuna dönüşür:
 
-```c
+```pawn
 printf("%d", MOO(5 + 6 * 7));
 ```
 
 Operasyonların sırasına bağlı olarak, bunun (5 + (6 \* 7)) olarak derlendiği ve çok yanlış olduğu bir durumda 47'ye dönüşür. Parametrelerle ilgili ilginç bir gerçek şudur ki, çok fazla varsa, en sondaki tüm fazla olanlardır. Bu nedenle:
 
-```c
+```pawn
 #define PP(%0,%1) \
         printf(#%0, %1)
 
@@ -141,7 +142,7 @@ hi hello hi
 
 `#elseif`, #if için else if'e benzer.
 
-```c
+```pawn
 #define MOO 10
 
 #if MOO == 9
@@ -173,7 +174,7 @@ Bu, derleyiciyi anında duraklatır ve özel bir hata mesajı verir. Bir örnek 
 
 `#if`, derleyici için if'in kod için olanıdır. İşte aşağıdaki kod örneği:
 
-```c
+```pawn
 #define LIMIT
 
  10
@@ -186,7 +187,7 @@ if (LIMIT < 10)
 
 Bu, şu şekilde derlenir:
 
-```c
+```pawn
 if (10 < 10)
 {
     printf("Limit too low");
@@ -195,7 +196,7 @@ if (10 < 10)
 
 Bu, açıkça hiçbir zaman doğru olmayacak ve derleyici bunu biliyor - bu nedenle "sabit ifade" uyarısı verir. Soru şu, asla doğru olmayacaksa neden hiç dahil ediyoruz? Kodu kaldırabilirdiniz, ancak LIMIT'i değiştirseler ve yeniden derleseler bile hiçbir kontrol olmayacaktır. İşte #if bunun için kullanılır. Normal bir if, ifadenin sabit olması durumunda bir uyarı verir, ancak #if ifadeleri SABİT olmalıdır. Bu nedenle:
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -207,7 +208,7 @@ Bu, sınırın çok küçük olup olmadığını derlediğinizde kontrol eder ve
 
 İşte başka bir örnek:
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -219,7 +220,7 @@ Bu, sınırın çok küçük olup olmadığını derlediğinizde kontrol eder ve
 
 Tekrar sabit bir kontrol, bir uyarı verecek olsa da, iki printf derlenir ve sadece birinin çalışacağını BİLİYORUZ. #if bu durumda şu şekildedir:
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -235,23 +236,23 @@ Bu şekilde yalnızca gerekli olan printf derlenir ve diğeri, değişiklik yapa
 
 Bu, belirtilen bir dosyanın tüm kodunu alır ve bunu kodunuzun belirli bir noktasına ekler. İki tür include vardır: göreceli ve sistem (bu terimleri uydurdum, daha iyi olanlarınız varsa lütfen söyleyin). Göreceli olanlar çift tırnak içinde dosya adını kullanır ve bu dosya, dahil edilen dosyanın bulunduğu mevcut dizine göre yerleştirilir, bu nedenle:
 
-```c
+```pawn
 #include "me.pwn"
 ```
 
 Belirtilen dosya olan "me.pwn" dosyasını, bu dosyayı içeren dosyanın aynı dizininden dahil eder. Diğer tür, sistem, dosyayı aşağıdaki dizindeki "include" dizininden alır ve bu dizin ya Pawn derleyicisinin bulunduğu dizinde ya da bu dizinin üst dizinindedir (yollar: "include", "../include"):
 
-```c
+```pawn
 #include "<me>"
 ```
 
 Bu, pawno kullanıyorsanız pawno/include dizininden "me.inc" dosyasını dahil eder (uzantı, .p (pwn olmayan) veya .inc olmadığı sürece belirtilebilir). Her iki tür de dizinleri içerebilir:
 
-```c
+```pawn
 #include "folder/me.pwn"
 ```
 
-```c
+```pawn
 #include <folder/me>
 ```
 
@@ -261,7 +262,7 @@ Her ikisi de, ilgili varsayılan dizinlerinden bir dizin aşağıdaki bir dosyay
 
 Bu, en karmaşık direktiflerden biridir. Kodunuzun nasıl çalıştığını kontrol etmek için bir dizi seçeneğe sahiptir. Bir ayar örneği şu şekildedir:
 
-```c
+```pawn
 #pragma ctrlchar '$'
 ```
 
@@ -280,7 +281,7 @@ Bu, kaçış karakterini \ yerine $ olarak değiştirir, bu nedenle bir yeni sat
 
 ### Deprecated
 
-```c
+```pawn
 new
     gOldVariable = 5;
 
@@ -297,7 +298,7 @@ Bu, #include gibi, ancak dosya mevcut değilse derleme başarısız olmaz. Bu, y
 
 **myinc.inc**
 
-```c
+```pawn
 #if defined _MY_INC_INC
     #endinput
 #endif
@@ -308,7 +309,7 @@ stock MyIncFunc() {printf("Hello");}
 
 **Oyunmodu:**
 
-```c
+```pawn
 #tryinclude <myinc>
 
 main()
@@ -325,7 +326,7 @@ Bu, dosya bulunursa ve derlenirse MyIncFunc'i çağıracaktır. Bu, özellikle I
 
 Önceden tanımlanmış bir makro veya sabit sembolü kaldırır.
 
-```c
+```pawn
 #define MOO 10
 printf("%d", MOO);
 #undef MOO
@@ -334,7 +335,7 @@ printf("%d", MOO);
 
 Bu, ikinci printf'e ulaşıldığında MOO artık var olmadığından derlenmez.
 
-```c
+```pawn
 enum {
     e_example = 300
 };

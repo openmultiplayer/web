@@ -30,7 +30,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Get the damage status of all the components
@@ -51,7 +51,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -23,7 +23,7 @@ Get random colour indexes that are valid for the given vehicle model.
 
 ## Examples
 
-```c
+```pawn
 new
 	colour1,
 	colour2;

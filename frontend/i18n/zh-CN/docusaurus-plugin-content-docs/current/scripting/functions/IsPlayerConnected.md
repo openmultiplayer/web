@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 KillPlayer(playerid)
 {
     if (!IsPlayerConnected(playerid))
@@ -34,7 +34,7 @@ KillPlayer(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

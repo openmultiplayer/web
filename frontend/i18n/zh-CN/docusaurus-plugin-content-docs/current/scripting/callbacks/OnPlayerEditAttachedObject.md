@@ -35,7 +35,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -89,7 +89,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## 注意
+## 须知
 
 :::tip
 

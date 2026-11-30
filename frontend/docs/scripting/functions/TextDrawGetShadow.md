@@ -21,7 +21,7 @@ Returns the textdraw shadow size.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

@@ -21,7 +21,7 @@ Closes a file. Files should always be closed when the script no longer needs the
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -43,7 +43,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

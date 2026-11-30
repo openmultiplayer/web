@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: Define se o uso de armas no interior é permitido ou não.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## Descrição
@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Isto permitirá armas dentro de interiores.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

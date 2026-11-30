@@ -23,7 +23,7 @@ The ID of the actor the player is looking at.
 
 Actors perform a 'hands up' animation when aimed at:
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -61,7 +61,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -22,7 +22,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 new g_PickupHealth;
 
 public OnGameModeInit()

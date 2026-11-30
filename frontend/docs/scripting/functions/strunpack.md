@@ -21,7 +21,7 @@ The number of characters packed.
 
 ## Examples
 
-```c
+```pawn
 new string[17];
 new pstring[17 char] = !"Hi, how are you?";
 strunpack(string, pstring);

@@ -1,6 +1,7 @@
 ---
 title: "Estruturas de Controle"
 sidebar_label: "Estruturas de Controle"
+tags: ["pawn", "language"]
 ---
 
 ## Condicionais
@@ -9,7 +10,7 @@ sidebar_label: "Estruturas de Controle"
 
 O uso de "if" (se) verifica se algo é verdadeiro e caso seja, realiza alguma coisa.
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -22,7 +23,7 @@ O código entre os parênteses após o "if" é chamado de condição, há inúme
 
 No exemplo acima, ambos "a" e "5" são símbolos, funções também podem ser símbolos:
 
-```c
+```pawn
 if (AlgumaFunção() == 5)
 {
     print("AlgumaFunção() é 5");
@@ -33,7 +34,7 @@ Isso retornará o valor de AlgumaFunção (veja abaixo) e irá comparar com "5".
 
 Você também podem combinar verificações, para checar múltiplas coisas:
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -45,7 +46,7 @@ if (a == 5 && b != 3)
 
 Esse exemplo verifica se "a" é igual a "5" E se "b" não é igual a "3", porém, "b" é igual a "3", então a verificação falha.
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -59,7 +60,7 @@ Esse exemplo verifica se "a" é igual a "5" OU se "b" não é igual a "3", "b" �
 
 Do mesmo modo, também é possível encadear duas comparações sem a necessidade, explicitamente falando, de usar AND de duas comparações diferentes.
 
-```c
+```pawn
 new
     idx = 3;
 
@@ -93,7 +94,7 @@ Os símbolos a seguir são os que você pode utilizar em comparações, ao lado 
 
 Outro aspecto principal sobre condições de "if" é os parênteses, esses controlam a ordem de como tudo é feito em:
 
-```c
+```pawn
 new
     a = 3,
     b = 3,
@@ -106,19 +107,19 @@ if (a == 5 && b == 3 || c == 1)
 
 Há duas maneiras de olhar para a condição acima:
 
-```c
+```pawn
 if ((a == 5 && b == 3) || c == 1)
 ```
 
 E:
 
-```c
+```pawn
 if (a == 5 && (b == 3 || c == 1))
 ```
 
 A primeira versão irá verificar se "a" é igual a "5" e se "b" é igual a "3", se isso for falso (ou seja, um ou ambos não são seus respectivos valores) irá verificar se "c" é igual a "1". (a == 5 && b == 3) é falso como você pôde ver acima, então você "substitui" esse grupo por FALSE:
 
-```c
+```pawn
 if (FALSE || c == 1)
 ```
 
@@ -126,13 +127,13 @@ Sabemos que FALSE não pode ser verdadeiro (assim sendo por definição), todavi
 
 A segunda versão verifica se "a" é igual a "5", caso seja o código verificará se "b" é igual a "3" ou se "c" é igual a "1". O jogo irá fazer a parte 'a == 5' primeiro, mas para deixar claro iremos fazer de trás para frente. (b == 3 || c == 1) é verdadeiro pois ambas as metades são verdadeiras, apesar de que apenas uma delas precisa ser, então indo para nossa condição temos:
 
-```c
+```pawn
 if (a == 5 && TRUE)
 ```
 
 (a == 5) é falso, pois "a" é igual a 3, então teremos:
 
-```c
+```pawn
 if (FALSE && TRUE)
 ```
 
@@ -146,7 +147,7 @@ Estes pequenos exemplos mostram como o uso de parênteses pode mudar a forma com
 
 "else" (senão) basicamente faz alguma coisa, caso um "if" falhe:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 3) // Falso
@@ -163,7 +164,7 @@ else
 
 Um "else if" (senão se) é uma verificação que ocorre caso a primeira falhe para checar algo:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 1)
@@ -182,7 +183,7 @@ else
 
 Você pode ter quantos desses quiser (você apenas pode ter um "if" e um "else" em um grupo de verificação):
 
-```c
+```pawn
 new
     a = 4;
 if (a == 1)
@@ -209,7 +210,7 @@ else
 
 Os "else if" irão verificar o valor como era quando a sequência começou, então você não pode fazer:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -229,7 +230,7 @@ Para contornar isso, você apenas faria um "else" caso um "if".
 
 '?' e ':' juntos são chamados de um operador triádico, eles basicamente agem como um "if" dentro de outra declaração:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -245,7 +246,7 @@ else
 
 Esse foi um exemplos simples para atribuir a uma variável um valor baseado em outra variável, porém pode ser simplificado:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -254,7 +255,7 @@ a = (b == 3) ? (5) : (7);
 
 A parte antes do '?' é a condição, é exatamente o mesmo que uma condição normal. A parte entre o '?' e o ':' é o valor que irá retornar se a condição for verdadeira, a outro parte é o valor que irá retornar se a condição for falsa. Você pode empilhá-los com varias comparações também:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -278,7 +279,7 @@ else
 
 Pode ser escrito como:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -287,7 +288,7 @@ a = (b == 1) ? (2) : ((b == 2) ? (3) : ((b == 3) ? (4) : (5)));
 
 Isso é próximo com fazer:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -323,7 +324,7 @@ Mas eles são equivalentes (neste exemplo tanto faz)
 
 "while" (enquanto) loops fazem algo enquanto uma condição específica for verdadeira. A condição é exatamente no mesmo formato do que uma condição em uma declaração de "if", ela é apenas verificada repetidamente e o código é feito todo vez que for verdadeiro quando verificado:
 
-```c
+```pawn
 new
     a = 9;
 while (a < 10)
@@ -340,7 +341,7 @@ O código irá verificar se "a" é menor que "10". Caso seja, o código dentro d
 
 Um "for" (para) loop é essencialmente um "while" comprimido. Um "for" contém três seções: "Inicialização, Condição e Finalização". Para escrever o exemplo de "while" acima como um loop "for":
 
-```c
+```pawn
 for (new a = 9; a < 10; a++)
 {
     // Código no loop
@@ -350,7 +351,7 @@ for (new a = 9; a < 10; a++)
 
 Este é um simples código para realizar um loop através de todos os players:
 
-```c
+```pawn
 for (new i, a = GetMaxPlayers(); i < a; i++)
 {
         if (IsPlayerConnected(i))
@@ -362,7 +363,7 @@ for (new i, a = GetMaxPlayers(); i < a; i++)
 
 Ambas as condições podem ser omitidas simplesmente não colocando código nelas:
 
-```c
+```pawn
 new
     a = 9;
 for ( ; a < 10; )
@@ -379,7 +380,7 @@ Esse exemplo torna fácil demonstrar como que um "for" encaixa-se com um "while"
 
 Um "do-while" (faça enquanto) loop é um loop onde a condição vem após o código dentre do loop, ao invés de antes. Isso significa que o código dentro sempre será executado ao menos uma vez, pois a verificação ocorre após o código dentro do loop.
 
-```c
+```pawn
 new
     a = 10;
 do
@@ -397,7 +398,7 @@ Se esse fosse um "while" básico "a" não seria incrementado, pois (a < 10) é f
 
 Esse é essencialmente o que os loops acima fazem, o seu uso não é geralmente aconselhado, entretanto é interessante ver como exatamente o loop funciona:
 
-```c
+```pawn
 new
     a = 9;
 
@@ -415,7 +416,7 @@ if (a < 10)
 
 OBOE significa "Off By One Error" (Desligado por um erro). Esse é um erro muito comum onde o loop é executado muitas vezes ou poucas vezes, por exemplo:
 
-```c
+```pawn
 new
     a = 0,
     b[10];
@@ -435,7 +436,7 @@ Você deve ser muito cuidadose com OBOEs quando estiver usando um "do-while" loo
 
 Um "switch" (troca) é basicamente uma forma estruturada de if/else (assim como "for" é uma forma estruturada de "while"). A forma mais fácil de explicar é com um exemplo:
 
-```c
+```pawn
 new
     a = 5;
 switch (a)
@@ -461,7 +462,7 @@ switch (a)
 
 Isso é, funcionalmente falando, equivalente a:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 1)
@@ -486,7 +487,7 @@ Entretanto, é levemente mais claro de ver o que está acontecendo.
 
 Um ponto importante para notar aqui, é as diferentes formas em que um "if" e um "switch" são processados.
 
-```c
+```pawn
 switch (AlgumaFunção())
 {
     case 1: {}
@@ -497,7 +498,7 @@ switch (AlgumaFunção())
 
 Isso irá chamar AlgumaFunção() UMA VEZ e irá comparar seu resultado 3 vezes.
 
-```c
+```pawn
 if (AlgumaFunção() == 1) {}
 else if (AlgumaFunção() == 2) {}
 else if (AlgumaFunção() == 3) {}
@@ -505,7 +506,7 @@ else if (AlgumaFunção() == 3) {}
 
 Isso irá chamar AlgumaFunção() 3 vezes, que é muito ineficiente, um "switch" é como fazer:
 
-```c
+```pawn
 new
     result = AlgumaFunção();
 if (result == 1) {}
@@ -519,29 +520,29 @@ Para aqueles que conhecem C, o "switch" do PAWN é levemente diferente, as condi
 
 Um "case" (caso) (as partes individuais do "switch") pode conter outras opções além de um único número. Você pode comparar um valor a uma lista de números (substituindo "fall-through" em C) ou até mesmo um alcance de determinados valores.
 
-```c
+```pawn
 case 1, 2, 3, 4:
 ```
 
 Esse caso irá ativar se o símbolo sendo testado for "1","2","3" ou "4", é o mesmo que fazer:
 
-```c
+```pawn
 if (bla == 1 || bla == 2 || bla == 3 || bla == 4)
 ```
 
 mas para ser mais conciso. Números em listas não necessitam ser consecutivos, de fato se eles forem é melhor fazer:
 
-```c
+```pawn
 case 1 .. 4:
 ```
 
 Esse caso irá fazer exatamente o mesmo que o acima, porém checando em um determinado alcance da lista, é o mesmo que fazer:
 
-```c
+```pawn
 if (bla >= 1 && bla <= 4)
 ```
 
-```c
+```pawn
 new
     a = 4;
 switch (a)
@@ -571,7 +572,7 @@ Um "default" (padrão) é equivalente a um "else", ele realiza algo caso todos o
 
 Um `goto` é essencialmente um salto: ele leva a execução diretamente para um rótulo, sem verificar condições (como no exemplo do loop `if-goto` mostrado acima).
 
-```c
+```pawn
 goto my_label;
 
 // Esta seção será pulada
@@ -587,7 +588,7 @@ O uso de "gotos" é severamente desaconselhado devido aos seus efeitos no seguim
 
 Um "break" (quebra) para e coloca o fim em um loop prematuramente (antes de seu fim padrão):
 
-```c
+```pawn
 for (new a = 0; a < 10; a++)
 {
     if (a == 5) break;
@@ -600,7 +601,7 @@ Esse loop irá executar 6 vezes, até que atinja o break, colocando fim ao loop 
 
 Um "continue" (continue) pula parte do loop em uma determinada iteração:
 
-```c
+```pawn
 for (new a = 0; a < 3; a++)
 {
     if (a == 1) continue;
@@ -610,13 +611,13 @@ for (new a = 0; a < 3; a++)
 
 Isso irá resultar em um 'output' de:
 
-```c
+```pawn
 a = 0 a = 2
 ```
 
 O "continue" basicamente pula uma parte fechada de chaves dentro do loop, como dito acima, você precisa ser cuidadoso ao utilizar "continue" em determinados loops:
 
-```c
+```pawn
 new
     a = 0;
 while (a < 3)
@@ -633,7 +634,7 @@ Esse é muito similar ao outro exemplo, entretanto desta vez o "continue" irá p
 
 Um "return" (retorno) irá parar uma função e voltar ao ponto em que a mesma foi chamada:
 
-```c
+```pawn
 main()
 {
     print("1");
@@ -659,7 +660,7 @@ Pois a linha de "print("2");" nunca será alcançada.
 
 Você também pode usar um "return" para retornar um valor:
 
-```c
+```pawn
 main()
 {
     print("1");
@@ -686,7 +687,7 @@ O símbolo que você retorna pode ser um número, uma variável ou até mesmo ou
 
 Você também pode guardar o valor de um "return" para usar depois:
 
-```c
+```pawn
 main()
 {
     print("1");

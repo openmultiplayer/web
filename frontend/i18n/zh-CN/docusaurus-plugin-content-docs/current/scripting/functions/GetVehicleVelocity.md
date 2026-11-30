@@ -26,7 +26,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/GetMyCarVelocity", cmdtext))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

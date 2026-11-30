@@ -23,7 +23,7 @@ Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Ibalik ang kasalukuyang sandata ng manlalaro
@@ -51,7 +51,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

@@ -27,7 +27,7 @@ Luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -42,7 +42,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

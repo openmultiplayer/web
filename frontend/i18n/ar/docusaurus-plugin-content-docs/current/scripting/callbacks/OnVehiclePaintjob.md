@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -39,7 +39,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 :::note
 

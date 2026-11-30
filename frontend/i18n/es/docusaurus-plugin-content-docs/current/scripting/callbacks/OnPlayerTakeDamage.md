@@ -26,7 +26,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // Si no fue causado por él mismo
@@ -49,7 +49,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -61,7 +61,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

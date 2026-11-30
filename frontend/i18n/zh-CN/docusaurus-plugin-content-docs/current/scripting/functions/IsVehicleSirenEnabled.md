@@ -25,7 +25,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsVehicleSirenEnabled(vehicleid))
 {
     // 警报器已开启

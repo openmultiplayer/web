@@ -20,7 +20,7 @@ O [slot do componente](../resources/componentslots) ID do componente especificad
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new

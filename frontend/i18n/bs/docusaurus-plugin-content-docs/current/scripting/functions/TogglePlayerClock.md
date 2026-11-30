@@ -22,7 +22,7 @@ Uključite sat u igri (gornji desni kut) za određenog igrača. Kada je ovo omog
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, 1); // Prikaži sat
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

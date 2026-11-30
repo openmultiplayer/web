@@ -24,7 +24,7 @@ Ele ainda retornará **0.0** se a variável não estiver definida.
 
 ## Exemplos
 
-```c
+```pawn
 // definir "Versão"
 SetSVarFloat("Version", 0.37);
 

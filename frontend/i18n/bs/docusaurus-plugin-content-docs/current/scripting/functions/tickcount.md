@@ -2,7 +2,7 @@
 title: tickcount
 sidebar_label: tickcount
 description: Ova se funkcija vraća broj milisekundi od pokretanja poslužitelja.
-tags: []
+tags: ["time"]
 ---
 
 ## Deskripcija

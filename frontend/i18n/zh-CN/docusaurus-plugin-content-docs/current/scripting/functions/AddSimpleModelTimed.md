@@ -29,7 +29,7 @@ tags: ["自定义模型", "简单模型"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 这面墙仅在上午9点至下午6点间可见
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

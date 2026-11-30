@@ -22,7 +22,7 @@ Retorna o interior ID em que NPC está atualmente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinterior", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Interior 0 é o mundo principal (externo)
 

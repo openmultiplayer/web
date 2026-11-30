@@ -2,7 +2,7 @@
 title: KillTimer
 sidebar_label: KillTimer
 description: Ubija (stopira) pokrenuti tajmer.
-tags: []
+tags: ["timer"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija uvijek returna/vraća **0**.
 
 ## Primjeri
 
-```c
+```pawn
 new
     gConnectTimer[MAX_PLAYERS] = {0, ...};
 

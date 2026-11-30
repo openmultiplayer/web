@@ -2,11 +2,12 @@
 title: Scripting Basics
 sidebar_label: Scripting Basics
 description: A short tutorial guiding you through the basics of the Pawn language and SA-MP/open.mp APIs.
+tags: ["getting started", "pawn"]
 ---
 
 Below is an example of possibly the most basic script you can write:
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -22,13 +23,13 @@ The various aspects will be covered in turn but we'll start by looking at the fi
 
 ## Include
 
-```c
+```pawn
 #include <a_samp>
 ```
 
 This basically loads the code from pawno/include/a_samp.inc into your script, so everything it has you can use. One of the things it has is:
 
-```c
+```pawn
 #include <core>
 #include <float>
 #include <string>
@@ -49,7 +50,7 @@ This includes all the other files in that directory so by adding that one line y
 
 The next part has two sides of a function call. main() is a function which you write the code for and is called from elsewhere, print(string\[\]) is a function with the code elsewhere which you call. Currently all this will do is load, print a string (i.e. print "Hello World!" (without the ""s) (a tradition in all scripting languages)) to the server console and end. The:
 
-```c
+```pawn
 return 1;
 ```
 
@@ -61,13 +62,13 @@ Passes a value (1) back to the place which called main to tell it what happened 
 
 The print and return lines have ';' (a semi colon) on them, this just denotes the end of a statement (a statement is a group of one or more functions and operators which together do something, similar to a sentence in common language). Most people put separate statements on separate lines but this is not required, it just makes things clearer, the following is equally valid:
 
-```c
+```pawn
 main() { print("Hello World!"); return 1; }
 ```
 
 The {}s (braces (curly brackets), not parenthesis (brackets)) enclose a group of statements which should be executed together (like a paragraph in common language). If you did:
 
-```c
+```pawn
 main() print("Hello World!"); return 1;
 ```
 
@@ -75,7 +76,7 @@ You would get an error because now the "return 1;" statement is not grouped so i
 
 But generally, you can expand compound statements with the use of the comma (,) operator but this is not suggested as it is not the best coding practice. An example follows:
 
-```c
+```pawn
 main() print("Hello World!"), return 1;
 ```
 
@@ -87,7 +88,7 @@ A function is basically a chunk of code which does something and can be told to 
 
 ## Calling
 
-```c
+```pawn
 print("Hello World!");
 ```
 
@@ -95,7 +96,7 @@ As described in the first example, this calls the function called "print" (defin
 
 A function consists of the function name (e.g. print), which tells the system which chunk of code you want to call, and a parameter list, enclosed in ()s after the function name, which pass additional data to the function to help it run. If you didn't have parameters you would need millions of functions:
 
-```c
+```pawn
 printa();
 printaa();
 printab();
@@ -105,7 +106,7 @@ etc...
 
 Functions can have as many parameters as you like, from 0 up (there may be an upper limit but it's at least 128):
 
-```c
+```pawn
 printf("Hello World!", 1, 2, 3, 4, 5, 6);
 ```
 
@@ -117,7 +118,7 @@ Don't worry about what that function does for now, just that it has 7 parameters
 
 As well as being able to call existing functions you can also write and call your own:
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -134,7 +135,7 @@ MyFunction()
 
 This just does exactly the same as the original code but is arranged differently. When main() is called when the mode is started (it's called automatically) it calls the new custom function called MyFunction(). This function prints the message in the server console then returns the number 1 to main(). main() takes the returned value (1) and then returns it to the server itself (i.e. the place which called main in the first place). As "return MyFunction();" is a single statement you could do:
 
-```c
+```pawn
 #include <a_samp>
 
 main() return MyFunction();
@@ -148,7 +149,7 @@ MyFunction()
 
 But most people don't for clarity. You can also not use the MyFunction return value at all and do:
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -170,7 +171,7 @@ MyFunction()
 
 Parameters are a type of [variable](../language/Variables) which you don't need to declare as they come from the place which called the function:
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -197,7 +198,7 @@ A variable is basically a bit of memory, it's where data is stored and can be ch
 
 To create a new variable you have to declare it:
 
-```c
+```pawn
 new
     myVariable;
 ```
@@ -208,14 +209,14 @@ This tells the system to create a new variable called myVariable, the initial va
 
 ## Setting
 
-```c
+```pawn
 new
     myVariable = 7;
 ```
 
 This declares a new variable and sets it's initial value to 7, so printing the variable now will give 7. To display a variable which isn't a string we need to go back to the `printf` function mentioned earlier and do:
 
-```c
+```pawn
 new
     myVariable = 7;
 printf("%d", myVariable);
@@ -223,7 +224,7 @@ printf("%d", myVariable);
 
 Again, for now all you need to know is that this will print the value of myVariable (i.e. 7 at this point) to the server.
 
-```c
+```pawn
 new
     myVariable = 7;
 printf("%d", myVariable);
@@ -233,31 +234,31 @@ printf("%d", myVariable);
 
 That code will print 7, change the value of the variable to 8 and display the new value in the server window too. There are many other things you can do to variables, some are listed below, most are listed elsewhere:
 
-```c
+```pawn
 myVariable = myVariable + 4;
 ```
 
 Sets the value of myVariable to the old value of myVariable plus 4, i.e. increase it's value by 4. This can also be written as:
 
-```c
+```pawn
 myVariable += 4;
 ```
 
 Which just means "increase myVariable by 4".
 
-```c
+```pawn
 myVariable -= 4;
 ```
 
 That will decrease the value by 4.
 
-```c
+```pawn
 myVariable *= 4;
 ```
 
 That will multiply the value by 4.
 
-```c
+```pawn
 myVariable /= 4;
 ```
 
@@ -273,14 +274,14 @@ That will divide the value by 4.
 
 An array is a variable in which you can store multiple pieces of data at once and access them dynamically. An array is declared to a set size at compile time so you need to know how many pieces of data you need to store in advance, a good example of this is the very common MAX_PLAYERS array, this will have one slot for every possibly connected player, so you know data for one player will not interfere with data for another player (more on defines later).
 
-```c
+```pawn
 new
     myArray[5];
 ```
 
 That code will declare an array 5 slots big, so you can store 5 pieces of normal data at once in that single variable. What you can't do is something like the following:
 
-```c
+```pawn
 new
     myVariable = 5,
     myArray[myVariable];
@@ -294,7 +295,7 @@ That code looks like it would create an array the size of whatever number is sto
 
 To set a value in an array you need to say which part of the array you want to store the data in, this CAN be done with another variable:
 
-```c
+```pawn
 new
     myArray[5];
 myArray[2] = 7;
@@ -327,7 +328,7 @@ If you go through the list then after the number 2 you have already had one numb
 
 There are five slots but as you can see, and this is very important, THERE IS NO SLOT FIVE, doing the following could crash your server:
 
-```c
+```pawn
 new
     myArray[5];
 myArray[5] = 7;
@@ -335,7 +336,7 @@ myArray[5] = 7;
 
 As mentioned above the array index (the index is the slot to which you're writing) can be anything, a number, a variable, or even a function which returns a value.
 
-```c
+```pawn
 new
     myArray[5],
     myIndex = 2;
@@ -344,7 +345,7 @@ myArray[myIndex] = 7;
 
 Once you have an array and an index you can use that block exactly as if it were any other variable:
 
-```c
+```pawn
 myArray[2] = myArray[2] + 1;
 myArray[2] += 1;
 myArray[2]++;
@@ -356,7 +357,7 @@ myArray[2]++;
 
 As mentioned above a common type of array is the MAX_PLAYERS array. MAX_PLAYERS is not a variable, it's a define which is explained later, but for now accept that it is a constant number equal to the max number of players a server can hold (this by default is 500, even if you change the number in your config.json file). The following code uses normal variables to hold data for 4 players and do something with those players in a function (for simplicity's sake assume MAX_PLAYERS is 4 for now):
 
-```c
+```pawn
 new
     gPlayer0,
     gPlayer1,
@@ -379,7 +380,7 @@ See the section on control structures for more information on what's going on th
 
 Now compare that to using an array with one slot per player, bearing in mind an array index can be any value:
 
-```c
+```pawn
 new
     gPlayers[MAX_PLAYERS];
 
@@ -403,7 +404,7 @@ A string is a special type of array, one which is used to hold multiple characte
 
 Strings in PAWN (and other languages) are what's called "NULL terminated", this means that when 0 is reached, the string ends. This is not the same as the character "0", represented by the number 48, this is the NULL character, represented by the number 0. This means that you can have a string array 20 cells large but only have a string 3 characters long if the fourth character is the NULL character, signalling the end of the string. You can not however have a string 20 characters long as the NULL character MUST be in the string, so in a 20 cell array you can have a 19 character string and a NULL termination character.
 
-```c
+```pawn
 new
     myString[16] = "hello";
 ```
@@ -418,7 +419,7 @@ The "x"s mean anything, in this example they will all be 0 but as they're after 
 
 Strings can be manipulated like normal arrays, for example:
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 97;
@@ -426,7 +427,7 @@ myString[1] = 97;
 
 Will change the character in slot 1 to the character represented by the number 97 (a lower case "a"), resulting in the string reading "hallo". This can be written much more readably and easy to edit as:
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 'a';
@@ -434,7 +435,7 @@ myString[1] = 'a';
 
 The single quotes around the "a" mean it's a character, not a string, characters don't need to be NULL terminated as they're only ever one cell long, they can also be used interchangeably with numbers if you know what they represent.
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = '\0';
@@ -442,7 +443,7 @@ myString[1] = '\0';
 
 '\\0' is two characters, however the \\ is a special character which modifies the next character, \\0 means NULL, that code is the same as doing:
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 0;
@@ -450,7 +451,7 @@ myString[1] = 0;
 
 But is NOT the same as doing:
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = '0';
@@ -486,7 +487,7 @@ or:
 
 Will give a compiler error because the \ modifies the next character so those constants will not be ended correctly, this can be used to create characters which can't normally be created, for example:
 
-```c
+```pawn
 new
     myString[4] = "\"";
 ```
@@ -513,20 +514,20 @@ There are others but those are the main ones.
 
 A tag is an additional piece of information on a variable which defines where it can be used, providing information about its functionality. Tags can be strong (starting with a capitalized letter) or weak. For example:
 
-```c
+```pawn
 new
     Float:a = 6.0;
 ```
 
 The "Float" part is the tag, this defines this variable as a float (non-whole/real number) and determines where it can be used.
 
-```c
+```pawn
 native SetGravity(Float:gravity);
 ```
 
 This means the SetGravity function takes a single parameter which has to be a float, for example:
 
-```c
+```pawn
 SetGravity(6.0);
 new
    Float:fGrav = 5.0;
@@ -535,7 +536,7 @@ SetGravity(fGrav);
 
 That will set the gravity to 6 (6.0 as a float) then 5 (5.0 as a float). Using the wrong tag in the wrong place will often give a tag mismatch:
 
-```c
+```pawn
 SetGravity(MyTag:7);
 ```
 
@@ -543,7 +544,7 @@ That will try set the gravity to 7 with the tag "MyTag", that is clearly not a "
 
 Custom tags can be defined by users:
 
-```c
+```pawn
 new myTag: variable = 0,
 
     AppleTag: another = 1;
@@ -557,7 +558,7 @@ This is perfectly valid, however, when adding these two variables _directly_, yo
 
 Scope is where a variable can be used. There are four main scopes: local, local static, global and global static. All variables can only be used after they are declared so this is right:
 
-```c
+```pawn
 new
     var = 4;
 printf("%d", var);
@@ -565,7 +566,7 @@ printf("%d", var);
 
 This is wrong:
 
-```c
+```pawn
 printf("%d", var);
 new
     var = 4;
@@ -577,7 +578,7 @@ new
 
 A local variable is one declared "new" inside a function or part of a function:
 
-```c
+```pawn
 MyFunc()
 {
     new
@@ -596,7 +597,7 @@ MyFunc()
 
 Local variables are reset every time, for example:
 
-```c
+```pawn
 for (new i = 0; i < 3; i++)
 {
     new
@@ -622,7 +623,7 @@ Because j is created, printed, incremented then destroyed, then the code loops.
 
 A static local can be used in the same place as a local but doesn't forget it's old value, for example:
 
-```c
+```pawn
 MyFunc()
 {
     static
@@ -641,7 +642,7 @@ MyFunc()
 
 That code will behave exactly the same as the new example, however this:
 
-```c
+```pawn
 for (new i = 0; i < 3; i++)
 {
     static
@@ -667,7 +668,7 @@ Because `j` is static so remembers its old value.
 
 Global variables are declared outside a function and can be used in any functions:
 
-```c
+```pawn
 new
     gMyVar = 4;
 
@@ -687,7 +688,7 @@ Global static variables are like normal globals but can only be used in the file
 
 File1:
 
-```c
+```pawn
 static
     gsMyVar = 4;
 
@@ -701,7 +702,7 @@ MyFunc()
 
 File2:
 
-```c
+```pawn
 MyFunc2()
 {
     // This is wrong as gsMyVar doesn't exist here

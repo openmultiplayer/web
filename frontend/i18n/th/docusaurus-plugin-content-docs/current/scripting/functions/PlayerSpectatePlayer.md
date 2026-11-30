@@ -23,7 +23,7 @@ Makes a player spectate (watch) another player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, 1);
@@ -32,7 +32,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

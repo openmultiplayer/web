@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Bu fonksiyon, oyuncu SelectObject kullanıldıktan sonra bir obje seçtiğinde çağrılır.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Açıklama
@@ -29,7 +29,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("%d ID'li oyuncu %d ID'li objeyi seçti.", playerid, objectid);

@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/enter", cmdtext))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

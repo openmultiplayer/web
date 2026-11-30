@@ -21,7 +21,7 @@ Uvijek je pozvana prva u gamemode-u.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

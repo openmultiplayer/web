@@ -22,7 +22,7 @@ Dodaje 'komponentu' (često nazvana'mod' (modifikacija)) na vozilo. Validne komp
 
 ## Primjeri
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

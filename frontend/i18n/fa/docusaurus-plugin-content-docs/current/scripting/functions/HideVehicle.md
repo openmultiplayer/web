@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleid = CreateVehicle(536, 2496.5034, 5.6658, 27.2247, 180.0000, -1, -1, 60);

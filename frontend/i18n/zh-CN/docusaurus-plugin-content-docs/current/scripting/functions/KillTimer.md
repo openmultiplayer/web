@@ -21,7 +21,7 @@ tags: ["定时器"]
 
 ## 示例代码
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...}; // 玩家定时器存储数组
 
 public OnPlayerConnect(playerid)

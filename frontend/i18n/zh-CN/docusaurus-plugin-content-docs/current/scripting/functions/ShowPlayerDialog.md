@@ -28,7 +28,7 @@ tags: ["玩家", "对话框"]
 
 ## 示例代码
 
-```c
+```pawn
 // 使用枚举定义对话框ID：
 enum
 {
@@ -65,7 +65,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "购买武器",
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "购买武器", "武器\t价格\t弹药\n沙鹰\t$5000\t100\n短管霰弹枪\t$5000\t100\n手枪\t$1000\t50", "选择", "取消");
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

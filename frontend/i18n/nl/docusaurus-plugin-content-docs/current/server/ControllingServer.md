@@ -2,6 +2,7 @@
 title: "Een server bedienen"
 sidebar_label: "Een server bedienen"
 description: Handige commands om je server te beheren.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Gamemode wisselen

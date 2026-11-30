@@ -15,7 +15,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "There are %i slots on this server!", GetMaxPlayers());
 SendClientMessage(playerid, 0xFFFFFFFF, string);
@@ -23,7 +23,7 @@ SendClientMessage(playerid, 0xFFFFFFFF, string);
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: NPC_Shoot
 sidebar_label: NPC_Shoot
 description: Makes an NPC fire a weapon shot.
-tags: ["npc", "weapon", "shoot", "combat"]
+tags: ["npc", "weapon", "shooting", "combat"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -32,7 +32,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcshoot", true))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The NPC must have a weapon set with `NPC_SetWeapon` before shooting
 - Use `isHit = false` for warning shots or suppression fire

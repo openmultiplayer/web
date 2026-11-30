@@ -2,7 +2,7 @@
 id: limits
 title: Limits
 description: Sebuah daftar dari semua batasan yang diberlakukan oleh game/server.
-tags: []
+tags: ["limits"]
 ---
 
 ## Entitas In-game

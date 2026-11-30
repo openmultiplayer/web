@@ -2,7 +2,7 @@
 title: NetStats_GetConnectedTime
 sidebar_label: NetStats_GetConnectedTime
 description: Gets the amount of time (in milliseconds) that a player has been connected to the server for.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function returns the amount of time (in milliseconds) that a player has bee
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

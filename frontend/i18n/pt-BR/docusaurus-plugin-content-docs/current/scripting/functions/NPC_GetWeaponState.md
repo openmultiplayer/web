@@ -22,7 +22,7 @@ Retorna o estado da arma ID.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponstate", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os estados da arma incluem recarregar, disparar, ficar sem munição, etc.
 - Use isto para verificar o status atual da arma do NPC

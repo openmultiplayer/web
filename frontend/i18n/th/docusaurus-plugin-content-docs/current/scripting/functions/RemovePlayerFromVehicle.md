@@ -21,7 +21,7 @@ Removes/ejects a player from their vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example - Players can only drive vehicles if they have 10 score.
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -33,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

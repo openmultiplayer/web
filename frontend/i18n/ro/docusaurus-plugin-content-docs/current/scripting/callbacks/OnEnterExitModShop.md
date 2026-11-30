@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Acest callback este apelat atunci când un jucâtor intră sau iese dintr-un mod shop.
-tags: []
+tags: ["player"]
 ---
 
 ## Descriere
@@ -21,7 +21,7 @@ Mereu este apelat primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Dacă enterexit e 0, atunci înseamnă că jucătorul iese
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

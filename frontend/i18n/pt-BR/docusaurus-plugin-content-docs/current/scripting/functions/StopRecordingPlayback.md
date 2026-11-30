@@ -2,7 +2,7 @@
 title: StopRecordingPlayback
 sidebar_label: StopRecordingPlayback
 description: Isto interromperá o arquivo .rec atual que está sendo executado pelo NPC, fazendo-o ficar ocioso até que outra ordem seja dada.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning
@@ -17,7 +17,7 @@ Isto interromperá o arquivo .rec atual que está sendo executado pelo NPC, faze
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCExitVehicle(vehicleid, seatid)
 {
     StopRecordingPlayback();

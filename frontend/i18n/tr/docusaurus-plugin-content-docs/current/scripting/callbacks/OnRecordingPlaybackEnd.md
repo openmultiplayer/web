@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: Bu geri çağırma, StartRecordingPlayback ile oynatılan bir kaydın sonuna gelindiğinde çağrılır.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Açıklama
@@ -11,7 +11,7 @@ Bu geri çağırma, StartRecordingPlayback ile oynatılan bir kaydın sonuna gel
 
 ## Örnek
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // Bu, kaydın bitiminde tekrar oynatılmasını sağlar.

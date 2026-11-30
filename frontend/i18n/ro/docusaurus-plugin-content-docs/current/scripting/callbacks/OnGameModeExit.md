@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Acest callback este apelat atunci când un mod de joc se termină, fie prin „gmx”, serverul fiind oprit, fie GameModeExit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Descriere
@@ -17,7 +17,7 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Modul de joc s-a încheiat.");
@@ -25,7 +25,7 @@ public OnGameModeExit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::tip
 

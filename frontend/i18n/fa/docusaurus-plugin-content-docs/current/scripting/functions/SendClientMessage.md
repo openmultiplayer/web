@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: این تابع با یک رنگ انتخاب شده در چت پیامی را به یک بازیکن خاص ارسال می کند.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -27,7 +27,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::tip
 

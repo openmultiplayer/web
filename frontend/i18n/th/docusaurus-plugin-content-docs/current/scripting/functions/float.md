@@ -2,7 +2,7 @@
 title: float
 sidebar_label: float
 description: Converts an integer into a float.
-tags: []
+tags: ["floating-point"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The given integer as a float
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // Converts Value(52) into a float and stores it in 'FloatValue' (52.0)

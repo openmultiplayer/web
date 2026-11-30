@@ -22,7 +22,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,7 +39,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

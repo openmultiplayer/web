@@ -23,7 +23,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -43,7 +43,7 @@ public OnPlayerSpawn(playerid)
                (South)
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

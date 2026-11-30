@@ -20,7 +20,7 @@ Dohvaćena vrijednost kao cijeli broj.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -95,7 +95,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -146,7 +146,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

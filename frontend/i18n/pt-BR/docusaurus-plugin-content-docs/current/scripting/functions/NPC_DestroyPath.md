@@ -22,7 +22,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/deletepatrol", true))
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O caminho ID torna-se inválido após destruição
 - NPCs que atualmente segue este caminho irá parar de se mover, pois todos os pontos no caminho foram removidos

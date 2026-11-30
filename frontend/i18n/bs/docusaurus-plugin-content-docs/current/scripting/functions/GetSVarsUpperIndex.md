@@ -2,7 +2,7 @@
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
 description: Svaki SVar (server-varijabla) ima svoj jedinstveni identifikacijski broj za traženje, ova funkcija vraća najveći ID.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## Deskripcija
@@ -15,7 +15,7 @@ Najviši postavljeni SVar ID.
 
 ## Primjeri
 
-```c
+```pawn
 // Pohrani gornji index u varijablu 'SVarUpperIndex' + 1
 new sVarUpperIndex = GetSVarsUpperIndex() + 1;
 

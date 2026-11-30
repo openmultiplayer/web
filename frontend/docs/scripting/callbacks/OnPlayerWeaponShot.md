@@ -29,7 +29,7 @@ It is always called first in filterscripts so returning 0 there also blocks othe
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new string[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

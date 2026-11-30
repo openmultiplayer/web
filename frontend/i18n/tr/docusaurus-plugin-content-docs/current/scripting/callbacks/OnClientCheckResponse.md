@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Bir SendClientCheck isteği tamamlandığında bu geri çağırma çağrılır
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Açıklama
@@ -22,7 +22,7 @@ Her zaman ilk olarak filterscriptlerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -40,7 +40,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

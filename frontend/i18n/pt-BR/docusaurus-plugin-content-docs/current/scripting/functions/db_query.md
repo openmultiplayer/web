@@ -20,7 +20,7 @@ Retorna o índice do resultado (**começa em 1**) se a consulta for bem-sucedida
 
 ## exemplo
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -36,7 +36,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>
@@ -70,7 +70,7 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 :::warning
 

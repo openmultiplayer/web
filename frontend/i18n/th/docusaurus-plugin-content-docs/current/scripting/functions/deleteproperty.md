@@ -2,7 +2,7 @@
 title: deleteproperty
 sidebar_label: deleteproperty
 description: Delete an earlier set property (setproperty).
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The value of the property. If the property does not exist, the function returns 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 deleteproperty(0, "", 123984334);
 ```
 

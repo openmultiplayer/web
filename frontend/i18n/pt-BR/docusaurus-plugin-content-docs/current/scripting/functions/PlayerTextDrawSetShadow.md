@@ -24,7 +24,7 @@ Adiciona uma sombra ao lado inferior direito do texto em um player-textdraw. A f
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

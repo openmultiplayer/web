@@ -23,7 +23,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

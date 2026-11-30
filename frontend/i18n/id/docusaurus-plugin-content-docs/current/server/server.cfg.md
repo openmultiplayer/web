@@ -2,6 +2,7 @@
 id: server.cfg
 title: "server.cfg"
 description: File konfigurasi server.
+tags: ["server", "configuration"]
 ---
 
 ## Deskripsi
@@ -119,7 +120,7 @@ description: File konfigurasi server.
 | myriad     | bool   | 0          | Tidak     | Tidak | Tidak digunakan. Kemungkinan aktif beberapa kompabilitas dengan mod GTA San Andreas yang sudah usang bernama "Myriad Islands" beberapa tahun lalu, mungkin sebelum tahun 2008. |
 | nosign     | string |            | Ya        | Tidak | Tidak digunakan.                                                                                                                                                               |
 
-## Catatan
+## Perlu diketahui
 
 - Nilai-nilai yang ditandai dengan "Read-only" (yang tampil dengan `/rcon varlist`) tidak bisa diubah ketika server sedang jalan. Nilai yang selain dari itu dapat diubah (sementara) dengan mengubahnya melalui SendRconCommand.
 - Nilai-nilai yang ditandai dengan "Rule" (yang tampil dengan `/rcon varlist`) ditampilkan di penjelajah server di bagian Rules.

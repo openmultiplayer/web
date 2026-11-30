@@ -22,7 +22,7 @@ Il est toujours appelé en premier dans le gamemode.
 
 ## Exemples
 
-```c
+```pawn
 public OnPlayerEnterPlayerGangZone(playerid, zoneid)
 {
     new string[128];

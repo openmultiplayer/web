@@ -1,6 +1,7 @@
 ---
 title: Probleme comune
 sidebar_label: Probleme comune
+tags: ["client", "troubleshooting"]
 ---
 
 ## Cuprins

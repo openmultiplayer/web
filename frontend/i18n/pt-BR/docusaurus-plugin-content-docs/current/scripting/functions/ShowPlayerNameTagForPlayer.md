@@ -24,7 +24,7 @@ Esta função permite que você alterne o desenho dos crachás dos jogadores, ba
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // O jogador que digitou /nameoff não poderá ver o crachá de nenhum outro jogador.
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

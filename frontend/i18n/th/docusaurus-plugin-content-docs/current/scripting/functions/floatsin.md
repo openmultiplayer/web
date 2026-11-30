@@ -2,7 +2,7 @@
 title: floatsin
 sidebar_label: floatsin
 description: Get the sine from a given angle.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The sine of the value entered.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // this functions returns 0 if the player is not connected
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

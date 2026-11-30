@@ -21,7 +21,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcresumenode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works if the NPC's node navigation was previously paused
 - The NPC will continue from where it was paused

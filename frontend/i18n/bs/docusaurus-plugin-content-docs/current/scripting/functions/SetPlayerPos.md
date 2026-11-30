@@ -24,7 +24,7 @@ Postavite poziciju igrača.
 
 ## Primjeri
 
-```c
+```pawn
 // Teleportuje igrača u centar San Andreasa kada napiše /middle
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

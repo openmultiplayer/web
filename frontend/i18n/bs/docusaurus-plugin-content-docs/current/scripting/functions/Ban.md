@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: Banuj igrača koji je trenutno na serveru.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Da bi se prikazala poruka (npr. razlog) za igrača prije nego se konekcija zatvori
 // morate koristiti timer kako biste stvorili mali razmak. Ovaj razmak treba da bude dug svega nekoliko milisekundi,
 // ali ovaj primjer koristi punu sekundu samo da bi bio na sigurnoj strani.
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: SetMyFacingAngle
 sidebar_label: SetMyFacingAngle
 description: Set the NPC's facing angle.
-tags: []
+tags: ["npc", "angle"]
 ---
 
 :::warning
@@ -21,11 +21,11 @@ Set the NPC's facing angle.
 
 ## Examples
 
-```c
+```pawn
 SetMyFacingAngle(0); //NPC faces north
 ```
 
-```c
+```pawn
        north (0)
           |
 (90) west- -east (270)

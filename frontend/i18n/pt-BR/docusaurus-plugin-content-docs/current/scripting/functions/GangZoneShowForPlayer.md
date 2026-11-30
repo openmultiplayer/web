@@ -21,7 +21,7 @@ Mostra a gangzone para um jogador. Deve ser criado com [GangZoneCreate](GangZone
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

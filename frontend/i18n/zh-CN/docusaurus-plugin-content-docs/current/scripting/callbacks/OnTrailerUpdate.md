@@ -24,7 +24,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid)); // 强制分离拖车
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

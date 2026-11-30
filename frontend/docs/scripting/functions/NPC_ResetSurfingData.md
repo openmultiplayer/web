@@ -21,7 +21,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/resetsurfing", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This function clears all surfing-related data for an NPC, including the surfing object/vehicle and offset
 - The NPC will no longer be attached to any surface after calling this function

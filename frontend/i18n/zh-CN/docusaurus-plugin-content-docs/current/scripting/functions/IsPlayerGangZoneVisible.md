@@ -24,7 +24,7 @@ tags: ["玩家", "帮派区域", "玩家帮派区域"]
 
 ## 示例代码
 
-```c
+```pawn
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

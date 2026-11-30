@@ -2,7 +2,7 @@
 title: SetMyFacingAngle
 sidebar_label: SetMyFacingAngle
 description: "Defina o ângulo de visão do NPC."
-tags: []
+tags: ["npc", "angle"]
 ---
 
 
@@ -22,10 +22,10 @@ Defina o ângulo de visão do NPC.
 
 ## Exemplos
 
-```c
+```pawn
 SetMyFacingAngle(0); //NPC voltado para o norte
 ```
-```c
+```pawn
        north (0)
           |
 (90) west- -east (270)

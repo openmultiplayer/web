@@ -21,7 +21,7 @@ tags: ["npc", "皮肤", "模型"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkskin", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 返回 NPC 当前使用的皮肤/模型
 - 使用 [NPC_SetSkin](NPC_SetSkin) 来更改 NPC 的皮肤

@@ -19,7 +19,7 @@ ID ciljanog igrača, ili INVALID_PLAYER_ID ako ga nema.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Store the ID
@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

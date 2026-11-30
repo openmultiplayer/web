@@ -23,7 +23,7 @@ Sets the game time for a player. If a player's clock is enabled ([TogglePlayerCl
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/noon", true))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

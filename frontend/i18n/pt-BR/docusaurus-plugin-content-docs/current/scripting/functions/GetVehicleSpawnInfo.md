@@ -26,7 +26,7 @@ Obtém a localização e as cores do spawn do veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 6, 0, 100);

@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Bu geri çağırma bir IP adresi sunucuya erişim sağlamaya çalıştığında tetiklenir.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Açıklama
@@ -25,7 +25,7 @@ Her zaman öncelikle filterscriptlerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Incoming connection for player ID %i [IP/port: %s:%i]", playerid, ip_address, port);

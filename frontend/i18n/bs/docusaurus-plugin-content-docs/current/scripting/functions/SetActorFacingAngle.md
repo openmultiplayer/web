@@ -2,7 +2,7 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: Postavi smjer gledanja aktora.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Postavi smjer gledanja aktora.
 
 ## Primjeri
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -41,7 +41,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

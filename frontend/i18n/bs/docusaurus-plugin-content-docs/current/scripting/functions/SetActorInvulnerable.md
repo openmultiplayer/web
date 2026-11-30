@@ -2,7 +2,7 @@
 title: SetActorInvulnerable
 sidebar_label: SetActorInvulnerable
 description: Uključite/isključite aktorovu neranjivost.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Uključite/isključite aktorovu neranjivost.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

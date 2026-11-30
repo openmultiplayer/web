@@ -2,6 +2,7 @@
 title: GivePlayerMoney
 sidebar_label: GivePlayerMoney
 description: به یک بازیکن مشخص شده پول بدهید یا از او پول بگیرید
+tags: ["player"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -23,7 +24,7 @@ description: به یک بازیکن مشخص شده پول بدهید یا از 
 
 </div>
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     if (killerid != INVALID_PLAYER_ID)

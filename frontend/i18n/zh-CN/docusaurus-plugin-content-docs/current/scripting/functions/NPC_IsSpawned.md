@@ -21,7 +21,7 @@ tags: ["npc", "生成"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkspawned", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 这与 [NPC_IsValid](NPC_IsValid) 不同，后者检查 NPC 是否存在
 

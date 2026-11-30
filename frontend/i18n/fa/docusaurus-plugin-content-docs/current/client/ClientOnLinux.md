@@ -2,6 +2,7 @@
 title: "کلاینت open.mp روی لینوکس"
 sidebar_label: "کلاینت open.mp روی لینوکس"
 description: راهنمای نحوه اجرای کلاینت open.mp روی لینوکس.
+tags: ["client", "linux", "installation"]
 ---
 
 # راهنمای نحوه اجرای کلاینت open.mp روی لینوکس

@@ -2,6 +2,7 @@
 title: open.mp functions
 sidebar_label: open.mp functions
 description: புதிய செயல்பாடுகள் மற்றும் அழைப்புகள்.
+tags: ["server", "migration"]
 ---
 
 இந்த பக்கத்தில் open.mp இல் சேர்க்கப்பட்ட அனைத்து செயல்பாடுகள் மற்றும் கால்பேக்குகள் உள்ளன

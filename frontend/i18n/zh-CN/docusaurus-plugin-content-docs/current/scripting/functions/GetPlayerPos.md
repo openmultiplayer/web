@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 声明三个浮点变量存储坐标
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

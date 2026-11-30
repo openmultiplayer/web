@@ -2,7 +2,7 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: Esta callback é chamada quando um jogador termina o modo de edição de objetos anexados.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Descrição
@@ -36,7 +36,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

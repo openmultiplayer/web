@@ -1,6 +1,7 @@
 ---
 title: Modos de câmera
 sidebar_label: Modos de câmera
+tags: ["camera"]
 ---
 
 ## Descrição

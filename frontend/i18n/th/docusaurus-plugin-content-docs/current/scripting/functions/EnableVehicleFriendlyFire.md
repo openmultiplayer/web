@@ -14,7 +14,7 @@ Enable friendly fire for team vehicles. Players will be unable to damage teammat
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

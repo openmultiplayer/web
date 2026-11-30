@@ -2,7 +2,7 @@
 title: opcodes
 sidebar_label: opcodes
 description: SendClientCheck action IDs
-tags: []
+tags: ["anti-cheat"]
 ---
 
 :::note

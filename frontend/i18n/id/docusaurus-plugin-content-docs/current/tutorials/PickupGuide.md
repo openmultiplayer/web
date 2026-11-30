@@ -1,6 +1,7 @@
 ---
 title: Pickup Guide
 sidebar_label: Pickup Guide
+tags: ["tutorial", "pickup"]
 ---
 
 Tutorial singkat yang menjelaskan cara menggunakan pickups.
@@ -9,7 +10,7 @@ Tutorial singkat yang menjelaskan cara menggunakan pickups.
 
 Hal pertama kali yang harus dikerjakan saat membuat pickups adalah membuat sebuah tempat untuk menyimpan ID nya. Hal ini dapat dibuat didalam sebuah variabel global supaya nilainya dapat di tetapkan pada saat anda membuat pickup dan membaca nilai pickup, memanggil callback dengan nilai ID pickup tersebut. Untuk contohnya kita akan menggunakan contoh dengan nama "gMyPickup".
 
-```c
+```pawn
 new gMyPickup;
 ```
 
@@ -40,7 +41,7 @@ Pickups pada umumnya dibuat saat skrip berjalan, di [OnGameModeInit](../scriptin
 
 jadi ini adalah code untuk membuat pickup kita, dan menyimpan ID nya di 'gMyPickup':
 
-```c
+```pawn
 gMyPickup = CreatePickup(1274, 2, 2491.7900, -1668.1653, 13.3438, -1);
 ```
 
@@ -52,7 +53,7 @@ Beberapa tipe pickup bekerja secara otomatis, jadi tidak perlu untuk melakukan a
 
 Saat player mengambil pickup yang baru, kita mau memberi mereka $100, hal pertama untuk melakukannya adalah kita harus cek apakah dia pernah mengambil pickup dollar kita dan bukan pickup yang lain. Setelah kita selesai dengan hal tersebut, kita bisa berikan mereka $100:
 
-```c
+```pawn
 public OnPlayerPickUpPickup(playerid, pickupid)
 {
     // Cek apakah pickup ID yang di diambil adalah gMyPickup

@@ -20,7 +20,7 @@ tags: ["玩家", "文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

@@ -30,7 +30,7 @@ Retorna o último trailer sincronizado ID.
 
 ## Exemplos
 
-```c
+```pawn
 new trailerid = GetPlayerLastSyncedTrailerID(playerid);
 ```
 ## Funções Relacionadas

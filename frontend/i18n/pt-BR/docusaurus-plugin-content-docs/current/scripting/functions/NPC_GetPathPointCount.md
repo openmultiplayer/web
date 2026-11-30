@@ -22,7 +22,7 @@ Retorna o número de pontos no caminho ou 0 se o caminho for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointcount", true))
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna 0 se o caminho for inválido ou vazio
 

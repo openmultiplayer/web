@@ -28,11 +28,11 @@ Para uma biblioteca que lista todos os sons, confira [isto](https://github.com/W
 
 ## Exemplos
 
-```c
+```pawn
 // Som de soco do jogador (adequado também para comandos como /slap). O som será baixo, pois a fonte está, na verdade, 10 metros acima do jogador.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

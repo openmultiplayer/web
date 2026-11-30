@@ -24,7 +24,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

@@ -19,7 +19,7 @@ tags: ["player", "class"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

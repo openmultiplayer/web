@@ -22,7 +22,7 @@ O número de caracteres compactados.
 
 ## Exemplos
 
-```c
+```pawn
 new string[32 char];
 strpack(string, "Hi, how are you?");
 ```

@@ -22,7 +22,7 @@ Dajte novac igraču ili ga uzmite.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     if (killerid != INVALID_PLAYER_ID)

@@ -22,12 +22,12 @@ A proporção pode ser um de três valores: 4:3 (1.3333334, Float:0x3FAAAAAB) qu
 
 ## Exemplos
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "Your aspect ratio: %f", GetPlayerCameraAspectRatio(playerid));
 SendClientMessage(playerid, -1, string);
 ```
-## Notas
+## Bom saber
 
 :::note
 

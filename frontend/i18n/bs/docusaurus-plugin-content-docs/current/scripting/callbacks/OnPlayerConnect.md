@@ -23,7 +23,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

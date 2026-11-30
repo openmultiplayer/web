@@ -1,7 +1,7 @@
 ---
 title: OnPlayerEditAttachedObject
 description: Este callback se llama cuando un jugador sale del modo edición de objetos adjuntos.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Descripción
@@ -35,7 +35,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -80,7 +80,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::warning
 

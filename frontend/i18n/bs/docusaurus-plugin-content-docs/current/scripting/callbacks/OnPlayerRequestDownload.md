@@ -29,7 +29,7 @@ Ovaj callback je pozvan kada igrač zatraži preuzimanje custom modela.
 
 ## Primjeri
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (0)
 #define DOWNLOAD_REQUEST_MODEL_FILE   (1)
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (2)

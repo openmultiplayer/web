@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     if (IsPlayerHoldingObject(playerid))
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

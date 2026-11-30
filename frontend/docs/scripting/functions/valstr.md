@@ -21,19 +21,19 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new string[4];
 new value = 250;
 valstr(string, value); // string is now "250"
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
 Passing a high value to this function can cause the server to freeze/crash. Fixes are available. Below is a fix that can be put straight in to your script (before valstr is used anywhere). open.mp includes this fix.
 
-```c
+```pawn
 // valstr fix by Slice
 stock FIX_valstr(dest[], value, bool:pack = false)
 {

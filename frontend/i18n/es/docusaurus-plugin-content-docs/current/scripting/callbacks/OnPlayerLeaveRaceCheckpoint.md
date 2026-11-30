@@ -18,7 +18,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     printf("El jugador %d salió de un checkpoint de carreras!", playerid);
@@ -26,7 +26,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

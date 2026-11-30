@@ -2,7 +2,7 @@
 title: VectorSize
 sidebar_label: VectorSize
 description: Vraća normu (dužinu) navedenog vektora.
-tags: []
+tags: ["math"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Norma (dužina) predviđenog vektora kao **float**.
 
 ## Primjeri
 
-```c
+```pawn
 stock Float:GetDistanceBetweenPoints(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)
 {
     return VectorSize(x1 - x2, y1 - y2, z1 - z2);

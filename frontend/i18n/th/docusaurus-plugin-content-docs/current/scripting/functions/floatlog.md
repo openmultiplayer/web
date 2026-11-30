@@ -2,7 +2,7 @@
 title: floatlog
 sidebar_label: floatlog
 description: This function allows you to get the logarithm of a float value.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The logarithm as a float value.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The logarithm of 15.0 with the base 10.0 is %f", floatlog(15.0, 10.0));

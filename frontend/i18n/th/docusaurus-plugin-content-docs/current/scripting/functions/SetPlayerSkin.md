@@ -24,7 +24,7 @@ Note that 'success' is reported even when skin ID is invalid (not 0-311, or 74),
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 stock SetPlayerSkinFix(playerid, skinid)
 {
     new
@@ -73,7 +73,7 @@ stock SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -1,6 +1,7 @@
 ---
 title: Guia de Pickups
 sidebar_label: Guia de Pickups
+tags: ["tutorial", "pickup"]
 ---
 
 Um breve tutorial que descreve como usar pickups.

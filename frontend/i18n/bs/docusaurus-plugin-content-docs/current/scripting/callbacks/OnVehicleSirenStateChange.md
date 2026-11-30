@@ -31,7 +31,7 @@ Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -46,7 +46,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

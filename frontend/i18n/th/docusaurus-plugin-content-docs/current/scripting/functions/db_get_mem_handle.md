@@ -25,7 +25,7 @@ Returns the memory handle for a specified database.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -70,7 +70,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

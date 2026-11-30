@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: فایل پیکربندی کلاینت sa-mp.
+tags: ["client", "configuration"]
 ---
 
 ## توضیحات

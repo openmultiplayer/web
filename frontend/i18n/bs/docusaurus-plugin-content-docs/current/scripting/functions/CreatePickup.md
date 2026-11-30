@@ -2,7 +2,7 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: Ova funkcija radi u potpunosti isto kao i AddStaticPickup, osim što returna (vraća) ID pickupa.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripcija
@@ -24,7 +24,7 @@ ID kreiranog pickupa, -1 ukoliko dođe do greške (pickup max limit).
 
 ## Primjeri
 
-```c
+```pawn
 new pickup; // kreiramo varijablu u koju ćemo sačuvati ID pickupa
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ DestroyPickup(pickup); // Primjer korištenja Pickup ID-a
 pickup = 0; // varijablu pickupa treba resetirati kako bi se izbjegli budući problemi
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

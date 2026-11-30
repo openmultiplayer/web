@@ -29,7 +29,7 @@ Kreira race (trkački) checkpoint. Kada igrač uđe u njega, callback [OnPlayerE
 
 ## Primjeri
 
-```c
+```pawn
 //Iz Yagu-ove trkačke filterskripte, (c) by Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -48,7 +48,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

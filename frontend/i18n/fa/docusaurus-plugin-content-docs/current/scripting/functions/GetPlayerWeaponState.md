@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/wstate", true))

@@ -2,7 +2,7 @@
 title: toupper
 sidebar_label: toupper
 description: This function changes a single character to uppercase.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The ASCII value of the character provided, but in uppercase.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

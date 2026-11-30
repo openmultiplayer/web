@@ -22,7 +22,7 @@ O IP e a porta do jogador são armazenados na matriz especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ipandport"))

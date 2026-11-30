@@ -20,7 +20,7 @@ This function always returns **1**.
 
 ## Examples
 
-```c
+```pawn
 SendRconCommand("gmx");
 // This is a scripted version of typing "/rcon gmx" in-game.
 // GMX restarts the game mode.
@@ -35,7 +35,7 @@ SendRconCommand(szCmd);
 SendRconCommand("game.map %s", szMapName);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

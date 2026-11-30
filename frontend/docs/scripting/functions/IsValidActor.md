@@ -23,7 +23,7 @@ Checks if an actor ID is valid.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

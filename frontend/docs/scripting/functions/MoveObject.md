@@ -26,7 +26,7 @@ The time it will take for the object to move in milliseconds.
 
 ## Examples
 
-```c
+```pawn
 new gAirportGate; // Somewhere at the top of your script
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

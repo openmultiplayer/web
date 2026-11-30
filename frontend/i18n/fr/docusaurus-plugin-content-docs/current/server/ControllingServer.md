@@ -1,6 +1,7 @@
 ---
 title: "Contrôle d'un serveur"
 description: Commandes utiles pour contrôler un serveur.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Changer de mode de jeu

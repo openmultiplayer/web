@@ -2,6 +2,7 @@
 title: Light States
 sidebar_label: Light States
 description: Information about byte size and its corresponding light state bits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -50,7 +51,7 @@ x - disabled light
 
 0: (0000 0000)
 
-```c
+```pawn
     o-o
     | |
     o-o
@@ -58,7 +59,7 @@ x - disabled light
 
 1: (0000 0001)
 
-```c
+```pawn
     x-o
     | |
     o-o
@@ -66,7 +67,7 @@ x - disabled light
 
 4: (0000 0100)
 
-```c
+```pawn
     o-x
     | |
     o-o
@@ -74,7 +75,7 @@ x - disabled light
 
 5: (0000 0101)
 
-```c
+```pawn
     x-x
     | |
     o-o
@@ -82,7 +83,7 @@ x - disabled light
 
 64: (0100 0000)
 
-```c
+```pawn
     o-o
     | |
     x-x
@@ -90,7 +91,7 @@ x - disabled light
 
 65: (0100 0001)
 
-```c
+```pawn
     x-o
     | |
     x-x
@@ -98,7 +99,7 @@ x - disabled light
 
 68: (0100 0100)
 
-```c
+```pawn
     o-x
     | |
     x-x
@@ -106,7 +107,7 @@ x - disabled light
 
 69: (0100 0101)
 
-```c
+```pawn
     x-x
     | |
     x-x
@@ -120,7 +121,7 @@ Other values not listed here can change the lights, but they are just repeats of
 
 To disable the back two lights of a vehicle while keeping the front unchanged:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -23,7 +23,7 @@ A distância entre o jogador e o ponto como um **flutuador**.
 
 ## Exemplos
 
-```c
+```pawn
 /* quando o jogador digitar '/vend' na caixa de bate-papo, ele verá isso. */
 public OnPlayerCommandText(playerid, cmdtext[])
 {

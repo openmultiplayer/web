@@ -27,7 +27,7 @@ tags: ["玩家", "物体", "玩家物体", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // 玩家进入车辆时
@@ -42,7 +42,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

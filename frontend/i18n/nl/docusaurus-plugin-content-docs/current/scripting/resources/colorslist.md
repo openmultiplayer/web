@@ -2,6 +2,7 @@
 title: "Kleurenlijst"
 sidebar_label: "Kleurenlijst"
 description: "Kleuren in SA‑MP: chat, spelers, textdraws, gametext, 3D‑tekst en dialogs (kleur-embedding)."
+tags: ["color"]
 ---
 
 ## Chattekst en spelerskleur
@@ -26,7 +27,7 @@ Onderstaande beelden tonen transparantie-effect. Voorbeeldstappen: 0x11 (decimaa
 
 Omdat kleuren getallen zijn, kun je ermee rekenen. Voorbeeld: alpha van radar‑marker aanpassen zonder RGB te wijzigen:
 
-```c
+```pawn
 SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 {
     new oldcolor, newcolor;
@@ -45,7 +46,7 @@ SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 
 Zet een hexstring "RRGGBBAA" om naar een getal:
 
-```c
+```pawn
 stock HexToInt(string[])
 {
     if (!string[0])
@@ -82,7 +83,7 @@ Niet in textdraws. Zie [GameTextStyle](../resources/gametextstyles).
 
 #### Voorbeeld
 
-```c
+```pawn
 {FFFFFF}Hallo dit is {00FF00}groen {FFFFFF}en dit is {FF0000}rood
 ```
 
@@ -90,7 +91,7 @@ Niet in textdraws. Zie [GameTextStyle](../resources/gametextstyles).
 
 #### Voorbeeld met macro
 
-```c
+```pawn
 #define COLOR_RED_EMBED "{FF0000}"
 SendClientMessage(playerid, -1, "Dit is wit en "COLOR_RED_EMBED"dit is rood.");
 ```
@@ -99,7 +100,7 @@ SendClientMessage(playerid, -1, "Dit is wit en "COLOR_RED_EMBED"dit is rood.");
 
 Verwijder eerst alpha met logische right shift:
 
-```c
+```pawn
 new msg[128];
 format(msg, sizeof(msg), "{ffffff}Dit is wit en {%06x}dit is de spelerskleur!", GetPlayerColor(playerid) >>> 8);
 SendClientMessage(playerid, 0xffffffff, msg);
@@ -113,7 +114,7 @@ In embedding is er geen `0x`-prefix en geen alpha.
 
 Speciale tags voor GameText-kleuren:
 
-```c
+```pawn
 ~r~    red
 ~g~    green
 ~b~    blue
@@ -126,7 +127,7 @@ Speciale tags voor GameText-kleuren:
 
 Combinaties vormen varianten, bijvoorbeeld `~r~~h~` voor lichtrood.
 
-```c
+```pawn
 ~y~                yellow
 ~r~~h~             light red
 ~r~~h~~h~          red pink

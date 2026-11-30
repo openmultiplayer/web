@@ -25,7 +25,7 @@ Checks if a vehicle siren is on or off.
 
 ## Examples
 
-```c
+```pawn
 if (IsVehicleSirenEnabled(vehicleid))
 {
     // Vehicle siren is on

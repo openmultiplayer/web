@@ -2,7 +2,7 @@
 title: StartRecordingPlayback
 sidebar_label: StartRecordingPlayback
 description: This will run a .rec file which has to be saved in the npcmodes/recordings folder.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning
@@ -22,7 +22,7 @@ This will run a .rec file which has to be saved in the `npcmodes/recordings` fol
 
 ## Examples
 
-```c
+```pawn
 public OnNPCEnterVehicle(vehicleid, seatid)
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "at400_lv_to_sf_x1");

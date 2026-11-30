@@ -25,7 +25,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new string[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

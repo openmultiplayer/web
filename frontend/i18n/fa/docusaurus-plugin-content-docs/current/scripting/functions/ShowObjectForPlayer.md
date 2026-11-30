@@ -26,7 +26,7 @@ tags: ["player", "object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

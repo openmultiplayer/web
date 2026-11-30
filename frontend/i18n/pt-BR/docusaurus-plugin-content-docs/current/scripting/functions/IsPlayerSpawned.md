@@ -24,7 +24,7 @@ Verifica se um jogador foi gerado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (!IsPlayerSpawned(playerid))

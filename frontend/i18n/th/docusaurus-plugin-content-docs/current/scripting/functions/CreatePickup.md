@@ -2,7 +2,7 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: This function does exactly the same as AddStaticPickup, except it returns a pickup ID.
-tags: []
+tags: ["pickup"]
 ---
 
 ## คำอธิบาย
@@ -24,7 +24,7 @@ The ID of the created pickup, -1 on failure (pickup max limit).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new pickup; // Create a variable to store the pickup ID in
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ DestroyPickup(pickup); // Example of using the pickup ID
 pickup = 0; // pickup variable needs to be reset to avoid future conflicts
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

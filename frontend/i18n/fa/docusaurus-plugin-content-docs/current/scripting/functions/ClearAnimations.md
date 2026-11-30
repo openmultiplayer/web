@@ -20,7 +20,7 @@ tags: ["player", "animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

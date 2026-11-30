@@ -2,7 +2,7 @@
 title: SetPlayerAttachedObject
 sidebar_label: SetPlayerAttachedObject
 description: Prikvači objekat na određenu kost igrača.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
@@ -33,7 +33,7 @@ Prikvači objekat na određenu kost igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 3, 1609, 2); // Prikvači kornjaču za playerid-evu glavu, in slou 3
@@ -45,7 +45,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

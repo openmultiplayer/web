@@ -30,7 +30,7 @@ tags: ["pickup"]
 
 </div>
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

@@ -24,7 +24,7 @@ tags: ["玩家", "帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gGangZoneID = INVALID_GANG_ZONE;
 
 public OnGameModeInit()

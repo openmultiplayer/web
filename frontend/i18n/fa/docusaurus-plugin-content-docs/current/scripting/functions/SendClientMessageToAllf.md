@@ -2,7 +2,7 @@
 title: SendClientMessageToAllf
 sidebar_label: SendClientMessageToAllf
 description: یه پیام فرمت شده در چت به همه بازیکنا نمایش می‌ده.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <VersionWarn version='open.mp beta build 6' />
@@ -31,7 +31,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 #define HELLO_WORLD "Hello World"
 
 public OnPlayerCommandText(playerid, cmdtext[])

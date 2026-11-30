@@ -2,7 +2,7 @@
 title: strfind
 sidebar_label: strfind
 description: Potraži podstring u stringu.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Broj znakova prije podstringa (početna pozicija podstringa) ili -1 ako nije pro
 
 ## Primjeri
 
-```c
+```pawn
 if (strfind("Are you in here?", "you", true) != -1) //vraća 4, zato što početak od 'you' (y) je na indexu 4 u stringu
 {
     SendClientMessageToAll(0xFFFFFFFF, "Pronašao sam te!");

@@ -2,6 +2,7 @@
 title: Izvori Klikanja
 sidebar_label: Izvori Klikanja
 description: Izvori Klikanja
+tags: ["player", "textdraw"]
 ---
 
 :::info

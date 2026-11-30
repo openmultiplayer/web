@@ -21,14 +21,14 @@ tags: ["ip address"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsBanned("255.255.255.255"))
 {
     // Do something
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

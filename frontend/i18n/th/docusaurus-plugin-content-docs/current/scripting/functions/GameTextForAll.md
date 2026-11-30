@@ -2,7 +2,7 @@
 title: GameTextForAll
 sidebar_label: GameTextForAll
 description: Shows 'game text' (on-screen text) for a certain length of time for all players.
-tags: []
+tags: ["gametext"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function always returns **1**.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // This example shows a large, white text saying "[playerName] has

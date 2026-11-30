@@ -2,7 +2,7 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: Ova funkcija omogućava uključivanje naziva zona / područja kao što je "Vinewood" ili "Doherty" tekst u donjem desnom dijelu ekrana dok ulaze u to područje.
-tags: []
+tags: ["zone"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(1);
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

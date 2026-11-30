@@ -30,7 +30,7 @@ A rotação do jogador é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -39,7 +39,7 @@ new
 
 GetPlayerRotationQuat(playerid, w, x, y, z);
 ```
-## Notas
+## Bom saber
 
 :::note
 

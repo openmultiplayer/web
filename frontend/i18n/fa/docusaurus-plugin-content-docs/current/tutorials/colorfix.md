@@ -2,6 +2,7 @@
 title: "Color Fix"
 sidebar_label: "Color Fix"
 description: اسکریپت پایه برای اضافه کردن رنگ‌های بیشتر بازیکن.
+tags: ["tutorial", "player", "color"]
 ---
 
 این آموزش برای استفاده با [GetPlayerColor](../scripting/functions/GetPlayerColor) است، اگر از [SetPlayerColor](../scripting/functions/SetPlayerColor) در اسکریپت خود هنگام اتصال بازیکنان استفاده نمی‌کنید.

@@ -22,7 +22,7 @@ sync rotation player-object را به صورت boolean (`true`/`false`) برمی
 
 ## مثال‌ها
 
-```c
+```pawn
 new objectid = CreatePlayerObject(...);
 new parentid = CreatePlayerObject(...);
 AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);

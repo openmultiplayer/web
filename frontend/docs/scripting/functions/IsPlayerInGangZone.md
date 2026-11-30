@@ -22,7 +22,7 @@ Check if the player in gangzone.
 
 **false** - The player is not in gangzone.
 
-## Notes
+## Good to know
 
 :::warning
 

@@ -23,7 +23,7 @@ Give a player a weapon with a specified amount of ammo.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 GivePlayerWeapon(playerid, 26, 64); // Give playerid a sawn-off shotgun with 64 ammo
 ```
 

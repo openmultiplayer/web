@@ -21,7 +21,7 @@ Sempre executada primeiro no gamemode, retornar **0** irá impedir outros filter
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("O veículo %d foi modificado pelo ID %d com o componente %d", vehicleid, playerid, componentid);
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

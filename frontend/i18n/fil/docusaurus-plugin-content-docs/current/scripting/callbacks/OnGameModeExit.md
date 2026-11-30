@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: This callback is called when a gamemode ends, either through 'gmx', the server being shut down, or GameModeExit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Description
@@ -17,7 +17,7 @@ Ito ay palaging itinatawag una sa mga gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Ang gamemode ay isinara.");
@@ -25,7 +25,7 @@ public OnGameModeExit()
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::tip
 

@@ -2,6 +2,7 @@
 title: Panel States
 sidebar_label: Panel States
 description: Information about byte size and its corresponding panel state bits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -46,7 +47,7 @@ However, SA-MP returns a decimal number so you have to convert it to a binary nu
 
 To remove the front bumper of a car while keeping the other panels unchanged:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

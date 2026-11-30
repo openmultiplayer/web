@@ -22,7 +22,7 @@ Retorna **true** se o handle do resultado for válido, caso contrário **false**
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -63,7 +63,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 ## Funções Relacionadas
 

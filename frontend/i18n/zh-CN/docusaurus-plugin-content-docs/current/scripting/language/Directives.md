@@ -9,21 +9,21 @@ sidebar_label: "关键字：预处理器指令"
 
 该指令用于检查常量表达式是否为真，若结果为假则终止编译。
 
-```c
+```pawn
 #define MOO 10
 #assert MOO > 5
 ```
 
 上述代码能通过编译。
 
-```c
+```pawn
 #define MOO 1
 #assert MOO > 5
 ```
 
 该代码将触发致命错误终止编译。其效果等价于：
 
-```c
+```pawn
 #define MOO 1
 #if MOO <= 5
     #error MOO check failed
@@ -48,20 +48,20 @@ sidebar_label: "关键字：预处理器指令"
 
 `#define` 是文本替换指令，预处理器会将该指令首符号在代码中的所有出现替换为后续定义内容。
 
-```c
+```pawn
 #define MOO 7
 printf("%d", MOO);
 ```
 
 将被转换为：
 
-```c
+```pawn
 printf("%d", 7);
 ```
 
 这也是为何反编译时所有宏定义都会丢失——编译时宏已被展开（所有预处理指令都在编译前处理）。宏定义不仅限于数值：
 
-```c
+```pawn
 #define PL new i = 0; i < MAX_PLAYERS; i++) if (IsPlayerConnected(i)
 
 for (PL) printf("%d 已连接", i);
@@ -71,7 +71,7 @@ for (PL) printf("%d 已连接", i);
 
 另一个较少提及的特性是：通过反斜杠换行符可实现多行宏定义。常规情况下换行符会终止宏定义，但以下写法合法：
 
-```c
+```pawn
 #define PL \
         new i = 0; i < MAX_PLAYERS; i++) \
                 if (IsPlayerConnected(i)
@@ -82,7 +82,7 @@ for (PL)
 }
 ```
 
-```c
+```pawn
 #define MOO(%0) \
         ((%0) * 7)
 
@@ -91,19 +91,19 @@ printf("%d", MOO(6));
 
 该代码将输出 42。注意宏定义中额外的括号？这是为了确保宏展开后的运算顺序正确：
 
-```c
+```pawn
 printf("%d", ((6) * 7));
 ```
 
 这种处理能有效避免运算优先级问题。例如：
 
-```c
+```pawn
 printf("%d", MOO(5 + 6));
 ```
 
 预期结果为 77（(5 + 6) \* 7）。若未使用括号保护：
 
-```c
+```pawn
 #define MOO(%0) \
         %0 * 7
 
@@ -112,7 +112,7 @@ printf("%d", MOO(5 + 6));
 
 将展开为：
 
-```c
+```pawn
 printf("%d", MOO(5 + 6 * 7));
 ```
 
@@ -120,7 +120,7 @@ printf("%d", MOO(5 + 6 * 7));
 
 宏参数的另一个特性是：当参数数量超过形参数量时，最后一个形参会吸收所有剩余实参。例如：
 
-```c
+```pawn
 #define PP(%0,%1) \
         printf(#%0, %1)
 
@@ -143,7 +143,7 @@ hi hello hi
 
 `#elseif` 实现条件编译中的"否则如果"逻辑。
 
-```c
+```pawn
 #define MOO 10
 
 #if MOO == 9
@@ -175,7 +175,7 @@ hi hello hi
 
 预处理器的条件判断指令，用于控制代码包含策略。与常规 if 语句不同，`#if`要求表达式必须为常量。 例如以下代码：
 
-```c
+```pawn
 #define LIMIT 10
 
 if (LIMIT < 10)
@@ -186,7 +186,7 @@ if (LIMIT < 10)
 
 将被编译为：
 
-```c
+```pawn
 if (10 < 10)
 {
     printf("Limit too low");
@@ -195,7 +195,7 @@ if (10 < 10)
 
 显然该条件永远不可能为真，编译器会识别这种情况——因此给出"constant expression"警告。关键在于，既然条件永远不成立，保留这段代码的意义何在？虽然可以直接删除代码，但这将导致当有人修改 LIMIT 后重新编译时失去检查机制。这正是`#if`的应用场景。与普通 if 语句在表达式为常量时产生警告不同，`#if`表达式必须为常量表达式。因此：
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -207,7 +207,7 @@ if (10 < 10)
 
 再看另一个示例：
 
-```c
+```pawn
 #define LIMIT 10
 
 if (LIMIT < 10)
@@ -222,7 +222,7 @@ else
 
 这同样属于常量检查的范畴，编译器会发出警告。尽管我们明确知道只有一条分支会被执行，但两条打印语句仍会被编译。使用`#if`预处理指令改写后：
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -238,13 +238,13 @@ else
 
 该指令将指定文件的所有代码插入到当前文件包含指令所在位置。包含方式分为两类：相对路径包含与系统路径包含（此为自创术语，如有更佳命名欢迎提议）。相对路径包含使用双引号包裹文件名，路径解析基于当前文件所在目录：
 
-```c
+```pawn
 #include "me.pwn"
 ```
 
 上述指令将从当前文件所在目录引入"me.pwn"文件。系统路径包含则从 Pawn 编译器同级目录或上级目录的"include"文件夹（路径规则："include","../include"）中查找文件：
 
-```c
+```pawn
 #include <me>
 ```
 
@@ -252,11 +252,11 @@ else
 
 两种包含方式均支持子目录路径：
 
-```c
+```pawn
 #include "folder/me.pwn"
 ```
 
-```c
+```pawn
 #include <folder/me>
 ```
 
@@ -266,7 +266,7 @@ else
 
 这是最复杂的预处理器指令之一，提供多项编译参数控制脚本行为。典型设置示例如：
 
-```c
+```pawn
 #pragma ctrlchar '$'
 ```
 
@@ -285,7 +285,7 @@ else
 
 ### 弃用警告示例
 
-```c
+```pawn
 new
     gOldVariable = 5;
 
@@ -302,7 +302,7 @@ main() {printf("%d", gOldVariable);}
 
 **myinc.inc**
 
-```c
+```pawn
 #if defined _MY_INC_INC
     #endinput
 #endif
@@ -313,7 +313,7 @@ stock MyIncFunc() {printf("Hello");}
 
 **游戏主脚本：**
 
-```c
+```pawn
 #tryinclude <myinc>
 
 main()
@@ -330,7 +330,7 @@ main()
 
 移除已定义的宏或常量符号。
 
-```c
+```pawn
 #define MOO 10
 printf("%d", MOO);
 #undef MOO
@@ -339,7 +339,7 @@ printf("%d", MOO);
 
 该代码将在第二个 printf 处编译失败，因为 MOO 已被取消定义。
 
-```c
+```pawn
 enum {
     e_example = 300
 };

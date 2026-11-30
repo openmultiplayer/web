@@ -21,7 +21,7 @@ tags: ["玩家", "检查点", "竞速检查点"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

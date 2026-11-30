@@ -2,7 +2,7 @@
 title: fblockread
 sidebar_label: fblockread
 description: This function allows you to read data from a file, without encoding and line terminators.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The number of cells read. Zero, if the file end has been reached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -73,7 +73,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -27,7 +27,7 @@ Cette fonction est appelée lorsqu'un joueur tire avec une arme à feu. Si un co
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new szString[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

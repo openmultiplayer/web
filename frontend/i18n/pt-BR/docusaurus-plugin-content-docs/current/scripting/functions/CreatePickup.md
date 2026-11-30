@@ -24,7 +24,7 @@ O ID do pickup criado, -1 em caso de falha (limite máximo de pickup).
 
 ## Exemplos
 
-```c
+```pawn
 new pickup_Armour; // Cria uma variável para armazenar o ID do pickup
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ DestroyPickup(pickup_Armour); // Exemplo de uso do ID do pickup
 pickup_Armour = 0; // variável pickup precisa ser resetada para evitar conflitos futuros
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

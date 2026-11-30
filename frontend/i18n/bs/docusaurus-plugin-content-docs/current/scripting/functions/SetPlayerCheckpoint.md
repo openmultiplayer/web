@@ -25,7 +25,7 @@ Postavi checkpoint (crveni cilindar) za igrača. Također prikazuje crvenu bljes
 
 ## Primjeri
 
-```c
+```pawn
 // U ovom primjeru igračev checkpoint će se postaviti kada se igrač spawnuje.
 // Prilikom ulaska u checkpoint dobiti će $1000 i checkpoint će se ugasiti.
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

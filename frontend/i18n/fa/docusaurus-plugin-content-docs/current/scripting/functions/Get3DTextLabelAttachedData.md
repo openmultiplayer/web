@@ -21,7 +21,7 @@ tags: ["3dtextlabel"]
 
 یه مثال برای **parentPlayerid**:
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new parentPlayerid;
 new parentVehicleid;
@@ -34,7 +34,7 @@ Get3DTextLabelAttachedData(gMyLabel, parentPlayerid, parentVehicleid);
 
 یه مثال برای **parentVehicleid**:
 
-```c
+```pawn
 new Text3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 

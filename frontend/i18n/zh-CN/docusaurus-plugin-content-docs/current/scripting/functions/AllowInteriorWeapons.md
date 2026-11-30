@@ -19,7 +19,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 启用室内武器使用功能
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

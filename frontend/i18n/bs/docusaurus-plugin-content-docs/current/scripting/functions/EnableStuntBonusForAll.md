@@ -2,7 +2,7 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: Omogućuje ili onemogućava stunt bonuse za sve igrače.
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableStuntBonusForAll(0);

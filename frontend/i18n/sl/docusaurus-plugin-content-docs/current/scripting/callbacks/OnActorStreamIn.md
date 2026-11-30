@@ -2,7 +2,7 @@
 title: OnActorStreamIn
 sidebar_label: OnActorStreamIn
 description: Ta "callback" se pokliče, ko se "actor" pojavi v igralčevi "client".
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

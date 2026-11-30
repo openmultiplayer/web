@@ -24,7 +24,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npckill", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Use `INVALID_PLAYER_ID` para killerid se não houver assassino
 - O parâmetro razão usa a arma IDs (WEAPON enum)

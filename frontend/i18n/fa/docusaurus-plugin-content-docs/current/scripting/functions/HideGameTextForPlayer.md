@@ -22,7 +22,7 @@ tags: ["player", "gametext"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     HideGameTextForPlayer(playerid, 3);

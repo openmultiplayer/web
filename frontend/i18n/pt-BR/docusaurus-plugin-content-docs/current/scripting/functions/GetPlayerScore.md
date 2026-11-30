@@ -20,7 +20,7 @@ A pontuação do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))

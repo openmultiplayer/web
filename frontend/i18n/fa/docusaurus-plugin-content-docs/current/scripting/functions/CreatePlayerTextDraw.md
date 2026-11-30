@@ -23,7 +23,7 @@ ID textdraw ایجاد شده
 
 ## مثال‌ها
 
-```c
+```pawn
 // این متغیر برای ذخیره id textdraw استفاده می‌شود
 // تا بتوانیم در سراسر اسکریپت از آن استفاده کنیم
 new PlayerText:welcomeText[MAX_PLAYERS];
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

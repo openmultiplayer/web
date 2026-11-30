@@ -2,7 +2,7 @@
 title: Vrste Spectate-ovanja
 sidebar_label: Vrste Spectate-ovanja
 description: Vrste Spectate-ovanja korištene za GetPlayerSpectateType.
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

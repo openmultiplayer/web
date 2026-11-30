@@ -26,7 +26,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

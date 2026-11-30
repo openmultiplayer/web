@@ -20,7 +20,7 @@ tags: ["文本绘图"]
 
 ## 示例代码
 
-```c
+```pawn
 /*
     TEXT_DRAW_ALIGN_LEFT
     TEXT_DRAW_ALIGN_CENTER
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

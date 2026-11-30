@@ -19,7 +19,7 @@ ID **moving** objectی که بازیکن روی آن surfing می‌کند. اگ
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types 'objectsurfing' in to the chat box, they'll see this.*/
 public OnPlayerText(playerid, text[])
 {

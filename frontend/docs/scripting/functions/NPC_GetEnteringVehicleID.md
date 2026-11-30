@@ -21,7 +21,7 @@ Returns the vehicle ID the NPC is entering, or INVALID_VEHICLE_ID if not enterin
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenterveh", true))
@@ -82,7 +82,7 @@ public CheckNPCEnteringVehicle(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 - This function is similar to NPC_GetEnteringVehicle
 - Returns INVALID_VEHICLE_ID if the NPC is not in the process of entering a vehicle

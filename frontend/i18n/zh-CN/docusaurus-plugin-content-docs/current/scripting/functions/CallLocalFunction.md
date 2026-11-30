@@ -36,7 +36,7 @@ tags: ["核心"]
 
 ## 示例代码
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -47,7 +47,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

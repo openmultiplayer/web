@@ -24,7 +24,7 @@ Verifica se um objeto tem colisão de câmera habilitada. ([SetObjectNoCameraCol
 
 ## Exemplos
 
-```c
+```pawn
 if (HasObjectCameraCollision(objectid))
 {
     printf("Object %d camera collision: enable", objectid);

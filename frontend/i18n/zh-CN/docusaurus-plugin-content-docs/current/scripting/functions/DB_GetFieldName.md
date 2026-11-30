@@ -23,7 +23,7 @@ tags: ["sqlite"]
 
 ## 示例
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -78,7 +78,7 @@ public OnGameModeExit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

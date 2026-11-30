@@ -24,7 +24,7 @@ Esta função sempre retorna **true**.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

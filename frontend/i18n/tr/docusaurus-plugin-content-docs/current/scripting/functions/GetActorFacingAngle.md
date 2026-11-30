@@ -26,7 +26,7 @@ Aktörün açısı belirtilen değişkende saklanır.
 
 ## Örnekler
 
-```c
+```pawn
 new Float:facingAngle; // Herhangi bir yere
 GetActorFacingAngle(actorid, facingAngle); // Herhangi bir yere
 ```

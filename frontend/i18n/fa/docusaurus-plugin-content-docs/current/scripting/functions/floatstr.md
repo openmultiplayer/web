@@ -19,7 +19,7 @@ tags: ["string", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[4] = "6.9"; // یک STRING که یک FLOAT داره.
 
 new Float:value = floatstr(string);

@@ -2,7 +2,7 @@
 title: DestroyPlayerObject
 sidebar_label: DestroyPlayerObject
 description: Uništava objekat igrača kreiran sa CreatePlayerObject.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

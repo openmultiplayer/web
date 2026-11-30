@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "欢迎来到服务器！", 5000, 3);

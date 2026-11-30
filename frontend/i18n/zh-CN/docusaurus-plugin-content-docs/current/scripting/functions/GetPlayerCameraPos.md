@@ -22,7 +22,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -33,7 +33,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

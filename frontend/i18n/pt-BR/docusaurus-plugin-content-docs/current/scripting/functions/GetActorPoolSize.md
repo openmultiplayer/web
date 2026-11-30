@@ -14,7 +14,7 @@ Obtém o atorid mais alto criado no servidor. Observe que em SA:MP esta função
 
 ## Exemplos
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     for (new i = 0, j = GetActorPoolSize(); i <= j; i++)

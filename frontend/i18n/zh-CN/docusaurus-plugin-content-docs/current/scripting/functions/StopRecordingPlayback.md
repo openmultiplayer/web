@@ -17,7 +17,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnNPCExitVehicle(vehicleid, seatid)
 {
     StopRecordingPlayback();

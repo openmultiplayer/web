@@ -2,7 +2,7 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: This callback is called when a player ends attached object edition mode.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -36,7 +36,7 @@ This callback is called when a player ends attached object edition mode.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -22,7 +22,7 @@ Boja **nametag-a** i **radara** target igrača.
 
 ## Primjeri
 
-```c
+```pawn
 // Napraviti da igrač 42 vidi igrača 1 kao crveni marker
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

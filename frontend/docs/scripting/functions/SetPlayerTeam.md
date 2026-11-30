@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Set a player's team to 4 when they spawn
@@ -29,7 +29,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

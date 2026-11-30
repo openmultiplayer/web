@@ -25,7 +25,7 @@ Remova uma arma específica de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 RemovePlayerWeapon(playerid, WEAPON_DEAGLE); // Remova a Desert-Eagle do jogador
 ```
 ## Funções Relacionadas

@@ -20,7 +20,7 @@ Obter o nome do argumento no índice fornecido após **--**.
 
 **true** - o argumento foi encontrado, **false** - não foi.
 
-## Notas
+## Bom saber
 
 Parâmetros separados também contam para o índice aqui.
 Por exemplo, com `--load test --run` o argumento `--run` é o índice `2`.

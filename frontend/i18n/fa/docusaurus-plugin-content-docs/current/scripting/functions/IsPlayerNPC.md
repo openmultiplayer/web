@@ -21,7 +21,7 @@ tags: ["player", "npc"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

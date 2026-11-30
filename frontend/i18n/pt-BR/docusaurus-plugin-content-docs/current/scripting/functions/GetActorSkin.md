@@ -22,7 +22,7 @@ Retorna a skin atual do ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

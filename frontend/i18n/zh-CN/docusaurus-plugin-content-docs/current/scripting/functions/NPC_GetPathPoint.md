@@ -26,7 +26,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpoint", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 所有坐标和停止范围参数都通过引用传递
 - 点的索引从 0 开始

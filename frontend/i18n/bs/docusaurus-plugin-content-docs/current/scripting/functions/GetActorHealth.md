@@ -26,7 +26,7 @@ Dobij health actora
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

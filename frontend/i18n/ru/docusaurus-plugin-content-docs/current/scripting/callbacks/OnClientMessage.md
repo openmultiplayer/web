@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Этот коллбэк вызывается, когда NPC видит сообщение в чате.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ This callback does not handle returns.
 
 ## Пример
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "На счету: $0") != -1)

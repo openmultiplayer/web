@@ -2,7 +2,7 @@
 title: NPC_IsReloading
 sidebar_label: NPC_IsReloading
 description: "Verifica se um NPC está recarregando sua arma."
-tags: ["npc", "weapon", "reloading"]
+tags: ["npc", "weapon", "reload"]
 ---
 
 
@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver recarregando, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkreloading", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true somente durante a animação de recarga real
 - A recarga é automática quando a munição do clipe acaba

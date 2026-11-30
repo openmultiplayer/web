@@ -2,7 +2,7 @@
 title: GetSVarString
 sidebar_label: GetSVarString
 description: Gets a string server variable's value.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ The length of the string.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarString("Version", "0.3.7");
 // will print version that server has

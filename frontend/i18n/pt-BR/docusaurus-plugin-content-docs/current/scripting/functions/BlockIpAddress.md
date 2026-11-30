@@ -2,7 +2,7 @@
 title: BlockIpAddress
 sidebar_label: BlockIpAddress
 description: Bloqueia um endereço de IP de comunicar com o servidor por um determinado período de tempo (globs são permitidos).
-tags: []
+tags: ["ip address"]
 ---
 
 ## Descrição
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // Se eles fornecerem uma senha errada
@@ -31,7 +31,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

@@ -23,7 +23,7 @@ tags: ["核心"]
 
 ## 示例代码
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

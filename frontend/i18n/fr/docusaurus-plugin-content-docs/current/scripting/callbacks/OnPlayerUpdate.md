@@ -21,7 +21,7 @@ Cette callback est appelée à chaque fois qu'un client/joueur modifie son statu
 
 ## Exemples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Retourne l'arme actuelle du joueur
@@ -49,7 +49,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
 	new Float:fHealth;
@@ -76,7 +76,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

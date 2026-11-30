@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: Acest callback este apelat atunci când cineva încearcă să se conecteze la RCON în joc; succes sau nu.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Descriere
@@ -21,7 +21,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //Dacă parola a fost incorectă
@@ -42,7 +42,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

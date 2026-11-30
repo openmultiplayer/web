@@ -12,7 +12,7 @@ Obtenha o número de argumentos passados para uma função.
 
 ## Exemplos
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

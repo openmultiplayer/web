@@ -23,7 +23,7 @@ Retorna o tamanho do contorno do player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -26,7 +26,7 @@ Define a posição de um objeto do jogador nas coordenadas especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

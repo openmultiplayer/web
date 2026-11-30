@@ -24,7 +24,7 @@ tags: ["npc", "旋转", "角度"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setrandomrot", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

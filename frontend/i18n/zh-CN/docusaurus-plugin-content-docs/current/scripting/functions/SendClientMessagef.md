@@ -48,7 +48,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

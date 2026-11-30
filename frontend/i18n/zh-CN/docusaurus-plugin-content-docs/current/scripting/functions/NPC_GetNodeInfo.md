@@ -24,7 +24,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodeinfo ", true, 15))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 在获取信息前必须使用 `NPC_OpenNode` 打开节点
 - 车辆节点用于车辆导航路径

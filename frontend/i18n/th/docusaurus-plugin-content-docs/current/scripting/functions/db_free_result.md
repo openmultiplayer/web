@@ -19,7 +19,7 @@ If **DBResult:dbhandle** is a valid handle, it returns 1, otherwise 0 if **DBRes
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {

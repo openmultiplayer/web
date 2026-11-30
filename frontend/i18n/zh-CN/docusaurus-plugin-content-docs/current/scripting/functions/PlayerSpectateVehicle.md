@@ -23,12 +23,12 @@ tags: ["玩家", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 TogglePlayerSpectating(playerid, 1);         // 激活观战模式
 PlayerSpectateVehicle(playerid, vehicleid); // 开始观察指定车辆
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

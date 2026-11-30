@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Ta "callback" se pokliče, ko se naslov IP poskuša povezati s strežnikom.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Opis
@@ -25,7 +25,7 @@ Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Dohodna povezava iz ID-ja igralca %i [IP/port: %s:%i]", playerid, ip_address, port);

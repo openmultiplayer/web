@@ -22,7 +22,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/resetanim", true))
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Interrompe todas as animações atuais e retorna NPC ao estado inativo
 - Equivalente a ligar para NPC_ClearAnimations

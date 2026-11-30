@@ -2,6 +2,7 @@
 title: "Client Befehle"
 sidebar_label: "Client Befehle"
 description: Liste aller Client Befehle.
+tags: ["client", "commands"]
 ---
 
 ## Befehle

@@ -2,7 +2,7 @@
 title: InterpolateCameraLookAt
 sidebar_label: InterpolateCameraLookAt
 description: Interpolate a player's camera's 'look at' point between two coordinates with a set speed.
-tags: []
+tags: ["player", "interpolate"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/rotateme", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

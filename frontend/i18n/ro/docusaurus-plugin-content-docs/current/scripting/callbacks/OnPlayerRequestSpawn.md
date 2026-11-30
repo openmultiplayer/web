@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Apelat atunci când un jucător încearcă să apară prin selecția clasei, fie apăsând SHIFT, fie făcând clic pe butonul „Apariție”.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descriere
@@ -19,7 +19,7 @@ Este întotdeauna numit primul în filterscript-uri, așa că returnarea **0** a
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

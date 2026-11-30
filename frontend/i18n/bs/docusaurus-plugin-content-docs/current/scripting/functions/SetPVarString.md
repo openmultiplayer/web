@@ -2,7 +2,7 @@
 title: SetPVarString
 sidebar_label: SetPVarString
 description: Čuva string player (igračevu) varijablu.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new h, m, s, str[50];
@@ -32,7 +32,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

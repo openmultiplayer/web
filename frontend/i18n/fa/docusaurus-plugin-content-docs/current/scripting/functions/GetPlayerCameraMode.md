@@ -19,7 +19,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types 'cameramode' in to the chat box, they'll see this. */
 public OnPlayerText(playerid, text[])
 {

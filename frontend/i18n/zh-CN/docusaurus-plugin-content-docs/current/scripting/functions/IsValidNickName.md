@@ -21,7 +21,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 if (IsValidNickName("Barnaby_Keene"))
 {
     // 执行相关操作
@@ -32,7 +32,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

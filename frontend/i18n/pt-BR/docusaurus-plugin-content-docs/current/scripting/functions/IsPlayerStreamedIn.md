@@ -23,13 +23,13 @@ Verifica se um jogador está sendo transmitido no cliente de outro player.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 can see you.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

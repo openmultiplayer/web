@@ -29,7 +29,7 @@ tags: ["player", "actor"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

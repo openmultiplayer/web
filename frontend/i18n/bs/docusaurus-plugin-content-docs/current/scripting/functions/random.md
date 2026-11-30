@@ -2,7 +2,7 @@
 title: random
 sidebar_label: random
 description: Dobij (pseudo-)slučajni broj.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -19,13 +19,13 @@ Slučajan broj u rasponu od 0 do max-1.
 
 ## Primjeri
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' može biti 0, 1, 2, 3 ili 4, 5 mogućih vrijednosti.
 ```
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Pozicije, (X, Y, Z and Facing Angle)
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

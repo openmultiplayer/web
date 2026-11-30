@@ -18,7 +18,7 @@ This callback is called when an NPC finishes playback of a recorded file.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCPlaybackEnd(npcid, recordid)
 {
     printf("[NPC] NPC %d finished playback (record: %d)", npcid, recordid);
@@ -39,7 +39,7 @@ public OnNPCPlaybackEnd(npcid, recordid)
 
 ```
 
-## Notes
+## Good to know
 
 - This callback is called when the recording reaches its end naturally
 - It's also called when playback is stopped manually using `NPC_StopPlayback`

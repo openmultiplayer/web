@@ -2,6 +2,7 @@
 title: "Pawn Stil Rehberi"
 sidebar_label: "Pawn Stil Rehberi"
 description: Amaç, Pawn kaynak kodunun genellikle kabul edilen adlandırma kuralları ve diğer yönleri hakkında kısa bir rehber sunmaktır.
+tags: ["pawn", "language"]
 ---
 
 Amaç, Pawn kaynak kodunun genellikle kabul edilen adlandırma kuralları ve diğer yönleri hakkında kısa bir rehber sunarak niyetin daha kolay iletilmesine ve kodun paylaşılmasına yönelik hata ayıklamayı kolaylaştırmaktır.
@@ -17,19 +18,19 @@ Ayrıca bakınız:
 
 Bir ifade, ana programı bir şey yapmaya zorlayan bir kod parçasıdır. Bir ifade, geçerli bir kod parçasıdır ve bazı sonuçlar verir.
 
-```c
+```pawn
 a = b + c;
 ```
 
 Bu, bir değişkene bir [İfade](#i̇fade-1) sonucu atan bir ifadedir.
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 Bu, programı belirli argümanlarla bir işlevi çağırmaya yönlendiren bir ifadedir.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +40,7 @@ Bu bir ifade değildir çünkü sonuç başka bir yerde kullanılmaz, bu sadece 
 
 Bir bileşik ifade, süslü parantezlerle çevrili ifadelerin bir koleksiyonudur.
 
-```c
+```pawn
 {
     new message[] = "Merhaba!";
     print(message);
@@ -48,7 +49,7 @@ Bir bileşik ifade, süslü parantezlerle çevrili ifadelerin bir koleksiyonudur
 
 Bu, iki ifadeden oluşan bir bileşik ifadedir.
 
-```c
+```pawn
 if (a == b)
 {
     print("Merhaba!");
@@ -57,7 +58,7 @@ if (a == b)
 
 Bu, genellikle "if ifadesi" olarak adlandırılan bir koşullu ifade içeren bir bileşik ifadedir.
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -69,7 +70,7 @@ Bir ifade, bir değer üreten bir sözdizimi parçasıdır; kullanılmadığı s
 
 İfadeler genellikle ifadeleri birleştirerek ifadeler oluşturmak için kullanılır.
 
-```c
+```pawn
 a + b
 ```
 

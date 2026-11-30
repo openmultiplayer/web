@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/cancelselect", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

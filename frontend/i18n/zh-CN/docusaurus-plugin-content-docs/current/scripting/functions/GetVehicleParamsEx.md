@@ -30,14 +30,14 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new
 	bool:engine, bool:lights, bool:alarm, bool:doors, bool:bonnet, bool:boot, bool:objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 // 该操作将使上述所有变量更新为对应部件的状态值
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

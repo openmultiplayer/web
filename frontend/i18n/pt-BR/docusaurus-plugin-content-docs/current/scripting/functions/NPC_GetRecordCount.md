@@ -18,7 +18,7 @@ Retorna o número de arquivos de gravação carregados atualmente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkrecordcount", true))
@@ -30,7 +30,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna o número total de gravações válidas na memória
 - Somente gravações carregadas com sucesso são contadas

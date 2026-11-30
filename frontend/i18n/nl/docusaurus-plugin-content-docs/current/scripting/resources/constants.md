@@ -2,7 +2,7 @@
 title: "Constants"
 sidebar_label: "Constants"
 description: Overzicht van standaard constant-definities.
-tags: []
+tags: ["constants"]
 ---
 
 # a_samp

@@ -22,7 +22,7 @@ Esta função não suporta retornos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "Download Concluído.");
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

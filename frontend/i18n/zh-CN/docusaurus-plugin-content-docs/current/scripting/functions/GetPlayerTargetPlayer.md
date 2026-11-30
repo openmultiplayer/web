@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // 存储目标ID
@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

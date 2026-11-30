@@ -25,7 +25,7 @@ tags: ["player"]
 
 **مثال 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **مثال 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -85,7 +85,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

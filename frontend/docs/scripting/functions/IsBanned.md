@@ -21,14 +21,14 @@ Returns **true** if the IP address is banned, otherwise **false**.
 
 ## Examples
 
-```c
+```pawn
 if (IsBanned("255.255.255.255"))
 {
     // Do something
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

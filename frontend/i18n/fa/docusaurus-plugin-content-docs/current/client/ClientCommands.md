@@ -2,6 +2,7 @@
 title: "دستورات کلاینت"
 sidebar_label: "دستورات کلاینت"
 description: فهرست تمام دستورات کلاینت.
+tags: ["client", "commands"]
 ---
 
 ## دستورات

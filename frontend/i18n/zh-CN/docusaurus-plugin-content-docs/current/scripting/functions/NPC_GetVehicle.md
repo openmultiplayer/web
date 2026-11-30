@@ -21,7 +21,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicle", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 未在任何车辆中则返回 INVALID_VEHICLE_ID
 

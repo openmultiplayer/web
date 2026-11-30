@@ -2,7 +2,7 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: Postavi virtualni svijet za aktora.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Postavi virtualni svijet za aktora. Samo igrači u istom virtualnom svijetu će 
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

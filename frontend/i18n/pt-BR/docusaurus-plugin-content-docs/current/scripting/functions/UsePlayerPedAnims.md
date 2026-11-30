@@ -16,14 +16,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims();
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

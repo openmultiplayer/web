@@ -29,7 +29,7 @@ Adds a new custom simple [object model](CreateObject) for download. The model fi
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // This wall only renders from 9:00 am to 6:00 pm
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

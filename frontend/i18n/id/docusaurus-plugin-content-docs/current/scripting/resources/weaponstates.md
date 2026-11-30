@@ -2,6 +2,7 @@
 id: weaponstates
 title: Keadaan Senjata
 description: Konstanta Keadaan Senjata
+tags: ["weapon"]
 ---
 
 | ID  | Definisi                 | Deskripsi                                          |

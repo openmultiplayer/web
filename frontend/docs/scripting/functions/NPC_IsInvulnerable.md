@@ -21,7 +21,7 @@ Returns true if the NPC is invulnerable, false otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinvulnerable", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the invulnerability status set by `NPC_SetInvulnerable`
 - NPCs are vulnerable by default when created

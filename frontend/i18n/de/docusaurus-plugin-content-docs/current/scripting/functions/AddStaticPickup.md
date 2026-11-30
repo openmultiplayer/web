@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Fügt ein 'static' Pickup zum Spiel hinzu.
-tags: [Pickup]
+tags: ["pickup"]
 ---
 
 ## Beschreibung
@@ -26,7 +26,7 @@ Fügt ein 'static' Pickup zum Spiel hinzu. Diese Pickups unterstützen Waffen, L
 
 ## Beispiele
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Erstelle ein Pickup für Armor (Rüstung)
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::note
 

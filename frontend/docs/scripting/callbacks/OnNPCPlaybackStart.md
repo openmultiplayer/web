@@ -18,7 +18,7 @@ This callback is called when an NPC starts playback of a recorded file.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCPlaybackStart(npcid, recordid)
 {
     printf("[NPC] NPC %d started playback (record: %d)", npcid, recordid);
@@ -39,7 +39,7 @@ public OnNPCPlaybackStart(npcid, recordid)
 
 ```
 
-## Notes
+## Good to know
 
 - This callback is called immediately when `NPC_StartPlayback` is successfully executed
 - The `recordid` corresponds to the loaded record file

@@ -22,14 +22,14 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 can see you.");
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

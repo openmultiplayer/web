@@ -22,7 +22,7 @@ Verifica se o jogador está com o relógio do jogo ativado. ([TogglePlayerClock]
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, true); // Mostrar o relógio
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

@@ -22,7 +22,7 @@ tags: ["玩家变量"]
 
 ## 示例
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // 后续操作，当不再需要该变量时...
@@ -30,7 +30,7 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

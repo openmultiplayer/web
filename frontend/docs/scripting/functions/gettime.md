@@ -21,7 +21,7 @@ The function itself returns a [Unix Timestamp](https://en.wikipedia.org/wiki/Uni
 
 ## Examples
 
-```c
+```pawn
 new
 	hours,
 	minutes,
@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", hours, minutes, seconds);
 printf("Seconds since midnight 1st January 1970: %d", timestamp);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

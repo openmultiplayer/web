@@ -1,6 +1,7 @@
 ---
 title: Guía de Pickup
 sidebar_label: Guía de Pickup
+tags: ["tutorial", "pickup"]
 ---
 
 Un breve tutorial que describe cómo usar pickups.
@@ -9,7 +10,7 @@ Un breve tutorial que describe cómo usar pickups.
 
 Lo primero que se debe hacer al crear pickup es crear su identificación. Esto se hará en una variable global. Para este ejemplo usaremos el nombre "gMiPickup".
 
-```c
+```pawn
 new gMiPickup;
 ```
 
@@ -40,7 +41,7 @@ Las pickups se crean más comúnmente cuando se inicia el script, en [OnGameMode
 
 Aquí hacemos la pickup en la variable 'gMiPickup':
 
-```c
+```pawn
 gMiPickup = CreatePickup(1274, 2, 2491.7900, -1668.1653, 13.3438, -1);
 ```
 
@@ -50,7 +51,7 @@ Algunos typos de pickup están diseñados para funcionar automáticamente, por l
 
 Cuando un jugador recoge nuestra nueva pickup, queremos darle $100, para hacer esto primero debemos verificar que haya recogido nuestra pickup de dólares y no una diferente. Cuando hayamos hecho eso, podemos darles los $100:
 
-```c
+```pawn
 public OnPlayerPickUpPickup(playerid, pickupid)
 {
     // Checka que el jugador esta en la correcta pickup

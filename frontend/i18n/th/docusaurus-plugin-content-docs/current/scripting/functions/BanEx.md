@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: Ban a player with a reason.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 /*In order to display a message (eg. reason) for the player before the connection is closed
 you have to use a timer to create a delay. This delay needs only to be a few milliseconds long,
 but this example uses a full second just to be on the safe side.*/
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

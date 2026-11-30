@@ -29,7 +29,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new string[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

@@ -23,7 +23,7 @@ The vehicle info is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:X, Float:Y, Float:Z;
 GetVehicleModelInfo(411, VEHICLE_MODEL_INFO_SIZE, X, Y, Z); //Get the size of vehicle model 411 (Infernus)
 printf("The infernus is %.1fm wide, %.1fm long and %.1fm high", X, Y, Z);

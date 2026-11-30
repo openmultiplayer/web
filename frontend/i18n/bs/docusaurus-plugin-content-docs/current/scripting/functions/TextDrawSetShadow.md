@@ -22,7 +22,7 @@ Postavlja veličinu sjene teksta u textdrawu.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

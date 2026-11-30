@@ -22,7 +22,7 @@ Sets which weapon (that a player already has) the player is holding.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     SetPlayerArmedWeapon(playerid, WEAPON_FIST); // disables weapons
@@ -30,7 +30,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-```c
+```pawn
 // SMG driveby by [03]Garsino
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -47,7 +47,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

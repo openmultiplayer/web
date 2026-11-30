@@ -24,11 +24,11 @@ Define um jogador para assistir outro veículo. A câmera deles será acoplada a
 
 ## Exemplos
 
-```c
+```pawn
 TogglePlayerSpectating(playerid, 1);
 PlayerSpectateVehicle(playerid, vehicleid);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

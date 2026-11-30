@@ -21,7 +21,7 @@ ID دنیای مجازی 3D text label رو برمیگردونه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new worldid;
 

@@ -20,7 +20,7 @@ Luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleStreamOut(vehicleid, forplayerid)
 {
     new string[48];
@@ -30,7 +30,7 @@ public OnVehicleStreamOut(vehicleid, forplayerid)
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

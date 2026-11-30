@@ -11,7 +11,7 @@ Ce rappel est appelé lorsqu'un PNJ apparaît.
 
 ## Exemples
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("PNJ apparu");

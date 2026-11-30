@@ -25,7 +25,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setposhere", true))
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

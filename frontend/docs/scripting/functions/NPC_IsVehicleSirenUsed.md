@@ -21,7 +21,7 @@ Returns `true` if the NPC is using the vehicle siren, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksirenused", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns `false` if the NPC is not in a vehicle
 - Only works for vehicles that have sirens (police cars, ambulances, fire trucks)

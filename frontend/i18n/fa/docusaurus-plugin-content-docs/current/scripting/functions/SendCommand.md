@@ -2,7 +2,7 @@
 title: SendCommand
 sidebar_label: SendCommand
 description: این تابع NPC رو مجبور می‌کنه که یه دستور دلخواه رو بنویسه و بدین شکل اثراتی که تولید می‌کنه رو بگیره.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## توضیحات
@@ -15,7 +15,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (strfind(text, "stupid bot") != -1)

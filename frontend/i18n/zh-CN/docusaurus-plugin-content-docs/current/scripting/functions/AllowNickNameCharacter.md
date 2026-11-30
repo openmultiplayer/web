@@ -22,7 +22,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true);  // 允许星号字符

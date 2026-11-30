@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // 检测玩家是否使用喷气背包并封禁

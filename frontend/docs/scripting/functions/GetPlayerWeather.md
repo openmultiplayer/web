@@ -21,7 +21,7 @@ Returns the player's weather.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerWeather(playerid, 8);
 
 printf("Player weather: %d", GetPlayerWeather(playerid));

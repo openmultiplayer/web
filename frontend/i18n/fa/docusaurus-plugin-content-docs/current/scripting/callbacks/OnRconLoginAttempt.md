@@ -21,7 +21,7 @@ tags: ["rcon", "administration"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // If the password was incorrect
@@ -51,7 +51,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

@@ -23,7 +23,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new gMyActor; // 声明演员存储变量
 
 public OnGameModeInit()

@@ -2,6 +2,7 @@
 title: "Remote Console (RCON)"
 sidebar_label: "Remote Console (RCON)"
 description: Remote server administation.
+tags: ["server", "rcon", "administration"]
 ---
 
 The **Remote Console** is a command prompt where you can use RCON commands without having to be in game and on your server. Since 0.3b the **Remote Console** got removed from the **Server Browser**. From now on you will have to use another way to access **Remote RCON** as explained below.
@@ -15,4 +16,8 @@ The **Remote Console** is a command prompt where you can use RCON commands witho
 
 ![Rcon console](https://assets.open.mp/assets/images/server/rcon.jpg)
 
-Note: There is no need to type `/rcon` before the command in the server browser and the commands will not work if you do. For Example if you want to reset the server just type `gmx` and hit enter. That is all you need to do. Enjoy
+:::note
+
+There is no need to type `/rcon` before the command in the server browser and the commands will not work if you do. For Example if you want to reset the server just type `gmx` and hit enter. That is all you need to do. Enjoy
+
+:::

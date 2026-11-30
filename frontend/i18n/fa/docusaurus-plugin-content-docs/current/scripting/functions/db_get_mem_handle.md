@@ -21,7 +21,7 @@ handle حافظه handle اتصال پایگاه داده رو برمی‌گرد
 
 ## مثال‌ها
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -66,7 +66,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

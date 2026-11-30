@@ -21,7 +21,7 @@ tags: ["武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/weaponslot", true) == 0)

@@ -22,7 +22,7 @@ Postavlja igraču enterijer. Lista trenutno poznatih enterijera i njihovih pozic
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi igraču zadani enterijer (napolju)
 SetPlayerInterior(playerid, 0);
 ```

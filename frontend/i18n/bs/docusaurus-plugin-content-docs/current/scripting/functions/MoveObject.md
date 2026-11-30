@@ -2,7 +2,7 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: Premjestite objekt na novi položaj zadanom brzinom.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -26,7 +26,7 @@ Vrijeme koje će biti potrebno da se objekt pomakne u milisekundama.
 
 ## Primjeri
 
-```c
+```pawn
 new gAirportGate; // Negdje na vrhu skripte
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Sends a death message to "playerid" shows that "killerid" killed "playerid" for "reason"

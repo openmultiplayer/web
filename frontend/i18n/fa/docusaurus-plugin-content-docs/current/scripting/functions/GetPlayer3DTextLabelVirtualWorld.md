@@ -26,7 +26,7 @@ tags: ["player", "3dtextlabel"]
 
 </div>
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new worldid;
@@ -39,7 +39,7 @@ worldid = GetPlayer3DTextLabelVirtualWorld(playerid, playerTextId);
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

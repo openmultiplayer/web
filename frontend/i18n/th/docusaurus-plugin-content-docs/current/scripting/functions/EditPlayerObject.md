@@ -22,7 +22,7 @@ Allows players to edit a player-object (position and rotation) with a GUI and th
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new object[MAX_PLAYERS];
 public OnPlayerSpawn(playerid)
 {
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: NPC_LoadRecord
 sidebar_label: NPC_LoadRecord
 description: Charge un fichier d'enregistrement NPC pour la lecture.
-tags: ["npc", "enregistrement", "lecture"]
+tags: ["npc", "recording", "playback"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -21,7 +21,7 @@ Retourne l'ID de l'enregistrement chargé, ou `INVALID_RECORD_ID` en cas d'éche
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcloadrecord ", true, 15))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Bon à savoir
 
 - Chargez les enregistrements avant de les utiliser avec NPC_StartPlayback
 

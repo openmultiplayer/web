@@ -25,7 +25,7 @@ tags: ["player", "3dtextlabel"]
 
 </div>
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:playerX, Float:playerY, Float:playerZ;
 

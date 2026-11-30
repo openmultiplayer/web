@@ -21,11 +21,11 @@ tags: ["玩家", "菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // 将玩家当前菜单存入'currentMenu'变量
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

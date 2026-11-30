@@ -29,7 +29,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setdance", true))
@@ -56,7 +56,7 @@ public ClearNPCAnimations(playerid, npcid)
     SendClientMessage(playerid, 0x00FF00FF, "NPC %d animations were cleared.", npcid);
 }
 ```
-## Notas
+## Bom saber
 
 - A animação IDs corresponde aos índices de animação GTA San Andreas
 - Use `NPC_ApplyAnimation` para animações por biblioteca e nome

@@ -20,7 +20,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // 设置玩家等级变量
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

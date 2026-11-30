@@ -21,7 +21,7 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

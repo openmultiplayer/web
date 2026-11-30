@@ -19,11 +19,11 @@ ID skina (0 ako je nevažeći)
 
 ## Primjeri
 
-```c
+```pawn
 playerskin = GetPlayerSkin(playerid);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

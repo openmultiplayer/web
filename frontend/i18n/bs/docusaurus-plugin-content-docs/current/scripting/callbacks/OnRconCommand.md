@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Ovaj callback je pozvan kada je komanda poslana kroz server konzolu, upravljanjem RCON-om, ili kroz in-game "/rcon command".
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Vijek je pozvan prvo u filterskriptama tako da će return-ovanje **0** ovdje blo
 
 ## Primjeri
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: napisao si '/rcon %s'!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -1,6 +1,7 @@
 ---
 title: Modos de Marcador
 sidebar_label: Modos de Marcador
+tags: ["player", "nametag"]
 ---
 
 :::info

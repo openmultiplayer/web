@@ -19,7 +19,7 @@ virtual world id مربوط به 3D text label پلیر رو تنظیم می‌�
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 
@@ -29,7 +29,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 SetPlayer3DTextLabelVirtualWorld(playerid, playerTextId, 60);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: ResumeRecordingPlayback
 sidebar_label: ResumeRecordingPlayback
 description: Ipagpapatuloy nito ang naka-pause na pag-record.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Description

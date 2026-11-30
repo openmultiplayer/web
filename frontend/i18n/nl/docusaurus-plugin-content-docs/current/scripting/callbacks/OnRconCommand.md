@@ -19,7 +19,7 @@ Wordt altijd als eerste aangeroepen in filterscripts; return **1** blokkeert het
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: You typed '/rcon %s'!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

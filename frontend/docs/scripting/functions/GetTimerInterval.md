@@ -23,7 +23,7 @@ Returns the interval of the timer in milliseconds.
 
 ## Examples
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Funções
 
 ---
@@ -10,7 +14,7 @@ O `return` define o resultado da função. Em `sum`, por exemplo, o retorno é a
 
 Listing: sum function
 
-```c
+```pawn
 
 sum(a, b)
 return a + b
@@ -24,7 +28,7 @@ Another example of a complete definition of the function leapyear
 
 Listing: leapyear function
 
-```c
+```pawn
 
 leapyear(y)
 return y % 4 == 0 && y % 100 != 0 || y % 400 == 0
@@ -37,7 +41,7 @@ Em geral, funções incluem declarações locais e formam um bloco composto. No 
 
 Listing: power function (raise to a power)
 
-```c
+```pawn
 
 power(x, y)
 {
@@ -67,7 +71,7 @@ No programa a seguir, `faculty` usa seu parâmetro em um loop para calcular o fa
 
 Listing: faculty.p
 
-```c
+```pawn
 
 /* Calculation of the faculty of a value */
 
@@ -100,7 +104,7 @@ Example:
 
 Listing: swap function
 
-```c
+```pawn
 
 swap(&a, &b)
 {
@@ -119,7 +123,7 @@ Example:
 
 Listing: addvector function
 
-```c
+```pawn
 
 addvector(a[], const b[], size)
 {
@@ -143,7 +147,7 @@ The following snippet calls addvector to add five to every element of the array 
 
 Listing: addvector usage
 
-```c
+```pawn
 
 new vect[3] = { 1, 2, 3 }
 
@@ -181,7 +185,7 @@ Para chamar uma função, escreva o nome seguido da lista de parâmetros entre p
 
 Listing: example program for the power function
 
-```c
+```pawn
 
 main()
 {
@@ -227,7 +231,7 @@ Nos exemplos anteriores, a ordem dos argumentos era relevante porque cada posiç
 
 Listing: weekday function
 
-```c
+```pawn
 
 weekday(month, day, year)
 {
@@ -245,7 +249,7 @@ Como formatos de data variam (mês/dia/ano nos EUA, dia/mês/ano na Europa, ano/
 
 Listing: weekday usage —positional parameters
 
-```c
+```pawn
 
 new wkday1 = weekday( .month = 12, .day = 31, .year = 1999)
 
@@ -267,7 +271,7 @@ Ao chamar a função, se quiser “pular” um argumento com valor padrão, use 
 
 Listing: increment function —default values
 
-```c
+```pawn
 
 increment(&value, incr=1) value += incr
 
@@ -277,7 +281,7 @@ the following function calls are all equivalent:
 
 Listing: increment usage
 
-```c
+```pawn
 
 increment(a)
 increment(a, _)
@@ -289,7 +293,7 @@ Valores padrão para argumentos por referência podem tornar entradas opcionais.
 
 Listing: divmod function —default values for reference parameters
 
-```c
+```pawn
 
 divmod(a, b, &quotient=0, &remainder=0)
 {
@@ -304,7 +308,7 @@ are now all valid:
 
 Listing: divmod usage
 
-```c
+```pawn
 
 new p, q
 
@@ -320,7 +324,7 @@ Também podemos definir uma string padrão para parâmetros de array:
 
 Listing: print error function
 
-```c
+```pawn
 
 print_error(const message[], const title[] = "Error: ")
 {
@@ -335,7 +339,7 @@ No exemplo a seguir, somamos um array ao outro e, por padrão, incrementamos os 
 
 Listing: addvector function, revised
 
-```c
+```pawn
 
 addvector(a[], const b[] = {1, 1, 1}, size = 3)
 {
@@ -359,7 +363,7 @@ Exemplo: sortear dez números aleatórios entre 0 e 51 sem repetição —útil 
 
 Listing: randlist.p
 
-```c
+```pawn
 
 main()
 {
@@ -429,7 +433,7 @@ No código abaixo, usamos o módulo de ponto fixo e o algoritmo de bisseção. R
 
 Listing: sqroot function —strong tags
 
-```c
+```pawn
 
 Fixed: sqroot(Fixed: value)
 {
@@ -458,7 +462,7 @@ Para arrays, os índices também podem ter tags. Veja a função que calcula a i
 
 Listing: intersection function
 
-```c
+```pawn
 
 intersection(dest[rectangle], const src1[rectangle], const src2[rectangle])
 {
@@ -498,7 +502,7 @@ Funções com número variável de argumentos usam `...` para indicar o início 
 
 O exemplo a seguir calcula a soma de todos os parâmetros:
 
-```c
+```pawn
 
 sum(...)
 {
@@ -514,7 +518,7 @@ This function could be used in:
 
 Listing: sum function usage
 
-```c
+```pawn
 
 new v = sum(1, 2, 3, 4, 5)
 
@@ -557,7 +561,7 @@ Um exemplo clássico de recursão é o problema das Torres de Hanói:
 
 Listing: hanoi.p
 
-```c
+```pawn
 
 /* The Towers of Hanoi, a game solved through recursion */
 
@@ -627,7 +631,7 @@ de caracteres ISO Latin‑1) pelo código de “espaço duro” na tabela ANSI:
 
 Listing: onkey function
 
-```c
+```pawn
 
 public onkey(keycode)
 {
@@ -650,7 +654,7 @@ an alternative way to write the public function onkey function is:
 
 Listing: @onkey function
 
-```c
+```pawn
 
 @onkey(keycode)
     return key=='~' ? 160 : key
@@ -720,7 +724,7 @@ of a function prototype. The function name must be preceded by the keyword nativ
 
 Examples:
 
-```c
+```pawn
 
 native getparam(a[], b[], size)
 
@@ -736,7 +740,7 @@ functions are known in the pawn program. Optionally, you may also set an externa
 name for the native function, which is the name of the function as the “host application” knows it.
 To do so, affix an equal sign to the function prototype followed by the external name. For example:
 
-```c
+```pawn
 
 native getparam(a[], b[], size) = host_getparam
 
@@ -748,7 +752,7 @@ When a native function returns an array, the dimensions and size of the ar-
 ray must be explicitly declared. The array specification occurs between  
 the function name and the parameter list. For example:
 
-```c
+```pawn
 
 enum rect { left, top, right, bottom }
 native intersect[rect](src1[rect], src2[rect])
@@ -787,7 +791,7 @@ to the least significant bit of the value.
 
 Listing: ones.p
 
-```c
+```pawn
 
 forward ones: operator+(ones: a, ones: b)
 forward ones: operator-(ones: a, ones: b)
@@ -924,7 +928,7 @@ User-defined operators can optionally be declared “stock” or “native”. I
 
 Listing: native operator+ function
 
-```c
+```pawn
 
 native Float: operator+(Float: val, Float: val) = float_add
 
@@ -938,7 +942,7 @@ a user-defined assignment operator is declared as:
 
 Listing: operator= function
 
-```c
+```pawn
 
 ones: operator=(a)
 
@@ -986,7 +990,7 @@ itly with a #pragma. The #pragma indicates how the rational numbers must
 be stored —floating point or fixed point. For fixed point rational values, the
 #pragma also specifies the precision in decimals. Two examples for the #pragma are:
 
-```c
+```pawn
 
 #pragma rational Float /* floating point format */
 #pragma rational Fixed(3) /* fixed point, with 3 decimals */
@@ -1013,7 +1017,7 @@ also defines the functions and operators.
 
 The include file † for fixed point arithmetic contains definitions like:
 
-```c
+```pawn
 
 native Fixed: operator*(Fixed: val1, Fixed: val2) = fmul
 native Fixed: operator/(Fixed: val1, Fixed: val2) = fdiv
@@ -1027,7 +1031,7 @@ application must, then, provide these native functions.
 Another native user-defined operator is convenient to transform an integer to
 fixed point automatically, if it is assigned to a variable tagged as “Fixed:”:
 
-```c
+```pawn
 
 native Fixed: operator=(oper) = fixed
 
@@ -1049,7 +1053,7 @@ adding it. Hence, the include file implements operators for that purpose too:
 
 Listing: additive operators, commutative and non-commutative
 
-```c
+```pawn
 
 stock Fixed: operator+(Fixed: val1, val2)
     return val1 + fixed(val2)
@@ -1070,7 +1074,7 @@ point values: the modulus is only applicable to integer values:
 
 Listing: forbidden operators on fixed point values
 
-```c
+```pawn
 
 forward Fixed: operator%(Fixed: val1, Fixed: val2)
 forward Fixed: operator%(Fixed: val1, val2)

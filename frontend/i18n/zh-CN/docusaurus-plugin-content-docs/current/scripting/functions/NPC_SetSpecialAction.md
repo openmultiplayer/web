@@ -22,7 +22,7 @@ tags: ["npc", "动作", "特殊"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setspecialaction ", true, 18))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 使用 SPECIAL_ACTION_NONE 清除当前动作
 - 某些动作可能与移动或其他活动冲突

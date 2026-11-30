@@ -20,7 +20,7 @@ This callback is called when a vehicle streams out for a player's client (it's s
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleStreamOut(vehicleid, forplayerid)
 {
     new string[48];
@@ -30,7 +30,7 @@ public OnVehicleStreamOut(vehicleid, forplayerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

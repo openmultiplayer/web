@@ -22,7 +22,7 @@ The index of the row this item was added to.
 
 ## Examples
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

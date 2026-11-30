@@ -24,7 +24,7 @@ This callback is called when a vehicle element such as doors, tires, panels, or 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Get the damage status of all the components
@@ -40,7 +40,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

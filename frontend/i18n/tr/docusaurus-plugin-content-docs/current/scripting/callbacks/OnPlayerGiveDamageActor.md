@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: Bu geri çağırma, bir oyuncu bir NPC'ye hasar verdiğinde çağırılır.
-tags: ["player"]
+tags: ["player", "actor"]
 ---
 
 <VersionWarnTR name='callback' version='SA-MP 0.3.7' />
@@ -29,7 +29,7 @@ Her zaman ilk önce filterscriptlerde çağırılır, yani 1 değerini döndürm
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], attacker[MAX_PLAYER_NAME];
@@ -43,7 +43,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

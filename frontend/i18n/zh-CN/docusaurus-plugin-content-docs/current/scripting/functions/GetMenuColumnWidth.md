@@ -23,7 +23,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:column1Width, Float:column2Width;
 GetMenuColumnWidth(menuid, column1Width, column2Width);  // 获取双列宽度
 

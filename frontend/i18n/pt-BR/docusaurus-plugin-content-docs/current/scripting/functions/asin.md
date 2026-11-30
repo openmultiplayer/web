@@ -19,7 +19,7 @@ O ângulo em graus, no intervalo [-90.0,+90.0].
 
 ## Exemplos
 
-```c
+```pawn
 //O arco seno de 0.500000 é 30.000000 graus.
 
 public OnGameModeInit()

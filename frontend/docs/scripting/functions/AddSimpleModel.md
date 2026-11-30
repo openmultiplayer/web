@@ -27,7 +27,7 @@ Adds a new custom simple [object model](CreateObject) for download. The model fi
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

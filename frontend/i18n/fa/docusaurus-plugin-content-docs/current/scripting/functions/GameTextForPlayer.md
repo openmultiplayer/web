@@ -29,7 +29,7 @@ tags: ["player", "gametext"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);
@@ -47,7 +47,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

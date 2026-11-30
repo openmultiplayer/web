@@ -22,7 +22,7 @@ Keys worden in de opgegeven variabelen opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new KEY:keys, updown, leftright;
@@ -35,7 +35,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - Alleen de FUNCTIE van toetsen wordt gedetecteerd; niet de fysieke toets. Bijvoorbeeld **SPRINT** i.p.v. **SPATIE**.
 - In voertuigen worden A en D niet herkend; W en S wel via `keys`.

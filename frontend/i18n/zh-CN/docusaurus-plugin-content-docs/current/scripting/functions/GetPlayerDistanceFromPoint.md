@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 /* 当玩家在聊天框中输入'/vend'时触发 */
 public OnPlayerCommandText(playerid, cmdtext[])
 {

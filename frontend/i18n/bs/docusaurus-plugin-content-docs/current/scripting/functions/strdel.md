@@ -2,7 +2,7 @@
 title: strdel
 sidebar_label: strdel
 description: Obriši dio stringa.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new string[42] = "We will delete everything apart from this"; // izbrisati ćemo sve osim 'this'
 strdel(string, 0, 37); // string je sada "this"
 ```

@@ -23,7 +23,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new
 	Float: x, Float: y, Float: z;
 // 获取411号车辆模型(Infernus)的尺寸

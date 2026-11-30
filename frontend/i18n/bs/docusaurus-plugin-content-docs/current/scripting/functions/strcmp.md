@@ -2,7 +2,7 @@
 title: strcmp
 sidebar_label: strcmp
 description: Upoređuje dva stringa kako pi vidjelo da li su isti.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -26,7 +26,7 @@ Upoređuje dva stringa kako pi vidjelo da li su isti
 
 ## Primjeri
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -47,7 +47,7 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 #endif
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

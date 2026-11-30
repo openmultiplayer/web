@@ -21,7 +21,7 @@ Returns the sync rotation of the object as boolean (`true`/`false`).
 
 ## Examples
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new parentid = CreateObject(...);
 AttachObjectToObject(objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, false);

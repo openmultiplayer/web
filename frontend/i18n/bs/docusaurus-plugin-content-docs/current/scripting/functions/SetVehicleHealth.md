@@ -22,7 +22,7 @@ Postavlja helte (zdravlje/health) vozila. Kada se health stanje vozila smanji, m
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new
@@ -34,7 +34,7 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -26,7 +26,7 @@ tags: ["玩家", "3D文本标签"]
 
 ### 父玩家 ID 示例
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new attachedplayer = 37; // 附加到ID为37的玩家
@@ -43,7 +43,7 @@ GetPlayer3DTextLabelAttached(playerid, playerTextId, parentPlayerid, parentVehic
 
 ### 父车辆 ID 示例
 
-```c
+```pawn
 new PlayerText3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 
@@ -57,7 +57,7 @@ GetPlayer3DTextLabelAttached(playerid, gVehicle3dText[gVehicleId], parentPlayeri
 // `parentVehicleid` 将等于 'gVehicleId' 的值
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

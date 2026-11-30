@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -37,7 +37,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

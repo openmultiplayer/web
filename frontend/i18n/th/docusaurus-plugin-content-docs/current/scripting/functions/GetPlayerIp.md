@@ -25,7 +25,7 @@ The player's IP address is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new plrIP[16];
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

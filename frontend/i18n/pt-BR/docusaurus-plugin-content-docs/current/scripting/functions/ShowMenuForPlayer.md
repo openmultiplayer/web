@@ -23,7 +23,7 @@ Mostra um menu criado anteriormente para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new Menu:exampleMenu;
 
 public OnGameModeInit()
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

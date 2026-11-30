@@ -23,7 +23,7 @@ Callback นี้ไม่มีการส่งค่ากลับ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,7 +33,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

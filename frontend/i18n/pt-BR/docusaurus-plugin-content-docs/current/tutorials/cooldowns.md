@@ -2,6 +2,7 @@
 title: Tempos de Espera (Cooldowns)
 sidebar_label: Tempos de Espera (Cooldowns)
 description: Um tutorial para escrever tempos de espera para limitar ações do usuário usando contagem de ticks e evitando o uso de timers.
+tags: ["tutorial", "timer"]
 ---
 
 Este tutorial aborda a escrita de uma mecânica de gameplay comumente usada em jogos de ação: tempos de espera (cooldowns). Um cooldown é uma ferramenta para limitar a frequência com que um jogador pode fazer algo. Isso pode ser algo como usar uma habilidade, como cura, ou escrever mensagens no chat. Ele permite que você diminua a taxa com que os jogadores fazem coisas, seja para fins de balanceamento de gameplay ou para prevenir spam.

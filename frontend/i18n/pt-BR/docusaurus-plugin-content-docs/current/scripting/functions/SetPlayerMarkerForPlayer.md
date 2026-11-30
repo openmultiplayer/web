@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Faça o jogador 42 ver o jogador 1 como um marcador vermelho
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

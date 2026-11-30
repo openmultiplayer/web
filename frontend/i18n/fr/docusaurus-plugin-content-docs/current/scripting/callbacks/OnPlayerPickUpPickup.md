@@ -20,7 +20,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

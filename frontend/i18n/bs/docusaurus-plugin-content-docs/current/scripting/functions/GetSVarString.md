@@ -2,7 +2,7 @@
 title: GetSVarString
 sidebar_label: GetSVarString
 description: Dobija string vrijednost server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Dužina stringa.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarString("Version", "0.3.7");
 // ispisati će verziju koju server ima

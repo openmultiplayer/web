@@ -2,6 +2,7 @@
 title: "Voertuiginformatie‑types"
 sidebar_label: "Voertuiginformatie‑types"
 description: Constants voor GetVehicleModelInfo.
+tags: ["vehicle"]
 ---
 
 :::info

@@ -22,13 +22,13 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new
 	vehicleid = CreateVehicle(542, 2074.73, 1089.89, 10.51, 0.0, -1, -1, -1); // 创建Comet跑车
 SetVehicleNumberPlate(vehicleid, "ABCD 123"); // 设置车牌号为ABCD 123
 ```
 
-## 注意
+## 须知
 
 :::note
 

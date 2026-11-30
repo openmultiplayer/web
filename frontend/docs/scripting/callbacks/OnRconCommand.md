@@ -23,7 +23,7 @@ It is always called first in filterscripts so returning 1 on it blocks the main 
 
 ## Examples
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: You typed '/rcon %s'!", cmd);
@@ -31,7 +31,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -44,7 +44,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

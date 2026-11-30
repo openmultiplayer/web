@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: This function will determine whether RCON admins will be teleported to their waypoint when they set one.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(1);

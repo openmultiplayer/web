@@ -15,7 +15,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Store the upper index in the variable 'SVarUpperIndex' + 1
 new sVarUpperIndex = GetSVarsUpperIndex() + 1;
 

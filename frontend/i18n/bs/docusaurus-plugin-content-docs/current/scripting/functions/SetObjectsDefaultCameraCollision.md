@@ -23,7 +23,7 @@ Ova funkcija utječe samo na kolizije kamere objekata stvorenih NAKON njezine up
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Onemogući koliziju kamere
@@ -54,7 +54,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -23,7 +23,7 @@ Set the file attributes.
 
 ## Examples
 
-```c
+```pawn
 // Change file modification time to 'Thu Mar 07 2024 06:28:15'
 if (fattrib("file.txt", 1709792895))
 {
@@ -37,7 +37,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

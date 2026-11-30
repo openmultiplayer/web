@@ -26,7 +26,7 @@ tags: ["拾取物"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 创建护甲拾取物
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

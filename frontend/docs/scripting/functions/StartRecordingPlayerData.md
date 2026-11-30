@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 if (!strcmp("/recordme", cmdtext))
 {
     if (GetPlayerState(playerid) == PLAYER_STATE_ONFOOT)

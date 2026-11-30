@@ -21,7 +21,7 @@ Checks if a vehicle has a trailer attached to it. Use [GetVehicleTrailer](GetVeh
 
 ## Examples
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vehicle %i has a trailer!", vehicleid);

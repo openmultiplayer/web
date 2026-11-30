@@ -21,7 +21,7 @@ Provjerava ako je igrač unutar njihovog trenutno postavljenog race checkpointa/
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100);

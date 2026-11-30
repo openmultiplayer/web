@@ -2,6 +2,7 @@
 title: "Client commands"
 sidebar_label: "Client commands"
 description: Lijst van alle client commands.
+tags: ["client", "commands"]
 ---
 
 ## Commands

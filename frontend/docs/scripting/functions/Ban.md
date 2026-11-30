@@ -23,7 +23,7 @@ IP bans can be added/removed using the [RCON](../../server/RemoteConsole) `banip
 
 This function does not return any specific values.
 
-## Notes
+## Good to know
 
 :::warning
 
@@ -33,7 +33,7 @@ Any action taken directly before Ban (such as sending a message with [SendClient
 
 ## Examples
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay needs only to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

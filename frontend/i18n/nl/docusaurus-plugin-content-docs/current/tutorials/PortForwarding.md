@@ -2,6 +2,7 @@
 title: Port forwarden
 sidebar_label: Port forwarden
 description: Uitleg voor het openen van je serverpoort.
+tags: ["tutorial", "server", "networking"]
 ---
 
 **Welkom bij de Port Forward-guide!**

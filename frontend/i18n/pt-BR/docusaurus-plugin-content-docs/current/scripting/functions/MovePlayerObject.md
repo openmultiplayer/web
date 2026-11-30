@@ -28,7 +28,7 @@ O tempo que o objeto levará para se mover em milissegundos.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

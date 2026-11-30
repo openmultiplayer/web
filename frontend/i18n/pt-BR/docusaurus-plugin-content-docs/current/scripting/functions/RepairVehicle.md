@@ -22,7 +22,7 @@ Repara totalmente um veículo, incluindo danos visuais (colisões, amassados, ar
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/repair", cmdtext))

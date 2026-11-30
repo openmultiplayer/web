@@ -21,7 +21,7 @@ Called when a player changes interior. Can be triggered by SetPlayerInterior or 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

@@ -2,6 +2,7 @@
 title: "Hex-kleuren"
 sidebar_label: "Hex-kleuren"
 description: "Uitleg over hexadecimale kleurweergave in SA:MP/open.mp."
+tags: ["color"]
 ---
 
 ## Wat is hex?
@@ -16,7 +17,7 @@ Hex in Pawn gebruikt de prefix `0x`, zoals `0x04` (vergelijk met `0b` voor binai
 
 Formaat:
 
-```c
+```pawn
 RR GG BB AA
 ```
 
@@ -27,7 +28,7 @@ RR GG BB AA
 
 Voorbeelden:
 
-```c
+```pawn
 0x00000000 // zwart
 0xFF0000FF // fel rood
 0x00FF00FF // fel groen

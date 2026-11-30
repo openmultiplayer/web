@@ -20,7 +20,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/remove", true)) // 移除所有附加物体

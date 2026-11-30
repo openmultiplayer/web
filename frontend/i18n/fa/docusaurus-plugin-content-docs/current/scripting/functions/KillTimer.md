@@ -23,7 +23,7 @@ tags: ["timer"]
 
 </div>
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...};
 
 public OnPlayerConnect(playerid)

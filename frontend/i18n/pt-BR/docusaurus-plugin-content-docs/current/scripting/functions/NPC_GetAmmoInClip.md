@@ -22,7 +22,7 @@ Retorna a quantidade de munição no clipe de arma atual do NPC.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkclip", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna a quantidade de munição atualmente carregada no carregador da arma (clipe), ao contrário de [NPC_GetAmmo](NPC_GetAmmo), que retorna a munição total que o NPC contém.
 - O tamanho do clipe varia dependendo do tipo de arma.

@@ -19,7 +19,7 @@ tags: ["3D文本标签"]
 
 ## 示例
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

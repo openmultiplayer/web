@@ -29,7 +29,7 @@ Get the class data.
 
 ## Examples
 
-```c
+```pawn
 new
     classid = 10,
     team,

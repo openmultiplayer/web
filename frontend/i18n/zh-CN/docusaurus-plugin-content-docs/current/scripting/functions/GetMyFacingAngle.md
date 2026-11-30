@@ -25,7 +25,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 new Float:Angle;
 GetMyFacingAngle(Angle);
 printf("我正面对着 %f!", Angle);

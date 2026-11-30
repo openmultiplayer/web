@@ -25,7 +25,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // If enterexit is 0, this means they are exiting
@@ -39,7 +39,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

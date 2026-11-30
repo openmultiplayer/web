@@ -22,7 +22,7 @@ Sakriva meni za igrača.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/menuhide", true) == 0)
 {
     new Menu: myMenu = GetPlayerMenu(playerid);
@@ -31,7 +31,7 @@ if (strcmp(cmdtext, "/menuhide", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

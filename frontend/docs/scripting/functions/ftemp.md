@@ -15,7 +15,7 @@ The temporary file handle. **0** if failed.
 
 ## Examples
 
-```c
+```pawn
 // Create a temporary file stream
 new File:t_handle = ftemp();
 
@@ -107,7 +107,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

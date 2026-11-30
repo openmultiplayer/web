@@ -20,7 +20,7 @@ The length of the written string as an integer.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt");
 
@@ -80,7 +80,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -102,7 +102,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

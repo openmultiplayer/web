@@ -22,7 +22,7 @@ O ID do objeto em movimento que o jogador está navegando. Se o jogador não est
 
 ## Exemplos
 
-```c
+```pawn
 /* quando o jogador digitar 'objectsurfing' na caixa de bate-papo, ele verá isso. */
 public OnPlayerText(playerid, text[])
 {

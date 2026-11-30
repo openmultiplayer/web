@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

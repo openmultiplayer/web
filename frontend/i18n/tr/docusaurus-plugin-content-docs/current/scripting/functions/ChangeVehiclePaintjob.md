@@ -22,7 +22,7 @@ Bu fonksiyon belirtilen araç ID'si oluşturulmamış olsa bile her zaman **1**'
 
 Eğer aracın rengi siyahsa kaplama gözükmeyebilir. Aracı beyaza boyamak daha iyi olabilir; bunu yapmak için aşağıdaki kod kullanılabilir:
 
-```c
+```pawn
 ChangeVehicleColor(vehicleid, 1, 1);
 ```
 
@@ -30,7 +30,7 @@ ChangeVehicleColor(vehicleid, 1, 1);
 
 ## Örnekler
 
-```c
+```pawn
 new rand = random(3); // 0, 1 veya 2 olacaktır (tümü geçerlidir)
 ChangeVehicleColor(GetPlayerVehicleID(playerid), 1, 1); // kaplamanın daha iyi gözükmesi için aracın beyaz renkte olduğundan emin olduk.
 ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // Oyuncunun bulunduğu aracı rastgele çıkan sayıya eşit olan kaplama ID'sine boyadık.

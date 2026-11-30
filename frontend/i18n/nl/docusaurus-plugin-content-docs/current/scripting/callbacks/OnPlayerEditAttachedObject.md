@@ -36,7 +36,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

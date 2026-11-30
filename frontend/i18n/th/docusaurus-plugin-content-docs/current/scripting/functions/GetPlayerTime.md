@@ -25,7 +25,7 @@ The current game time is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

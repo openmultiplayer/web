@@ -21,7 +21,7 @@ Checks whether the player has their in-game clock enabled. ([TogglePlayerClock](
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, true); // Show the clock
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

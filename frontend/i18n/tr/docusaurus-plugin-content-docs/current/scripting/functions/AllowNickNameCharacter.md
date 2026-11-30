@@ -2,7 +2,7 @@
 title: AllowNickNameCharacter
 sidebar_label: AllowNickNameCharacter
 description: Bir karakterin takma adlarda kullanılmasına izin verir.
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarnTR version='omp v1.1.0.2612' />
@@ -22,7 +22,7 @@ Bu fonksiyon belirli bir değer döndürmez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true); // * karakterine izin ver

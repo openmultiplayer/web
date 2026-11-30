@@ -1,6 +1,7 @@
 ---
 title: Araç parça yuvaları
 sidebar_label: Araç parça yuvaları
+tags: ["vehicle", "component"]
 ---
 
 :::info

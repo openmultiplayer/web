@@ -20,7 +20,7 @@ Called when a vehicle is streamed to a player's client.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleStreamIn(vehicleid, forplayerid)
 {
     new string[32];
@@ -30,7 +30,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,6 +2,7 @@
 title: config.json
 sidebar_label: config.json
 description: open.mp சேவையக கட்டமைப்பு கோப்பு.
+tags: ["server", "configuration"]
 ---
 
 ## Description

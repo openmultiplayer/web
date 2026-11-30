@@ -19,11 +19,11 @@ tags: ["math", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // برمیگردونه 5.0، چونکه 5x5 = 25
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

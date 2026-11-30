@@ -22,7 +22,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new streamedVehicleCount;
 
 for (new i = 1; i < MAX_VEHICLES; i++)

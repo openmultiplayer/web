@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: "Defina a gravidade para todos os jogadores."
-tags: []
+tags: ["world", "gravity"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função sempre retorna **1**, mesmo quando falha na execução se a gravid
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Definir gravidade semelhante à da lua
@@ -29,7 +29,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

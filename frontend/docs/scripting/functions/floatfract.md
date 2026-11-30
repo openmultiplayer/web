@@ -19,7 +19,7 @@ The fractional part of the float, as a float value.
 
 ## Examples
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // returns 0.14159
 ```
 

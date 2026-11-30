@@ -11,7 +11,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // 当回放结束时将重新开始回放录制

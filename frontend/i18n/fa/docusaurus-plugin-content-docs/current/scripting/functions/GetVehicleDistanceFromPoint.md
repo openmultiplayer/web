@@ -22,7 +22,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types 'vendingmachine' in to the chat box, they'll see this.*/
 public OnPlayerText(playerid, text[])
 {

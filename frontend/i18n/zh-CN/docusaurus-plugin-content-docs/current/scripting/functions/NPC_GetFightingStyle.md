@@ -21,7 +21,7 @@ tags: ["npc", "战斗风格"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkfightingstyle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 战斗风格影响近战动画和伤害
 - 每种风格都有不同的拳击和踢腿动画

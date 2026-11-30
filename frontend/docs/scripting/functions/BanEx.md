@@ -18,7 +18,7 @@ Ban a player with a reason.
 
 This function does not return any specific values.
 
-## Notes
+## Good to know
 
 :::warning
 
@@ -28,7 +28,7 @@ Any action taken directly before BanEx (such as sending a message with [SendClie
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 The following code snippet shows a way of displaying a message for the player before they are banned:
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay needs only to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

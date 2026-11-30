@@ -23,7 +23,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
 	Float: x, Float: y, Float: z;
 //Get the size of vehicle model 411 (Infernus)

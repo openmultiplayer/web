@@ -17,7 +17,7 @@ tags: ["actor"]
 
 </div>
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     for (new i = 0, j = GetActorPoolSize(); i <= j; i++)

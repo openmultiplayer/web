@@ -2,6 +2,7 @@
 id: vehiclehealth
 title: Kesehatan Kendaraan
 description: Nilai Kesehatan Kendaraan
+tags: ["vehicle", "health"]
 ---
 
 | Kesehatan | Status Mesin                                 |

@@ -23,7 +23,7 @@ Retorna o número de NPCs encontrado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/countnpcs", true))
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
    return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

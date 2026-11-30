@@ -31,7 +31,7 @@ This callback is called when a vehicle's siren is toggled.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -46,7 +46,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

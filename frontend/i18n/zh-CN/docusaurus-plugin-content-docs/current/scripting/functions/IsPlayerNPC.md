@@ -21,7 +21,7 @@ tags: ["玩家", "npc"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

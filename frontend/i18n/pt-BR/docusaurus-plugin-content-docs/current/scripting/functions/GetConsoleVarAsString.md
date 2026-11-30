@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: "Obtenha o valor da string de uma variável de console."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
@@ -24,7 +24,7 @@ O comprimento da string retornada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -32,7 +32,7 @@ public OnGameModeInit()
     printf("Hostname: %s", hostname);
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

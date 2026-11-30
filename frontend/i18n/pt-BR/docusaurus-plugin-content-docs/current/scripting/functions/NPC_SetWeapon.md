@@ -23,7 +23,7 @@ Retorna `true` se a arma foi armada com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweapon ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Definir uma arma equipará o NPC com essa arma
 - Use NPC_SetAmmo para fornecer munição para a arma

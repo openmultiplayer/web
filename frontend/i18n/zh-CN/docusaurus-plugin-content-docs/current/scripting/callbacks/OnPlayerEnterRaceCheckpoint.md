@@ -19,7 +19,7 @@ tags: ["玩家", "检查点", "竞速检查点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("玩家 %d 进入了竞速检查点！", playerid);
@@ -27,7 +27,7 @@ public OnPlayerEnterRaceCheckpoint(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

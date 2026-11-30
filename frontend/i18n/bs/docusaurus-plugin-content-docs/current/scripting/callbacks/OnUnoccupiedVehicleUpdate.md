@@ -27,7 +27,7 @@ Uvijek je pozvan prvo u filterskriptama tako da će return-ovanje **0** ovdje bl
 
 ## Primjeri
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Provjeri ako se pomjerio daleko
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notes
+## Dobro je znati
 
 :::warning
 

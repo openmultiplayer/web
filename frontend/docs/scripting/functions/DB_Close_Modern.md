@@ -21,7 +21,7 @@ Closes a SQLite database connection that was opened with [DB_Open](DB_Open_Moder
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -65,7 +65,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

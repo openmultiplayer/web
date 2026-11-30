@@ -19,7 +19,7 @@ Jumlah uang yang dimiliki oleh pemain.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
    new string[32];

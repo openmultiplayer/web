@@ -28,7 +28,7 @@ tags: ["menu"]
 
 </div>
 
-```c
+```pawn
 new text[32];
 
 // Get the menu header text in the column 1

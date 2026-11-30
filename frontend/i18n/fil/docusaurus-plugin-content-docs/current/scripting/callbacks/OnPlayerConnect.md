@@ -23,7 +23,7 @@ Ito ay palaging unang tinatawag sa mga filterscript.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

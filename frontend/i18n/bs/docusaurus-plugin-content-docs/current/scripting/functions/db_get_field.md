@@ -22,7 +22,7 @@ Vraća 1 ako je upravitelj skupa rezultata važeći i stupac dostupan, inače 0.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -94,7 +94,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -145,7 +145,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

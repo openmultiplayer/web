@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: Gets the server's network stats and stores them in a string.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Description
@@ -20,7 +20,7 @@ This function always returns **1**.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/netstats"))

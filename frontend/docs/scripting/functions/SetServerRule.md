@@ -25,7 +25,7 @@ Returns true if the function executed successfully, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetServerRule("discord", "discord.gg/samp");
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

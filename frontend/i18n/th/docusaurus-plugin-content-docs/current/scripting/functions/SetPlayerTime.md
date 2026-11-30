@@ -23,12 +23,12 @@ Sets the game time for a player. If a player's clock is enabled (TogglePlayerClo
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerTime(playerid, 12, 0); // Noon
 SetPlayerTime(playerid, 0, 0); // Midnight
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

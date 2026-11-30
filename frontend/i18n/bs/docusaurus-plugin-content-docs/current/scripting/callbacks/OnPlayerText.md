@@ -20,7 +20,7 @@ Uvijek je pozvan prvo u filterskriptama tako da će return-ovanje **0** blokirat
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

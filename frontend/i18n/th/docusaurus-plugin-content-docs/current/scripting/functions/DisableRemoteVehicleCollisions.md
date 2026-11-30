@@ -28,7 +28,7 @@ Disables collisions between occupied vehicles for a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/collision", true))

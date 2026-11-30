@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Dieses Callback wird ausgeführt wenn ein Spieler einem Dialog antwortet.
-tags: [Pickup]
+tags: ["dialog"]
 ---
 
 ## Beschreibung
@@ -25,7 +25,7 @@ Wird in Filterscripts immer zuerst ausgeführt. Bei Nutzung von return 1 können
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definieren der Dialog ID, mit der wie Antworten bearbeiten können
 #define DIALOG_REGELN 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // In einem Befehl
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WAFFEN 3
 
 // In einem Befehl
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WAFFEN 3
 
 // In einem Command
@@ -151,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::note
 

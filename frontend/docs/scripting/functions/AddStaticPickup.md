@@ -26,7 +26,7 @@ This function adds a 'static' pickup to the game. These pickups support weapons,
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Create a pickup for armor
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

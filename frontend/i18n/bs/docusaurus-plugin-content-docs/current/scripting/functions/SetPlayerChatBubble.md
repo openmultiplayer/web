@@ -23,7 +23,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
@@ -31,7 +31,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

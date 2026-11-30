@@ -22,7 +22,7 @@ Toggle the in-game clock (top-right corner) for a specific player. When this is 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, 1); // Show the clock
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

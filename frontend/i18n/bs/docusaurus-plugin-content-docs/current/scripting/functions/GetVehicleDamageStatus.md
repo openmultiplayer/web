@@ -31,7 +31,7 @@ Dohvatite status oštećenja vozila.
 
 ## Primjeri
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -19,7 +19,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(true); // 启用区域名称显示
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

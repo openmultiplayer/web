@@ -20,7 +20,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Itakda ang koponan ng isang manlalaro sa 4 kapag sila ay nangitlog
@@ -29,7 +29,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

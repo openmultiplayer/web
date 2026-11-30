@@ -19,7 +19,7 @@ tags: ["数学"]
 
 ## 示例
 
-```c
+```pawn
 // 数值0.500000的反正弦值为30.000000度
 
 public OnGameModeInit()

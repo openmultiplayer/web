@@ -1,7 +1,7 @@
 ---
 title: OnClientCheckResponse
 description: Este callback se llama cuando una función SendClientCheck es completada.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Descripción
@@ -21,7 +21,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,7 +39,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::warning
 

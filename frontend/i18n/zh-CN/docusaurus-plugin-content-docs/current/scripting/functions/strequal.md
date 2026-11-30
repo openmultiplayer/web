@@ -24,7 +24,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -39,7 +39,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -2,7 +2,7 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: Binibigyang-daan ng function na ito na i-on ang mga pangalan ng zone / area.
-tags: []
+tags: ["zone"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(1);
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

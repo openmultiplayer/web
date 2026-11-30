@@ -24,7 +24,7 @@ tags: ["npc", "按键", "输入"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setkeys ", true, 9))
@@ -72,7 +72,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 按键影响 NPC 在车辆内和步行时的行为
 - 使用 NPC_GetKeys 检查当前按键状态

@@ -23,11 +23,11 @@ Bir oyuncunun silahındaki mermi sayısını ayarlar.
 
 ## Örnekler
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Shotgun mermilerini 100 olarak ayarlıyoruz.
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

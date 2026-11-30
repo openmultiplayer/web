@@ -27,7 +27,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 /*
     TEXT_DRAW_FONT_0   // 经典数字样式
     TEXT_DRAW_FONT_1   // 细线字体

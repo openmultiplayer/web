@@ -23,7 +23,7 @@ tags: ["npc", "武器", "子弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponclipsize ", true, 19))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 必须拥有武器此函数才能工作
 - 弹匣容量影响 NPC 在需要重新装填前可以发射多少弹药

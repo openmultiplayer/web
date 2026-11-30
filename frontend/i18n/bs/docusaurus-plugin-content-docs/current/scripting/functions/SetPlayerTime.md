@@ -23,12 +23,12 @@ Postavlja vrijeme igre za igrača. Ako je sat igrača uključen ([TogglePlayerCl
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerTime(playerid, 12, 0); // Podne
 SetPlayerTime(playerid, 0, 0); // Ponoć
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

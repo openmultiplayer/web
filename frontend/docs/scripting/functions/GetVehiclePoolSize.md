@@ -13,7 +13,7 @@ Gets the highest vehicleid currently in use on the server. Note that in SA:MP th
 
 ## Examples
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // vehicleids start at 1

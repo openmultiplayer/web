@@ -22,7 +22,7 @@ tags: ["npc", "武器", "换弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/togglereload", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 启用时，NPC 会在弹匣空了时自动换弹
 - 禁用时，NPC 不会换弹，最终会耗尽弹匣中的弹药

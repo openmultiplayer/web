@@ -26,7 +26,7 @@ Verifica se a sirene do veículo está ligada ou desligada.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsVehicleSirenEnabled(vehicleid))
 {
     // A sirene do veículo está ligada

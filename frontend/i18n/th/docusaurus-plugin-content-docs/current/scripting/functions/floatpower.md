@@ -2,7 +2,7 @@
 title: floatpower
 sidebar_label: floatpower
 description: Raises the given value to the power of the exponent.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The result of 'value' to the power of 'exponent'.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 printf("2 to the power of 8 is %f", floatpower(2.0, 8.0));
 // Result: 256.0
 ```

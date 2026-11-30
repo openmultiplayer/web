@@ -21,7 +21,7 @@ tags: ["玩家", "IP地址"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new rawIp = GetPlayerRawIp(playerid);
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

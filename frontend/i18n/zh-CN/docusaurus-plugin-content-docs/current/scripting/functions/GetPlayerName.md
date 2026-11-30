@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 获取连接玩家的昵称并向其他玩家显示加入消息
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

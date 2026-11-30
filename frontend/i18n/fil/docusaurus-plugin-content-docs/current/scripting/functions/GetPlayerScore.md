@@ -19,7 +19,7 @@ Ang score ng player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))

@@ -22,7 +22,7 @@ tags: ["npc", "武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponaccuracy", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 精度是介于 0.0（0%准确）和 1.0（100%准确）之间的值
 - 若 NPC ID 无效或武器不存在则返回-1.0

@@ -27,7 +27,7 @@ tags: ["玩家", "拾取物", "玩家拾取物"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // 创建用于存储玩家拾取物ID的变量
 
 public OnPlayerConnect(playerid)
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

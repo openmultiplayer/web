@@ -22,7 +22,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

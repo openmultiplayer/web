@@ -23,7 +23,7 @@ tags: ["玩家变量"]
 
 ## 示例
 
-```c
+```pawn
 SavePlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

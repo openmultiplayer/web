@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -33,7 +33,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

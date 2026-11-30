@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, -1212.0, -1420.0, 2628.5, 2430.5);

@@ -24,7 +24,7 @@ Returns `true` if the keys were retrieved successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - All parameters except npcid are passed by reference and will be modified
 - Key states are stored as bit flags

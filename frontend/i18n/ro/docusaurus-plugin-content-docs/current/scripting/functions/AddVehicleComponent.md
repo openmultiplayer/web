@@ -22,7 +22,7 @@ Adaugă o 'componentă' (adesea denumită 'mod' (modificare)) unui vehicul. Comp
 
 ## Exemple
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

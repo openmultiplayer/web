@@ -2,11 +2,12 @@
 title: "Color Fix"
 sidebar_label: "Color Fix"
 description: Базовый скрипт для добавления большего количества цветов для ников игроков.
+tags: ["tutorial", "player", "color"]
 ---
 
 Этот туториал предназначен для работы с [GetPlayerColor](../scripting/functions/GetPlayerColor), если вы не используете [SetPlayerColor](../scripting/functions/SetPlayerColor) в вашем скрипте при подключении игрока.
 
-```c
+```pawn
 new PlayerColors[] = {
     0xFF8C13FF, 0xC715FFFF, 0x20B2AAFF, 0xDC143CFF, 0x6495EDFF, 0xf0e68cFF, 0x778899FF, 0xFF1493FF, 0xF4A460FF, 0xEE82EEFF,
     0xFFD720FF, 0x8b4513FF, 0x4949A0FF, 0x148b8bFF, 0x14ff7fFF, 0x556b2fFF, 0x0FD9FAFF, 0x10DC29FF, 0x534081FF, 0x0495CDFF,
@@ -25,7 +26,7 @@ new PlayerColors[] = {
 
 Далее, поместите следующий код в коллбэк OnPlayerConnect:
 
-```c
+```pawn
 SetPlayerColor(playerid, PlayerColors[playerid % sizeof PlayerColors]);
 ```
 
@@ -33,7 +34,7 @@ SetPlayerColor(playerid, PlayerColors[playerid % sizeof PlayerColors]);
 
 Для новых версий SA-MP вы можете использовать массив:
 
-```c
+```pawn
 new PlayerRainbowColors[511] = {
     /*OKStyle*/ 0x000022FF, 0x000044FF, 0x000066FF, 0x000088FF, 0x0000AAFF, 0x0000CCFF, 0x0000EEFF,
     0x002200FF, 0x002222FF, 0x002244FF, 0x002266FF, 0x002288FF, 0x0022AAFF, 0x0022CCFF, 0x0022EEFF,

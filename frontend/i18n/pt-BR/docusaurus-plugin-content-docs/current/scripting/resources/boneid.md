@@ -1,6 +1,7 @@
 ---
 title: IDs Ossos
 sidebar_label: IDs Ossos
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

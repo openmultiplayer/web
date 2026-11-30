@@ -22,7 +22,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (strfind("Hello, World!", "World", true) != -1)
 {
     // کلمه "World" در رشته پیدا شد (بدون توجه به حروف بزرگ و کوچک)

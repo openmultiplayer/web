@@ -25,7 +25,7 @@ Obtenha a posição de um jogador, representada pelas coordenadas X, Y e Z.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Declare 3 variáveis flutuantes para armazenar as coordenadas X, Y e Z em
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
    return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

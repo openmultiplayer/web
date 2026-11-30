@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: Ovaj callback je potvan kada neko pokuša da se uloguje/da pristupi RCONu in-game; uspješno ili ne.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //Ako je lozinka netačna
@@ -42,7 +42,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

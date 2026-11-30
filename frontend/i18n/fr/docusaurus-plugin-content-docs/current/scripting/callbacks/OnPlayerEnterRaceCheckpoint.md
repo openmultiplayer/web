@@ -19,7 +19,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("Le joueur %d entre dans la course !", playerid);
@@ -27,7 +27,7 @@ public OnPlayerEnterRaceCheckpoint(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

@@ -28,7 +28,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // سه متغیر اعشاری تعریف کن تا مختصات X، Y و Z رو توشون ذخیره کنی
@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

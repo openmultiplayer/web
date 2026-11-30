@@ -21,7 +21,7 @@ tags: ["sqlite"]
 
 ## 示例
 
-```c
+```pawn
 // 实体存储模块
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -40,7 +40,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // 游戏模式主文件
 
 #include <entity_storage>
@@ -87,7 +87,7 @@ public OnGameModeExit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

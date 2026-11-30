@@ -2,7 +2,7 @@
 title: CallLocalFunction
 sidebar_label: CallLocalFunction
 description: Poziva javnu funkciju iz skripte u kojoj se koristi.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ako funkcija postoji, vraća isto što i pozvana funkcija. Ako funkcija ne posto
 
 ## Primjeri
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -32,7 +32,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

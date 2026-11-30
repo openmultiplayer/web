@@ -2,7 +2,7 @@
 title: FindModelFileNameFromCRC
 sidebar_label: FindModelFileNameFromCRC
 description: Maghanap ng umiiral nang custom skin o simple object model file.
-tags: []
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />

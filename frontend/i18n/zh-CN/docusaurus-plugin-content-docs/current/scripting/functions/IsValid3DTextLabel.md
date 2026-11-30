@@ -21,7 +21,7 @@ tags: ["3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new Text3D:gMyLabel; // 声明全局3D文本标签变量
 
 public OnGameModeInit()

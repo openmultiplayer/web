@@ -23,7 +23,7 @@ Esta função retorna **true** se o rótulo de texto 3D do jogador for válido o
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 

@@ -11,7 +11,7 @@ tags: ["核心", "参数"]
 
 ## 示例
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

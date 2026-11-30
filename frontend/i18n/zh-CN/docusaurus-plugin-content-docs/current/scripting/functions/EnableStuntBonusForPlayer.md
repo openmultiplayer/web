@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     EnableStuntBonusForPlayer(playerid, false); // 玩家连接时禁用其特技奖励

@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: این کالبک با استارت شدن gamemode فعال می شود.
-tags: []
+tags: ["gamemode"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -21,7 +21,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode start shod!");
@@ -31,7 +31,7 @@ public OnGameModeInit()
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::tip
 

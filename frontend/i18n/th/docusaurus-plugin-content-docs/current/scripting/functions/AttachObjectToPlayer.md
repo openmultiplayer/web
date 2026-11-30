@@ -2,7 +2,7 @@
 title: AttachObjectToPlayer
 sidebar_label: AttachObjectToPlayer
 description: Attach an object to a player.
-tags: ["player"]
+tags: ["object", "player"]
 ---
 
 ## คำอธิบาย
@@ -26,7 +26,7 @@ This function always returns **0**.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new myobject;
 myobject = CreateObject(19341, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
 AttachObjectToPlayer(myobject, playerid, 1.5, 0.5, 0.0, 0.0, 1.5, 2);

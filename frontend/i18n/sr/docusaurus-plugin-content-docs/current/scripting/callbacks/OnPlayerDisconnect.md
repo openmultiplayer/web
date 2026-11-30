@@ -32,7 +32,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

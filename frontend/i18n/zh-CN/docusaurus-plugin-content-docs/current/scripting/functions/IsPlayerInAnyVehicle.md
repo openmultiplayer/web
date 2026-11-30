@@ -21,7 +21,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/invehicle", true) == 0)

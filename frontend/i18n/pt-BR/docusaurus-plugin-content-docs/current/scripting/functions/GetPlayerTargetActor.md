@@ -22,7 +22,7 @@ O ID do ator alvo ou `INVALID_ACTOR_ID` se não houver nenhum.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -34,7 +34,7 @@ public OnPlayerUpdate(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

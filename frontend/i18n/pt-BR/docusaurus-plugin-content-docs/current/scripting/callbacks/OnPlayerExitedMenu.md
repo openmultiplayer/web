@@ -19,7 +19,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, 1); // Descongela o jogador quando ele sai do menu

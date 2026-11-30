@@ -22,7 +22,7 @@ Destroy a 3D text label that was created using CreatePlayer3DTextLabel.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new PlayerText3D:labelid = CreatePlayer3DTextLabel(...);
 
 // Later...

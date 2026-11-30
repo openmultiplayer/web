@@ -20,7 +20,7 @@ The float from the specified player variable
 
 ## Examples
 
-```c
+```pawn
 LoadPlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -34,7 +34,7 @@ LoadPlayerPos(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

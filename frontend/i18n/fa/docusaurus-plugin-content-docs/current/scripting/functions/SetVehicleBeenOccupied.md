@@ -26,7 +26,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetVehicleBeenOccupied(vehicleid, true);
 ```
 

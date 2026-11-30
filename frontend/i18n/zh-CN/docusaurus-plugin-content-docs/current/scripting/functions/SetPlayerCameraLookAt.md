@@ -25,12 +25,12 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 320.0, 50.0, 170.0);
 SetPlayerCameraLookAt(playerid, 324.34, 54.122, 173.35);
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

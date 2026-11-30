@@ -21,7 +21,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/friendly", true))
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 如果 NPC 同时在瞄准和射击，这将停止两者
 - NPC 在停止瞄准后将回到正常姿态

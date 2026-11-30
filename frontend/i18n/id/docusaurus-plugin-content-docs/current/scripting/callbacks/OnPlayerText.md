@@ -20,7 +20,7 @@ Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai 1 a
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

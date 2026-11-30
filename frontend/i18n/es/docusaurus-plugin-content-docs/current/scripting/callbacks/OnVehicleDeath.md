@@ -19,7 +19,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -29,7 +29,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

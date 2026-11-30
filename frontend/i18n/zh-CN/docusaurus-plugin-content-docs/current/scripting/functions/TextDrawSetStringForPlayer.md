@@ -24,7 +24,7 @@ tags: ["文本绘图"]
 
 ## 示例代码
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

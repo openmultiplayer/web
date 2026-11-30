@@ -13,7 +13,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // 车辆ID从1开始计数

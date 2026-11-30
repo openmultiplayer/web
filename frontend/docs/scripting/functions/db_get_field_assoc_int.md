@@ -26,7 +26,7 @@ Retrieved value as an integer.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -61,7 +61,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -112,7 +112,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

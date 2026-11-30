@@ -2,7 +2,7 @@
 title: GameTextForAll
 sidebar_label: GameTextForAll
 description: Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za sve igrače.
-tags: []
+tags: ["gametext"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija uvijek returna (vraća) **1**.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Ovaj primjer prikazuje veliki, bijeli tekst koji kaže
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

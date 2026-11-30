@@ -1,7 +1,8 @@
 import { NormalizedSidebarItem } from "@docusaurus/plugin-content-docs/src/sidebars/types.js";
 import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
-import { themes as prismThemes } from "prism-react-renderer";
+import { darkCodeTheme, lightCodeTheme } from "./src/lib/prismThemes";
+import { groupSidebar } from "./src/lib/resourceGroups";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -182,7 +183,8 @@ const config: Config = {
               }
             });
 
-            return items;
+            // Resources, Functions and Callbacks are grouped by topic (src/lib/resourceGroups.ts)
+            return groupSidebar(items, args.docs);
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
@@ -386,7 +388,7 @@ const config: Config = {
           ],
         },
         {
-          title: "More",
+          title: "Links",
           items: [
             {
               label: "Download Launcher",
@@ -405,16 +407,37 @@ const config: Config = {
               to: "/blog",
             },
             {
+              label: "SA-MP",
+              href: "https://sa-mp.mp/",
+            },
+          ],
+        },
+        {
+          title: "Tools",
+          items: [
+            {
               label: "Animations",
               to: "/animations",
             },
             {
-              label: "UID Generator",
-              to: "/uid",
+              label: "Vehicles",
+              to: "/docs/scripting/resources/vehicleid",
             },
             {
-              label: "SA-MP",
-              href: "https://sa-mp.mp/",
+              label: "Model Viewer",
+              href: "https://models.open.mp/",
+            },
+            {
+              label: "Pawn Playground",
+              href: "https://pg.open.mp/",
+            },
+            {
+              label: "Packages",
+              href: "https://packages.open.mp/",
+            },
+            {
+              label: "UID Generator",
+              to: "/uid",
             },
           ],
         },
@@ -425,8 +448,8 @@ const config: Config = {
         ] || copyrightByLocale.en,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: lightCodeTheme,
+      darkTheme: darkCodeTheme,
     },
     algolia: {
       // The application ID provided by Algolia

@@ -2,7 +2,7 @@
 title: SetPlayerAttachedObject
 sidebar_label: SetPlayerAttachedObject
 description: Attach an object to a specific bone on a player.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -33,7 +33,7 @@ Attach an object to a specific bone on a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 3, 1609, 2); //Attach a turtle to the playerid's head, in slot 3
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 #define IsPlayerHoldingObject(%1) IsPlayerAttachedObjectSlotUsed(%1,MAX_PLAYER_ATTACHED_OBJECTS-1)
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -26,7 +26,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -38,7 +38,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 :::note
 

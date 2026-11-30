@@ -2,7 +2,7 @@
 title: SetObjectMaterial
 sidebar_label: SetObjectMaterial
 description: Zamijeni teksturu objekta sa teksturom drugog modela iz igre.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -26,7 +26,7 @@ Zamijeni teksturu objekta sa teksturom drugog modela iz igre.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mycommand", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

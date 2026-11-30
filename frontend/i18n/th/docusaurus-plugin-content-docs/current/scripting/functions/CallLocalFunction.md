@@ -2,7 +2,7 @@
 title: CallLocalFunction
 sidebar_label: CallLocalFunction
 description: Calls a public function from the script in which it is used.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ If the function exists, returns the same as the called function. If the function
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -32,7 +32,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

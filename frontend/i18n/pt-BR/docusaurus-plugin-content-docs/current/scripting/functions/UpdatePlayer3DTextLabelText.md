@@ -22,7 +22,7 @@ Atualiza o texto e a cor do rótulo de texto 3D do jogador
 
 Esta função não retorna nenhum valor específico.
 
-## Notas
+## Bom saber
 
 :::warning
 

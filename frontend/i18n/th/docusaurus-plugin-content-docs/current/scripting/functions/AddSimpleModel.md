@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: Adds a new custom simple object model for download.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -31,7 +31,7 @@ Adds a new custom simple object model for download. The model files will be stor
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

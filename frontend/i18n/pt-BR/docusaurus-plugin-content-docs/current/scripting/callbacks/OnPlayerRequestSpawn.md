@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Chamada quando um jogador tenta spawnar através da seleção de classe pressionando SHIFT ou clicando no botão 'Spawn'.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descrição
@@ -21,7 +21,7 @@ Sempre é chamada primeiro em Filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -33,7 +33,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

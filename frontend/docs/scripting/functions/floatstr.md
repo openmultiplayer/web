@@ -19,7 +19,7 @@ The requested float value.
 
 ## Examples
 
-```c
+```pawn
 new string[4] = "6.9"; // A STRING holding a FLOAT.
 
 new Float:value = floatstr(string);

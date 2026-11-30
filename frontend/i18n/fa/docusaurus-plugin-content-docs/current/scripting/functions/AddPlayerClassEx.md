@@ -32,7 +32,7 @@ tags: ["player", "class"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // بازیکن‌ها می‌توانند spawn شوند به عنوان:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

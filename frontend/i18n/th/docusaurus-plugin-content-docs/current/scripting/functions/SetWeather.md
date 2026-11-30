@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: Set the world weather for all players.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/sandstorm", true))
 {
     SetWeather(19);
@@ -27,7 +27,7 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,7 +2,7 @@
 title: fmatch
 sidebar_label: fmatch
 description: Find a filename matching a pattern.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ Find a filename matching a pattern.
 
 **true** on success, **false** on failure
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

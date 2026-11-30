@@ -23,7 +23,7 @@ Retorna o tempo de recarga padrão em milissegundos ou -1 em caso de erro.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponactualreloadtime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna o tempo de recarga original do jogo para a arma
 - Isso é diferente dos tempos de recarga personalizados definidos com `NPC_SetWeaponReloadTime`

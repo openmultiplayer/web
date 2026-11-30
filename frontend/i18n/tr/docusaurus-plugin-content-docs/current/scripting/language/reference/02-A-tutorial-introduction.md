@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Öğretici girişi
 
 ---
@@ -8,7 +12,7 @@ Neredeyse her bilgisayar dilindeki ilk program, genellikle basit bir dize yazdı
 
 Listeleme: hello.p
 
-```c
+```pawn
 main()
     printf "Hello  world\n"
 ```
@@ -37,14 +41,14 @@ C dilini biliyorsanız, yukarıdaki örneğin C/C++'daki eşdeğeri gibi görün
 
 Listeleme: hello.p — C tarzı
 
-```c
+```pawn
 main()
 {
     printf("Hello world\n");
 }
 ```
 
-```c
+```pawn
 #include <console>
 
 main()
@@ -82,7 +86,7 @@ Bazı ortamlarda metin çıktısı almadan önce ekran veya terminalin etkinleş
 
 Listeleme: gcd.p
 
-```c
+```pawn
 /* iki değerin en büyük ortak bölenini Euclides'in algoritması kullanarak hesaplar */
 
 main()
@@ -155,7 +159,7 @@ Pawn, tek bir hücre boyutunda basit değişkenlerin yanı sıra birçok hücre/
 
 Listeleme: sieve.p
 
-```c
+```pawn
 /* "Eratosthenes" süzgeci kullanarak 100'den küçük tüm asal sayıları yazdırır */
 
 main()
@@ -202,7 +206,7 @@ Fibonacci dizisi, Pisa'lı Leonardo "Fibonacci" tarafından bulunan, 13. yüzyı
 
 Listeleme: fib.p
 
-```c
+```pawn
 /*  Fibonacci  sayılarını  iterasyonla  hesaplama  */
 
 main()
@@ -270,7 +274,7 @@ Aşağıda, (proleptik) Gregoryen takvimindeki bir tarihten Julian Gün numaras�
 
 Listeleme: julian.p
 
-```c
+```pawn
 /* Bir tarihten Julian Gün numarasını ve tersini hesaplar */
 
 main()
@@ -372,7 +376,7 @@ Rasyonel sayılar, ya kayan noktalı ya da sabit noktalı sayılar olarak uygula
 
 Listeleme: c2f.p
 
-```c
+```pawn
 main()
 {
     new  Rational:  Celsius
@@ -420,7 +424,7 @@ En basit şifreleme şemalarından biri "ROT13" olarak adlandırılır - aslınd
 
 Listeleme: rot13.p
 
-```c
+```pawn
 /* Basit şifreleme, ROT13 kullanılarak */
 
 main()
@@ -464,7 +468,7 @@ Son olarak, main fonksiyonundaki son printf'in nasıl çalıştığına dikkat e
 
 Dize ve dizilerle ilgili olarak, aşağıda bir dizeyi ayrı kelimelere bölen ve sayan basit bir program bulunmaktadır. Bu, pawn dilinin birkaç yeni özelliğini gösteren basit bir programdır.
 
-```c
+```pawn
 /*  kelime sayacı: kullanıcının girdiği bir dizideki kelimeleri say */
 
 main()
@@ -535,7 +539,7 @@ Tip belirtilmemiş bir dilde, aynı dizideki bazı öğelere diğer öğelerden 
 Numaralandırmaları ve dizileri gösteren örnek, önceki pawn programlarından daha uzundur ve ayrıca küresel değişkenler ve adlandırılmış parametreler gibi diğer bazı özellikleri de gösterir.
 Listeleme: queue.p
 
-```c
+```pawn
 /* Öncelikli sıra (basit metin dizileri için) */
 
 enum message
@@ -662,7 +666,7 @@ Aşağıda, belirli bir başlangıç noktasından belirli bir sayıda adımda ul
 
 Listeleme: set.p
 
-```c
+```pawn
 /* Bit işlemlerini kullanarak küme işlemleri */
 
 main()
@@ -728,7 +732,7 @@ Kümelerle çalışırken karşımıza çıkan tipik bir görev, kümedeki elema
 
 Bit sayma işlevi için basit bir işlev
 
-```c
+```pawn
 bitcount(set)
 {
     new count = 0
@@ -743,7 +747,7 @@ bitcount(set)
 
 İyileştirilmiş bit sayma işlevi için liste
 
-```c
+```pawn
 bitcount(set)
 {
     new count = 0
@@ -799,7 +803,7 @@ Ters Lehçe Notasyonu hesap makinesi için ana program aşağıda:
 
 Listeleme: rpn.p
 
-```c
+```pawn
 /* basit bir Ters Lehçe Notasyonu hesap makinesi */
 #include strtok
 #include stack
@@ -822,7 +826,7 @@ Main fonksiyonu önce bir mesaj kutusu oluşturur ve kullanıcının girdiği bi
 
 Listeleme: rpnparse.inc
 
-```c
+```pawn
 /* ana rpn ayrıştırıcı ve leksikal analiz, Ters Lehçe Notasyonu hesap makinesinin bir parçası */
 #include <rational>
 #include <string>
@@ -928,7 +932,7 @@ burada word 20 hücrelik bir dizi ve field 22 hücrelik bir dizidir. Ancak t_wor
 
 Listeleme: strtok.inc
 
-```c
+```pawn
 /* bir dizeden kelimeleri çıkart (kelimeler boşluklarla ayrılmalıdır) */
 #include <string>
 
@@ -968,7 +972,7 @@ Ters Lehçe Notasyonunun avantajlarından bahsederken, bir yığın algoritmayı
 
 Listeleme: stack.inc
 
-```c
+```pawn
 /* stack functions, part of the RPN calculator */
 #include <rational>
 
@@ -1037,7 +1041,7 @@ Pawn, standart bir kütüphane belirtmez, bu nedenle bir uygulamada printf ve ge
 
 Listeleme: turtle.p
 
-```c
+```pawn
 @keypressed(key)
 {
     /* mevcut konumu al */
@@ -1088,7 +1092,7 @@ Betiğin, "datagram" gönderme ve alma için yerel ve genel işlevleri sağlamak
 
 Listeleme: chat.p
 
-```c
+```pawn
 #include <datagram>
 
 @receivestring(const message[], const source[])
@@ -1162,7 +1166,7 @@ Aşağıdaki betik, önceki durum diyagramını (tek, anonim otomat olarak) uygu
 
 Listeleme: comment.p
 
-```c
+```pawn
 /* Yorumları etkileşimli olarak ayrıştır, olaylar ve bir durum makinesi kullanır */
 
 main()
@@ -1262,7 +1266,7 @@ Pawn dilindeki uygulamada, olay fonksiyonları şimdi her zaman bir durum deği�
 
 Listeleme: traffic.p
 
-```c
+```pawn
 /* trafik lambası senkronizatörü, olay tabanlı bir modelde durumları kullanır */
 #include <time>
 
@@ -1325,7 +1329,7 @@ Pawn, bir durum sınıflandırıcısı ile bildirilen değişkenleri kullanarak 
 
 Listeleme: traffic2.p
 
-```c
+```pawn
 /* Daha gerçekçi bir trafik lambası senkronizatörü, acil araçlar için bir "geçersiz kılma" içerir
 */
 
@@ -1482,7 +1486,7 @@ Aşağıdaki örnek, birkaç işleve sahip basit bir betikte belgeleme yorumlar�
 
 Listeleme: weekday.p
 
-```c
+```pawn
 /**
 * Bu program, bir tarihe dayalı olarak haftanın gününü hesaplamak için Zeller'ın kongruans algoritmasını gösterir.
 */

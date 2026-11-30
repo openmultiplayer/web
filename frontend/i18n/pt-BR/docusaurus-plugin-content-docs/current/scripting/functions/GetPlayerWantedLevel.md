@@ -20,7 +20,7 @@ O nível de procurado do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/getmywantedlevel", true) == 0)

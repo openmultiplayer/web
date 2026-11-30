@@ -20,7 +20,7 @@ tags: ["ip address"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // اگر رمز عبور اشتباه وارد کردند
@@ -31,7 +31,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

@@ -19,7 +19,7 @@ Este callback é chamado quando um NPC inicia a reprodução de um arquivo grava
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCPlaybackStart(npcid, recordid)
 {
     printf("[NPC] NPC %d started playback (record: %d)", npcid, recordid);
@@ -39,7 +39,7 @@ public OnNPCPlaybackStart(npcid, recordid)
 }
 
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado imediatamente quando `NPC_StartPlayback` é executado com sucesso
 - O `recordid` corresponde ao arquivo de registro carregado

@@ -20,7 +20,7 @@ Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai **1
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

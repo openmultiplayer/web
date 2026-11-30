@@ -20,7 +20,7 @@ Her zaman öncelikle filterscriptlerde çalışır ve **1** değerini döndürme
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/yardim", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

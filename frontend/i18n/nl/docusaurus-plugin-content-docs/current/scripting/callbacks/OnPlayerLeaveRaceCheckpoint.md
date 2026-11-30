@@ -19,7 +19,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     printf("Player %d left a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

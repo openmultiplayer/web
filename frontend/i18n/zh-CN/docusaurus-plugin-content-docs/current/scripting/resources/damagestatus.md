@@ -25,7 +25,7 @@ description: 车辆损坏状态信息及代码示例
 
 为了方便处理这些状态，以下提供了一些编码和解码函数：
 
-```c
+```pawn
 // 车身面板
 decode_panels(panels, &front_left_panel, &front_right_panel, &rear_left_panel, &rear_right_panel, &windshield, &front_bumper, &rear_bumper)
 {

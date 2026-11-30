@@ -2,7 +2,7 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: Dobij boolean vrijednost server varijable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Vrijednost navedene varijable poslužitelja. 0 ako navedena varijabla servera ni
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetServerVarAsBool("query");
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

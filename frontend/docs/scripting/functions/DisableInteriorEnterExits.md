@@ -15,7 +15,7 @@ This function always returns **true**.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableInteriorEnterExits();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

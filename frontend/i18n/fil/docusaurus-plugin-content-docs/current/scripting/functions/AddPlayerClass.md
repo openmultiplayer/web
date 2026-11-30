@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Nagdaragdag ng klase sa pagpili ng klase.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
@@ -31,7 +31,7 @@ Ang **ID ng klase** na kakadagdag lang.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Maaaring mag-spawn ang mga manlalaro gamit ang CJ skin (0) o The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

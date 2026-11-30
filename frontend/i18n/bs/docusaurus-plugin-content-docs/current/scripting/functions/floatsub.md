@@ -2,7 +2,7 @@
 title: floatsub
 sidebar_label: floatsub
 description: Oduzima jedan float od drugog.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Razlika između dva data floata.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5, Float:Number2 = 2; //Deklarira dva floats, Number1 (5) i Number2 (2)

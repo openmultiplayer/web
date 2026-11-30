@@ -28,7 +28,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new
     Float:x,
     Float:y,
@@ -37,7 +37,7 @@ new
 GetVehicleRotation(vehicleid, x, y, z);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

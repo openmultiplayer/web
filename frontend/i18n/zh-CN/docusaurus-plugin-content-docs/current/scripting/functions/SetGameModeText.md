@@ -20,7 +20,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetGameModeText("Team Deathmatch");
@@ -30,7 +30,7 @@ public OnGameModeInit()
 
 <br />
 
-```c
+```pawn
 #define GAME_MODE_VERSION "1.5.0"
 
 public OnGameModeInit()

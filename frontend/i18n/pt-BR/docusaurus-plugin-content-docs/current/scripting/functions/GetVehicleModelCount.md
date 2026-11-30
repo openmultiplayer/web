@@ -20,7 +20,7 @@ Obtém a contagem de modelos de um modelo de veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateVehicle(560, 2112.7607, -1308.3751, 23.6797, 90.0000, -1, -1, 100);

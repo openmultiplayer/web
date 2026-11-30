@@ -20,7 +20,7 @@ The cosine of the value entered.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The cosine from 90° is %.0f", floatcos(90.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

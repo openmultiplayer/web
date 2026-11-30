@@ -2,7 +2,7 @@
 title: GetObjectRot
 sidebar_label: GetObjectRot
 description: Use this function to get the objects current rotation.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The object's rotation is stored in the referenced variables, not in the return v
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:RotX, Float:RotY, Float:RotZ;
 GetObjectRot(objectid, RotX, RotY, RotZ);
 ```

@@ -21,7 +21,7 @@ tags: ["拾取物"]
 
 ## 示例代码
 
-```c
+```pawn
 new g_Pickup; // 全局拾取物存储变量
 
 public OnGameModeInit()

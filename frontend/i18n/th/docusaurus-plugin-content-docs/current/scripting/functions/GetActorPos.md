@@ -2,7 +2,7 @@
 title: GetActorPos
 sidebar_label: GetActorPos
 description: Get the position of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -32,7 +32,7 @@ The actor's position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

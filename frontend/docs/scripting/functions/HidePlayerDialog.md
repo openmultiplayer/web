@@ -23,7 +23,7 @@ Hides any dialog the player may currently be able to see.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsAccountRegistered(playerid)) // Imaginary function to check if the player name is registered

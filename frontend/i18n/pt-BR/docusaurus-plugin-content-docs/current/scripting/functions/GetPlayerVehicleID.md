@@ -21,7 +21,7 @@ ID do veículo ou **0** se não estiver em um veículo
 
 ## Exemplos
 
-```c
+```pawn
 // Adiciona 10x Nitro se o jogador estiver em um carro. Pode ser chamado em um comando.
 new vehicleId = GetPlayerVehicleID(playerid);
 if (vehicleId != 0)

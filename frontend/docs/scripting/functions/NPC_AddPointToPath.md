@@ -25,7 +25,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/addpatrolpos", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## Notes
+## Good to know
 
 - Points are added sequentially to form the path route
 - The `stopRange` parameter defines how close the NPC needs to get before moving to the next point

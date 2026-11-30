@@ -24,7 +24,7 @@ handle فایل رو برمیگردونه. این handle برای خوندن و 
 
 **حالت io_read:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "read only" باز کن
 new File:handle = fopen("file.txt", io_read);
 
@@ -56,7 +56,7 @@ else
 
 **حالت io_write:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "write only" باز کن
 new File:handle = fopen("file.txt", io_write);
 
@@ -83,7 +83,7 @@ else
 
 **حالت io_readwrite:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "read and write" باز کن
 
 new File:handle = fopen("file.txt", io_readwrite);
@@ -122,7 +122,7 @@ else
 
 **حالت io_append:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "append only" باز کن
 new File:handle = fopen("file.txt", io_append);
 
@@ -144,7 +144,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

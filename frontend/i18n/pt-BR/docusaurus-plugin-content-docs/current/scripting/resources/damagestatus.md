@@ -2,6 +2,7 @@
 title: Status de Dano
 sidebar_label: Status de Dano
 description: Informações sobre o status de dano de veículos e código de exemplo.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -25,7 +26,7 @@ Por exemplo, o status dos pneus armazena 4 bits para os 4 pneus. O valor é 1 se
 
 Para facilitar o trabalho com esses valores, existem algumas funções de codificação e decodificação abaixo.
 
-```c
+```pawn
 //Painéis
 decode_panels(panels, &front_left_panel, &front_right_panel, &rear_left_panel, &rear_right_panel, &windshield, &front_bumper, &rear_bumper)
 {

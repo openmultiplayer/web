@@ -21,7 +21,7 @@ tags: ["npc", "近战攻击", "战斗风格"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmeleeattacking", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 在近战攻击动画期间返回 true
 - 近战攻击通过 NPC_MeleeAttack 启动

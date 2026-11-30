@@ -18,7 +18,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 if (IsAdminTeleportAllowed())
 {
     // 执行相关操作

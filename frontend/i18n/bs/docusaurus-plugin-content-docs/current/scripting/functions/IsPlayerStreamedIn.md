@@ -22,14 +22,14 @@ Provjerava ako je igrač učitan u klijent drugog igrača.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
     SendClientMessage(playerid, -1, "ID 0 te može vidjeti.");
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

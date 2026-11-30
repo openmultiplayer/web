@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Bu geri çağırma, bir oyuncu ShowPlayerDialog kullanılarak gösterilen bir dialoga yanıt verdiğinde tetiklenir.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Açıklama
@@ -25,7 +25,7 @@ Filterscriptler içerisinde 1 olarak döndürmek diğer filterscripts'lerin bunu
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Dialog ID'sini tanımlayalım.
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // Tekrar dialog ID'sini tanımlıyoruz.
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Herhangi bir komutun veya eventin içerisine yerleştirelim.
@@ -120,7 +120,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Herhangi bir komutun veya eventin içerisine yerleştirelim.
@@ -152,7 +152,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

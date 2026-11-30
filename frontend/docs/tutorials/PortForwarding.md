@@ -2,6 +2,7 @@
 title: Port Forwarding
 sidebar_label: Port Forwarding
 description: Server port forwarding tutorial.
+tags: ["tutorial", "server", "networking"]
 ---
 
 **Welcome to the Port Forward tutorial!**

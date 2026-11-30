@@ -25,7 +25,7 @@ Check if a vehicle is dead.
 
 ## Examples
 
-```c
+```pawn
 if (IsVehicleDead(vehicleid))
 {
     // Vehicle is dead

@@ -26,7 +26,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcplaynode ", true, 13))
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 节点是来自游戏节点文件的预定义导航点（ID 0-63）
 - 节点在使用前必须通过 `NPC_OpenNode` 打开

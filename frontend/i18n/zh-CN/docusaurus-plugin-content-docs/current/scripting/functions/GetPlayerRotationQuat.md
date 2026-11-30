@@ -29,7 +29,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -39,7 +39,7 @@ new
 GetPlayerRotationQuat(playerid, w, x, y, z);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

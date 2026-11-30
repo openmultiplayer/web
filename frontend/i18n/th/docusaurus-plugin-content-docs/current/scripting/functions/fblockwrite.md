@@ -2,7 +2,7 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: Write data to a file in binary format, while ignoring line brakes and encoding.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -56,7 +56,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

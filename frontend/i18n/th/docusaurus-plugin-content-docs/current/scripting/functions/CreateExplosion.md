@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: Create an explosion at the specified coordinates.
-tags: []
+tags: ["explosion"]
 ---
 
 ## คำอธิบาย
@@ -23,7 +23,7 @@ This function always returns **1**, even when the explosion type and/or radius v
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // Get the player's position
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

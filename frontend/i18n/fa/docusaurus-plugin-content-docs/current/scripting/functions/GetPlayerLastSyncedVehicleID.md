@@ -29,7 +29,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new vehicleid = GetPlayerLastSyncedVehicleID(playerid);
 ```
 

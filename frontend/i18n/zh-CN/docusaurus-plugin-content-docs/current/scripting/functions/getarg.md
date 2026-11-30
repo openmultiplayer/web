@@ -20,7 +20,7 @@ tags: ["核心", "参数"]
 
 ## 示例代码
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));  // 获取第四个参数的值

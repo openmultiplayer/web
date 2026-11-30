@@ -21,7 +21,7 @@ Menghancurkan item yang dibuat dengan [CreatePickup](CreatePickup).
 
 ## Contoh
 
-```c
+```pawn
 new g_PickupArmour;
 
 // Buat item untuk armor.

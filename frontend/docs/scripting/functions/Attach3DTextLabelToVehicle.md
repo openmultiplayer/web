@@ -23,7 +23,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new
     Text3D:gVehicle3dText[MAX_VEHICLES], // Creating the TextLabel for later use
     gVehicleId;

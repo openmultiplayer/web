@@ -27,7 +27,7 @@ This function does not return any specific values.
 
 ## Example
 
-```c
+```pawn
 SetMyPos(0.0, 0.0, 3.0);
 ```
 

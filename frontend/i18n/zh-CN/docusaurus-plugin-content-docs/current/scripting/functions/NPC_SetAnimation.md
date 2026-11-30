@@ -28,7 +28,7 @@ tags: ["npc", "动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setdance", true))
@@ -56,7 +56,7 @@ public ClearNPCAnimations(playerid, npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 动画 ID 对应 GTA San Andreas 动画索引
 - 使用 `NPC_ApplyAnimation` 通过库名和名称设置动画

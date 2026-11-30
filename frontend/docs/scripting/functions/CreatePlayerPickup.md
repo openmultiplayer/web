@@ -27,7 +27,7 @@ The ID of the created player-pickup, **-1** on failure (pickup max limit).
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // Create a variable to store the player-pickup ID in
 
 public OnPlayerConnect(playerid)
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -21,7 +21,7 @@ Ligue ou desligue a sirene de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 SetVehicleParamsSirenState(vehicleid, true);
 ```
 ## Funções Relacionadas

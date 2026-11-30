@@ -2,7 +2,7 @@
 title: SetPlayerCameraPos
 sidebar_label: SetPlayerCameraPos
 description: Sets the camera to a specific position for a player.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -24,11 +24,11 @@ Sets the camera to a specific position for a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

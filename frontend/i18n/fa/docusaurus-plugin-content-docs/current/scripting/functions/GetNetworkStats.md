@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: آمار شبکه سرور رو برمیگردونه و تو یه رشته ذخیره می‌کنه.
-tags: []
+tags: ["network monitoring"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -24,7 +24,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/netstats"))

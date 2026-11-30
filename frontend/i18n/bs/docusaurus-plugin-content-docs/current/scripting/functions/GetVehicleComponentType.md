@@ -19,7 +19,7 @@ ID slota za komponentu navedene komponente ili **-1** ako je komponenta nevaljan
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new

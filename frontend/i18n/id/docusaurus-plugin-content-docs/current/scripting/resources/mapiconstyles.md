@@ -2,6 +2,7 @@
 id: mapiconstyles
 title: Gaya Ikon Peta
 description: Daftar Gaya Ikon Peta
+tags: ["map icon"]
 ---
 
 | ID  | Konstanta                 | Ada penanda cekpoin? | Jangkauan radar peta                           |

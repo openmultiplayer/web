@@ -20,7 +20,7 @@ Este întotdeauna numit primul în filterscript-uri, astfel încât returnarea *
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ajutor", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

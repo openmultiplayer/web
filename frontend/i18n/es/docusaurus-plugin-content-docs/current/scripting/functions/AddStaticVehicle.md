@@ -27,7 +27,7 @@ El ID del vehículo creado (entre 1 y MAX_VEHICLES).
 
 ## Ejemplos
 
-```c
+```pawn
 public OnGameModeInit() {
     // Añadir un Hydra al juego
     AddStaticVehicle(520, 2109.1763, 1503.0453, 32.2887, 82.2873, 0, 1);

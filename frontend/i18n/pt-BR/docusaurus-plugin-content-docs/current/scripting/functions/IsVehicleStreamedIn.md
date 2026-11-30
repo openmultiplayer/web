@@ -23,7 +23,7 @@ Verifica se um veículo foi transmitido para um jogador. Apenas veículos próxi
 
 ## Exemplos
 
-```c
+```pawn
 new streamedVehicleCount;
 
 for (new i = 1; i < MAX_VEHICLES; i++)

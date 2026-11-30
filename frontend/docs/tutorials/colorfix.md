@@ -2,6 +2,7 @@
 title: "Color Fix"
 sidebar_label: "Color Fix"
 description: A basic script to add more player colours.
+tags: ["tutorial", "player", "color"]
 ---
 
 This tutorial is to be used with [GetPlayerColor](../scripting/functions/GetPlayerColor), if you do not use [SetPlayerColor](../scripting/functions/SetPlayerColor) in your script when players connect.

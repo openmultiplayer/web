@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Apply an animation to a player.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## คำอธิบาย
@@ -28,11 +28,11 @@ This function always returns **1**, even if the player specified does not exist,
 
 ## ตัวอย่าง
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -21,7 +21,7 @@ Returns true if the player is in driveby mode, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 if (IsPlayerInDriveByMode(playerid))
 {
     // do something

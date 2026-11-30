@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: Set the gravity for all players.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function always returns **1**, even when it fails to execute if the gravity
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Set moon-like gravity
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

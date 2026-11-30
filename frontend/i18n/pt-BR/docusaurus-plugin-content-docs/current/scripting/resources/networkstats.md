@@ -2,7 +2,7 @@
 title: Network Stats
 sidebar_label: Network Stats
 description: "Informações vistas ao manter pressionado F5 quando conectado a um servidor."
-tags: []
+tags: ["network monitoring"]
 ---
 
 

@@ -2,7 +2,7 @@
 title: RedirectDownload
 sidebar_label: RedirectDownload
 description: Preusmjerite preuzimanje prilagođenog AddCharModel ili AddSimpleModel uređaja na određenu HTTP web stranicu.
-tags: []
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 :::warning
@@ -29,7 +29,7 @@ Preusmjerite preuzimanje prilagođenog [AddCharModel](AddCharModel) ili [AddSimp
 
 ## Primjer upotrebe iz dl_redirect filterskripte
 
-```c
+```pawn
 new baseurl[] = "https://assets.open.mp";
 
 public OnPlayerRequestDownload(playerid, type, crc)

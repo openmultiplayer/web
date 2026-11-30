@@ -31,7 +31,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 添加一架九头蛇战斗机（520），无人驾驶15秒后重生

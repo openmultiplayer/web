@@ -22,7 +22,7 @@ Provjerava ako je vozilo učitano za igrača. Samo vozila u blizini su učitana 
 
 ## Primjeri
 
-```c
+```pawn
 new streamedVehicleCount;
 
 for (new v = 1; v <= MAX_VEHICLES; v++)

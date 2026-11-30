@@ -26,13 +26,13 @@ tags: ["object", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new vehicleid = GetPlayerVehicleID(playerid);
 AttachObjectToVehicle(objectid, vehicleid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

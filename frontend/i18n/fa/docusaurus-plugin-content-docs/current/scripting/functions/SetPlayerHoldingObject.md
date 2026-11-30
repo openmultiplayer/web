@@ -27,7 +27,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerHoldingObject(playerid, 1609, 2); //ye turtle ro be sar e player vasl kon!
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

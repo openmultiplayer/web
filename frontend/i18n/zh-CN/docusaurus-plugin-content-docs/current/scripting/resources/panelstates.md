@@ -46,7 +46,7 @@ description: 关于字节存储结构及其对应面板状态位的技术说明
 
 移除汽车前保险杠并保持其他部件状态不变：
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

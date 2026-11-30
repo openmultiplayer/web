@@ -28,7 +28,7 @@ Uključuje/isključuje sudar kamere predmeta igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -41,7 +41,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

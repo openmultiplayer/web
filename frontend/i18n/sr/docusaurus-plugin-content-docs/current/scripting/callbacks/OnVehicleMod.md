@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

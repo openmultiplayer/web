@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Apelat atunci când un jucător schimbă clasa la selecția clasei (și când apare prima dată selecția clasei).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descriere
@@ -20,7 +20,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

@@ -24,7 +24,7 @@ Set a player's position.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Teleports players to the center of San Andreas when they type /middle
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

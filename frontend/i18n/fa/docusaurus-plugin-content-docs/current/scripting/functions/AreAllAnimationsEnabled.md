@@ -19,7 +19,7 @@ false: غیرفعال.
 
 ## مثال‌ها
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // کاری انجام دهید

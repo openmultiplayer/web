@@ -19,14 +19,14 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 // 显示玩家当前视角缩放级别
 new string[128];
 format(string, sizeof(string), "你的视角缩放级别: %f", GetPlayerCameraZoom(playerid));
 SendClientMessage(playerid, -1, string);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

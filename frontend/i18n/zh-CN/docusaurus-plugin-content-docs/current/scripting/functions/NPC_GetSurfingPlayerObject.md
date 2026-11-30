@@ -21,7 +21,7 @@ tags: ["npc", "冲浪"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingplayerobject", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 未在任何玩家物体上冲浪则返回 INVALID_OBJECT_ID
 - 此函数仅检查玩家特定物体，不检查全局物体

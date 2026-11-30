@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: This callback is called when a player responds to a dialog shown using ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Deskripsyon
@@ -25,7 +25,7 @@ Lagi itong na cacall una sa mga filterscript kaya kapag nag return ng 1 binobloc
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Dito ilalagay ang ID ng isang dialog
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // Panagalawang halimbawa
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // Pangatlong halimbawa
 #define DIALOG_WEAPONS 3
 
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // Pangatlong halimbawa pero ibang paraan at ibang mga baril
 #define DIALOG_WEAPONS 3
 
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 

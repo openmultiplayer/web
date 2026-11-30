@@ -2,7 +2,7 @@
 title: GetObjectPos
 sidebar_label: GetObjectPos
 description: Get the position of an object.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -24,7 +24,7 @@ Get the position of an object.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetObjectPos(objectid, x, y, z);
 ```

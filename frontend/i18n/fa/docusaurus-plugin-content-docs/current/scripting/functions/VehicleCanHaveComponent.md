@@ -24,7 +24,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 if (VehicleCanHaveComponent(GetVehicleModel(vehicleid), 1010))

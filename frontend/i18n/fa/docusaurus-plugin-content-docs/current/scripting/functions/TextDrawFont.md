@@ -26,7 +26,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /*
     TEXT_DRAW_FONT_0
     TEXT_DRAW_FONT_1
@@ -46,7 +46,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

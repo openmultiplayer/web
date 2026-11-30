@@ -21,7 +21,7 @@ Checks if a player is connected (if an ID is taken by a connected player).
 
 ## Examples
 
-```c
+```pawn
 KillPlayer(playerid)
 {
     if (!IsPlayerConnected(playerid))
@@ -35,7 +35,7 @@ KillPlayer(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

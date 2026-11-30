@@ -22,7 +22,7 @@ Postavite virtualni svijet igrača. Mogu vidjeti samo one igrače i vozila koji 
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/world3", true) == 0)
 {
     SetPlayerVirtualWorld(playerid, 3);
@@ -30,7 +30,7 @@ if (strcmp(cmdtext, "/world3", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -21,7 +21,7 @@ Returns the virtual world ID of the pickup.
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

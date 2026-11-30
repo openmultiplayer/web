@@ -22,7 +22,7 @@ Returns the player-textdraw shadow size.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

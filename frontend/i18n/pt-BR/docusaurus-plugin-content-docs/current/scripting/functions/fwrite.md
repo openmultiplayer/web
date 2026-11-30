@@ -21,7 +21,7 @@ O comprimento da string escrita como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente escrita"
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 new File:handle = fopen("file.txt");
 
@@ -79,7 +79,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 
@@ -100,7 +100,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

@@ -24,7 +24,7 @@ Set the skin of the actor.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

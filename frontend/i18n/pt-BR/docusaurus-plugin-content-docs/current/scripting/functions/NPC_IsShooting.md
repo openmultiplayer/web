@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver disparando, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkshooting", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true somente durante a ação de filmagem real
 - NPCs deve ter arma e munição para atirar

@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Cria um objeto em coordenadas especificadas no mundo do jogo.
-tags: []
+tags: ["object"]
 ---
 
 ## Descrição
@@ -26,7 +26,7 @@ O ID do objeto que foi criado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // O objeto será renderizado em sua distância padrão.
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -22,7 +22,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new streamedVehicleCount; // 已加载车辆计数器
 
 // 遍历所有车辆ID

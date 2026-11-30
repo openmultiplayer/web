@@ -21,11 +21,11 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 SetMyFacingAngle(0); // NPC面朝北方
 ```
 
-```c
+```pawn
        北 (0)
           |
 (90) 西 - - 东 (270)

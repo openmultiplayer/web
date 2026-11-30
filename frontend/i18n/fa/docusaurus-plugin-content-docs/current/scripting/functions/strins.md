@@ -22,7 +22,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Add an [AFK] tag to the start of players' names
 // ye [AFK] tag be aval-e esm-e player-ha ezafe kon
 new playerName[MAX_PLAYER_NAME];

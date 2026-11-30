@@ -2,7 +2,7 @@
 title: GetPlayerCameraUpVector
 sidebar_label: GetPlayerCameraUpVector
 description: This function returns the vector, that points to the upside of the camera's view, or, in other words, to the middle top of your screen.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function returns the vector, that points to the upside of the camera's view
 
 The position is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

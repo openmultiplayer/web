@@ -27,7 +27,7 @@ Sempre é chamada primeiro em Filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -42,7 +42,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -11,7 +11,7 @@ Koristi standardnu animaciju hodanja igrača (animacija CJ kože) umjesto prilag
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims();
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

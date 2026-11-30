@@ -22,7 +22,7 @@ Retorna `true` se NPC for transmitido para pelo menos um jogador, caso contrári
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkanystreamedin", true))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Um NPC é transmitido quando está dentro do alcance de streaming de um jogador
 

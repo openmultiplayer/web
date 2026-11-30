@@ -22,7 +22,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -50,7 +50,7 @@ public ClearNPCAnimations(playerid, npcid)
 }
 
 ```
-## Notas
+## Bom saber
 
 - Esta função interrompe todas as animações em reprodução, incluindo as em loop
 - O NPC retornará à sua posição inativa padrão

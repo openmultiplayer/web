@@ -22,7 +22,7 @@ The function itself doesn't return a specific value. The X, Y and Z velocities a
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/velocity", cmdtext))

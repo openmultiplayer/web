@@ -22,7 +22,7 @@ Remove a component from a vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //remove Nitro from vehicle number 1
 RemoveVehicleComponent(1, 1010);
 ```

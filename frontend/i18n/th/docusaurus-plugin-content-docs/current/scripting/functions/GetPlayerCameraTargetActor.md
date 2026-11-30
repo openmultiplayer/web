@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetActor
 sidebar_label: GetPlayerCameraTargetActor
 description: Allows you to retrieve the ID of the actor the player is looking at (in any).
-tags: ["player"]
+tags: ["player", "camera", "actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ The ID of the actor the player is looking at.
 
 Actors perform a 'hands up' animation when aimed at:
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

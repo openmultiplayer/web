@@ -24,7 +24,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

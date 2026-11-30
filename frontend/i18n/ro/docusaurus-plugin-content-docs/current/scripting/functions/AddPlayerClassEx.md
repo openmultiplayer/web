@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Această funcție este exact aceeași cu funcția AddPlayerClass, cu adăugarea unui parametru de echipă.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descriere
@@ -32,7 +32,7 @@ Această funcție este exact aceeași cu funcția [AddPlayerClass](AddPlayerClas
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn as either:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

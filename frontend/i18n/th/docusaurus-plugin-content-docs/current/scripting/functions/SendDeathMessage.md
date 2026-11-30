@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: Adds a death to the 'killfeed' on the right-hand side of the screen for all players.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function always returns 1, even if the function fails to execute. The funct
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -29,7 +29,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

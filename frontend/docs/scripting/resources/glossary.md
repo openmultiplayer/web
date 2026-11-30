@@ -2,7 +2,7 @@
 title: Glossary
 sidebar_label: Glossary
 description: Glossary of terms
-tags: []
+tags: ["glossary"]
 ---
 
 ## Scripting

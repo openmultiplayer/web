@@ -23,7 +23,7 @@ ID креираног TextDraw-a
 
 ## Примери
 
-```c
+```pawn
 // Ова варијабла служи да садржи ID textdraw-a у себи
 // тако да можемо да га користимо кроз скрипту
 new PlayerText:welcomeText[MAX_PLAYERS];
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

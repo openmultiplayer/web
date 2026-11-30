@@ -22,7 +22,7 @@ tags: ["3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:mylabel;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

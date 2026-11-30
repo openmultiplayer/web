@@ -23,7 +23,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponskill ", true, 16))
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Weapon skill affects accuracy and shooting behavior
 - Skill level ranges from 0 (poor) to 999 (hitman)

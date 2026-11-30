@@ -25,7 +25,7 @@ It is always called first in filterscripts.
 
 **Example 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -61,7 +61,7 @@ In this example you will probably also want to reset `gPlayerCurrentWeapon[playe
 
 **Example 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -87,7 +87,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

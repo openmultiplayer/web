@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: Pročitajte jedan redak iz datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Dužina **niza** (pročitani tekst) kao cijeli broj.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -47,7 +47,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -78,7 +78,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

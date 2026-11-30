@@ -2,7 +2,7 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: Fungsi ini melakukan hal yang sama persis seperti AddStaticPickup, kecuali ia mengembalikan ID pengambilan.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripsi
@@ -24,7 +24,7 @@ ID pickup yang dibuat, -1 saat gagal (batas maksimum pengambilan).
 
 ## Contoh
 
-```c
+```pawn
 new pickup; // Membuat variable untuk menyimpan pickup ID
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ DestroyPickup(pickup); // Contoh penggunaan dari pickup ID.
 pickup = 0; // Variable pickup perlu diatur ulang untuk menghindari konflik kedepannya.
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

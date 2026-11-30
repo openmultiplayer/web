@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: این کالبک هر زمان که NPC یک ClientMessage می‌بیند فرا خوانده می‌شود.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -24,7 +24,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Bank Balance: $0") != -1)

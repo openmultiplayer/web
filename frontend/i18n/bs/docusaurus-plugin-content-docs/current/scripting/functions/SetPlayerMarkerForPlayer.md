@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi da igrač ID 42 vidi igrača ID 1 kao crveni marker (crvenu oznaku na mapi/radaru)
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

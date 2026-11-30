@@ -2,7 +2,7 @@
 title: uuencode
 sidebar_label: uuencode
 description: Kodirajte string u UU dekodirani string.
-tags: []
+tags: ["string", "encryption"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 uuencode(encodedString, normalString, 45);
 ```
 

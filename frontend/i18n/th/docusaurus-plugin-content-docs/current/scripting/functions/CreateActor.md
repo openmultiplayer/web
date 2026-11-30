@@ -2,7 +2,7 @@
 title: CreateActor
 sidebar_label: CreateActor
 description: Create a static 'actor' in the world.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -31,7 +31,7 @@ INVALID_ACTOR_ID (65535) If the actor limit (1000) is reached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new ActorCJ;
 
 public OnGameModeInit()
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

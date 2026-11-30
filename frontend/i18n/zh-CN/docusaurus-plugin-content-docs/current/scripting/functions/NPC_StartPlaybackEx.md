@@ -29,7 +29,7 @@ tags: ["npc", "回放", "录制"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplaybackex ", true, 17))
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 录制必须使用 `NPC_LoadRecord` 预加载
 - 自动卸载可在回放完成后节省内存

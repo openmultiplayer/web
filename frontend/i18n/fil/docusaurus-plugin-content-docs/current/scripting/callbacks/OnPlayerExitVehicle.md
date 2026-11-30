@@ -2,7 +2,7 @@
 title: OnPlayerExitVehicle
 sidebar_label: OnPlayerExitVehicle
 description: This callback is called when a player starts to exit a vehicle.
-tags: []
+tags: ["player", "vehicle"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -32,7 +32,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::warning
 

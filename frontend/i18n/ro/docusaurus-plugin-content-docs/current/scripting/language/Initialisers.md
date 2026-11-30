@@ -1,11 +1,12 @@
 ---
 title: "Cuvant: Initializare"
 sidebar_label: "Cuvant: Initializare"
+tags: ["pawn", "language"]
 ---
 
 ## `const`
 
-```c
+```pawn
 new const
     MY_CONSTANT[] =  {1, 2, 3};
 ```
@@ -18,7 +19,7 @@ Enumerările sunt un sistem foarte util pentru reprezentarea unor grupuri mari d
 
 De departe cea mai obișnuită utilizare este definirea matricei:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -37,7 +38,7 @@ public OnPlayerConnect(playerid)
 
 Aceasta va crea o matrice cu două sloturi pentru fiecare jucător. În cel la care face referire E_MY_ARRAY_MONEY va pune 0 atunci când un jucător se conectează și 5 în E_MY_ARRAY_GUN. Fără o enumere ar arăta astfel:
 
-```c
+```pawn
 new
     gPlayerData[MAX_PLAYERS][2];
 
@@ -50,7 +51,7 @@ public OnPlayerConnect(playerid)
 
 Și așa compilează primul. Acest lucru este OK, cu toate acestea este mai puțin lizibil - pentru ce este slotul 0 și pentru ce este slotul 1? Și este mai puțin flexibil, ce se întâmplă dacă doriți să adăugați un alt spațiu între 0 și 1, trebuie să redenumiți toate 1s-urile în 2s, adăugați-l pe cel nou și să sperați că nu ați pierdut nimic, atunci când veți face doar un enum:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -73,7 +74,7 @@ Recompilați și totul va fi actualizat pentru dvs.
 
 Deci, de unde știe o enumere ce valori să dea lucrurilor? Formatul complet al unei enum este:
 
-```c
+```pawn
 enum NAME (modifier)
 {
     NAME_ENTRY_1 = value,
@@ -85,7 +86,7 @@ enum NAME (modifier)
 
 Oricât de mult este implicat acest lucru. În mod implicit, dacă nu specificați un modificator, acesta devine (+ = 1), aceasta înseamnă că fiecare valoare din enum este ultima valoare din enum + 1, deci pentru:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0,
@@ -96,7 +97,7 @@ enum E_EXAMPLE
 
 Prima valoare (E_EXAMPLE_0) este 0 (implicit dacă nu este specificată nicio altă valoare), deci a doua valoare (E_EXAMPLE_1) este 1 (0 + 1) și a treia valoare (E_EXAMPLE_2) este 2 (1 + 1). Aceasta face ca valoarea E_EXAMPLE 3 (2 + 1), numele enumului să fie și ultima valoare din enum. Dacă schimbăm modificatorul obținem valori diferite:
 
-```c
+```pawn
 enum E_EXAMPLE (+= 5)
 {
     E_EXAMPLE_0,
@@ -107,14 +108,14 @@ enum E_EXAMPLE (+= 5)
 
 In that example every value is the last value + 5 so, starting from 0 again, we get: E_EXAMPLE_0 = 0, E_EXAMPLE_1 = 5, E_EXAMPLE_2 = 10, E_EXAMPLE = 15. If you were to declare an array of:
 
-```c
+```pawn
 new
     gEnumArray[E_EXAMPLE];
 ```
 
 You would get an array 15 cells big however you would only be able to access cells 0, 5 and 10 using the enum values (you could however still use normal numbers). Lets look at another example:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0,
@@ -125,7 +126,7 @@ enum E_EXAMPLE (*= 2)
 
 În aceasta toate valorile sunt 0. De ce? Ei bine, prima valoare implicită este 0, apoi 0 \* 2 = 0, apoi 0 \* 2 = 0 și 0 \* 2 = 0. Deci, cum putem corecta acest lucru? Pentru aceasta sunt utilizate valorile personalizate:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0 = 1,
@@ -136,7 +137,7 @@ enum E_EXAMPLE (*= 2)
 
 Aceasta setează prima valoare la 1, deci ajungeți la 1, 2, 4 și 8. Crearea unui tablou cu care vă va oferi un tablou de 8 celule cu acces numit la celulele 1, 2 și 4. Puteți seta oricare dintre valorile dvs. și cât de multe valori doriți:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0,
@@ -147,13 +148,13 @@ enum E_EXAMPLE (*= 2)
 
 Rezultand:
 
-```c
+```pawn
 0, 1, 2, 4
 ```
 
 Cat timp:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0 = 1,
@@ -164,7 +165,7 @@ enum E_EXAMPLE (*= 2)
 
 Rezulta:
 
-```c
+```pawn
 1, 1, 1, 2
 ```
 
@@ -172,7 +173,7 @@ Nu este recomandat să folosiți altceva decât + = 1 pentru tablouri.
 
 De asemenea, puteți utiliza tablouri în enumerări:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0[10],
@@ -185,7 +186,7 @@ Acest lucru ar face E_EXAMPLE_0 = 0, E_EXAMPLE_1 = 10, E_EXAMPLE_2 = 11 și E_EX
 
 articolele enumere pot avea, de asemenea, etichete, deci pentru un exemplu original:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -210,7 +211,7 @@ Acest lucru nu va da o nepotrivire a etichetei.
 
 Enumurile pot fi folosite și ca etichete:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -226,19 +227,19 @@ new
 
 Aceasta va crea o nouă variabilă și îi va atribui valoarea 6 (4 | 2) și va avea o etichetă personalizată astfel:
 
-```c
+```pawn
 gMyTagVar = 7;
 ```
 
 Va genera un avertisment de nepotrivire a etichetelor, deși puteți utiliza suprascrierea etichetelor pentru a o ocoli:
 
-```c
+```pawn
 gMyTagVar = E_MY_TAG:7;
 ```
 
 Acest lucru poate fi foarte util pentru datele de semnalizare (adică un bit pentru unele date) sau chiar pentru date combinate:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -257,7 +258,7 @@ Care va produce o valoare de 1543 (0x0607).
 
 În cele din urmă, după cum sa menționat inițial, enumurile pot fi folosite pentru a înlocui definițiile prin angajarea numelui:
 
-```c
+```pawn
 #define TEAM_NONE   0
 #define TEAM_COP    1
 #define TEAM_ROBBER 2
@@ -268,7 +269,7 @@ Care va produce o valoare de 1543 (0x0607).
 
 Sunt sigur că mulți dintre voi au văzut o mulțime de lucruri de genul acesta pentru a defini echipe. Totul este bine, dar este foarte static. Acest lucru poate fi ușor înlocuit cu un enum pentru a gestiona automat alocările numerice:
 
-```c
+```pawn
 enum
 {
     TEAM_NONE,
@@ -282,7 +283,7 @@ enum
 
 Toate au aceleași valori ca și înainte și pot fi utilizate exact în același mod:
 
-```c
+```pawn
 new
     gPlayerTeam[MAX_PLAYERS] = {TEAM_NONE, ...};
 
@@ -302,7 +303,7 @@ public OnPlayerRequestSpawn(playerid)
 
 În timp ce ne referim la subiect, există o modalitate mult mai bună de a defini echipele pe baza acestei metode:
 
-```c
+```pawn
 enum (<<= 1)
 {
     TEAM_NONE,
@@ -316,7 +317,7 @@ enum (<<= 1)
 
 Acum TEAM_COP este 1, TEAM_ROBBER este 2, TEAM_CIV este 4 etc, care în binar este 0b00000001, 0b00000010 și 0b00000100. Aceasta înseamnă că, dacă echipa unui jucător este de 3, atunci se află atât în echipa de polițiști, cât și în echipa de tâlhari. Poate suna inutil, dar deschide posibilități:
 
-```c
+```pawn
 enum (<<= 1)
 {
     TEAM_NONE,
@@ -333,19 +334,19 @@ Folosind acest lucru, puteți fi atât într-o echipă normală, cât și în ec
 
 Pentru a adăuga un jucător la o echipă:
 
-```c
+```pawn
 gPlayerTeam[playerid] |= TEAM_COP;
 ```
 
 Pentru a elimina un jucător dintr-o echipă:
 
-```c
+```pawn
 gPlayerTeam[playerid] &= ~TEAM_COP;
 ```
 
 Pentru a verifica dacă un jucător face parte dintr-o echipă:
 
-```c
+```pawn
 if (gPlayerTeam[playerid] & TEAM_COP)
 ```
 
@@ -355,7 +356,7 @@ Foarte simplu și foarte util.
 
 forward îi spune compilatorului că o funcție vine mai târziu. Este necesar pentru toate funcțiile publice, totuși poate fi utilizat în alte locuri. Utilizarea sa este „forward” urmată de numele complet și parametrii funcției pe care doriți să o redirecționați, urmată de un punct și virgulă:
 
-```c
+```pawn
 forward MyPublicFunction(playerid, const string[]);
 
 public MyPublicFunction(playerid, const string[])
@@ -365,7 +366,7 @@ public MyPublicFunction(playerid, const string[])
 
 Pe lângă faptul că este necesar pentru toate publicurile înainte, poate fi folosit pentru a remedia un avertisment rar atunci când o funcție care returnează un rezultat de etichetă (de exemplu, un float) este utilizată înainte de a fi declarată.
 
-```c
+```pawn
 main()
 {
     new
@@ -380,7 +381,7 @@ Float:MyFloatFunction()
 
 Acest lucru va da un avertisment de reparare deoarece compilatorul nu știe cum să convertească returnarea funcției într-un float, deoarece nu știe dacă funcția returnează un număr normal sau un float. În mod clar, în acest exemplu, returnează un float. Acest lucru poate fi rezolvat fie prin plasarea funcției într-un punct din cod înainte de a fi utilizată:
 
-```c
+```pawn
 Float:MyFloatFunction()
 {
     return 5.0;
@@ -395,7 +396,7 @@ main()
 
 Sau prin redirecționarea funcției, astfel încât compilatorul să știe ce să facă:
 
-```c
+```pawn
 forward Float:MyFloatFunction();
 
 main()
@@ -416,13 +417,13 @@ Nota ca forward include si tagul pentru returnare.
 
 O funcție nativă este una definită în mașina virtuală (adică lucrul care rulează scriptul), nu în scriptul în sine. Puteți defini funcții native numai dacă sunt codificate în SA: MP sau într-un plugin, totuși puteți crea nativi falși. Deoarece funcțiile native din fișierele .inc sunt detectate de pawno și listate în caseta din partea dreaptă a pawno, poate fi util să folosiți native pentru a obține propriile funcții personalizate listate acolo. O declarație nativă normală ar putea arăta astfel:
 
-```c
+```pawn
 native printf(const format[], {Float, _}:...);
 ```
 
 Dacă doriți ca propriile funcții să apară fără a fi declarate native, puteți face:
 
-```c
+```pawn
 /*
 native MyFunction(playerid);
 */
@@ -432,13 +433,13 @@ PAWNO nu recunoaște astfel de comentarii, așa că va adăuga funcția la list�
 
 Celălalt lucru interesant pe care îl poți face cu nativ este funcțiile de redenumire / suprasarcină:
 
-```c
+```pawn
 native my_print(const string[]) = print;
 ```
 
 Acum funcția de tipărire nu există de fapt. Se află încă în SA: MP, iar compilatorul știe că este numele real datorită părții "= print", dar dacă încercați să o apelați în PAWN, veți primi o eroare, deoarece ați redenumit printul intern la my_print. Deoarece imprimarea nu există acum, o puteți defini la fel ca orice altă funcție:
 
-```c
+```pawn
 print(const string[])
 {
     my_print("Someone called print()");
@@ -452,14 +453,14 @@ Acum, de fiecare dată când `print` este utilizat într-un script, funcția dvs
 
 Acesta este nucleul variabilelor, unul dintre cele mai importante cuvinte cheie despre. new declară o nouă variabilă:
 
-```c
+```pawn
 new
     myVar = 5;
 ```
 
 Aceasta va crea o variabilă, o va numi myVar și îi va atribui valoarea 5. În mod implicit, toate variabilele sunt 0 dacă nu este specificat nimic:
 
-```c
+```pawn
 new
     myVar;
 
@@ -470,7 +471,7 @@ Va da „0”.
 
 Domeniul de aplicare al unei variabile este locul în care poate fi utilizată. Domeniul de aplicare este restricționat de paranteze (parantezele curlate - {}), orice variabilă declarată în interiorul unui set de paranteze poate fi utilizată numai în acele paranteze.
 
-```c
+```pawn
 if (a == 1)
 {
     // Braces start the line above this one
@@ -497,7 +498,7 @@ Dacă o variabilă globală (adică una declarată în afara unei funcții) este
 
 **File1.pwn:**
 
-```c
+```pawn
 MyFunc1()
 {
     // Error, gMyVar doesn't exist yet
@@ -520,7 +521,7 @@ MuFunc2()
 
 **file2.pwn:**
 
-```c
+```pawn
 MyFunc3()
 {
     // This is also fine as this file is included in the first file after the declaration and new is not file restricted
@@ -532,7 +533,7 @@ MyFunc3()
 
 Acest lucru vă permite să supraîncărcați operatorii pentru etichete personalizate. De exemplu:
 
-```c
+```pawn
 stock BigEndian:operator=(b)
 {
     return BigEndian:(((b >>> 24) & 0x000000FF) | ((b >>> 8) & 0x0000FF00) | ((b << 8) & 0x00FF0000) | ((b << 24) & 0xFF000000));
@@ -548,13 +549,13 @@ main()
 
 Numerele normale de amanet sunt stocate în ceea ce se numește mic endian. Acest operator vă permite să definiți o sarcină pentru a converti un număr normal într-un număr mare endian. Diferența dintre endianul mare și endianul mic este ordinea de octeți. 7 în endian mic este stocat ca:
 
-```c
+```pawn
 07 00 00 00
 ```
 
 7 este bigendian si este stocat ca:
 
-```c
+```pawn
 00 00 00 07
 ```
 
@@ -562,13 +563,13 @@ Prin urmare, dacă tipăriți conținutul unui număr mare endian stocat, acesta
 
 Puteți supraîncărca următorii operatori:
 
-```c
+```pawn
 +, -, *, /, %, ++, --, ==, !=, <, >, <=, >=, ! and =
 ```
 
 Rețineți, de asemenea, că îi puteți face să facă orice doriți:
 
-```c
+```pawn
 stock BigEndian:operator+(BigEndian:a, BigEndian:b)
 {
     return BigEndian:42;
@@ -593,7 +594,7 @@ O funcție publică are numele său text stocat în fișierul amx, spre deosebir
 
 **Apelarea unei funcții după nume:**
 
-```c
+```pawn
 forward MyPublicFunc();
 
 main()
@@ -609,7 +610,7 @@ public MyPublicFunc()
 
 Funcțiile public prefixate fie cu „public”, fie cu „@” și, așa cum se menționează în secțiunea forward, toate necesită redirecționare:
 
-```c
+```pawn
 forward MyPublicFunc();
 forward @MyOtherPublicFunc(var);
 
@@ -636,7 +637,7 @@ main, utilizat în majoritatea acestor exemple, este similar cu o funcție publi
 
 Toate apelurile de apelare SA: MP sunt publice și sunt apelate automat din afara scriptului:
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     printf("%d connected", playerid);
@@ -647,7 +648,7 @@ Când cineva se alătură serverului, acesta va căuta automat această funcție
 
 Dacă doriți să apelați o funcție publică din interiorul scriptului, totuși nu trebuie să o apelați după nume, funcțiile publice se comportă și ca funcții normale:
 
-```c
+```pawn
 forward MyPublicFunc();
 
 main()
@@ -669,7 +670,7 @@ O variabilă statică este ca o nouă variabilă globală, dar cu un domeniu de 
 
 **file1.pwn**
 
-```c
+```pawn
 MyFunc1()
 {
     // Error, gMyVar doesn't exist yet
@@ -692,7 +693,7 @@ MuFunc2()
 
 **file2.pwn**
 
-```c
+```pawn
 MyFunc3()
 {
     // This is also fine as this file is included in the first file after the declaration and new is not file restricted
@@ -704,7 +705,7 @@ MyFunc3()
 
 **file1.pwn**
 
-```c
+```pawn
 MyFunc1()
 {
     // Error, g_sMyVar doesn't exist yet
@@ -727,7 +728,7 @@ MuFunc2()
 
 **file2.pwn**
 
-```c
+```pawn
 MyFunc3()
 {
     // Error, g_sMyVar is limited to only the file (or section) in which it was declared, this is a different file
@@ -739,7 +740,7 @@ Aceasta înseamnă că puteți avea doi globali cu același nume în fișiere di
 
 Dacă utilizați static local (adică într-o funcție), atunci variabila, ca și variabilele locale create cu nou, poate fi utilizată numai în cadrul domeniului (bazat pe paranteze - consultați secțiunea despre „nou”) în care a fost declarată. Cu toate acestea, spre deosebire de variabilele „noi”, variabilele „statice” nu își pierd valoarea între apeluri.
 
-```c
+```pawn
 main()
 {
     for (new loopVar = 0; loopVar < 4; loopVar++)
@@ -760,7 +761,7 @@ MyFunc()
 
 De fiecare dată când funcția este numită i este resetată la 0, astfel încât ieșirea rezultată va fi:
 
-```c
+```pawn
 0
 1
 0
@@ -773,7 +774,7 @@ De fiecare dată când funcția este numită i este resetată la 0, astfel înc�
 
 Dacă înlocuim „noul” cu „static” obținem:
 
-```c
+```pawn
 main()
 {
     for (new loopVar = 0; loopVar < 4; loopVar++)
@@ -794,7 +795,7 @@ MyFunc()
 
 Și, deoarece localnicii statici își păstrează valoarea între apeluri, rezultatul rezultat este:
 
-```c
+```pawn
 0
 1
 1
@@ -807,7 +808,7 @@ MyFunc()
 
 Valoarea dată în declarație (dacă este dată una, ca și variabilele statice noi, implicite la 0) este valoarea atribuită variabilei la prima apelare a funcției. Deci, dacă „static i = 5;” au fost folosite în schimb, rezultatul ar fi:
 
-```c
+```pawn
 5
 6
 6
@@ -826,7 +827,7 @@ De asemenea, puteți avea funcții statice care pot fi apelate numai din fișier
 
 stock este folosit pentru a declara variabile și funcții care nu pot fi utilizate, dar pentru care nu doriți să generați avertismente neutilizate. Cu variabilele stocul este ca const prin faptul că este un modificator, nu o declarație completă, deci ați putea avea:
 
-```c
+```pawn
 new stock
     gMayBeUsedVar;
 
@@ -838,7 +839,7 @@ Dacă se utilizează variabila sau funcția, compilatorul o va include, dacă nu
 
 stockul este cel mai frecvent utilizat pentru bibliotecile personalizate. Dacă scrieți o bibliotecă, furnizați o mulțime de funcții pe care alte persoane le pot folosi, dar nu aveți nicio idee dacă le vor folosi sau nu. Dacă codul dvs. oferă o mulțime de avertismente pentru fiecare funcție pe care o persoană nu o folosește, oamenii se vor plânge (cu excepția cazului în care este intenționat, deoarece TREBUIE să folosească acea funcție (de exemplu, pentru inițializarea variabilelor). Acestea fiind spuse însă, trecând din experiența personală cu oamenii YSI se va plânge oricum.
 
-```c
+```pawn
 main()
 {
     Func1();
@@ -857,7 +858,7 @@ Func2()
 
 Aici Func2 nu este apelat niciodată, astfel încât compilatorul va da un avertisment. Acest lucru poate fi util deoarece ați uitat să-l numiți, așa cum se întâmplă în general într-un script direct, cu toate acestea, dacă Func1 și Func2 se află într-o bibliotecă, este posibil ca utilizatorul să nu aibă nevoie de Func2, deci faceți:
 
-```c
+```pawn
 main()
 {
     Func1();

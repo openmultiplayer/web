@@ -20,7 +20,7 @@ This function always returns 1, even if the function fails. If an invalid row is
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 WeaponMenu = CreateMenu("Weapons", 1, 50.0, 180.0, 200.0, 200.0);
@@ -35,7 +35,7 @@ if (!strcmp(cmdtext, "/disablemenu", true))
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: IsPlayerAttachedObjectSlotUsed
 sidebar_label: IsPlayerAttachedObjectSlotUsed
 description: Provjeri da li igrač ima prikvačen objekat u određenom indexu (slotu).
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Provjeri da li igrač ima prikvačen objekat u određenom indexu (slotu).
 
 ## Primjeri
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

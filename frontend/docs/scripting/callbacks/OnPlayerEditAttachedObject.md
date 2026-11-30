@@ -36,7 +36,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

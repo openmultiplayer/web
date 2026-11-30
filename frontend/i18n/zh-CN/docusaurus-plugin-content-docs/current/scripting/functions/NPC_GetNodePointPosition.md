@@ -24,7 +24,7 @@ tags: ["npc", "节点", "导航", "位置"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointpos ", true, 19))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 必须首先使用 `NPC_OpenNode` 打开节点
 - 在获取位置前必须使用 `NPC_SetNodePoint` 设置一个点

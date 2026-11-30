@@ -23,7 +23,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 new modelid = GetVehicleModel(vehicleid);
 new seats = GetVehicleSeats(modelid);

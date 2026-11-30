@@ -29,7 +29,7 @@ tags: ["custom model", "simple model"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // این دیوار فقط از 9:00 صبح تا 6:00 عصر render می‌شود
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

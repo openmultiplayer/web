@@ -31,13 +31,13 @@ Os parâmetros do veículo são armazenados nas variáveis referenciadas, não n
 
 ## Exemplos
 
-```c
+```pawn
 new
 	engine, lights, alarm, doors, bonnet, boot, objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 // Isso faria com que todas as variáveis acima recebessem o status de seus respectivos itens.
 ```
-## Notas
+## Bom saber
 
 :::note
 

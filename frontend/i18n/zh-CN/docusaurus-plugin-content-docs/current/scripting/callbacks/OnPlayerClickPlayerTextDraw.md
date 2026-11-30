@@ -20,7 +20,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

@@ -29,7 +29,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 #if !defined IsValidVehicle
     native IsValidVehicle(vehicleid);
 #endif

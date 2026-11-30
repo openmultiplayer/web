@@ -24,7 +24,7 @@ Ova funkcija uvijek returna (vraća) **1**, bilo da funkcija ne uspije da se izv
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/burnme", true) == 0)
 {
     new Float: playerPos[3];
@@ -34,7 +34,7 @@ if (strcmp(cmdtext, "/burnme", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

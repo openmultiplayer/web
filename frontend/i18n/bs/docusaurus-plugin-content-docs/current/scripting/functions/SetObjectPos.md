@@ -2,7 +2,7 @@
 title: SetObjectPos
 sidebar_label: SetObjectPos
 description: Promijeni poziciju objekta.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Ova funkcija uvijek returna (vraća) **1**, even if Navedeni objekat ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
 

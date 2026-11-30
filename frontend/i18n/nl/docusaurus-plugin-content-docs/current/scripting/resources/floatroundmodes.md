@@ -2,6 +2,7 @@
 title: "Floatround‑modi"
 sidebar_label: "Floatround‑modi"
 description: Afrondingsmodi voor floatround.
+tags: ["math", "floating-point"]
 ---
 
 :::info

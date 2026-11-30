@@ -20,7 +20,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

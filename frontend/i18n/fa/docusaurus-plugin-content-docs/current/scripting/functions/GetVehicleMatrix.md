@@ -36,7 +36,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     Float:rightX,
     Float:rightY,

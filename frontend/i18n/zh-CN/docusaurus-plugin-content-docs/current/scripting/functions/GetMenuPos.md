@@ -23,7 +23,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:x, Float:y;
 GetMenuPos(menuid, x, y);  // 获取菜单位置坐标
 ```

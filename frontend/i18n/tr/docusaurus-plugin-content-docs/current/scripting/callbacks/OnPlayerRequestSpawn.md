@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Fonksiyon, Bir oyuncu SHIFT'e basarak veya 'Spawn' düğmesine tıklayarak sınıf seçimi yoluyla doğmaya çalıştığında çağrılır.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle *
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

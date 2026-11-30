@@ -20,7 +20,7 @@ tags: ["玩家", "职业"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // 若选择第3号职业且非管理员，则禁止选择
@@ -33,7 +33,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

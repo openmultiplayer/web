@@ -21,7 +21,7 @@ A soma dos dois carros alegóricos fornecidos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; // Declara dois floats, Number1 (2) e Number2 (3)

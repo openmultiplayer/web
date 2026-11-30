@@ -29,7 +29,7 @@ tags: ["玩家", 演员]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

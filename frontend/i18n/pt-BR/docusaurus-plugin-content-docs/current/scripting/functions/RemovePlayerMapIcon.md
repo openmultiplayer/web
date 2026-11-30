@@ -23,7 +23,7 @@ Remove um ícone de mapa definido anteriormente para um jogador usando [SetPlaye
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Mais tarde

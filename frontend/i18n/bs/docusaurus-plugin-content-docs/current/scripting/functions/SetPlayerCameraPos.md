@@ -2,7 +2,7 @@
 title: SetPlayerCameraPos
 sidebar_label: SetPlayerCameraPos
 description: Postavlja kameru u određenu poziciju za igrača.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## Deskripcija
@@ -24,11 +24,11 @@ Postavlja kameru u određenu poziciju za igrača.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

@@ -23,7 +23,7 @@ Fonksiyon başarıyla çalıştırıldıysa true, aksi halde false döner.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

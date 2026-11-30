@@ -28,7 +28,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 创建初始车辆

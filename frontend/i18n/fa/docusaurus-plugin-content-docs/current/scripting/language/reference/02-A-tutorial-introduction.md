@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # مقدمه آموزشی
 
 ---
@@ -12,7 +16,7 @@ pawn زبان برنامه‌نویسی ساده‌ای است با نحوی ک�
 
 فهرست: hello.p
 
-```c
+```pawn
 
 main()
     printf  "Hello  world\n"
@@ -63,7 +67,7 @@ pawn معتبر است (و همان معناشناسی مثال قبلی را د
 
 فهرست: hello.p — سبک C
 
-```c
+```pawn
 
 #include  <console>
 

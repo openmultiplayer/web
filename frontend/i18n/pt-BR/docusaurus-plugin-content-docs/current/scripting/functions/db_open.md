@@ -19,7 +19,7 @@ Retorna o índice (**começando em 1**) da conexão com o banco de dados.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -57,7 +57,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

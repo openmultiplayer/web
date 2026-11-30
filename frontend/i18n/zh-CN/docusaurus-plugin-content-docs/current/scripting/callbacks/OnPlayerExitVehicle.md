@@ -20,7 +20,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,7 +30,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

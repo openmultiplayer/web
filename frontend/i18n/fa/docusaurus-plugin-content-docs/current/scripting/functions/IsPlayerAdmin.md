@@ -25,7 +25,7 @@ tags: ["player", "rcon", "administration"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

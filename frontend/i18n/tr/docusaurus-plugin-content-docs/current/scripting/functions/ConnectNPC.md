@@ -20,7 +20,7 @@ Bu fonksiyon her zaman **1** döndürür.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

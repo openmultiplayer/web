@@ -1,6 +1,7 @@
 ---
 title: "Pickup-ID's"
 sidebar_label: "Pickup-ID's"
+tags: ["pickup"]
 ---
 
 :::note

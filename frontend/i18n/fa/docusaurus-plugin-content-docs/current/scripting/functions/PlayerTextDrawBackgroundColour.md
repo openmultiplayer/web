@@ -23,7 +23,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

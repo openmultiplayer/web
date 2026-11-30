@@ -19,7 +19,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, 1); // unfreeze le joueur quand il quitte le menu

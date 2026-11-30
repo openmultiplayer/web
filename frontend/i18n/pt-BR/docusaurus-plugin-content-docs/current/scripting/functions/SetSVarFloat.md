@@ -25,7 +25,7 @@ Defina uma variável de servidor flutuante.
 
 ## Exemplos
 
-```c
+```pawn
 // definir "Version"
 SetSVarFloat("Version", 0.37);
 

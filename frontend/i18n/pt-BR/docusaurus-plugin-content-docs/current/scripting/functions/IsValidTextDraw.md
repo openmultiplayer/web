@@ -24,7 +24,7 @@ Retorna **true** se o textdraw for válido, caso contrário **false**.
 
 ## Exemplo de uso
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

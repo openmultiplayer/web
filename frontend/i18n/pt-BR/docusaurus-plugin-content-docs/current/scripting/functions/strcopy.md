@@ -24,7 +24,7 @@ O comprimento da nova cadeia de destino.
 
 ## Exemplos
 
-```c
+```pawn
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);
 

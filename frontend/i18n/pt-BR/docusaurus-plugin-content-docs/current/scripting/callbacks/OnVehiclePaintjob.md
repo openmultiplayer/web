@@ -27,7 +27,7 @@ Sempre executada primeiro no gamemode, retornar 0 irá impedir outros scripts de
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -37,7 +37,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

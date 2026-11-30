@@ -22,7 +22,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 以"只读"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,7 +52,7 @@ else
 
 <br />
 
-```c
+```pawn
 // 以"读写"模式打开"file.txt"
 new File:handle = fopen("file.txt");
 
@@ -86,7 +86,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

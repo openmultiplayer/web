@@ -23,7 +23,7 @@ Renomeie um arquivo.
 
 ## Exemplos
 
-```c
+```pawn
 if (frename("example.txt", "file.txt"))
 {
     // Sucesso

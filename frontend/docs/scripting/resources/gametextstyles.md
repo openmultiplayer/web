@@ -2,6 +2,7 @@
 title: GameText Styles
 sidebar_label: GameText Styles
 description: GameText Styles used in textdraws and gametext.
+tags: ["gametext", "textdraw"]
 ---
 
 This page covers everything you need to know about gametext styles, and how they can be used in [textdraws](../functions/TextDrawCreate) and in text rendered for a (single) player.

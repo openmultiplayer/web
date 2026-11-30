@@ -22,7 +22,7 @@ Returns the 3D player-textdraw preview model.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -16,7 +16,7 @@ O identificador do arquivo temporário. **0** se falhar.
 
 ## Exemplos
 
-```c
+```pawn
 // Crie um fluxo de arquivos temporário
 new File:t_handle = ftemp();
 
@@ -107,7 +107,7 @@ else
     print("Failed to create a temporary file stream.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

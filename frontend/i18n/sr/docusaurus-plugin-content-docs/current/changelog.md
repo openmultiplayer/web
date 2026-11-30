@@ -2,6 +2,7 @@
 title: Дневник промена
 sidebar_label: Дневник промена
 description: open.mp развојни напредак и дневник промена.
+tags: ["changelog"]
 ---
 
 ## **[v1.4.0.2779](https://github.com/openmultiplayer/open.mp/releases/tag/v1.4.0.2779) (Најновији)**

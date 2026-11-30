@@ -24,7 +24,7 @@ Get the position of a player, represented by X, Y and Z coordinates.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Declare 3 float variables to store the X, Y and Z coordinates in
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

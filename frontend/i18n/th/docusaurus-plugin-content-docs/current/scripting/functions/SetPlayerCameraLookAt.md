@@ -2,7 +2,7 @@
 title: SetPlayerCameraLookAt
 sidebar_label: SetPlayerCameraLookAt
 description: Set the direction a player's camera looks at.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -25,12 +25,12 @@ Set the direction a player's camera looks at. Generally meant to be used in comb
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 320.0, 50.0, 170.0);
 SetPlayerCameraLookAt(playerid, 324.34, 54.122, 173.35);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

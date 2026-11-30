@@ -1,6 +1,7 @@
 ---
 title: "ID-urile oaselor"
 sidebar_label: "ID-urile oaselor"
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

@@ -21,7 +21,7 @@ Check if the player is inside their current set race checkpoint (SetPlayerRaceCh
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100);

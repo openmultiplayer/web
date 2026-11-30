@@ -2,6 +2,7 @@
 title: گزارش تغییرات
 sidebar_label: گزارش تغییرات
 description: پیشرفت توسعه open.mp و گزارش تغییرات.
+tags: ["changelog"]
 ---
 
 ## **[v1.4.0.2779](https://github.com/openmultiplayer/open.mp/releases/tag/v1.4.0.2779) (جدیدترین)**

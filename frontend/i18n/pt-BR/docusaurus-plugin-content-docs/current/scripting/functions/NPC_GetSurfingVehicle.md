@@ -22,7 +22,7 @@ Devolve o veículo ID ou `INVALID_VEHICLE_ID` se não estiver navegando em um ve
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingvehicle", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna `INVALID_VEHICLE_ID` se o NPC não estiver navegando em nenhum veículo
 - Surfar permite que NPCs se mova junto com os veículos enquanto mantém sua posição relativa

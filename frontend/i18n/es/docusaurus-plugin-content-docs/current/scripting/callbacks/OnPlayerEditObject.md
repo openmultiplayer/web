@@ -1,7 +1,7 @@
 ---
 title: OnPlayerEditObject
 description: Este callback se llama cuando un jugador termina de editar un objeto (EditObject/EditPlayerObject).
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descripción
@@ -31,7 +31,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -81,7 +81,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::warning
 

@@ -26,7 +26,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

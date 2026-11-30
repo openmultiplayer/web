@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # O pré-processador
 
 ---
@@ -10,7 +14,7 @@ Farei menções a C/C++ porque o pré-processador Pawn se inspira nele —embora
 
 A diretiva `#define` cria macros. Alguns exemplos:
 
-```c
+```pawn
 
 #define maxsprites          25
 #define CopyRightString     "(c) Copyright 2004 by me"
@@ -19,7 +23,7 @@ A diretiva `#define` cria macros. Alguns exemplos:
 
 No script, eles podem ser usados como constantes. Exemplo:
 
-```c
+```pawn
 
 #define maxsprites          25
 #define CopyRightString     "(c) Copyright 2004 by me"
@@ -33,7 +37,7 @@ main()
 
 Para casos simples, é melhor usar as construções equivalentes da linguagem:
 
-```c
+```pawn
 
 const maxsprites = 25
 
@@ -47,7 +51,7 @@ Macros com substituição podem ter até 10 parâmetros. Um uso comum é simular
 
 Listing: the “min” macro
 
-```c
+```pawn
 
 #define min(%1,%2) ((%1) < (%2) ? (%1) : (%2))
 
@@ -59,7 +63,7 @@ Se a macro for usada assim:
 
 Listing: bad usage of the “min” macro
 
-```c
+```pawn
 
 new a = 1, b = 4
 new min = min(++a,b)
@@ -68,7 +72,7 @@ new min = min(++a,b)
 
 the preprocessor translates it to:
 
-```c
+```pawn
 
 new a = 1, b = 4
 new min = ((++a) < (b) ? (++a) : (b))
@@ -79,7 +83,7 @@ Isso pode incrementar `a` duas vezes —uma armadilha clássica. Por isso, é co
 
 Para entender a importância dos parênteses, veja:
 
-```c
+```pawn
 
 #define ceil_div(%1,%2) (%1 + %2 - 1) / %2
 
@@ -87,7 +91,7 @@ Para entender a importância dos parênteses, veja:
 
 Essa macro divide arredondando “para cima”. Usando-a assim:
 
-```c
+```pawn
 
 new a = 5
 new b = ceil_div(8, a - 2)
@@ -96,7 +100,7 @@ new b = ceil_div(8, a - 2)
 
 o pré-processador gera `new b = (8 + a - 2 - 1) / a - 2`. Devido à precedência dos operadores, `b` vira 0 (se `a = 5`). O esperado era `ceil(8 / (a - 2))`. Envolver os parâmetros (e, de preferência, toda a expressão) em parênteses resolve:
 
-```c
+```pawn
 
 #define ceil_div(%1,%2) ( ((%1) + (%2) - 1) / (%2) )
 
@@ -106,7 +110,7 @@ O matching de padrões é mais sutil do que detectar trechos parecidos com chama
 
 Listing: macro that translates a syntax for array access to a function call
 
-```c
+```pawn
 
 #define Object[%1] CallObject(%1)
 
@@ -114,7 +118,7 @@ Listing: macro that translates a syntax for array access to a function call
 
 Se a expansão de uma macro contém trechos que coincidem com outras macros, essas substituições ocorrem durante a invocação, não na definição:
 
-```c
+```pawn
 
 #define a(%1)       (1+b(%1))
 #define b(%1)       (2*(%1))

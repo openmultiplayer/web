@@ -30,7 +30,7 @@ tags: ["encryption"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // + 1 baraye null terminator lazem
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

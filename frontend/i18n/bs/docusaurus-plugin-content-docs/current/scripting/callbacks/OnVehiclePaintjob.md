@@ -21,7 +21,7 @@ Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje 0 ovdje blokirati os
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

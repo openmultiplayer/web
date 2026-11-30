@@ -22,7 +22,7 @@ The ID of the created zone, returns -1 if not created
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 ```
@@ -40,7 +40,7 @@ gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
                           MaxY
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

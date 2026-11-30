@@ -28,7 +28,7 @@ Retorna `true` se a movimentação foi iniciada com sucesso, caso contrário, `f
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcmove", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

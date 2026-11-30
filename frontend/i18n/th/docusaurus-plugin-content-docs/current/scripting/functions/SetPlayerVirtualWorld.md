@@ -22,7 +22,7 @@ Set the virtual world of a player. They can only see other players or vehicles t
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/world3", true) == 0)
 {
     SetPlayerVirtualWorld(playerid, 3);
@@ -30,7 +30,7 @@ if (strcmp(cmdtext, "/world3", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

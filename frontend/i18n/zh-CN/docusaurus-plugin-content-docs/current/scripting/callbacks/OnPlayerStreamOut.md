@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerStreamOut(playerid, forplayerid)
 {
     new string[80];
@@ -30,7 +30,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

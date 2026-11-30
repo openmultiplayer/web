@@ -23,7 +23,7 @@ Postavlja player-textdrawu 3D pregled određenog ID-a modela.
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText: gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -2,6 +2,7 @@
 title: "Controle-structuren"
 sidebar_label: "Controle-structuren"
 description: Een overzicht van controle-structuren in de Pawn-taal
+tags: ["pawn", "language"]
 ---
 
 ## Voorwaardes
@@ -10,7 +11,7 @@ description: Een overzicht van controle-structuren in de Pawn-taal
 
 Een if-instructie controleert of iets waar is en doet dan iets als dat zo is.
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -23,7 +24,7 @@ De code tussen de haakjes na "if" heet de conditie. Er zijn verschillende dingen
 
 In het bovenstaande voorbeeld zijn zowel "a" als 5 symbolen. Functies kunnen ook symbolen zijn:
 
-```c
+```pawn
 if (SomeFunction() == 5)
 {
     print("SomeFunction() is 5");
@@ -34,7 +35,7 @@ Dat test de geretourneerde waarde van SomeFunction (zie hieronder) tegen 5.
 
 Je kunt ook controles combineren om meerdere dingen te checken:
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -46,7 +47,7 @@ if (a == 5 && b != 3)
 
 Dit voorbeeld controleert dat a gelijk is aan 5 EN b niet gelijk is aan 3. b is echter 3, dus de check faalt.
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -60,7 +61,7 @@ Dit voorbeeld controleert dat a gelijk is aan 5 OF b niet gelijk is aan 3. b is 
 
 Het is ook mogelijk vergelijkingen te ketenen zonder expliciet twee vergelijkingen met AND te verbinden.
 
-```c
+```pawn
 new
     idx = 3;
 
@@ -94,7 +95,7 @@ De volgende symbolen kun je gebruiken in vergelijkingen, met hun uitleg. Sommige
 
 Een ander belangrijk aspect van if-instructies zijn haakjes; die bepalen de volgorde waarin dingen worden uitgevoerd:
 
-```c
+```pawn
 new
     a = 3,
     b = 3,
@@ -107,19 +108,19 @@ if (a == 5 && b == 3 || c == 1)
 
 Er zijn twee manieren om bovenstaande instructie te bekijken:
 
-```c
+```pawn
 if ((a == 5 && b == 3) || c == 1)
 ```
 
 En:
 
-```c
+```pawn
 if (a == 5 && (b == 3 || c == 1))
 ```
 
 In de eerste versie wordt gecontroleerd of a 5 is en b 3 is; als dat onwaar is (dus een van beide klopt niet), wordt gecontroleerd of c 1 is. (a == 5 && b == 3) is onwaar, dus vervang die groep door FALSE:
 
-```c
+```pawn
 if (FALSE || c == 1)
 ```
 
@@ -127,13 +128,13 @@ FALSE kan nooit waar zijn, maar c is 1, dus dat deel is waar; met OR ertussen wo
 
 De tweede versie controleert of a 5 is; als dat zo is, wordt gecontroleerd of b 3 is of c 1 is. (b == 3 || c == 1) is waar, dus:
 
-```c
+```pawn
 if (a == 5 && TRUE)
 ```
 
 (a == 5) is onwaar (a is 3), dus:
 
-```c
+```pawn
 if (FALSE && TRUE)
 ```
 
@@ -147,7 +148,7 @@ Dit voorbeeld laat zien hoe haakjes de uitkomst kunnen veranderen. Zonder haakje
 
 else voert iets uit als een if-check faalt:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 3) // Onwaar
@@ -164,7 +165,7 @@ else
 
 Een else if is een extra check die gebeurt als de eerste if faalt:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 1)
@@ -183,7 +184,7 @@ else
 
 Je kunt er zoveel hebben als je wilt (per groep slechts één if en één else):
 
-```c
+```pawn
 new
     a = 4;
 if (a == 1)
@@ -205,7 +206,7 @@ else
 
 else if-checks gebruiken de waarde zoals die was bij het begin van de keten; dus dit werkt niet zoals je denkt:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -224,7 +225,7 @@ Maak de tweede dan een aparte if.
 
 '?' en ':' samen vormen de triadische operator; dit gedraagt zich als een if binnen een expressie:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -240,7 +241,7 @@ else
 
 Korter geschreven:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -249,7 +250,7 @@ a = (b == 3) ? (5) : (7);
 
 Het deel voor '?' is de conditie; tussen '?' en ':' de waarde als dat waar is; erna de waarde als het onwaar is. Je kunt ze ook nesten, vergelijkbaar met else if:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -262,7 +263,7 @@ a = (b == 1) ? (2) : ((b == 2) ? (3) : ((b == 3) ? (4) : (5)));
 
 "while"-lussen voeren code uit zolang de conditie waar is. De conditie is hetzelfde type als bij if en wordt herhaaldelijk gecontroleerd:
 
-```c
+```pawn
 new
     a = 9;
 while (a < 10)
@@ -277,7 +278,7 @@ while (a < 10)
 
 Een "for"-lus is een compacte vorm van een "while". Een for-statement heeft drie delen: initialisatie, conditie en finalisatie:
 
-```c
+```pawn
 for (new a = 9; a < 10; a++)
 {
     // Code in de lus
@@ -287,7 +288,7 @@ for (new a = 9; a < 10; a++)
 
 Door alle spelers itereren:
 
-```c
+```pawn
 for (new i, a = GetMaxPlayers(); i < a; i++)
 {
         if (IsPlayerConnected(i))
@@ -299,7 +300,7 @@ for (new i, a = GetMaxPlayers(); i < a; i++)
 
 Elk onderdeel mag je weglaten door het leeg te laten:
 
-```c
+```pawn
 new
     a = 9;
 for ( ; a < 10; )
@@ -314,7 +315,7 @@ for ( ; a < 10; )
 
 Een do-while-lus is een while-lus waarbij de conditie achteraf staat; de code binnenin wordt dus altijd minstens één keer uitgevoerd:
 
-```c
+```pawn
 new
     a = 10;
 do
@@ -330,7 +331,7 @@ while (a < 10); // Let op de puntkomma
 
 Dit is in essentie waar bovenstaande lussen naartoe compileren. Gebruik van goto wordt afgeraden, maar het is leerzaam:
 
-```c
+```pawn
 new
     a = 9;
 
@@ -348,7 +349,7 @@ if (a < 10)
 
 OBOE staat voor Off By One Error: een veelgemaakte fout waarbij een lus één keer te veel of te weinig loopt.
 
-```c
+```pawn
 new
     a = 0,
     b[10];
@@ -366,7 +367,7 @@ Dit voorbeeld loopt 11 keer en probeert b[10] te schrijven, wat buiten de grenze
 
 Een switch is een gestructureerd if/else if/else-systeem:
 
-```c
+```pawn
 new
     a = 5;
 switch (a)
@@ -392,13 +393,13 @@ In tegenstelling tot C heeft Pawn geen fall-through tussen cases en zijn cases d
 
 Een case kan een enkele waarde, een lijst of een bereik testen:
 
-```c
+```pawn
 case 1, 2, 3, 4:
 ```
 
 Of met een bereik:
 
-```c
+```pawn
 case 1 .. 4:
 ```
 
@@ -412,7 +413,7 @@ Dit is het equivalent van else in if-structuren: wordt uitgevoerd als geen enkel
 
 Springt naar een label zonder voorwaarde.
 
-```c
+```pawn
 goto my_label;
 
 // Dit stuk wordt overgeslagen
@@ -428,7 +429,7 @@ Het gebruik van goto wordt sterk afgeraden vanwege de invloed op de programmastr
 
 Beëindigt een lus voortijdig:
 
-```c
+```pawn
 for (new a = 0; a < 10; a++)
 {
     if (a == 5) break;
@@ -439,7 +440,7 @@ for (new a = 0; a < 10; a++)
 
 Slaat de huidige iteratie over:
 
-```c
+```pawn
 for (new a = 0; a < 3; a++)
 {
     if (a == 1) continue;

@@ -28,7 +28,7 @@ Retorne `false` para evitar que o disparo seja processado ou `true` para permiti
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     // Notifique apenas os jogadores que estão rastreando este NPC
@@ -54,7 +54,7 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado para cada tiro disparado pelo NPC
 - O parâmetro `hittype` indica o que foi atingido (nenhum, jogador, veículo, objeto, etc.)

@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 new pVehicleHealthTimer[MAX_PLAYERS];
 
@@ -67,7 +67,7 @@ NOTE: This example is purely for demonstration purposes, it is not guaranteed to
 */
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

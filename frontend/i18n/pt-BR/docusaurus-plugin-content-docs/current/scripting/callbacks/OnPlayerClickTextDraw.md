@@ -26,7 +26,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -66,7 +66,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

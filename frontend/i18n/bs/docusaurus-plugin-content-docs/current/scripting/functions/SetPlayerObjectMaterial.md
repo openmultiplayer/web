@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterial
 sidebar_label: SetPlayerObjectMaterial
 description: Zamijeni teksturu player-objekta sa teksturom drugog modela u igri.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -25,7 +25,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/objmat", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

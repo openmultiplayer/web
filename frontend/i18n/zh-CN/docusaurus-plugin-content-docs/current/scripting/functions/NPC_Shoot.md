@@ -32,7 +32,7 @@ tags: ["npc", "武器", "射击", "战斗"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcshoot", true))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 在射击前必须使用 `NPC_SetWeapon` 设置武器
 - 使用 `isHit = false` 进行警告射击或压制火力

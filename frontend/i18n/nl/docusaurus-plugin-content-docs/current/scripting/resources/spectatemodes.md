@@ -2,6 +2,7 @@
 title: "Spectate-modi"
 sidebar_label: "Spectate-modi"
 description: Spectate-modi gebruikt door PlayerSpectatePlayer en PlayerSpectateVehicle.
+tags: ["player", "spectate"]
 ---
 
 :::info

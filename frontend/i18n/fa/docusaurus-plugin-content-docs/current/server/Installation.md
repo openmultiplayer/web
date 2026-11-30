@@ -2,6 +2,7 @@
 title: "راه اندازی سرور"
 sidebar_label: "راه اندازی سرور"
 description: راه اندازی سرور
+tags: ["server", "installation", "migration"]
 ---
 
 **این آموزش برای کسانی است که می‌خواهند گیم مود خود را از سرور SA:MP به سرور open.mp منتقل کنند.**

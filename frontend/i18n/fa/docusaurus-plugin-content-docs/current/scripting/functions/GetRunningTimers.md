@@ -2,7 +2,7 @@
 title: GetRunningTimers
 sidebar_label: GetRunningTimers
 description: timer های در حال اجرا رو دریافت می‌کنه.
-tags: []
+tags: ["timer"]
 ---
 
 :::warning
@@ -21,7 +21,7 @@ timer های در حال اجرا رو دریافت می‌کنه. ([SetTimer](S
 
 ## مثال‌ها
 
-```c
+```pawn
 printf("Running timers: %d", GetRunningTimers());
 ```
 

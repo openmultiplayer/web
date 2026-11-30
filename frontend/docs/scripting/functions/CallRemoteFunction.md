@@ -34,7 +34,7 @@ The values for the placeholders follow in the exact same order as parameters in 
 
 ## Examples
 
-```c
+```pawn
 forward CallMe(number, const string[]);
 public CallMe(number, const string[])
 {
@@ -46,7 +46,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "this is a string");
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

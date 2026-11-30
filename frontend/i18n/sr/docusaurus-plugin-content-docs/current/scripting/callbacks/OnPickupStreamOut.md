@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 new g_PickupHealth;
 
 public OnGameModeInit()

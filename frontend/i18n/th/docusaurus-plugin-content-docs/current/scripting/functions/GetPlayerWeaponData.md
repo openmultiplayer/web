@@ -24,7 +24,7 @@ Get the weapon and ammo in a specific player's weapon slot (e.g. the weapon in t
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Common use: get all weapons and store info in an array containing 13 slots
 // The first value is the weapon ID, and second is the ammo
 
@@ -36,7 +36,7 @@ for (new i = 0; i <= 12; i++)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

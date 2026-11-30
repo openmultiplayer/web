@@ -26,7 +26,7 @@ Verifica se um temporizador é válido.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

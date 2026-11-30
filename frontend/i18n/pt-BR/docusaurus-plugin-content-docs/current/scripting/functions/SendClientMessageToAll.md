@@ -2,7 +2,7 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: "Exibe uma mensagem no chat para todos os jogadores."
-tags: []
+tags: ["player", "chat"]
 ---
 
 
@@ -22,7 +22,7 @@ Esta função sempre retorna **true (1)**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

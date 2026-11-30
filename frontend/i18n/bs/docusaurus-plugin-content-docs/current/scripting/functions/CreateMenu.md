@@ -24,7 +24,7 @@ ID novog menija ili -1 ako je greška.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

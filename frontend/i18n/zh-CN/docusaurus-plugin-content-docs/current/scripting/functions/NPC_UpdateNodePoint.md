@@ -22,7 +22,7 @@ tags: ["npc", "节点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcupdatenodepoint ", true, 20))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 必须当前正在播放节点
 - 点 ID 必须存在于当前节点中

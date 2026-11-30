@@ -19,7 +19,7 @@ Returna/vraća indeks (**počinje sa 1**) konekecije databaze.
 
 ## Primjeri
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -63,7 +63,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

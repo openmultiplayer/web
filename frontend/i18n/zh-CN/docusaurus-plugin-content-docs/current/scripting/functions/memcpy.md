@@ -23,7 +23,7 @@ tags: ["字符串"]
 
 ## 示例
 
-```c
+```pawn
 // 使用memcpy拼接两个字符串
 new
 	destination[64] = "This is ",

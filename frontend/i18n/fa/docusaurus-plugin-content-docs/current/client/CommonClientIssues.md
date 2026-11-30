@@ -1,6 +1,7 @@
 ---
 title: مشکلات رایج کلاینت
 sidebar_label: مشکلات رایج کلاینت
+tags: ["client", "troubleshooting"]
 ---
 
 ### پیغام خطای "San Andreas cannot be found" دریافت می‌کنم

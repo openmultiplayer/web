@@ -21,7 +21,7 @@ Returns the 3D textdraw preview model.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

@@ -2,7 +2,7 @@
 title: FindTextureFileNameFromCRC
 sidebar_label: FindTextureFileNameFromCRC
 description: Maghanap ng umiiral nang custom skin o simple object texture file.
-tags: []
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />

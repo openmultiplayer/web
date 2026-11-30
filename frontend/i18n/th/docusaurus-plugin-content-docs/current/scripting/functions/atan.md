@@ -19,7 +19,7 @@ The angle in degrees, in the interval [-90.0,+90.0].
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //The arc tangent of 1.000000 is 45.000000 degrees.
 
 public OnGameModeInit()

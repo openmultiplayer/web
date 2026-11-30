@@ -34,7 +34,7 @@ Esta função sempre retorna **true**.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

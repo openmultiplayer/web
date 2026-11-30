@@ -21,11 +21,11 @@ The value of the property. If the property does not exist, the function returns 
 
 ## Examples
 
-```c
+```pawn
 deleteproperty(0, "", 123984334);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

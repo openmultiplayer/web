@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new PLAYER_STATE:playerState = GetPlayerState(killerid); // 获取击杀者的状态

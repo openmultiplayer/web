@@ -22,7 +22,7 @@ tags: ["npc", "冲浪"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingobject ", true, 18))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 如果物体移动，NPC 将随之移动
 - 物体必须存在才能正常冲浪

@@ -2,7 +2,7 @@
 title: SetMyFacingAngle
 sidebar_label: SetMyFacingAngle
 description: زاویه رو به رو بودن NPC رو تنظیم می‌کنه.
-tags: []
+tags: ["npc", "angle"]
 ---
 
 ## توضیحات
@@ -15,11 +15,11 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 SetMyFacingAngle(0); //NPC roo be shamal mikone
 ```
 
-```c
+```pawn
        shamal (0)
           |
 (90) gharb- -shargh (270)

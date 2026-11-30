@@ -23,7 +23,7 @@ Informacije vozila su pohranjene u navedenim varijablama.
 
 ## Primjeri
 
-```c
+```pawn
 new
     Float: x, Float: y, Float: z;
 //Dobij veličinu modela 411 (Infernus)

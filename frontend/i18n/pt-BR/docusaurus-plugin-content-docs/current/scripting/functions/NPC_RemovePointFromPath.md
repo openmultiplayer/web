@@ -23,7 +23,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strncmp(cmdtext, "/removepatrolpoint ", 19, true))
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os índices de pontos começam em 0
 - A remoção de um ponto deslocará todos os pontos subsequentes para baixo em um índice

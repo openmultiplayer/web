@@ -21,7 +21,7 @@ floatcmp pode ser usado para comparar valores flutuantes entre si, para validar 
 
 ## Exemplos
 
-```c
+```pawn
 new value;
 
 value = floatcmp(2.0, 2.0); // Retorna 0 porque eles correspondem.

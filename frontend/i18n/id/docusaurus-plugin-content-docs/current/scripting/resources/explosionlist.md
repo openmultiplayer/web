@@ -2,6 +2,7 @@
 id: explosionlist
 title: Explosion Lists
 description: Daftar Ledakan
+tags: ["explosion"]
 ---
 
 Tipe-tipe ini untuk digunakan dengan [CreateExplosion](../functions/CreateExplosion) atau dengan [CreateExplosionForPlayer](../functions/CreateExplosionForPlayer)

@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: This function sends a message to a specific player with a chosen color in the chat.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## Description
@@ -24,7 +24,7 @@ This function sends a message to a specific player with a chosen color in the ch
 
 ## Examples
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -48,7 +48,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

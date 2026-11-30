@@ -25,7 +25,7 @@ Sets a checkpoint (red cylinder) for a player. Also shows a red blip on the rada
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // In this example the player's checkpoint will be set when they spawn.
 // On entering the checkpoint they will receive $1000 and the checkpoint will be disabled.
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

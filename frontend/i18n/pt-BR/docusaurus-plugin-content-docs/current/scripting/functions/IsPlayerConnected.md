@@ -22,7 +22,7 @@ Verifica se um jogador está conectado (se um ID for capturado por um jogador co
 
 ## Exemplos
 
-```c
+```pawn
 KillPlayer(playerid)
 {
     if (!IsPlayerConnected(playerid))
@@ -35,7 +35,7 @@ KillPlayer(playerid)
     }
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

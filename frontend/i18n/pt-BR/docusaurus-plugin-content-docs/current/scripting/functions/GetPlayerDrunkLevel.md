@@ -20,7 +20,7 @@ Um número inteiro com o nível de embriaguez do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, oldstate, newstate)
 {
     if (newstate == PLAYER_STATE_DRIVER && GetPlayerDrunkLevel(playerid) > 1999)

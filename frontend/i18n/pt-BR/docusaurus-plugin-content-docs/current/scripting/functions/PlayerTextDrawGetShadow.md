@@ -23,7 +23,7 @@ Retorna o tamanho da sombra do player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

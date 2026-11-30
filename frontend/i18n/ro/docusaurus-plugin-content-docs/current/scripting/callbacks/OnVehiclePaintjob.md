@@ -21,7 +21,7 @@ Este întotdeauna numit primul în modul de joc, astfel încât returnarea 0 aco
 
 ## Exemple
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

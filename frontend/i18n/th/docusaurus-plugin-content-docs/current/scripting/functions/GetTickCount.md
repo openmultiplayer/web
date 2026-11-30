@@ -2,7 +2,7 @@
 title: GetTickCount
 sidebar_label: GetTickCount
 description: Returns the uptime of the server in milliseconds.
-tags: []
+tags: ["time"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Returns the uptime of the server in milliseconds.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new count = GetTickCount();
@@ -24,7 +24,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

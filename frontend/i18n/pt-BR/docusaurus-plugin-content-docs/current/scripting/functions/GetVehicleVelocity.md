@@ -27,7 +27,7 @@ A velocidade do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/GetMyCarVelocity", cmdtext))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

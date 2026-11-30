@@ -1,11 +1,12 @@
 ---
 title: "Trefwoorden: Initialisers"
 sidebar_label: "Trefwoorden: Initialisers"
+tags: ["pawn", "language"]
 ---
 
 ## `const`
 
-```c
+```pawn
 new const
     MY_CONSTANT[] =  {1, 2, 3};
 ```
@@ -18,7 +19,7 @@ Enumeraties zijn erg nuttig om grote groepen data te representeren en constants 
 
 Meest gebruikelijk is als array-definitie:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -39,7 +40,7 @@ Zonder enum zou je indexen als 0 en 1 gebruiken, wat minder leesbaar en minder f
 
 De volledige vorm van een enum is:
 
-```c
+```pawn
 enum NAME (modifier)
 {
     NAME_ENTRY_1 = value,
@@ -55,7 +56,7 @@ Je kunt de modifier veranderen, bijvoorbeeld `(*= 2)`. Let erop dat je dan vaak 
 
 Enums ondersteunen ook array-lengtes per entry en tags:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0[10],
@@ -66,7 +67,7 @@ enum E_EXAMPLE
 
 Je kunt enums ook als tag zelf gebruiken:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -84,7 +85,7 @@ Handig voor vlag-data (bitmaskers) of gecombineerde data (bijv. met maskers zoal
 
 Enums kunnen ook sets van constants vervangen door de naam weg te laten:
 
-```c
+```pawn
 enum
 {
     TEAM_NONE,
@@ -102,7 +103,7 @@ Je kunt ook bitflags maken met `(<<= 1)`, zodat teams combineerbaar zijn met `|`
 
 `forward` vertelt de compiler dat een functie later komt. Vereist voor alle publieke functies, maar kan ook elders nuttig zijn.
 
-```c
+```pawn
 forward MyPublicFunction(playerid, const string[]);
 
 public MyPublicFunction(playerid, const string[])
@@ -116,7 +117,7 @@ Ook handig om een zeldzame waarschuwing te voorkomen wanneer een functie met get
 
 Een native is een functie die in de virtuele machine gedefinieerd is (SA:MP of een plugin), niet in het script. Je kunt ook pseudo-natives gebruiken om functies in PAWNO zichtbaar te maken. Daarnaast kun je met `native` functies hernoemen/overloaden:
 
-```c
+```pawn
 native my_print(const string[]) = print;
 
 print(const string[])
@@ -132,7 +133,7 @@ Hierdoor wordt bij het aanroepen van `print` jouw implementatie uitgevoerd en ku
 
 Declareert een nieuwe variabele:
 
-```c
+```pawn
 new
     myVar = 5;
 ```
@@ -143,7 +144,7 @@ Zonder initialisatie is de standaardwaarde 0. Scope wordt door accolades bepaald
 
 Hiermee kun je operators overloaden voor custom tags.
 
-```c
+```pawn
 stock BigEndian:operator=(b)
 {
     return BigEndian:(((b >>> 24) & 0x000000FF) | ((b >>> 8) & 0x0000FF00) | ((b << 8) & 0x00FF0000) | ((b << 24) & 0xFF000000));

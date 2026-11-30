@@ -21,7 +21,7 @@ O produto dos dois floats dados
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2.3, Float:Number2 = 3.5; // Declara dois floats, Number1 (2.3) e Number2 (3.5)
@@ -30,7 +30,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

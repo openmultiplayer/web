@@ -22,14 +22,14 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnScriptUnloadPlayer(playerid, bool:isEntryScript)
 {
     printf("为玩家ID %d 卸载脚本（主脚本：%s）", playerid, isEntryScript ? "是" : "否");
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

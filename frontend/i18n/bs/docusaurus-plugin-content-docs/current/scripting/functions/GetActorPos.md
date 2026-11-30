@@ -28,7 +28,7 @@ Pozicija actora je pohranjena u navedenim varijablama.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

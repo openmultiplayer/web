@@ -19,7 +19,7 @@ The number of files that match the pattern.
 
 ## Examples
 
-```c
+```pawn
 // Check, if "file.txt" exists
 if (fexist("file.txt"))
 {

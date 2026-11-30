@@ -1,6 +1,7 @@
 ---
 title: "Mecanismo de Consulta SA:MP"
 sidebar_label: "Mecanismo de Consulta SA:MP"
+tags: ["tutorial", "server", "networking"]
 ---
 
 ## Introdução

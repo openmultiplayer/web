@@ -26,7 +26,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gAirportGate; // Somewhere at the top of your script
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

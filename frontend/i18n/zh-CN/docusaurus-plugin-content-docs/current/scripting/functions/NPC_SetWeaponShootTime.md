@@ -23,7 +23,7 @@ tags: ["npc", "武器", "射击", "时间"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponshoottime ", true, 20))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 射击时间以每次射击之间的毫秒为单位
 - 使用 NPC_GetWeaponShootTime 检查当前射击时间

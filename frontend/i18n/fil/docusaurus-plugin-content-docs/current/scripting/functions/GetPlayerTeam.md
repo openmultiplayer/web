@@ -23,7 +23,7 @@ Kunin ang ID ng koponan kung nasaan ang manlalaro.
 
 ## Examples
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

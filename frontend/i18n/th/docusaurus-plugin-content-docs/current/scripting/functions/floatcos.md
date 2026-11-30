@@ -2,7 +2,7 @@
 title: floatcos
 sidebar_label: floatcos
 description: Get the cosine from a given angle.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The cosine of the value entered.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The cosine from 90° is %f", floatcos(90.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

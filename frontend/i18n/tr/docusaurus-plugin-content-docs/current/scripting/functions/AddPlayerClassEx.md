@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Bu işlev, bir takım parametresi eklenmesiyle birlikte AddPlayerClass işleviyle tamamen aynıdır.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklamalar
@@ -32,7 +32,7 @@ Yeni eklenen **sınıfın kimliği**.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuncular iki farklı şekilde doğabilir:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

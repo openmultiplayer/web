@@ -22,7 +22,7 @@ Se for bem-sucedido, ele retornará o valor ASCII ou UTF-8 estendido do caracter
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -48,7 +48,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

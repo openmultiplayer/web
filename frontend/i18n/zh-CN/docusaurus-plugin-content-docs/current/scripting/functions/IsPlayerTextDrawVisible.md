@@ -24,7 +24,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS]; // 创建玩家文本绘图存储数组
 
 public OnPlayerConnect(playerid)

@@ -21,7 +21,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (fcreatedir("logs"))
 {
     // موفقیت
@@ -34,7 +34,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

@@ -23,7 +23,7 @@ Este evento é chamado quando um spawna. (Após chamada da função [SpawnPlayer
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -24,7 +24,7 @@ tags: ["player", "gangzone"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerClickGangZone(playerid, zoneid)
 {
     new string[128];

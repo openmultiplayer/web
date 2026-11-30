@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: Bu fonksiyon RCON olan kişilerin nokta seçtiğinde ışınlanıp ışınlanamayacağına karar vermenizi sağlar.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Bu fonksiyon geliştiriciye dönüt vermez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(1); // RCON'ların noktalara ışınlanabilmesini sağladık

@@ -31,7 +31,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "银行余额: $0") != -1)

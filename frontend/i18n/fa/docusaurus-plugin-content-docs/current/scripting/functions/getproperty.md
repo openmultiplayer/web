@@ -22,7 +22,7 @@ tags: ["core", "property"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);
@@ -32,7 +32,7 @@ strunpack(value, value, sizeof(value));
 print(value);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

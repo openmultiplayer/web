@@ -22,7 +22,7 @@ Retorna o alinhamento do texto textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

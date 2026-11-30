@@ -19,7 +19,7 @@ tags: ["玩家", "检查点"]
 
 ## 示例
 
-```c
+```pawn
 // 这个示例中，玩家生成时会创建检查点
 // 当进入检查点时生成车辆并禁用检查点
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

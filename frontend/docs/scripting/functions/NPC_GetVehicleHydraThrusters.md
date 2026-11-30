@@ -21,7 +21,7 @@ Returns the thruster direction (0 = forward, 1 = vertical), or -1 if not in a Hy
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehydra", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works with Hydra vehicles (model 520)
 - Returns -1 if the NPC is not in a Hydra or not in a vehicle

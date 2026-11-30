@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Questo callback viene chiamato quando una richiesta di SendClientCheck è completata.
-tags: ["client"]
+tags: ["player", "anti-cheat"]
 ---
 
 # OnClientCheckResponse
@@ -42,7 +42,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Note
+## Buono a sapersi
 
 :::warning
 

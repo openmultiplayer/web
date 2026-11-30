@@ -18,7 +18,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ManualVehicleEngineAndLights();
@@ -26,7 +26,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

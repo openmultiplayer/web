@@ -19,7 +19,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // 返回0.14159
 ```
 

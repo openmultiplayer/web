@@ -21,7 +21,7 @@ tags: ["玩家", "车辆", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 new globalVehicleID;
 
 public OnGameModeInit()
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -25,7 +25,7 @@ Este întotdeauna numit primul în filterscript.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

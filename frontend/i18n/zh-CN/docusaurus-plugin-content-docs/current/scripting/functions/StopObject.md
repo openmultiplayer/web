@@ -19,7 +19,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new gAirportGate;
 
 public OnGameModeInit()

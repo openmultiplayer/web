@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts, dus return **0** blokkeert
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -33,7 +33,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

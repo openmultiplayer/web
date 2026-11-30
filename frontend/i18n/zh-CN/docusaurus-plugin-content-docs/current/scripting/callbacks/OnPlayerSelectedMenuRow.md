@@ -20,7 +20,7 @@ tags: ["玩家", "菜单"]
 
 ## 示例
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -54,7 +54,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

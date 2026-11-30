@@ -21,7 +21,7 @@ tags: ["animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableAllAnimations(true);
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: Set the facing angle of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Set the facing angle of an actor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -41,7 +41,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SetTeamCount
 sidebar_label: SetTeamCount
 description: This function is used to change the amount of teams used in the gamemode.
-tags: []
+tags: ["player", "team"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // We use 18 teams in this use Team-Deathmatch mode, define it;

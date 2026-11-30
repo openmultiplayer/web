@@ -1,6 +1,7 @@
 ---
 title: "Estruturas Avançadas"
 sidebar_label: "Estruturas Avançadas"
+tags: ["tutorial", "pawn", "arrays"]
 ---
 
 ## Manipulação de Arrays

@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToVehicle
 sidebar_label: AttachPlayerObjectToVehicle
 description: Przyczepia obiekt gracza do pojazdu.
-tags: ["player", "vehicle"]
+tags: ["player", "object", "playerobject", "vehicle"]
 ---
 
 ## Opis
@@ -27,7 +27,7 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // Jeżeli gracz wsiadł do pojazdu
@@ -40,7 +40,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

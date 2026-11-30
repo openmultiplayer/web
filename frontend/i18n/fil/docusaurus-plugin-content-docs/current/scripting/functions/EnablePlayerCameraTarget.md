@@ -24,7 +24,7 @@ I-toggle ang mga function sa pag-target ng camera para sa isang player. Naka-dis
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, 1);

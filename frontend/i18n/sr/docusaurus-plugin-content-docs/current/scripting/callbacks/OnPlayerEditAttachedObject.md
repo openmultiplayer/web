@@ -36,7 +36,7 @@ tags: ["player", "object", "attachment"]
 
 ## Пример
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

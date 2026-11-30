@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:himessage;
 
 public OnGameModeInit()
@@ -40,7 +40,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

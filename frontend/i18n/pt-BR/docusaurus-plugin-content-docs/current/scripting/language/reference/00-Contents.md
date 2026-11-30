@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # PAWN
 
 ![Pawn](https://i.ibb.co/SRbRt3C/pawn-icon-daddy-DOT-small.png)

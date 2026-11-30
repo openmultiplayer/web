@@ -19,7 +19,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SendClientMessage(playerid, GetPlayerColor(playerid), "This message is in your color :)");
 
 new output[144];
@@ -28,7 +28,7 @@ SendClientMessage(playerid, -1, output);
 // will output the message in white, with ''color embedding'' in the player's color
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

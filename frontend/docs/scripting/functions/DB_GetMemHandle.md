@@ -19,7 +19,7 @@ Returns the memory handle of the database connection handle.
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -64,7 +64,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

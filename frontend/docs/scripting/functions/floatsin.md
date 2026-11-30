@@ -20,7 +20,7 @@ The sine of the value entered.
 
 ## Examples
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // this functions returns 0 if the player is not connected
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

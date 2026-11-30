@@ -21,7 +21,7 @@ ID kreiranog textdraw-a. Textdraw IDs start at 0.
 
 ## Primjeri
 
-```c
+```pawn
 // ova varijabla je korištena za pohraniti ID textdrawa
 // kako bismo ga mogli koristiti kroz skriptu
 new Text:gMyTextdraw;
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

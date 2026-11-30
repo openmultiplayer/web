@@ -19,7 +19,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

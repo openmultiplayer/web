@@ -23,7 +23,7 @@ Cette callback ne retourne aucune valeur particulière.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate) GameTextForPlayer(playerid, "~W~Sirene ~G~on", 1000, 3);
@@ -32,7 +32,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

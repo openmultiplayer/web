@@ -2,7 +2,7 @@
 title: SetPlayerObjectRot
 sidebar_label: SetPlayerObjectRot
 description: Set the rotation of an object on the X, Y and Z axis.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -25,11 +25,11 @@ Set the rotation of an object on the X, Y and Z axis.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerObjectRot(playerid, objectid, RotX, RotY, RotZ);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

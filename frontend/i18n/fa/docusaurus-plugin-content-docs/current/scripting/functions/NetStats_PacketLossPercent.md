@@ -19,7 +19,7 @@ tags: ["network monitoring"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
@@ -32,13 +32,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
 این تابع فعلاً غیرقابل اعتماد یافت شده و خروجی آن طبق انتظار نیست در مقایسه با کلاینت. بنابراین این تابع نباید به عنوان packet loss kicker استفاده شود. یک تابع packetloss دقیق‌تر:
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* Returns the packetloss percentage of the given playerid - Made by Fusez */

@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Callback ini akan terpanggil ketika NPC melihat sebuah ClientMessage.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Deskripsi
@@ -20,7 +20,7 @@ Callback ini tidak mengelola pengembalian nilai.
 
 ## Contoh
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Saldo Bank: $0") != -1) SendChat("Aku kok miskin? :(");

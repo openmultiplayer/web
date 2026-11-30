@@ -22,7 +22,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Devuelve el arma en mano actual del jugador
@@ -50,7 +50,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -76,7 +76,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

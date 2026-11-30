@@ -25,7 +25,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 检测服务器query功能是否启用
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

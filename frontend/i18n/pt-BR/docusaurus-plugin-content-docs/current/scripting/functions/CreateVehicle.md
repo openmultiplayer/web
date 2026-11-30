@@ -31,7 +31,7 @@ O ID do veículo criado (1 até MAX_VEHICLES).
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Adiciona um Hydra (520) ao jogo com um tempo de reaparecimento de 60 segundos
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

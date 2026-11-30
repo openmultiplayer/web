@@ -2,7 +2,7 @@
 title: NetStats_GetConnectedTime
 sidebar_label: NetStats_GetConnectedTime
 description: Dobija količinu vremena (u milisekundama) za koje je igrač povezan na server.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija vraća količinu vremena (u milisekundama) za koje je igrač poveza
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

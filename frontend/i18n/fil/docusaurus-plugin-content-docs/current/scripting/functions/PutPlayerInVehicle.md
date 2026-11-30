@@ -23,7 +23,7 @@ Inilalagay ang isang manlalaro sa isang sasakyan.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 4+ - Passenger seats (coach etc.)
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::tip
 

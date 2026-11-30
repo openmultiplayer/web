@@ -25,12 +25,12 @@ Definir a posição de um veículo
 
 ## Exemplos
 
-```c
+```pawn
 // Coloque o veículo do jogador nas coordenadas 0.0, 0.0, 3.0 (centro de SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0.0, 0.0, 3.0);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

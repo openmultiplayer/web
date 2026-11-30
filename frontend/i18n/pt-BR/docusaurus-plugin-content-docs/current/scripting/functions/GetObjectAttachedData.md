@@ -27,7 +27,7 @@ Obtenha os dados de anexo de um objeto.
 
 ## Exemplos
 
-```c
+```pawn
 new
     parentVehicle,
     parentObject,

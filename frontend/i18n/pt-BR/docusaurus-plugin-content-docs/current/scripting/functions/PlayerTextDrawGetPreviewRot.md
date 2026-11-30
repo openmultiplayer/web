@@ -23,7 +23,7 @@ Obtém a rotação e o zoom de um player-textdraw de visualização de modelo 3D
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

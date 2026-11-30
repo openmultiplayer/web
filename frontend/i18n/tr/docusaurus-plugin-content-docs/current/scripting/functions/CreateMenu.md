@@ -24,7 +24,7 @@ Oluşturulan menünün ID'si veya oluşturulamama durumunda -1.
 
 ## Örnekler
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

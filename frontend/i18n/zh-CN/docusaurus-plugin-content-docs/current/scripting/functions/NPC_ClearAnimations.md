@@ -21,7 +21,7 @@ tags: ["npc", "动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -50,7 +50,7 @@ public ClearNPCAnimations(playerid, npcid)
 
 ```
 
-## 注意事项
+## 须知
 
 - 此函数会停止所有当前播放的动画，包括循环动画
 - NPC 将恢复到默认的闲置姿态

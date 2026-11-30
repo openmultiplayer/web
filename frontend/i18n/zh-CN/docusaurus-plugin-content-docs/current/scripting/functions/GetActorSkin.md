@@ -21,7 +21,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

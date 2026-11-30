@@ -21,7 +21,7 @@ Returns the textdraw text alignment.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

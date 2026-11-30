@@ -21,7 +21,7 @@ Returns `true` if the path is valid, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidpath ", true, 16))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Always check if a path is valid before using it with NPCs
 - Invalid paths may have been destroyed or never created properly

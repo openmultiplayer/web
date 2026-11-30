@@ -21,7 +21,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

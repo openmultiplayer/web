@@ -27,7 +27,7 @@ Uvijek je pozvan prvo u filterskripti tako da će return-ovanje 1 ovdje blokirat
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // If not self-inflicted
@@ -50,7 +50,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -62,7 +62,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

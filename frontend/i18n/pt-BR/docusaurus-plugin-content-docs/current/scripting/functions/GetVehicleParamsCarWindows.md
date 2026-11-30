@@ -24,7 +24,7 @@ Permite recuperar o estado atual das janelas de um veículo
 
 O estado das janelas do veículo é armazenado nas variáveis especificadas.
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -29,7 +29,7 @@ tags: ["npc", "录制", "回放"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplayback ", true, 15))
@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 录制文件必须存在于 `npcmodes\recordings` 目录中
 - 如果 autoUnload 为 true，回放结束时录制文件将被卸载

@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Bu geri çağırma, NPC bir ClientMessage algılandığında tetiklenir.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Açıklama
@@ -20,7 +20,7 @@ Bu geri çağırma herhangi bir sonuç vermez.
 
 ## Örnek
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Banka Parası: $0") != -1) SendChat("Ben fakirim. :(");

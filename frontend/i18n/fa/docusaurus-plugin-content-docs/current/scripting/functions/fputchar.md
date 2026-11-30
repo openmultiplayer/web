@@ -21,7 +21,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" در حالت "write only"
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,7 +42,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

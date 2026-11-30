@@ -22,7 +22,7 @@ Um float contendo a distância do ponto especificado nas coordenadas.
 
 ## Exemplos
 
-```c
+```pawn
 /* quando o jogador digitar 'vendingmachine' na caixa de chat, ele verá isso.*/
 public OnPlayerText(playerid, text[])
 {

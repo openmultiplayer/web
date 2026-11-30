@@ -34,7 +34,7 @@ Anexe um objeto a um osso específico de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 3, 1609, 2); // Anexe uma tartaruga à cabeça do playerid, no slot 3
@@ -45,7 +45,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

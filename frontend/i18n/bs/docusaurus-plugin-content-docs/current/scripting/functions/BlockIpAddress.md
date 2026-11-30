@@ -20,7 +20,7 @@ Ova funkcija ne vraća nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // ako su isporučili lošu lozinku
@@ -31,7 +31,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

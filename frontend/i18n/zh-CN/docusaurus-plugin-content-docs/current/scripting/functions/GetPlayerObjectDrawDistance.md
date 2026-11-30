@@ -22,7 +22,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 3335, 672.53485, -656.11023, 15.26560,  3.00000, 0.00000, 0.00000,  100.0);
 
 new Float:drawDistance = GetPlayerObjectDrawDistance(playerid, playerobjectid);

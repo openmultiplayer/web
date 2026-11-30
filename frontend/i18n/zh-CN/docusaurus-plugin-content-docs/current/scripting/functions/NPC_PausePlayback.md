@@ -22,7 +22,7 @@ tags: ["npc", "录制", "回放"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/pauseplayback ", true, 15))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 正在回放录制时有效
 - 暂停的回放可以通过调用 pause = false 来恢复

@@ -25,7 +25,7 @@ Checks if a player is in range of a point. This native function is faster than t
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stadium", true))

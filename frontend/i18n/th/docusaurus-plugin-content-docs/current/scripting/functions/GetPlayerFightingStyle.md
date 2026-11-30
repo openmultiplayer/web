@@ -19,7 +19,7 @@ The ID of the fighting style of the player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (GetPlayerFightingStyle(playerid) == FIGHT_STYLE_NORMAL)
 {
     SendClientMessage(playerid, 0xFFFFFFAA, "You are using normal fighting style!");

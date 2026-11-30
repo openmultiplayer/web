@@ -24,7 +24,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 // 初始化时设置玩家专属车辆
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, true, false);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, false);
 ```
 
-```c
+```pawn
 // 锁定自己车辆（排除自己）
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // 0.3a+版本流加载处理示例
 new bool:iVehicleObjective[MAX_VEHICLES][2];
 
@@ -86,7 +86,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 // 标记特定车辆示例
 new myMarkedCar;
 
@@ -107,7 +107,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

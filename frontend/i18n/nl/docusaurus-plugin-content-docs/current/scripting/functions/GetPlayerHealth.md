@@ -22,7 +22,7 @@ Health wordt in de variabele geplaatst.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/doctor", true))
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - De client rapporteert waarden tot maximaal 255; hogere waarden lopen over (256→0, 257→1, …).
 - Bij het opvragen wordt de waarde afgerond naar een geheel getal.

@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Acest callback este apelat atunci când un jucător a trimis o actualizare a trailerului.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Descriere
@@ -24,7 +24,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Examples
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

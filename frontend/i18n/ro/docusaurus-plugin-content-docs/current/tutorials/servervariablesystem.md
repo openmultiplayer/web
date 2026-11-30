@@ -2,6 +2,7 @@
 title: System de variabile pe server
 sidebar_label: System de variabile pe server
 description: Sistemul de variabile de server (scurtat, SVar) este un nou mod de a crea variabile de server într-o metodă eficientă creată dinamic la nivel global.
+tags: ["tutorial", "server variable", "svar"]
 ---
 
 **Sistemul de variabile de server** (pe scurt, **SVar**) este un nou mod de a crea variabile de server globale eficiente și dinamice, ceea ce înseamnă că pot fi utilizate în modul de joc al serverului și în scripturile filtrelor în același timp.

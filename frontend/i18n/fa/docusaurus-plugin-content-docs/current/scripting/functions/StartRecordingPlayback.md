@@ -2,7 +2,7 @@
 title: StartRecordingPlayback
 sidebar_label: StartRecordingPlayback
 description: این تابع یک فایل .rec را اجرا می‌کند که باید در پوشه npcmodes/recordings ذخیره شده باشد.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## توضیحات
@@ -16,7 +16,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnNPCEnterVehicle(vehicleid, seatid)
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "at400_lv_to_sf_x1");

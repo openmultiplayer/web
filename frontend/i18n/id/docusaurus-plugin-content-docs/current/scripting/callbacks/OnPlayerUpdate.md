@@ -23,7 +23,7 @@ Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Mengembalikan senjata kepada pemain saat ini
@@ -51,7 +51,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 <NoteNPCCallbacks />
 

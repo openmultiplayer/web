@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: Dobij string vrijednost varijable iz konzole.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Dužina returnanog stringa. 0 ako navedena console varijabla nije string ili ne 
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

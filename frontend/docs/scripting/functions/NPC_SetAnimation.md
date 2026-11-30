@@ -28,7 +28,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setdance", true))
@@ -56,7 +56,7 @@ public ClearNPCAnimations(playerid, npcid)
 }
 ```
 
-## Notes
+## Good to know
 
 - Animation IDs correspond to GTA San Andreas animation indices
 - Use `NPC_ApplyAnimation` for animations by library and name

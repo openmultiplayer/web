@@ -15,7 +15,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCSpawn(npcid)
 {
     printf("[NPC] NPC %d 已生成", npcid);
@@ -37,7 +37,7 @@ public OnNPCSpawn(npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 `NPC_Spawn` 成功执行时调用此回调
 - NPC 在游戏世界中变得可见和可交互

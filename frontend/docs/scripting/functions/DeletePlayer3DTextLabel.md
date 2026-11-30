@@ -22,7 +22,7 @@ Destroy a 3D text label that was created using [CreatePlayer3DTextLabel](CreateP
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)

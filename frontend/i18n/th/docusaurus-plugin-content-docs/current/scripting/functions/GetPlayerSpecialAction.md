@@ -19,7 +19,7 @@ The special action of the player (see: [Special Actions](../resources/specialact
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Ban players if they have a jetpack

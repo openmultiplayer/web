@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: Toggle the drawing of nametags, health bars and armor bars above players.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // This will fully disable all player nametags
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

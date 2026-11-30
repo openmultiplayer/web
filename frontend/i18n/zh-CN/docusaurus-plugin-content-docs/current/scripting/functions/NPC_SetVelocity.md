@@ -24,7 +24,7 @@ tags: ["npc", "速度", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setvelocity ", true, 13))
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 速度值决定了移动的速度和方向
 - 正 Z 值使 NPC 向上移动，负值使 NPC 向下移动

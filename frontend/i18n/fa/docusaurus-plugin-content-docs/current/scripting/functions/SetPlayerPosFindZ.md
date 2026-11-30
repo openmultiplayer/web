@@ -24,11 +24,11 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

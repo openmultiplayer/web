@@ -17,7 +17,7 @@ tags: ["administration"]
 
 Ova funkcija uvijek returna (vraća) **1**.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
@@ -29,7 +29,7 @@ Ova funkcija uvijek returna (vraća) **1**.
 
 ## Primjeri
 
-```c
+```pawn
 SendRconCommand("gmx");
 // Ovo je skriptana verzija korištenja "/rcon gmx" u igri.
 // GMX ponovno pokreće game mode.

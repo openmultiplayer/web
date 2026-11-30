@@ -22,7 +22,7 @@ Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden
 
-```c
+```pawn
 new g_PickupHealth;
 
 public OnGameModeInit()

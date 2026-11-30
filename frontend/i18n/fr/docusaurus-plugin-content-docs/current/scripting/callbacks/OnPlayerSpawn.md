@@ -19,7 +19,7 @@ Retournez **0** pour forcer le joueur à retourner à la sélection de classe au
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -34,7 +34,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

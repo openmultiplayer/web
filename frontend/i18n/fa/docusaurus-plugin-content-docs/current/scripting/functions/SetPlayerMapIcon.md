@@ -28,7 +28,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // in mesal neshoon mide che juri ye dollar-icon bala ye 24/7
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

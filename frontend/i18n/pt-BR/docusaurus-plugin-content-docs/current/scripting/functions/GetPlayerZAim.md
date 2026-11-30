@@ -21,7 +21,7 @@ Retorna o Z Aim do jogador como valor float.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:zAim = GetPlayerZAim(playerid);
 
 SendClientMessage(playerid, -1, "Z Aim = %f", zAim);

@@ -21,7 +21,7 @@ tags: ["npc", "回放", "录制"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopplayback", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 将在回放结束时停在当前位置
 - 如果 NPC 没有在回放录制，此函数无效

@@ -19,7 +19,7 @@ false：禁止使用武器
 
 ## 示例
 
-```c
+```pawn
 if (AreInteriorWeaponsAllowed())
 {
     // 执行与室内武器相关的操作

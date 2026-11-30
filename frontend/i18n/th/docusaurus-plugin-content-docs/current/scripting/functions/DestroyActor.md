@@ -2,7 +2,7 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: Destroy an actor which was created with CreateActor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Destroy an actor which was created with CreateActor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

@@ -21,7 +21,7 @@ tags: ["玩家", "动画"]
 
 ## 示例代码
 
-```c
+```pawn
 new flags = GetPlayerAnimFlags(playerid);
 // flags 包含动画系统的状态标志位组合
 ```
@@ -32,7 +32,7 @@ new flags = GetPlayerAnimFlags(playerid);
 
 标志位采用位掩码(bitmask)形式存储，需使用位运算进行解析：
 
-```c
+```pawn
 // 示例标志位定义
 #define ANIM_LOOP_FLAG     0b00000001  // 循环播放标志
 #define ANIM_LOCK_X_FLAG   0b00000010  // X轴锁定标志

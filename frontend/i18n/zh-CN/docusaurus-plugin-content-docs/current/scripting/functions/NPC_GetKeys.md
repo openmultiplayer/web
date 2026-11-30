@@ -24,7 +24,7 @@ tags: ["npc", "按键"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 除 npcid 外的所有参数都通过引用传递且会被修改
 - 按键状态以位标志形式存储

@@ -2,7 +2,7 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: Set the virtual world of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Set the virtual world of an actor. Only players in the same world will see the a
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

@@ -26,7 +26,7 @@ Provjerava da li je objekat sakriven za igrača.
 
 ## Primjeri
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

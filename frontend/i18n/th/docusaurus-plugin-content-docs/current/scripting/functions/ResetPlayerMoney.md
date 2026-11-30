@@ -21,7 +21,7 @@ Reset a player's money to \$0.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendClientMessage(playerid, 0xFFFFFFAA, "You died and lost all of your cash!");

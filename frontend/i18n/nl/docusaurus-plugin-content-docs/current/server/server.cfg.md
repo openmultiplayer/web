@@ -2,6 +2,7 @@
 title: "server.cfg"
 sidebar_label: "server.cfg"
 description: Serverconfiguratiebestand.
+tags: ["server", "configuration"]
 ---
 
 ## Beschrijving
@@ -119,7 +120,7 @@ description: Serverconfiguratiebestand.
 | myriad     | bool   | 0               | Nee          | Nee   | Ongebruikt. Waarschijnlijk ooit compatibiliteit met de oude GTA San Andreas-mod "Myriad Islands" (pre-2008). |
 | nosign     | string |                 | Ja           | Nee   | Ongebruikt.                                                                                                  |
 
-## Opmerkingen
+## Goed om te weten
 
 - Waarden gemarkeerd als "Read-only" (zoals getoond door `/rcon varlist`) kunnen niet tijdens runtime worden gewijzigd. Alle andere waarden kunnen (tijdelijk) worden gewijzigd via `SendRconCommand`.
 - Waarden gemarkeerd als "Rule" (zoals getoond door `/rcon varlist`) worden in de serverbrowser in de sectie Rules weergegeven.

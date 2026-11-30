@@ -2,7 +2,7 @@
 title: GetWeather
 sidebar_label: GetWeather
 description: Obtém o clima atual do mundo.
-tags: []
+tags: ["world", "weather"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -13,7 +13,7 @@ Obtém o clima atual do mundo.
 
 ## Exemplos
 
-```c
+```pawn
 SetWeather(19);
 
 printf("Clima atual do mundo: %d", GetWeather());

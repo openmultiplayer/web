@@ -21,7 +21,7 @@ Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje **0** ovdje blokirat
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

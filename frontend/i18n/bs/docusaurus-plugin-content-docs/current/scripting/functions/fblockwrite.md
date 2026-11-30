@@ -2,7 +2,7 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: Zapišite podatke u datoteku u binarnom formatu, zanemarujući linijske kočnice i kodiranje.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Definiraj "some_enum" (neki enum)
 enum _:some_enum
 {
@@ -56,7 +56,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

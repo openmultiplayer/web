@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: O(ne)mogućava da li je korištenje oružja u enterijerima dozvoljeno ili nije.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne return-a nikakve specifične vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Ovo dozvoljava da se oružja koriste u enterijerima.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

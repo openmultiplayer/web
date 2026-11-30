@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: Get the string value of a console variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Description
@@ -23,7 +23,7 @@ The length of the returned string.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -21,7 +21,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 new crc = filecrc("file.txt");
 
 if (crc)
@@ -36,7 +36,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

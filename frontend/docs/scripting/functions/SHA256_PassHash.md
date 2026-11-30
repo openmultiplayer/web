@@ -30,7 +30,7 @@ The hash is stored in the specified array.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // + 1 to account for the required null terminator
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -22,7 +22,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

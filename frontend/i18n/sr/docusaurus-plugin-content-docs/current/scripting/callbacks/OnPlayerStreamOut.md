@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerStreamOut(playerid, forplayerid)
 {
     new string[80];
@@ -30,7 +30,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

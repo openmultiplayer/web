@@ -23,7 +23,7 @@ tags: ["文件管理"]
 
 **io_read 模式（只读）：**
 
-```c
+```pawn
 // 以"只读"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_read);
 
@@ -55,7 +55,7 @@ else
 
 **io_write 模式（只写）：**
 
-```c
+```pawn
 // 以"只写"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_write);
 
@@ -76,7 +76,7 @@ else
 
 **io_readwrite 模式（读写）：**
 
-```c
+```pawn
 // 以"读写"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_readwrite);
 new buf[128];
@@ -107,7 +107,7 @@ else
 
 **io_append 模式（追加）：**
 
-```c
+```pawn
 // 以"追加"模式打开日志文件
 new File:handle = fopen("server.log", io_append);
 
@@ -124,7 +124,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

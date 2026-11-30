@@ -2,6 +2,7 @@
 title: "Guia de estilo Pawn"
 sidebar_label: "Guia de estilo Pawn"
 description: Um guia breve sobre a convenção de nomes e outros aspectos do código Pawn para facilitar a comunicação de intenção e agilizar depuração e compartilhamento.
+tags: ["pawn", "language"]
 ---
 
 Este documento resume as convenções geralmente aceitas para nomeação e demais aspectos do código-fonte Pawn a fim de facilitar a comunicação de intenções e tornar a depuração e o compartilhamento de código mais simples.
@@ -17,19 +18,19 @@ Veja também:
 
 Uma instrução é um trecho de código que ordena imperativamente que o programa faça algo. Ela é um pedaço válido de código que produz algum resultado.
 
-```c
+```pawn
 a = b + c;
 ```
 
 Esta é uma instrução composta por uma variável recebendo o resultado de uma [Expression](#expression-expressão).
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 Esta é uma instrução que manda o programa chamar uma função com determinados argumentos.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +40,7 @@ Isto _não_ é uma instrução porque o resultado não é usado em lugar nenhum;
 
 Uma instrução composta é um conjunto de instruções delimitadas por chaves.
 
-```c
+```pawn
 {
     new message[] = "hi!";
     print(message);
@@ -48,7 +49,7 @@ Uma instrução composta é um conjunto de instruções delimitadas por chaves.
 
 Este é um bloco composto por duas instruções.
 
-```c
+```pawn
 if (a == b)
 {
     print("hello!");
@@ -57,7 +58,7 @@ if (a == b)
 
 Este é um bloco composto com uma condição `if`, normalmente chamado de “if statement”.
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -69,7 +70,7 @@ Uma expressão é uma construção sintática que produz um valor; ela não é u
 
 Expressões normalmente são combinadas para formar instruções.
 
-```c
+```pawn
 a + b
 ```
 

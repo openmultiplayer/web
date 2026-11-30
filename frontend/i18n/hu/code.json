@@ -1083,14 +1083,6 @@
     "message": "Jó szórakozást!",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "Az indítónak most kellene megnyitnia a játékot. Találkozunk San Andreasban!",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "Nem történt semmi? Az innen való csatlakozáshoz {link} szükséges.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "az open.mp indító",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "← Vissza a blogra",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Ez az oldal",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Szerkesztés a GitHubon",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Megtekintés Markdownként",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Link másolása",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Link másolva",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Szerver futtatása",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Telepítsd a szervert, hozd át a SA-MP gamemode-odat, és állítsd be.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Telepítés és átállás",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux szerver",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Gyakori szerverproblémák",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Szkriptelés",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "A Pawn nyelv és minden függvény, callback és azonosítólista, amivel szkriptelsz.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "A Pawn nyelv",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callbackek, az OnGameModeInit-tól",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Amit az open.mp hozzáad",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "Azonosítók: járművek, skinek, fegyverek...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Kliens és játék",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Parancsok, beállítások és javítások az open.mp és SA-MP szervereken való játékhoz.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Kliensparancsok",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Gyakori kliensproblémák",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Játék Linuxon",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Útmutatók",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Lépésről lépésre útmutatók a porttovábbítástól a pluginírásig.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Porttovábbítás",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Stringkezelés",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Pluginfejlesztés",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} függvény · {callbacks} callback · {resources} erőforráslista",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Szedánok",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Ipari",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Egyedi járművek",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Sportautók",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Közszolgálat",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Terepjárók",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Kétkerekűek",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Pótkocsik",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Repülők",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Hajók",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopterek",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowriderek",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "RC járművek",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Kombik",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Kabriók",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Azonosító másolása",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Másolva",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Modellnév",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Keresés név, azonosító vagy modellnév szerint",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Járművek keresése",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Keresés törlése",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} / {total} jármű",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Kategóriák",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Mind",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Nincs találat. Próbálj másik nevet, vagy mutasd az összes kategóriát.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} ülés|{count} ülés",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Megtekintés a modellnézegetőben",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Férfi",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Nő",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Keresés név, azonosító, modell vagy hely szerint",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Skinek keresése",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} / {total} skin",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Nem",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Nincs találat. Próbálj másik nevet, vagy mutasd mindkét nemet.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "A SA-MP 0.3.7 RC3-ban jelent meg; a régebbi kliensekben nincs meg",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

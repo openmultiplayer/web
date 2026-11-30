@@ -20,7 +20,7 @@ This callback is called when a player selects an item from a menu (ShowMenuForPl
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -22,7 +22,7 @@ Retorna o objeto de jogador ID ou `INVALID_OBJECT_ID` se não estiver navegando 
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingplayerobject", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna INVALID_OBJECT_ID se NPC não estiver navegando em nenhum objeto do jogador
 - Esta função verifica apenas objetos específicos do jogador, não objetos globais

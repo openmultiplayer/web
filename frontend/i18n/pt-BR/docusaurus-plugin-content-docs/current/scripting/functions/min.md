@@ -23,7 +23,7 @@ Se ambos forem equivalentes, `value1` será retornado.
 
 ## Exemplos
 
-```c
+```pawn
 
 public OnGameModeInit()
 {

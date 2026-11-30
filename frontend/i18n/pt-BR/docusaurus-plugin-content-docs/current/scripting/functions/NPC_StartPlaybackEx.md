@@ -30,7 +30,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplaybackex ", true, 17))
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - A gravação deve ser pré-carregada com `NPC_LoadRecord`
 - O descarregamento automático economiza memória quando a reprodução é concluída

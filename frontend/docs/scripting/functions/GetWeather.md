@@ -2,7 +2,7 @@
 title: GetWeather
 sidebar_label: GetWeather
 description: Get the current world weather.
-tags: []
+tags: ["world", "weather"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -13,7 +13,7 @@ Get the current world weather.
 
 ## Examples
 
-```c
+```pawn
 SetWeather(19);
 
 printf("Current world weather: %d", GetWeather());

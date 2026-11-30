@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: Możesz używać tej funkcji, aby przyczepiać obiekty do innych obiektów.
-tags: []
+tags: ["object"]
 ---
 
 ## Opis
@@ -29,14 +29,14 @@ Możesz używać tej funkcji, aby przyczepiać obiekty do innych obiektów. Obie
 
 ## Przykłady
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

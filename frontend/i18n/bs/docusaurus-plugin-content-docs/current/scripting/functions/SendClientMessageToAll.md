@@ -2,7 +2,7 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: Prikazuje poruku u chatu za sve igrače.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ova funkcija ubijek vraća **true**/uspješno (**1**).
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

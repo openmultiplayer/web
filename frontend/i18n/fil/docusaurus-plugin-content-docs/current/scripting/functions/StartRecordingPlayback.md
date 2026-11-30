@@ -2,7 +2,7 @@
 title: StartRecordingPlayback
 sidebar_label: StartRecordingPlayback
 description: Ito ay mag ru-run ng .rec file na kailangang i-save sa npcmodes/recordings folder.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Description
@@ -16,7 +16,7 @@ Ito ay mag ru-run ng .rec file na kailangang i-save sa `npcmodes/recordings` fol
 
 ## Examples
 
-```c
+```pawn
 public OnNPCEnterVehicle(vehicleid, seatid)
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "at400_lv_to_sf_x1");

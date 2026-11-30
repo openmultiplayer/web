@@ -2,7 +2,7 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: Destrói um ator que foi criado com CreateActor.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -23,7 +23,7 @@ Destrói um ator que foi criado com [CreateActor](CreateActor).
 
 ## Exemplos
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

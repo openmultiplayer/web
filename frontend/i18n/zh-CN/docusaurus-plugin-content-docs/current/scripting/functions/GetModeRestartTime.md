@@ -17,7 +17,7 @@ tags: ["核心", "配置"]
 
 ## 示例代码
 
-```c
+```pawn
 SetModeRestartTime(5.0);  // 设置重启延迟为5秒
 
 new Float:seconds = GetModeRestartTime();

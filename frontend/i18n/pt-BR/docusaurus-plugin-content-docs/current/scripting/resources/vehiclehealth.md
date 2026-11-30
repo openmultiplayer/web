@@ -2,6 +2,7 @@
 title: Saúde do Veículo
 sidebar_label: Saúde do Veículo
 description: Valores de saúde do veículo.
+tags: ["vehicle", "health"]
 ---
 
 :::info

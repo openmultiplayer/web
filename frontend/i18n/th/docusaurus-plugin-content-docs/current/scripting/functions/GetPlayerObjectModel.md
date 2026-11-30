@@ -2,7 +2,7 @@
 title: GetPlayerObjectModel
 sidebar_label: GetPlayerObjectModel
 description: Retrieve the model ID of a player-object.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ The model ID of the player object. If the player or object don't exist, it will 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new objectid = CreatePlayerObject(playerid, 1234, 0, 0, 0, 0, 0, 0);
 new modelid = GetPlayerObjectModel(playerid, objectid);
 ```

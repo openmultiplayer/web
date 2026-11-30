@@ -23,7 +23,7 @@ Disable collisions between players' cameras and the specified object.
 
 ## Examples
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -36,7 +36,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -24,7 +24,7 @@ A versão do cliente é armazenada na matriz especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new version[24];
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

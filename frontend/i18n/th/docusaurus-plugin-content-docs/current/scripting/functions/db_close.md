@@ -2,7 +2,7 @@
 title: db_close
 sidebar_label: db_close
 description: Closes an SQLite database that was opened with db_open.
-tags: [sqlite]
+tags: ["sqlite"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Closes an SQLite database that was opened with db_open.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new DB:db_handle;
 // ...
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

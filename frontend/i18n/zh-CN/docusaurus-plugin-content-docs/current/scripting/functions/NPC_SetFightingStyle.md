@@ -22,7 +22,7 @@ tags: ["npc", "战斗", "战斗风格", "近战攻击"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setfightingstyle ", true, 18))
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 战斗风格影响近身攻击动画和伤害
 - 使用 NPC_GetFightingStyle 检查当前风格

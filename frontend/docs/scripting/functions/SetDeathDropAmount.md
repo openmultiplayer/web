@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: Sets death drops money.
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

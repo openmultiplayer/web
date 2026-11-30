@@ -27,7 +27,7 @@ tags: ["3D文本标签"]
 
 ## 应用示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 在坐标(30.0,40.0,50.0)处创建蓝绿色提示标签
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

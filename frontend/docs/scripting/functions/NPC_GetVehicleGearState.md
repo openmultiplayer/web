@@ -21,7 +21,7 @@ Returns the landing gear state of the NPC's aircraft (LANDING_GEAR_STATE_DOWN or
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclegearstate", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works when the NPC is piloting an aircraft
 - Returns the current landing gear state set by NPC_SetVehicleGearState

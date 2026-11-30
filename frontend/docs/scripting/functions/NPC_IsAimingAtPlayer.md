@@ -22,7 +22,7 @@ Returns `true` if the NPC is aiming at the specified player, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true only when the NPC is specifically targeting the given player
 - Use this to check if a player is being targeted by an NPC

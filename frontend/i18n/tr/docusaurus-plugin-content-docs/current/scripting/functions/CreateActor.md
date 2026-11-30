@@ -2,7 +2,7 @@
 title: CreateActor
 sidebar_label: CreateActor
 description: Statik aktör oluşturma.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -27,7 +27,7 @@ Statik 'aktör' oluşturun. Aktörler NPC'lere benzer, ancak işlevleri sınırl
 
 ## Örnekler
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

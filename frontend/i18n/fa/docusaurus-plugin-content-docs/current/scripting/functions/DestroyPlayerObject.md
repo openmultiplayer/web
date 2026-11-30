@@ -20,7 +20,7 @@ tags: ["player", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

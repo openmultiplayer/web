@@ -21,7 +21,7 @@ tags: ["远程控制台", "管理"]
 
 ## 示例
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // 若密码错误
@@ -51,7 +51,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

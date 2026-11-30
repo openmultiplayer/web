@@ -20,7 +20,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 创建车辆并设置其重生延迟

@@ -2,6 +2,7 @@
 title: Plugin Development Guide
 sidebar_label: Plugin Development Guide
 description: Introductie en referentie voor het ontwikkelen van SA-MP plugins.
+tags: ["tutorial", "plugin"]
 ---
 
 ## Introductie

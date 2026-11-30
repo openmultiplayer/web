@@ -34,7 +34,7 @@ tags: ["core"]
 
 ## مثال‌ها
 
-```c
+```pawn
 forward CallMe(number, const string[]);
 public CallMe(number, const string[])
 {
@@ -46,7 +46,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "this is a string");
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

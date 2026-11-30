@@ -2,6 +2,7 @@
 title: Dnevnik promjena
 sidebar_label: Dnevnik promjena
 description: open.mp razvojni napredak i dnevnik promjena.
+tags: ["changelog"]
 ---
 
 ## **[v1.3.1.2748](https://github.com/openmultiplayer/open.mp/releases/tag/v1.3.1.2748) (Najnoviji)**

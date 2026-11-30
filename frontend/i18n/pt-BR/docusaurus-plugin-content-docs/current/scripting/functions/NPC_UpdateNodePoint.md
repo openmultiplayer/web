@@ -23,7 +23,7 @@ Retorna `true` se a atualização foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcupdatenodepoint ", true, 20))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve estar atualmente reproduzindo um nó
 - O ponto ID deve existir no nó atual

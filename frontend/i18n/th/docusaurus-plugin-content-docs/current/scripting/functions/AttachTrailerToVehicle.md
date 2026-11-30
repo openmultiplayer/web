@@ -20,14 +20,14 @@ This function always returns **1**, even if neither of the vehicle IDs passed ar
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new vehicleid = CreateVehicle(...);
 new trailerid = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerid, vehicleid);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

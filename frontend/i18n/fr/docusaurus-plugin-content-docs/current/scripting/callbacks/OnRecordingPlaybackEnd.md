@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: Ce rappel est appelé lorsque qu'un fichier enregistré reproduit avec StartRecordingPlayback a atteint sa fin.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Description
@@ -11,7 +11,7 @@ Ce rappel est appelé lorsque qu'un fichier enregistré reproduit avec [StartRec
 
 ## Exemples
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // Cela relancera le fichier enregistré une fois qu'il aura fini de se reproduire.

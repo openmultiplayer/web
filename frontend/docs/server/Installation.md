@@ -2,6 +2,7 @@
 title: Installation
 sidebar_label: Installation
 description: Guide for transferring your gamemode from SA:MP server to open.mp server.
+tags: ["server", "installation", "migration"]
 ---
 
 **This tutorial is for those who want to transfer their gamemode from SA:MP server to open.mp server.**
@@ -209,7 +210,7 @@ Press **CTRL + S** to save changes.
 
 :::tip
 
-There is a guide on how to convert `server.cfg` to `config.json` at https://www.open.mp/docs/server/config.json
+There is a guide on how to convert `server.cfg` to `config.json` in [config.json](config.json).
 
 :::
 
@@ -394,7 +395,7 @@ format(string, sizeof(string), "OPEN%s", mp);
 
 ## Useful documents
 
-Check out the new scripting functions and callbacks: https://www.open.mp/docs/server/omp-functions
+Check out the new scripting functions and callbacks in [open.mp functions](omp-functions).
 
 If you are completely new to Pawn programming: [readme-beginner](https://github.com/openmultiplayer/omp-stdlib/blob/master/documentation/readme-beginner.md)
 

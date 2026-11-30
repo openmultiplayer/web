@@ -20,7 +20,7 @@ O **estado** atual do jogador como um número inteiro (consulte: [Estados do jog
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new PLAYER_STATE:playerState = GetPlayerState(killerid); // Obtenha o estado do assassino

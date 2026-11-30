@@ -1,13 +1,14 @@
 ---
 title: "Anahtar Kelimeler: İfadeler"
 sidebar_label: "Anahtar Kelimeler: İfadeler"
+tags: ["pawn", "language"]
 ---
 
 ## `assert`
 
 Eğer ifade mantıksal olarak yanlış değerlendirilirse, çalışmayı durdurur ve bir çalışma zamanı hatası oluşturur. Sadece main() bloğunda çalıştığı görünüyor. Assert ifadesi, mantıksal (programcının) bir hatayı, asla çalışma zamanı (kullanıcının) hatasını göstermek için kullanılmalıdır.
 
-```c
+```pawn
 main()
 {
     assert (MAX_PLAYERS == GetMaxPlayers()); // MAX_PLAYERS tanımının, kullanılan gerçek sunucu slot sayısıyla eşit olduğunu belirtmek için kullanılır
@@ -18,7 +19,7 @@ main()
 
 Bir döngüden hemen çıkar, yalnızca en üst düzey döngüden çıkar, tüm geçerli döngülerden çıkmaz.
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     printf("%d", i);
@@ -31,7 +32,7 @@ for (new i = 0; i < 10; i++)
 
 Şunu üretecektir:
 
-```c
+```pawn
 0
 1
 2
@@ -42,7 +43,7 @@ for (new i = 0; i < 10; i++)
 
 Oysa:
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -55,7 +56,7 @@ for (new i = 0; i < 10; i++)
 
 Şunu üretecektir:
 
-```c
+```pawn
 0
 1
 2
@@ -69,7 +70,7 @@ for (new i = 0; i < 10; i++)
 
 Switch ifadesinde belirli bir sonucu işler. Sonuç, tek bir sayı, bir dizi sayı veya sayı aralığı olabilir:
 
-```c
+```pawn
 new
     switchVar = 10;
 switch (switchVar)
@@ -101,7 +102,7 @@ switch (switchVar)
 
 Break ile benzer, ancak sadece bir sonraki döngü iterasyonuna geçer. Hangi döngü türünü kullandığınıza bağlı olarak atlama noktasının değiştiğini unutmak önemlidir.
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -114,7 +115,7 @@ for (new i = 0; i < 10; i++)
 
 Şunu üretecektir:
 
-```c
+```pawn
 0
 1
 2
@@ -128,7 +129,7 @@ for (new i = 0; i < 10; i++)
 
 Print'ten sonra bir continue, temelde hiçbir şey yapmayacaktır. For döngüsünde continue, for ifadesinin üçüncü ifadesine atlar (bu örnekte "i++;" bölümü), bu, bir while döngüsünde nasıl davrandığından farklıdır:
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)
@@ -152,7 +153,7 @@ default, switch ifadesi tarafından açıkça ele alınmayan sonuçları işler.
 
 do, while ile birlikte kullanılabilen ve her zaman en az bir kez çalıştırılacak bir döngü türüdür. Aşağıdaki örnekte while ()'den sonra gelen noktalı virgülü unutmayın:
 
-```c
+```pawn
 new
     i = 10;
 do
@@ -165,13 +166,13 @@ while (i < 10);
 
 "i" açıkça 10'dan küçük değil, ancak bu döngü yine de şunu üretecek:
 
-```c
+```pawn
 10
 ```
 
 her neyse. Benzer while döngüsü:
 
-```c
+```pawn
 new
     i = 10;
 while (i < 10)
@@ -185,7 +186,7 @@ Koşul anında başarısız olacağından herhangi bir çıktı vermeyecek.
 
 Bu ayrıca çift kontrolleri önlemek için kullanışlıdır:
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -202,7 +203,7 @@ if (checkVar == 10)
 
 Bu açıkça büyük bir sorun değil, ancak döngünün başında checkVar'ı hemen iki kez kontrol ediyorsunuz, bu oldukça anlamsızdır, ancak if gerekli çünkü koşul doğruysa ancak döngü dışında kod yapmanız gerekiyor (bu oldukça yaygın bir durumdur). Bunun yerine şunu yaparak iyileştirebilirsiniz:
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -224,7 +225,7 @@ Bu örnekte sonuç tamamen aynı olacaktır ancak önemli olan, bir tane daha an
 
 else, bir if ifadesi başarısız olduğunda (varsa) çağrılır:
 
-```c
+```pawn
 new
     checkVar = 5;
 if (checkVar == 10)
@@ -239,7 +240,7 @@ else
 
 else, if ile birleştirilebilir:
 
-```c
+```pawn
 new
     checkVar = 2;
 if (checkVar == 1)
@@ -260,7 +261,7 @@ else
 
 Bu, mevcut programı anında sonlandırır.
 
-```c
+```pawn
 main()
 {
     exit;
@@ -272,7 +273,7 @@ main()
 
 For döngüsü, üç aşamayı içeren bir döngü türüdür: başlatma, karşılaştırma ve güncelleme. Bunlar her biri bir noktalı virgülle ayrılır (gülücük ve her biri sadece bir boşluk ayarlayarak hariç tutulabilir). En temel for döngüsü şudur:
 
-```c
+```pawn
 for ( ; ; ) {}
 ```
 
@@ -280,7 +281,7 @@ Bu başlatma, karşılaştırma ve güncelleme içermez ve sonuç olarak sonsuza
 
 Daha yaygın olan döngülerden biri şudur:
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -289,7 +290,7 @@ for (new i = 0; i < MAX_PLAYERS; i++)
 
 Bu döngüde başlatma şudur:
 
-```c
+```pawn
 new i = 0;
 ```
 
@@ -297,7 +298,7 @@ Noktalı virgül başlangıcın sonunu işaretler. Bu, yalnızca bu döngüyle k
 
 Bu döngünün sonucu, 0'dan 499'a kadar olan tüm sayıların yazdırılmasıdır. Eşdeğer while döngüsü (continue etkilerini göz ardı ederek) şu olacaktır:
 
-```c
+```pawn
 new
     i = 0;
 while (i < MAX_PLAYERS)
@@ -309,7 +310,7 @@ while (i < MAX_PLAYERS)
 
 Üç aşama, ilk ve son bölümler için virgüller ve ortadaki bölüm için standart karşılaştırmaları kullanarak gerektiğinde çok daha karmaşık hale getirilebilir:
 
-```c
+```pawn
 for (new i = 0, j = 200; i < MAX_PLAYERS && j > 10; i++, j -= 2)
 {
     printf("%d %d", i, j);
@@ -320,7 +321,7 @@ Bu, iki yeni değişken oluşturur ve bunları sırasıyla 0 ve 200 olarak ayarl
 
 Daha önce belirtildiği gibi, değişkenlerin kapsamı genellikle döngüyle sınırlıdır:
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -330,7 +331,7 @@ printf("%d", i);
 
 Bu, hata verecektir çünkü "i" artık döngü bittikten sonra mevcut değil. Ancak:
 
-```c
+```pawn
 new
     i = 0;
 for ( ; i < MAX_PLAYERS; i++)
@@ -342,7 +343,7 @@ printf("%d", i);
 
 Bu durumda "i" döngü içinde bildirilmediği için iyidir. Ayrıca "i" yi döngü içinde başlatıp orada bildirmeyi de seçebilirsiniz:
 
-```c
+```pawn
 new
     i;
 for (i = 0; i < MAX_PLAYERS; i++)
@@ -356,7 +357,7 @@ printf("%d", i);
 
 Genellikle kodlama topluluğu tarafından goto ve etiketler önerilmez çünkü genellikle kodunuzu düzgün bir şekilde yeniden yapılandırmak daha iyidir. Ancak temelde goto, bir sıçramadır:
 
-```c
+```pawn
 goto my_label;
 printf("Bu hiçbir zaman yazdırılmayacak");
 my_label:
@@ -365,7 +366,7 @@ printf("Bu yazdırılacak");
 
 Ancak derleyici goto'yu çok iyi işlemez, bu yüzden hiçbir şekilde optimize edilmez ve şunun gibi şeyler:
 
-```c
+```pawn
 stock MyFunction()
 {
     new
@@ -384,7 +385,7 @@ stock MyFunction()
 
 Yürütme türleri arasında tutarsız bir dönüş türleri uyarısı verecektir, çünkü gerçekte true şubesinin hiçbir şey döndürmediğini düşünüyor, ancak aslında çok dolambaçlı bir şekilde yapar. Ayrıca:
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -403,7 +404,7 @@ Erişilemeyen kod uyarısı verecek, çünkü aslında erişilebilir olacaktır.
 
 Temel sözdizimi şudur:
 
-```c
+```pawn
 etiket:
 
 goto etiket;
@@ -417,7 +418,7 @@ If, en önemli operatörlerden biridir. Bir şeyin yapılması gerekip gerekmedi
 
 temelidir:
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
 }
@@ -425,7 +426,7 @@ for (new i = 0; i < 10; i++)
 
 Eşdeğerdir:
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -452,7 +453,7 @@ If'ın alabileceği koşullar bu gönderi için çok fazla olduğundan, bazılar
 
 Bu ifadelerle karmaşık koşullar oluşturabilirsiniz:
 
-```c
+```pawn
 if (a == b && (c != d || f < g))
 ```
 
@@ -462,7 +463,7 @@ Bu, a'nın b'ye eşit olup olmadığını ve c'nin d'ye eşit olmaması veya f'n
 
 Bu, bir fonksiyondan çıkar ve çağırılan fonksiyona veri döndürebilir:
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -477,7 +478,7 @@ OtherFunction()
 
 someVar şimdi 5 olacaktır.
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -494,7 +495,7 @@ SomeFunction()
 
 Bu, çağrılan fonksiyonun if ifadesine 1 veya 0 döndürecektir. 1 true ve 0 false olduğundan metin yalnızca 1 döndürüldüğünde görüntülenecektir. Ancak:
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -513,7 +514,7 @@ Bu, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 veya 10 döndürecektir. 0 hariç herhangi bir 
 
 Dizelerle de return kullanabilirsiniz:
 
-```c
+```pawn
 MyFunction()
 {
     printf("%s", SomeFunction());
@@ -531,7 +532,7 @@ SomeFunction()
 
 Ayrıca hiçbir şey döndürmek zorunda değilsiniz:
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -545,7 +546,7 @@ SomeFunction()
 
 Ancak bunu yaparsanız, fonksiyonun dönüşünün asla kullanılmamasını sağlamalısınız:
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -562,7 +563,7 @@ SomeFunction()
 
 Burada SomeFunction hiçbir şey döndürmüyor olsa da, SomeFunction'dan dönen değerin true veya false olup olmadığını kontrol eden MyFunction hatası nedeniyle bir derleme hatası alacaksınız. Varsayılan dönüş hiçbir şeydir, bu nedenle:
 
-```c
+```pawn
 SomeFunction()
 {
     return;
@@ -571,7 +572,7 @@ SomeFunction()
 
 Ve:
 
-```c
+```pawn
 SomeFunction()
 {
 }
@@ -581,7 +582,7 @@ Aynıdır.
 
 Son olarak, return değerleri karıştıramazsınız:
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -602,7 +603,7 @@ SomeFunction()
 
 Bunun dönüş değerini belirsiz olduğu için bir hata verecektir.
 
-```c
+```pawn
 SomeFunction()
 {
     if (random(2))
@@ -618,7 +619,7 @@ Varsayılan dönüş hiçbir şey olduğu için de izin verilmez.
 
 sleep, belirtilen milisaniye süresi boyunca yürütümü durduran bir taklit işlecidir:
 
-```c
+```pawn
 printf("Zaman 0s");
 sleep(1000);
 printf("Zaman 1s");
@@ -634,7 +635,7 @@ state, PAWN durum makinesinin ve otomatik sistemlerinin bir parçasıdır; daha 
 
 switch temelde yapılandırılmış bir if/else if/else sistemidir:
 
-```c
+```pawn
 switch (someVar)
 {
     case 1:
@@ -658,7 +659,7 @@ switch (someVar)
 
 Bu, biraz daha etkili (ve çok daha temiz) bir şekilde şu şekilde yazılabilir:
 
-```c
+```pawn
 if (someVar == 1)
 {
     printf("bir");
@@ -681,7 +682,7 @@ else
 
 while, for ve do..while gibi bir döngü türüdür. Temel işlem, eğer true ise bazı kodları gerçekleştiren bir if ifadesidir ve ardından if'ten sonra gider. False ise döngü kodlarından sonra gider - else yoktur. Goto örneğine geri dönersek:
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -694,7 +695,7 @@ if (i < 10)
 
 Bu aynı zamanda şu şekilde yazılabilir:
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)

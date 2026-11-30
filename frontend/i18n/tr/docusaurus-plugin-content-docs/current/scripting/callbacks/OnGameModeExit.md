@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Bu geri çağırma oyun modu sonlandığında, gmx komutu kullanıldığında, sunucu ani kapatıldığında veya GameModeExit kullanıldığında tetiklenir.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Açıklama
@@ -17,7 +17,7 @@ Her zaman ilk olarak gamemode'da çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode ended.");
@@ -25,7 +25,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 

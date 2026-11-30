@@ -23,7 +23,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplo
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,7 +33,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

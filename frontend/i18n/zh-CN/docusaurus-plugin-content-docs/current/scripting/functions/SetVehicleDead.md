@@ -26,7 +26,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 SetVehicleDead(vehicleid, true);
 ```
 

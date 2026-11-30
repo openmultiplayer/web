@@ -24,7 +24,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 if (VehicleCanHaveComponent(GetVehicleModel(vehicleid), 1010))

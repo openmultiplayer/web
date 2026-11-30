@@ -1,17 +1,25 @@
-# SA-MP Wiki và Tài liệu open.mp
+---
+tags: ["getting started"]
+---
 
-Chào mừng bạn đến với wiki SA-MP/open.mp, được duy trì bởi nhóm open.mp và cộng đồng SA-MP!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Trang web này nhằm mục đích cung cấp nguồn tài liệu dễ truy cập, dễ đóng góp cho SA-MP và open.mp.
+# Tài liệu open.mp
 
-## Wiki SA-MP đã biến mất
+Mọi thứ để chạy máy chủ, viết script Pawn và chơi trên open.mp, bao gồm toàn bộ wiki SA-MP, được đội ngũ open.mp và cộng đồng cập nhật thường xuyên.
 
-Thật không may, wiki SA-MP đã bị gỡ xuống vào cuối tháng 9 năm 2020 và sau đó được khôi phục thành kho lưu trữ không thể chỉnh sửa.
+<DocsIntroCards />
 
-Than ôi, chúng tôi cần sự giúp đỡ của cộng đồng để chuyển nội dung wiki cũ sang trang mới, tại đây!
+## Chuyển từ SA-MP sang?
 
-Nếu bạn quan tâm, hãy xem [trang này](/docs/meta/Contributing) để biết thêm thông tin.
+open.mp tương thích ngược với SA-MP: gamemode, filterscript và client của người chơi vẫn hoạt động. [Hướng dẫn cài đặt](/docs/server/Installation) chỉ cách chuyển máy chủ SA-MP, còn [các hàm open.mp](/docs/server/omp-functions) liệt kê những gì mới.
 
-Nếu bạn không có kinh nghiệm sử dụng GitHub hoặc chuyển đổi HTML, đừng lo lắng! Bạn có thể giúp bằng cách chỉ cần cho chúng tôi biết về các vấn đề (qua [Discord](https://discord.gg/samp), [diễn đàn](https://forum.open.mp) hoặc phương tiện truyền thông xã hội) và điều quan trọng nhất: _lan truyền thông tin!_ Vì vậy, hãy nhớ đánh dấu trang web này và chia sẻ với bất kỳ ai bạn biết đang thắc mắc về nơi Wiki SA-MP đã biến mất.
+Đang tìm gì đó cụ thể? Nhấn <kbd>Ctrl</kbd> + <kbd>K</kbd> để tìm trên mọi trang.
 
-Chúng tôi hoan nghênh các đóng góp để cải thiện tài liệu cũng như hướng dẫn và chỉ dẫn cho các nhiệm vụ phổ biến như xây dựng chế độ trò chơi đơn giản và sử dụng các thư viện và plugin phổ biến. Nếu bạn muốn đóng góp thì hãy truy cập [trang GitHub](https://github.com/openmultiplayer/web).
+## Wiki SA-MP đã đi đâu
+
+Wiki SA-MP gốc ngừng hoạt động vào tháng 9 năm 2020 và chỉ quay lại dưới dạng kho lưu trữ chỉ đọc. Nội dung của nó giờ nằm ở đây, do cộng đồng chuyển sang, và tiếp tục được sửa chữa, mở rộng.
+
+## Góp sức cải thiện tài liệu
+
+Mọi trang ở đây đều có thể chỉnh sửa. Xem [Đóng góp](/docs/meta/Contributing) để bắt đầu, hoặc dùng **Chỉnh sửa trên GitHub** ở bất kỳ trang nào. Không dùng GitHub? Báo lỗi trên [Discord](https://discord.gg/samp) hoặc [diễn đàn](https://forum.open.mp) cũng giúp ích không kém. Hướng dẫn cho các tác vụ thường gặp đặc biệt được hoan nghênh.

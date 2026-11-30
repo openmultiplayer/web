@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 玩家标记仅对附近玩家可见
@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL（全局显示） |
 | 2   | PLAYER_MARKERS_MODE_STREAMED（流加载） |
 
-## 注意事项
+## 须知
 
 :::tip
 

@@ -26,7 +26,7 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Pozwala graczowi na teleportację przez kliknięcie prawym przyciskiem myszy na mapie,
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

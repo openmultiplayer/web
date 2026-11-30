@@ -25,7 +25,7 @@ Returns a vehicle's siren state (on/off).
 
 ## Examples
 
-```c
+```pawn
 new
     siren = GetVehicleParamsSirenState(vehicleid);
 
@@ -43,7 +43,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

@@ -1,6 +1,7 @@
 ---
 title: Частые Проблемы
 sidebar_label: Частые Проблемы
+tags: ["server", "troubleshooting"]
 ---
 
 ## Сервер мгновенно выключается при запуске

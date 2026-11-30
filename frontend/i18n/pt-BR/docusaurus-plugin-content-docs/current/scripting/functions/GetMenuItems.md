@@ -23,7 +23,7 @@ Retorna o número de linhas.
 
 ## Exemplos
 
-```c
+```pawn
 // Obtenha o número de linhas do menu na coluna 1
 new items = GetMenuItems(menuid, 1);
 ```

@@ -22,7 +22,7 @@ Retorna true se a regra do servidor for válida, caso contrário, false.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsValidServerRule("version"))
 {
     // A regra do servidor é válida

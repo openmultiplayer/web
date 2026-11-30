@@ -2,6 +2,7 @@
 title: توابع open.mp
 sidebar_label: توابع open.mp
 description: توابع و callback های جدید.
+tags: ["server", "migration"]
 ---
 
 این صفحه شامل همه توابع و callback هایی است که در open.mp اضافه شده‌اند

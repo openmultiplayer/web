@@ -22,7 +22,7 @@ Retorna a armadura do NPC como um valor flutuante (0.0 a 100.0).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkarmour", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os valores de armadura variam de 0.0 a 100.0
 - NPCs começa com armadura 0.0 por padrão, use [NPC_SetArmour](NPC_SetArmour) para definir um valor mais alto

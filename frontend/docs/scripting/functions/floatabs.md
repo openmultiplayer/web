@@ -19,7 +19,7 @@ The absolute value of the float (as a float value).
 
 ## Examples
 
-```c
+```pawn
 new Float:value;
 
 value = floatabs(47.0); // This will return 47.0

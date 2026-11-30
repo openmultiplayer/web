@@ -21,7 +21,7 @@ Het IP wordt in de array opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new ipAddress[16];
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - PAWN is case‑sensitive: `GetPlayerIP` werkt niet.
 - SA‑MP server: werkt niet in [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect); gebruik [OnPlayerConnect](../callbacks/OnPlayerConnect). In open.mp werkt dit wél in `OnPlayerDisconnect`.

@@ -22,7 +22,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

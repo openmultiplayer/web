@@ -28,7 +28,7 @@ false - 函数执行失败（玩家不存在或样式无效）
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "欢迎来到服务器！", 5000, 3);  // 显示持续5秒的样式3文本

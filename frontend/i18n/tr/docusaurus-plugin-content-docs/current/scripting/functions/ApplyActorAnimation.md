@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Aktörlere animasyon yaptırma.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -31,7 +31,7 @@ Bu fonksiyon aktörlere animasyon uygulatmak için kullanılır.
 
 ## Örnekler
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -42,7 +42,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

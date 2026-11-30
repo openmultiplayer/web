@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: Adds a death to the 'killfeed' on the right-hand side of the screen for all players.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## Description
@@ -29,7 +29,7 @@ If `weapon` is invalid, a generic skull-and-crossbones icon is shown.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -37,7 +37,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

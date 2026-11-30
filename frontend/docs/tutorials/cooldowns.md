@@ -2,6 +2,7 @@
 title: Cooldowns
 sidebar_label: Cooldowns
 description: A tutorial for writing cooldowns for limiting user actions using tick counts and avoiding the use of timers.
+tags: ["tutorial", "timer"]
 ---
 
 This tutorial covers writing a commonly used gameplay mechanic in action games: cooldowns. A cooldown is a tool to limit the frequency at which a player can do something. This may be something like using an ability such as healing or writing chat messages. It allows you to slow the rate at which players do things either for gameplay balancing purposes or to prevent spam.

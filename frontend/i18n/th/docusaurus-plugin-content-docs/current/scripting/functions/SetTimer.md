@@ -2,7 +2,7 @@
 title: SetTimer
 sidebar_label: SetTimer
 description: Sets a 'timer' to call a function after some time.
-tags: []
+tags: ["timer"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The ID of the timer that was started. Timer IDs start at 1.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward message();
 
 public OnGameModeInit()
@@ -36,7 +36,7 @@ public message()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

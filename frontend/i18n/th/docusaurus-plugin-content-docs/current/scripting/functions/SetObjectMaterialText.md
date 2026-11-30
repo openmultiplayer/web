@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: Replace the texture of an object with text.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -30,7 +30,7 @@ Replace the texture of an object with text.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new objectid = CreateObject(19353, 0, 0, 10, 0.0, 0.0, 90.0); //create the object
@@ -41,7 +41,7 @@ if (strcmp("/text", cmdtext, true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

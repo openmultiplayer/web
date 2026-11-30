@@ -23,7 +23,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 new
     Text3D:gVehicle3dText[MAX_VEHICLES], // Pag gawa ng  para sa paggamit mamaya
     gVehicleId;

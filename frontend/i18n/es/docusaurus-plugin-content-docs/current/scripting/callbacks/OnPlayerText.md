@@ -25,7 +25,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

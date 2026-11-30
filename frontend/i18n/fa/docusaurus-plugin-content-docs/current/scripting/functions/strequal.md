@@ -24,7 +24,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -39,7 +39,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

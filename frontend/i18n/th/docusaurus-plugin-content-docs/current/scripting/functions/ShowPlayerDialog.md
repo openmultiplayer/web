@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: Shows the player a synchronous (only one at a time) dialog box.
-tags: ["player"]
+tags: ["player", "dialog"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ Shows the player a synchronous (only one at a time) dialog box.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Define the dialog IDs either with an enum:
 enum
 {
@@ -62,7 +62,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "Buy Weapon", "
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy Weapon", "Weapon\tPrice\tAmmo\nDeagle\t$5000\t100\nSawnoff\t$5000\t100\nPistol\t$1000\t50", "Select", "Cancel");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

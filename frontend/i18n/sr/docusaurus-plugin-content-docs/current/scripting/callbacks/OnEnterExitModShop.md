@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Ако је enterexit 0, то значи да играч излази
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: Prikazuje igraču za sinkroni (samo jedan po jedan) dijaloški box.
-tags: ["player"]
+tags: ["player", "dialog"]
 ---
 
 ## Deskripcija
@@ -27,7 +27,7 @@ Prikazuje igraču za sinkroni (samo jedan po jedan) dijaloški box.
 
 ## Primjeri
 
-```c
+```pawn
 // Definiraj ID-eve dijaloga sa enumom
 enum
 {
@@ -64,7 +64,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "Kupi oruzje", 
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Kupi oruzje", "Weapon\tPrice\tAmmo\nDeagle\t$5000\t100\nSawnoff\t$5000\t100\nPistol\t$1000\t50", "Select", "Cancel");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

@@ -23,7 +23,7 @@ This function plays a crime report for a player - just like in single-player whe
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/suspect"))

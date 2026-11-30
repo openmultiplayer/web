@@ -19,7 +19,7 @@ tags: ["math"]
 
 ## مثال‌ها
 
-```c
+```pawn
 //The arc tangent of 1.000000 is 45.000000 degrees.
 
 public OnGameModeInit()

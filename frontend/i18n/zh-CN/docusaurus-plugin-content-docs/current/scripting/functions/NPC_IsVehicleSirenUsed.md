@@ -21,7 +21,7 @@ tags: ["npc", "车辆", "警报器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksirenused", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 如果 NPC 不在车辆中则返回`false`
 - 仅适用于有警报器的车辆（警车、救护车、消防车）

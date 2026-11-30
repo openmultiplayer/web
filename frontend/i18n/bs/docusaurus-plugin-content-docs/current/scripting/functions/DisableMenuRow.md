@@ -20,7 +20,7 @@ Ova funkcija uvijek returna (vraća) 1, bilo i da funkcija ne uspije. Ako je nav
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 WeaponMenu = CreateMenu("Weapons", 1, 50.0, 180.0, 200.0, 200.0);
@@ -35,7 +35,7 @@ if (!strcmp(cmdtext, "/disablemenu", true))
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

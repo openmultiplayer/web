@@ -27,7 +27,7 @@ tags: ["物体", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 禁用新物体的视角碰撞
@@ -58,7 +58,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

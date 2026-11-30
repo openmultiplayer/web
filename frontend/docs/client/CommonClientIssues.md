@@ -1,6 +1,7 @@
 ---
 title: Common Client Issues
 sidebar_label: Common Client Issues
+tags: ["client", "troubleshooting"]
 ---
 
 ### I get the error "San Andreas cannot be found"

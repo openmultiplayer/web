@@ -20,7 +20,7 @@ Ang bilugan na halaga bilang isang integer.
 
 ## Examples
 
-```c
+```pawn
 floatround(3.3, floatround_ceil);
 ```
 

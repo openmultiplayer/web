@@ -22,7 +22,7 @@ Restaure a câmera para um local atrás do jogador, após usar uma função como
 
 ## Exemplos
 
-```c
+```pawn
 SetCameraBehindPlayer(playerid);
 ```
 ## Funções Relacionadas

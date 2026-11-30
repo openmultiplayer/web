@@ -24,7 +24,7 @@ Dodaje smrt 'killfeedu' s desne strane ekrana za jednog igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Pošalji smrtnu poruku "playerid" prikazuje da je "killerid" ubio "playerid" zbog "reason"

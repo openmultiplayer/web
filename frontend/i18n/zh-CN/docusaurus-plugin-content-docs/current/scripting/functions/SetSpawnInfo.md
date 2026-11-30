@@ -31,7 +31,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // 设置玩家生成信息：CJ皮肤(0号)，拉斯云祖华坐标
@@ -40,7 +40,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

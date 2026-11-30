@@ -26,7 +26,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,7 +34,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

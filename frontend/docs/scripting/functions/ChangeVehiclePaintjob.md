@@ -20,7 +20,7 @@ This function always returns **true** (success), even if the vehicle passed is n
 
 ## Examples
 
-```c
+```pawn
 new rand = random(3); // Will either be 0 1 or 2 (all valid)
 new vehicleid = GetPlayerVehicleID(playerid);
 
@@ -28,13 +28,13 @@ ChangeVehicleColor(vehicleid, 1, 1); // making sure it is white for better resul
 ChangeVehiclePaintjob(vehicleid, rand); // changes the paintjob of the player's current vehicle to a random one
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
 If vehicle's color is black, paintjob may not be visible. Better to make vehicle white before applying paintjob by using:
 
-```c
+```pawn
 ChangeVehicleColor(vehicleid, 1, 1);
 ```
 

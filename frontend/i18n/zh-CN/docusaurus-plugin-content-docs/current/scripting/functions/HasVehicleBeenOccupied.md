@@ -25,7 +25,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 if (HasVehicleBeenOccupied(vehicleid))
 {
     printf("车辆 %d 存在玩家占用记录", vehicleid);

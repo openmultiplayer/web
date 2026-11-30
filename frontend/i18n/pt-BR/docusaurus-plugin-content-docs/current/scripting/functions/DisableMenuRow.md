@@ -22,7 +22,7 @@ Esta função sempre retorna **1**, mesmo quando falha.
 
 ## Exemplos
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Observações
+## Bom saber
 
 :::warning
 

@@ -21,7 +21,7 @@ tags: ["npc", "武器", "子弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkclip", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 返回武器弹匣中当前装载的弹药数量，与返回 NPC 总弹药的 [NPC_GetAmmo](NPC_GetAmmo) 不同
 - 弹匣大小根据武器类型而变化

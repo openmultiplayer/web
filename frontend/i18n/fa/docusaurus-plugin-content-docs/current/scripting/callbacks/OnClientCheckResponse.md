@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: این کالبک زمانی فرا خوانده می‌شود که یک درخواست SendClientCheck تکمیل شود.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -26,7 +26,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -45,7 +45,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

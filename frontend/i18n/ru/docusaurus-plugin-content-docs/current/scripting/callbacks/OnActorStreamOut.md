@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Этот коллбэк вызывается, когда актёр пропадает из зоны стрима клиента.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ tags: []
 
 ## Пример
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -32,7 +32,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Примечания
+## Полезно знать
 
 <NoteNPCCallbacks />
 

@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Ovaj callback je pozvan kada igrač selektuje objekat nakon što je SelectObject funkcija iskorištena.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
@@ -29,7 +29,7 @@ Uvijek je pozvan prvi u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

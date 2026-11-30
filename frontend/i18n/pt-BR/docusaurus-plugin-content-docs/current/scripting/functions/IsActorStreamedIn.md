@@ -23,7 +23,7 @@ Esta função retorna **1** se o ator for transmitido para o jogador ou **0** se
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

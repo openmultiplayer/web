@@ -19,7 +19,7 @@ tags: ["浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // 将Value(52)转换为浮点数并存入'FloatValue'（结果为52.0）

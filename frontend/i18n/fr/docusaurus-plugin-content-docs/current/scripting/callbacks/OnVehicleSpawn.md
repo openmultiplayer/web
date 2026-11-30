@@ -25,7 +25,7 @@ Cette fonction ne retourne pas de valeur spécifique.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vehicle %i spawn!", vehicleid);

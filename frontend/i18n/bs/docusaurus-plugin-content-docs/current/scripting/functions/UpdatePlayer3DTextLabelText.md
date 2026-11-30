@@ -20,7 +20,7 @@ Ažurira igračevom 3D Text Labelu text i boju.
 
 Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -23,7 +23,7 @@ Destroy an actor which was created with [CreateActor](CreateActor).
 
 ## Examples
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

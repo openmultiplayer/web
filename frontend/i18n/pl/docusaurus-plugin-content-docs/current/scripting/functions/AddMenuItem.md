@@ -21,7 +21,7 @@ Indeks rzędu, do którego element został dodany.
 
 ## Przykłady
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

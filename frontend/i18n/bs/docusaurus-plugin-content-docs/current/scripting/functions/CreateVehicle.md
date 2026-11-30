@@ -31,7 +31,7 @@ ID vozila koji je kreiran (1 do MAX_VEHICLES).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaj Hydra (520) u igru sa respawn vremenom od 60 sekundi
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

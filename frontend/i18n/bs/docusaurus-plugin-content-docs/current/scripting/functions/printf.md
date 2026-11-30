@@ -2,7 +2,7 @@
 title: printf
 sidebar_label: printf
 description: Ispisuje formatirani niz na konzoli (prozor servera, a ne chat u igri).
-tags: []
+tags: ["console"]
 ---
 
 ## Deskripcija
@@ -38,7 +38,7 @@ Po želji možete staviti broj između `%` i slovo koda rezerviranog mjesta. Ova
 
 ## Primjeri
 
-```c
+```pawn
 new number = 42;
 printf("The number is %d.", number);  //-> Broj je 42.
 
@@ -49,7 +49,7 @@ new character = 64;
 printf("I'm %c home", character); //-> I'm @ home
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

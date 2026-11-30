@@ -22,7 +22,7 @@ Toggle stunt bonuses for a player. Enabled by default.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
    EnableStuntBonusForPlayer(playerid, 0); // Disable stunt bonuses when the player connects to the server.

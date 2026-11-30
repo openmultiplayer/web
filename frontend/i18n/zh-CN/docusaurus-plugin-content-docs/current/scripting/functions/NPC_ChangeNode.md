@@ -23,7 +23,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcchangenode ", true, 15))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 必须当前正在播放节点才能更改
 - 目标节点必须先使用 `NPC_OpenNode` 打开

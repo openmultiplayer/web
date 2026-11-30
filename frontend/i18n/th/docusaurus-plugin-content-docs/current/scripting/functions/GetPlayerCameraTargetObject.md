@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetObject
 sidebar_label: GetPlayerCameraTargetObject
 description: Allows you to retrieve the ID of the object the player is looking at.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The ID of the object playerid is looking at. If INVALID_OBJECT_ID (65535) is ret
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new globalObjectID;
 public OnGameModeInit()
 {
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

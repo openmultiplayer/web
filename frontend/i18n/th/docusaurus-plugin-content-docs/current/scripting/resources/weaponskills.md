@@ -2,6 +2,7 @@
 title: Weapon Skills
 sidebar_label: Weapon Skills
 description: Weapon skill values to be used with SetPlayerSkillLevel.
+tags: ["weapon", "skill"]
 ---
 
 ## คำอธิบาย
@@ -10,7 +11,7 @@ List of weapon skills that are used to set player's skill level using [SetPlayer
 
 ## Skill Levels
 
-```c
+```pawn
 0 - WEAPONSKILL_PISTOL
 1 - WEAPONSKILL_PISTOL_SILENCED
 2 - WEAPONSKILL_DESERT_EAGLE

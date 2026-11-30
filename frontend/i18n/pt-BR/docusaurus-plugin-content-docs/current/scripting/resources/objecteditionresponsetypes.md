@@ -1,6 +1,7 @@
 ---
 title: Tipos de Resposta da Edição de Objeto
 sidebar_label: Tipos de Resposta da Edição de Objeto
+tags: ["object"]
 ---
 
 :::info

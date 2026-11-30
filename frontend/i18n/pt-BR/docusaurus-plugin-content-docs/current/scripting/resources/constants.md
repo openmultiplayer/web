@@ -2,7 +2,7 @@
 title: Constantes
 sidebar_label: Constantes
 description: Uma lista de todas as definições de constantes da biblioteca padrão.
-tags: []
+tags: ["constants"]
 ---
 
 # a_samp

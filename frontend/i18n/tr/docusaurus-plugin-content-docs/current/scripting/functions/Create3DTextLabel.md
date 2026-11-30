@@ -26,7 +26,7 @@ Yeni oluşturulan 3D Metin Etiketinin ID'si, veya 3D Metin Etiketinin limitine (
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Ben şu koordinattayım:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

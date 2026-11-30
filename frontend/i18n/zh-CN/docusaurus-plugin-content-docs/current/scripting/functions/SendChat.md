@@ -21,7 +21,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerDeath(playerid)
 {
     new string[80], name[MAX_PLAYER_NAME];

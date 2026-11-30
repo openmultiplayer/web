@@ -2,7 +2,7 @@
 title: getdate
 sidebar_label: getdate
 description: Get the current server date, which will be stored in the variables &year, &month and &day.
-tags: []
+tags: ["time", "date"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The number of days since the start of the year.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Year, Month, Day, Days;
 Days = getdate(Year, Month, Day);
 printf("%02d/%02d/%d", Day, Month, Year);

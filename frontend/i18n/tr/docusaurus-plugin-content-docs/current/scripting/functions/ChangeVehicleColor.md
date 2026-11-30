@@ -23,7 +23,7 @@ Aracın birincil ve ikincil rengini değiştirme.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Oyuncu herhangi bir araca bindiğinde, aracın birincil rengi siyah ikincil rengi ise beyaz olacaktır.
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

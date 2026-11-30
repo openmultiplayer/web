@@ -2,6 +2,7 @@
 title: "Commandes client"
 sidebar_label: "Commandes client"
 description: Liste de toutes les commandes côté client.
+tags: ["client", "commands"]
 ---
 
 | Commande       | Description                                                                                                                                                                                                                                                                                                  |

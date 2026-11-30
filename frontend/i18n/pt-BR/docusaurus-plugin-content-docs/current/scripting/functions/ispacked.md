@@ -20,7 +20,7 @@ Verifica se a string fornecida está compactada.
 
 ## Exemplos
 
-```c
+```pawn
 // Crie uma string compactada
 new string[24 char];
 

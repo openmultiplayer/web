@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Cette fonction est exactement la même que la fonction AddPlayerClass, avec l'ajout d'un paramètre d'équipe.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
@@ -32,7 +32,7 @@ L'**ID de la classe** qui vient d'être ajoutée.
 
 ## Exemples
 
-```c
+```pawn
 public OnGameModeInit()
 {
      // Les joueurs peuvent apparaître soit :
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::note
 

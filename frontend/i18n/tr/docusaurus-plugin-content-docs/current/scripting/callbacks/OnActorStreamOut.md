@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Bu geri çağırma, bir aktör oyuncunun akış alanından ayrıldığında tetiklenir.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Her zaman filterscript'lerde ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

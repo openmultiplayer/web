@@ -21,7 +21,7 @@ Provjerava da li je igrač konektovan (Ako je ID uzet od stanje konektovanog igr
 
 ## Primjeri
 
-```c
+```pawn
 KillPlayer(playerid)
 {
     if (!IsPlayerConnected(playerid))
@@ -35,7 +35,7 @@ KillPlayer(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

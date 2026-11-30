@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: Extract a range of characters from a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -23,7 +23,7 @@ The number of characters stored in `dest[]`
 
 ## ตัวอย่าง
 
-```c
+```pawn
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); //string contains "HELLO"
 ```
 

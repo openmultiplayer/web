@@ -31,7 +31,7 @@ The vehicle ID of the vehicle created (1 - MAX_VEHICLES).
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Add a Hydra (520) to the game that will respawn 15 seconds after being left

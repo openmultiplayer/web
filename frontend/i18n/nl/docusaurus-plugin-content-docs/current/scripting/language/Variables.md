@@ -2,6 +2,7 @@
 title: "Basis: Variabelen"
 sidebar_label: "Basis: Variabelen"
 description: Een beginnersgids voor variabelen in Pawn
+tags: ["pawn", "language"]
 ---
 
 ## Variabelen
@@ -10,14 +11,14 @@ Een variabele houdt op elk moment een waarde vast en kan veranderen tijdens uitv
 
 ### Variabelen declareren
 
-```c
+```pawn
 // Declaratie van een variabele 'myVariable'
 new myVariable;
 ```
 
 Voorbeelden:
 
-```c
+```pawn
 new var;
 new ammo;
 new score;
@@ -27,7 +28,7 @@ new topScore;
 
 Standaardwaarde is 0. Waarden toekennen kan bij de declaratie of later:
 
-```c
+```pawn
 new letters = 25;
 
 new letters2;
@@ -49,7 +50,7 @@ Scope bepaalt waar een variabele bruikbaar is. Globaal (buiten functies) is over
 
 Pawn is typeloos, maar tags worden sterk aangeraden voor duidelijkheid en veiligheid:
 
-```c
+```pawn
 new Float:decimalValue = 1.0; // correct
 new bool:switchOn = true;     // correct
 ```
@@ -58,7 +59,7 @@ new bool:switchOn = true;     // correct
 
 Een array bevat meerdere waarden met vaste grootte tijdens compilatie:
 
-```c
+```pawn
 new myArray[5];
 myArray[2] = 7; // derde slot
 ```
@@ -69,7 +70,7 @@ Indexering start bij 0. Schrijf nooit buiten de grenzen.
 
 Strings zijn arrays van tekens en NUL-termineren (`\0`).
 
-```c
+```pawn
 new myString[16] = "Hello World!";
 myString[1] = 'a';
 myString[2] = '\0'; // NUL-terminator plaatsen

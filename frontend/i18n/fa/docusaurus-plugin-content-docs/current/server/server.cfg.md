@@ -2,6 +2,7 @@
 title: "server.cfg"
 sidebar_label: "server.cfg"
 description: فایل پیکربندی سرور.
+tags: ["server", "configuration"]
 ---
 
 ## توضیحات

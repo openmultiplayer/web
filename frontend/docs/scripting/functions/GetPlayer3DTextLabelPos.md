@@ -21,7 +21,7 @@ Gets the player's 3D text label position.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:playerX, Float:playerY, Float:playerZ;
 

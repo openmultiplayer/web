@@ -22,7 +22,7 @@ The length of **string** (the read text) as an integer.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,7 +52,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt");
 
@@ -86,7 +86,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

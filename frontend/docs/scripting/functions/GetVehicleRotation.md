@@ -28,7 +28,7 @@ The vehicle's rotation is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 new
     Float:x,
     Float:y,
@@ -37,7 +37,7 @@ new
 GetVehicleRotation(vehicleid, x, y, z);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

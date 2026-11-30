@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 玩家正在使用open.mp启动器

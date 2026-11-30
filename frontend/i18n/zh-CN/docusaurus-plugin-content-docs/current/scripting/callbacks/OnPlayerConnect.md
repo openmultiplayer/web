@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

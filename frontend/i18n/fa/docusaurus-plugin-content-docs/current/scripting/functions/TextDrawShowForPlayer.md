@@ -22,7 +22,7 @@ tags: ["player", "textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

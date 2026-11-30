@@ -26,7 +26,7 @@ The ID of the object that was created, or INVALID_OBJECT_ID if the object limit 
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Object will render at its default distance.
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

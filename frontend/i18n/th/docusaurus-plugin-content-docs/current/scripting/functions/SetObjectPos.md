@@ -2,7 +2,7 @@
 title: SetObjectPos
 sidebar_label: SetObjectPos
 description: Change the position of an object.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ This function always returns **1**, even if the object specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
 

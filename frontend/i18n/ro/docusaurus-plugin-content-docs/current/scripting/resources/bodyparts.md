@@ -1,6 +1,7 @@
 ---
 title: Partile corpului
 sidebar_label: Partile corpului
+tags: ["player", "damage"]
 ---
 
 Se foloseste cu [OnPlayerGiveDamage](../callbacks/OnPlayerGiveDamage), [OnPlayerTakeDamage](../callbacks/OnPlayerTakeDamage) si [OnPlayerGiveDamageActor](../callbacks/OnPlayerGiveDamageActor).

@@ -2,7 +2,7 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: Bu geri çağırma oyuncu üzerine takılan objenin düzenlemesini bitirdiğinde çağrılır.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Açıklama
@@ -36,7 +36,7 @@ Her zaman öncelikle filterscriptlerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

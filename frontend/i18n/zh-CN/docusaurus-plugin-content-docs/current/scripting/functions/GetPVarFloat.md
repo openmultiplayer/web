@@ -20,7 +20,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 // 加载玩家保存的位置数据
 LoadPlayerPos(playerid)
 {
@@ -37,7 +37,7 @@ LoadPlayerPos(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

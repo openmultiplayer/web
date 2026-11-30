@@ -21,7 +21,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 /*
     可用对齐方式常量：
     TEXT_DRAW_ALIGN_LEFT   左对齐
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

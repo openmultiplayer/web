@@ -21,7 +21,7 @@ The ID of the function (IDs start at **0**).
 
 ## Examples
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("ID of OnFilterScriptInit: %d", funcidx("OnFilterScriptInit"));

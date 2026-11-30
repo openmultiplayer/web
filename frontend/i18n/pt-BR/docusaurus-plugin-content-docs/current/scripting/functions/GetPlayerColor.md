@@ -20,7 +20,7 @@ A cor do jogador. 0 se nenhuma cor estiver definida ou o jogador não estiver co
 
 ## Exemplos
 
-```c
+```pawn
 SendClientMessage(playerid, GetPlayerColor(playerid), "This message is in your color :)");
 
 new output[144];
@@ -28,7 +28,7 @@ format(output, sizeof(output), "You can also use the player's color for {%06x}co
 SendClientMessage(playerid, -1, output);
 // irá exibir uma mensagem em branco, com incorporação de cores na cor do jogador
 ```
-## Notas
+## Bom saber
 
 :::warning
 

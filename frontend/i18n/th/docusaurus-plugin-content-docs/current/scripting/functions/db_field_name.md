@@ -22,7 +22,7 @@ Returns **1**, if the function was successful, otherwise **0** if **DBResult:dbr
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Callback
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -20,7 +20,7 @@ Her zaman Filterscript komutlarında ilk olarak çağrılır, bu nedenle **0** d
 
 ## örnekler
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

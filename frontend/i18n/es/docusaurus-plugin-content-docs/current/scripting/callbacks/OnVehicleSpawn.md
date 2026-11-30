@@ -28,7 +28,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("El vehículo %i spawneó!", vehicleid);

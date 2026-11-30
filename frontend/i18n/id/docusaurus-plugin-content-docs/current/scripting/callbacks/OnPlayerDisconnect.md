@@ -24,7 +24,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -47,7 +47,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

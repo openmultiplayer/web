@@ -19,13 +19,13 @@ De huidige ping van de speler (ms).
 
 ## Voorbeelden
 
-```c
+```pawn
 new s[24];
 format(s, sizeof(s), "Your ping: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, s);
 ```
 
-```c
+```pawn
 new gPlayerPingTimer[MAX_PLAYERS] = {0, ...};
 const MAX_ACCEPTED_PING = 500;
 
@@ -55,7 +55,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 Ping kan kort 65535 zijn vlak na joinen.
 

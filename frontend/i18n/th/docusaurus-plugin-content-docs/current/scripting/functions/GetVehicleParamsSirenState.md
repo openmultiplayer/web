@@ -29,7 +29,7 @@ Returns a vehicle's siren state (on/off).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new siren = GetVehicleParamsSirenState(vehicleid);
 
 if (siren == 1)
@@ -42,7 +42,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: CreateActor ile oluşturulan aktörü silin.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -23,7 +23,7 @@ tags: []
 
 ## Örnekler
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

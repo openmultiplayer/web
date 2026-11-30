@@ -1083,14 +1083,6 @@
     "message": "Гарної гри!",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "Лаунчер зараз має запустити гру. Побачимося в San Andreas!",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "Нічого не сталося? Щоб приєднатися звідси, потрібен {link}.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "лаунчер open.mp",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "← Назад до блогу",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Ця сторінка",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Редагувати на GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Переглянути як Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Копіювати посилання",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Посилання скопійовано",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Запуск сервера",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Встановіть сервер, перенесіть мод із SA-MP і налаштуйте його.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Встановлення й перехід",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Сервер на Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Поширені проблеми сервера",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Скриптинг",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Мова Pawn і всі функції, колбеки та списки ID, з якими ви працюватимете.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Мова Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Колбеки, починаючи з OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Що додає open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID: транспорт, скіни, зброя...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Клієнт і гра",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Команди, налаштування та рішення для гри на серверах open.mp і SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Команди клієнта",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Поширені проблеми клієнта",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Гра на Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Посібники",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Покрокові посібники: від прокидання портів до написання плагінів.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Прокидання портів",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Робота з рядками",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Розробка плагінів",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} функцій · {callbacks} колбеків · {resources} довідкових списків",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Седани",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Промислові",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Унікальні",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Спортивні",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Держслужби",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Позашляховики",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Мото та велосипеди",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Причепи",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Літаки",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Човни",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Гелікоптери",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Лоурайдери",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Радіокеровані",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Універсали",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Кабріолети",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Копіювати ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Скопійовано",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Ім'я моделі",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Пошук за назвою, ID або ім'ям моделі",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Пошук транспорту",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Очистити пошук",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} з {total} ТЗ",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Категорії",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Усі",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Нічого не знайдено. Спробуйте іншу назву або покажіть усі категорії.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} місце|{count} місця|{count} місць|{count} місця",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Відкрити в переглядачі моделей",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Чоловічий",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Жіночий",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Пошук за іменем, ID, моделлю або місцем",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Пошук скінів",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} з {total} скінів",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Стать",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Нічого не знайдено. Спробуйте інше ім'я або покажіть обидві статі.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Додано в SA-MP 0.3.7 RC3; у старіших клієнтах його немає",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

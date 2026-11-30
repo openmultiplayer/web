@@ -21,7 +21,7 @@ The number of the [weapon slot](../resources/weaponslots) (0 - 12)
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/weaponslot", true) == 0)

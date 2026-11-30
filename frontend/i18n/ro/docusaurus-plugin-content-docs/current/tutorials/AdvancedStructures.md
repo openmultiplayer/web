@@ -1,6 +1,7 @@
 ---
 title: "Structuri avansate"
 sidebar_label: "Structuri avansate"
+tags: ["tutorial", "pawn", "arrays"]
 ---
 
 ## Manipularea matricei
@@ -9,7 +10,7 @@ sidebar_label: "Structuri avansate"
 
 Acest exemplu arată cum să găsiți un slot gol într-o matrice folosind practicile standard de codare.
 
-```c
+```pawn
 new
     gMyArray[10];
 
@@ -28,7 +29,7 @@ stock FindEmptySlot()
 
 Acest exemplu de bază presupune că un slot de matrice este gol dacă valoarea sa este 0. Bucla parcurge toate valorile din matrice (s-ar putea face și cu o constantă) atâta timp cât valorile nu sunt 0. Când atinge una care este 0 în timp ce starea va eșua și bucla se termină fără a utiliza o pauză, așa cum este practică obișnuită, dar descurajată în astfel de situații. Această funcție returnează și -1 dacă nu se găsește un slot liber, care ar trebui verificat la celălalt capăt. În mod obișnuit, ați folosi imediat identificatorul găsit:
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -60,19 +61,19 @@ Exemplu:
 
 Spuneți că aveți următoarea matrice:
 
-```c
+```pawn
 3, 1, 64, 2, 4, 786, 2, 9
 ```
 
 Dacă doriți să sortați matricea, veți termina cu:
 
-```c
+```pawn
 1, 2, 2, 3, 4, 9, 64, 786
 ```
 
 Dacă totuși ați dorit să lăsați datele în ordinea inițială, dar știți numerele în ordine din anumite motive (este doar un exemplu), aveți o problemă, cum doriți să aveți numere în două ordine simultan? Aceasta ar fi o bună utilizare a listelor. Pentru a construi o listă din aceste date, ar trebui să transformați matricea într-o matrice 2d, unde a doua dimensiune avea 2 celule mari, prima dimensiune conținând numărul original, cealaltă conținând indexul următorului număr cel mai mare. De asemenea, ați avea nevoie de o variabilă separată pentru a menține indicele celui mai mic număr, astfel încât noua matrice ar arăta astfel:
 
-```c
+```pawn
 start = 1
 3, 1, 64, 2, 4, 786, 2, 9
 4, 3, 5,  6, 7, -1,  0, 2
@@ -82,7 +83,7 @@ Următorul index asociat cu 786 este -1, acesta este un index de matrice nevalid
 
 Celălalt avantaj al acestei metode de sortare a numerelor este că se adaugă mai multe numere este mult mai rapid. Dacă doriți să adăugați un alt număr 3 la matricea sortată, ar trebui să schimbați mai întâi cel puțin 4 numere un slot spre dreapta pentru a face spațiu, nu teribil aici, dar foarte lent în matrici mai mari. Cu versiunea listă, puteți adăuga doar 3 la sfârșitul matricei și puteți modifica o singură valoare din listă:
 
-```c
+```pawn
 start = 1
 3, 1, 64, 2, 4, 786, 2, 9, 3
 8, 3, 5,  6, 7, -1,  0, 2, 4
@@ -91,7 +92,7 @@ start = 1
 
 Niciunul dintre celelalte numere nu s-a mutat, astfel încât niciunul dintre ceilalți indici nu trebuie actualizat, trebuie doar să indicați următorul număr cel mai scăzut către noul număr și să faceți ca noul număr să fie numărul către următorul cel mai scăzut obișnuit. Eliminarea unei valori este și mai ușoară:
 
-```c
+```pawn
 start = 1
 3, 1, 64, X, 4, 786, 2, 9, 3
 8, 6, 5,  6, 7, -1,  0, 2, 4
@@ -104,7 +105,7 @@ Aici primele 2 au fost eliminate și numărul care indica acest număr (1) a fos
 
 Listele din exemplele de mai sus au fost doar liste simple de bază, puteți avea, de asemenea, liste duble în care fiecare valoare indică următoarea valoare și ultima valoare, acestea tind să aibă un pointer la sfârșitul listei și pentru a merge înapoi (de exemplu la obțineți numerele în ordine descrescătoare):
 
-```c
+```pawn
 start = 1
 end = 5
 value: 3, 1,  64, 2, 4, 786, 2, 9, 3
@@ -114,7 +115,7 @@ last:  6, -1, 7,  1, 8, 2,   3, 4, 0
 
 Trebuie să aveți grijă la acestea, mai ales atunci când aveți mai mult de una dintre orice valori, ca ultimul indicator să indice numărul care este următorul indicator care revine direct înapoi, de exemplu, acest lucru este greșit:
 
-```c
+```pawn
 2,  3, 3
 1,  2, -1
 -1, 2, 0
@@ -122,7 +123,7 @@ Trebuie să aveți grijă la acestea, mai ales atunci când aveți mai mult de u
 
 Următorul indicator al 2 indică 3 în slotul unu, dar ultimul indicator al lui 3 nu revine la cele două, ambele liste sunt în ordine pe cont propriu (deoarece cele două trei pot fi în sens invers), dar împreună sunt greșite , versiunea corectă ar fi:
 
-```c
+```pawn
 2,  3, 3
 1,  2, -1
 -1, 0, 2
@@ -132,7 +133,7 @@ Ambele liste încep și se termină la sfârșitul a două numere, lista din spa
 
 Celălalt tip de listă este cel în buclă, unde ultima valoare arată înapoi la prima. Avantajul evident al acestui lucru este că puteți ajunge la orice valoare din orice altă valoare fără să știți în prealabil dacă ținta este înainte sau după punctul de pornire, trebuie doar să aveți grijă să nu intrați într-o buclă infinită, deoarece nu există niciun fel explicit - 1 punct final. Aceste liste au încă puncte de început. Puteți face, de asemenea, liste cu buclă dublă, în cazul în care aveți o listă următoare și ultima, ambele rotunjite în buclă:
 
-```c
+```pawn
 start = 1
 end = 5
 3, 1,  64, 2, 4, 786, 2, 9, 3
@@ -144,7 +145,7 @@ end = 5
 
 Listele mixte sunt tablouri care conțin mai multe liste simultan. Un exemplu ar putea fi o serie de valori, sortate după o listă, cu o altă listă care leagă toate sloturile neutilizate, astfel încât să știți unde puteți adăuga o nouă valoare. Exemplu (X înseamnă slot nefolosit (gol)):
 
-```c
+```pawn
 sortedStart = 3
 unusedStart = 1
 value: 34, X, X, 6, 34, 46, X,  54, 23, 25, X,  75, X, 45
@@ -160,7 +161,7 @@ Evident, cele două liste nu interacționează niciodată, astfel încât ambele
 
 Acest exemplu arată cum se scrie cod pentru o listă sortată numeric crescător.
 
-```c
+```pawn
 #define NUMBER_OF_VALUES (10)
 
 enum E_DATA_LIST
@@ -274,7 +275,7 @@ apoi repetați procesul.
 
 **Exemplu**
 
-```c
+```pawn
 1 2 5 6 7 9 12 14 17 19 23 25 28 33 38
 ```
 

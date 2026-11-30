@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: Maaari mong gamitin ang function na ito upang ilagay ang mga object sa iba pang mga object.
-tags: []
+tags: ["object"]
 ---
 
 ## Description
@@ -29,14 +29,14 @@ Maaari mong gamitin ang function na ito upang ilagay ang mga object sa iba pang 
 
 ## Examples
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

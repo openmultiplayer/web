@@ -27,7 +27,7 @@ ID player-pickup ایجاد شده، **-1** در صورت شکست (رسیدن �
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // متغیری برای ذخیره ID player-pickup ایجاد کنید
 
 public OnPlayerConnect(playerid)
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

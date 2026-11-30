@@ -2,7 +2,7 @@
 title: floatlog
 sidebar_label: floatlog
 description: Ova funkcija vam omogućuje da dobijete logaritam float vrijednosti.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Logaritam kao float vrijednost.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Logaritam 15,0 sa osnovom 10,0 je %f", floatlog(15.0, 10.0));

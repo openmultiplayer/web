@@ -2,6 +2,7 @@
 title: Panel States
 sidebar_label: Panel States
 description: "Informações sobre o tamanho dos bytes e seus bits de estado do painel correspondentes."
+tags: ["vehicle", "damage"]
 ---
 
 
@@ -47,7 +48,7 @@ No entanto, SA-MP retorna um número decimal, então você deve primeiro convert
 
 Para remover o pára-choque dianteiro de um carro mantendo os outros painéis inalterados:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -2,7 +2,7 @@
 title: GetPlayerFacingAngle
 sidebar_label: GetPlayerFacingAngle
 description: Obtém o ângulo que um jogador está voltado (rotação Z).
-tags: []
+tags: ["player"]
 ---
 
 ## Descrição
@@ -24,14 +24,14 @@ O ângulo do jogador é armazenado na variável especificada.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:Angle, string[26];
 GetPlayerFacingAngle(playerid, Angle);
 format(string, sizeof(string), "O ângulo para qual você está voltado é: %0.2f", Angle);
 SendClientMessage(playerid, 0xFFFFFFFF, string);
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

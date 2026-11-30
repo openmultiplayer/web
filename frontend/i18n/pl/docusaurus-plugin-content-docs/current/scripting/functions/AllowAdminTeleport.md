@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: Ta funkcja określa, czy administratorzy RCON będą teleportowani do punktu docelowego, kiedy tylko go zaznaczą na mapie.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(1);

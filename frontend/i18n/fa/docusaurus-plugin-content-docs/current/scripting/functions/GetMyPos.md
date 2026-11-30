@@ -25,7 +25,7 @@ tags: ["npc"]
 
 </div>
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetMyPos(x, y, z);
 printf("الان تو موقعیت %f, %f, %f هستم!", x, y, z);

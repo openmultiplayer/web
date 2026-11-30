@@ -2,6 +2,7 @@
 title: Funciones de open.mp
 sidebar_label: Funciones del servidor open.mp
 description: Nuevas funciones y callbacks implementados en open.mp.
+tags: ["server", "migration"]
 ---
 
 Esta pagina contiene todas las funciones y callbacks que fueron implementados en open.mp.

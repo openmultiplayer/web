@@ -22,7 +22,7 @@ tags: ["npc", "车辆", "九头蛇战机", "飞机"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sethydrathrusters ", true, 19))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅适用于 Hydra 飞机（车辆 ID 520）
 - 方向 0 = 向前推进器（喷气模式）

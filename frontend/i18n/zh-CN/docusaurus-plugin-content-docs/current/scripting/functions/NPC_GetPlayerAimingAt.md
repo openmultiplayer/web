@@ -21,7 +21,7 @@ tags: ["npc", "玩家", "瞄准", "武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcaiming", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 使用 [NPC_AimAtPlayer](NPC_AimAtPlayer) 瞄准玩家，则返回玩家 ID
 - 若 NPC 未瞄准任何玩家，则返回 `INVALID_PLAYER_ID`

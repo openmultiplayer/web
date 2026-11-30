@@ -2,7 +2,7 @@
 title: deleteproperty
 sidebar_label: deleteproperty
 description: Izbriši prethodno postavljenu imovinu (setproperty).
-tags: []
+tags: ["core", "property"]
 ---
 
 ## Deskripcija
@@ -21,11 +21,11 @@ Vrijednost imovine. Ako imovina ne postoji, funkcija returna/vrača 0.
 
 ## Primjeri
 
-```c
+```pawn
 deleteproperty(0, "", 123984334);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

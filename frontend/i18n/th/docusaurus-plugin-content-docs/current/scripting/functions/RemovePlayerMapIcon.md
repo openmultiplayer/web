@@ -22,7 +22,7 @@ Removes a map icon that was set earlier for a player using SetPlayerMapIcon.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Later on

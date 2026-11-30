@@ -2,6 +2,7 @@
 title: "Misdrijvenlijst"
 sidebar_label: "Misdrijvenlijst"
 description: Crime‑ID's gebruikt door PlayCrimeReportForPlayer.
+tags: ["player", "sound"]
 ---
 
 :::info

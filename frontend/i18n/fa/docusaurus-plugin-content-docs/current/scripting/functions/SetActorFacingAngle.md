@@ -24,7 +24,7 @@ tags: ["actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SetPlayerObjectRot
 sidebar_label: SetPlayerObjectRot
 description: Postavi rotaciju player objekta na X, Y i Z osi.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -25,11 +25,11 @@ Postavi rotaciju player objekta na X, Y i Z osi.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerObjectRot(playerid, objectid, RotX, RotY, RotZ);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

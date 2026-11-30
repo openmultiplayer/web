@@ -19,7 +19,7 @@ Luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -29,7 +29,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

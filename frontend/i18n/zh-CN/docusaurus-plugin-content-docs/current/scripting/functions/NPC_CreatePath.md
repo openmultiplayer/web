@@ -17,7 +17,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/createpatrol", true))
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 路径始终创建为空，使用 `NPC_AddPointToPath` 添加路径点
 - 多个 NPC 可以同时使用同一路径

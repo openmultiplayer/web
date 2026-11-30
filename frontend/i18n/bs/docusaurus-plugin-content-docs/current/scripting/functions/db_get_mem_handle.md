@@ -25,7 +25,7 @@ Vraća memorijski upravitelj konekcije databaze.
 
 ## Primjeri
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -70,7 +70,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

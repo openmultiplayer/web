@@ -21,7 +21,7 @@ Ova funkcija ne returna (ne vraća) nikakve specifične vrijednosti.
 
 ## Primjer
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetMyPos(x, y, z);
 printf("Trenutno sam na %f, %f, %f!", x, y, z);

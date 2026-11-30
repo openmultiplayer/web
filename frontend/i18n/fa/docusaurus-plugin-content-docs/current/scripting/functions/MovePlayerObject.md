@@ -27,7 +27,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

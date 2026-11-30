@@ -2,7 +2,7 @@
 title: CallRemoteFunction
 sidebar_label: CallRemoteFunction
 description: Poziva javnu funkciju u bilo kojoj skripti koja se učita.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Vrijednost koju je vratila **zadnja** javna funkcija.
 
 ## Examples
 
-```c
+```pawn
 forward CallMe(number, const string[]);
 public CallMe(number, const string[])
 {
@@ -33,7 +33,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "this is a string");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

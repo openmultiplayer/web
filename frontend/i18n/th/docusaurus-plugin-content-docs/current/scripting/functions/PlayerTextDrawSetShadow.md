@@ -23,12 +23,12 @@ Adds a shadow to the bottom-right side of the text in a player-textdraw. The sha
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Example Text");
 PlayerTextDrawSetShadow(playerid, MyTextDraw, 1);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

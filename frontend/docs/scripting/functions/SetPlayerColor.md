@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Red, using hexadecimal notation:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,7 +28,7 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

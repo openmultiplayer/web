@@ -32,7 +32,7 @@ Get the data of the dialog currently show to the player.
 
 ## Examples
 
-```c
+```pawn
 enum
 {
     DIALOG_LOGIN

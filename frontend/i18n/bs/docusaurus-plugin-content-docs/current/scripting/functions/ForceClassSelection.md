@@ -2,7 +2,7 @@
 title: ForceClassSelection
 sidebar_label: ForceClassSelection
 description: Prisiljava igrača da se vrati na odabir klase.
-tags: []
+tags: ["class"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/class", true))
 {
     ForceClassSelection(playerid);
@@ -29,7 +29,7 @@ if (!strcmp(cmdtext, "/class", true))
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

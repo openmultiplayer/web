@@ -25,7 +25,7 @@ Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

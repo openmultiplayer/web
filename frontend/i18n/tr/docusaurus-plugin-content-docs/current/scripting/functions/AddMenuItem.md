@@ -21,7 +21,7 @@ Bu öğenin eklendiği satırın dizini.
 
 ## Örnekler
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

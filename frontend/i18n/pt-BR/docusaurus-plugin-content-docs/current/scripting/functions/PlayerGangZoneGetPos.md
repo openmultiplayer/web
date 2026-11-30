@@ -27,7 +27,7 @@ Esta função sempre retorna **true**.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

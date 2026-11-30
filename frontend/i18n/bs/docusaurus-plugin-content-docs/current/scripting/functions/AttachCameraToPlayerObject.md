@@ -2,7 +2,7 @@
 title: AttachCameraToPlayerObject
 sidebar_label: AttachCameraToPlayerObject
 description: Prikvači kameru igrača za player objekat.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

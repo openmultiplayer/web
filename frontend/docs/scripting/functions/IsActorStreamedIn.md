@@ -22,7 +22,7 @@ This function returns **1** if the actor is streamed in for the player, or **0**
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

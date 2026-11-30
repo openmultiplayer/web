@@ -1,18 +1,27 @@
 ---
 title: Bem-vindo
 sidebar_label: Bem-vindo
+tags: ["getting started"]
 ---
 
-Bem-vindo ao SA-MP wiki, mantido pelo time do open.mp e uma grande comunidade do SA-MP!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Este site tem como objetivo fornecer uma fonte de documentação de fácil acesso e contribuição para SA-MP e, eventualmente, open.mp.
+# Documentação do open.mp
 
-## A Wiki do SA-MP se foi
+Tudo para rodar um servidor, programar em Pawn e jogar no open.mp, incluindo a wiki completa do SA-MP, mantida em dia pela equipe do open.mp e pela comunidade.
 
-Infelizmente, o SA-MP Wiki foi desativado em meados de setembro, mas precisamos da ajuda da comunidade para transferir e manter a antiga documentação da velha wiki para sua nova casa, aqui! Felizmente boa parte de toda a documentação já foi transferida.
+<DocsIntroCards />
 
-Se estiver interessado, acesse [esta página](/pt-BR/docs/meta/Contributing) para mais informações e guias.
+## Vindo do SA-MP?
 
-Se você não tiver experiência com o uso do GitHub ou conversão de HTML, não se preocupe! Você pode ajudar nos informando sobre problemas (via [Discord](https://discord.gg/samp), [Fórum do open.mp](https://forum.open.mp) ou Mídias Sociais) e a parte mais importante: _divulgando tudo_. Então tenha certeza de guardar este site e compartilhar com qualquer pessoa que conheça que está se perguntando para onde o SA-MP Wiki foi.
+O open.mp é compatível com o SA-MP: seu gamemode, seus filterscripts e os clientes dos seus jogadores continuam funcionando. O [guia de instalação](/docs/server/Installation) mostra como migrar um servidor SA-MP, e as [funções do open.mp](/docs/server/omp-functions) listam o que há de novo.
 
-Aceitamos contribuições para melhorias na documentação, assim como tutoriais e guias para tarefas simples como construir uma gamemode e como usar plugins e bibliotecas. Se você estiver interessado em contribuir então vá para a [página do GitHub](https://github.com/openmultiplayer/web).
+Procurando algo específico? Aperte <kbd>Ctrl</kbd> + <kbd>K</kbd> para pesquisar em todas as páginas.
+
+## O que aconteceu com a wiki do SA-MP
+
+A wiki original do SA-MP saiu do ar em setembro de 2020 e voltou apenas como um arquivo somente leitura. O conteúdo dela agora vive aqui, migrado pela comunidade, onde pode continuar sendo corrigido e ampliado.
+
+## Ajude a melhorar a documentação
+
+Qualquer página pode ser editada. Veja [Como contribuir](/docs/meta/Contributing) para começar, ou use **Editar no GitHub** em qualquer página. Não usa GitHub? Avisar sobre erros no [Discord](https://discord.gg/samp) ou no [fórum](https://forum.open.mp) ajuda do mesmo jeito. Guias e tutoriais para tarefas comuns são especialmente bem-vindos.

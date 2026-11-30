@@ -21,7 +21,7 @@ O quociente dos dois carros alegóricos fornecidos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 8.05, Float:Number2 = 3.5; // Declara dois floats, Number1 (8.05) e Number2 (3.5)

@@ -22,7 +22,7 @@ tags: ["npc", "车辆", "警报器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcusesiren ", true, 13))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 作为驾驶员在车辆中时有效
 - 车辆必须支持警报器（紧急车辆）

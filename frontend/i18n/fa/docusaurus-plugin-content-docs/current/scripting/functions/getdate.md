@@ -21,7 +21,7 @@ tags: ["time", "date"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Year, Month, Day, Days;
 Days = getdate(Year, Month, Day);
 printf("%02d/%02d/%d", Day, Month, Year);

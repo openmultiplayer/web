@@ -24,7 +24,7 @@ O comprimento da string.
 
 ## Exemplos
 
-```c
+```pawn
 // definir "Versão"
 SetSVarString("Version", "0.3.7");
 

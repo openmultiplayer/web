@@ -21,7 +21,7 @@ Returns `true` if the NPC is shooting, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkshooting", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true only during the actual shooting action
 - NPCs must have a weapon and ammo to shoot

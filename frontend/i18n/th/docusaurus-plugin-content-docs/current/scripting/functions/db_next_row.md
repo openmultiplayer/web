@@ -19,7 +19,7 @@ Returns **1** on success, otherwise **0** if **DBResult:dbresult** is a _NULL_ r
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Callback
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

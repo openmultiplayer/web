@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: Ова повратна функција се позива када снимљена датотека која се репродукује помоћу StartRecordingPlayback достигне крај.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Опис
@@ -11,7 +11,7 @@ tags: []
 
 ## Пример
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); //Ово ће поново покренути снимљену датотеку када заврши репродукцију.

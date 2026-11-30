@@ -23,7 +23,7 @@ This function only affects the camera collision of objects created AFTER its use
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Disable camera collision
@@ -54,7 +54,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

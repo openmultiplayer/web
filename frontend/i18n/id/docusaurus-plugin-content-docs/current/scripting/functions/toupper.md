@@ -19,7 +19,7 @@ Nilai ASCII dari karakter yang telah disediakan menjadi bentuk huruf besar.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

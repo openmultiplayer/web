@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: This function is exactly the same as the AddPlayerClass function, with the addition of a team parameter.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## คำอธิบาย
@@ -32,7 +32,7 @@ The **ID of the class** which was just added.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn as either:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

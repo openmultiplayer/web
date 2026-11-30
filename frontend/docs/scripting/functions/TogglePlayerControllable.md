@@ -22,7 +22,7 @@ Toggles whether a player can control their character or not. The player will als
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      // Freezes a player when they types /freezeme

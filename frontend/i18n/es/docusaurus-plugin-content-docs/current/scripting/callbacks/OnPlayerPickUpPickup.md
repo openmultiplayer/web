@@ -19,7 +19,7 @@ Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

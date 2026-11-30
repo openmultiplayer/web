@@ -19,7 +19,7 @@ Delete a 3D text label (created with Create3DTextLabel).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text3D:MyLabel;
 
 MyLabel = Create3DTextLabel(...);

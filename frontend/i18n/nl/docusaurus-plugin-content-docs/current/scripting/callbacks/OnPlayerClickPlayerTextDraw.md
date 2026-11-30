@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert ook and
 
 ## Voorbeelden
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

@@ -25,7 +25,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointpos ", true, 19))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O nó deve ser aberto primeiro com `NPC_OpenNode`
 - Um ponto deve ser definido com `NPC_SetNodePoint` antes de obter sua posição

@@ -27,7 +27,7 @@ ID شیئی که ایجاد شد، یا INVALID_OBJECT_ID اگر به حداکث
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

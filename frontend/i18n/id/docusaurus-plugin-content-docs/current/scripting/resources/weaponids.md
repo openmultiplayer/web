@@ -2,6 +2,7 @@
 id: weaponids
 title: ID Senjata
 description: Informasi tentang ID senjata yang tersedia
+tags: ["weapon"]
 ---
 
 :::info

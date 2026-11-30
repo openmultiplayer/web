@@ -24,7 +24,7 @@ O ID do cronômetro que foi iniciado. O temporizador IDs começa em 1 e nunca é
 
 ## Exemplos
 
-```c
+```pawn
 SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 // EndAntiSpawnKill - A função que será chamada
 // 5000 - 5000 MS (5 segundos). Este é o intervalo. O cronômetro será chamado após 5 segundos.
@@ -34,7 +34,7 @@ SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 ```
 <br />
 
-```c
+```pawn
 // O retorno de chamada do evento (OnPlayerSpawn) – iniciaremos um cronômetro aqui
 public OnPlayerSpawn(playerid)
 {
@@ -63,7 +63,7 @@ public EndAntiSpawnKill(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

@@ -13,7 +13,7 @@ tags: []
 
 **SA-MP 服务器示例：**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined GetGravity
@@ -29,7 +29,7 @@ public OnGameModeInit()
 
 **open.mp 服务器示例：**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

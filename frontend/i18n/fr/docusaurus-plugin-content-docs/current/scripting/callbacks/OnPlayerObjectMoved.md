@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: Cette callback est appelée quand l'objet d'un joueur a été déplacé après un MovePlayerObject (quand l'objet s'arrête de bouger).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Paramètres
@@ -20,7 +20,7 @@ Cette callback ne retourne pas de valeur spécifique, mais doit retourner quelqu
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Objet d'un joueur déplacé : objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

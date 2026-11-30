@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     // formatiraj poruku da bi sadržala njegov ID pored imena
@@ -36,7 +36,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

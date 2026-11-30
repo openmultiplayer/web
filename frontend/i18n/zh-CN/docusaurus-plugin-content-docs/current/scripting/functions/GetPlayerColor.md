@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 SendClientMessage(playerid, GetPlayerColor(playerid), "本条消息将使用你的专属颜色 :)");
 
 new output[144];
@@ -28,7 +28,7 @@ SendClientMessage(playerid, -1, output);
 // 消息将以白色显示，其中'嵌入颜色'部分使用玩家颜色
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

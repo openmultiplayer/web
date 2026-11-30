@@ -19,7 +19,7 @@ Called when a player exits a menu.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, 1); // unfreeze the player when they exit a menu

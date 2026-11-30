@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 // 让玩家42看到玩家1的标记为红色
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

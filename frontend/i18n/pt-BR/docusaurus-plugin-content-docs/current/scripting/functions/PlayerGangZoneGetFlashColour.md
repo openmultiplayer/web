@@ -25,7 +25,7 @@ Cor piscando da gangzone do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

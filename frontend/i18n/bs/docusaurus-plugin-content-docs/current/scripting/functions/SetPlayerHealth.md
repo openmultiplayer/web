@@ -22,7 +22,7 @@ Postavi healthe (zdravlje) igrača.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi igraču healthe na potpuno (full)
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

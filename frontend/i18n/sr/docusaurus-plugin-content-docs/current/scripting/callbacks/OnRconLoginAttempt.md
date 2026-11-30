@@ -21,7 +21,7 @@ tags: ["rcon", "administration"]
 
 ## Пример
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // Ако је лозинка била нетачна
@@ -51,7 +51,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: Dodaje smrt 'killfeedu' s desne strane ekrana za sve igrače.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija uvijek returna (vraća) 1, bilo da se funkcija neuspješno izvrši.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -29,7 +29,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

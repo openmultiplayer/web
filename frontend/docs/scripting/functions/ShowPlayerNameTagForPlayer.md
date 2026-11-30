@@ -23,7 +23,7 @@ This functions allows you to toggle the drawing of player nametags, healthbars a
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // The player who typed /nameoff will not be able to see any other players nametag.
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

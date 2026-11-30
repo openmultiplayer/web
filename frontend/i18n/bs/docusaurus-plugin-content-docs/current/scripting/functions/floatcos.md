@@ -2,7 +2,7 @@
 title: floatcos
 sidebar_label: floatcos
 description: Dobijte kosinus iz zadanog ugla.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Kosinus unesene vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("kosinus iz 90° je %f", floatcos(90.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

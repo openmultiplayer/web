@@ -24,7 +24,7 @@ tags: ["player", "gangzone", "playergangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // in variable baraye save kardane id ye gangzone estefade mishe
 // ta betunim dar tamame script azash estefade konim
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};

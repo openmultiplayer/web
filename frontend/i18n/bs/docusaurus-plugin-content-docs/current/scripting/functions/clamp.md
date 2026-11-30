@@ -2,7 +2,7 @@
 title: clamp
 sidebar_label: clamp
 description: Forsira vrijednost da bude unutar raspona.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Forsira vrijednost da bude unutar raspona.
 
 ## Primjeri
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

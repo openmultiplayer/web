@@ -22,7 +22,7 @@ De lengte van de **gelezen tekst** (integer).
 
 ## Voorbeeld
 
-```c
+```pawn
 new File:handle = fopen("file.txt", io_read);
 new buf[128];
 if (handle)

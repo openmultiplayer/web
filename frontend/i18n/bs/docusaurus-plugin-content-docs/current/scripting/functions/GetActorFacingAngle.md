@@ -26,7 +26,7 @@ Ugao gledanja actora je pohranjen u navedenoj varijabli.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:facingAngle;
 GetActorFacingAngle(actorid, facingAngle);
 ```

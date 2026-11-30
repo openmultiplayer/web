@@ -2,7 +2,7 @@
 title: LimitGlobalChatRadius
 sidebar_label: LimitGlobalChatRadius
 description: محدودیت شعاع چت جهانی را تنظیم کن.
-tags: []
+tags: ["chat"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitGlobalChatRadius(200.0);

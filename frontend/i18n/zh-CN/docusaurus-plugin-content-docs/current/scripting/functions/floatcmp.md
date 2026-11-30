@@ -22,7 +22,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new value;
 
 value = floatcmp(2.0, 2.0); // 返回0，因为数值相等

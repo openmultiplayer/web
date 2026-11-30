@@ -23,12 +23,12 @@ Postavlja igrača da spectate-a (nadgleda) neko vozilo. Njegova kamera će biti 
 
 ## Primjeri
 
-```c
+```pawn
 TogglePlayerSpectating(playerid, 1);
 PlayerSpectateVehicle(playerid, vehicleid);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

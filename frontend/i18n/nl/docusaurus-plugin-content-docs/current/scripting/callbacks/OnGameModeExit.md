@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Deze callback wordt aangeroepen wanneer een gamemode eindigt via 'gmx', server shutdown, of GameModeExit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Beschrijving
@@ -17,7 +17,7 @@ Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode ended.");
@@ -25,7 +25,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::tip
 

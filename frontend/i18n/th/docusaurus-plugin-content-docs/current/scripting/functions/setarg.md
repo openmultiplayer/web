@@ -2,7 +2,7 @@
 title: setarg
 sidebar_label: setarg
 description: Set an argument that was passed to a function.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## คำอธิบาย

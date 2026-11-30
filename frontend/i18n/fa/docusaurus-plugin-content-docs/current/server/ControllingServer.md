@@ -2,6 +2,7 @@
 title: "کنترل سرور"
 sidebar_label: "کنترل سرور"
 description: دستورات مفید برای کنترل سرور.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## تغییر گیم مود

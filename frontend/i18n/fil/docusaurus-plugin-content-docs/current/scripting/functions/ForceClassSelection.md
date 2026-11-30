@@ -2,7 +2,7 @@
 title: ForceClassSelection
 sidebar_label: ForceClassSelection
 description: Pinipilit ang isang manlalaro na bumalik sa class selection.
-tags: []
+tags: ["class"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/class", true))
 {
     ForceClassSelection(playerid);
@@ -29,7 +29,7 @@ if (!strcmp(cmdtext, "/class", true))
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

@@ -27,7 +27,7 @@ Redirecione o download [AddCharModel](AddCharModel) ou [AddSimpleModel](AddSimpl
 
 ## Exemplo de uso de dl_redirect filterscript
 
-```c
+```pawn
 new baseurl[] = "https://assets.open.mp";
 
 public OnPlayerRequestDownload(playerid, type, crc)

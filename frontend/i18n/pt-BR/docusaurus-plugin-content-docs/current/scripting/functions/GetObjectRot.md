@@ -23,7 +23,7 @@ A rotação do objeto é armazenada nas variáveis referenciadas, não no valor 
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new objectid = CreateObject(652, 732.32690, 1940.21289, 4.27340, 357.00000, 0.00000, -76.00000);

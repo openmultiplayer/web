@@ -24,14 +24,14 @@ The player's angle is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:Angle, string[26];
 GetPlayerFacingAngle(playerid, Angle);
 format(string, sizeof(string), "Your facing angle: %0.2f", Angle);
 SendClientMessage(playerid, 0xFFFFFFFF, string);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,6 +2,7 @@
 title: "Panelstatussen"
 sidebar_label: "Panelstatussen"
 description: Nibbles per paneel en statuswaarden.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

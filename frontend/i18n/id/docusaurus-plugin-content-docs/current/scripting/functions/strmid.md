@@ -23,7 +23,7 @@ Jumlah karakter yang diekstrak ke `dest[]`
 
 ## Contoh
 
-```c
+```pawn
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); //string berisi "HELLO"
 ```
 

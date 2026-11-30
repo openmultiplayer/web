@@ -2,6 +2,7 @@
 title: SQLite Open Flags
 sidebar_label: SQLite Open Flags
 description: "SQLite definições de sinalizadores abertos."
+tags: ["sqlite"]
 ---
 
 

@@ -11,7 +11,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 printf("当前服务器Tick速率为：%i", GetServerTickRate());
 ```
 

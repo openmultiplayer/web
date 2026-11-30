@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new string[42] = "We will delete everything apart from this";
 strdel(string, 0, 37); // a string agora é "isto"
 ```

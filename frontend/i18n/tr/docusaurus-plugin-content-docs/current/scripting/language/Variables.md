@@ -2,6 +2,7 @@
 title: "Temel: Değişkenler"
 sidebar_label: "Temel: Değişkenler"
 description: Pawn dilinde değişkenlere yönelik başlangıç rehberi
+tags: ["pawn", "language"]
 ---
 
 ## Değişkenler
@@ -14,7 +15,7 @@ Değişkenler neden bu kadar önemlidir? Temelde, değişkenler bilgisayar belle
 
 Değişken bildirimi için aşağıdaki sözdizimi kullanılır:
 
-```c
+```pawn
 // 'myVariable' adında bir değişken oluşturuyoruz (daha uygun bir ifadeyle 'bildiriyoruz').
 
 new myVariable;
@@ -26,7 +27,7 @@ new myVariable;
 
 Bildirim sözdizimi, aşağıdaki örneklerle daha iyi anlaşılabilir:
 
-```c
+```pawn
 new var;
 new ammo;
 new score;
@@ -36,13 +37,13 @@ new topScore;
 
 Yukarıda tanımlanan her bir değişkenin varsayılan olarak bir değeri vardır ve bu değer sıfırdır. Değerleri değişkenlere atamanın farklı yolları vardır. Bir yöntem, bir değişkene doğrudan bir değer atamaktır:
 
-```c
+```pawn
 new letters = 25;
 ```
 
 Yukarıdaki örnekte, 'letters' adında bir değişken bildiriliyor ve değeri 25 olarak atanıyor. Bir değeri doğrudan bildirim sırasında atamanın yanı sıra, kodun daha sonraki bölümlerinde de yapabilirsiniz:
 
-```c
+```pawn
 new letters;
 
 letters = 25;
@@ -52,7 +53,7 @@ letters = 25;
 
 Bir değişkenin değerini değiştirmek, değişkeni referans aldığınız kodun kapsamı içinde mümkündür. Bir değişkenin kapsamı, değişkenin bildirildiği kod bloğuna veya konumuna bağlıdır. Örneğin, kod bloklarından herhangi birinin dışında, genellikle betiğin başında bildirilen bir değişkenin 'Global' kapsamı vardır ve betiğin herhangi bir yerinden erişilebilir:
 
-```c
+```pawn
 #include <a_samp>
 
 new g_var = 5;
@@ -84,7 +85,7 @@ public OnPlayerConnect(playerid)
 
 'Global' (kapsamlı) değişkenler dışında, yalnızca tanımlandıkları kod bloğundan erişilebilen 'yerel' veya 'özel' değişkenler de bulunmaktadır.
 
-```c
+```pawn
 #include <a_samp>
 
 public OnFilterScriptInit()
@@ -108,7 +109,7 @@ Yukarıdaki kodu derlemeye çalışırsanız, derleyici, bir yerel değişkenin 
 
 Bir şeyi unutmamanız gereken önemli bir şey, kapsamlarının iç içe girmesi durumunda değişkenlere aynı isimleri veremezsiniz. Örneğin, zaten genel bir kapsamdaki 'score' adında bir değişkeniniz varsa, aynı adı taşıyan başka bir değişkeni genel kapsamda ve yerel bir kapsamda bildirmemelisiniz ve bu aynı şekilde geçerlidir (zaten yerel bir değişkeniniz varsa, aynı adı taşıyan bir genel değişkeni bildirmekten kaçının).
 
-```c
+```pawn
 #include <a_samp>
 
 new g_score;
@@ -131,7 +132,7 @@ Artık değişkenleri nasıl bildireceğinizi bildiğinize göre, değişken bil
 
 #### Örnekler:
 
-```c
+```pawn
 new new; // Yanlış: Bir rezerve kelime kullanılıyor
 new _new; // Doğru
 
@@ -150,7 +151,7 @@ new Internet; // Doğru
 
 Bunun ardından, değişkenlere hangi türde veri saklanabileceğine ve nasıl saklanacağına dair bazı örnekleri inceleyelim:
 
-```c
+```pawn
 new letter = 'M';
 
 
@@ -173,7 +174,7 @@ new sentence = "Bu bir cümle";
 
 Bir değişken, bir karakteri, tamsayı değerini, boolean (true veya false) ve bir ondalık değeri (ondalık değer) tutabilir. Yukarıdaki kodun yorumları, bir dizeyi bir değişkende saklamanın bir hataya neden olduğunu gösterir (çünkü dizeler yalnızca _Dizilere_ atanabilir). Bunun dışında, bir değişkene ondalık bir değer atamak, bir derleyici uyarısına neden olur ve bu uyarı, 'etiketler' eklenerek önlenir. Doğru etiketler kullanılmazsa, betik derleme sırasında uyarılar gösterecek, ancak yine de çalıştırılabilir olacaktır. Etiketler, değişkende depolanacak olan veri türü hakkında derleyiciyi bilgilendirir, bu da bize programı bozan bir hata yaparsak hata veya uyarı şeklinde bilgi verir. Etiket örnekleri:
 
-```c
+```pawn
 new decimalValue = 1.0; // Yanlış
 new bool: decimalValue = 1.0 // Yanlış
 new Float: decimalValue = 1.0; // Doğru
@@ -187,7 +188,7 @@ Doğru etiketleri kullanmak, program yürütme sırasında herhangi bir hata vey
 
 Pawn, tip olmayan bir dil olduğu için aynı değişkende farklı türde verileri saklama olanağı sağlar, bu bazı durumlarda faydalı olabilirken diğer durumlarda sorunlara neden olabilir, ancak değişkenlerin böyle kullanılması önerilmez.
 
-```c
+```pawn
 #include <a_samp>
 
 public OnFilterScriptInit()

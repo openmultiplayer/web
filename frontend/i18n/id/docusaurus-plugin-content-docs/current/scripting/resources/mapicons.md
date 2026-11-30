@@ -2,6 +2,7 @@
 id: mapicons
 title: Ikon Peta
 description: Daftar Ikon Peta
+tags: ["map icon"]
 ---
 
 | ID  | Ikon                                                          | Nama                              |

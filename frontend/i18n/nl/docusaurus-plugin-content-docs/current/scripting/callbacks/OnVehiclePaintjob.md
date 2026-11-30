@@ -21,7 +21,7 @@ Wordt altijd als eerste aangeroepen in gamemode; return 0 blokkeert andere filte
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

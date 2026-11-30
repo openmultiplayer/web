@@ -21,19 +21,19 @@ tags: ["字符串处理"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[4];
 new value = 250;
 valstr(string, value); // 字符串内容变为"250"
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 
 当传入极大整数值时可能导致服务端崩溃，建议使用以下修复方案（需在脚本中预先声明）：
 
-```c
+```pawn
 // valstr修复代码 by Slice
 stock FIX_valstr(dest[], value, bool:pack = false)
 {

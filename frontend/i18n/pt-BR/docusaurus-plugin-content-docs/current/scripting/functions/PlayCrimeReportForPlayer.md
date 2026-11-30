@@ -24,7 +24,7 @@ Esta função reproduz uma denúncia de crime para um jogador - assim como no mo
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/suspect"))

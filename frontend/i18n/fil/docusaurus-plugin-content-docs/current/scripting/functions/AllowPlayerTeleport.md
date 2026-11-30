@@ -26,7 +26,7 @@ Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Pinapayagan ang Manlalaro na mag-teleport sa pamamagitan ng pag-right-click sa mapa
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

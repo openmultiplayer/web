@@ -2,6 +2,7 @@
 title: "Sound ID's"
 sidebar_label: "Sound ID's"
 description: Lijst met Sound ID's voor PlayerPlaySound.
+tags: ["sound"]
 ---
 
 Hier vind je Sound ID's voor [PlayerPlaySound](../functions/PlayerPlaySound). Voor misdrijfgeluiden zie [Misdrijvenlijst](crimelist).

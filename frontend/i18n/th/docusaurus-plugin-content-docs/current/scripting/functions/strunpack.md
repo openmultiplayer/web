@@ -2,7 +2,7 @@
 title: strunpack
 sidebar_label: strunpack
 description: This function can be used to unpack a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The number of characters packed.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[17];
 new pstring[17 char] = !"Hi, how are you?";
 strunpack(string, pstring);

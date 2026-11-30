@@ -20,7 +20,7 @@ tags: ["玩家"]
 - 此回调不处理返回值
 - 始终在游戏模式脚本中优先触发
 
-## 注意事项
+## 须知
 
 :::note
 
@@ -54,7 +54,7 @@ NPC 也会触发此回调
 
 假设需要检测"开火"键按下：
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -64,7 +64,7 @@ if (newkeys == KEY_FIRE)
 
 使用位掩码检测：
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -74,13 +74,13 @@ if (newkeys & KEY_FIRE)
 
 检测按键刚被按下：
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
 检测按键刚被释放：
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -88,13 +88,13 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 检测同时按住两个按键：
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 精确检测同时按下两个按键：
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -104,7 +104,7 @@ if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys &
 
 定义宏：
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -112,13 +112,13 @@ if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys &
 
 单键检测：
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 组合键检测：
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -126,7 +126,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 定义宏：
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -134,13 +134,13 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 单键检测：
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 组合键检测：
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -148,7 +148,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 定义宏：
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -156,13 +156,13 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 单键检测：
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 组合键检测：
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -170,7 +170,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 定义宏：
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -178,13 +178,13 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 单键检测：
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 组合键检测：
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -192,7 +192,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### 按下开火键安装氮气
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -208,7 +208,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### 超级跳跃
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -226,7 +226,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### 使用动作键无敌
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

@@ -23,7 +23,7 @@ Retorna a fonte player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

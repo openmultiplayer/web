@@ -1,6 +1,7 @@
 ---
 title: Общие Проблемы с Клиентом
 sidebar_label: Общие Проблемы с Клиентом
+tags: ["client", "troubleshooting"]
 ---
 
 ### Я получаю ошибку "San Andreas не найден"

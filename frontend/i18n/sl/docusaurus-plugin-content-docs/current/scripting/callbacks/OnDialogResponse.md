@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno, imenovano ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Opis
@@ -25,7 +25,7 @@ Vedno je bila povabljena prva v "filterscript" torej vrnite 1 tam blokira ostale
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Določimo ID pogovornega okna, da lahko upravljamo odzive
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // definiramo drug dialog, mu damo eno večjo vrednost kot prejšnjemu
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // definiramo tretje pogovorno okno, spet je vrednost večja od vrednosti prejšnjega pogovornega okna
 #define DIALOG_WEAPONS 3
 
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // to je še en način prikaza in upravljanja za tretje pogovorno okno
 #define DIALOG_WEAPONS 3
 
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

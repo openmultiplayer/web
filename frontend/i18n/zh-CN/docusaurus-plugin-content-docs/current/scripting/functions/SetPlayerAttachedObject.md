@@ -33,7 +33,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 3, 1609, 2); // 在槽位3附加乌龟到玩家头部
@@ -45,7 +45,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

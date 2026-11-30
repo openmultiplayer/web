@@ -26,7 +26,7 @@ tags: ["文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 /*
     TEXT_DRAW_FONT_0
     TEXT_DRAW_FONT_1
@@ -46,7 +46,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

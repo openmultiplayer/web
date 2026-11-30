@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Ta povratni klic se pokliče, ko igralec vstopi v mod trgovino ali jo zapusti.
-tags: []
+tags: ["player"]
 ---
 
 ## Opis
@@ -21,7 +21,7 @@ Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Če je enterexit 0, to pomeni, da zapuščajo modshop
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::warning
 

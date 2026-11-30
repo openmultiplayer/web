@@ -2,6 +2,7 @@
 title: "Controlando um Servidor"
 sidebar_label: "Controlando um Servidor"
 description: Comandos úteis para gerenciar um servidor.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Mudando o Gamemode

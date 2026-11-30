@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Ova funkcija je u potpunosti ista kao i AddPlayerClass funkcija, sa akcentom na 'Tim' parametar.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripcija
@@ -32,7 +32,7 @@ Ova funkcija je u potpunosti ista kao i [AddPlayerClass](AddPlayerClass) funkcij
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Igrači se mogu spawnovati/stvoriti i sa CJ skinom
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

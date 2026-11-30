@@ -2,7 +2,7 @@
 title: RemovePlayerAttachedObject
 sidebar_label: RemovePlayerAttachedObject
 description: Remove an attached object from a player.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ Remove an attached object from a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remao", true)) // Remove Attached Objects

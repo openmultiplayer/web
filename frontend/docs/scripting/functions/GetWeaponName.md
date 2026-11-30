@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: Get the name of a weapon.
-tags: []
+tags: ["weapon"]
 ---
 
 ## Description
@@ -25,7 +25,7 @@ The weapon's name is stored in the specified array.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Variable declarations, with killerName having the default value of "World".

@@ -22,7 +22,7 @@ Returns the number of rows.
 
 ## Examples
 
-```c
+```pawn
 // Get the menu number of rows in the column 1
 new items = GetMenuItems(menuid, 1);
 ```

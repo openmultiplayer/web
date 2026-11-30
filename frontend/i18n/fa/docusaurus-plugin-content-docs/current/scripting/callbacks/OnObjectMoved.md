@@ -19,7 +19,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Object %d finished moving.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

@@ -33,7 +33,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // 检测移动距离是否过大
@@ -47,7 +47,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

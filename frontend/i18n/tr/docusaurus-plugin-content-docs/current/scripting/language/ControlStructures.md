@@ -2,6 +2,7 @@
 title: "Kontrol Yapıları"
 sidebar_label: "Kontrol Yapıları"
 description: Pawn dilinde kontrol yapılarının genel bir bakışı
+tags: ["pawn", "language"]
 ---
 
 ## Koşullu İfadeler
@@ -10,7 +11,7 @@ description: Pawn dilinde kontrol yapılarının genel bir bakışı
 
 Bir "if" ifadesi, bir şeyin doğru olup olmadığını kontrol eder ve doğruysa belirli bir işlem yapar.
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -23,7 +24,7 @@ if (a == 5)
 
 Yukarıdaki örnekte, hem "a" hem de 5 sembolleridir, fonksiyonlar da sembol olabilir:
 
-```c
+```pawn
 if (SomeFunction() == 5)
 {
     print("SomeFunction() 5'tir");
@@ -34,7 +35,7 @@ Bu, SomeFunction'ın dönüş değerini (aşağıya bakınız) 5 ile karşılaş
 
 Birden fazla şeyi kontrol etmek için kontrolleri birleştirebilirsiniz:
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -46,7 +47,7 @@ if (a == 5 && b != 3)
 
 Bu örnek, a'nın 5'e eşit olduğunu VE b'nin 3'e eşit olmadığını kontrol eder, ancak b 3 olduğundan kontrol başarısız olur.
 
-```c
+```pawn
 new
     a = 5,
     b = 3;
@@ -60,7 +61,7 @@ Bu örnek, a'nın 5'e eşit olup olmadığını VEYA b'nin 3'e eşit olmadığı
 
 Ayrıca, karşılaştırmaları iki farklı karşılaştırmanın açıkça yapılmasına gerek olmadan birbirine zincirleme yapmak mümkündür.
 
-```c
+```pawn
 new
     idx = 3;
 
@@ -94,7 +95,7 @@ Aşağıdakiler, karşılaştırmalarda kullanabileceğiniz semboller ve açıkl
 
 If ifadelerinin diğer ana bileşeni parantezlerdir, bunlar işlerin hangi sırayla yapıldığını kontrol eder:
 
-```c
+```pawn
 new
     a = 3,
     b = 3,
@@ -107,19 +108,19 @@ if (a == 5 && b == 3 || c == 1)
 
 Yukarıdaki ifadeye iki farklı şekilde bakabiliriz:
 
-```c
+```pawn
 if ((a == 5 && b == 3) || c == 1)
 ```
 
 Ve:
 
-```c
+```pawn
 if (a == 5 && (b == 3 || c == 1))
 ```
 
 İlk sürüm, a'nın 5 ve b'nin 3 olduğunu kontrol eder, bu yanlışsa (yani bunlardan biri veya ikisi de kendi değerlerine sahip değilse), c'nin 1 olup olmadığını kontrol eder. (a == 5 && b == 3) yanlıştır, yani bunu FALSE ile değiştiririz:
 
-```c
+```pawn
 if (FALSE || c == 1)
 ```
 
@@ -129,13 +130,13 @@ FALSE'nin doğru olamayacağını biliyoruz (tanım gereği doğru değildir), a
 
 taraf da doğrudur, ancak sadece birinin doğru olması yeterlidir, bu nedenle if ifadesine girerken:
 
-```c
+```pawn
 if (a == 5 && TRUE)
 ```
 
 (a == 5) yanlıştır, çünkü a 3'tür, bu yüzden şuna sahibiz:
 
-```c
+```pawn
 if (FALSE && TRUE)
 ```
 
@@ -149,7 +150,7 @@ Bu küçük örnek, parantezlerin bir kontrolün sonucunu nasıl değiştirebile
 
 else, temel olarak bir if kontrolünün başarısız olduğunda bir şey yapar:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 3) // Yanlış
@@ -166,7 +167,7 @@ else
 
 else if, ilk if kontrolünün başarısız olduğunda başka bir şeyi kontrol etmek için kullanılır:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 1)
@@ -185,7 +186,7 @@ else
 
 Bunlardan istediğiniz kadarını kullanabilirsiniz (bir grup kontrolde yalnızca bir if ve bir else olabilir):
 
-```c
+```pawn
 new
     a = 4;
 if (a == 1)
@@ -212,7 +213,7 @@ else
 
 else if'ler, if'lerin başladığı sırada değeri kontrol eder, bu nedenle şunu yapamazsınız:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 5)
@@ -232,7 +233,7 @@ Bunu çözmek için else if'i basitçe bir if yapardınız.
 
 '?' ve ':' birlikte bir üçlü operatör olarak adlandırılır, temel olarak başka bir if ifadesinin içinde bir if ifadesi gibi davranırlar:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -248,7 +249,7 @@ else
 
 Bu, bir değişkeni başka bir değişkene dayanarak atamak için basit bir örnektir, ancak çok daha kısa hale getirilebilir:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -257,7 +258,7 @@ a = (b == 3) ? (5) : (7);
 
 '?' öncesindeki kısım koşuldur, bu normal bir koşuldur. '?' ve ':' arasındaki kısım, koşulun doğru olması durumunda döndürülecek değerdir, diğer kısım ise koşul yanlışsa döndürülecek değerdir. Bunları else if'ler gibi yığıp kullanabilirsiniz:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -281,7 +282,7 @@ else
 
 Aşağıdaki gibi yazılabilir:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -290,7 +291,7 @@ a = (b == 1) ? (2) : ((b == 2) ? (3) : ((b == 3) ? (4) : (5)));
 
 Bu aslında şunu yapmakla daha benzerdir:
 
-```c
+```pawn
 new
     a,
     b = 3;
@@ -326,7 +327,7 @@ Ancak bunlar eşdeğerdir (en azından bu örnekte).
 
 "while" döngüleri, belirtilen koşul doğru olduğu sürece bir şeyleri gerçekleştirir. Koşul, tam olarak bir if ifadesindeki koşul formatı gibidir, sadece sürekli kontrol edilir ve her kontrolde doğruysa her kontrolde yapılan kodu gerçekleştirir:
 
-```c
+```pawn
 new
     a = 9;
 while (a < 10)
@@ -343,7 +344,7 @@ Bu kod, 'a' 10'dan küçükse kontrol eder. Eğer öyleyse, süslü parantez iç
 
 Bir "for" döngüsü, temelde sıkıştırılmış bir "while" döngüsüdür. "for" ifadesi üç bölümden oluşur: başlatma, koşul ve bitirme. Bir "for" döngüsü olarak, yukarıdaki "while" örneği şu şekilde yazılabilir:
 
-```c
+```pawn
 for (new a = 9; a < 10; a++)
 {
     // Döngü içindeki kod
@@ -353,7 +354,7 @@ for (new a = 9; a < 10; a++)
 
 İşte tüm oyuncuları döngülemek için basit bir kod:
 
-```c
+```pawn
 for (new i, a = GetMaxPlayers(); i < a; i++)
 {
         if (IsPlayerConnected(i))
@@ -365,7 +366,7 @@ for (new i, a = GetMaxPlayers(); i < a; i++)
 
 Herhangi bir koşul, basitçe içine kod yazılmadan atlanabilir:
 
-```c
+```pawn
 new
     a = 9;
 for ( ; a < 10; )
@@ -382,7 +383,7 @@ Bu örnek, bir "for" döngüsünün bir "while" döngüsüyle nasıl eşleştiğ
 
 do-while döngüsü, koşulun döngü içindeki kodun öncesinde değil, sonrasında gelmesi durumunda bir while döngüsüdür. Bu, içerideki kodun kontrol yapılmadan önce her zaman en az bir kez yürütüleceği anlamına gelir:
 
-```c
+```pawn
 new
     a = 10;
 do
@@ -400,7 +401,7 @@ Eğer bu standart bir while döngüsü olsaydı, a, (a < 10) kontrolü yanlış 
 
 Bu, yukarıdaki döngülerin özünde derlenen şeydir, genellikle goto kullanımı kaçınılması gereken bir yöntemdir, ancak bir döngünün tam olarak ne yaptığını görmek ilginçtir:
 
-```c
+```pawn
 new
     a = 9;
 
@@ -418,7 +419,7 @@ if (a < 10)
 
 OBOE, Off By One Error'ın kısaltmasıdır. Bu, bir döngünün bir fazla veya iki eksik kez çalıştığı çok yaygın bir hatadır. Örneğin:
 
-```c
+```pawn
 new
     a = 0,
     b[10];
@@ -438,7 +439,7 @@ Do-while döngüleri kullanırken OBOE'lere karşı özellikle dikkatli olmalıs
 
 Switch ifadesi temelde bir yapılandırılmış if/else if/else sistemidir (for'un while gibi yapılandırılmış olması gibi). Onu bir örnek ile açıklamak en kolay yoldur:
 
-```c
+```pawn
 new
     a = 5;
 switch (a)
@@ -464,7 +465,7 @@ switch (a)
 
 Bu, işlevsel olarak şuna eşittir:
 
-```c
+```pawn
 new
     a = 5;
 if (a == 1)
@@ -489,7 +490,7 @@ Ancak, neyin olduğunu görmek biraz daha açıktır.
 
 Burada dikkate alınması gereken önemli bir şey, if'lerin ve switch'in farklı şekillerde işlenmesidir:
 
-```c
+```pawn
 switch (SomeFunction())
 {
     case 1: {}
@@ -500,7 +501,7 @@ switch (SomeFunction())
 
 Bu, SomeFunction()'ı BİR KEZ çağırır ve sonucunu 3 kez karşılaştırır.
 
-```c
+```pawn
 if (SomeFunction() == 1) {}
 else if (SomeFunction() == 2) {}
 else if (SomeFunction() == 3) {}
@@ -508,7 +509,7 @@ else if (SomeFunction() == 3) {}
 
 Bu, SomeFunction()'ı üç kez çağırır, bu da çok verimsizdir. Bir switch, daha çok şu gibi bir şey yapmaya benzer:
 
-```c
+```pawn
 new
     result = SomeFunction();
 if (result == 1) {}
@@ -522,29 +523,29 @@ C dili bilenler için, PAWN switch'i biraz farklıdır, bireysel koşullar FALLE
 
 case ifadeleri (switch ifadesinin "case X:" bölümleri), bir tek sayıdan başka seçeneklere sahip olabilir. Bir değeri bir sayı listesiyle karşılaştırabilirsiniz (C'deki fall-through'ın yerine geçer) veya hatta bir değer aralığıyla karşılaştırabilirsiniz:
 
-```c
+```pawn
 case 1, 2, 3, 4:
 ```
 
 Bu durum, test edilen sembolün 1, 2, 3 veya 4 olduğunda tetiklenecektir, aşağıdaki gibi yapmakla aynıdır:
 
-```c
+```pawn
 if (bla == 1 || bla == 2 || bla == 3 || bla == 4)
 ```
 
 ancak çok daha özeldir. Sayılar listesinde ardışık olmak zorunda değildir, aslında öyleyse:
 
-```c
+```pawn
 case 1 .. 4:
 ```
 
 Bu durum, yukarıdakiyle tam olarak aynı şeyi yapar, ancak bir liste yerine bir aralığı kontrol ederek yapar, yukarıdakiyle aynıdır:
 
-```c
+```pawn
 if (bla >= 1 && bla <= 4)
 ```
 
-```c
+```pawn
 new
     a = 4;
 switch (a)
@@ -574,7 +575,7 @@ Bu, if ifadelerinde else'e eşdeğerdir, diğer tüm case ifadeleri başarısız
 
 goto temelde bir sıçramadır, şartsız olarak bir etikete gider (yani doğru olması gereken bir koşul yoktur). Bir örneği yukarıda if-goto döngüsünde görebilirsiniz.
 
-```c
+```pawn
 goto my_label;
 
 // Bu bölüm atlanacaktır
@@ -590,7 +591,7 @@ Gotonun kullanımı, program akışı üzerindeki etkileri nedeniyle geniş çap
 
 break, bir döngüden çıkar, onu önceden sonlandırır:
 
-```c
+```pawn
 for (new a = 0; a < 10; a++)
 {
     if (a == 5) break;
@@ -603,7 +604,7 @@ Bu döngü 6 kez devam eder, ancak break'ten sonraki kod yalnızca 5 kez çalı�
 
 continue basitçe bir döngü yineleme atlar
 
-```c
+```pawn
 for (new a = 0; a < 3; a++)
 {
     if (a == 1) continue;
@@ -613,13 +614,13 @@ for (new a = 0; a < 3; a++)
 
 Bu, şu çıktıyı verecektir:
 
-```c
+```pawn
 a = 0 a = 2
 ```
 
 Continue, temelde döngünün kapanan süslü parantezine atlar, yukarıda belirtildiği gibi bazı döngülerle continue kullanırken dikkatli olmanız gerekir:
 
-```c
+```pawn
 new
     a = 0;
 while (a < 3)
@@ -636,7 +637,7 @@ Bu, diğer örneğe çok benziyor, ancak bu sefer continue a++; satırını atla
 
 return, bir işlevi durdurur ve kodun, o işlevi başlatan noktaya geri dönmesini sağlar:
 
-```c
+```pawn
 main()
 {
     print("1");
@@ -662,7 +663,7 @@ Bu kod, şu çıktıyı verecektir:
 
 return'u bir değer döndürmek için de kullanabilirsiniz:
 
-```c
+```pawn
 main()
 {
     print("1");
@@ -689,7 +690,7 @@ Döndürdüğünüz sembol bir sayı, bir değişken veya hatta başka bir işle
 
 Dönüş değerlerini daha sonra kullanmak için de saklayabilirsiniz:
 
-```c
+```pawn
 main()
 {
     print("1");

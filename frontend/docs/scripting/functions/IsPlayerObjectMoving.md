@@ -20,7 +20,7 @@ Checks if the given player objectid is moving.
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

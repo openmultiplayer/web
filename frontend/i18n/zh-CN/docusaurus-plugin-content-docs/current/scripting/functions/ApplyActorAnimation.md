@@ -31,7 +31,7 @@ tags: ["演员", "动画"]
 
 ## 示例
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 重要提示
+## 须知
 
 :::note
 

@@ -19,7 +19,7 @@ The player's wanted level.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/getmywantedlevel", true) == 0)

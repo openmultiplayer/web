@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 // 重置所有车辆
 for (new i = 1; i < MAX_VEHICLES; i++)
 {

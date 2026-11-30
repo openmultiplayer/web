@@ -20,7 +20,7 @@ tags: ["player"]
 - این کالبک برگشت‌ها را مدیریت نمی‌کند.
 - همیشه ابتدا در gamemode فراخوانده می‌شود.
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
@@ -54,7 +54,7 @@ tags: ["player"]
 
 فرض کنیم می‌خواهید تشخیص دهید که بازیکن دکمه FIRE خود را فشرده، کد آشکار این خواهد بود:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -64,7 +64,7 @@ if (newkeys == KEY_FIRE)
 
 پس، اگر متغیر می‌تواند چندین کلید را همزمان شامل شود، چگونه فقط یکی را بررسی می‌کنید؟ پاسخ bit masking است. هر کلید bit خود را در متغیر دارد (برخی کلیدها همان bit را دارند، اما آن‌ها کلیدهای onfoot/incar هستند، بنابراین نمی‌توانند همزمان فشرده شوند) و شما باید فقط همان bit واحد را بررسی کنید:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -76,7 +76,7 @@ if (newkeys & KEY_FIRE)
 
 اینجاست که "oldkeys" وارد می‌شود. برای بررسی اینکه کلید تازه فشرده شده، ابتدا باید بررسی کنید که در "newkeys" تنظیم شده - یعنی نگه داشته شده، و سپس بررسی کنید که در "oldkeys" نیست - یعنی تازه نگه داشته شده. کد زیر این کار را انجام می‌دهد:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -86,7 +86,7 @@ if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 
 دقیقاً همان اصل بالا، اما برعکس:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -94,19 +94,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 اگر می‌خواهید بازیکنان را که crouch و fire را نگه داشته‌اند بررسی کنید، کد زیر خوب کار خواهد کرد:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 اما اگر می‌خواهید تشخیص دهید که آن‌ها ابتدا fire و crouch را فشردند، کد زیر کار نخواهد کرد. اگر موفق شوند دو کلید را دقیقاً همزمان فشار دهند کار خواهد کرد، اما اگر جزئی خارج باشند (بسیار کمتر از نیم ثانیه) کار نخواهد کرد:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 چرا نه؟ زیرا OnPlayerKeyStateChange هر بار که کلید واحد تغییر کند فراخوانده می‌شود. پس آن‌ها "KEY_FIRE" را می‌زنند - OnPlayerKeyStateChange با "KEY_FIRE" در "newkeys" و نه در "oldkeys" فراخوانده می‌شود، سپس آن‌ها "KEY_CROUCH" را می‌زنند - OnPlayerKeyStateChange با "KEY_CROUCH" و "KEY_FIRE" در "newkeys" فراخوانده می‌شود، اما "KEY_FIRE" اکنون در "oldkeys" نیز هست زیرا قبلاً فشرده شده، پس "!(oldkeys & KEY_FIRE)" ناموفق خواهد بود. خوشبختانه راه‌حل بسیار ساده است (در واقع ساده‌تر از کد اصلی):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -118,7 +118,7 @@ if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys &
 
 define:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -126,13 +126,13 @@ define:
 
 نگه داشتن یک کلید:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 نگه داشتن چندین کلید:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -140,7 +140,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 define:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -148,13 +148,13 @@ define:
 
 فشردن یک کلید:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 فشردن چندین کلید:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -162,7 +162,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 define:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -170,13 +170,13 @@ define:
 
 فشردن یک کلید:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 فشردن چندین کلید:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -184,7 +184,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 define:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -192,13 +192,13 @@ define:
 
 رها کردن یک کلید:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 رها کردن چندین کلید:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -206,7 +206,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### وصل کردن NOS وقتی بازیکن fire را می‌زند
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -222,7 +222,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### پرش فوق‌العاده
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -240,7 +240,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### حالت خدا در حین نگه داشتن use
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

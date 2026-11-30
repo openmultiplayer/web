@@ -13,7 +13,7 @@ Gets the highest actorid created on the server. Note that in SA:MP this function
 
 ## Examples
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     for (new i = 0, j = GetActorPoolSize(); i <= j; i++)

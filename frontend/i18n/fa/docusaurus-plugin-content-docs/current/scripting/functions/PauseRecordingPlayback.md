@@ -2,7 +2,7 @@
 title: PauseRecordingPlayback
 sidebar_label: PauseRecordingPlayback
 description: این پخش ضبط را متوقف می‌کند.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## توضیحات

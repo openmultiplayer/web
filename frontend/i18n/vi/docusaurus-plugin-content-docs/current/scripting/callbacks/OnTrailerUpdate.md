@@ -22,7 +22,7 @@ Callback này được gọi khi một người chơi gửi cập nhật về tr
 
 ## Ví dụ
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -30,7 +30,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::warning
 

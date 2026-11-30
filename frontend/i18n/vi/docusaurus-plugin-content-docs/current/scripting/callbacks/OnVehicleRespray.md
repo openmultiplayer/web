@@ -22,7 +22,7 @@ Luôn được gọi đầu tiên trong gamemode.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

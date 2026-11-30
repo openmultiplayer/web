@@ -25,7 +25,7 @@ Define o nome de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 // O comando simplesmente define o nome do jogador como "Superman", se possível, sem verificação de erros ou mensagens.
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -55,7 +55,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

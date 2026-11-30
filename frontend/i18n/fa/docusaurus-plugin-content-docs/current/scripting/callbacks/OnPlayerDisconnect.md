@@ -36,7 +36,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -61,7 +61,7 @@ public OnPlayerDisconnect(playerid, reason)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::note
 

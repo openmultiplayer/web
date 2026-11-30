@@ -2,7 +2,7 @@
 title: GameModeExit
 sidebar_label: GameModeExit
 description: Tinatapos ang kasalukuyang gamemode.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Description
@@ -15,7 +15,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 if (OneTeamHasWon)
 {
     GameModeExit();

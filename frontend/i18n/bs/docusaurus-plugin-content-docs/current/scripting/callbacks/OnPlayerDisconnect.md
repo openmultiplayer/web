@@ -24,7 +24,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -47,7 +47,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: Postavi float server varijablu.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Postavi float server varijablu.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarFloat("Version", 0.37);
 // ispisati će verziju koju server ima

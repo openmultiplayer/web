@@ -23,7 +23,7 @@ Retorna o valor de precisão (0.0 a 1.0) ou -1.0 em caso de erro.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponaccuracy", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - A precisão é um valor entre 0.0 (0% de precisão) e 1.0 (100% de precisão)
 - Retorna -1.0 se NPC ID for inválido ou a arma não existir

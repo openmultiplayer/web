@@ -31,7 +31,7 @@ ID وسیله نقلیه ایجاد شده (1 تا MAX_VEHICLES).
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // اضافه کردن Hydra (520) به بازی با زمان respawn 60 ثانیه
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

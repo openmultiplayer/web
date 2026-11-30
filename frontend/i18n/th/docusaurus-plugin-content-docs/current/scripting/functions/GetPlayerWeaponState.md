@@ -19,7 +19,7 @@ The state of the player's weapon. **0** if player specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "WepState", GetPlayerWeaponState(playerid));

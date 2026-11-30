@@ -22,7 +22,7 @@ The length of the string.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid, reason)
 {
     new playerName[MAX_PLAYER_NAME];
@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,6 +2,7 @@
 title: "Sunucuyu Kontrol Etme"
 sidebar_label: "Sunucuyu Kontrol Etme"
 description: Sunucuyu kontrol etmek için kullanışlı komutlar.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Oyun Modu Değiştirme

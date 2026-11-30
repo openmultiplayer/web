@@ -20,7 +20,7 @@ Remove an attached object from a player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remove", true)) // Remove Attached Objects

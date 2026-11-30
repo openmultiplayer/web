@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerSkillLevel(playerid, WEAPONSKILL_SAWNOFF_SHOTGUN, 1);
@@ -30,7 +30,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

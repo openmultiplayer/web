@@ -24,7 +24,7 @@ Permite a um jogador editar um objeto (posição e rotação) usando o mouse em 
 
 ## Exemplos
 
-```c
+```pawn
 new objectid;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

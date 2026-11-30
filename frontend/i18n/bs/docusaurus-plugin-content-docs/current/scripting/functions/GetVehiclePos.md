@@ -24,7 +24,7 @@ Dobija poziciju vozila.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehpos", true) == 0)

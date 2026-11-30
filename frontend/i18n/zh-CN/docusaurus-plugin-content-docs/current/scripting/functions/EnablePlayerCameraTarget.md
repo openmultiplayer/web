@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, true); // 玩家连接时启用视角目标功能

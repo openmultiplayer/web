@@ -26,7 +26,7 @@ The 5 most recent kills are shown on the right side of players' screens. Pressin
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Sends a death message to "playerid" shows that "killerid" killed "playerid" for "reason"

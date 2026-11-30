@@ -22,7 +22,7 @@ Uključuje / isključuje da li igrač može kontrolirati svog lika ili ne.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      // Zaledi igrača kada napiše /freezeme

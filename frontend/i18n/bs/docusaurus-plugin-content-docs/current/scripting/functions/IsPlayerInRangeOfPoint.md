@@ -25,7 +25,7 @@ Provjerava ako je igrač u blizinu određene tačke. Ova izvorna funkcija je br�
 
 ## Primjeri
 
-```c
+```pawn
 if (!strcmp("/stadium", cmdtext))
 {
     if (IsPlayerInRangeOfPoint(playerid, 7.0, 2695.6880, -1704.6300, 11.8438))

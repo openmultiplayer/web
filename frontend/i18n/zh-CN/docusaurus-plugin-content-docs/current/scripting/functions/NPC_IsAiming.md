@@ -21,7 +21,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkaiming", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 NPC 正在进行瞄准目标时返回 true
 - 使用此函数检查 NPC 是否处于战斗模式

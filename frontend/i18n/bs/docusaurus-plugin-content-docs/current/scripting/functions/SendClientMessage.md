@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: Ova funkcija šalje poruku navedenom igraču sa odabranom bojom u chatu.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ Ova funkcija šalje poruku navedenom igraču sa odabranom bojom u chatu. Cijela 
 
 ## Primjeri
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

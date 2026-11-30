@@ -1,6 +1,7 @@
 ---
 title: Common Issues
 sidebar_label: Common Issues
+tags: ["client", "troubleshooting"]
 ---
 
 ## Contents

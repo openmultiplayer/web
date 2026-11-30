@@ -2,7 +2,7 @@
 title: tolower
 sidebar_label: tolower
 description: Ova funkcija mijenja jedan znak u malo slovo.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Vrijednost ASCII znaka, ali malim slovima.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

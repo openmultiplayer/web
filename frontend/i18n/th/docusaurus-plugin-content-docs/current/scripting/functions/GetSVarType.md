@@ -2,7 +2,7 @@
 title: GetSVarType
 sidebar_label: GetSVarType
 description: Gets the type (integer, float or string) of a server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Returns `SERVER_VARTYPE_NONE` (0) if a server variable with the given name does 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
     switch (GetSVarType(varname))

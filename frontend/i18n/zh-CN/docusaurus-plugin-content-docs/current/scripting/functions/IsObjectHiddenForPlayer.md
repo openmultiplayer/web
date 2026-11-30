@@ -25,7 +25,7 @@ tags: ["玩家", "物体"]
 
 ## 示例
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

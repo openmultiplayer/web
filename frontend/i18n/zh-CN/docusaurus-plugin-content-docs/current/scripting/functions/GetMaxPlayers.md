@@ -11,13 +11,13 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "本服务器最大玩家数量: %i 人！", GetMaxPlayers());
 SendClientMessage(playerid, 0xFFFFFFFF, string);  // 向玩家发送服务器最大人数信息
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

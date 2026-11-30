@@ -19,7 +19,7 @@ tags: ["sqlite"]
 
 ## 示例
 
-```c
+```pawn
 printf("当前数据库连接数: %d", DB_GetDatabaseConnectionCount());
 ```
 

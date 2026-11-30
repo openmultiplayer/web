@@ -23,7 +23,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[6];
 // 从字符串提取'HELLO'并去除感叹号
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39);

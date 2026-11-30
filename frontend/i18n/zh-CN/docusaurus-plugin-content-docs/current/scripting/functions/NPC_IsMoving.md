@@ -21,7 +21,7 @@ tags: ["npc", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmoving", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 NPC 正在步行、跑步或驾车前往目的地时返回 true
 - 当 NPC 到达目的地或被停止时返回 false

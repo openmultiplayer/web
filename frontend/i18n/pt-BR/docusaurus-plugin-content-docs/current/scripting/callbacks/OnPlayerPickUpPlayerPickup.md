@@ -22,7 +22,7 @@ Ele é sempre chamado primeiro no modo de jogo.
 
 ## Exemplos
 
-```c
+```pawn
 new player_pickup_Cash[MAX_PLAYERS];
 new player_pickup_Health[MAX_PLAYERS];
 

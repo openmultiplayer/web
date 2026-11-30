@@ -2,7 +2,7 @@
 title: SetObjectsDefaultCameraCol
 sidebar_label: SetObjectsDefaultCameraCol
 description: Omogućuje da se sudaranje kamere s novostvorenim objektima onemogući prema zadanim postavkama.
-tags: []
+tags: ["object", "camera"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Ova funkcija utječe samo na sudare kamera objekata stvorenih NAKON njegove upot
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Onemogući sudar kamere
@@ -58,7 +58,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

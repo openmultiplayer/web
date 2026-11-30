@@ -23,7 +23,7 @@ Get the ID of the team the player is on.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Players who are in team 1 should spawn at Las Venturas airport.

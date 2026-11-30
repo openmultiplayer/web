@@ -19,7 +19,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, true); // giải phóng người chơi khi họ thoát khỏi menu

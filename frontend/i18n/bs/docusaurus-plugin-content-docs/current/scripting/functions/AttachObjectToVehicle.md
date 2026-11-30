@@ -2,7 +2,7 @@
 title: AttachObjectToVehicle
 sidebar_label: AttachObjectToVehicle
 description: Prikvači objekat za vozilo.
-tags: ["vehicle"]
+tags: ["object", "vehicle"]
 ---
 
 ## Deskripcija
@@ -26,13 +26,13 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new vehicleid = GetPlayerVehicleID(playerid);
 AttachObjectToVehicle(objectid, vehicleid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SendChat
 sidebar_label: SendChat
 description: این تابع متن رو توسط bot ارسال می‌کنه، درست مثل SendPlayerMessageToAll، ولی این تابع برای استفاده در NPC script ها هست.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## توضیحات
@@ -15,7 +15,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid)
 {
     new string[80], name[MAX_PLAYER_NAME];

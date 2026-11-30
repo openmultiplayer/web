@@ -24,7 +24,7 @@ Healthi vozila su pohranjeni u varijablama, ne u return vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/repair", true) == 0)
 {
     new
@@ -43,7 +43,7 @@ if (strcmp(cmdtext, "/repair", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

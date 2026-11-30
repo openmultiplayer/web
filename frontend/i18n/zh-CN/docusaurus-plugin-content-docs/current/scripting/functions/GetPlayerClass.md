@@ -29,7 +29,7 @@ tags: ["职业"]
 
 ## 示例代码
 
-```c
+```pawn
 new
     classid = 10,
     team,

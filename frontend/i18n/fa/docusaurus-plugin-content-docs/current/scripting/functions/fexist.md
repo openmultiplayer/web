@@ -19,7 +19,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // بررسی وجود "file.txt"
 if (fexist("file.txt"))
 {

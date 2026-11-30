@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Acest callback este apelat atunci când un obiect este mutat după MoveObject (când se oprește din mișcare).
-tags: []
+tags: ["object"]
 ---
 
 ## Descriere
@@ -19,7 +19,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Obiectul %d s-a terminat de mutat.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

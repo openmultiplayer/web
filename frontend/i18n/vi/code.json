@@ -1083,14 +1083,6 @@
     "message": "Chơi vui nhé!",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "Trình khởi chạy sẽ mở trò chơi ngay bây giờ. Hẹn gặp ở San Andreas!",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "Không có gì xảy ra? Để tham gia từ đây, bạn cần {link}.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "trình khởi chạy open.mp",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "← Quay lại blog",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Trang này",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Chỉnh sửa trên GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Xem dạng Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Sao chép liên kết",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Đã sao chép liên kết",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Chạy máy chủ",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Cài đặt máy chủ, chuyển gamemode SA-MP sang và thiết lập.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Cài đặt và chuyển đổi",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Máy chủ Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Lỗi máy chủ thường gặp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Viết script",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Ngôn ngữ Pawn cùng mọi hàm, callback và danh sách ID bạn sẽ dùng.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Ngôn ngữ Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callback, bắt đầu từ OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Những gì open.mp bổ sung",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID: phương tiện, skin, vũ khí...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Client và chơi game",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Lệnh, cài đặt và cách khắc phục khi chơi trên máy chủ open.mp và SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Lệnh client",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Lỗi client thường gặp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Chơi trên Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Hướng dẫn",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Hướng dẫn từng bước, từ mở cổng đến viết plugin.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Mở cổng (port forwarding)",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Xử lý chuỗi",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Phát triển plugin",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} hàm · {callbacks} callback · {resources} danh sách tài nguyên",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedan",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Công nghiệp",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Xe đặc biệt",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Xe thể thao",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Dịch vụ công",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Địa hình",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Xe máy & xe đạp",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Rơ-moóc",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Máy bay",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Thuyền",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Trực thăng",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowrider",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Xe điều khiển (RC)",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Station wagon",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Mui trần",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Sao chép ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Đã sao chép",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Tên model",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Tìm theo tên, ID hoặc tên model",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Tìm phương tiện",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Xóa tìm kiếm",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} / {total} phương tiện",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Danh mục",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Tất cả",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Không có phương tiện phù hợp. Thử tên khác hoặc hiện mọi danh mục.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} chỗ ngồi",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Xem trong trình xem mô hình",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Nam",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Nữ",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Tìm theo tên, ID, model hoặc địa điểm",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Tìm skin",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} / {total} skin",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Giới tính",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Không có skin phù hợp. Thử tên khác hoặc hiện cả hai giới tính.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Thêm vào SA-MP 0.3.7 RC3; client cũ hơn không có",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

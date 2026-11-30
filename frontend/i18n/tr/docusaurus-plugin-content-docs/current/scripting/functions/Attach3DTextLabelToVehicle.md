@@ -23,7 +23,7 @@ Bu fonksiyon dönüt vermez.
 
 ## Örnekler
 
-```c
+```pawn
 new
     Text3D:gVehicle3dText[MAX_VEHICLES], // Daha sonra kullanmak için bir 3D text label yaratıyoruz
     gVehicleId;

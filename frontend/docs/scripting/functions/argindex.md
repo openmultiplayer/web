@@ -20,7 +20,7 @@ Get the name of the argument at the given index after **--**.
 
 **true** - the argument was found, **false** - it wasn't.
 
-## Notes
+## Good to know
 
 Separate parameters also count for the index here.
 

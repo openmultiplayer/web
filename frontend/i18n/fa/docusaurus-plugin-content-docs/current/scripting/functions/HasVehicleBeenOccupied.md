@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (HasVehicleBeenOccupied(vehicleid))
 {
     // Vehicle is occupied

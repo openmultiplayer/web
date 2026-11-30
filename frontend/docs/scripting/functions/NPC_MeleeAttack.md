@@ -23,7 +23,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcmeleeattack", true, 15))
@@ -62,7 +62,7 @@ public ComboStep3(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 - The NPC must have a melee weapon or use fists for the attack
 - Duration affects how long the attack animation plays

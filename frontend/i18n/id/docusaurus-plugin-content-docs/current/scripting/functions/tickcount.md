@@ -2,7 +2,7 @@
 title: tickcount
 sidebar_label: tickcount
 description: Fungsi ini mengembalikan angka milisekon saat dari server menyala.
-tags: []
+tags: ["time"]
 ---
 
 ## Deskripsi

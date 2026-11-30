@@ -28,7 +28,7 @@ Sets a vehicle's parameters for all players.
 
 ## Examples
 
-```c
+```pawn
 // If setting a single parameter, you should obtain the current parameters so they aren't ALL changed
 new
     engine, lights, alarm, doors, bonnet, boot, objective;
@@ -38,7 +38,7 @@ GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, object
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // ONLY the engine param was changed to VEHICLE_PARAMS_ON (1)
 ```
 
-```c
+```pawn
 // On top of our script, declaring a global variable
 new
     gVehicleAlarmTimer[MAX_VEHICLES] = {0, ...};
@@ -79,7 +79,7 @@ public DisableVehicleAlarm(vehicleid)
 - `VEHICLE_PARAMS_OFF` (0)
 - `VEHICLE_PARAMS_ON` (1)
 
-## Notes
+## Good to know
 
 :::note
 

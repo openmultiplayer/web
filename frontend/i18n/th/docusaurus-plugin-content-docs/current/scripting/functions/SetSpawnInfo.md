@@ -2,7 +2,7 @@
 title: SetSpawnInfo
 sidebar_label: SetSpawnInfo
 description: This function can be used to change the spawn information of a specific player.
-tags: []
+tags: ["player"]
 ---
 
 ## คำอธิบาย
@@ -31,7 +31,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // This simple example demonstrates how to spawn every player automatically with

@@ -21,7 +21,7 @@ tags: ["npc", "无敌", "伤害", "保护"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinvulnerable", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 返回由`NPC_SetInvulnerable`设置的免疫状态
 - NPC 在创建时默认是脆弱的

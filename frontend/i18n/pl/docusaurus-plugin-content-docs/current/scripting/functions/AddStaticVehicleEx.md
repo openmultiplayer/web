@@ -29,7 +29,7 @@ ID stworzonego pojazdu (pomiędzy 1, a MAX_VEHICLES).
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaje Hydrę (520) do gry, która będzie respawnowana po 15 sekundach od porzucenia

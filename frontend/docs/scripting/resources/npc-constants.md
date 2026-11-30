@@ -78,7 +78,7 @@ Used by [NPC_Shoot](../functions/NPC_Shoot) to specify what type of target is be
 
 ### Movement Types
 
-```c
+```pawn
 // Make NPC walk slowly
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK);
 
@@ -97,7 +97,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_AUTO);
 
 ### Movement Speed
 
-```c
+```pawn
 // Use automatic speed
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK, NPC_MOVE_SPEED_AUTO);
 
@@ -113,7 +113,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_SPRINT, NPC_MOVE_SPEED_SPRINT);
 
 ### Entity Check Flags
 
-```c
+```pawn
 // Aim with no collision checking
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_NONE);
 
@@ -133,7 +133,7 @@ NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_OBJE
 
 ### Bullet Hit Types
 
-```c
+```pawn
 // Shoot at a specific location (no target)
 NPC_Shoot(npcid, WEAPON_SNIPER, INVALID_PLAYER_ID, BULLET_HIT_TYPE_NONE,
          x, y, z, 0.0, 0.0, 0.0, false);
@@ -145,7 +145,7 @@ NPC_Shoot(npcid, WEAPON_M4, playerid, BULLET_HIT_TYPE_PLAYER,
 
 ### Invalid Constants
 
-```c
+```pawn
 // Check if NPC ID is valid
 new npcid = NPC_Create("Bot");
 if (npcid != INVALID_NPC_ID)
@@ -168,7 +168,7 @@ NPC_Kill(npcid, INVALID_PLAYER_ID, REASON_SUICIDE);
 
 ### Limits
 
-```c
+```pawn
 // Loop through all possible NPCs
 for (new i = 0; i < MAX_NPCS; i++)
 {

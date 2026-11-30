@@ -19,7 +19,7 @@ Ang ibinigay na integer bilang isang float
 
 ## Examples
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // Kino-convert ang Value(52) sa isang float at iniimbak ito sa 'FloatValue' (52.0)

@@ -22,7 +22,7 @@ Set a player's wanted level (6 brown stars under HUD).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/turnuptheheat", true) == 0)

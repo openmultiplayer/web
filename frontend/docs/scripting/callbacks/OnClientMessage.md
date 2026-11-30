@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: This callback gets called whenever the NPC sees a ClientMessage.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ This callback does not handle returns.
 
 ## Examples
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Bank Balance: $0") != -1)

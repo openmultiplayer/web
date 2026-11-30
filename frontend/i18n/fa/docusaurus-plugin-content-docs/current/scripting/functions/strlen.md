@@ -23,7 +23,7 @@ tags: ["string"]
 
 </div>
 
-```c
+```pawn
 new stringLength = strlen("This is an example string."); // stringLength حالا 26 میشه
 ```
 

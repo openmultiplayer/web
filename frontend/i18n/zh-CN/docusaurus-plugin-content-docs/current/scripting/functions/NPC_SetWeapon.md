@@ -22,7 +22,7 @@ tags: ["npc", "武器", "战斗"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweapon ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 设置武器将为 NPC 装备该武器
 - 使用 NPC_SetAmmo 为武器提供弹药

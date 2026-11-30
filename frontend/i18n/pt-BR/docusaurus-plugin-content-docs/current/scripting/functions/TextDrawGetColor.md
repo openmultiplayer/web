@@ -22,7 +22,7 @@ Retorna a cor do texto do textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

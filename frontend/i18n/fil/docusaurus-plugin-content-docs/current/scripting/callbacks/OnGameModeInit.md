@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: This callback is triggered when the gamemode starts.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Description
@@ -17,7 +17,7 @@ Ito ay palaging itinatawag una sa mga gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Ang gamemode ay nagsimula.");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::tip
 

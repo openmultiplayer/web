@@ -26,7 +26,7 @@ Show an object for a player that is hidden with [HideObjectForPlayer](HideObject
 
 ## Examples
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

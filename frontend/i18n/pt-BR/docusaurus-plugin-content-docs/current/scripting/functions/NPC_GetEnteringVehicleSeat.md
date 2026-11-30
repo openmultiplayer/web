@@ -22,7 +22,7 @@ Retorna o número do assento que NPC está inserindo ou -1 se não estiver inser
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenterveh", true))
@@ -92,7 +92,7 @@ public CheckNPCEnteringVehicle(playerid)
 | 3 | Passageiro traseiro direito |
 | 4+ | Assentos de passageiros (autocarro, etc.) |
 
-## Notas
+## Bom saber
 
 - Retorna -1 se o NPC não estiver entrando em nenhum veículo
 - Esta informação só é válida enquanto o NPC estiver em processo de inserção

@@ -18,7 +18,7 @@ tags: ["玩家", "管理"]
 
 此函数不返回特定值。
 
-## 注意事项
+## 须知
 
 :::warning
 
@@ -28,7 +28,7 @@ tags: ["玩家", "管理"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <br />
 
-```c
+```pawn
 // 为了在连接关闭前显示消息（如封禁原因）
 // 必须使用定时器延迟操作。延迟仅需数毫秒，
 // 本示例使用1秒确保可靠性

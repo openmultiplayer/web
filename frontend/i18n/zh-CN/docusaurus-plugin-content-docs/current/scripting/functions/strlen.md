@@ -19,7 +19,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new stringLength = strlen("This is an example string."); // stringLength的值将被设为26
 ```
 

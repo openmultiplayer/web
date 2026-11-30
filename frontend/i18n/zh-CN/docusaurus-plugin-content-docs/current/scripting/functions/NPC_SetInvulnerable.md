@@ -22,7 +22,7 @@ tags: ["npc", "无敌", "伤害", "保护"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/toggleinvulnerable", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 免疫的 NPC 不会受到武器、爆炸或其他伤害来源的伤害
 - 此设置会持续到被更改或 NPC 被销毁

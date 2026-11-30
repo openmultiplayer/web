@@ -1,7 +1,7 @@
 ---
 title: OnPlayerRequestClass
 description: Se llama cuando un jugador cambia de clase en la selección de clase (y cuando la selección de clase aparece por primera vez).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descripción
@@ -21,7 +21,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -33,7 +33,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

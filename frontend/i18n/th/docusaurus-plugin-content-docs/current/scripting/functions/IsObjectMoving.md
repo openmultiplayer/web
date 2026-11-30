@@ -2,7 +2,7 @@
 title: IsObjectMoving
 sidebar_label: IsObjectMoving
 description: Checks if the given objectid is moving.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ Checks if the given objectid is moving.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsObjectMoving(objectid))
 {
 	StopObject(objectid);

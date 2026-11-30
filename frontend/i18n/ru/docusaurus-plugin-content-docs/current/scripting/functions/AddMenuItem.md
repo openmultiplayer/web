@@ -21,7 +21,7 @@ tags: ["menu"]
 
 ## Пример
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::warning
 

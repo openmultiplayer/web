@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Dicas variadas
 
 ---
@@ -12,7 +16,7 @@ A maioria das funções de biblioteca padrão de strings pode trabalhar tanto co
 
 Listagem: string empacotada
 
-```c
+```pawn
 new msg[] = !"Hello world!"
 ```
 
@@ -20,7 +24,7 @@ ou:
 
 Listagem: string não empacotada
 
-```c
+```pawn
 new msg[] = "Hello world!"
 ```
 
@@ -43,7 +47,7 @@ Omitir o segundo campo (a especificação de condição de loop) de uma declara�
 
 Listagem: "Forever" loop
 
-```c
+```pawn
 for ( ;; )
 {
     // ...código para loop indefinidamente
@@ -56,7 +60,7 @@ Uma forma mais interessante de "loop infinito" é aquela que tem uma condição 
 
 Listagem: loop infinito com condição de saída no meio do corpo
 
-```c
+```pawn
 for ( ;; )
 {
     // ...instruções para executar antes da condição de saída
@@ -70,7 +74,7 @@ Você (aparentemente) também pode criar um loop infinito omitindo toda a parte 
 
 Listagem: loop infinito; sintaxe alternativa
 
-```c
+```pawn
 for (;;)
 {
     // ...
@@ -85,7 +89,7 @@ Macros para PAWN são escritas com a diretiva #define; macros para PAWN não tê
 
 Listagem: strcpy — fragmento
 
-```c
+```pawn
 strcpy(a, "foo")
 ```
 
@@ -93,7 +97,7 @@ onde "a" é a string que você deseja atribuir e "foo" é a nova string. Você p
 
 Listagem: strcpy — fragmento com erro
 
-```c
+```pawn
 #define foo "bar"
 strcpy(a, foo)
 strcpy(a, !foo)   // esta linha está errada
@@ -103,7 +107,7 @@ A terceira linha no fragmento acima irá dar um erro. A construção "!foo" não
 
 Listagem: strcpy — fragmento com macro
 
-```c
+```pawn
 #define foo !"bar"
 strcpy(a, foo)
 ```
@@ -114,7 +118,7 @@ O operador char foi concebido para o propósito de declarar arrays de caracteres
 
 Listagem: declaração de variável char
 
-```c
+```pawn
 new a[40 char]
 ```
 
@@ -122,7 +126,7 @@ cria uma variável de array que tem espaço para 40 caracteres empacotados e o n
 
 Listagem: declaração de variável char
 
-```c
+```pawn
 new a[40]
 ```
 
@@ -132,7 +136,7 @@ Como corolário para usar char no tamanho do array, você também pode usar char
 
 Listagem: calcular tamanho de caracteres
 
-```c
+```pawn
 #include <console>
 
 main()
@@ -161,7 +165,7 @@ Por exemplo, suponha que você queira calcular a série de Fibonacci. Para calcu
 
 Listagem: fibonacci — função recursiva
 
-```c
+```pawn
 /* Calcular um número de Fibonacci pelo método tradicional */
 fibonacci(n)
 {
@@ -175,7 +179,7 @@ fibonacci(n)
 
 Listagem: fibonacci — função iterativa
 
-```c
+```pawn
 /* Calcular um número de Fibonacci pela iteração */
 fibonacci(n)
 {
@@ -209,7 +213,7 @@ para criar matrizes "nomeados", como a sugestão do exemplo abaixo.
 
 Listagem: definições de constantes de cor
 
-```c
+```pawn
 enum color
 {
     red,
@@ -260,7 +264,7 @@ em uma string empacotada.
 
 Listagem: comentário acima da função packedstring
 
-```c
+```pawn
 /* Função que conta os caracteres 'e' em uma string empacotada */
 packedstring(string{})
 {
@@ -311,7 +315,7 @@ O ponto de interrogação (?) em uma string de formato dispara uma invocação a
 
 Listagem: formatador de consulta
 
-```c
+```pawn
 new value
 getvalue(value, "?Valor da chave = ")
 ```
@@ -328,7 +332,7 @@ as tags como:
 
 Listagem: tag fraco
 
-```c
+```pawn
 new hours:h = 3
 new minutes:m = 58
 ```
@@ -344,7 +348,7 @@ com a mesma tag é esperada. Veja as páginas 68 e 78 para mais informações so
 
 Listagem: tag forte
 
-```c
+```pawn
 enum Boolean: /* o nome de enum da diretiva enum é uma tag "forte" */
 {
     false,
@@ -360,7 +364,7 @@ Se você usasse IsPositive na instrução condicional como abaixo
 
 Listagem: usando uma função com tag forte como condição (com bug)
 
-```c
+```pawn
 if (IsPositive(n))
     // ...
 ```
@@ -398,7 +402,7 @@ A função callback, abaixo, verifica o nível de recursão. Se o nível de recu
 
 Listagem: abort.p
 
-```c
+```pawn
 @receita(time, const heession_id[], count)
     check_recursion_level(time)
 
@@ -477,7 +481,7 @@ concluída, a função IsTimeReady retorna true e os dados no array estarão vá
 
 Listagem: obter tempo de maneira assíncrona
 
-```c
+```pawn
 #pragma dynamic 16
 
 main()
@@ -508,7 +512,7 @@ de referência é tão válido quanto via variável global.
 
 Listagem: obter tempo com poll
 
-```c
+```pawn
 GetTimePoll(time[])
 {
     /* Obtém hora de um RTC ou similar de forma síncrona ou consultando o estado */
@@ -530,7 +534,7 @@ Se a implementação precisar economizar memória — em outras palavras, se voc
 
 Listagem: funções alternativas para printf
 
-```c
+```pawn
 #define dbgstring(%1) printf("%s", %1)
 #define dbgvalue(%1)  printf("%d", %1)
 ```
@@ -566,13 +570,13 @@ Uma definição como:
 
 Listagem: armadilha potencial — ponto e vírgula após uma substitução de macro #define
 
-```c
+```pawn
 #define LIMIT 10;
 ```
 
 levaria o fragmento de código abaixo a ser analisado com um erro de sintaxe, porque após a expansão da macro resultaria na expressão "i < 10;":
 
-```c
+```pawn
 for (new i = 0; i < LIMIT; ++i)
 ```
 
@@ -582,13 +586,13 @@ a macro abaixo:
 
 Listagem: armadilha potencial — correspondência de padrão em uma macro #define
 
-```c
+```pawn
 #define a(%1) abc(%1, 2)
 ```
 
 o conteúdo do programa a seguir:
 
-```c
+```pawn
 a("foo bar") /* 1 */
 a("baz)
   ") /* 2 */
@@ -599,7 +603,7 @@ a /* 3 */
 
 seria substituído como:
 
-```c
+```pawn
 abc("foo bar", 2)
 a("baz)
   ")

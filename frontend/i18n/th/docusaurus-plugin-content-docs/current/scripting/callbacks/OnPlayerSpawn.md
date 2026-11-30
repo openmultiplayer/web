@@ -23,7 +23,7 @@ This callback is called when a player spawns.(i.e. after caling SpawnPlayer func
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

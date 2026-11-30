@@ -30,7 +30,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Araç bileşenlerini kontrol edin.
@@ -46,7 +46,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

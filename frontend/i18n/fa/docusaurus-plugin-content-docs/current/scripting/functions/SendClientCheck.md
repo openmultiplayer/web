@@ -2,7 +2,7 @@
 title: SendClientCheck
 sidebar_label: SendClientCheck
 description: بررسی memory روی کلاینت انجام می‌ده.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## توضیحات
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -42,7 +42,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

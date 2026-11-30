@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -52,7 +52,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: GetActorHealth
 sidebar_label: GetActorHealth
 description: Get the health of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Get the health of an actor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

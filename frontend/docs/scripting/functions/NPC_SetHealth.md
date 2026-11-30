@@ -22,7 +22,7 @@ Returns `true` if the health was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sethealth ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Health values typically range from 0.0 to 100.0, but can be set higher
 - Setting health to 0.0 will kill the NPC

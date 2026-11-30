@@ -24,11 +24,11 @@ Sets the camera to a specific position for a player.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -24,7 +24,7 @@ This function does not return any specific values.
 
 **Storing Integers**
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
@@ -33,7 +33,7 @@ printf("Value that was stored is: %d", value);
 
 **Storing Strings**
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -46,13 +46,13 @@ print(value);
 
 Or... seeing as _all_ the parameters are optional, a piece of code like this similar:
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // The rest is the same as above.
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

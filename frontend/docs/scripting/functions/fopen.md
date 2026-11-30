@@ -24,7 +24,7 @@ Returns the file handle. This handle is used for reading and writing.
 
 **io_read mode:**
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -56,7 +56,7 @@ else
 
 **io_write mode:**
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -83,7 +83,7 @@ else
 
 **io_readwrite mode:**
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 
 new File:handle = fopen("file.txt", io_readwrite);
@@ -122,7 +122,7 @@ else
 
 **io_append mode:**
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -144,7 +144,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

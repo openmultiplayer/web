@@ -22,7 +22,7 @@ AS teclas são armazenadas nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -52,7 +52,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

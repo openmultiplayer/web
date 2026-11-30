@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: نمایش nametag ها، نوار سلامتی و نوار زره بالای پلیرها رو تغییر می‌ده.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // in hame nametag haye player ro kamel gheyre faal mikone
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

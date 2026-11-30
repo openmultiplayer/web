@@ -21,7 +21,7 @@ Stops a gangzone flashing for all players.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 
 public OnGameModeInit()

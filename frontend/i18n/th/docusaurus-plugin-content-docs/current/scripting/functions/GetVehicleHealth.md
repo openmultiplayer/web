@@ -24,7 +24,7 @@ The vehicle's health is stored in the referenced variable, not in the return val
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/repair", true) == 0)
 {
     new Float:health;
@@ -39,7 +39,7 @@ if (strcmp(cmdtext, "/repair", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

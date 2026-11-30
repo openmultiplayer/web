@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: Sinisira ang isang pickup na ginawa gamit ang CreatePickup.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 // Gumawa ng pickup para sa armor.
 pickup_armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191);
 

@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Veri ve Bildirimler
 
 ---
@@ -78,7 +82,7 @@ Bir sabit değişkeni bildirmek için, değişken bildirimine başlayan anahtar 
 
 Örnekler:
 
-```c
+```pawn
 
 new const address[4] = { 192, 0, 168, 66 }
 
@@ -114,7 +118,7 @@ Veri nesneleri, bildirimlerinde başlatılabilir. Global bir veri nesnesinin ba�
 
 Listeleme: İyi bildirim
 
-```c
+```pawn
 
 new i = 1
 new j                                   /* j 0'dır */
@@ -130,7 +134,7 @@ Geçersiz bildirim örnekleri:
 
 Listeleme: Kötü bildirimler
 
-```c
+```pawn
 
 new c[3] = 4                            /* bir dizi bir değere ayarlanamaz */
 new i = "Hoşça kal"                      /* yalnızca bir dizi bir dize içerebilir */
@@ -153,7 +157,7 @@ new p[2] = { i + j, k - 3 }             /* dizi başlatıcılar sabit olmalıdı
 
 Listeleme: Dizi başlatıcıları
 
-```c
+```pawn
 
 new a[10] = { 1, ... }                  /* tüm on öğeyi 1'e ayarlar */
 new b[10] = { 1, 2, ... }               /* ayarlar: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 */
@@ -170,7 +174,7 @@ Dizi boyutu bir numaralandırmayı temsil eden bir sabitle ayarlanabilir: bunun 
 
 Listeleme: Dizi başlatıcıları
 
-```c
+```pawn
 
 enum message /* "QUEUE.P" dosyasından kopyalanan bildiri */
     {
@@ -190,7 +194,7 @@ Başlatıcı, bir dize (bir harf dizisi) ve bir değer içerir; bunlar sırasıy
 
 Listeleme: İki boyutlu diziler
 
-```c
+```pawn
 
 new a[4][3]
 new b[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
@@ -217,7 +221,7 @@ Sizeof operatörü bir değişkenin "eleman" sayısını döndürür. Basit (bil
 
 Listeleme: sizeof operatörü
 
-```c
+```pawn
 
 new msg[] = "Yardım"
 printf("%d", sizeof msg);
@@ -227,7 +231,7 @@ printf("%d", sizeof msg);
 Çok boyutlu dizilerle birlikte, sizeof operatörü her boyutta kaç tane eleman olduğunu döndürebilir. Son (minör) boyut için bir hücre yine bir eleman olacaktır, ancak major boyut(lar) için bir eleman bir alt dizi olacaktır.
 Aşağıdaki kod örneğinde, sizeof matrix sözdizimi iki boyutlu dizinin major boyutuna atıfta bulunur ve sizeof matrix[] sözdizimi dizinin minör boyutuna atıfta bulunur. Bu örnekten elde edilen değerler, sırasıyla 3 ve 2'dir (major ve minör boyutlar için):
 
-```c
+```pawn
 
 new matrix[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
 printf("%d %d", sizeof matrix, sizeof matrix[]);
@@ -250,7 +254,7 @@ Bir etiket, bir etiketle aynı sözdizimine sahip olan bir sembol adından ve ik
 
 Bir atama işleminde, “=” işareti sağ tarafta etiketlenebilir. Etiketli değişken ve sabit tanımlarının geçerli örnekleri:
 
-```c
+```pawn
 
 new bool:flag = true            /* "flag" sadece "true" veya "false" değerini alabilir */
 
@@ -264,7 +268,7 @@ error:errno = fatal
 
 success, fatal ve nonfatal sabitlerinin sırası, aşağıda gösterildiği gibi, enum talimatını kullanarak daha uygun bir şekilde bildirilebilir. Aşağıdaki enum talimatı, success, fatal, nonfatal ve error sabitlerini, hepsini error etiketiyle oluşturur.
 
-```c
+```pawn
 
 enum error {
     success,
@@ -276,7 +280,7 @@ enum error {
 
 "Etiketli" enum'ların tipik bir kullanımı dizilerle birlikte kullanıldığında ortaya çıkar. Bir dizinin her alanının farklı bir amacı olduğu bir durumda, etiketli bir enum kullanarak bir dizinin boyutunu bildirebilir ve dizi kullanımına etiket kontrolü ekleyebilirsiniz:
 
-```c
+```pawn
 
 enum rectangle
 {

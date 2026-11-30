@@ -27,7 +27,7 @@ Ang ID ng sasakyan ng sasakyang ginawa (sa pagitan ng 1 at MAX_VEHICLES).
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Mag lagay ng Hydra sa laro

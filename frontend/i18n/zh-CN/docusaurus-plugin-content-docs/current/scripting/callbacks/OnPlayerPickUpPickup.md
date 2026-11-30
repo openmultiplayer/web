@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

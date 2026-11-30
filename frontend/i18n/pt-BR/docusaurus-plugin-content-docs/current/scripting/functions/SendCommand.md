@@ -2,7 +2,7 @@
 title: SendCommand
 sidebar_label: SendCommand
 description: "Isso forçará o NPC a escrever o comando desejado, obtendo assim os efeitos que ele produziria."
-tags: []
+tags: ["npc", "chat"]
 ---
 
 
@@ -24,7 +24,7 @@ Isso forçará o NPC a escrever o comando desejado, obtendo assim os efeitos que
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (strfind(text, "stupid bot") != -1)

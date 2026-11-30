@@ -2,7 +2,7 @@
 title: getproperty
 sidebar_label: getproperty
 description: Uzmite određenu imovinu iz memorije, string se vraća kao spakirani string!
-tags: []
+tags: ["core", "property"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Vrijednost imovine kada se prenese ime; popunjava argument niza kada se vrijedno
 
 ## Primjeri
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);
@@ -32,7 +32,7 @@ strunpack(value, value, sizeof(value));
 print(value);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: SetSpawnInfo
 sidebar_label: SetSpawnInfo
 description: Ova funkcija se može koristiti za promijeniti spawn informacije određenog igrača.
-tags: []
+tags: ["player"]
 ---
 
 ## Deskripcija
@@ -31,7 +31,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // Ovo je jednostavan primjer koji demonstrira kako spawnovati igrala automatski sa

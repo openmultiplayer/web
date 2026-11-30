@@ -2,7 +2,7 @@
 id: AllowAdminTeleport
 title: AllowAdminTeleport
 description: Esta função vai determinar se Administradores RCON vão ser teleportados para a marcação quando definirem uma.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(1);

@@ -2,7 +2,7 @@
 title: GetActorPoolSize
 sidebar_label: GetActorPoolSize
 description: Gets the highest actorid created on the server.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -20,7 +20,7 @@ Gets the highest actorid created on the server.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     for (new i = 0, j = GetActorPoolSize(); i <= j; i++)

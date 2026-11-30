@@ -19,7 +19,7 @@ false: 过滤功能已禁用
 
 ## 示例代码
 
-```c
+```pawn
 printf("聊天输入过滤器状态：%s", ChatTextReplacementToggled() ? "启用" : "禁用");
 ```
 

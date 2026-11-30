@@ -2,7 +2,7 @@
 title: IsObjectMoving
 sidebar_label: IsObjectMoving
 description: Provjerava da li se zadati objectid kreće.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Provjerava da li se zadati objectid kreće.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsObjectMoving(objectid))
 {
     StopObject(objectid);

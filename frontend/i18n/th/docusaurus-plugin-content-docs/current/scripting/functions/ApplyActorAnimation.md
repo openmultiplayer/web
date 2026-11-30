@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Apply an animation to an actor.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 :::warning
@@ -35,7 +35,7 @@ Apply an animation to an actor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

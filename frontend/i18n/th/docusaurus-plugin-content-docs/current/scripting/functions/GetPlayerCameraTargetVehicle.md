@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetVehicle
 sidebar_label: GetPlayerCameraTargetVehicle
 description: Get the ID of the vehicle the player is looking at.
-tags: ["player", "vehicle"]
+tags: ["player", "vehicle", "camera"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The vehicle ID of the vehicle the player is looking at. INVALID_VEHICLE_ID if no
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new globalVehicleID;
 public OnGameModeInit()
 {
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

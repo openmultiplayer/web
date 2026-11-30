@@ -23,7 +23,7 @@ tags: ["object", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Disable camera collision
@@ -54,7 +54,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

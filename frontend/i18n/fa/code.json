@@ -1083,14 +1083,6 @@
     "message": "خوش بگذره!",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "لانچر باید الان بازی را باز کند. در سن آندریاس می‌بینیمت!",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "اتفاقی نیفتاد؟ برای ورود از اینجا به {link} نیاز داری.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "لانچر open.mp",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "→ بازگشت به وبلاگ",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "این صفحه",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "ویرایش در GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "مشاهده به‌صورت Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "کپی پیوند",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "پیوند کپی شد",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "راه‌اندازی سرور",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "سرور را نصب کنید، گیم‌مود SA-MP خود را منتقل و تنظیم کنید.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "نصب و مهاجرت",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "سرور لینوکس",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "مشکلات رایج سرور",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "اسکریپت‌نویسی",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "زبان Pawn و همه توابع، کال‌بک‌ها و فهرست‌های شناسه برای اسکریپت‌نویسی.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "زبان Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "کال‌بک‌ها، از OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "آنچه open.mp اضافه می‌کند",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "شناسه‌ها: وسایل نقلیه، اسکین‌ها، سلاح‌ها...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "کلاینت و بازی",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "دستورها، تنظیمات و راه‌حل‌ها برای بازی در سرورهای open.mp و SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "دستورهای کلاینت",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "مشکلات رایج کلاینت",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "بازی در لینوکس",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "آموزش‌ها",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "راهنماهای گام‌به‌گام، از باز کردن پورت تا نوشتن پلاگین.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "باز کردن پورت",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "کار با رشته‌ها",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "توسعه پلاگین",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} تابع · {callbacks} کال‌بک · {resources} فهرست منبع",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "سدان",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "صنعتی",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "وسایل خاص",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "اسپرت",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "خدمات عمومی",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "آفرود",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "موتور و دوچرخه",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "تریلر",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "هواپیما",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "قایق",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "هلیکوپتر",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "لورایدر",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "وسایل کنترلی (RC)",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "استیشن",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "کروکی",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "کپی شناسه",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "کپی شد",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "نام مدل",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "جستجو با نام، شناسه یا نام مدل",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "جستجوی وسایل نقلیه",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "پاک کردن جستجو",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} از {total} وسیله نقلیه",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "دسته‌ها",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "همه",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "هیچ وسیله‌ای پیدا نشد. نام دیگری را امتحان کنید یا همه دسته‌ها را نشان دهید.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} صندلی|{count} صندلی",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "نمایش در نمایشگر مدل",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "مرد",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "زن",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "جستجو با نام، شناسه، مدل یا مکان",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "جستجوی اسکین‌ها",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} از {total} اسکین",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "جنسیت",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "هیچ اسکینی پیدا نشد. نام دیگری را امتحان کنید یا هر دو جنسیت را نشان دهید.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "در SA-MP 0.3.7 RC3 اضافه شده؛ کلاینت‌های قدیمی‌تر آن را ندارند",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

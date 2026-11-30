@@ -26,7 +26,7 @@ Redirect a player custom [AddCharModel](AddCharModel) or [AddSimpleModel](AddSim
 
 ## Example Usage from dl_redirect filterscript
 
-```c
+```pawn
 new baseurl[] = "https://assets.open.mp";
 
 public OnPlayerRequestDownload(playerid, type, crc)

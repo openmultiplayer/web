@@ -1,6 +1,7 @@
 ---
 title: Guia de Menus
 sidebar_label: Guia de Menus
+tags: ["tutorial", "menu"]
 ---
 
 Um breve tutorial que explica como usar o sistema de menus do jogo. Este sistema de menus é diferente dos diálogos do SA-MP e reflete melhor a interface tradicional do jogo original.

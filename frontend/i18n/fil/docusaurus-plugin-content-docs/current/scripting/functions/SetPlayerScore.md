@@ -22,7 +22,7 @@ I-set ang score ng player. Ang mga player scores ay ipinapakita sa scoreboard (i
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Magdagdag ng 1 sa score ng killer na ito. Kailangan muna nating suriin kung valid ito.

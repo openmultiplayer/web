@@ -24,7 +24,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcenterbike ", true, 14))
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | 后右座           |
 | 4+  | 乘客座（大巴等） |
 
-## 注意事项
+## 须知
 
 - NPC 会尝试使用指定的移动类型到达车辆门，然后进入
 - 如果座位已被占用，NPC 可能无法进入

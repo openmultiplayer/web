@@ -23,7 +23,7 @@ tags: ["player", "ip address"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new ipAddress[16];
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

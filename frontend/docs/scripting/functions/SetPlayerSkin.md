@@ -24,7 +24,7 @@ Note that 'success' is reported even when skin ID is invalid (not 0-311, or 74),
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -86,7 +86,7 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

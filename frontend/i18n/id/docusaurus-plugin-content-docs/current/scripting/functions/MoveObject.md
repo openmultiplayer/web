@@ -2,7 +2,7 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: Memindahkan Object ke posisi baru dengan kecepatan yang ditentukan.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
@@ -26,7 +26,7 @@ Waktu yang diperlukan benda untuk bergerak dalam milidetik.
 
 ## Contoh
 
-```c
+```pawn
 new gAirportGate; //Di suatu tempat di bagian atas skrip Anda
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

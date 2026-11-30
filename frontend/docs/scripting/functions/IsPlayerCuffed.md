@@ -21,7 +21,7 @@ Returns true if the player is cuffed, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerSpecialAction(playerid, SPECIAL_ACTION_CUFFED);
 
 if (IsPlayerCuffed(playerid))

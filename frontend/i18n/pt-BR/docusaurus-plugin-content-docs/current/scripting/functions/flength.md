@@ -20,7 +20,7 @@ O comprimento de um arquivo, em bytes.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,7 +41,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

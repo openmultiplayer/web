@@ -2,7 +2,7 @@
 id: ShowPlayerDialog
 title: ShowPlayerDialog
 description: یک دیالوگ را در لحظه به بازیکن نشان میدهد
-tags: ["player"]
+tags: ["player", "dialog"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -31,7 +31,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 // Tarif kardane shenase dialog ba estefade az enum:
 enum
 {
@@ -68,7 +68,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy We
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::tip
 

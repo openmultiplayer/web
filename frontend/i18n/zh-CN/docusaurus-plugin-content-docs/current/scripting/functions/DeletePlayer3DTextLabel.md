@@ -22,7 +22,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerText3D:playerTextId[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)

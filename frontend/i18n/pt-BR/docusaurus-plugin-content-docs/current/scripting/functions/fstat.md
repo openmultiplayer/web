@@ -28,7 +28,7 @@ Retorna o tamanho e o carimbo de data/hora de um arquivo.
 
 ## Exemplos
 
-```c
+```pawn
 new
     size,
     timestamp,

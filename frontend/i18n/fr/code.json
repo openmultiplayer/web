@@ -1083,14 +1083,6 @@
     "message": "Amuse-toi bien !",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "Ton lanceur devrait être en train d’ouvrir le jeu. On se retrouve à San Andreas !",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "Rien ne s’est passé ? Pour rejoindre depuis ici, il te faut le {link}.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "lanceur open.mp",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "← Retour au blog",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Cette page",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Modifier sur GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Voir en Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Copier le lien",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Lien copié",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Héberger un serveur",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Installez le serveur, reprenez un gamemode SA-MP et configurez-le.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Installation et migration",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Serveur Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Problèmes de serveur courants",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Le langage Pawn et chaque fonction, callback et liste d’IDs pour vos scripts.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Le langage Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Les callbacks, dès OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Ce qu’ajoute open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "IDs : véhicules, skins, armes...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Client et jeu",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Commandes, réglages et solutions pour jouer sur les serveurs open.mp et SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Commandes du client",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Problèmes de client courants",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Jouer sous Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Tutoriels",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Des guides pas à pas, de la redirection de ports à l’écriture de plugins.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Redirection de ports",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Manipuler les chaînes",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Développer des plugins",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} fonctions · {callbacks} callbacks · {resources} listes de ressources",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Berlines",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Utilitaires",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Véhicules uniques",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Sportives",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Services publics",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Tout-terrain",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Deux-roues",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Remorques",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Avions",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Bateaux",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Hélicoptères",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowriders",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Véhicules RC",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Breaks",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Cabriolets",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Copier l’ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Copié",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Nom du modèle",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Chercher par nom, ID ou nom du modèle",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Chercher un véhicule",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Effacer la recherche",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} sur {total} véhicules",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Catégories",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Tous",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Aucun véhicule ne correspond. Essayez un autre nom ou affichez toutes les catégories.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} place|{count} places|{count} places",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Voir dans la visionneuse de modèles",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Homme",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Femme",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Chercher par nom, ID, modèle ou lieu",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Chercher un skin",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} sur {total} skins",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Genre",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Aucun skin ne correspond. Essayez un autre nom ou affichez les deux genres.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Ajouté dans SA-MP 0.3.7 RC3 ; les clients plus anciens ne l’ont pas",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

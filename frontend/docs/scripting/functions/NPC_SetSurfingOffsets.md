@@ -24,7 +24,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingoffset ", true, 18))
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The surfing offset determines the relative position of the NPC compared to the object/vehicle it's surfing on
 - Positive Z values move the NPC upward, negative values downward

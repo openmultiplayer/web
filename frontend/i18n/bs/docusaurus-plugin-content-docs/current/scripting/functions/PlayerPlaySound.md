@@ -27,12 +27,12 @@ Pogledajte library koji sadrži sve zvukove, [ovo](https://github.com/WoutProvos
 
 ## Primjeri
 
-```c
+```pawn
 // zvuk udaranja igrača (odgovara za naredbe kao što je /slap). Zvuk će biti tih, jer je izvor zapravo 10 metara iznad igrača.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

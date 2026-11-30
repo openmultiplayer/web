@@ -19,7 +19,7 @@ Ang ganap na halaga ng float (bilang isang float value).
 
 ## Examples
 
-```c
+```pawn
 floatabs(47.0); // Magbabalik ito ng 47.0.
 floatabs(-47.0); // Magbabalik ito ng pareho sa una.
 ```

@@ -29,13 +29,13 @@ Creates a race checkpoint. When the player enters it, the [OnPlayerEnterRaceChec
 
 ## Examples
 
-```c
+```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
 
 Another example:
 
-```c
+```pawn
 //from Yagu's race filterscript, (c) by Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -58,7 +58,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

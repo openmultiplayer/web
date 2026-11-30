@@ -23,7 +23,7 @@ tags: ["sqlite"]
 
 ## 示例
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -86,7 +86,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -130,7 +130,7 @@ public OnGameModeExit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

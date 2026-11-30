@@ -1,3 +1,7 @@
+---
+tags: ["server", "installation", "migration"]
+---
+
 **Este tutorial é para aqueles que desejam transferir seu gamemode de servidor SA:MP para servidor open.mp.**
 
 :::note

@@ -23,7 +23,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
@@ -31,7 +31,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

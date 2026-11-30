@@ -1,3 +1,7 @@
+---
+tags: ["server", "installation", "migration"]
+---
+
 **Deze tutorial is voor wie zijn gamemode van een SA:MP-server naar een open.mp-server wil overzetten.**
 
 :::note

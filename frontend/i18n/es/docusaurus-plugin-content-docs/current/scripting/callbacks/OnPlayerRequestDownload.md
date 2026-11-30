@@ -24,7 +24,7 @@ Este callback se llama cuando un jugador solicita por descargas de modelos perso
 
 ## Ejemplos
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (0)
 #define DOWNLOAD_REQUEST_MODEL_FILE   (1)
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (2)

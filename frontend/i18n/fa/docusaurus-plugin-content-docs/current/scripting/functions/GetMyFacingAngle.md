@@ -2,7 +2,7 @@
 title: GetMyFacingAngle
 sidebar_label: GetMyFacingAngle
 description: زاویه فعلی NPC رو برمیگردونه.
-tags: []
+tags: ["npc", "angle"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -23,7 +23,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 new Float:Angle;
 GetMyFacingAngle(Angle);
 printf("الان در زاویه %f رو به رو هستم!", Angle);

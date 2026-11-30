@@ -2,7 +2,7 @@
 title: GetSVarFloat
 sidebar_label: GetSVarFloat
 description: Gets a float server variable's value.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The float value of the specified server variable. It will still return **0** if 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 // will print version that server has

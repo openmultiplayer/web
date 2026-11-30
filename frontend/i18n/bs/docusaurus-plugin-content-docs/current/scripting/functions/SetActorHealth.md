@@ -2,7 +2,7 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: Postavi healthe (zdravlje) aktoru.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Postavi healthe (zdravlje) aktoru.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

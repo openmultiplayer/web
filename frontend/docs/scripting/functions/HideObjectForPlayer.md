@@ -26,7 +26,7 @@ Hide an object for a player.
 
 ## Examples
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

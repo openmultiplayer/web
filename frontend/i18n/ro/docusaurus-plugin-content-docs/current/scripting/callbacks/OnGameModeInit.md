@@ -1,7 +1,7 @@
 ---
 title: OnGameModeInit
 description: Acest callback este apelat atunci când gamemode-ul a pornit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Descriere
@@ -16,7 +16,7 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode pornit!");
@@ -24,7 +24,7 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::tip
 

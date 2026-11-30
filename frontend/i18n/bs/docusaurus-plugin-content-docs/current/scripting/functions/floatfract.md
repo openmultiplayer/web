@@ -2,7 +2,7 @@
 title: floatfract
 sidebar_label: floatfract
 description: Nabavite razlomljeni dio floata.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Djelomični dio float-a, kao vrijednost float-a.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // returns 0.14159
 ```
 

@@ -21,11 +21,11 @@ O valor da propriedade. Se não existir, retorna 0.
 
 ## exemplo
 
-```c
+```pawn
 deleteproperty(0, "", 123984334);
 ```
 
-## notas
+## Bom saber
 
 ## funções relacionadas
 

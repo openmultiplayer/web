@@ -23,7 +23,7 @@ tags: []
 
 ## 应用示例
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // 获取玩家当前位置坐标
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

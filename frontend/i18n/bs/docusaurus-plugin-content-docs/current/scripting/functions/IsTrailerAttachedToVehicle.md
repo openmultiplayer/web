@@ -21,7 +21,7 @@ Provjerava ako vozilo ima prikvačenu prikolicu za sebe. Koristi [GetVehicleTrai
 
 ## Primjeri
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vozilo %i ima prikolicu!", vehicleid);

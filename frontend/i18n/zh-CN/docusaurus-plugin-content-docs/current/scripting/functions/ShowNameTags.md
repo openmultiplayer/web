@@ -19,7 +19,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 这将完全禁用所有玩家的名称标签
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

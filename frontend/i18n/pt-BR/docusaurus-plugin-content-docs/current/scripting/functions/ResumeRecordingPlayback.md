@@ -2,7 +2,7 @@
 title: ResumeRecordingPlayback
 sidebar_label: ResumeRecordingPlayback
 description: Isso retomará a gravação pausada.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Descrição

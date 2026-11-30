@@ -22,7 +22,7 @@ Retorna a arma ID que NPC está segurando atualmente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweapon", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna 0 se o NPC não tiver arma (punhos)
 - A arma IDs é igual à arma do jogador IDs

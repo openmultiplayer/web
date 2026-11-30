@@ -25,7 +25,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointinrange ", true, 23))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此函数用于在开始路径移动前检查 NPC 路径是否与特定区域或位置相交
 - 函数检查给定位置与每个路径点之间的 3D 距离

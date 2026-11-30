@@ -21,7 +21,7 @@ Check if a player is inside any vehicle (as a driver or passenger).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/invehicle", true) == 0)

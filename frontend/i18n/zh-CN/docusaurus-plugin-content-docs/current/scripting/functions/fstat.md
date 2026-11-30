@@ -27,7 +27,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 new
     size,
     timestamp,

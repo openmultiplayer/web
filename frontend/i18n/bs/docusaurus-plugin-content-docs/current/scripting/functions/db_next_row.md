@@ -19,7 +19,7 @@ Vraća 1 ako je upravitelj skupa rezultata važeći, a zadnji redak još nije po
 
 ## Primjeri
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -51,7 +51,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -102,7 +102,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

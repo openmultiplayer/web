@@ -2,7 +2,7 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Define a posição de um ator.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -26,7 +26,7 @@ Define a posição de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 1.0, 2.0, 3.0);
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

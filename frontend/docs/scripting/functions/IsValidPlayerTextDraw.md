@@ -24,7 +24,7 @@ Returns **true** if the player-textdraw is valid, otherwise **false**.
 
 ## Example Usage
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

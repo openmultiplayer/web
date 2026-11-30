@@ -2,7 +2,7 @@
 title: printf
 sidebar_label: printf
 description: Outputs a formatted string on the console (the server window, not the in-game chat).
-tags: []
+tags: ["console"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new number = 42;
 printf("The number is %d.", number);  //-> The number is 42.
 
@@ -31,7 +31,7 @@ new character = 64;
 printf("I'm %c home", character); //-> I'm @ home
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

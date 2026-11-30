@@ -25,7 +25,7 @@ Check if the player is in the mod shop.
 
 ## Examples
 
-```c
+```pawn
 if (IsPlayerInModShop(playerid))
 {
     SendClientMessage(playerid, 0xFFFF00FF, "You are in the mod shop.");

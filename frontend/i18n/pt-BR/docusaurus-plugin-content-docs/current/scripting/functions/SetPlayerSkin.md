@@ -24,7 +24,7 @@ Observe que o 'sucesso' é relatado mesmo quando o skin ID é inválido (não 0-
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -86,7 +86,7 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

@@ -2,6 +2,7 @@
 title: "server.cfg"
 sidebar_label: "server.cfg"
 description: Arquivo de configuração do servidor.
+tags: ["server", "configuration"]
 ---
 
 ## Descrição
@@ -119,7 +120,7 @@ description: Arquivo de configuração do servidor.
 | myriad       | bool   | 0            | Não             | Não   | Não utilizada. Provavelmente habilitava alguma compatibilidade com um antigo mod do GTA San Andreas chamado "Myriad Islands" anos atrás, provavelmente antes do ano 2008. |
 | nosign       | string |              | Sim             | Não   | Não utilizada.                                                                                                                                                            |
 
-## Notas
+## Bom saber
 
 - Valores marcados como "Somente leitura" (conforme mostrado por `/rcon varlist`) não podem ser alterados durante a execução. Todos os outros valores podem ser (temporariamente) alterados passando-os para SendRconCommand.
 - Valores marcados como "Regra" (conforme mostrado por `/rcon varlist`) são exibidos no navegador de servidores na seção Regras.

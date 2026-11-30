@@ -19,11 +19,11 @@ The skin id (0 if invalid)
 
 ## ตัวอย่าง
 
-```c
+```pawn
 playerskin = GetPlayerSkin(playerid);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

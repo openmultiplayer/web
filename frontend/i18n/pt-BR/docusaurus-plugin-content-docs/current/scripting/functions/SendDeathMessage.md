@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: "Adiciona uma morte ao 'killfeed' no lado direito da tela para todos os jogadores."
-tags: []
+tags: ["player", "death"]
 ---
 
 
@@ -28,14 +28,14 @@ Se `weapon` for inválido, um ícone genérico de caveira e ossos cruzados será
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

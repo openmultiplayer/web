@@ -20,7 +20,7 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("OnFilterScriptInit的ID: %d", funcidx("OnFilterScriptInit"));

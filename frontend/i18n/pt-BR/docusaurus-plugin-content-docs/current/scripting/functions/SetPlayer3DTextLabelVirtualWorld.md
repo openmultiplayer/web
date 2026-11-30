@@ -20,7 +20,7 @@ Define o ID do mundo virtual do rótulo de texto 3D do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 
@@ -29,7 +29,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 
 SetPlayer3DTextLabelVirtualWorld(playerid, playerTextId, 60);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

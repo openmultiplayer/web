@@ -23,7 +23,7 @@ Returns the server rule flags.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

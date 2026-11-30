@@ -24,7 +24,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponskill ", true, 16))
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - A habilidade com a arma afeta a precisão e o comportamento de tiro
 - O nível de habilidade varia de 0 (ruim) a 999 (assassino)

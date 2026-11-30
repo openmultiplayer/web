@@ -22,14 +22,14 @@ Este callback não lida com retornos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnScriptUnloadPlayer(playerid, bool:isEntryScript)
 {
     printf("Script descarregado para o jogador ID %d (isEntryScript: %s).", playerid, isEntryScript ? "Sim" : "Não");
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

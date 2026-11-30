@@ -22,7 +22,7 @@ Hides a menu for a player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/menuhide", true) == 0)
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
@@ -49,7 +49,7 @@ This function has always taken a menu ID parameter, but in SA:MP this ID was not
 
 Old code may have looked like:
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(gShopMenu, playerid);
@@ -57,7 +57,7 @@ HideMenuForPlayer(gShopMenu, playerid);
 
 That would always close the player's current menu, regardless of which one they were actually looking at. Now you will need to remember which one they are looking at, or just get it:
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(GetPlayerMenu(playerid), playerid);

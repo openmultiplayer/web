@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: "Obtenha a biblioteca/nome da animação para o índice."
-tags: []
+tags: ["animation"]
 ---
 
 
@@ -24,7 +24,7 @@ Obtenha a biblioteca/nome da animação para o índice.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

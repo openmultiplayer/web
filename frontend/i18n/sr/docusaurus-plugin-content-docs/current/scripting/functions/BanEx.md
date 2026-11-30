@@ -18,7 +18,7 @@ tags: ["player", "administration"]
 
 Ова функција не враћа никакву специфичну вредност.
 
-## Белешке
+## Добро је знати
 
 :::warning
 
@@ -29,7 +29,7 @@ tags: ["player", "administration"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Да би приказали поруку ( разлог ) играчу пре него што га избаци са сервера
 // морамо користити тајмер да би направили размак. Овај размак мора бити само пар милисекунди,
 // али овај пример користи пуну секунду чисто да би били сигурни.

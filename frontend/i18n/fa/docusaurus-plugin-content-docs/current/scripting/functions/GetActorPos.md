@@ -32,7 +32,7 @@ tags: ["actor"]
 
 </div>
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

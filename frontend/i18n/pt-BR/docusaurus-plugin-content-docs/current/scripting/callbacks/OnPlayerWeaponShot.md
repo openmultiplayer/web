@@ -29,7 +29,7 @@ Sempre executada primeiro em filterscripts, retorne 0 para bloquear que outros f
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new szString[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

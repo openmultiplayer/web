@@ -31,7 +31,7 @@ O hash é armazenado na matriz especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // + 1 para contabilizar o terminador nulo necessário
@@ -40,7 +40,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

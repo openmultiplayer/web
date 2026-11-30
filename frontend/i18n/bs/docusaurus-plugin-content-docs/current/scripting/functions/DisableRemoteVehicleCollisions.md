@@ -28,7 +28,7 @@ Igraču onemogućava sudare između zauzetih vozila.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/collision", true))

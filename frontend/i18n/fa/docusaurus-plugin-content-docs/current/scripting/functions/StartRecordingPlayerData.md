@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (!strcmp("/recordme", cmdtext))
 {
     if (GetPlayerState(playerid) == PLAYER_STATE_ONFOOT)

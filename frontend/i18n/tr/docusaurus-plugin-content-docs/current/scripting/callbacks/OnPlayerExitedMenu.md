@@ -19,7 +19,7 @@ Her zaman öncelikle oyun modunda çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, 1); // oyuncuyu menüden çıktığında unfreeze durumuna getirir

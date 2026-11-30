@@ -26,7 +26,7 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

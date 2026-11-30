@@ -21,7 +21,7 @@ Check if a player is logged in as an RCON admin.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

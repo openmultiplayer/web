@@ -21,7 +21,7 @@ Prikaži gang zonu za igrača. Prvo mora biti kreirana sa [GangZoneCreate](GangZ
 
 ## Primjeri
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

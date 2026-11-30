@@ -21,7 +21,7 @@ tags: ["玩家", "视角", "演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -58,7 +58,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

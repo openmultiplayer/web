@@ -24,11 +24,11 @@ This sets the players position then adjusts the players z-coordinate to the near
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

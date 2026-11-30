@@ -25,7 +25,7 @@ Esta función no devuelve ningún valor específico.
 
 ## Ejemplos
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::tip
 

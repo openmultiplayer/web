@@ -29,7 +29,7 @@ Retourner **0** peut empêcher l'update.
 
 ## Exemple
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Vérifie si le veh est loin
@@ -43,7 +43,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 

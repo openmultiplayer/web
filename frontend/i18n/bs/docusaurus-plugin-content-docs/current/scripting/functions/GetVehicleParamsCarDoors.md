@@ -27,7 +27,7 @@ Omogućava vam vraćanje trenutnog stanja vrata od vozila.
 
 Stanje vrata vozila je pohranjeno u navedenim varijablama.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

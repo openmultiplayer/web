@@ -2,7 +2,7 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: "Ativa ou desativa bônus de acrobacias para todos os jogadores."
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 
@@ -20,14 +20,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableStuntBonusForAll(false);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

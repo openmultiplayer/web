@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Callback นี้ถูกเรียกเมื่อเกมโหมดเริ่มต้นทำงาน
-tags: []
+tags: ["gamemode"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Callback นี้ถูกเรียกเมื่อเกมโหมด�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("เกมโหมดได้เริ่มต้นทำงานแล้ว!");
@@ -22,7 +22,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

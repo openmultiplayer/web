@@ -24,7 +24,7 @@ Postavi parametre vozila za igrača.
 
 ## Primjeri
 
-```c
+```pawn
 // nekad ranije:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, 1, 0);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, 0);
 ```
 
-```c
+```pawn
 // Zaključava svoje vozilo za sve igrače, osim igrača koji je koristio komandu.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Will show vehicle markers for players streaming in for 0.3a+
 new iVehicleObjective[MAX_VEHICLES][2];
 
@@ -81,7 +81,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 //Top
 new myMarkedCar;
 
@@ -102,7 +102,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

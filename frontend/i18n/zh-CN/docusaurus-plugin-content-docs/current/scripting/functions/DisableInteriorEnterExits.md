@@ -15,7 +15,7 @@ tags: ["室内场景"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableInteriorEnterExits();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

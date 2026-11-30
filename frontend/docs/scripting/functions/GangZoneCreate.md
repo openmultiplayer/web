@@ -22,7 +22,7 @@ The ID of the created zone, returns **-1** if not created
 
 ## Examples
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnGameModeInit()
              MinY
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

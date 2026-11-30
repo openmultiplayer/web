@@ -24,7 +24,7 @@ Postavi brzinu igrača na X, Y i Z osama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/jump", cmdtext))

@@ -2,6 +2,7 @@
 id: dialogstyles
 title: Dialog Styles
 description: Informasi mengenai Gaya Dialog
+tags: ["dialog"]
 ---
 
 :::note
@@ -16,7 +17,7 @@ description: Informasi mengenai Gaya Dialog
 - Untuk melihat batasannya, kunjungi halaman [Batasan](limits).
 - Untuk contoh responnya, berikut ini adalah kodenya:
 
-```c
+```pawn
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("playerid = %d, dialogid = ID_DIALOG_KAMU, response = %d, listitem = %d, inputtext = '%s' (size: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
@@ -38,7 +39,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_MSGBOX, "Judul", "Info\n\tInfo", "Tombol 1", "");
 ```
 
@@ -51,7 +52,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_MSGBOX, "Judul", "Info\n
 
 :::
 
-```c
+```pawn
 // Menekan tombol
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -73,7 +74,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_INPUT, "Judul", "Masukkan informasi berikut:", "Tombol 1", "Tombol 2");
 ```
 
@@ -86,7 +87,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_INPUT, "Judul", "Masukka
 
 :::
 
-```c
+```pawn
 // menulis "input" dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -108,7 +109,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_LIST, "Judul", "Item 0\n{FFFF00}Item 1\nItem 2", "Tombol 1", "Tombol 2");
 ```
 
@@ -121,7 +122,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_LIST, "Judul", "Item 0\n
 
 :::
 
-```c
+```pawn
 // memilih item pada urutan pertama dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Item 0' (size: 6)
 
@@ -148,7 +149,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_PASSWORD, "Caption", "Enter private information below:", "Button 1", "Button 2");
 ```
 
@@ -161,7 +162,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_PASSWORD, "Caption", "En
 
 :::
 
-```c
+```pawn
 // menulis "input" dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -195,7 +196,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_TABLIST, "Caption",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -209,7 +210,7 @@ Pistol\t$1000\t50",
 
 :::
 
-```c
+```pawn
 // memilih item pertama pada daftar dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -244,7 +245,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_TABLIST_HEADERS, "Caption",
 "Header 1\tHeader 2\tHeader 3\n\
 Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
@@ -258,7 +259,7 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 :::
 
-```c
+```pawn
 // memilih item pertama dari daftar dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Item 1 Column 1' (size: 15)
 

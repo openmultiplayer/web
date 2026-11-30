@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 ## نحوه استفاده
 
-```c
+```pawn
 #if !defined IsValidVehicle
     native IsValidVehicle(vehicleid);
 #endif

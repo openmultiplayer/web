@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, text[])
 {
     if (strcmp(cmdtext, "/int", true) == 0)
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, text[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

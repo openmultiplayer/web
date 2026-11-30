@@ -21,7 +21,7 @@ Retorna o handle de memória do handle da conexão do banco de dados.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -66,7 +66,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

@@ -22,7 +22,7 @@ Retorna a distância de desenho do rótulo de texto 3D como flutuante.
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new Float:drawDistance;
 

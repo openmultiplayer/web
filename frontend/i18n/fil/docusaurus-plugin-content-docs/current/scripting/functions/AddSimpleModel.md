@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: Nagdaragdag ng bagong custom na simpleng object model para sa pag-download.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -27,7 +27,7 @@ Nagdaragdag ng bagong custom na simpleng object model para sa pag-download. Ang 
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

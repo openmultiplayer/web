@@ -22,14 +22,14 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 可以看到你。");
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

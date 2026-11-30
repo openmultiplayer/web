@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Defina "some_enum"
 enum _:some_enum
 {
@@ -56,7 +56,7 @@ else
     print("Failed to open \"file.bin\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

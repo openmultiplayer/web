@@ -2,6 +2,7 @@
 title: "Noções básicas: Variáveis"
 sidebar_label: "Noções básicas: Variáveis"
 description: Um guia introdutório sobre variáveis em Pawn
+tags: ["pawn", "language"]
 ---
 
 ## Variáveis
@@ -14,7 +15,7 @@ Variáveis são importantes porque são unidades pequenas de memória que podem 
 
 O seguinte é o formato básico de declaração:
 
-```c
+```pawn
 // Criando (mais precisamente, declarando) uma variável chamada 'myVariable'
 
 new myVariable;
@@ -26,7 +27,7 @@ new myVariable;
 
 O formato fica mais claro com alguns exemplos:
 
-```c
+```pawn
 new var;
 new ammo;
 new score;
@@ -36,13 +37,13 @@ new topScore;
 
 Cada variável acima tem o valor zero por padrão. Há diferentes maneiras de atribuir valores a uma variável; uma delas é definir o valor no momento da declaração:
 
-```c
+```pawn
 new letters = 25;
 ```
 
 No exemplo acima, declaramos a variável `letters` com o valor 25. Note o sinal de igualdade, que é um operador de atribuição simples usado para definir valores. Ele avalia a expressão do lado direito e envia o resultado para a variável referenciada do lado esquerdo. Além de atribuir valores diretamente na declaração, você pode fazer isso em outra parte do código:
 
-```c
+```pawn
 new letters;
 
 letters = 25;
@@ -52,7 +53,7 @@ letters = 25;
 
 Só é possível modificar o valor de uma variável se a parte do código onde ela é usada estiver dentro do escopo dessa variável. O escopo depende do bloco ou da posição em que ela foi declarada. Por exemplo, uma variável declarada fora de qualquer bloco — geralmente no início do script — tem escopo global e pode ser acessada de qualquer parte do script:
 
-```c
+```pawn
 #include <open.mp>
 
 new g_var = 5;
@@ -84,7 +85,7 @@ public OnPlayerConnect(playerid)
 
 Além das variáveis globais, existem variáveis “locais” ou “privadas” que só podem ser acessadas dentro do bloco onde foram declaradas.
 
-```c
+```pawn
 #include <open.mp>
 
 public OnFilterScriptInit()
@@ -108,7 +109,7 @@ Se você compilar o código acima, o compilador exibirá um erro porque a variá
 
 Outro ponto importante é que não é possível declarar variáveis com o mesmo nome se seus escopos se interceptam. Por exemplo, se já existir uma variável `score` em escopo global, você não pode criar outra `score` também global nem uma local com esse nome, e o inverso também vale (se já existir uma variável local, evite declarar uma global com o mesmo nome).
 
-```c
+```pawn
 #include <open.mp>
 
 new g_score;
@@ -131,7 +132,7 @@ Agora que você sabe declarar variáveis, precisa conhecer as regras de nomes:
 
 #### Exemplos:
 
-```c
+```pawn
 new new; // Incorreto: palavra reservada
 new _new; // Correto
 
@@ -150,7 +151,7 @@ new Internet; // Correto
 
 Agora vejamos exemplos dos tipos de dados que podem ser armazenados e como fazer isso:
 
-```c
+```pawn
 new letter = 'M';
 
 
@@ -173,7 +174,7 @@ new sentence = "This is a sentence";
 
 Uma variável pode guardar um caractere, um inteiro, um booleano (true ou false) e um valor decimal (float). Os comentários acima mostram que tentar armazenar uma string em uma variável comum resulta em erro (strings só podem ser armazenadas em _arrays_). Além disso, atribuir um valor float sem tag gera um aviso do compilador, que pode ser evitado usando “tags”. Sem as tags corretas o script ainda compila, mas o aviso aparece. As tags dizem ao compilador qual tipo de dado deve ser guardado e, assim, ele consegue nos alertar com avisos ou erros quando fazemos algo que pode quebrar o programa. Exemplos:
 
-```c
+```pawn
 new decimalValue = 1.0; // Incorreto
 new bool:decimalValue = 1.0 // Incorreto
 new Float:decimalValue = 1.0; // Correto
@@ -187,7 +188,7 @@ Usar as tags corretas é essencial para evitar bugs ou erros durante a execuçã
 
 Como Pawn é uma linguagem sem tipos fixos, ele permite guardar tipos de dados diferentes na mesma variável. Isso pode ser útil em alguns casos e problemático em outros, portanto não é recomendado.
 
-```c
+```pawn
 #include <open.mp>
 
 public OnFilterScriptInit()

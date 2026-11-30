@@ -22,7 +22,7 @@ Prikazuje [prethodno kreirani](CreateMenu) meni za igrača.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:gPlayerTeleport;
 
 public OnGameModeInit()
@@ -38,7 +38,7 @@ if (strcmp(cmdtext, "/tele", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

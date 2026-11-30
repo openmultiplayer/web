@@ -21,7 +21,7 @@ Daha önceden [db_open](db_open) fonksiyonu ile açılmış olan veritabanı ba�
 
 ## Örnekler
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -65,7 +65,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

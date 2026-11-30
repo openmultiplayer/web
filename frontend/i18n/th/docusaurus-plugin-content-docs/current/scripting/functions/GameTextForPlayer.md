@@ -2,7 +2,7 @@
 title: GameTextForPlayer
 sidebar_label: GameTextForPlayer
 description: Shows 'game text' (on-screen text) for a certain length of time for a specific player.
-tags: ["player"]
+tags: ["player", "gametext"]
 ---
 
 ## คำอธิบาย
@@ -24,7 +24,7 @@ Shows 'game text' (on-screen text) for a certain length of time for a specific p
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);

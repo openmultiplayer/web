@@ -30,7 +30,7 @@ Retorna o último veículo sincronizado ID.
 
 ## Exemplos
 
-```c
+```pawn
 new vehicleid = GetPlayerLastSyncedVehicleID(playerid);
 ```
 ## Funções Relacionadas

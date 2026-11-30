@@ -19,7 +19,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitGlobalChatRadius(200.0);

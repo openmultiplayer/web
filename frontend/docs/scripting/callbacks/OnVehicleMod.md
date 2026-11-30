@@ -23,7 +23,7 @@ It is always called first in gamemode so returning 0 there also blocks other fil
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -38,7 +38,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

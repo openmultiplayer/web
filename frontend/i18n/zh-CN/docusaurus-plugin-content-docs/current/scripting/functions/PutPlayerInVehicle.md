@@ -23,7 +23,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 | 3       | 后排右侧乘客               |
 | 4+      | 额外座位（巴士等大型车辆） |
 
-## 注意事项
+## 须知
 
 :::tip
 

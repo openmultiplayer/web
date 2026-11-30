@@ -23,7 +23,7 @@ It will still return **0.0** if the variable is not set.
 
 ## Examples
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 

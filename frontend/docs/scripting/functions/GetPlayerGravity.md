@@ -21,7 +21,7 @@ The player's gravity as float.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mygravity", true))

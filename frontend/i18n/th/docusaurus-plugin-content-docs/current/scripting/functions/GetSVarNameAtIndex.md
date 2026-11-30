@@ -2,7 +2,7 @@
 title: GetSVarNameAtIndex
 sidebar_label: GetSVarNameAtIndex
 description: Retrieve the name of a sVar via the index.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## คำอธิบาย

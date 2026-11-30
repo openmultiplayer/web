@@ -31,7 +31,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 #define HELLO_WORLD "Hello World"
 
 public OnPlayerCommandText(playerid, cmdtext[])

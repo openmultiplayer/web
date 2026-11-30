@@ -22,7 +22,7 @@ Set the health of a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //Sets the players health to full
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

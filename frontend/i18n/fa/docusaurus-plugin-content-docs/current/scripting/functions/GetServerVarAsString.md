@@ -2,7 +2,7 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: مقدار string یه متغیر سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

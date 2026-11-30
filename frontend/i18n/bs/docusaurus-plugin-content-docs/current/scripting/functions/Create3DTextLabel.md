@@ -32,7 +32,7 @@ ID novokreiranog 3D Text Labela, ili INVALID_3DTEXT_ID ako je dostignut 3D Text 
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Ja sam na kordinatama:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -23,7 +23,7 @@ Set an integer player variable.
 
 ## Examples
 
-```c
+```pawn
 // set GetPlayerMoney the value of player variable named "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 
@@ -31,7 +31,7 @@ SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## Notes
+## Good to know
 
 :::note
 

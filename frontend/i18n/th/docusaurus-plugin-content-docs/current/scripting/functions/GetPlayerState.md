@@ -19,7 +19,7 @@ The player's current **state** as an integer (see: [Player States](../resources/
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new playerState = GetPlayerState(killerid); // Get the killer's state

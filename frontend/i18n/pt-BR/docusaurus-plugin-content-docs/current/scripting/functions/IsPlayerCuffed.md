@@ -22,7 +22,7 @@ Retorna true se o jogador estiver algemado, caso contrário, false.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerSpecialAction(playerid, SPECIAL_ACTION_CUFFED);
 
 if (IsPlayerCuffed(playerid))

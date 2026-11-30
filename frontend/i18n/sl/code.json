@@ -1083,14 +1083,6 @@
     "message": "Zabavaj se!",
     "description": "Title of the card shown after pressing Join"
   },
-  "serverInfo.joined.body": {
-    "message": "Zaganjalnik bi zdaj moral odpirati igro. Se vidimo v San Andreasu!",
-    "description": "Shown after pressing Join, while the launcher opens"
-  },
-  "serverInfo.joined.noLauncher": {
-    "message": "Se ni nič zgodilo? Za pridružitev od tu potrebuješ {link}.",
-    "description": "Shown after pressing Join. {link} links to the launcher download page."
-  },
   "serverInfo.joined.getLauncher": {
     "message": "zaganjalnik open.mp",
     "description": "Link to the launcher download page"
@@ -1206,5 +1198,253 @@
   "blog.back": {
     "message": "← Nazaj na blog",
     "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Ta stran",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Uredi na GitHubu",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Prikaži kot Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Kopiraj povezavo",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Povezava kopirana",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Zaženi strežnik",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Namesti strežnik, prenesi svoj SA-MP gamemode in ga nastavi.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Namestitev in prehod",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Strežnik na Linuxu",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Pogoste težave s strežnikom",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Skriptiranje",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Jezik Pawn ter vse funkcije, callbacki in seznami ID-jev, s katerimi skriptiraš.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Jezik Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callbacki, od OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Kaj doda open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID-ji: vozila, skini, orožja...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Odjemalec in igranje",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Ukazi, nastavitve in rešitve za igranje na strežnikih open.mp in SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Ukazi odjemalca",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Pogoste težave z odjemalcem",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Igranje na Linuxu",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Vodiči",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Vodiči po korakih, od posredovanja vrat do pisanja vtičnikov.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Posredovanje vrat",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Delo z nizi",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Razvoj vtičnikov",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} funkcij · {callbacks} callbackov · {resources} seznamov virov",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Limuzine",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Gospodarska",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Posebna vozila",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Športna",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Javne službe",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Terenska",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Dvokolesa",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Prikolice",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Letala",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Čolni",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopterji",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowriderji",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "RC vozila",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Karavani",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Kabrioleti",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Kopiraj ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Kopirano",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Ime modela",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Išči po imenu, ID-ju ali imenu modela",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Iskanje vozil",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Počisti iskanje",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} od {total} vozil",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Kategorije",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Vse",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Nobeno vozilo se ne ujema. Poskusi drugo ime ali prikaži vse kategorije.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} sedež|{count} sedeža|{count} sedeži|{count} sedežev",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Prikaži v pregledovalniku modelov",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Moški",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Ženska",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Išči po imenu, ID-ju, modelu ali kraju",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Iskanje skinov",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} od {total} skinov",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Spol",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Noben skin se ne ujema. Poskusi drugo ime ali prikaži oba spola.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Dodano v SA-MP 0.3.7 RC3; starejši odjemalci ga nimajo",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

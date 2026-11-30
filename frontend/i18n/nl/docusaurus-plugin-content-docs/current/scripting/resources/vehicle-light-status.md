@@ -2,6 +2,7 @@
 title: "Voertuig lichtstatus"
 sidebar_label: "Voertuig lichtstatus"
 description: Definities voor lichtstatus.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

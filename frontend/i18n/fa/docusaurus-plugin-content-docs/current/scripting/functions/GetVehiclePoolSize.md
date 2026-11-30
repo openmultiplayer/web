@@ -13,7 +13,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // vehicleids start at 1

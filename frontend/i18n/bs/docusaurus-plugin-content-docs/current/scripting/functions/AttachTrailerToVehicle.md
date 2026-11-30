@@ -20,14 +20,14 @@ Ova funkcija uvijek returna(vraća) **1**, bilo da ni jedan od ID-eva vozila koj
 
 ## Primjeri
 
-```c
+```pawn
 new vehicleId = CreateVehicle(...);
 new trailerId = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

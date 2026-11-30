@@ -2,7 +2,7 @@
 title: SetObjectRot
 sidebar_label: SetObjectRot
 description: Postavi rotaciju objekta na tri ose (X, Y i Z).
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Ova funkcija uvijek returna (vraća) **1**, bilo da objekat ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetObjectRot(objectid, 45, 90, 180);
 ```
 

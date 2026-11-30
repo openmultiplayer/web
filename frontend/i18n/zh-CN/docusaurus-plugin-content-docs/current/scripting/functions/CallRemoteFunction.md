@@ -34,7 +34,7 @@ tags: ["核心"]
 
 ## 示例代码
 
-```c
+```pawn
 forward CallMe(number, const string[]);
 public CallMe(number, const string[])
 {
@@ -46,7 +46,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "这是一个字符串");
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

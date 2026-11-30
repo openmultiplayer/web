@@ -20,7 +20,7 @@ A porcentagem de perda de pacotes como um valor flutuante. **0** se o jogador n�
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
@@ -32,13 +32,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
 Esta função foi considerada atualmente não confiável e a saída não é a esperada quando comparada ao cliente. Portanto, esta função não deve ser usada como kicker de perda de pacotes. Uma função de perda de pacotes mais precisa:
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* Retorna a porcentagem de perda de pacotes do playerid fornecido - Feito por Fusez */

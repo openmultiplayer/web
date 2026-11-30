@@ -2,7 +2,7 @@
 title: GetConsoleVarAsBool
 sidebar_label: GetConsoleVarAsBool
 description: "Obtenha o valor booleano de uma variável de console."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
@@ -20,7 +20,7 @@ O valor da variável de console especificada. 0 se a variável de console especi
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetConsoleVarAsBool("enable_query");
@@ -31,7 +31,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

@@ -23,7 +23,7 @@ tags: ["字符串"]
 
 ## 示例
 
-```c
+```pawn
 new string[42] = "We will delete everything apart from this";
 strdel(string, 0, 37); // 字符串现在为 "this"
 ```

@@ -1,7 +1,7 @@
 ---
 title: AddSimpleModel
 description: Ajoute un nouveau modèle d'objet simple personnalisé à télécharger.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -26,7 +26,7 @@ Ajoute un nouveau modèle d'objet simple personnalisé à télécharger. Les fic
 
 ## Exemples
 
-```c
+```pawn
 public OnGameModeInit()
 {
      AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::note
 

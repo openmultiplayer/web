@@ -21,7 +21,7 @@ The ID of the targeted actor, or `INVALID_ACTOR_ID` if none.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -34,7 +34,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

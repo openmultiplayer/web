@@ -30,7 +30,7 @@ Sempre executada primeiro nos filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Pega o status de dano nos componentes.
@@ -46,7 +46,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

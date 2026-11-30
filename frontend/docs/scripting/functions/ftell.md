@@ -21,7 +21,7 @@ The current position, relative to the start of the file.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 

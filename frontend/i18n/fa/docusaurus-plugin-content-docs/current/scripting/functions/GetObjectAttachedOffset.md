@@ -33,7 +33,7 @@ tags: ["object"]
 
 </div>
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

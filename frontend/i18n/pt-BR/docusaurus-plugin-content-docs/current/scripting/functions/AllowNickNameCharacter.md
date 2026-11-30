@@ -2,7 +2,7 @@
 title: AllowNickNameCharacter
 sidebar_label: AllowNickNameCharacter
 description: Permite que um caractere seja usado no nome de usuário.
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -22,7 +22,7 @@ Esta função não retorna valores específicos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true); // Permitir char *

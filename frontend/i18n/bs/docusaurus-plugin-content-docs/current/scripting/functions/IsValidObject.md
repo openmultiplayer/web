@@ -2,7 +2,7 @@
 title: IsValidObject
 sidebar_label: IsValidObject
 description: Provjerava da li je navedeni ID objekta postojeći.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -21,14 +21,14 @@ Provjerava da li je navedeni ID objekta postojeći.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsValidObject(objectid))
 {
     DestroyObject(objectid);
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

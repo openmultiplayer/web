@@ -41,7 +41,7 @@ Opcionalmente, você pode colocar um número entre `%` e a letra do código do e
 
 ## Exemplos
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "The number is %i.", number); // O número é 42.
@@ -52,14 +52,14 @@ format(result, sizeof(result), "This is a %s containing the number %i.", string,
 ```
 <br />
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "Your score is: %d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFF8000FF, string);
 ```
 <br />
 
-```c
+```pawn
 new string[32];
 new hour, minute, second;
 gettime(hour, minute, second);
@@ -70,12 +70,12 @@ format(string, sizeof(string), "The time is %02d:%02d:%02d.", hour, minute, seco
 
 Uma maneira de inserir o sinal de porcentagem é fazer:
 
-```c
+```pawn
 new string[32];
 format(string, sizeof(string), "43%s of my shirts are black.", "%%");
 SendClientMessage(playerid, 0xFF8000FF, string);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

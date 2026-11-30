@@ -24,7 +24,7 @@ Também retorna 0 se o ator especificado não existir.
 
 ## Exemplos
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

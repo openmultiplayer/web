@@ -20,7 +20,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new colour = VehicleColourIndexToColour(3, 0xFF); // 将索引3转换为不透明度FF的HEX颜色
 ```
 

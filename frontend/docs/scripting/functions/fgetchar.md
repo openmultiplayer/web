@@ -21,7 +21,7 @@ If succeed, it returns the extended ASCII or UTF-8 value of the character at the
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -48,7 +48,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

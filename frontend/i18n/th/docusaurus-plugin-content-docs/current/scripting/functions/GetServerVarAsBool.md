@@ -2,7 +2,7 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: Get the boolean value of a server variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The value of the specified server variable. 0 if the specified server variable i
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetServerVarAsBool("query");
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

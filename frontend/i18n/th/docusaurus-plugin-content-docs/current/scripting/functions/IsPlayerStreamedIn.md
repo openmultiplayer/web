@@ -22,14 +22,14 @@ Checks if a player is streamed in another player's client.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 can see you.");
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

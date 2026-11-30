@@ -11,13 +11,13 @@ Returna maksimalni broj igrača koji se mogu pridružiti serveru, postavljeno va
 
 ## Primjeri
 
-```c
+```pawn
 new str[128];
 format(str, sizeof(str), "Na ovom serveru ima %i slotova!", GetMaxPlayers());
 SendClientMessage(playerid, 0xFFFFFFFF, str);
 ```
 
-## Bilješke
+## Dobro je znati
 
 :::warning
 

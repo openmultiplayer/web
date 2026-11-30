@@ -20,7 +20,7 @@ O ID da [arma](../resources/weaponids) atual do jogador. Retorna **-1** se o jog
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Verifique se o killerid não é um jogador inválido (o que significa que está conectado).
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

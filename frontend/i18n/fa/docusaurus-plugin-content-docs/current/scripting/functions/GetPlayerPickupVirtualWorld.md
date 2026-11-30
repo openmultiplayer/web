@@ -22,7 +22,7 @@ ID دنیای مجازی player-pickup را برمی‌گرداند.
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

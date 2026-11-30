@@ -2,7 +2,7 @@
 title: GetConsoleVarAsFloat
 sidebar_label: GetConsoleVarAsFloat
 description: "Obtenha o valor flutuante de uma variável de console."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
@@ -22,11 +22,11 @@ O valor da variável de console especificada.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:radius = GetConsoleVarAsInt("game.nametag_draw_radius");
 printf("Nametag Draw Radius: %i", radius);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

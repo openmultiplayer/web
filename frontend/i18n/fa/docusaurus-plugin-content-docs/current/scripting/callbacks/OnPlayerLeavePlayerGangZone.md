@@ -22,7 +22,7 @@ tags: ["player", "gangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerLeavePlayerGangZone(playerid, zoneid)
 {
     new string[128];

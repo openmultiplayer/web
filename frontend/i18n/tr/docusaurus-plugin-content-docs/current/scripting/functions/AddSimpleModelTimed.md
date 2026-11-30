@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: İndirmek için yeni bir basit nesne modeli ekler.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -33,7 +33,7 @@ Bu işlev SA-MP 0.3.DL R1'e eklenmiştir ve önceki sürümlerde çalışmayacak
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Bu duvar yalnızca 09:00 - 18:00 saatleri arasında işler.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

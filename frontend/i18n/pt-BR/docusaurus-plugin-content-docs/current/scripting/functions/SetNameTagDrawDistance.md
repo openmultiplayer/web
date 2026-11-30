@@ -2,7 +2,7 @@
 title: SetNameTagDrawDistance
 sidebar_label: SetNameTagDrawDistance
 description: "Defina a distância máxima para exibir os nomes dos jogadores."
-tags: []
+tags: ["player", "nametag"]
 ---
 
 
@@ -20,10 +20,10 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 SetNameTagDrawDistance(20.0);
 ```
-## Notas
+## Bom saber
 
 :::note
 

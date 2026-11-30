@@ -2,6 +2,7 @@
 title: Cooldowns
 sidebar_label: Cooldowns
 description: Cooldowns bouwen met tick counts in plaats van timers.
+tags: ["tutorial", "timer"]
 ---
 
 Deze tutorial behandelt een veelgebruikte gameplay-mechaniek: cooldowns. Een cooldown beperkt hoe vaak een speler iets mag doen (ability, chat, etc.) voor balans of antispam.

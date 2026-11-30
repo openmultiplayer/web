@@ -19,7 +19,7 @@ ID vozila kojim igrač surfuje. Ako ne surfaju vozilom ili ako vozilo surfa nema
 
 ## Primjeri
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId == INVALID_VEHICLE_ID)
 {

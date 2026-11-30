@@ -2,7 +2,7 @@
 title: OnPlayerClickPlayer
 sidebar_label: OnPlayerClickPlayer
 description: Callback appelée quand un joueur double-clique sur le pseudo d'un joueur dans la tablist.
-tags: [player, clickplayer, clickedplayerid, source]
+tags: ["player"]
 ---
 
 ## Paramètres
@@ -21,7 +21,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -31,7 +31,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

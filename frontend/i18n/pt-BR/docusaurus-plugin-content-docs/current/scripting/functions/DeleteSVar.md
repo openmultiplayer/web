@@ -2,7 +2,7 @@
 title: DeleteSVar
 sidebar_label: DeleteSVar
 description: Exclui uma variável do servidor definida anteriormente.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## Descrição
@@ -21,7 +21,7 @@ Exclui uma variável do servidor definida anteriormente.
 
 ## Exemplos
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // Depois, quando a varíavel não for necessária...
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

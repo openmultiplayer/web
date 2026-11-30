@@ -21,7 +21,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 以"只读"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_read);
 

@@ -23,7 +23,7 @@ Esta função retorna **true** se a seleção do jogador for válida ou **false*
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS]; // Crie uma variável para armazenar o ID de coleta do jogador
 
 public OnPlayerConnect(playerid)

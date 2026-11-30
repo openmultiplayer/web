@@ -28,7 +28,7 @@ Returns 1 if result set handle is valid and the column is available, otherwise 0
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -100,7 +100,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -151,7 +151,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

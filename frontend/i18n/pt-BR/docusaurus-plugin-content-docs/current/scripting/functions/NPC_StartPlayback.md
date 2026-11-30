@@ -30,7 +30,7 @@ Retorna `true` se a reprodução foi iniciada com sucesso, caso contrário, `fal
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplayback ", true, 15))
@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O arquivo de gravação deve existir no diretório `npcmodes\recordings`
 - Se autoUnload for true, a gravação será descarregada quando a reprodução terminar

@@ -21,7 +21,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicleseat", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | 后右乘客           |
 | 4+  | 乘客座位（大巴等） |
 
-## 注意事项
+## 须知
 
 - 若 NPC 未在任何车辆中则返回-1
 - 座位 0 始终为驾驶员座位

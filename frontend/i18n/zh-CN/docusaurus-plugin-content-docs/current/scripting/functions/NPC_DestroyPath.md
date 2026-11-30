@@ -21,7 +21,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/deletepatrol", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 路径 ID 在销毁后变为无效
 - 当前正在沿此路径移动的 NPC 将停止移动，因为路径中的所有点都被移除了

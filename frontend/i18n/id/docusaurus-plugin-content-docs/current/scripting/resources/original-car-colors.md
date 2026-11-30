@@ -2,6 +2,7 @@
 id: original-car-colors
 title: Original Car Colors
 description: Daftar warna asli kendaraan dari single player.
+tags: ["vehicle", "color"]
 ---
 
 Berikut adalah daftar warna asli kendaraan yang digunakan oleh setiap jenis mobil di _single player_.

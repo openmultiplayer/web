@@ -2,6 +2,7 @@
 title: HTTP Error Response Codes
 sidebar_label: HTTP Error Response Codes
 description: "Códigos de resposta de erro HTTP."
+tags: ["http"]
 ---
 
 

@@ -24,7 +24,7 @@ Sets the name of a player.
 
 ## Examples
 
-```c
+```pawn
 // Command simply sets the player's name to to "Superman" if possible, with no error checking or messages.
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -55,7 +55,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

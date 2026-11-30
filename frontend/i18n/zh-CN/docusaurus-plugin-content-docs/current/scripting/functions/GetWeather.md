@@ -13,7 +13,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 SetWeather(19);
 
 printf("当前全局天气：%d", GetWeather());

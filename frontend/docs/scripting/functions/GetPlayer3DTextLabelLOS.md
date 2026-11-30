@@ -22,7 +22,7 @@ Returns the line-of-sight of the player's 3D text label as boolean (false/true).
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new bool:testLOS;

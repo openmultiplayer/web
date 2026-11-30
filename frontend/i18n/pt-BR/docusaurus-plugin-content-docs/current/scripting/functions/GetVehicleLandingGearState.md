@@ -19,7 +19,7 @@ Obtém o [estado do trem de pouso](../resources/landinggearstate) atual do veíc
 
 ## Exemplos
 
-```c
+```pawn
 new LANDING_GEAR_STATE:landingGearState = GetVehicleLandingGearState(vehicleid);
 ```
 

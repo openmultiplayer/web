@@ -2,6 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Aplica uma animação a um jogador.
+tags: ["player", "animation"]
 ---
 
 ## Descrição
@@ -27,11 +28,11 @@ Esta função sempre retorna **1**, mesmo que o player especificado não exista,
 
 ## Exemplos
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -2,7 +2,7 @@
 title: asin
 sidebar_label: asin
 description: Dobijte obrnutu vrijednost sinusnog luka u radijanima.
-tags: []
+tags: ["math"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Vrijednost čiji se sinusni luk izračunava u intervalu [-1, + 1]. Ako je argume
 
 ## Primjeri
 
-```c
+```pawn
 //Sinusni luk od 0.500000 je 30.000000 stepeni.
 
 public OnGameModeInit()

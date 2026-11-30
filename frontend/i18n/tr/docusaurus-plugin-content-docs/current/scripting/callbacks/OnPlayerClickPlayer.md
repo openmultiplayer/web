@@ -25,7 +25,7 @@ Her zaman öncelikle filterscriptlerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new mesaj[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

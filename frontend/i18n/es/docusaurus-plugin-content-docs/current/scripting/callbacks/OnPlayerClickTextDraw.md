@@ -23,7 +23,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -63,7 +63,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::warning
 

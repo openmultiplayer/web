@@ -15,7 +15,7 @@ tags: ["interior"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableInteriorEnterExits();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

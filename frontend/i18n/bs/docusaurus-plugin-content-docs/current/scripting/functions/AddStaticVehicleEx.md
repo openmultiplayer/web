@@ -29,7 +29,7 @@ ID vozila koje je kreirano (1 - MAX_VEHICLES).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaj Hydru (520) u igru koja će se respawnovati 15 sekundi nakon što bude napuštena

@@ -31,7 +31,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // اضافه کردن یک Hydra (520) به بازی که 15 ثانیه پس از ترک آن ریسپان می‌شود

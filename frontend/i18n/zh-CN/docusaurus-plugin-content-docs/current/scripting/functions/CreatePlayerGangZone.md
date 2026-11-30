@@ -25,7 +25,7 @@ tags: ["玩家", "帮派区域", "玩家帮派区域"]
 
 ## 应用示例
 
-```c
+```pawn
 // 使用变量存储玩家帮派区域ID
 new gGangZoneID[MAX_PLAYERS];
 
@@ -49,7 +49,7 @@ public OnPlayerConnect(playerid)
              MinY
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

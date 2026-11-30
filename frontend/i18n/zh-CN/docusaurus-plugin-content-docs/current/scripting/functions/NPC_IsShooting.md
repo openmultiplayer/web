@@ -21,7 +21,7 @@ tags: ["npc", "武器", "射击"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkshooting", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在实际射击动作期间返回 true
 - NPC 必须有武器和弹药才能射击

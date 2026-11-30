@@ -2,6 +2,7 @@
 title: Estados do Trem de Pouso de Veículo
 sidebar_label: Estados do Trem de Pouso de Veículo
 description: Estados do trem de pouso de veículo
+tags: ["vehicle", "aircraft", "landing gear"]
 ---
 
 :::note

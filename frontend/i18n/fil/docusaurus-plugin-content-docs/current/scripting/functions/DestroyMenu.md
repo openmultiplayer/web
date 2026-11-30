@@ -19,7 +19,7 @@ True kung matagumpay ang pagsira, kung hindi man ay False
 
 ## Examples
 
-```c
+```pawn
 new Menu:examplemenu;
 examplemenu = CreateMenu("Your Menu", 2, 200.0, 100.0, 150.0, 150.0);
 

@@ -22,7 +22,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkaimingat", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 只有当 NPC 特别针对给定玩家时才返回 true
 - 使用此函数检查玩家是否被 NPC 瞄准

@@ -19,7 +19,7 @@ The player's color. 0 if no color set or player not connected.
 
 ## Examples
 
-```c
+```pawn
 SendClientMessage(playerid, GetPlayerColor(playerid), "This message is in your color :)");
 
 new output[144];
@@ -28,7 +28,7 @@ SendClientMessage(playerid, -1, output);
 // will output the message in white, with ''color embedding'' in the player's color
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

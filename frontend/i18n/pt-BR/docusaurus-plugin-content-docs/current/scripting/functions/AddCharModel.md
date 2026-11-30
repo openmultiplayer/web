@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: Adiciona um novo modelo de personagem personalizado para download.
-tags: []
+tags: ["custom skin", "char model"]
 ---
 
 ## Descrição
@@ -26,7 +26,7 @@ Adiciona um novo [modelo de personagem](SetPlayerSkin) personalizado para downlo
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

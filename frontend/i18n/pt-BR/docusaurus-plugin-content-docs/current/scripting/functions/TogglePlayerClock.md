@@ -23,14 +23,14 @@ Alterne o relógio do jogo (canto superior direito) para um jogador específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, true); // Mostrar o relógio
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

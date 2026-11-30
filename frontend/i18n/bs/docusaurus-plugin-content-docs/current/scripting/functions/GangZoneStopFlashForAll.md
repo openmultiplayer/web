@@ -21,7 +21,7 @@ Zaustavlja treptanje gangzone za sve igrače.
 
 ## Primjeri
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

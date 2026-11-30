@@ -25,7 +25,7 @@ tags: ["sqlite"]
 
 </div>
 
-```c
+```pawn
 // انتخاب تمام بازیکنا با امتیاز بیشتر از 1000
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `players` WHERE `score` > 1000");
 
@@ -63,7 +63,7 @@ if (db_result)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

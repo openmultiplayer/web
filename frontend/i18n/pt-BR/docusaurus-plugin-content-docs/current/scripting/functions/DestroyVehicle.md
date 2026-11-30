@@ -21,7 +21,7 @@ Destrói um veículo. Ele desaparecerá instantaneamente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/destroyveh", true) == 0)

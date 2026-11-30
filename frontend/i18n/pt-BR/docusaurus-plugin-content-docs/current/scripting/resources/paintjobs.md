@@ -2,6 +2,7 @@
 title: Paintjobs
 sidebar_label: Paintjobs
 description: "Pinturas que podem ser aplicadas em veículos específicos."
+tags: ["vehicle", "paintjob"]
 ---
 
 

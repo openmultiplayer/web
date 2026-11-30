@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: Креира се експлозија на одређеним координатама.
-tags: []
+tags: ["explosion"]
 ---
 
 ## Опис
@@ -23,7 +23,7 @@ tags: []
 
 ## Primeri
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // Узима позицију играча
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

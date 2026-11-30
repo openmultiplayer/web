@@ -27,7 +27,7 @@ Este întotdeauna numit primul în filterscript-uri, așa că returnarea **0** a
 
 ## Exemple
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Verificați dacă s-a mutat departe
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

@@ -22,7 +22,7 @@ Retorna o [tipo de espectador](../resources/spectatetypes) do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)

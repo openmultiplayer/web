@@ -2,6 +2,7 @@
 title: Modos de Arquivo
 sidebar_label: Modos de Arquivo
 description: Os modos para abrir o arquivo.
+tags: ["file management"]
 ---
 
 :::note

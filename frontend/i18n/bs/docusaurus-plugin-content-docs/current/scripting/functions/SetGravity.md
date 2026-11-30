@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: Postavi gravitaciju za sve igrače.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija uvijek returna (vraća) **1**, čak i kada se neuspješno izvrši a
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Postavi gravitaciju kao na mjesecu
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

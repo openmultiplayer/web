@@ -22,7 +22,7 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // ایجاد متغیر برای ذخیره شناسه پیکاپ بازیکن
 
 public OnPlayerConnect(playerid)

@@ -23,7 +23,7 @@ tags: ["math", "floating-point"]
 
 </div>
 
-```c
+```pawn
 new Float:value;
 
 value = floatabs(47.0); // این مقدار 47.0 برمی‌گردونه

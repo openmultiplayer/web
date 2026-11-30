@@ -21,7 +21,7 @@ tags: ["npc", "车辆", "飞机", "起落架"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclegearstate", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 驾驶飞机时有效
 - 返回由 NPC_SetVehicleGearState 设置的当前起落架状态

@@ -2,7 +2,7 @@
 title: SendClientMessagef
 sidebar_label: SendClientMessagef
 description: این تابع یه پیام فرمت شده با رنگ انتخابی به بازیکن خاص در چت ارسال می‌کنه.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <VersionWarn version='open.mp beta build 6' />
@@ -48,7 +48,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

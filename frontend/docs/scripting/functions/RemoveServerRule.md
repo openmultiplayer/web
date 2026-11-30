@@ -21,7 +21,7 @@ Returns true if the function executed successfully, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 RemoveServerRule("rule");
 ```
 

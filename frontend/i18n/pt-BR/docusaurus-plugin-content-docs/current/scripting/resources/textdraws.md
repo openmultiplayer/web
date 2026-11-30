@@ -2,6 +2,7 @@
 title: Textdraws
 sidebar_label: Textdraws
 description: "Como o nome indica, um textdraw é um texto desenhado na tela de um jogador."
+tags: ["textdraw"]
 ---
 
 
@@ -118,7 +119,7 @@ Ao criar um textdraw, você deve sempre decidir se o textdraw que você vai cria
 
 Um textdraw global é o mais fácil de criar e requer apenas uma variável. Esta variável é necessária para modificar o textdraw e mostrá-lo aos jogadores posteriormente. A declaração para tal textdraw precisa ser uma variável global na maioria dos casos. A variável textdraw também precisa ser prefixada com a tag _Text:_ e deve ser inicializada com o valor _Text:INVALID_TEXT_DRAW_. Se você omitir a inicialização, o textdraw poderá entrar em conflito com outros à medida que você adicionar mais textdraws.
 
-```c
+```pawn
 new Text:gMyText = Text:INVALID_TEXT_DRAW;
 ```
 ### Textdraw por jogador
@@ -131,7 +132,7 @@ Isso pode ser usado para evitar ultrapassar o limite global de textdraws, já qu
 
 Eles também são mais fáceis de gerenciar, pois se destroem automaticamente quando o jogador se desconecta.
 
-```c
+```pawn
 new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 ```
 :::info
@@ -168,7 +169,7 @@ O ID do textdraw criado
 
 Vamos prosseguir com a criação do textdraw:
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 240.0, "Hello World!");
@@ -217,7 +218,7 @@ Esta função não retorna nenhum valor específico.
 
 O playerid é passado por OnPlayerConnect e o desenho de texto ID é armazenado na variável 'gMyText'.
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 320.0, "Hello World!");

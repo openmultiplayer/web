@@ -22,7 +22,7 @@ Retorna o tamanho do contorno do textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

@@ -30,12 +30,12 @@ Cria um ponto de verificação de corrida. Quando o jogador entra, o callback [O
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
 Outro exemplo:
 
-```c
+```pawn
 //do script de filtro de corrida de Yagu, (c) por Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -57,7 +57,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
     }
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

@@ -24,7 +24,7 @@ tags: ["vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

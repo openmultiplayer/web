@@ -2,7 +2,7 @@
 title: NetStats_BytesSent
 sidebar_label: NetStats_BytesSent
 description: Gets the amount of data (in bytes) that the server has sent to the player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ Gets the amount of data (in bytes) that the server has sent to the player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytes_sent"))

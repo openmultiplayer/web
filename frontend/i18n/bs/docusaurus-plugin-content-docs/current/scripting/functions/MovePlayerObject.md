@@ -27,11 +27,11 @@ Vrijeme koje će biti potrebno da se objekt pomakne u milisekundama.
 
 ## Primjeri
 
-```c
+```pawn
 MovePlayerObject(playerid, objectid, 2001.195679, 1547.113892, 10);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

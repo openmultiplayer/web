@@ -2,6 +2,7 @@
 title: "GameText-stijlen"
 sidebar_label: "GameText-stijlen"
 description: GameText-stijlen voor textdraws en gametext.
+tags: ["gametext", "textdraw"]
 ---
 
 Deze pagina behandelt gametext-stijlen en gebruik in textdraws en per-speler gametext. Gebruikt door [GameTextForPlayer](../functions/GameTextForPlayer) en [GameTextForAll](../functions/GameTextForAll).

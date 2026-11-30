@@ -24,7 +24,7 @@ A vida de um jogador é armazenada na variável especificada.
 
 ## Exemplos
 
-```c
+```pawn
 // Define a vida do jogador para 50 se for menor que
 // 50 assim que ele digitar /doctor.
 
@@ -40,7 +40,7 @@ if (strcmp(cmdtext, "/doctor", true) == 0)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

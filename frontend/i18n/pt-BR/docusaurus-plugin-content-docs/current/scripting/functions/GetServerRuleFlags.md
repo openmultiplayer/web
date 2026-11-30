@@ -24,7 +24,7 @@ Retorna os sinalizadores de regras do servidor.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

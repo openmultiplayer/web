@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/boxing", true) == 0)
 {
     SetPlayerFightingStyle(playerid, FIGHT_STYLE_BOXING);
@@ -29,7 +29,7 @@ if (strcmp(cmdtext, "/boxing", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

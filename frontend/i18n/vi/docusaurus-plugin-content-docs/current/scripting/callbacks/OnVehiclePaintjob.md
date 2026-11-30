@@ -21,7 +21,7 @@ Luôn được gọi đầu tiên trong gamemode.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

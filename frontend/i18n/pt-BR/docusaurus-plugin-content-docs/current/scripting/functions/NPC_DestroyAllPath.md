@@ -18,7 +18,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeExit()
 {
     // Obtenha o número de caminhos antes de limpar
@@ -38,7 +38,7 @@ public OnGameModeExit()
 }
 
 ```
-## Notas
+## Bom saber
 
 - Esta função destrói os caminhos ALL no servidor e os caminhos NPCs atualmente seguindo irão parar de se mover
 - Todos os caminhos IDs tornam-se inválidos após esta função ser chamada

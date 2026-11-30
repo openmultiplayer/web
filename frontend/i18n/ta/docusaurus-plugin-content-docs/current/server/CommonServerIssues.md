@@ -1,6 +1,7 @@
 ---
 title: Common Server Issues
 sidebar_label: Common Server Issues
+tags: ["server", "troubleshooting"]
 ---
 
 ## தொடங்கும் போது சர்வர் உடனடியாக செயலிழக்கிறது

@@ -26,7 +26,7 @@ tags: ["actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

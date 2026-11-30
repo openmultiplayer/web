@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Beschreibung
@@ -31,7 +31,7 @@ Die **ID der Klasse** die erstellt wurde.
 
 ## Beispiele
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Spieler können entweder mit dem CJ Skin (0) oder The Truth skin (1) spawnen.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::note
 

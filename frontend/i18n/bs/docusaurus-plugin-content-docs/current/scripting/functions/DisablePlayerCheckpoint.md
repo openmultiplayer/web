@@ -21,7 +21,7 @@ Onemogućava (skriva/uništava) checkpoint postavljenog za igrača. Igrači mogu
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     GivePlayerMoney(playerid, 10000);

@@ -17,7 +17,7 @@ tags: ["npc", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCFinishMove(npcid)
 {
     // 查找所有追踪此 NPC 的玩家
@@ -37,7 +37,7 @@ public OnNPCFinishMove(npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调适用于所有类型的 NPC 移动（步行、跑步、冲刺、驾驶）
 - 当 NPC 到达移动函数设置的目标位置时调用此回调

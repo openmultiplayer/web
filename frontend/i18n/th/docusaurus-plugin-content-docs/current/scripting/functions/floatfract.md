@@ -2,7 +2,7 @@
 title: floatfract
 sidebar_label: floatfract
 description: Get the fractional part of a float.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The fractional part of the float, as a float value.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // returns 0.14159
 ```
 

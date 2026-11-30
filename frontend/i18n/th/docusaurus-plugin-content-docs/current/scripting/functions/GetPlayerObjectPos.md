@@ -2,7 +2,7 @@
 title: GetPlayerObjectPos
 sidebar_label: GetPlayerObjectPos
 description: Get the position of a player object (CreatePlayerObject).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ The object's position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetPlayerObjectPos(playerid, objectid, x, y, z);
 ```

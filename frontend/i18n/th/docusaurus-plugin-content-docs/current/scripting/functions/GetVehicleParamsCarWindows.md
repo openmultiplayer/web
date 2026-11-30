@@ -27,7 +27,7 @@ Allows you to retrieve the current state of a vehicle's windows
 
 The vehicle's windows state is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::note
 

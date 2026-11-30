@@ -13,7 +13,7 @@ tags: ["世界时间"]
 
 ## 示例
 
-```c
+```pawn
 SetWorldTime(12);
 
 printf("当前世界时间：%d", GetWorldTime());

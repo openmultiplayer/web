@@ -26,7 +26,7 @@ tags: ["pickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // یک pickup برای زره ایجاد کنید
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

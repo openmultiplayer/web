@@ -27,7 +27,7 @@ Sempre execurada primeiro nos filterscripts, retorne **0** para impedir que outr
 
 ## Exemplos
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Verifica se o veículo está se movendo para longe
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

@@ -25,7 +25,7 @@ Alterna a colisão da câmera do objeto do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -37,7 +37,7 @@ public OnPlayerObjectMoved(playerid, objectid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

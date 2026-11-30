@@ -23,7 +23,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (strfind(text, "stupid bot") != -1)

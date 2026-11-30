@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     // 在消息前添加玩家ID前缀
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

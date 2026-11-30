@@ -30,7 +30,7 @@ Ele é sempre chamado primeiro em filterscripts, portanto, retornar 1 impede que
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     // Notifique apenas os jogadores que estão rastreando este NPC
@@ -48,7 +48,7 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado antes do dano ser realmente aplicado ao jogador
 - Retornar `false` não impedirá que o dano seja aplicado

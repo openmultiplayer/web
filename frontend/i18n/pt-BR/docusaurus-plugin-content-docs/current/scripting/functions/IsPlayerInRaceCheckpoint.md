@@ -22,7 +22,7 @@ Verifique se o jogador está dentro do ponto de verificação de corrida atual (
 
 ## Exemplos
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

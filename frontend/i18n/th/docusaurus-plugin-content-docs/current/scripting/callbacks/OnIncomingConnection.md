@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Callback นี้ถูกเรียกเมื่อมี IP พยายามเชื่อมต่อมายังเซิร์ฟเวอร์
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## คำอธิบาย
@@ -25,7 +25,7 @@ Callback นี้ถูกเรียกเมื่อมี IP พยาย�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("การเชื่อมต่อผู้เล่นไอดี %i [IP/port: %s:%i]", playerid, ip_address, port);

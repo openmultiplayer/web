@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Włącza animację aktorowi.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -31,7 +31,7 @@ Włącza animację aktorowi.
 
 ## Przykłady
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -42,7 +42,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

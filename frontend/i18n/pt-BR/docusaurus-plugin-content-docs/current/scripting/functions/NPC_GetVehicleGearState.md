@@ -22,7 +22,7 @@ Retorna o estado do trem de pouso da aeronave NPC (LANDING_GEAR_STATE_DOWN ou LA
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclegearstate", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Só funciona quando o NPC está pilotando uma aeronave
 - Retorna o estado atual do trem de pouso definido por NPC_SetVehicleGearState

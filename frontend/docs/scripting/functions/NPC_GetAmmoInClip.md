@@ -21,7 +21,7 @@ Returns the amount of ammunition in the NPC's current weapon clip.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkclip", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the amount of ammunition currently loaded in the weapon's magazine (clip), unlike [NPC_GetAmmo](NPC_GetAmmo), which returns the total ammo the NPC holds.
 - Clip size varies depending on the weapon type.

@@ -22,7 +22,7 @@ Shows a gangzone with the desired color to all players.
 
 ## Examples
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

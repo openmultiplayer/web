@@ -2,7 +2,7 @@
 title: GetModeRestartTime
 sidebar_label: GetModeRestartTime
 description: Gets the delay between loading main scripts, in seconds.
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -17,7 +17,7 @@ Returns the delay as a float value.
 
 ## Examples
 
-```c
+```pawn
 SetModeRestartTime(5.0);
 
 new Float:seconds = GetModeRestartTime();

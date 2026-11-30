@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Bu fonksiyon, oyuncu aracına römork bağladığında çağrılır.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Açıklama
@@ -24,7 +24,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

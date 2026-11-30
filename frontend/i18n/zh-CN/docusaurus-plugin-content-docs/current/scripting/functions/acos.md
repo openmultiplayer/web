@@ -19,7 +19,7 @@ tags: ["数学"]
 
 ## 示例
 
-```c
+```pawn
 // 数值0.500000的反余弦值为60.000000度
 
 public OnGameModeInit()

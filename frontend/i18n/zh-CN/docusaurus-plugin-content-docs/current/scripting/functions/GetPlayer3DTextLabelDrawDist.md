@@ -26,7 +26,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new Float:drawDistance;
@@ -38,7 +38,7 @@ drawDistance = GetPlayer3DTextLabelDrawDist(playerid, playerTextId);
 // drawDistance = 40.0
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

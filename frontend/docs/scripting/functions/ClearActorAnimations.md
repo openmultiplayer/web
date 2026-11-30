@@ -23,7 +23,7 @@ Clear any animations applied to an actor.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

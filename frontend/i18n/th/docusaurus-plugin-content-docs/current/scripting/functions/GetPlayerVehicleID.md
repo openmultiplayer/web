@@ -19,7 +19,7 @@ ID of the vehicle or **0** if not in a vehicle
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //add 10x Nitro if the player is in a car. Might be called on a command.
 new vehicle;
 vehicle = GetPlayerVehicleID(playerid);

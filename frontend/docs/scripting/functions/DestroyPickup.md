@@ -21,7 +21,7 @@ Destroys a pickup created with [CreatePickup](CreatePickup).
 
 ## Examples
 
-```c
+```pawn
 new g_PickupArmour;
 
 // Create a pickup for armor.

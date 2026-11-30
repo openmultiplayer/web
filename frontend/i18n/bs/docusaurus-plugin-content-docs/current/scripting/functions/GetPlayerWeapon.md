@@ -19,7 +19,7 @@ ID igračevog trenutnog oružja. Returna/vraća **-1** ako navedeni igrač ne po
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Provjeri ako je killerid nevažeći igrač (da li je konektovan).
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

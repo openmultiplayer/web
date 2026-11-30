@@ -29,7 +29,7 @@ Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert andere 
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

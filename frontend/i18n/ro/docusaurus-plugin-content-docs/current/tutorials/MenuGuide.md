@@ -1,6 +1,7 @@
 ---
 title: Ghid pentru meniuri
 sidebar_label: Ghid pentru meniuri
+tags: ["tutorial", "menu"]
 ---
 
 Un scurt tutorial care explică modul de utilizare a sistemului de meniuri al jocului. Acest sistem de meniu este diferit de dialogurile SA-MP și reflectă mai bine interfața tradițională a jocului original.
@@ -13,13 +14,13 @@ Meniurile arată foarte complicat și greu de redactat pentru cei mai mulți juc
 
 Mai întâi trebuie să creăm un meniu. Prefixul dinainte este `Menu:` aceasta face ca variabila să fie corectă [etichetata](../scripting/language/Tags). Există diferite tipuri pentru utilizări diferite, cum ar fi "Float:" bool: "Text3D:" etc. Scrieți următorul cod în partea de sus a scriptului:
 
-```c
+```pawn
 new Menu:teleportmenu;
 ```
 
 Bine, am creat variabila pentru a stoca meniul. Acum trebuie să creăm meniul și să atribuim meniului variabila pe care am creat-o. Tastați acest lucru în `OnGameModeInit`:
 
-```c
+```pawn
 teleportmenu = CreateMenu("Teleportmenu", 2, 200.0, 100.0, 150.0, 150.0);
 ```
 
@@ -38,7 +39,7 @@ Acum o explicație despre argumentele [CreateMenu](../scripting/functions/Create
 
 Ok, acum avem meniul, dar avem nevoie de câteva elemente, sub care puteți alege în meniu. Le adăugați sub „CreateMenu” pe care l-am creat mai devreme.
 
-```c
+```pawn
 AddMenuItem(teleportmenu, 0, "LS");
 AddMenuItem(teleportmenu, 0, "LS");
 AddMenuItem(teleportmenu, 0, "SF");
@@ -66,7 +67,7 @@ Explicația pentru [AddMenuItem](../scripting/functions/AddMenuItem):
 
 Bine, acum că am creat un meniu complet cu elemente, ce ar trebui să se întâmple atunci când alegeți un articol? În exemplul nostru, vrem să realizăm un meniu de teleportare, deci ar trebui să fim teleportați în poziția pe care o alegem. Când un jucător selectează un element dintr-un meniu, scriptul apelează callback-ul [OnPlayerSelectedMenuRow](../scripting/callbacks/OnPlayerSelectedMenuRow). Cel mai bun mod de a face acest lucru este să-l faceți cu un comutator, este ca mai multe instrucțiuni if pentru a verifica dacă o variabilă merită anumite valori. Dar mai întâi vrem aceste efecte doar pentru meniul pe care îl dorim, așa că trebuie să creăm o variabilă care să conțină ce meniu privește playerul, acest lucru se face cu `GetPlayerMenu`:
 
-```c
+```pawn
 new Menu:CurrentMenu = GetPlayerMenu(playerid);
 ```
 
@@ -74,7 +75,7 @@ Acum, când cineva selectează ceva din meniu, meniul său va fi salvat în `Cur
 
 Acum trebuie să verificăm dacă meniul pe care l-au selectat este meniul pe care îl dorim:
 
-```c
+```pawn
 public OnPlayerSelectedMenuRow(playerid, row)
 {
     new Menu:CurrentMenu = GetPlayerMenu(playerid);
@@ -88,7 +89,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 
 Acum între aceste paranteze este locul unde se află comutatorul, acest lucru verifică ce element selectat de jucător sau `rând` se poate face cu instrucțiunile `dacă` verificând ce `rând` este, dar `comutatorul` este mult mai simplu mod de a-l scrie.
 
-```c
+```pawn
 if (CurrentMenu == teleportmenu)
 {
     switch (row)
@@ -137,7 +138,7 @@ if (CurrentMenu == teleportmenu)
 
 Acum avem nevoie de o comandă pentru a afișa meniul. Acesta este cel mai ușor pas. Doar o comparație cu `strcmp` și un `ShowMenuForPlayer`. Acest lucru se face în `OnPlayerCommandText`. Sau, dacă aveți deja un procesor de comandă, utilizați-l în schimb pentru a apela `ShowMenuForPlayer`.
 
-```c
+```pawn
 if (strcmp(cmdtext, "/teleport", true) == 0)
 {
     ShowMenuForPlayer(teleportmenu, playerid);

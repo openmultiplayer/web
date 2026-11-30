@@ -36,7 +36,7 @@ The values for the placeholders follow in the exact same order as parameters in 
 
 ## Examples
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -47,7 +47,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

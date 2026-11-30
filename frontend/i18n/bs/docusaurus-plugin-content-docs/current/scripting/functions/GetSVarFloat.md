@@ -2,7 +2,7 @@
 title: GetSVarFloat
 sidebar_label: GetSVarFloat
 description: Dobija float vrijednost server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Float vrijednost navedene varijable poslužitelja. I dalje će vraćati **0** ak
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarFloat("Version", 0.37);
 // ispisati će verziju koju server ima

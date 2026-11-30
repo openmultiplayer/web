@@ -2,7 +2,7 @@
 title: strcat
 sidebar_label: strcat
 description: Ova funkcija spaja dva stringa u odredišni string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Dužina novog odredišnog stringa.
 
 ## Primjeri
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

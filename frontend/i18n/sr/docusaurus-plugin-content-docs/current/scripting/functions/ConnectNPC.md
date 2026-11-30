@@ -20,7 +20,7 @@ tags: ["npc"]
 
 ## Примери
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

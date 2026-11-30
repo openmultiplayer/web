@@ -23,7 +23,7 @@ Timer IDs start at **1**.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Starting timer...");
@@ -37,7 +37,7 @@ public OneSecondTimer()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

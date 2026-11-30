@@ -24,7 +24,7 @@ The vehicle's rotation is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehrot", true) == 0)

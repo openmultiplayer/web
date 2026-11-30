@@ -25,7 +25,7 @@ tags: ["player", "3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("سلام، من اینجا تازه‌وارد هستم!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

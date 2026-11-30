@@ -25,7 +25,7 @@ tags: ["规则"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetServerRule("discord", "discord.gg/samp");
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

@@ -13,7 +13,7 @@ Get the current world time.
 
 ## Examples
 
-```c
+```pawn
 SetWorldTime(12);
 
 printf("Current world time: %d", GetWorldTime());

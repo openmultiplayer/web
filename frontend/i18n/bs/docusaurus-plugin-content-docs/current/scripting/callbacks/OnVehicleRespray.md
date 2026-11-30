@@ -22,7 +22,7 @@ Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje **0** ovdje blokirat
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

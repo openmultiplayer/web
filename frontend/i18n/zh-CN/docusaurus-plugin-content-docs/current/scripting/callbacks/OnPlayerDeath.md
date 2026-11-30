@@ -27,7 +27,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerDeaths[MAX_PLAYERS];
 new PlayerKills[MAX_PLAYERS];
 
@@ -47,7 +47,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

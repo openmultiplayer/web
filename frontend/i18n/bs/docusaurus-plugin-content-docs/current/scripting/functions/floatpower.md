@@ -2,7 +2,7 @@
 title: floatpower
 sidebar_label: floatpower
 description: Daje zadanu vrijednost u potenciju eksponenta.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Rezultat 'vrijednosti' u potenciji 'eksponenta'.
 
 ## Primjeri
 
-```c
+```pawn
 printf("2 do snage 8 je% f", floatpower(2.0, 8.0));
 // Result: 256.0
 ```

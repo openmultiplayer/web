@@ -27,7 +27,7 @@ Die vehicleID des erstellten Fahrzeug (zwischen 1 und MAX_VEHICLES).
 
 ## Beispiele
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Fügt einen Sultan zum Spiel hinzu

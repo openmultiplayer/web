@@ -22,7 +22,7 @@ Fecha um arquivo. Os arquivos devem sempre ser fechados quando o script não pre
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 
@@ -43,7 +43,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

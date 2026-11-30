@@ -31,7 +31,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

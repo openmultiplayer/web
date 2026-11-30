@@ -20,7 +20,7 @@ tags: ["math", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5, Float:Number2 = 2; // دو float تعریف میکنه، Number1 (5) و Number2 (2)

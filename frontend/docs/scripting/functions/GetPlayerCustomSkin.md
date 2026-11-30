@@ -21,7 +21,7 @@ The custom skin id that was specified in [AddCharModel](AddCharModel) **newid**.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/customskin", true))

@@ -29,7 +29,7 @@ ID од новокреираног 3D label-а, или `INVALID_3DTEXT_ID` ак�
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

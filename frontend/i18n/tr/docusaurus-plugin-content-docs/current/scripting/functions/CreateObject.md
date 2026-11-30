@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Obje oluşturma.
-tags: []
+tags: ["object"]
 ---
 
 ## Açıklama
@@ -22,7 +22,7 @@ Oyun dünyası üzerinde obje oluşturma.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Obje, varsayılan görüş mesafesinde oluşturulacaktır.
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

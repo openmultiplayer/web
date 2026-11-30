@@ -2,7 +2,7 @@
 title: Path Nodes
 sidebar_label: Path Nodes
 description: "Documentação do sistema do nó de caminho GTA SA"
-tags: [nodes, paths, ai, navigation, vehicles, pedestrians]
+tags: ["node", "path", "navigation", "vehicle", "pedestrians"]
 ---
 
 

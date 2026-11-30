@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Adds a new custom simple object model for download.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -33,7 +33,7 @@ Adds a new custom simple object model for download. The model files will be stor
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // This wall only renders from 9:00 am to 6:00 pm
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

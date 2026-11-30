@@ -28,7 +28,7 @@ ID novokreiranog 3D Text Labela, ili INVALID_3DTEXT_ID ako je dostignut **Player
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmd, "/playerlabel", true) == 0)
 {
     new
@@ -41,7 +41,7 @@ if (strcmp(cmd, "/playerlabel", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

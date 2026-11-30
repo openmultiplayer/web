@@ -21,7 +21,7 @@ tags: ["动画"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsValidAnimationLibrary("PED"))
 {
     // 动画库有效

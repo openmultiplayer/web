@@ -21,7 +21,7 @@ Indexul rândului la care a fost adăugat acest element.
 
 ## Exemple
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

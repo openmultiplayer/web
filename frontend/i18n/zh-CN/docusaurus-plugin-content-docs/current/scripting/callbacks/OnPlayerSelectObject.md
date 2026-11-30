@@ -29,7 +29,7 @@ tags: ["玩家", "物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("玩家 %d 选择了物体 %d", playerid, objectid);

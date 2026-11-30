@@ -23,7 +23,7 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new
     Text3D:gVehicle3dText[MAX_VEHICLES], // Creating the TextLabel for later use
     gVehicleId;

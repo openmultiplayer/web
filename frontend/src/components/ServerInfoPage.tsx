@@ -13,7 +13,7 @@ import { formatElapsed } from "@site/src/lib/time";
 import { weatherInfo, type WeatherKind } from "@site/src/lib/weather";
 import { ServerAllData } from "@site/src/types";
 import Layout from "@theme/Layout";
-import React, { useEffect, useState, type ReactNode } from "react";
+import React, { useEffect, useRef, useState, type ReactNode } from "react";
 import type { IconType } from "react-icons";
 import { FaDiscord, FaUserGroup } from "react-icons/fa6";
 import {
@@ -425,14 +425,47 @@ const AddressBox = ({ address }: { address: string }) => {
   );
 };
 
-// samp:// hands the address to the launcher. The page can't tell whether it opened,
-// so a small card wishes a good game and points to the launcher if nothing happened.
+// How long to wait for omp:// to take focus away before trying samp:// instead.
+const PROTOCOL_FALLBACK_MS = 1500;
+
+// omp:// hands the address to the open.mp launcher. A browser can't report whether a
+// protocol link opened anything, so if the page keeps focus (no handler, no "open app?"
+// prompt) we retry with samp://, which the legacy SA-MP client also handles. A small
+// card wishes a good game and points to the launcher if nothing happened.
 const JoinButton = ({ data, address }: { data: ServerAllData; address: string }) => {
   const [joined, setJoined] = useState(false);
+  const cancelFallback = useRef<(() => void) | null>(null);
+
+  useEffect(() => () => cancelFallback.current?.(), []);
+
+  const join = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    // Let modified clicks (new tab, copy link) behave like a normal link.
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    setJoined(true);
+    cancelFallback.current?.();
+
+    const stop = () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("blur", stop);
+      document.removeEventListener("visibilitychange", onHidden);
+      cancelFallback.current = null;
+    };
+    const onHidden = () => document.visibilityState === "hidden" && stop();
+    const timer = window.setTimeout(() => {
+      stop();
+      window.location.href = `samp://${address}`;
+    }, PROTOCOL_FALLBACK_MS);
+
+    window.addEventListener("blur", stop);
+    document.addEventListener("visibilitychange", onHidden);
+    cancelFallback.current = stop;
+    window.location.href = `omp://${address}`;
+  };
 
   return (
     <>
-      <a href={`samp://${address}`} className="button button--primary server-join" onClick={() => setJoined(true)}>
+      <a href={`omp://${address}`} className="button button--primary server-join" onClick={join}>
         <FiPlay aria-hidden="true" />
         <Translate id="serverInfo.join" description="Button that opens the game and joins the server">Join</Translate>
       </a>
@@ -449,8 +482,8 @@ const JoinButton = ({ data, address }: { data: ServerAllData; address: string })
           onClose={() => setJoined(false)}
         >
           <p className="omp-modal-text">
-            <Translate id="serverInfo.joined.body" description="Shown after pressing Join, while the launcher opens">
-              Your launcher should be opening the game now. See you in San Andreas!
+            <Translate id="serverInfo.joined.opening" description="Shown after pressing Join, while the launcher opens">
+              Your launcher should be opening the game now.
             </Translate>
           </p>
           <dl className="server-joined">
@@ -463,8 +496,22 @@ const JoinButton = ({ data, address }: { data: ServerAllData; address: string })
           </dl>
           <p className="omp-modal-note">
             <Translate
-              id="serverInfo.joined.noLauncher"
-              description="Shown after pressing Join. {link} links to the launcher download page."
+              id="serverInfo.joined.didntWork"
+              description="Shown after pressing Join. {retry} opens the server with samp:// instead."
+              values={{
+                retry: (
+                  <a href={`samp://${address}`}>
+                    <Translate id="serverInfo.joined.retry" description="Link that retries joining through samp://">Click here</Translate>
+                  </a>
+                ),
+              }}
+            >
+              {"Didn't work? {retry} to try again."}
+            </Translate>
+            <br />
+            <Translate
+              id="serverInfo.joined.download"
+              description="Shown after pressing Join, under the retry line. {link} links to the launcher download page."
               values={{
                 link: (
                   <Link to="/downloads/launcher" onClick={() => setJoined(false)}>
@@ -473,7 +520,7 @@ const JoinButton = ({ data, address }: { data: ServerAllData; address: string })
                 ),
               }}
             >
-              {"Nothing happened? Joining from here needs the {link}."}
+              {"Still nothing? You may need the {link}."}
             </Translate>
           </p>
         </Modal>

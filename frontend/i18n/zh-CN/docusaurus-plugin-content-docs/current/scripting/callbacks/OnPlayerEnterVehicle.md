@@ -23,7 +23,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,7 +33,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

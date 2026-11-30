@@ -19,7 +19,7 @@ tags: ["administration", "ip address"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UnBlockIpAddress("127.0.0.1");

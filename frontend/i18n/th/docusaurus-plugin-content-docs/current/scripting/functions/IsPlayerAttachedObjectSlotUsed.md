@@ -2,7 +2,7 @@
 title: IsPlayerAttachedObjectSlotUsed
 sidebar_label: IsPlayerAttachedObjectSlotUsed
 description: Check if a player has an object attached in the specified index (slot).
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ Check if a player has an object attached in the specified index (slot).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

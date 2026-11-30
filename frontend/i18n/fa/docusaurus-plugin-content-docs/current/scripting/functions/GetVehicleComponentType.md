@@ -19,7 +19,7 @@ ID slot کامپوننت مشخص شده یا **-1** اگه کامپوننت ن�
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new

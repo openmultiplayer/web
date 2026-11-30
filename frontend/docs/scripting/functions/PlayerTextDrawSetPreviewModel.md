@@ -23,7 +23,7 @@ Sets a player textdraw 3D preview sprite of a specified model ID.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

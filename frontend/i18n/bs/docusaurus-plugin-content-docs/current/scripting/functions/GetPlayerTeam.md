@@ -23,7 +23,7 @@ Dobij ID tima u kojem je igrač.
 
 ## Primjeri
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

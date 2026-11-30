@@ -28,7 +28,7 @@ The actor's position is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

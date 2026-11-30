@@ -19,7 +19,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[4] = "250";
 new iValue = strval(string); // 此时iValue的值为250
 ```

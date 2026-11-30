@@ -23,7 +23,7 @@ Returns the new point ID in the node.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcchangenode ", true, 15))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The NPC must be currently playing a node before changing
 - The target node must be opened with `NPC_OpenNode` first

@@ -2,6 +2,7 @@
 title: Status de Conexão
 sidebar_label: Status de Conexão
 description: Status de conexão usado por NetStats_ConnectionStatus.
+tags: ["network monitoring"]
 ---
 
 ## Descrição

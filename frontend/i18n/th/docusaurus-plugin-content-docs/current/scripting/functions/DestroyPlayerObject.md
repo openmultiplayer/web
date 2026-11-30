@@ -2,7 +2,7 @@
 title: DestroyPlayerObject
 sidebar_label: DestroyPlayerObject
 description: Destroy a player-object created using CreatePlayerObject.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

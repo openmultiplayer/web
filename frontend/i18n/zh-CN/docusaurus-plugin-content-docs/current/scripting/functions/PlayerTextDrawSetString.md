@@ -22,7 +22,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 new pVehicleHealthTimer[MAX_PLAYERS];
 
@@ -67,7 +67,7 @@ public UpdateVehicleHealthTextDraw(playerid)
 */
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

@@ -19,7 +19,7 @@ The ID of the seat the player is in. -1 is not in vehicle, 0 is the driver, 1 is
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/myseat", true) == 0)
 {
     new szString[14], iSeat = GetPlayerVehicleSeat(playerid);

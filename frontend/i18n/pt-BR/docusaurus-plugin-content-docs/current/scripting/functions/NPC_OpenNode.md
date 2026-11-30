@@ -22,7 +22,7 @@ Retorna `true` se o nó foi aberto com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcopennode ", true, 13))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Nó IDs varia de 0 a 63
 - Os nós devem ser abertos antes que NPCs possa usá-los para navegação

@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Dodaje do pobrania nowy obiekt.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -29,7 +29,7 @@ Dodaje nowy niestandardowy obiekt do pobrania. Pliki modelu będą przechowywane
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Ta ściana będzie renderowana tylko pomiędzy 09:00, a 18:00
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

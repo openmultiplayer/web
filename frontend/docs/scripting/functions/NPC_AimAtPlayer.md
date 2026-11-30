@@ -32,7 +32,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hostile", true))
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The NPC will continuously track the player's movement while aiming
 - If the target player disconnects or becomes invalid, the NPC will stop aiming/shooting

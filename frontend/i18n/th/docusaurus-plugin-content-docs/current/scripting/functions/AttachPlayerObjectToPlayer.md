@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToPlayer
 sidebar_label: AttachPlayerObjectToPlayer
 description: The same as AttachObjectToPlayer but for objects which were created for player.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -27,11 +27,11 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 AttachPlayerObjectToPlayer(objectplayer, objectid, attachplayer, 1.5, 0.5, 0, 0, 1.5, 2);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -1,6 +1,7 @@
 ---
 title: "Lichaamsdelen"
 sidebar_label: "Lichaamsdelen"
+tags: ["player", "damage"]
 ---
 
 :::info

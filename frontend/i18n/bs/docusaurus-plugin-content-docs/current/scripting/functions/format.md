@@ -2,7 +2,7 @@
 title: format
 sidebar_label: format
 description: Formatira string tako da sadrži varijable i druge stringove unutar njega.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -40,7 +40,7 @@ Po želji možete staviti broj između `%` i slovo koda rezerviranog mjesta. Ova
 
 ## Primjeri
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "Broj je %i.", number);  //-> The number is 42.
@@ -49,13 +49,13 @@ format(result, sizeof(result), "Ovo je %s koji sadrži broj %i.", string, number
 // Ovo je jednostavna poruka koja sadrži broj 42.
 ```
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "Vaš rezultat je: %d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFFFFFFAA, string);
 ```
 
-```c
+```pawn
 new hour, minute, second, string[32];
 gettime(hour, minute, second);
 
@@ -63,13 +63,13 @@ format(string, sizeof(string), "Vrijeme je %02d:%02d:%02d.", hour, minute, secon
 SendClientMessage(playerid, -1, string);
 ```
 
-```c
+```pawn
 new string[35];
 format(string, sizeof(string), "43% mojih majica je crno.", "%%");
 SendClientMessage(playerid, 0xFFFFFAA, string);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

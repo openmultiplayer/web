@@ -22,7 +22,7 @@ tags: ["游戏文本"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 此示例在玩家死亡后，为所有玩家显示白色大字体的"[玩家昵称] 已死亡"
@@ -41,7 +41,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

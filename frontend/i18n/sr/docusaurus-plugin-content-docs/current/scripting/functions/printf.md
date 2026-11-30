@@ -38,7 +38,7 @@ tags: ["console"]
 
 ## Примери
 
-```c
+```pawn
 new number = 42;
 printf("Број је %d.", number);  // Број је 42.
 
@@ -49,7 +49,7 @@ new character = 64;
 printf("Ја сам %c кући", character); // Ја сам @ кући
 ```
 
-## Напомене
+## Добро је знати
 
 :::warning
 

@@ -17,7 +17,7 @@ Returns the amount of running timers.
 
 ## Examples
 
-```c
+```pawn
 printf("Running timers: %d", CountRunningTimers());
 ```
 

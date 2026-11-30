@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: یه مرگ رو به 'killfeed' سمت راست صفحه برای همه بازیکنا اضافه می‌کنه.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## توضیحات
@@ -27,7 +27,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -35,7 +35,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

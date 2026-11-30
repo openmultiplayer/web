@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Ova funkcija kreira 'statični' pickup u igru.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripcija
@@ -26,7 +26,7 @@ Ova funkcija kreira 'statični' pickup u igru. Ovi pickup-ovi podržavaju oružj
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Kreiraj pickup za armor armor
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

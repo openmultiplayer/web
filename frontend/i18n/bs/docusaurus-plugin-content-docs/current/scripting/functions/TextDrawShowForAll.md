@@ -21,7 +21,7 @@ Prikazuje textdraw svim igračima.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: textId = TextDrawCreate(100.0, 100.0, "Zdravo!");
 TextDrawShowForAll(textId);
 ```

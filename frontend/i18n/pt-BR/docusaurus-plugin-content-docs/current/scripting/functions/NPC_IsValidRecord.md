@@ -22,7 +22,7 @@ Retorna `true` se a gravação for válida e carregada, caso contrário, `false`
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidrecord ", true, 18))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - A gravação deve ser carregada com NPC_LoadRecord antes de se tornar válida
 - Gravações inválidas não podem ser usadas para reprodução

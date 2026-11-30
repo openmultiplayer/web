@@ -22,7 +22,7 @@ Returns the box color of the player-textdraw.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

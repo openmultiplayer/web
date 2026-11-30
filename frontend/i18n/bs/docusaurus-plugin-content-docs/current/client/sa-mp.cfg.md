@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: sa-mp konfiguracioni fajl klijenta.
+tags: ["client", "configuration"]
 ---
 
 ## Deskripcija

@@ -32,7 +32,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Example
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

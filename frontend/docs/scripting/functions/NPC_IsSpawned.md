@@ -21,7 +21,7 @@ Returns `true` if the NPC is spawned, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkspawned", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This is different from [NPC_IsValid](NPC_IsValid), which checks if the NPC exists
 

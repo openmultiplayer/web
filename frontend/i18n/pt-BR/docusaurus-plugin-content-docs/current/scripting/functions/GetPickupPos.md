@@ -27,7 +27,7 @@ Obtém as coordenadas de uma coleta.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

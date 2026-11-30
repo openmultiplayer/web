@@ -21,7 +21,7 @@ It is always called first in gamemode so returning 0 there blocks other filtersc
 
 ## Examples
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

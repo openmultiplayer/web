@@ -2,7 +2,7 @@
 title: DestroyPlayerObject
 sidebar_label: DestroyPlayerObject
 description: Destrói um objeto de jogador (player-object) criado usando CreatePlayerObject.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descrição
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

@@ -2,6 +2,7 @@
 title: "Binário"
 sidebar_label: "Binário"
 description: Uma análise aprofundada sobre binário e operadores bit a bit.
+tags: ["tutorial", "pawn", "binary"]
 ---
 
 ## Créditos
@@ -14,7 +15,7 @@ Binário é um sistema numeral que usa dois símbolos únicos para representar n
 
 **Decimal (base 10)**
 
-```c
+```pawn
 0
 1
 2
@@ -33,7 +34,7 @@ Binário é um sistema numeral que usa dois símbolos únicos para representar n
 
 **Binário (Base 2)**
 
-```c
+```pawn
 0 //0
 1 //1
 10 //2
@@ -56,7 +57,7 @@ Olhando ambos os sistemas lado a lado, você notará que eles se comportam exata
 
 **Decimal (base 10)**
 
-```c
+```pawn
 13
 
 //que é igual a
@@ -74,7 +75,7 @@ Olhando ambos os sistemas lado a lado, você notará que eles se comportam exata
 
 **Binário (base 2)**
 
-```c
+```pawn
 1101
 
 //que é igual a
@@ -94,19 +95,19 @@ Podemos ver pelo exemplo anterior que se um bit está definido como 0, podemos i
 
 Aqui estão 12 potências de 2 do topo da minha cabeça:
 
-```c
+```pawn
 4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1
 ```
 
 Se você não sabe nada sobre trabalhar com potências, isso provavelmente não faz sentido algum para você. Uma potência é um número multiplicado por si mesmo x vezes. Com essa informação em mente, a lista anterior de potências provavelmente faz mais sentido; bem, com exceção do 1. Você pode estar curioso sobre por que 2 elevado à potência de 0 dá um resultado de 1, tudo o que posso dizer sobre isso é que simplesmente é assim.
 
-```c
+```pawn
 2^1 = 2, 2^3 = 4, 2^4 = 8
 ```
 
 Podemos ver que quando nos movemos para a direita, nosso valor anterior é multiplicado por 2; então é seguro assumir que quando nos movemos para a esquerda, nosso novo valor é apenas o número anterior dividido por 2. Com isso em mente, você pode ver como podemos acabar com 2 elevado à potência zero igual a 1. Se isso não for satisfatório o suficiente, tenho certeza de que você pode encontrar mais provas em **\*\***. Dito tudo isso, vamos dar uma olhada em um exemplo final, e vamos torná-lo um pouco complicado!
 
-```c
+```pawn
 111011001011111000 //242424
 
 //Lembre-se, ignore os bits que não estão ligados.
@@ -149,7 +150,7 @@ A maioria das linguagens de programação permite diferentes tipos de dados que 
 
 Você já notou que quando um inteiro em pawn fica muito alto ele se transforma em um negativo? Este "wrap" (volta) é devido a você ultrapassar o valor máximo em pawn que é:
 
-```c
+```pawn
 2^31 - 1 //Potência, não exclusivo bit a bit. Além disso, o -1 é porque contamos o 0 (há 2.147.483.648 valores, mas isso é com 0, então tecnicamente 2.147.483.647 é o máximo).
 
 //que é igual a
@@ -167,7 +168,7 @@ Antes de mostrar alguns valores negativos, preciso explicar como os valores nega
 
 Vamos dar uma olhada em alguns valores negativos enquanto esta ideia ainda está na sua cabeça:
 
-```c
+```pawn
 11111111111111111111111111111111 //todos os 32 bits ligados
 
 //é igual a
@@ -195,7 +196,7 @@ Veja, todos os números negativos são simplesmente o número positivo original 
 
 A partir disso, podemos ver que o intervalo de números em pawn é na verdade:
 
-```c
+```pawn
 −2^31 até +2^31 − 1
 ```
 
@@ -220,7 +221,7 @@ Operadores binários permitem que você manipule bits individuais de um padrão 
 
 Um AND binário simplesmente pega o AND lógico dos bits em cada posição de um número em forma binária. Isso soa um pouco confuso, então vamos dar uma olhada em ação!
 
-```c
+```pawn
 1100 //12
 &
 0100 //4
@@ -230,7 +231,7 @@ Um AND binário simplesmente pega o AND lógico dos bits em cada posição de um
 
 Isso foi um pouco fácil, vamos dar uma olhada em um mais difícil:
 
-```c
+```pawn
 10111000 //184
 &
 01001000 //72
@@ -246,7 +247,7 @@ Olhando os exemplos deve te dar uma boa ideia do que este operador faz. Ele comp
 
 OR bit a bit funciona quase exatamente da mesma forma que AND bit a bit. A única diferença entre os dois é que OR bit a bit precisa apenas que um dos dois padrões de bits tenha um bit ligado para que o resultado tenha o mesmo bit ligado. Vamos dar uma olhada em alguns exemplos!
 
-```c
+```pawn
 1100 //12
 |
 0100 //4
@@ -256,7 +257,7 @@ OR bit a bit funciona quase exatamente da mesma forma que AND bit a bit. A únic
 
 Vamos dar uma olhada em mais um exemplo.
 
-```c
+```pawn
 10111000 //184
 |
 01001000 //72
@@ -270,7 +271,7 @@ Acho que isso é bastante auto-explicativo, se qualquer um dos números tem um b
 
 Este operador é um pouco semelhante ao operador OR bit a bit, mas há uma pequena diferença. Vamos olhar o mesmo exemplo usado na seção OR bit a bit, e ver se você consegue identificar a diferença.
 
-```c
+```pawn
 1100 //12
 ^
 0100 //4
@@ -280,7 +281,7 @@ Este operador é um pouco semelhante ao operador OR bit a bit, mas há uma peque
 
 e finalmente:
 
-```c
+```pawn
 10111000 //184
 ^
 01001000 //72
@@ -292,7 +293,7 @@ e finalmente:
 
 Este operador inverte cada bit no padrão de bits, transformando todos os 1's em 0's e vice-versa.
 
-```c
+```pawn
 ~0
 =
 11111111111111111111111111111111 //-1
@@ -324,7 +325,7 @@ O deslocamento de bits faz exatamente o que você imaginaria que faz; ele desloc
 
 Todos os bits em um número são deslocados x vezes para a direita ao usar este operador. Vamos dar uma olhada rápida em um exemplo simples.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>
 2
@@ -336,7 +337,7 @@ Todos os bits em um número são deslocados x vezes para a direita ao usar este 
 
 Você pode ver pelo exemplo anterior que cada bit se moveu para a direita em dois lugares, e dois zeros foram adicionados no lado esquerdo como preenchimento. Esses dois zeros são na verdade o valor do MSB (Most significant bit - Bit mais significativo) e são muito importantes quando se trata de deslocamento de inteiros com sinal. A razão pela qual o MSB é usado como preenchimento é para mantermos o sinal do número que está sendo deslocado. Vamos dar uma olhada no mesmo exemplo, exceto que vamos torná-lo negativo.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>
 2
@@ -352,7 +353,7 @@ Claramente isso se comporta exatamente da mesma forma que o exemplo anterior, ex
 
 Este é o oposto exato do operador de deslocamento aritmético à direita. Ele desloca todos os bits em um número para a esquerda x vezes. Vamos olhar um exemplo.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 <<
 2
@@ -364,7 +365,7 @@ Este é o oposto exato do operador de deslocamento aritmético à direita. Ele d
 
 A única diferença entre o deslocamento aritmético à esquerda e à direita (além da direção do deslocamento) seria a maneira como ele lida com o preenchimento. Com o deslocamento aritmético à direita, o preenchimento é o valor do MSB (Bit mais significativo), mas com o deslocamento aritmético à esquerda o valor é apenas 0. Isso ocorre porque não há informações relevantes como o sinal de um número para rastrear.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 <<
 2
@@ -382,7 +383,7 @@ Viu? Mesmo que o preenchimento seja sempre 0, o sinal do número ainda é mantid
 
 Este é o inverso do deslocamento aritmético à esquerda. A melhor maneira de descrevê-lo seria um híbrido entre os dois deslocamentos aritméticos. Vamos dar uma olhada em ação!
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>>
 2
@@ -394,7 +395,7 @@ Este é o inverso do deslocamento aritmético à esquerda. A melhor maneira de d
 
 Os bits no número 8 foram deslocados 2 vezes para a direita. Então, como isso é diferente do deslocamento aritmético à direita? A resposta é o preenchimento. Com o deslocamento aritmético à direita, o preenchimento é o valor do MSB, mas com o deslocamento lógico à direita o preenchimento é apenas 0 (assim como é com o deslocamento aritmético à esquerda). Isso significa que ele não manterá o sinal do número, e nosso resultado será sempre positivo. Para provar isso, vamos deslocar um número negativo!
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>>
 2

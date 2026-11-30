@@ -2,6 +2,7 @@
 title: "Scripting: Tags"
 sidebar_label: "Scripting: Tags"
 description: Um guia sobre Tags, o recurso semelhante a tipos da linguagem Pawn que oferece segurança ao trabalhar com valores de diferentes propósitos.
+tags: ["pawn", "language"]
 ---
 
 ## Introdução
@@ -12,7 +13,7 @@ Existem dois tipos de tags: tags fortes (usam letra maiúscula) e tags fracas (u
 
 Um exemplo simples:
 
-```c
+```pawn
 new
     File:myfile = fopen("file.txt", io_read);
 myFile += 4;
@@ -24,7 +25,7 @@ A função `fopen` retorna um valor com tag `File:`; não há problema porque es
 
 Como dito, uma tag forte começa com letra maiúscula. Exemplos em SA:MP:
 
-```c
+```pawn
 Float:
 File:
 Text:
@@ -32,7 +33,7 @@ Text:
 
 Elas não podem ser misturadas com outros tipos e sempre geram aviso quando você tenta fazer isso:
 
-```c
+```pawn
 new
     Float:myFloat,
     File:myFile,
@@ -51,7 +52,7 @@ myBlank = myFloat; // _: (nenhuma) = Float:, aviso "tag mismatch"
 
 Uma tag fraca se comporta quase como uma tag forte, mas o compilador não gera aviso quando o destino não tem tag e a origem é uma tag fraca. Compare o código com tag forte e com tag fraca: o primeiro gera aviso, o segundo não.
 
-```c
+```pawn
 new
     Strong:myStrong,
     weak:myWeak,
@@ -63,13 +64,13 @@ myNone = myWeak; // Sem aviso
 
 O inverso não é verdadeiro:
 
-```c
+```pawn
 myWeak = myNone; // Aviso
 ```
 
 Isso também vale para funções: chamar uma função cujo parâmetro é sem tag passando uma variável com tag fraca não gera aviso:
 
-```c
+```pawn
 new
     weak:myWeak;
 MyFunction(myWeak);
@@ -84,7 +85,7 @@ MyFunction(myVar)
 
 Mas chamar uma função que espera um parâmetro etiquetado (fraco ou forte) com um valor sem tag gera aviso. Exemplos de tags fracas usados em SA:MP, ainda que pouco conhecidos, incluem:
 
-```c
+```pawn
 bool:
 filemode:
 floatround_method:
@@ -96,7 +97,7 @@ floatround_method:
 
 Declarar uma variável com tag é simples: basta escrever a tag; não é necessário defini-la antes, embora isso seja possível e útil em alguns casos (veremos mais à frente):
 
-```c
+```pawn
 new
     Mytag:myVariable;
 ```
@@ -107,7 +108,7 @@ Declarar com uma tag existente permite usar essa variável com as funções e op
 
 Criar uma função que recebe ou retorna uma tag também é simples: prefixe a parte relevante com o tipo desejado, por exemplo:
 
-```c
+```pawn
 Float:GetValue(File:fHnd, const name[])
 {
     ...
@@ -122,7 +123,7 @@ Operadores como `+`, `==`, `>` etc. podem ser sobrecarregados para tags diferent
 
 Um operador é igual a uma função normal, mas com o nome `operator(**símbolo**)`, onde (**símbolo**) é o operador que você quer sobrescrever. Os operadores válidos são:
 
-```c
+```pawn
 +
 -
 =
@@ -142,7 +143,7 @@ Um operador é igual a uma função normal, mas com o nome `operator(**símbolo*
 
 Operadores como `\`, `*`, `=` etc. já são tratados automaticamente. Operadores como `&` não podem ser sobrecarregados. Você também pode sobrescrever o mesmo operador várias vezes com combinações diferentes de tags. Exemplo:
 
-```c
+```pawn
 stock Float:operator=(Mytag:oper)
 {
     return float(_:oper);
@@ -151,7 +152,7 @@ stock Float:operator=(Mytag:oper)
 
 Se adicionar isso ao código e fizer:
 
-```c
+```pawn
 new
     Float:myFloat,
     Mytag:myTag;
@@ -165,13 +166,13 @@ Você não verá mais o aviso do compilador porque agora o operador `=` para o c
 
 No exemplo de sobrecarga acima, a linha funcional foi:
 
-```c
+```pawn
 return float(_:oper);
 ```
 
 Esse é um exemplo de sobrescrita de tag: o `_:` antes de `oper` indica ao compilador que ignore o fato de a variável ter tag `Mytag:` e a trate como `_:` (sem tag). A função `float` aplica a tag a um número comum, então precisa receber um número sem tag. No exemplo consideramos que `Mytag` armazena um inteiro comum, mas é necessário cuidado com a sobrescrita; o código a seguir gera resultados estranhos:
 
-```c
+```pawn
 new
     Float:f1,
     Float:f2 = 4.0;

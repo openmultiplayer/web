@@ -2,7 +2,7 @@
 title: fmatch
 sidebar_label: fmatch
 description: Pronađite naziv datoteke koji odgovara uzorku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Pronađite naziv datoteke koji odgovara uzorku.
 
 Tačno(**true**) na uspjehu, netačno(**false**) na neuspjehu.
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

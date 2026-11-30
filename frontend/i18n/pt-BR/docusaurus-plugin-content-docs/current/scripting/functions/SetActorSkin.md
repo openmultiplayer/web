@@ -25,7 +25,7 @@ Defina a pele do ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

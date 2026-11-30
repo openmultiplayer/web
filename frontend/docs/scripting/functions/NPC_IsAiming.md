@@ -21,7 +21,7 @@ Returns `true` if the NPC is aiming, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkaiming", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true when the NPC is actively aiming at a target
 - Use this to check if an NPC is in combat mode

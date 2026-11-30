@@ -20,7 +20,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 SetVehicleParamsSirenState(vehicleid, true);
 ```
 

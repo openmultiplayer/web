@@ -19,7 +19,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCDeath(npcid, killerid, WEAPON:reason)
 {
     printf("[NPC] NPC %d 死亡（击杀者：%d，武器：%d）", npcid, killerid, _:reason);
@@ -46,7 +46,7 @@ public OnNPCDeath(npcid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 如果 NPC 死亡不是由玩家造成的，`killerid` 参数将为 `INVALID_PLAYER_ID`
 - `reason` 参数包含导致死亡的武器 ID（未知/其他原因为 255）

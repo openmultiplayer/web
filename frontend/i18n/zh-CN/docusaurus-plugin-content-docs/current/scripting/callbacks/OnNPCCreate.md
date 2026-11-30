@@ -17,7 +17,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCCreate(npcid)
 {
     printf("[NPC] NPC %d 已创建", npcid);
@@ -34,7 +34,7 @@ public OnNPCCreate(npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调在 NPC 创建后立即调用，但在其生成之前
 - NPC 需要使用 `NPC_Spawn` 生成才能在游戏世界中可见

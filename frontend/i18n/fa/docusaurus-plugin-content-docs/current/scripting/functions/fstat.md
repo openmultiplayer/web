@@ -27,7 +27,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     size,
     timestamp,

@@ -1,6 +1,7 @@
 ---
 title: Modovi Kamere
 sidebar_label: Modovi Kamere
+tags: ["camera"]
 ---
 
 ## Deskripcija

@@ -20,7 +20,7 @@ o número de mensagens que o jogador recebeu no último segundo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgpersec"))

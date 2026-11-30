@@ -21,7 +21,7 @@ Returns the vehicle health as a float value, or 0.0 if the NPC is not in a vehic
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehealth", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## Notes
+## Good to know
 
 - Returns 0.0 if the NPC is not in a vehicle
 - Vehicle health typically ranges from 0.0 to 1000.0

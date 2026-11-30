@@ -2,7 +2,7 @@
 title: AttachObjectToPlayer
 sidebar_label: AttachObjectToPlayer
 description: Przyczepia obiekt do gracza.
-tags: ["player"]
+tags: ["object", "player"]
 ---
 
 ## Opis
@@ -26,7 +26,7 @@ Ta funkcja zawsze zwraca **0**.
 
 ## Przykłady
 
-```c
+```pawn
 new gMyObject;
 gMyObject = CreateObject(19341, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
 AttachObjectToPlayer(gMyObject, playerid, 1.5, 0.5, 0.0, 0.0, 1.5, 2);

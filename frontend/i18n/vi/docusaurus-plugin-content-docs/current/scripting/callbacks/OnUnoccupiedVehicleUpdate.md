@@ -28,7 +28,7 @@ Callback này được gọi khi client của người chơi cập nhật/sync v
 
 ## Ví dụ
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Kiểm tra nếu xe đã di chuyển xa
@@ -42,7 +42,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::warning
 

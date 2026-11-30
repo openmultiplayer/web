@@ -28,7 +28,7 @@ The ID of the newly created **Player** 3D Text Label, or INVALID_3DTEXT_ID if th
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmd, "/playerlabel", true) == 0)
 {
     new PlayerText3D:playertextid;
@@ -39,7 +39,7 @@ if (strcmp(cmd, "/playerlabel", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

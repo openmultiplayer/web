@@ -18,7 +18,7 @@ Esse callback é chamado quando um NPC termina de se mover para seu destino.
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCFinishMove(npcid)
 {
     // Encontre todos os jogadores rastreando este NPC
@@ -37,7 +37,7 @@ public OnNPCFinishMove(npcid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado para todos os tipos de movimento do NPC (caminhar, correr, sprintar, dirigir)
 - É chamado quando NPC atinge a posição alvo definida pelas funções de movimento

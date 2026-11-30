@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Dodaje novi prilagođen/custom prost model objekta za preuzimanje.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -33,7 +33,7 @@ Dodaje novi prilagođen/custom prost [model objekta](CreateObject) za preuzimanj
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Ovaj zid se pojavljuje samo od 9:00 am do 6:00 pm
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

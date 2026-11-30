@@ -1,6 +1,7 @@
 ---
 title: Listas de Explosões
 sidebar_label: Listas de Explosões
+tags: ["explosion"]
 ---
 
 :::info

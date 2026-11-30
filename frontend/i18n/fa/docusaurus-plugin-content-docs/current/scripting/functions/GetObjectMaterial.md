@@ -32,7 +32,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new objectid = CreateObject(19371, 978.71143, -925.25708, 42.63720,   0.00000, 0.00000, 2.00000);
 SetObjectMaterial(objectid, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
 

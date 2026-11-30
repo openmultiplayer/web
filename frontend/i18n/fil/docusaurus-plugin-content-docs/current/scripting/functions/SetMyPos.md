@@ -21,7 +21,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Example
 
-```c
+```pawn
 SetMyPos(0.0, 0.0, 3.0);
 ```
 

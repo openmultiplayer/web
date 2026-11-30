@@ -24,7 +24,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -48,7 +48,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意要点
+## 须知
 
 :::tip
 

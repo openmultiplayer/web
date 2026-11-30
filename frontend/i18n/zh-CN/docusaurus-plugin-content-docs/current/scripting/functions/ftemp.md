@@ -11,7 +11,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 创建临时文件流
 new File:t_handle = ftemp();
 
@@ -95,7 +95,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

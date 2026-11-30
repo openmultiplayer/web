@@ -23,7 +23,7 @@ tags: ["字符串"]
 
 ## 示例
 
-```c
+```pawn
 new string[17];
 new pstring[17 char] = !"Hi, how are you?";
 strunpack(string, pstring);  // 解包已压缩字符串

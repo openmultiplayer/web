@@ -40,7 +40,7 @@ The array (`a`) and string (`s`) specifiers are unusable in SA-MP. Passing array
 
 ## Examples
 
-```c
+```pawn
 SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 // EndAntiSpawnKill - The function that will be called
 // 5000 - 5000 MS (5 seconds). This is the interval. The timer will be called after 5 seconds.
@@ -53,7 +53,7 @@ SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 
 **Implementation:**
 
-```c
+```pawn
 // The event callback (OnPlayerSpawn) - we will start a timer here
 public OnPlayerSpawn(playerid)
 {
@@ -83,7 +83,7 @@ public EndAntiSpawnKill(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

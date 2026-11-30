@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Faça o jogador usar espingardas de cano serrado com uma só mão.
@@ -30,7 +30,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

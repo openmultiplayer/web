@@ -30,7 +30,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

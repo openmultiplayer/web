@@ -21,7 +21,7 @@ tags: ["npc", "武器", "换弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkreloading", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在实际换弹动画期间返回 true
 - 弹夹中弹药耗尽时自动换弹

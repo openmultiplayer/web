@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Ovaj callback se poziva kada se filterskripta stopirala.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Ovaj callback se poziva kada se filterskripta stopirala. Poziva se samo unutar f
 
 ## Primjeri
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

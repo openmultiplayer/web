@@ -19,7 +19,7 @@ Obtém a velocidade do trem.
 
 ## Exemplos
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 new Float:speed = GetVehicleTrainSpeed(vehicleid);

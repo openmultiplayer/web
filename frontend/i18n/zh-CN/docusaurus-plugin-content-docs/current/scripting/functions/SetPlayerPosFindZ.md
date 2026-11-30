@@ -24,11 +24,11 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

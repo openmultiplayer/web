@@ -19,7 +19,7 @@ Retorna 1 se o handle do conjunto de resultados é válido, caso contrário 0.
 
 ## Exemplos
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -38,7 +38,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>

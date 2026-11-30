@@ -17,7 +17,7 @@ tags: ["player", "administration"]
 
 این تابع همیشه **1** برمی‌گردونه، حتی اگه اجرای تابع موفق نباشه (بازیکن مشخص شده وجود نداره).
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
@@ -27,7 +27,7 @@ tags: ["player", "administration"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay only needs to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

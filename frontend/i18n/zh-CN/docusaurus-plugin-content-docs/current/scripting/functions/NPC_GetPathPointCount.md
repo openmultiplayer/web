@@ -21,7 +21,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointcount", true))
@@ -55,7 +55,7 @@ public ValidatePathBeforeUse(pathid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若路径无效或为空则返回 0
 

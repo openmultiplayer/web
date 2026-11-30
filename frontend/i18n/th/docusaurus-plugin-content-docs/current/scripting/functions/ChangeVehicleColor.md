@@ -23,7 +23,7 @@ Change a vehicle's primary and secondary colors.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Change the primary color to black and the secondary color to white
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

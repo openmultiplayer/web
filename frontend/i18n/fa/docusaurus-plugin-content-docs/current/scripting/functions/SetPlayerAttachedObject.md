@@ -33,7 +33,7 @@ tags: ["player", "object", "attachment"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 3, 1609, 2); // ye turtle ro be sar e player vasl mikone, dar slot 3
@@ -45,7 +45,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

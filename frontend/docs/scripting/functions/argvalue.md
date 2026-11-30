@@ -19,7 +19,7 @@ Get the number of arguments passed to the script (those after **--**).
 
 **true** - the argument was found with value, **false** - it wasn't.
 
-## Notes
+## Good to know
 
 Separate parameters also count for the index here.
 

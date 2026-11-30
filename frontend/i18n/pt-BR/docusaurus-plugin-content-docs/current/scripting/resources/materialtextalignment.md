@@ -2,6 +2,7 @@
 title: Alinhamentos de Texto de Material
 sidebar_label: Alinhamentos de Texto de Material
 description: Uma lista de alinhamentos de texto de material.
+tags: ["object", "material"]
 ---
 
 :::info

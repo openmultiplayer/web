@@ -623,7 +623,7 @@
   height: 1.375rem;
   padding: 0 0.35rem;
   border: 0;
-  border-radius: 4px;
+  border-radius: var(--omp-radius-small);
   background: var(--omp-primary);
   color: #fff;
   font-family: inherit;
@@ -1580,8 +1580,1401 @@ a.omp-blog-author:hover {
   background: var(--omp-item);
 }
 
-.theme-admonition {
+/* Docs fill the width beside the sidebar: content starts right next to it and the
+   "On this page" list sits at the right edge, at a fixed width. Docusaurus would
+   centre both in a 1320px container instead, leaving gaps on wide screens. */
+main[class*="docMainContainer"] > .container {
+  max-width: none;
+  margin-left: 0;
+}
+
+/* With "Edit this page" gone (src/theme/EditThisPage), post and docs footers can be left
+   with only empty rows; drop them so they don't leave a gap. */
+.theme-doc-footer:not(:has(a, time, .theme-tags)),
+article > footer:not(:has(a, time, .theme-tags)) {
+  display: none;
+}
+
+/* The right column every docs page has (src/theme/DocItem/Layout): "On this page" and
+   the page's actions, sticky while reading. */
+.omp-doc-container header + *,
+.omp-doc-container article > :first-child {
+  margin-top: 0;
+}
+
+/* min-width: 0 lets wide tables and code scroll inside the column instead of pushing
+   the right column onto its own line */
+.omp-doc-main {
+  min-width: 0;
+}
+
+@media (min-width: 997px) {
+  .omp-doc-rail {
+    flex: 0 0 15rem;
+    max-width: 15rem;
+  }
+}
+
+@media (max-width: 996px) {
+  .omp-doc-rail {
+    display: none;
+  }
+}
+
+/* Pages without headings: the column only on wide screens, where the content has room
+   to spare and would otherwise stretch */
+@media (max-width: 1699px) {
+  .omp-doc-rail--actions {
+    display: none;
+  }
+}
+
+/* The page actions under the content: shown exactly where the right column isn't */
+.omp-doc-actions-below {
+  display: none;
+  margin-top: 2.5rem;
+}
+
+.omp-doc-actions-below > :not(:last-child) {
+  margin-bottom: 1.25rem;
+}
+
+/* Under the content it looks just like the desktop column, below a separator */
+.omp-doc-actions-below {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--omp-line);
+}
+
+/* Docusaurus hides its desktop contents list under 997px; here it is the phone's */
+.omp-doc-toc-below [class*="tableOfContents"] {
+  display: block;
+}
+
+
+
+@media (max-width: 996px) {
+  .omp-doc-actions-below {
+    display: block;
+  }
+}
+
+@media (max-width: 1699px) {
+  .omp-doc-actions-below--wide {
+    display: block;
+  }
+}
+
+
+
+
+
+.omp-doc-rail-inner {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 1rem);
+  display: grid;
+  max-height: calc(100vh - var(--ifm-navbar-height) - 2rem);
+  gap: 1rem;
+  overflow-y: auto;
+}
+
+/* The contents list scrolls with the column instead of being sticky on its own */
+.omp-doc-rail-inner .table-of-contents,
+.omp-doc-rail-inner [class*="tableOfContents"],
+.omp-doc-actions-below .table-of-contents,
+.omp-doc-actions-below [class*="tableOfContents"] {
+  position: static;
+  max-height: none;
+  overflow: visible;
+}
+
+.omp-doc-actions {
+  padding: 0.75rem 0 0 0.75rem;
+  border-left: 1px solid var(--ifm-toc-border-color);
+}
+
+.omp-doc-rail-inner > :first-child:not(.omp-doc-actions) + .omp-doc-actions {
+  padding-top: 0.75rem;
+  border-top: 0;
+}
+
+.omp-doc-actions-title {
+  margin: 0 0 0.4rem;
+  color: var(--omp-faint);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.omp-doc-actions ul {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.omp-doc-actions a,
+.omp-doc-actions button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: none;
+  color: var(--omp-muted);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.omp-doc-actions a:hover,
+.omp-doc-actions button:hover {
+  background: var(--omp-item);
+  color: var(--omp-ink);
+  text-decoration: none;
+}
+
+.omp-doc-actions svg {
+  flex: none;
+  color: var(--omp-faint);
+}
+
+/* Text stays at a readable line length however wide the page gets; tables, code blocks
+   and images use the full width. */
+.theme-doc-markdown > :is(p, ul, ol, dl, blockquote, h2, h3, h4, h5, h6, .theme-admonition, details) {
+  max-width: 50rem;
+}
+
+/* Tables in docs and blog posts: one framed block, a tinted header, compact rows.
+   Infima makes them display: block with overflow, so wide ones scroll sideways;
+   the scrollbar stays visible so that's discoverable. */
+.markdown table {
+  /* As wide as its columns need, up to the page width (then it scrolls), so the frame
+     never stretches past the last column */
+  width: max-content;
+  max-width: 100%;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 0;
   border-radius: var(--omp-radius);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  scrollbar-color: var(--omp-button) transparent;
+  scrollbar-width: thin;
+}
+
+.markdown table thead tr {
+  background: var(--omp-item);
+}
+
+.markdown table tr {
+  border: 0;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.5rem 0.6rem;
+  border: 0;
+  border-bottom: 1px solid var(--omp-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown table th {
+  color: var(--omp-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.markdown table tbody tr:nth-child(2n) {
+  background: color-mix(in srgb, var(--omp-item) 55%, transparent);
+}
+
+.markdown table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.markdown table tbody tr:hover {
+  background: var(--omp-item);
+}
+
+/* Docs Introduction (src/components/DocsIntro): where to start, as cards */
+.omp-docs-intro {
+  margin: 1.5rem 0 2.5rem;
+  container-type: inline-size;
+}
+
+.omp-docs-intro-counts {
+  margin: 0 0 1rem;
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+}
+
+.omp-docs-intro-counts strong {
+  color: var(--omp-ink);
+}
+
+/* Two by two, a row of four when there's room, one column on phones: never 3 + 1 */
+.omp-docs-intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@container (min-width: 72rem) {
+  .omp-docs-intro-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 34rem) {
+  .omp-docs-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.omp-docs-intro-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+}
+
+.omp-docs-intro-icon {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.9rem;
+  place-items: center;
+  border-radius: var(--omp-radius);
+  background: color-mix(in srgb, var(--omp-accent) 16%, transparent);
+  color: var(--omp-accent);
+  font-size: 1.2rem;
+}
+
+.markdown .omp-docs-intro-title {
+  margin: 0 0 0.35rem;
+  color: var(--omp-ink);
+  font-size: 1.125rem;
+  font-weight: 800;
+}
+
+.omp-docs-intro-copy {
+  margin: 0 0 0.9rem;
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.omp-docs-intro-links {
+  display: grid;
+  gap: 0.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown .omp-docs-intro-links li {
+  margin: 0;
+}
+
+.omp-docs-intro-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 -0.5rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: var(--omp-radius-small);
+  color: var(--omp-ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.omp-docs-intro-links a:hover {
+  background: var(--omp-row);
+  color: var(--omp-accent);
+  text-decoration: none;
+}
+
+.omp-docs-intro-links svg {
+  flex: none;
+  color: var(--omp-faint);
+  transition: transform 150ms ease;
+}
+
+.omp-docs-intro-links a:hover svg {
+  color: var(--omp-accent);
+  transform: translateX(2px);
+}
+
+/* Docs Introduction tools: a compact grid of links, three across when there's room */
+.markdown .omp-docs-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  /* As wide as the cards above it, past the text's readable line length */
+  max-width: none;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 1100px) {
+  .markdown .omp-docs-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .markdown .omp-docs-tools {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.markdown .omp-docs-tools li {
+  margin: 0;
+}
+
+.omp-docs-tool {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: 100%;
+  padding: 0.75rem 0.875rem;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+  color: var(--omp-ink);
+}
+
+.omp-docs-tool:hover {
+  background: var(--omp-row);
+  color: var(--omp-ink);
+  text-decoration: none;
+}
+
+.omp-docs-tool-icon {
+  display: grid;
+  flex: none;
+  width: 2.125rem;
+  height: 2.125rem;
+  place-items: center;
+  border-radius: var(--omp-radius-small);
+  background: color-mix(in srgb, var(--omp-accent) 16%, transparent);
+  color: var(--omp-accent);
+  font-size: 1rem;
+}
+
+.omp-docs-tool-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  gap: 0.1rem;
+}
+
+.omp-docs-tool-name {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.omp-docs-tool-copy {
+  color: var(--omp-muted);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.omp-docs-tool-arrow {
+  flex: none;
+  color: var(--omp-faint);
+  transition: transform 150ms ease;
+}
+
+.omp-docs-tool:hover .omp-docs-tool-arrow {
+  color: var(--omp-accent);
+  transform: translateX(2px);
+}
+
+/* FAQ (src/components/Faq): each section's questions as one framed list, every
+   answer shown, under the section's ordinary ## heading. Full width, like the cards on
+   the docs Introduction. */
+.omp-faq {
+  margin-top: 1.5rem;
+}
+
+.omp-faq-group {
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+}
+
+.omp-faq-item {
+  padding: 1.125rem 1.25rem 1.25rem;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+.omp-faq-item + .omp-faq-item {
+  border-top: 1px solid var(--omp-line);
+}
+
+/* Linked to directly (#question-slug): a bar in the accent colour marks it */
+.omp-faq-item:target {
+  box-shadow: inset 3px 0 0 var(--omp-accent);
+}
+
+.markdown .omp-faq-question {
+  margin: 0 0 0.4rem;
+  color: var(--omp-ink);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.omp-faq-answer {
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.omp-faq-answer > :last-child {
+  margin-bottom: 0;
+}
+
+.omp-faq-answer p,
+.omp-faq-answer ul,
+.omp-faq-answer ol {
+  margin-bottom: 0.6rem;
+}
+
+.omp-faq-answer pre {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.omp-faq-help-icon {
+  display: grid;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: var(--omp-radius-small);
+  background: color-mix(in srgb, var(--omp-accent) 16%, transparent);
+  color: var(--omp-accent);
+  font-size: 1.05rem;
+}
+
+.omp-faq-help {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: var(--omp-radius);
+  background: color-mix(in srgb, var(--omp-accent) 7%, var(--omp-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--omp-accent) 28%, transparent);
+}
+
+.omp-faq-help-text {
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+
+.omp-faq-help-text strong {
+  display: block;
+  color: var(--omp-ink);
+}
+
+.markdown .omp-faq-help-text p {
+  margin: 0.15rem 0 0;
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+}
+
+.omp-faq-help-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.omp-faq-help-links .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Text for screen readers only */
+.omp-visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Vehicle IDs (src/components/VehicleBrowser): search, category filters, card grid */
+.omp-vehicles {
+  margin-top: 1.5rem;
+}
+
+.omp-vehicles-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+}
+
+.omp-vehicles-search {
+  display: flex;
+  height: 2.75rem;
+  flex: 1 1 22rem;
+  max-width: 32rem;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0 0.5rem 0 0.9rem;
+  border-radius: var(--omp-radius);
+  background: var(--omp-input);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+  color: var(--omp-faint);
+}
+
+.omp-vehicles-search:focus-within {
+  box-shadow: inset 0 0 0 2px var(--omp-accent);
+}
+
+.omp-vehicles-search input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  background: none;
+  color: var(--omp-ink);
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+}
+
+.omp-vehicles-search input::placeholder {
+  color: var(--omp-faint);
+}
+
+.omp-vehicles-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.omp-vehicles-search button {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: none;
+  color: var(--omp-muted);
+  cursor: pointer;
+}
+
+.omp-vehicles-search button:hover {
+  background: var(--omp-row);
+  color: var(--omp-ink);
+}
+
+.markdown .omp-vehicles-count {
+  margin: 0;
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+}
+
+.omp-vehicles-count strong {
+  color: var(--omp-ink);
+}
+
+.omp-vehicles-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.omp-vehicles-categories button {
+  display: inline-flex;
+  height: 2.1rem;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: var(--omp-item);
+  color: var(--omp-muted);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.omp-vehicles-categories button span {
+  color: var(--omp-faint);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.omp-vehicles-categories button:hover {
+  background: var(--omp-row);
+  color: var(--omp-ink);
+}
+
+.omp-vehicles-categories button[aria-pressed="true"] {
+  background: var(--omp-primary);
+  color: #fff;
+}
+
+.omp-vehicles-categories button[aria-pressed="true"] span {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.omp-vehicles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown .omp-vehicles-grid > li {
+  margin: 0;
+}
+
+.omp-vehicle {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+}
+
+/* The card's border is a layer on top, so the photo can't cover its upper half;
+   it lets clicks through to the card's link and ID button */
+.omp-vehicle::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+  content: "";
+  pointer-events: none;
+  transition: box-shadow 150ms ease;
+}
+
+.omp-vehicle-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 204 / 125;
+  background: #5b6470;
+  object-fit: cover;
+}
+
+.omp-vehicle-body {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.75rem 0.85rem 0.85rem;
+}
+
+.omp-vehicle-head {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.markdown .omp-vehicle-name {
+  overflow: hidden;
+  margin: 0;
+  color: var(--omp-ink);
+  font-size: 1rem;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The name's link covers the whole card; the ID button stays clickable on top of it */
+.omp-vehicle-name a {
+  color: inherit;
+}
+
+.omp-vehicle-name a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.omp-vehicle-name a:hover {
+  text-decoration: none;
+}
+
+.omp-vehicle:hover::after {
+  box-shadow: inset 0 0 0 1px var(--omp-accent);
+}
+
+.omp-vehicle:hover .omp-vehicle-name {
+  color: var(--omp-accent);
+}
+
+.omp-vehicle:has(.omp-vehicle-name a:focus-visible) {
+  outline: 2px solid var(--omp-accent);
+  outline-offset: 2px;
+}
+
+.omp-vehicle-name a:focus-visible {
+  outline: none;
+}
+
+.omp-vehicle-id {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  height: 1.7rem;
+  flex: none;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 0.5rem;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: color-mix(in srgb, var(--omp-accent) 16%, transparent);
+  color: var(--omp-accent);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.omp-vehicle-id svg {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.omp-vehicle-id:hover {
+  background: color-mix(in srgb, var(--omp-accent) 26%, transparent);
+}
+
+.omp-vehicle-id--copied {
+  background: color-mix(in srgb, #30a46c 20%, transparent);
+  color: #30a46c;
+}
+
+.markdown .omp-vehicle-category {
+  margin: 0;
+  color: var(--omp-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.omp-vehicle-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.9rem;
+  margin: 0;
+  padding: 0;
+  color: var(--omp-muted);
+  font-size: 0.8125rem;
+  list-style: none;
+}
+
+.markdown .omp-vehicle-facts li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+}
+
+.omp-vehicle-facts svg {
+  color: var(--omp-faint);
+}
+
+.omp-vehicle-model {
+  justify-self: start;
+  font-size: 0.75rem;
+}
+
+/* Skins: portrait photos on a soft backdrop, narrower cards */
+.omp-skins-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr));
+}
+
+.omp-skin-photo-frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0.75rem 0.5rem 0;
+  background: linear-gradient(color-mix(in srgb, var(--omp-accent) 10%, var(--omp-item)), var(--omp-item));
+}
+
+.omp-skin-photo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 11rem;
+  object-fit: contain;
+}
+
+.omp-skin-badge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--omp-radius-small);
+  background: var(--omp-primary);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+
+/* Skin names can be long ("Barry "Big Bear" Thorne [Thin]"): two lines instead of cutting */
+.markdown .omp-skin-name {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.omp-vehicle--skin .omp-vehicle-head {
+  align-items: flex-start;
+}
+
+.omp-skin-id {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+/* A solid badge, readable over any skin */
+.omp-skin-id .omp-vehicle-id {
+  background: var(--omp-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.omp-skin-id .omp-vehicle-id:hover {
+  background: var(--omp-row);
+}
+
+/* Phones: two cards per row keeps the 204px photos sharp, and the categories become one
+   row that swipes sideways instead of filling the first screen */
+@media (max-width: 600px) {
+  .omp-vehicles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .omp-vehicle-body {
+    padding: 0.6rem 0.65rem 0.7rem;
+  }
+
+  .omp-vehicle-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .omp-vehicles-categories {
+    flex-wrap: nowrap;
+    margin-right: -1rem;
+    margin-left: -1rem;
+    padding: 0 1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .omp-vehicles-categories::-webkit-scrollbar {
+    display: none;
+  }
+
+  .omp-vehicles-categories button {
+    flex: none;
+  }
+}
+
+.markdown .omp-vehicles-empty {
+  padding: 2rem 1rem;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+  color: var(--omp-muted);
+  text-align: center;
+}
+
+/* ID browsers (src/components/IdBrowser): weapons, interiors, map icons, pickups,
+   sounds and SA-MP objects. They reuse the vehicle browser's toolbar, filters and cards
+   above; these rules add icon tiles, a copyable code line and compact rows. */
+
+/* One section per category, each with its heading and count */
+.omp-idb-section + .omp-idb-section {
+  margin-top: 1.75rem;
+}
+
+.markdown .omp-idb-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0 0 0.65rem;
+  color: var(--omp-ink);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.omp-idb-section-title span {
+  color: var(--omp-faint);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.omp-idb-select {
+  width: 100%;
+  max-width: 22rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Only cards that link somewhere light up on hover */
+.omp-idb .omp-vehicle:not(.omp-idb-card--link):hover::after {
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+}
+
+.omp-idb .omp-vehicle:not(.omp-idb-card--link):hover .omp-vehicle-name {
+  color: var(--omp-ink);
+}
+
+/* Every card in a grid is the same size: rows share one height, names take at most
+   two lines and notes three, with the full text on hover */
+.omp-idb .omp-vehicles-grid {
+  grid-auto-rows: 1fr;
+}
+
+.markdown .omp-idb-name {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.markdown .omp-vehicle .omp-idb-notes {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.omp-idb-grid--icons {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+}
+
+.omp-idb-icon-frame {
+  position: relative;
+  display: grid;
+  height: 5.5rem;
+  place-items: center;
+  background: var(--omp-row);
+}
+
+.omp-idb-icon {
+  width: auto;
+  height: 3rem;
+  /* Map icons are 16px GIFs: scale them up crisp, not blurred */
+  image-rendering: pixelated;
+}
+
+.omp-idb-death {
+  height: 1.25rem;
+  vertical-align: middle;
+}
+
+.omp-idb-noid {
+  flex: none;
+  color: var(--omp-faint);
+}
+
+/* A constant or a ready snippet, copied with one click. Above the card's stretched
+   link, like the ID button. */
+.omp-idb-code {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: var(--omp-row);
+  color: var(--omp-muted);
+  text-align: left;
+  cursor: pointer;
+}
+
+.omp-idb-code code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--omp-ink);
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.omp-idb-code svg {
+  flex: none;
+  margin-top: 0.15rem;
+}
+
+.omp-idb-code:hover {
+  color: var(--omp-accent);
+}
+
+.omp-idb-code--copied,
+.omp-idb-code--copied:hover {
+  color: #30a46c;
+}
+
+/* One line in warning colour under the name: says what goes wrong without a hover */
+.markdown .omp-idb-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin: 0;
+  color: #8a5e00;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.omp-idb-warning svg {
+  flex: none;
+  margin-top: 0.1rem;
+}
+
+[data-theme="dark"] .markdown .omp-idb-warning {
+  color: #f5c045;
+}
+
+.markdown .omp-idb-notes {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--omp-muted);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+/* Sounds, objects and animations: hundreds of entries without pictures, as one framed
+   list with a line per entry: ID, name and a short description, details at the end */
+.markdown .omp-idb-rows {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+  list-style: none;
+}
+
+.markdown .omp-idb-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0.5rem 0.85rem;
+}
+
+.markdown .omp-idb-row + .omp-idb-row {
+  border-top: 1px solid var(--omp-line);
+}
+
+.omp-idb-row:hover {
+  background: var(--omp-row);
+}
+
+.omp-idb-row .omp-vehicle-id {
+  min-width: 4.5rem;
+  justify-content: space-between;
+}
+
+.omp-idb-row-main {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.75rem;
+}
+
+.omp-idb-row-name {
+  display: inline-flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.5rem;
+  color: var(--omp-ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.omp-idb-row-name a {
+  color: inherit;
+}
+
+.omp-idb-row-name a:hover {
+  text-decoration: none;
+}
+
+/* The name's link covers the whole row, like on the cards; the ID and copy buttons
+   and links in the notes stay clickable on top of it */
+.omp-idb-row-name a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.omp-idb-row:has(.omp-idb-row-name a):hover .omp-idb-row-name {
+  color: var(--omp-accent);
+}
+
+.omp-idb-row:has(.omp-idb-row-name a:focus-visible) {
+  outline: 2px solid var(--omp-accent);
+  outline-offset: -2px;
+}
+
+.omp-idb-row-name a:focus-visible {
+  outline: none;
+}
+
+.omp-idb-row-prefix {
+  color: var(--omp-faint);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.omp-idb-row-desc {
+  display: inline-flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  color: var(--omp-muted);
+  font-size: 0.875rem;
+}
+
+.markdown .omp-idb-row-desc .omp-idb-notes {
+  display: inline;
+  font-size: inherit;
+}
+
+.omp-idb-row-aside {
+  flex: none;
+  color: var(--omp-faint);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.omp-idb-copycode {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 1.9rem;
+  height: 1.9rem;
+  flex: none;
+  place-items: center;
+  border: 0;
+  border-radius: var(--omp-radius-small);
+  background: none;
+  color: var(--omp-faint);
+  cursor: pointer;
+}
+
+.omp-idb-copycode:hover {
+  background: color-mix(in srgb, var(--omp-accent) 16%, transparent);
+  color: var(--omp-accent);
+}
+
+.omp-idb-copycode--copied,
+.omp-idb-copycode--copied:hover {
+  color: #30a46c;
+}
+
+@media (max-width: 600px) {
+  .omp-idb-row-aside {
+    display: none;
+  }
+}
+
+/* Code blocks: a thin frame in the site's radius; colours in src/lib/prismThemes.ts */
+.theme-code-block {
+  border-radius: var(--omp-radius);
+  box-shadow: inset 0 0 0 1px var(--omp-line), var(--ifm-global-shadow-lw);
+  overflow: hidden;
+}
+
+.theme-code-block pre {
+  border-radius: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* Titles (```c title="example.pwn") as a quiet header strip */
+.theme-code-block [class*="codeBlockTitle"] {
+  border-bottom: 1px solid var(--omp-line);
+  background: color-mix(in srgb, var(--omp-ink) 4%, var(--prism-background-color));
+  color: var(--omp-muted);
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+/* Copy and wrap stay faintly visible, so touch screens can reach them too */
+.theme-code-block [class*="buttonGroup"] button {
+  border-color: var(--omp-line);
+  border-radius: var(--omp-radius-small);
+  background: var(--prism-background-color);
+  opacity: 0.55;
+}
+
+.theme-code-block:hover [class*="buttonGroup"] button {
+  opacity: 0.8;
+}
+
+.theme-code-block [class*="buttonGroup"] button:hover,
+.theme-code-block [class*="buttonGroup"] button:focus-visible {
+  opacity: 1;
+}
+
+/* Highlighted lines (```c {3-4}) */
+.theme-code-block-highlighted-line {
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+  background: color-mix(in srgb, var(--omp-accent) 14%, transparent);
+  box-shadow: inset 3px 0 0 var(--omp-accent);
+}
+
+/* Markdown admonitions use the Notice card (src/theme/Admonition/Layout), tinted
+   softly in their kind's colour: a faint wash and border, the icon and title in full. */
+/* .omp-notice sets a plain background further down; both classes outrank it */
+.omp-notice.omp-admonition {
+  --tone: var(--omp-faint);
+  margin: 1.5rem 0;
+  background: color-mix(in srgb, var(--tone) 7%, var(--omp-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 28%, transparent);
+}
+
+.omp-admonition .omp-notice-icon,
+.omp-admonition .omp-admonition-title {
+  color: var(--tone);
+}
+
+.omp-admonition.omp-notice--note {
+  --tone: var(--omp-muted);
+  background: var(--omp-item);
+  box-shadow: inset 0 0 0 1px var(--omp-line);
+}
+
+.omp-admonition.omp-notice--note .omp-admonition-title {
+  color: var(--omp-ink);
+}
+
+.omp-admonition.omp-notice--info {
+  --tone: var(--omp-accent);
+}
+
+.omp-admonition.omp-notice--tip {
+  --tone: #2a8a5c;
+}
+
+.omp-admonition.omp-notice--warning {
+  --tone: #b07800;
+}
+
+.omp-admonition.omp-notice--danger {
+  --tone: #d1343a;
+}
+
+[data-theme="dark"] .omp-admonition.omp-notice--tip {
+  --tone: #4cc38a;
+}
+
+[data-theme="dark"] .omp-admonition.omp-notice--warning {
+  --tone: #f5c045;
+}
+
+[data-theme="dark"] .omp-admonition.omp-notice--danger {
+  --tone: #ff6369;
+}
+
+[data-theme="dark"] .omp-admonition {
+  background: color-mix(in srgb, var(--tone) 9%, var(--omp-surface));
+}
+
+[data-theme="dark"] .omp-admonition.omp-notice--note {
+  background: var(--omp-item);
+}
+
+/* Docusaurus' default titles are lowercase words ("warning"); only start them capitalised */
+.omp-admonition-title {
+  text-transform: none;
+}
+
+.omp-admonition-title::first-letter {
+  text-transform: uppercase;
+}
+
+.omp-admonition-content {
+  color: var(--omp-muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.omp-admonition-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* Lists keep only enough indent for their bullets, so they line up with the icon
+   instead of floating far from it */
+.omp-admonition-content :is(ul, ol) {
+  margin-bottom: 0.5rem;
+  padding-left: 1.1rem;
+}
+
+.omp-admonition-content li + li {
+  margin-top: 0.2rem;
+}
+
+.omp-admonition-content p {
+  margin-bottom: 0.5rem;
+}
+
+.omp-admonition-content code {
+  background: var(--omp-row);
+}
+
+.omp-admonition-content pre code {
+  background: none;
 }
 
 .pagination-nav__link {
@@ -1901,7 +3294,7 @@ a.omp-blog-author:hover {
   min-width: 0;
 }
 
-.omp-notice-text strong {
+.omp-notice-text > strong {
   display: block;
   margin-bottom: 0.2rem;
   font-size: 0.9375rem;

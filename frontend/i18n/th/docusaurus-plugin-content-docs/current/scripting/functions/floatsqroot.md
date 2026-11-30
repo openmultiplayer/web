@@ -2,7 +2,7 @@
 title: floatsqroot
 sidebar_label: floatsqroot
 description: Calculates the square root of given value.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -19,11 +19,11 @@ The square root of the input value, as a float.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 floatsqroot(25.0); // Returns 5, because 5x5 = 25
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -1,6 +1,7 @@
 ---
 title: Уобичајени проблеми са клијентом
 sidebar_label: Уобичајени проблеми са клијентом
+tags: ["client", "troubleshooting"]
 ---
 
 ### Добијате грешку "San Andreas cannot be found" (San Andreas није пронађен).

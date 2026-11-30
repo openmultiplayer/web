@@ -26,7 +26,7 @@ Fungsi ini membandingkan kedua string untuk mengecek apakah mereka sama.
 
 ## Contoh
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -47,7 +47,7 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 #endif
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 
