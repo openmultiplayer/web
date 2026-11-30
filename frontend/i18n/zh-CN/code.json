@@ -1795,5 +1795,17 @@
   "skins.additionalHint": {
     "message": "于 SA-MP 0.3.7 RC3 新增，旧版客户端没有",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "faq.help.title": {
+    "message": "还是没解决？",
+    "description": "Title of the card at the end of the FAQ"
+  },
+  "faq.help.copy": {
+    "message": "去社区问问吧。说明你尝试过什么、收到了什么报错，通常很快就能得到帮助。",
+    "description": "Text of the card at the end of the FAQ"
+  },
+  "faq.help.forum": {
+    "message": "论坛",
+    "description": "Button to the open.mp forum"
   }
 }
