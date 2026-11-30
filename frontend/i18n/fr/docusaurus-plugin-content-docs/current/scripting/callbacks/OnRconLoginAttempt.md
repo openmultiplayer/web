@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: Cette callback est appelée lorsque quelqu'un tente de se connecte en RCON, avec succès ou pas.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Paramètres
@@ -21,7 +21,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //Si le mot de passe est incorrect
@@ -42,7 +42,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: Menambahkan sebuah simpel objek model untuk diunggah.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -27,7 +27,7 @@ Menambahkan model simpel kustom objek diunggah. Model file bawaanya terletak pad
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Perlu diketahui
 
 :::note
 

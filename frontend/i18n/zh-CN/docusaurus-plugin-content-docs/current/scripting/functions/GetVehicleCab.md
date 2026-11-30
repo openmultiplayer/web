@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new cabId = GetVehicleCab(vehicleid);
 ```
 

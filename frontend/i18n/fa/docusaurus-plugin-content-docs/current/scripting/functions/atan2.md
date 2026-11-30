@@ -26,7 +26,7 @@ tags: ["math"]
 
 ## مثال‌ها
 
-```c
+```pawn
 //The arc tangent for (x=-10.000000, y=10.000000) is 135.000000 degrees.
 
 public OnGameModeInit()

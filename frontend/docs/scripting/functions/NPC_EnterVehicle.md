@@ -24,7 +24,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcenterbike ", true, 14))
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | Back-right passenger         |
 | 4+  | Passenger seats (coach etc.) |
 
-## Notes
+## Good to know
 
 - The NPC will try to reach the vehicle door, using the specified movement type, before entering
 - If the seat is occupied, the NPC may not be able to enter

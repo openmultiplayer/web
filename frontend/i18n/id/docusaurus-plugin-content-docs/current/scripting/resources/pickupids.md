@@ -2,6 +2,7 @@
 id: pickupids
 title: ID Pickup
 description: Informasi tentang ID Pickup
+tags: ["pickup"]
 ---
 
 :::note

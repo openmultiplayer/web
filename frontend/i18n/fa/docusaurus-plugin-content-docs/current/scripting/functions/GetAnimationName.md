@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: کتابخونه/اسم انیمیشن رو برای index مشخص شده می‌گیره.
-tags: []
+tags: ["animation"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -27,7 +27,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

@@ -23,7 +23,7 @@ tags: ["file management"]
 
 **حذف فایل:**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("The file \"example.txt\" removed.");
@@ -36,7 +36,7 @@ else
 
 **حذف پوشه:**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("The directory \"logs\" removed.");
@@ -47,7 +47,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

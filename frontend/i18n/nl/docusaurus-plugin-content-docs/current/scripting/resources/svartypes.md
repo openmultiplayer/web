@@ -1,6 +1,7 @@
 ---
 title: "SVar‑typen"
 sidebar_label: "SVar‑typen"
+tags: ["server variable", "svar"]
 ---
 
 :::info

@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale
 
 ## Primjeri
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

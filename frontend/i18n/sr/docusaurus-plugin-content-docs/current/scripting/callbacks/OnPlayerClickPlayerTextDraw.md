@@ -20,7 +20,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Пример
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

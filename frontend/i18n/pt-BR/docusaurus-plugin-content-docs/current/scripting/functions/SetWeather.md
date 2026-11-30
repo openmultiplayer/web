@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: "Defina o clima mundial para todos os jogadores."
-tags: []
+tags: ["world", "weather"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sandstorm", true))
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

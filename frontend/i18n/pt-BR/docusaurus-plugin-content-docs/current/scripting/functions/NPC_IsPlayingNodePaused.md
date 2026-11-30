@@ -22,7 +22,7 @@ Retorna `true` se a reprodução do nó NPC estiver pausada, `false` caso contr�
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepaused", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna `false` se NPC não estiver reproduzindo um nó
 

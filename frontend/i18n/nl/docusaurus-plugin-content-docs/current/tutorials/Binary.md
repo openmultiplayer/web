@@ -2,6 +2,7 @@
 title: "Binary"
 sidebar_label: "Binary"
 description: Een verdiepende uitleg over binaire getallen en bitwise-operators.
+tags: ["tutorial", "pawn", "binary"]
 ---
 
 ## Credits
@@ -14,7 +15,7 @@ Binary (binair) is een talstelsel dat twee symbolen gebruikt: 0 en 1. Waar decim
 
 **Decimal (base 10)**
 
-```c
+```pawn
 0
 1
 2
@@ -33,7 +34,7 @@ Binary (binair) is een talstelsel dat twee symbolen gebruikt: 0 en 1. Waar decim
 
 **Binary (base 2)**
 
-```c
+```pawn
 0 //0
 1 //1
 10 //2
@@ -54,7 +55,7 @@ Plaatswaardes in binary heten “bits” (**b**inary dig**its**) en zijn machten
 
 **Decimal (base 10)**
 
-```c
+```pawn
 13
 
 // 1 * (10^1) + 3 * (10^0) = 10 + 3 = 13
@@ -62,7 +63,7 @@ Plaatswaardes in binary heten “bits” (**b**inary dig**its**) en zijn machten
 
 **Binary (base 2)**
 
-```c
+```pawn
 1101
 
 // 1 * (2^3) + 1 * (2^2) + 0 * (2^1) + 1 * (2^0)
@@ -71,7 +72,7 @@ Plaatswaardes in binary heten “bits” (**b**inary dig**its**) en zijn machten
 
 Belangrijk: alleen bits die 1 zijn tel je mee. Een handige rij machten van 2:
 
-```c
+```pawn
 4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1
 ```
 
@@ -79,7 +80,7 @@ Belangrijk: alleen bits die 1 zijn tel je mee. Een handige rij machten van 2:
 
 Pawn is “typeless” met 32-bits cellen. Begrippen als signed/unsigned en 2’s complement bepalen bereik en negatieve waarden. Maximum signed int in Pawn:
 
-```c
+```pawn
 2^31 - 1 = 2147483647
 1111111111111111111111111111111 // 31 bits aan
 ```
@@ -97,7 +98,7 @@ De 32e bit (MSB) markeert het teken. Negatieven worden met 2’s complement opge
 
 ### AND
 
-```c
+```pawn
 1100 //12
 &
 0100 //4
@@ -107,7 +108,7 @@ De 32e bit (MSB) markeert het teken. Negatieven worden met 2’s complement opge
 
 ### OR
 
-```c
+```pawn
 1100 //12
 |
 0100 //4
@@ -117,7 +118,7 @@ De 32e bit (MSB) markeert het teken. Negatieven worden met 2’s complement opge
 
 ### XOR
 
-```c
+```pawn
 1100 //12
 ^
 0100 //4
@@ -127,7 +128,7 @@ De 32e bit (MSB) markeert het teken. Negatieven worden met 2’s complement opge
 
 ### NOT
 
-```c
+```pawn
 ~0 = 11111111111111111111111111111111 // -1
 ```
 

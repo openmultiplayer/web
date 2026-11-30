@@ -19,7 +19,7 @@ The highest set PVar ID.
 
 ## Examples
 
-```c
+```pawn
 // Store the upper index in the variable 'PVarUpperIndex' + 1
 new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
 

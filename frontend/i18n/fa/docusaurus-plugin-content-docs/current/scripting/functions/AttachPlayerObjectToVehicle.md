@@ -27,7 +27,7 @@ tags: ["player", "object", "playerobject", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // اگر بازیکن وارد وسیله نقلیه شد
@@ -42,7 +42,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

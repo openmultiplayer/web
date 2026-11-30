@@ -2,7 +2,7 @@
 title: GetPlayerCameraZoom
 sidebar_label: GetPlayerCameraZoom
 description: Retrieves the game camera zoom level for a given player.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -19,13 +19,13 @@ The player's camera zoom level (camera, sniper etc.), a float.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new szString[144];
 format(szString, sizeof(szString), "Your camera zoom level: %f", GetPlayerCameraZoom(playerid));
 SendClientMessage(playerid, -1, szString);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

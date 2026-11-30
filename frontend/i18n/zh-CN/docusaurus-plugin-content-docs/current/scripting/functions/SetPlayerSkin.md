@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -86,7 +86,7 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

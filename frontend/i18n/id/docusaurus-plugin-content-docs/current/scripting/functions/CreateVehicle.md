@@ -31,7 +31,7 @@ ID kendaraan dari kendaraan yang dibuat (1 hingga MAX_VEHICLES).
 
 ## Contoh
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Menambahkan Hydra (520) ke game dengan waktu respon 60 detik
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

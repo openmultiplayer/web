@@ -2,18 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Cette callback est appelée quand un objet s'est arrêté de bouger après un MoveObject
-tags:
-  [
-    OnObjectMoved,
-    SetObjectPos,
-    objectid,
-    object,
-    objet,
-    mouvement,
-    moved,
-    IsObjectMoving,
-    MoveObject,
-  ]
+tags: ["object"]
 ---
 
 ## Paramètres
@@ -30,7 +19,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("L'objet %d a fini son mouvement.", objectid);
@@ -38,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

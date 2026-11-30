@@ -23,7 +23,7 @@ O valor de uma propriedade quando o nome é passado; preenche o argumento string
 
 ## Exemplos
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);
@@ -32,7 +32,7 @@ strunpack(value, value, sizeof(value));
 
 print(value);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

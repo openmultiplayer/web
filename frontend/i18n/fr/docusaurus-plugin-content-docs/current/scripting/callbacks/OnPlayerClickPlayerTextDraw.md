@@ -20,7 +20,7 @@ La callback est toujours appelée en premier dans les filterscripts, donc return
 
 ## Exemple
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 

@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:zAim = GetPlayerZAim(playerid);
 
 SendClientMessage(playerid, -1, "Z轴瞄准角度 = %f", zAim);

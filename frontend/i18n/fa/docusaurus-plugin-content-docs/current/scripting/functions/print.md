@@ -19,7 +19,7 @@ tags: ["console"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started.");

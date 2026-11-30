@@ -24,7 +24,7 @@ Postavlja ime igrača.
 
 ## Primjeri
 
-```c
+```pawn
 // Komanda prosto postavlja ime igrača u "Superman" ako je moguće, bez provjera greški ili poruka.
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -55,7 +55,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

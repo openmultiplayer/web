@@ -23,7 +23,7 @@ tags: ["定时器"]
 
 ## 示例
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

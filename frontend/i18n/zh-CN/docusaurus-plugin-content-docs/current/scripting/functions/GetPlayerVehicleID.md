@@ -21,7 +21,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 // 当玩家在车辆中时添加10倍氮气加速（可通过指令触发）
 new vehicleId = GetPlayerVehicleID(playerid);
 if (vehicleId != 0)

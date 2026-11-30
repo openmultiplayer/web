@@ -22,7 +22,7 @@ tags: ["文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

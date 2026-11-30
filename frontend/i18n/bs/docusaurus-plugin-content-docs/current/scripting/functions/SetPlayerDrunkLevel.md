@@ -22,7 +22,7 @@ Postavlja nivo pijanosti igrača zbog kojeg se igračeva kamera njiše i vozila 
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/drunk", true) == 0)
 {
     SetPlayerDrunkLevel(playerid, 4000);
@@ -31,7 +31,7 @@ if (strcmp(cmdtext, "/drunk", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

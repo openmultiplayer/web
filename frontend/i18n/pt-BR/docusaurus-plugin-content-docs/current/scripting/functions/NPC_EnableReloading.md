@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/togglereload", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Quando ativado, o NPC será recarregado automaticamente quando seu clipe estiver vazio
 - Quando desativado, o NPC não recarregará e eventualmente ficará sem munição no pente

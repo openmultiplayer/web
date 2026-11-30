@@ -15,7 +15,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

@@ -25,7 +25,7 @@ A rotação do veículo é armazenada na variável especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehrot", true) == 0)

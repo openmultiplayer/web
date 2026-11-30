@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,7 +30,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

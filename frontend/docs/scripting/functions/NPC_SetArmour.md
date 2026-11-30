@@ -22,7 +22,7 @@ Returns `true` if the armour was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setarmour ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Armour value ranges from 0.0 (no armour) to 100.0 (full armour)
 - Armour absorbs damage before health is affected

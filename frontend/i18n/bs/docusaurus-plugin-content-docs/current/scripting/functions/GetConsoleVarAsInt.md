@@ -2,7 +2,7 @@
 title: GetConsoleVarAsInt
 sidebar_label: GetConsoleVarAsInt
 description: Dobij cjelobrojnu (integer) vrijednost varijable iz konzole.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Deskripcija
@@ -19,12 +19,12 @@ Vrijednost navedene console varijable. 0 ako navedena console varijabla nije cij
 
 ## Primjeri
 
-```c
+```pawn
 new serverPort = GetConsoleVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

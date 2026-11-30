@@ -22,7 +22,7 @@ tags: ["3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new Text3D:mylabel;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

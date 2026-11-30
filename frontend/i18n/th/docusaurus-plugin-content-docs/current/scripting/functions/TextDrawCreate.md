@@ -21,7 +21,7 @@ The ID of the created textdraw. Textdraw IDs start at 0.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // This variable is used to store the id of the textdraw
 // so that we can use it throught the script
 new Text:welcomeText;
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

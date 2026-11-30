@@ -21,7 +21,7 @@ Oyun modunda her zaman ilk olarak çağrılır, bu nedenle 0 döndürülürse di
 
 ## Örnek
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

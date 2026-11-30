@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: به بازیکن اجازه ویرایش آبجکت (موقعیت و چرخش) با استفاده از ماوس روی GUI (رابط گرافیکی کاربر) را می‌دهد.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## توضیحات
@@ -22,7 +22,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

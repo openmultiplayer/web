@@ -22,7 +22,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

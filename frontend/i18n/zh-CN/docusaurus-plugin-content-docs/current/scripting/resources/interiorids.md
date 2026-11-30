@@ -8,7 +8,7 @@ description: SA-MP全室内场景坐标与ID对照表
 
 在室内输入指令：
 
-```c
+```pawn
 /interior
 ```
 

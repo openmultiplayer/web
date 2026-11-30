@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new colour = GetDefaultPlayerColour(playerid);
 ```
 

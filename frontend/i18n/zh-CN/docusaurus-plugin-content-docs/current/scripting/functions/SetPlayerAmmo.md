@@ -23,11 +23,11 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // 将霰弹枪弹药设为100发
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

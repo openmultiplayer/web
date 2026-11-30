@@ -1,6 +1,7 @@
 ---
 title: "Controlarea unui server"
 description: Comenzi utile pentru controlarea unui server.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Schimbarea gamemode-ului

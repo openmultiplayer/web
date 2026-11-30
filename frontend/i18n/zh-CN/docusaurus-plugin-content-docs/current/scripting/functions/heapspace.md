@@ -11,7 +11,7 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("堆内存空间：%i KB", heapspace() / 1024);

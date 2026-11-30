@@ -21,7 +21,7 @@ tags: ["npc", "节点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcstopnode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 将在节点中的当前位置停止
 - 如果 NPC 没有在播放节点，此函数返回`false`

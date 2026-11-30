@@ -26,7 +26,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 允许玩家通过右键点击地图传送
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

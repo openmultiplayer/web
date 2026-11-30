@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[24];
 format(string, sizeof(string), "你的Ping值: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, string);
@@ -29,7 +29,7 @@ SendClientMessage(playerid, -1, string);
 
 **自动踢出高延迟玩家示例:**
 
-```c
+```pawn
 // 声明定时器ID数组，默认值为0
 new gPlayerPingTimer[MAX_PLAYERS] = {0, ...};
 
@@ -66,7 +66,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

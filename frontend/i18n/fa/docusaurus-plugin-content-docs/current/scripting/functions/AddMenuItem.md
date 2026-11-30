@@ -22,7 +22,7 @@ tags: ["menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

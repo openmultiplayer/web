@@ -24,7 +24,7 @@ Defina o valor de uma variável flutuante do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SavePlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

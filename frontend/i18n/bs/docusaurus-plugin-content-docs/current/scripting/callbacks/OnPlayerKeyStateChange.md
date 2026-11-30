@@ -20,7 +20,7 @@ Ovaj callback je pozvan kada se stanje bilo koje [podržane](../resources/keys) 
 - Ovaj callback ne upravlja return-ovima.
 - Uvijek je pozvan prvi u gamemode-u.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
@@ -54,7 +54,7 @@ Parametri ove funkcije su popis svih tipki koje se trenutno drže i svih tipki k
 
 Idemo zamisliti da želite da detektujete kada igrač pritisne FIRE tipku, očigledan kod bi bio:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -64,7 +64,7 @@ Ovaj kôd može čak raditi u vašem testiranju, ali je pogrešan i vaše testir
 
 Ako varijabla može da sadrži više tipki odjednom, kako da provjeriš samo jednu od njih? Odgovor je malo komplikovan. Svaka tipka ima svoj lični bit u varijabli (neke tipke imaju isti bit, ali one su onfoot/incar tipke, tako da svakako ne mogu biti pritisnute u isto vrijeme) i morate da provjerite samo taj jedan bit:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -76,7 +76,7 @@ Ako testirate ovaj kod on će raditi i ako čučite i ako stojite kada pritisnet
 
 Ovo je slučaj gdje "oldkeys" dolazi na snagu. Da biste provjerili je li tipka upravo pritisnuta, prvo trebate provjeriti je li postavljena u "newkeys" - što znači da je pritisnuta, a zatim provjerite da NIJE u "oldkeys" - što znači da je tek pritisnuta. Sljedeći kod radi to:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -86,7 +86,7 @@ Ovo će biti tačno SAMO kada je FIRE tipka prva pritisnuta, ne kada se drži i 
 
 Zapravo isti princip kao gore, ali obrnuto:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -94,19 +94,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Ako želite da provjerite da li igrač DRŽI "crouch" i "fire" onda će to raditi sljedeći kod:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 kako god, ako želite da detektujete kada PRVO pritisnu "fire" i "crouch" ovaj kod NEĆE raditi. Raditi će ukoliko pritisnu obe tipke u isto vrijeme, ali ako su djelomično vani (daleko manje od pola sekunde) neće:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 Zašto ne radi? Zato što je `OnPlayerKeyStateChange` pozvan svaki put kada se jedna tipka promijeni. Tako oni pritisnu "KEY_FIRE" - OnPlayerKeyStateChange je pozvan sa "KEY_FIRE" u "newkeys" i ne u "oldkeys", onda pritisnu "KEY_CROUCH" - OnPlayerKeyStateChange je pozvan sa "KEY_CROUCH" i "KEY_FIRE" u "newkeys", ali i "KEY_FIRE" je sada u "oldkeys" s obzirom da je već bio pritisnut, tako da "!(oldkeys & KEY_FIRE)" neće uspjeti. Srećom, rješenje je vrlo jednostavno (zapravo jednostavnije od originalnog koda):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -118,7 +118,7 @@ Ovo će možda izgledati komplikovano, ali ono provjerava da li su obe tipke pos
 
 Definicija:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -126,13 +126,13 @@ Definicija:
 
 Drži tipku:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Drži više tipki:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -140,7 +140,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Definicija:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -148,13 +148,13 @@ Definicija:
 
 Pritisnuli jednu tipku:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Pritisnuo više tipki:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -162,7 +162,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Definicija:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -170,13 +170,13 @@ Definicija:
 
 Pritiskom na jednu tipku:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Pritiskom na više tipki:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -184,7 +184,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Definicija:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -192,13 +192,13 @@ Definicija:
 
 Pustio jednu tipku:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Pustio više tipki:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -206,7 +206,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Pričvrstite NITRO(Objekat) kada igrač pritisne "fire" tipku
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -222,7 +222,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Super skok
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -240,7 +240,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### "God mode" kada drži "use" tipku
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

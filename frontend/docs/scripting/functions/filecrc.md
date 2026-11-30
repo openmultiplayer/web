@@ -21,7 +21,7 @@ The 32-bit CRC value of the file, or **0** if the file cannot be opened.
 
 ## Examples
 
-```c
+```pawn
 new crc = filecrc("file.txt");
 
 if (crc)
@@ -36,7 +36,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

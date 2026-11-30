@@ -22,7 +22,7 @@ Mengatur Health kendaraan. Ketika kendaraan menurun, mesin kendaraan akan mengel
 
 ## Contoh
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new
@@ -34,7 +34,7 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

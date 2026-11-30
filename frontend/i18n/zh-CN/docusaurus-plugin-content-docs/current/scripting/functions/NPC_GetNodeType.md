@@ -21,7 +21,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodetype ", true, 15))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若节点无效或未打开则返回-1
 - 不同的节点类型适用于不同的移动方式

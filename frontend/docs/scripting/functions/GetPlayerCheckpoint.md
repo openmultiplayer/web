@@ -25,7 +25,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerCheckpoint(playerid, 408.9874, 2537.8059, 16.5455, 1.5);
 
 new Float:centreX,

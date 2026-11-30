@@ -29,7 +29,7 @@ The position of the last bullet is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/lastshot", true) == 0)
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

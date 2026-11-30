@@ -21,7 +21,7 @@ tags: ["npc", "动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/resetanim", true))
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 停止所有当前动画并让 NPC 返回空闲状态
 - 等同于调用 NPC_ClearAnimations

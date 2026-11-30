@@ -20,7 +20,7 @@ Este callback é chamado quando o estado da arma de um NPC muda (por exemplo, re
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCWeaponStateChange(npcid, newState, oldState)
 {
     static weaponStates[5][64] = {
@@ -46,7 +46,7 @@ public OnNPCWeaponStateChange(npcid, newState, oldState)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é acionado automaticamente com base na contagem de munição e nas ações da arma de NPC
 - Os estados da arma incluem: sem balas, recarregando, mais balas, última bala, desconhecido

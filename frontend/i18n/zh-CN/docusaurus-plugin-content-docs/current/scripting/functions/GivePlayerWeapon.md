@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 GivePlayerWeapon(playerid, WEAPON_SAWEDOFF, 64); // 给予玩家短管霰弹枪及64发弹药
 ```
 

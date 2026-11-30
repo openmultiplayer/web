@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -34,7 +34,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

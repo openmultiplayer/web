@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     TogglePlayerClock(playerid, true); // 显示时钟
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

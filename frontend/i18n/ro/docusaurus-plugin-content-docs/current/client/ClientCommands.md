@@ -2,6 +2,7 @@
 title: "Comenzile clientului"
 sidebar_label: "Comenzile clientului"
 description: Lista tuturor comenzilor pentru client.
+tags: ["client", "commands"]
 ---
 
 | Comanda        | Descriere                                                                                                                                                                                                                                                                                                                        |

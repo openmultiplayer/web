@@ -21,7 +21,7 @@ Returns the number of points in the node, or 0 if the node is invalid.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointcount ", true, 21))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns 0 if the node is invalid or not opened
 - The point count represents navigation waypoints within the node

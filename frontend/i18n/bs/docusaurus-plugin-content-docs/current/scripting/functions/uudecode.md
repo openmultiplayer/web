@@ -2,7 +2,7 @@
 title: uudecode
 sidebar_label: uudecode
 description: Dekodirajte UU kodirani string.
-tags: []
+tags: ["string", "encryption"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 uudecode(normalString, encodedString);
 ```
 

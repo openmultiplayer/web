@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 RemovePlayerWeapon(playerid, WEAPON_DEAGLE); // 移除玩家的沙漠之鹰手枪
 ```
 

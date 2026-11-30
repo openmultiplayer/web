@@ -24,7 +24,7 @@ O temporizador IDs começa em **1**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Starting timer...");
@@ -37,7 +37,7 @@ public OneSecondTimer()
     print("1 second has passed.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

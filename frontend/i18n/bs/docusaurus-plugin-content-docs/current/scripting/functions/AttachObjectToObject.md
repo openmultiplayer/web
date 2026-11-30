@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: Možete koristiti ovu funkciju da prikvačite objekat za drugi objekat.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -29,14 +29,14 @@ Možete koristiti ovu funkciju da prikvačite objekat za drugi objekat. Objekti 
 
 ## Primjeri
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -2,7 +2,7 @@
 title: SHA256_PassHash
 sidebar_label: SHA256_PassHash
 description: Hashira lozinku pomoću algoritma heširanja SHA-256.
-tags: []
+tags: ["encryption"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Heš je pohranjen u određenom nizu.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // + 1 za račun potrebnog nultog terminatora
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

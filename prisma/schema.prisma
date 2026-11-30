@@ -74,6 +74,12 @@ model Server {
   description String?
   banner      String?
 
+  // published by open.mp servers in the extra info query, as the launcher shows them
+  discord     String?
+  bannerLight String?
+  bannerDark  String?
+  logo        String?
+
   // user who owns this server
   User   User?   @relation(fields: [userId], references: [id])
   userId String?

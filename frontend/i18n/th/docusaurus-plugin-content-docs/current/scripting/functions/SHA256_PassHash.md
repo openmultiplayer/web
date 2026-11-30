@@ -2,7 +2,7 @@
 title: SHA256_PassHash
 sidebar_label: SHA256_PassHash
 description: Hashes a password using the SHA-256 hashing algorithm.
-tags: []
+tags: ["encryption"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ The hash is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // + 1 to account for the required null terminator
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

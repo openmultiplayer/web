@@ -24,7 +24,7 @@ Essa função não retorna um valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Quando o jogador se conectar, os objetos com o modelo 615 serão removidos dentro de um
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Quando o jogador se conectar, todos os objetos do mapa serão removidos.
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

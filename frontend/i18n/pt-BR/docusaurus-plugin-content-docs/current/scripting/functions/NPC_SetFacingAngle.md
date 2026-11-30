@@ -23,7 +23,7 @@ Retorna `true` se o ângulo de face foi definido com sucesso, caso contrário, `
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setfacingangle ", true, 16))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

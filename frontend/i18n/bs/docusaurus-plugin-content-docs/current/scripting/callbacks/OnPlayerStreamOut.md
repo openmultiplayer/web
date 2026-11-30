@@ -20,7 +20,7 @@ Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerStreamOut(playerid, forplayerid)
 {
     new string[80];
@@ -30,7 +30,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

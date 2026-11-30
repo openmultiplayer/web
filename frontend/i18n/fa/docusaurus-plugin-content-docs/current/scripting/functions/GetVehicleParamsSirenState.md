@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     siren = GetVehicleParamsSirenState(vehicleid);
 
@@ -43,7 +43,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

@@ -22,7 +22,7 @@ Apaga uma variável de jogador que foi definida antes.
 
 ## exemplo
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // Mais tarde, quando a variável já não for necessária...
@@ -30,7 +30,7 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## notas
+## Bom saber
 
 ## funções relacionadas
 

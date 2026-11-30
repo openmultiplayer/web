@@ -23,7 +23,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (!IsPlayerSpawned(playerid))

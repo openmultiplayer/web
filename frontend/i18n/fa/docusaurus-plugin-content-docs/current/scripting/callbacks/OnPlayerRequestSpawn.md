@@ -19,7 +19,7 @@ tags: ["player", "class"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

@@ -19,7 +19,7 @@ De skin‑ID, of 0 als ongeldig.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - Geeft de nieuwe skin terug nadat [SetSpawnInfo](SetSpawnInfo) is aangeroepen, maar vóór de speler daadwerkelijk respawnt.
 - Als de speler via [SpawnPlayer](SpawnPlayer) is gespawned, wordt de oude skin teruggegeven.

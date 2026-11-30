@@ -29,7 +29,7 @@ Creates a race checkpoint. When the player enters it, the OnPlayerEnterRaceCheck
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //from Yagu's race filterscript, (c) by Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -48,7 +48,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

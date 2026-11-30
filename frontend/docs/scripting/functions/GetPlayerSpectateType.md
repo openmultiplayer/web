@@ -21,7 +21,7 @@ Returns the player's [spectate type](../resources/spectatetypes).
 
 ## Examples
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)

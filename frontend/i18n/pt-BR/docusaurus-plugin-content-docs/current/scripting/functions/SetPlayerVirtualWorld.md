@@ -23,7 +23,7 @@ Defina o mundo virtual de um jogador. Eles s√≥ podem ver outros jogadores ou ve√
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/world3", true) == 0)
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

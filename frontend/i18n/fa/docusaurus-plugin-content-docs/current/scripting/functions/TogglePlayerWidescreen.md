@@ -24,7 +24,7 @@ widescreen بازیکن رو فعال/غیرفعال می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/widescreen", true))

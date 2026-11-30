@@ -22,7 +22,7 @@ Sempre executada primeiro nos filterscripts, ao retornar 0 bloqueia outros scrip
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -32,7 +32,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

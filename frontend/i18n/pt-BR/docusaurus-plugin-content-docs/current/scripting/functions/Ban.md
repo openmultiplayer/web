@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: Bane um jogador que está atualmente online no servidor.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## Descrição
@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Para exibir uma mensagem (por exemplo, motivo) para o jogador antes que a conexão seja fechada
 // você tem que usar um cronômetro (timer) para criar um atraso. Esse atraso precisa ser de apenas alguns milissegundos,
 // mas este exemplo usa um segundo inteiro apenas por garantia.
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

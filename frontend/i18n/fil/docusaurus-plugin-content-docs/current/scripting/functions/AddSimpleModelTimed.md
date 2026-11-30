@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Nagdaragdag ng bagong custom na simpleng object model para sa pag-download.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -29,7 +29,7 @@ Nagdaragdag ng bagong custom na simpleng object model para sa pag-download. Ang 
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Nagre-render lang ang pader na ito mula 9:00 am hanggang 6:00 pm
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

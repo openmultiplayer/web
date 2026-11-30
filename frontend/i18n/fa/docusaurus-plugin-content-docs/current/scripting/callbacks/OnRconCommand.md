@@ -19,7 +19,7 @@ tags: ["rcon", "administration"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: You typed '/rcon %s'!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

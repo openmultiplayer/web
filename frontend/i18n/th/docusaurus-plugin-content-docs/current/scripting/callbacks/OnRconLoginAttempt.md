@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: This callback is called when someone attempts to log in to RCON in-game; successful or not.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This callback is called when someone attempts to log in to RCON in-game; success
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //If the password was incorrect
@@ -42,7 +42,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

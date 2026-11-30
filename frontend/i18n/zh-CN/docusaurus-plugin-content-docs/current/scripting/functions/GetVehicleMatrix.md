@@ -36,7 +36,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new
     Float:rightX,
     Float:rightY,

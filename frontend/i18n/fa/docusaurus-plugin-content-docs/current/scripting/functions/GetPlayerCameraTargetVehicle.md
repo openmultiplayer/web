@@ -21,7 +21,7 @@ tags: ["player", "vehicle", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new globalVehicleID;
 
 public OnGameModeInit()
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

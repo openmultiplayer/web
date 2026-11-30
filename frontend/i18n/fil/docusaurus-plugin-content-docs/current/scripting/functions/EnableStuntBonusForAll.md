@@ -2,7 +2,7 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: Pinapagana o hindi pinapagana ang mga stunt bonus para sa lahat ng manlalaro.
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableStuntBonusForAll(0);

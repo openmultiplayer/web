@@ -2,7 +2,7 @@
 title: fclose
 sidebar_label: fclose
 description: Zatvara fajl/datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Zatvara fajl/datoteku. Fajlove/Datoteke treba uvijek zatvoriti kada ih skripta v
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -43,7 +43,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

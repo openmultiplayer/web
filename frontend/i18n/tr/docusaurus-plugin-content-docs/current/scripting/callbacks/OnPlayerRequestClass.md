@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Fonksiyon, bir oyuncu sınıf seçiminde sınıfını değiştirdiğinde (ve sınıf seçimi ilk göründüğünde) çağrılır.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklama
@@ -20,7 +20,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

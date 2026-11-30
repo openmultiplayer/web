@@ -22,7 +22,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -33,7 +33,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: ispacked
 sidebar_label: ispacked
 description: Provjerava je li zadati string spakovan.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Provjerava je li zadati string spakovan.
 
 ## Primjeri
 
-```c
+```pawn
 // Kreiraj upakovani string
 new string[24 char];
 

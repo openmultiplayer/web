@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Esta callback é chamada quando o jogador entra ou sai de um modshop.
-tags: []
+tags: ["player"]
 ---
 
 ## Descrição
@@ -21,7 +21,7 @@ Esta callback é chamada quando o jogador entra ou sai de um shop mod.
 
 ## Exemplos
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Se enterexit é 0, isso significa que ele está saindo
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

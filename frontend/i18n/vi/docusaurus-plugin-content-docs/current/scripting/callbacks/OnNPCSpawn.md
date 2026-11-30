@@ -11,7 +11,7 @@ Callback này được gọi khi một NPC được sinh ra.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("NPC đã được sinh ra");

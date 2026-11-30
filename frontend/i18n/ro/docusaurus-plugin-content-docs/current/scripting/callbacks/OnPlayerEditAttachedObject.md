@@ -2,7 +2,7 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: Acest callback este apelat atunci când un jucător încheie modul de ediție a obiectelor atașate.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Descriere
@@ -36,7 +36,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Example
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

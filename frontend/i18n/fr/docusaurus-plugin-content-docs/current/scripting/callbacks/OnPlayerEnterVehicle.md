@@ -21,7 +21,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

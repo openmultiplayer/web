@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Ovaj callback se poziva kada se aktor prestane prikazivati na igračevom klijentu.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

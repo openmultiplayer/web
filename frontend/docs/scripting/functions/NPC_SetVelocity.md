@@ -24,7 +24,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setvelocity ", true, 13))
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Velocity values determine the speed and direction of movement
 - Positive Z values move the NPC upward, negative values move downward

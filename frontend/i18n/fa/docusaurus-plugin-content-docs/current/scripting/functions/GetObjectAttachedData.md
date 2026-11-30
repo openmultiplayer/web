@@ -30,7 +30,7 @@ tags: ["object"]
 
 </div>
 
-```c
+```pawn
 new
     parentVehicle,
     parentObject,

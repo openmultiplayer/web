@@ -21,7 +21,7 @@ Returns `true` if the node is open, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodeopen ", true, 15))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Nodes must be opened with NPC_OpenNode before use
 - Only open nodes can be played by NPCs

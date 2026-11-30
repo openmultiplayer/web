@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 // 常见用法：遍历所有武器槽并将信息存入二维数组
 // 数组第一列为武器ID，第二列为弹药量
 
@@ -38,7 +38,7 @@ for (new i = 0; i <= 12; i++)
 
 另一个示例：
 
-```c
+```pawn
 new
     weaponid,
     ammo;
@@ -47,7 +47,7 @@ new
 GetPlayerWeaponData(playerid, WEAPON_SLOT_PISTOL, weaponid, ammo);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

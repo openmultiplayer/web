@@ -20,7 +20,7 @@ Obtém as cores do veículo de visualização de um textdraw de visualização 3
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

@@ -21,7 +21,7 @@ Coloca um veículo de volta para a posição onde foi criado.
 
 ## Exemplos
 
-```c
+```pawn
 // Respawna o primeiro veículo.
 SetVehicleToRespawn(1);
 for (new i = GetVehiclePoolSize(); i > 0; i--)

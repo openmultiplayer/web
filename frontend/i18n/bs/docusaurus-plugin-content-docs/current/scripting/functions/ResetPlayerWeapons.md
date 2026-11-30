@@ -21,7 +21,7 @@ Uklanja sva oružja od igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Ukloni oružja ubice
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

@@ -20,7 +20,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 ToggleVehicleSirenEnabled(vehicleid, true);
 ```
 

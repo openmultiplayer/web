@@ -23,7 +23,7 @@ Alternar bônus de acrobacias para um jogador. Habilitado por padrão.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     EnableStuntBonusForPlayer(playerid, false); // Desative os bônus de acrobacias quando o jogador se conectar ao servidor.

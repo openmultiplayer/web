@@ -25,7 +25,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/addpatrolpos", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## 注意事项
+## 须知
 
 - 路径点按顺序添加以形成路径路线
 - `stopRange` 参数定义 NPC 需要距离点多近才能移动到下一个点

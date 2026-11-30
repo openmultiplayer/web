@@ -25,7 +25,7 @@ Shows the hidden vehicle.
 
 ## Examples
 
-```c
+```pawn
 new g_Vehicle;
 
 public OnGameModeInit()

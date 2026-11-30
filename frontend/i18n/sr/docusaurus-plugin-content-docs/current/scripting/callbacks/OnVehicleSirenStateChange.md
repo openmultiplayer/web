@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 ## Примери
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -42,7 +42,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

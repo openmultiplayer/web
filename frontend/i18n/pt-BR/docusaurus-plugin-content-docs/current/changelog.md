@@ -2,6 +2,7 @@
 title: Changelog
 sidebar_label: Changelog
 description: Progresso de desenvolvimento e changelog do open.mp.
+tags: ["changelog"]
 ---
 
 ## **Servidor open.mp**

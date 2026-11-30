@@ -21,7 +21,7 @@ This function returns the number of bytes the server has sent to the player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytes_sent"))

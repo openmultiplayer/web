@@ -33,7 +33,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hostile", true))
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC rastreará continuamente o movimento do jogador enquanto mira
 - Se o jogador alvo se desconectar ou ficar inválido, o NPC irá parar de mirar/disparar

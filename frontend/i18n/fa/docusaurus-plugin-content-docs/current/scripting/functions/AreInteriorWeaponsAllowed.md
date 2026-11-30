@@ -2,7 +2,7 @@
 title: AreInteriorWeaponsAllowed
 sidebar_label: AreInteriorWeaponsAllowed
 description: آیا می‌توان از اسلحه در اینتریورها استفاده کرد؟
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ false: مجاز نیست.
 
 ## مثال‌ها
 
-```c
+```pawn
 if (AreInteriorWeaponsAllowed())
 {
     // کاری انجام دهید

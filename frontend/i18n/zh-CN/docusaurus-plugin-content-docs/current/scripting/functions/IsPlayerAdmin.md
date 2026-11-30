@@ -20,7 +20,7 @@ tags: ["玩家", "远程控制台", "管理"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

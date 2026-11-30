@@ -11,7 +11,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

@@ -27,7 +27,7 @@ ID stworzonego pojazdu (pomiędzy 1, a MAX_VEHICLES).
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaje Hydrę do gry

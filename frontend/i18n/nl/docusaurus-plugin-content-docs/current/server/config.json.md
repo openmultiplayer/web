@@ -2,6 +2,7 @@
 title: config.json
 sidebar_label: config.json
 description: open.mp serverconfiguratiebestand.
+tags: ["server", "configuration"]
 ---
 
 ## Beschrijving

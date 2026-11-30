@@ -2,6 +2,7 @@
 title: Vending Machines
 sidebar_label: Vending Machines
 description: "Lista de todos os locais das máquinas de venda automática."
+tags: ["world"]
 ---
 
 

@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Player markers only visible to nearby players
@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL   |
 | 2   | PLAYER_MARKERS_MODE_STREAMED |
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

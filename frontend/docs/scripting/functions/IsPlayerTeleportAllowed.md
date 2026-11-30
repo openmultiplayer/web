@@ -23,7 +23,7 @@ Can this player teleport by right-clicking on the map?
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     AllowPlayerTeleport(playerid, true);

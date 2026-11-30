@@ -27,7 +27,7 @@ Mostre um objeto para um jogador que está oculto com a função [HideObjectForP
 
 ## Exemplos
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

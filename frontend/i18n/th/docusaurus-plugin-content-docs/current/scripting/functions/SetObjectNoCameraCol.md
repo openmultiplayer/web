@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: Disable collisions between players' cameras and the specified object.
-tags: []
+tags: ["camera"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Disable collisions between players' cameras and the specified object.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -40,7 +40,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

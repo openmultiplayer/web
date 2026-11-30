@@ -27,12 +27,12 @@ For a library that lists all sounds, check out [this](https://github.com/WoutPro
 
 ## Examples
 
-```c
+```pawn
 // player punching sound (fits for commands such as /slap well). The sound will be quiet, as the source is actually 10 meters above the player.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

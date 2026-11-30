@@ -2,7 +2,7 @@
 title: AddStaticVehicleEx
 sidebar_label: AddStaticVehicleEx
 description: Ekstra parametre(ler) girerek statik araç oluşturmanızı sağlar.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Açıklama
@@ -29,7 +29,7 @@ Oluşturulan aracın ID'si: (1 - MAX_VEHICLES) araç oluşturuldu.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuna boş bırakıldıktan 15 saniye sonra re-spawn olacak bir hydra ekle (520 model)

@@ -25,7 +25,7 @@ tags: ["sqlite"]
 
 </div>
 
-```c
+```pawn
 // انتخاب چندین فیلد از جدول "players"
 new DBResult:db_result = db_query(db_handle, "SELECT `name`, `score`, `money` FROM `players`");
 
@@ -50,7 +50,7 @@ if (db_result)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

@@ -26,7 +26,7 @@ O tempo atual do jogo é armazenado nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

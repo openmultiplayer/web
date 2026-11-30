@@ -25,7 +25,7 @@ Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay iblobloc
 
 ## Mga Halimbawa
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -66,7 +66,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::warning
 

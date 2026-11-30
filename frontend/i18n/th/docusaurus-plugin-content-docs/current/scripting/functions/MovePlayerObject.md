@@ -27,11 +27,11 @@ The time it will take for the object to move in milliseconds.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 MovePlayerObject(playerid, objectid, 2001.195679, 1547.113892, 10);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

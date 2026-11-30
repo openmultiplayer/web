@@ -13,7 +13,7 @@ tags: ["时间"]
 
 限制玩家每 10 秒（10000 毫秒）只能使用一次指令：
 
-```c
+```pawn
 static gLastCommandUse[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -36,13 +36,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 
 `GetTickCount` 的有效差值范围约为 25 天（2147483647 毫秒）。只要事件间隔在此范围内，此函数能完美工作，但需注意整数溢出的情况：
 
-```c
+```pawn
 new start = GetTickCount();
 // 长时间代码
 new end = GetTickCount();
@@ -54,7 +54,7 @@ if (start + 2000 > end)
 
 当`start`接近最大值时，计算可能产生溢出导致错误判断。建议改用以下安全方式：
 
-```c
+```pawn
 new start = GetTickCount();
 // 长时间代码
 new end = GetTickCount();

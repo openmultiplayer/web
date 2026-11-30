@@ -1,6 +1,7 @@
 ---
 title: "SA:MP Query-mechanisme"
 sidebar_label: "SA:MP Query-mechanisme"
+tags: ["tutorial", "server", "networking"]
 ---
 
 ## Introductie

@@ -22,7 +22,7 @@ tags: ["npc", "玩家", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmovingtowardme", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此函数检查 NPC 是否被命令使用 [NPC_MoveToPlayer](NPC_MoveToPlayer) 向指定玩家移动
 - 若 NPC 未移动或正在向不同目标移动，则返回 false

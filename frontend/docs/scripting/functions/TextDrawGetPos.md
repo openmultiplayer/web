@@ -19,7 +19,7 @@ Gets the position (in-screen x & y) of a textdraw.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

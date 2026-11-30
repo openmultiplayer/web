@@ -2,6 +2,7 @@
 title: "Uzak Konsol (RCON)"
 sidebar_label: "Uzak Konsol (RCON)"
 description: Uzak sunucu yönetimi.
+tags: ["server", "rcon", "administration"]
 ---
 
 **Uzak Konsol**, oyun içinde olmadan ve sunucunuzda RCON komutlarını kullanabileceğiniz bir komut istemidir. 0.3b sürümünden itibaren **Uzak Konsol**, **Sunucu Tarayıcısı**'ndan kaldırıldı. Bundan sonra, aşağıda açıklandığı gibi **Uzak RCON**'a erişmek için başka bir yol kullanmanız gerekecek.

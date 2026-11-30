@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,7 +31,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

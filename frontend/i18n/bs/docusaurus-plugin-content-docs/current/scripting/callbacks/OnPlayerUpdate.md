@@ -23,7 +23,7 @@ Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // return-uje igračevo trenutno oružje
@@ -51,7 +51,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -77,7 +77,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

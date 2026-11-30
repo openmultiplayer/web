@@ -19,7 +19,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 //În acest exemplu, un checkpoint este creat pentru jucător când apare,
 //care creează un vehicul și dezactivează checkpoint-ul.
 
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

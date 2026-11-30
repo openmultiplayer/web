@@ -2,7 +2,7 @@
 title: "Callback‑volgorde"
 sidebar_label: "Callback‑volgorde"
 description: Overzicht van callbacks in SA-MP/open.mp en hun aanroepvolgorde.
-tags: []
+tags: ["callbacks"]
 ---
 
 Onderstaande tabel toont callbacks en of ze eerst in Filterscripts of Gamemode worden aangeroepen.

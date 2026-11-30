@@ -2,7 +2,7 @@
 title: GetServerTickRate
 sidebar_label: GetServerTickRate
 description: Obtém a taxa de ticks (como FPS) do servidor.
-tags: []
+tags: ["server", "network monitoring"]
 ---
 
 ## Descrição
@@ -11,7 +11,7 @@ Obtém a taxa de ticks (como FPS) do servidor.
 
 ## Exemplos
 
-```c
+```pawn
 printf("A taxa de ticks atual do servidor é: %i", GetServerTickRate());
 ```
 

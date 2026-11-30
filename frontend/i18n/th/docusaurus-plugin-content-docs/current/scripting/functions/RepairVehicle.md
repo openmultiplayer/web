@@ -21,7 +21,7 @@ Fully repairs a vehicle, including visual damage (bumps, dents, scratches, poppe
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/repair", cmdtext))

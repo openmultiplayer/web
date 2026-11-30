@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: Get the animation library/name for the index.
-tags: []
+tags: ["animation"]
 ---
 
 ## Description
@@ -23,7 +23,7 @@ Get the animation library/name for the index.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

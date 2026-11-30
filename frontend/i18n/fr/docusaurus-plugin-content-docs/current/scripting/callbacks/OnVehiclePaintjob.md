@@ -21,7 +21,7 @@ Cette fonction ne retourne pas de valeur spécifique.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -34,7 +34,7 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

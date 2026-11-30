@@ -21,7 +21,7 @@ Show a gangzone for a player. Must be created with [GangZoneCreate](GangZoneCrea
 
 ## Examples
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

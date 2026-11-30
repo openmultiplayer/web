@@ -21,7 +21,7 @@ Pare uma Gangzone de piscar para todos os jogadores.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

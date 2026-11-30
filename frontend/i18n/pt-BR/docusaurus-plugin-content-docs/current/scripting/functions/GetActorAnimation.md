@@ -32,7 +32,7 @@ Retorna **true** se o ator for válido, caso contrário, retorna **false**.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

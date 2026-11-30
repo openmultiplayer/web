@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId != INVALID_VEHICLE_ID)
 {

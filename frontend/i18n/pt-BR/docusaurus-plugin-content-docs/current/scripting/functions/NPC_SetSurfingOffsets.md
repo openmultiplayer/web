@@ -25,7 +25,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingoffset ", true, 18))
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O deslocamento de navegação determina a posição relativa do NPC em comparação com o objeto/veículo em que ele está navegando
 - Valores positivos de Z movem NPC para cima, valores negativos para baixo

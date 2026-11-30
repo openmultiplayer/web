@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Volver a los servidores asociados"
   },
-  "serverInfo.quickJoin": {
-    "message": "Unirse rápidamente"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Jugadores en línea"
-  },
   "serverInfo.language": {
     "message": "Idioma"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Todos los idiomas",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Cerrar el cuadro para añadir un servidor",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Anterior",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Prueba con otro término de búsqueda.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Cerrar",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Unirse",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "¡Diviértete!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "lanzador de open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Saliendo de open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Este enlace lo añadió {server}. Lleva a un sitio que open.mp no gestiona ni revisa.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Para cualquier cosa sobre este servidor, como solicitudes, facciones o baneos, pregunta al staff del propio servidor. open.mp no puede ayudarte con eso.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Volver",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Visitar sitio",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} en open.mp: jugadores en línea, modo de juego, reglas y la dirección para unirse.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Socio",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Contraseña",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} jugadores",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Mostrar el ID del clima",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Sitio web",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Idioma",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Ordenar por",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Anterior",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Siguiente",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Servidor anterior: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Servidor siguiente: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Otros servidores",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Reproducir presentación",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Pausar presentación",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Lanzador móvil",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Buscar servidores",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Cliente próximamente",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Lo último",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Noticias, lanzamientos y entresijos del equipo de open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Feed RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Publicaciones anteriores",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Volver al blog",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Esta página",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Editar en GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Ver como Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Copiar enlace",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Enlace copiado",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Montar un servidor",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Instala el servidor, trae tu gamemode de SA-MP y configúralo.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Instalación y migración",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Servidor en Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Problemas comunes del servidor",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "El lenguaje Pawn y todas las funciones, callbacks y listas de IDs con las que programarás.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Lenguaje Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callbacks, desde OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Lo que añade open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "IDs: vehículos, skins, armas...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Cliente y juego",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Comandos, ajustes y soluciones para jugar en servidores de open.mp y SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Comandos del cliente",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Problemas comunes del cliente",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Jugar en Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Tutoriales",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Guías paso a paso, desde abrir puertos hasta crear plugins.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Abrir puertos",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Manejo de strings",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Desarrollo de plugins",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} funciones · {callbacks} callbacks · {resources} listas de recursos",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedanes",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Industriales",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Vehículos únicos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Deportivos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Servicio público",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Todoterreno",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motos y bicis",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Remolques",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Aviones",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Barcos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helicópteros",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowriders",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Vehículos RC",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Familiares",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Descapotables",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Copiar ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Copiado",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Nombre del modelo",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Busca por nombre, ID o nombre del modelo",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Buscar vehículos",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Borrar búsqueda",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} de {total} vehículos",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Categorías",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Todos",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Ningún vehículo coincide. Prueba otro nombre o muestra todas las categorías.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} asiento|{count} asientos|{count} asientos",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Ver en el visor de modelos",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Masculino",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Femenino",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Busca por nombre, ID, modelo o lugar",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Buscar skins",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} de {total} skins",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Género",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Ninguna skin coincide. Prueba otro nombre o muestra ambos géneros.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Añadida en SA-MP 0.3.7 RC3; los clientes anteriores no la tienen",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

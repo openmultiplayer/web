@@ -19,7 +19,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 // 将最大索引值存储在变量中并加1
 new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
 

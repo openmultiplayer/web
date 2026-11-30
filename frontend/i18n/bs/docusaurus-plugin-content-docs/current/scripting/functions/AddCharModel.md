@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: Dodaje novog prilagođenog karaktera za preuzimanje.
-tags: []
+tags: ["custom skin", "char model"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Dodaje novog prilagođenog karaktera za preuzimanje. Fajlovi modela će biti poh
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

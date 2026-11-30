@@ -27,7 +27,7 @@ ID vozila koje je kreirano (između 1 i MAX_VEHICLES).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaj Hydru u igru

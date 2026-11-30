@@ -23,7 +23,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // set "Version"
 SetSVarString("Version", "0.3.7");
 

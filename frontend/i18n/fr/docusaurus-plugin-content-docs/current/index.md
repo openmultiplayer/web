@@ -1,13 +1,25 @@
-# Maintien du wiki SA:MP par open.mp
+---
+tags: ["getting started"]
+---
 
-Bienvenue sur le wiki de SA:MP, qui est aujourd'hui maintenu par l'équipe open.mp et sa communauté _(et, plus généralement, la communauté SA:MP)_.
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Cette documentation tend à recenser de la manière la plus exhaustive tout ce qui pourrait être utile aux développeurs. Elle vise à être la plus accessible possible, il est d'ailleurs très facile d'y [contribuer](/docs/meta/Contributing).
+# Documentation open.mp
 
-## La disparition du wiki SA:MP
+Tout pour héberger un serveur, scripter en Pawn et jouer sur open.mp, y compris l’intégralité du wiki SA-MP, tenue à jour par l’équipe open.mp et la communauté.
 
-Il ne vous aura pas échappé que le wiki et le forum SA:MP ont été mis hors ligne fin septembre 2020. Vous pourrez également remarquer que, désormais, ces deux sites sont inaccessibles via les webarchives.
+<DocsIntroCards />
 
-Vous pouvez facilement [contribuer](/docs/meta/Contributing) à maintenir ce wiki et, puisqu'il s'agit de cela, à créer de nouvelles pages / transposer les anciennes pages du wiki SA:MP.
+## Vous venez de SA-MP ?
 
-Il n'est pas nécessaire que vous maîtrisez Github, d'abord parce que la contribution est très facile avec open.mp et ensuite parce que vous pouvez toujours poser des questions sur le Discord, sur [le forum](https://forum.open.mp) ou sur les médias de open.mp.
+open.mp est rétrocompatible avec SA-MP : votre gamemode, vos filterscripts et les clients de vos joueurs continuent de fonctionner. Le [guide d’installation](/docs/server/Installation) explique comment migrer un serveur SA-MP, et les [fonctions open.mp](/docs/server/omp-functions) listent les nouveautés.
+
+Vous cherchez quelque chose de précis ? Appuyez sur <kbd>Ctrl</kbd> + <kbd>K</kbd> pour chercher dans toutes les pages.
+
+## Où est passé le wiki SA-MP
+
+Le wiki SA-MP d’origine a fermé en septembre 2020 et n’est revenu que sous forme d’archive en lecture seule. Son contenu vit désormais ici, migré par la communauté, où il peut continuer d’être corrigé et enrichi.
+
+## Aidez à améliorer la documentation
+
+Chaque page peut être modifiée. Consultez [Contribuer](/docs/meta/Contributing) pour commencer, ou utilisez **Modifier sur GitHub** sur n’importe quelle page. Pas à l’aise avec GitHub ? Signaler des erreurs sur [Discord](https://discord.gg/samp) ou sur le [forum](https://forum.open.mp) aide tout autant. Les guides et tutoriels pour les tâches courantes sont particulièrement bienvenus.

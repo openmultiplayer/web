@@ -20,7 +20,7 @@ O ping atual do jogador (expresso em milissegundos).
 
 ## Exemplos
 
-```c
+```pawn
 new string[24];
 format(string, sizeof(string), "Your ping: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, string);
@@ -29,7 +29,7 @@ SendClientMessage(playerid, -1, string);
 
 **Exemplo para expulsar jogadores com ping alto:**
 
-```c
+```pawn
 // Declare uma matriz de todos os identificadores de cronômetro possíveis para cronômetros para expulsar jogadores com
 // ping geralmente alto com valor padrão de 0
 new gPlayerPingTimer[MAX_PLAYERS] = {0, ...};
@@ -67,7 +67,7 @@ public Ping_Timer(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

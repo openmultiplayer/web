@@ -22,7 +22,7 @@ Links a vehicle to an interior. Vehicles can only be seen by players in the same
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleId = AddStaticVehicle(559, 2543.7505, -21.8345, 27.1899, 52.6054, -1, -1);

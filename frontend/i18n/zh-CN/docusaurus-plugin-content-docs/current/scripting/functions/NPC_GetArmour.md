@@ -21,7 +21,7 @@ tags: ["npc", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkarmour", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 护甲值范围从 0.0 到 100.0
 - NPC 默认护甲值为 0.0，使用 [NPC_SetArmour](NPC_SetArmour) 设置更高的值

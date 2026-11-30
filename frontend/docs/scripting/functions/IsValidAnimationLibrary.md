@@ -21,7 +21,7 @@ Returns true if the animation library is valid, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 if (IsValidAnimationLibrary("PED"))
 {
     // Animation library is valid

@@ -17,7 +17,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCDestroy(npcid)
 {
     printf("[NPC] NPC %d 已被销毁", npcid);
@@ -42,7 +42,7 @@ public OnNPCDestroy(npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调在 NPC 从服务器移除之前立即调用
 - 在此回调之后，NPC 将断开连接并释放其玩家槽位

@@ -24,7 +24,7 @@ Retorna o novo ponto ID no nó.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcchangenode ", true, 15))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve estar reproduzindo um nó antes de alterar
 - O nó de destino deve ser aberto primeiro com `NPC_OpenNode`

@@ -32,7 +32,7 @@ The **ID of the class** which was just added.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn as either:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

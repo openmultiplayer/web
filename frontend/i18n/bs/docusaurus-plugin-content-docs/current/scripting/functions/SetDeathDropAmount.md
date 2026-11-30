@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: .
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

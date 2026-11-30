@@ -20,7 +20,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("玩家物体已移动：物体ID: %d 所属玩家: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

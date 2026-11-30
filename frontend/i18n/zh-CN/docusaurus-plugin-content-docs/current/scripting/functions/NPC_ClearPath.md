@@ -21,7 +21,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/clearpatrol", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此函数会从指定路径中移除所有路径点
 - 路径本身保持有效状态，可以重复使用

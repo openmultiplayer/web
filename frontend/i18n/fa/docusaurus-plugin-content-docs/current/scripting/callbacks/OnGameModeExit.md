@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: این کالبک با پایان یافتن gamemode یا از طریق 'gmx'، خاموش  شدن سرور یا خارج شدن gamemode فرا خوانده می شود.
-tags: []
+tags: ["gamemode"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -21,7 +21,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode be payan resid.");
@@ -31,7 +31,7 @@ public OnGameModeExit()
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::tip
 

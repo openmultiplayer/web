@@ -25,7 +25,7 @@ Attach a 3D text label to a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:label = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

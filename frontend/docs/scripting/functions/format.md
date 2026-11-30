@@ -42,7 +42,7 @@ You can also specify a variable field width or precision by using an asterisk (`
 
 ## Examples
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "The number is %i.", number); // The number is 42.
@@ -54,7 +54,7 @@ format(result, sizeof(result), "This is a %s containing the number %i.", string,
 
 <br />
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "Your score is: %d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFF8000FF, string);
@@ -62,7 +62,7 @@ SendClientMessage(playerid, 0xFF8000FF, string);
 
 <br />
 
-```c
+```pawn
 new string[32];
 new hour, minute, second;
 gettime(hour, minute, second);
@@ -74,13 +74,13 @@ format(string, sizeof(string), "The time is %02d:%02d:%02d.", hour, minute, seco
 
 A quite easy way to insert the literal percent sign (%) is by doing the following.
 
-```c
+```pawn
 new string[32];
 format(string, sizeof(string), "43%s of my shirts are black.", "%%");
 SendClientMessage(playerid, 0xFF8000FF, string);
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

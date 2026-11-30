@@ -24,7 +24,7 @@ Verifica se um ator ID é válido.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

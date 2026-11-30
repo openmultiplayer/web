@@ -19,7 +19,7 @@ Este callback se llama cuando el estado de alguna tecla [soportada](../resources
 - Este callback no controla devoluciones.
 - Siempre se llama primero en el gamemode.
 
-## Notas
+## Conviene saber
 
 :::note
 
@@ -53,7 +53,7 @@ Los parámetros de esta funcion son una lista de todas las teclas actualmente si
 
 Vamos a suponer que querés detectar cuando un jugador presiona el botón DISPARO, el código obvio sería:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -63,7 +63,7 @@ Este código puede funcionar en su testeo, pero es incorrecto y su testeo es ins
 
 Entonces, si la variable puede contener múltiples teclas al mismo tiempo, ¿cómo comprobamos por una en específico? La respuesta es enmascaramiento de bits. Cada tecla tiene su propio bit en la variable (algunas teclas tienen el mismo bit, pero estas son teclas a pie/en vehículo, entonces nunca podrán ser presionadas al mismo tiempo) y necesitás comprobar por un solo bit:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -75,7 +75,7 @@ Ahora si probás este código va a funcionar mientras estés agachando o parado 
 
 Acá es cuando entra "oldkeys". Para comprobar si una tecla fue presionada necesitas primero verificar si esta está como valor en "newkeys" - lo que significa que fue presionada, y entonces comprobar si esta tecla NO está en "oldkeys" - lo que quiere decir que esta sólo se ha presionado. El siguiente código hace lo anterior mencionado:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -85,7 +85,7 @@ Esto SOLO será verdadero cuando la tecla DISPARO sea presionada una sola vez, y
 
 Exactamente el mismo concepto que antes, pero dado vuelta.
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -93,19 +93,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Si querés comprobar por jugadores PRESIONANDO agacharse y disparando el siguiente código funcionará correctamente:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Sin embargo si querés detectar cuando el jugador presiona por primera vez disparar y se agacha el siguiente código NO funcionará. Este funcionará si el jugador presiona las dos teclas al mismo tiempo exactamente, pero si estas están fraccionadamente afuera del mismo desencadenamiento (mucho menos de medio segundo desde que se apretó la primer tecla en cuestión), este no funcionará:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 ¿Por qué no? Esto es porque OnPlayerKeyStateChange se llama cada vez que una simple tecla cambia su estado. Entonces si el jugador presiona "KEY_FIRE" - OnPlayerKeyStateChange es llamado con "KEY_FIRE" en "newkeys" y no en "oldskeys", entonces presiona "KEY_CROUCH" - OnPlayerKeyStateChange es llamado con "KEY_CROUCH" y "KEY_FIRE" en "newkeys" pero "KEY_FIRE" es ahora también en "oldkeys" como si ya fue presionado, entonces "!(oldkeys & KEY_FIRE)" fallará. Afortunadamente la solución es muy simple (de hecho más simple que el código original):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -117,7 +117,7 @@ Esto puede parecer complicado, pero comprueba que ambas teclas estén en "newkey
 
 El macro:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -125,13 +125,13 @@ El macro:
 
 Sosteniendo una tecla:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Sosteniendo múltiples teclas:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -139,7 +139,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 El macro:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -147,13 +147,13 @@ El macro:
 
 Una tecla pulsada:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Múltiples teclas pulsadas:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -161,7 +161,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 El macro:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -169,13 +169,13 @@ El macro:
 
 Presionando una tecla:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Presionando múltiples teclas:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -183,7 +183,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 El macro:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -191,13 +191,13 @@ El macro:
 
 Una tecla liberada:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Múltiples teclas liberadas:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -205,7 +205,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Añadiendo nitro x10 al vehículo del jugador cuando presiona disparar
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -221,7 +221,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Super salto
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -239,7 +239,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### God mode mientras se sostiene 'KEY_ACTION'
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

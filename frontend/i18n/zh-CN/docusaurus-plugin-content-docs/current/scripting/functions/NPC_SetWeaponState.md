@@ -22,7 +22,7 @@ tags: ["npc", "武器", "状态"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponstate ", true, 16))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 武器状态控制 NPC 武器的当前动作
 - 使用 [NPC_GetWeaponState](NPC_GetWeaponState) 来获取当前状态

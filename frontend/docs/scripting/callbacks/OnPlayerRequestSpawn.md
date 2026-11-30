@@ -21,7 +21,7 @@ It is always called first in filterscripts so returning 0 there also blocks othe
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -33,7 +33,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Esta callback é chamada quando um jogador responde a um dialog mostrado usando ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Descrição
@@ -25,7 +25,7 @@ Esta callback é chamada quando um jogador responde a um dialog mostrado usando 
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Define the dialog ID so we can handle responses
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // Em algum comando
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Em um comando
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Em um comando
@@ -151,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notes
+## Bom saber
 
 :::note
 

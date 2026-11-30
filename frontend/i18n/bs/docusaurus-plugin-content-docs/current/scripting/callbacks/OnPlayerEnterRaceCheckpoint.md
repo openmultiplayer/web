@@ -19,7 +19,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("Igrac %d je usao u trkacki checkpoint!", playerid);

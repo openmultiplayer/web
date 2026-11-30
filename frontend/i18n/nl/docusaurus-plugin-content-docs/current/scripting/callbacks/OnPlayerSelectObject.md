@@ -29,7 +29,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

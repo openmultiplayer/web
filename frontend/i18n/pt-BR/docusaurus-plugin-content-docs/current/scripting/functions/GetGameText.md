@@ -29,7 +29,7 @@ false - Falha na execução da função. Isto significa que o jogador especifica
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "Welcome to the server!", 5000, 3);

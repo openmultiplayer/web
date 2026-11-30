@@ -20,7 +20,7 @@ A ação especial do jogador (consulte: [Ações Especiais](../resources/special
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Banir jogadores se eles tiverem um jetpack

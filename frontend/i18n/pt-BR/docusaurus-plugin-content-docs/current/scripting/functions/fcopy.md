@@ -23,7 +23,7 @@ Copie um arquivo.
 
 ## Exemplos
 
-```c
+```pawn
 if (fcopy("example.txt", "file.txt"))
 {
     // Sucesso
@@ -35,7 +35,7 @@ else
     print("The file \"example.txt\" does not exists, or can't be opened.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

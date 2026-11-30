@@ -15,7 +15,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 if (OneTeamHasWon)
 {
     GameModeExit();

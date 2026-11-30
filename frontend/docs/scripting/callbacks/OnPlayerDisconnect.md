@@ -32,7 +32,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

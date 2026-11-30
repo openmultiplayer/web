@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: Esta callback é chamada quando o objeto de um jogador é movido após o MovePlayerObject (quando para de se mover).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descrição
@@ -20,7 +20,7 @@ Esta callback é chamada quando o objeto de um jogador é movido após o [MovePl
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Objeto de ogador movido: objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

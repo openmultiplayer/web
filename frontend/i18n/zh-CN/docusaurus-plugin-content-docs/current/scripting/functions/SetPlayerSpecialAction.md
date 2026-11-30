@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/handsup", true) == 0)
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 重要说明
+## 须知
 
 :::warning
 

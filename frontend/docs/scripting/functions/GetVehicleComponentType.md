@@ -19,7 +19,7 @@ The [component slot](../resources/componentslots) ID of the specified component 
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new

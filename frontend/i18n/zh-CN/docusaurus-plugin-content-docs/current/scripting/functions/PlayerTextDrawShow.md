@@ -20,7 +20,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -32,7 +32,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

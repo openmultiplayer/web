@@ -23,7 +23,7 @@ tags: ["npc", "战斗", "近战攻击"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcmeleeattack", true, 15))
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 必须拥有近战武器或使用拳头进行攻击
 - 持续时间影响攻击动画播放的时间长度

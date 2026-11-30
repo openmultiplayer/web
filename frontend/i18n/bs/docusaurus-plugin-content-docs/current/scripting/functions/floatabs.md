@@ -2,7 +2,7 @@
 title: floatabs
 sidebar_label: floatabs
 description: Ova funkcija vraća apsolutnu vrijednost float-a.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Apsolutna vrijednost float-a (kao float-vrijednost).
 
 ## Primjeri
 
-```c
+```pawn
 floatabs(47.0); // Ovo će returnovati/vratiti 47.0.
 floatabs(-47.0); // Ovo će returnovati/vratiti isto
 ```

@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Apêndices
 
 ---
@@ -250,7 +254,7 @@ Em vez de `public`, você pode usar o prefixo "@" para indicar que uma função 
 
 Listagem: declaração de função pública alternativa
 
-```c
+```pawn
 @minhafunçãopública()
 {
     // ...

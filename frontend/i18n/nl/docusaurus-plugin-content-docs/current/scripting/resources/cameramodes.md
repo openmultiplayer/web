@@ -1,6 +1,7 @@
 ---
 title: "Cameramodi"
 sidebar_label: "Cameramodi"
+tags: ["camera"]
 ---
 
 ## Beschrijving

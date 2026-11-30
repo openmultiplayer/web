@@ -20,7 +20,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

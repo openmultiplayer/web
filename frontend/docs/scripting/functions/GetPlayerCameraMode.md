@@ -19,7 +19,7 @@ The [camera mode](../resources/cameramodes) as an integer (or -1 if player is no
 
 ## Examples
 
-```c
+```pawn
 /* when the player types 'cameramode' in to the chat box, they'll see this. */
 public OnPlayerText(playerid, text[])
 {

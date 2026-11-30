@@ -23,7 +23,7 @@ Dajte igraču oružje sa određenom količinom streljiva.
 
 ## Primjeri
 
-```c
+```pawn
 GivePlayerWeapon(playerid, 26, 64); // Dajte igraču sačmaricu sa 64 streljiva
 ```
 

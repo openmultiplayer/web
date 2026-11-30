@@ -24,13 +24,13 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 // 将玩家的车辆传送至坐标0.0, 0.0, 3.0（圣安地列斯中心）
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0.0, 0.0, 3.0);
 ```
 
-## 注意
+## 须知
 
 :::warning
 

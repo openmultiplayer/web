@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // 输入/nameoff的玩家将无法看到其他玩家的名称标签
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

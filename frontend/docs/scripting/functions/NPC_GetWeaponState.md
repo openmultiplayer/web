@@ -21,7 +21,7 @@ Returns the weapon state ID.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponstate", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Weapon states include reloading, shooting, out of ammo, etc.
 - Use this to check the current status of the NPC's weapon

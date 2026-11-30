@@ -17,7 +17,7 @@ Nagpapadala ng command na RCON (Remote Console).
 
 Ang function na ito ay palaging rereturn ng **1**.
 
-## Notes
+## Mabuting malaman
 
 :::note
 
@@ -29,7 +29,7 @@ Ang function na ito ay palaging rereturn ng **1**.
 
 ## Examples
 
-```c
+```pawn
 SendRconCommand("gmx");
 // Ito ay isang scripted na bersyon ng pag-type ng "/rcon gmx" in-game.
 // Ni-restart ng GMX ang mode ng laro.

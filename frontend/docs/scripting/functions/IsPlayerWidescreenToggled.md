@@ -23,7 +23,7 @@ Checks if a player widescreen is on or off.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/widescreencheck", true))

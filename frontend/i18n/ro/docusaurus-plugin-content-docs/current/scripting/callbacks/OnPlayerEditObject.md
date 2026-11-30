@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: Acest callback este apelat atunci când un jucător termină editarea unui obiect (EditObject/EditPlayerObject).
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descriere
@@ -32,7 +32,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -82,7 +82,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

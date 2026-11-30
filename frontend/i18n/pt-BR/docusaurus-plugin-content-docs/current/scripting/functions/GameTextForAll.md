@@ -23,7 +23,7 @@ Esta função sempre retorna **1**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Este exemplo mostra um texto grande e branco dizendo "[playerName]
@@ -42,7 +42,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

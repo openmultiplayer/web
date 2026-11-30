@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Esta callback é chamada quando um jogador seleciona um objeto após SelectObject ser usado.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descrição
@@ -29,7 +29,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Jogador %d selecionou o objeto %d", playerid, objectid);

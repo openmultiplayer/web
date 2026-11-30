@@ -19,7 +19,7 @@ tags: ["npc", "武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCWeaponStateChange(npcid, newState, oldState)
 {
     static weaponStates[5][64] = {
@@ -46,7 +46,7 @@ public OnNPCWeaponStateChange(npcid, newState, oldState)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调基于 NPC 的弹药数量和武器动作自动触发
 - 武器状态包括：无子弹、重新装弹、有更多子弹、最后一发子弹、未知

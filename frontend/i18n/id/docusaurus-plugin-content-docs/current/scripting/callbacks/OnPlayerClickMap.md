@@ -26,7 +26,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,7 +34,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

@@ -22,7 +22,7 @@ tags: ["sqlite"]
 
 ## مثال ها
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -83,7 +83,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

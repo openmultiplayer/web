@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Włącza animację graczowi.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Opis
@@ -28,11 +28,11 @@ Ta funkcja zawsze zwraca **1**, nawet jeśli podany gracz nie istnieje lub któr
 
 ## Przykłady
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

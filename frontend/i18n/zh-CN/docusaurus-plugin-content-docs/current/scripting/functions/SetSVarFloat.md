@@ -24,7 +24,7 @@ tags: ["服务器变量"]
 
 ## 示例代码
 
-```c
+```pawn
 // 设置版本号
 SetSVarFloat("Version", 0.37);
 

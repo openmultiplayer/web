@@ -24,7 +24,7 @@ Is the component legal on the vehicle model?
 
 ## Examples
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 if (VehicleCanHaveComponent(GetVehicleModel(vehicleid), 1010))

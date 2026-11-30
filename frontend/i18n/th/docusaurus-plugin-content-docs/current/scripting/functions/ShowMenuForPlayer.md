@@ -22,7 +22,7 @@ Shows a previously created menu for a player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:MENU_PlayerTeleport;
 
 public OnGameModeInit()
@@ -38,7 +38,7 @@ if (strcmp(cmdtext, "/tele", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

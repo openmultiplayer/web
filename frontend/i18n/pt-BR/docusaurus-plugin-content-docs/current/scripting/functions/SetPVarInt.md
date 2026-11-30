@@ -24,14 +24,14 @@ Defina uma variável de jogador inteira.
 
 ## Exemplos
 
-```c
+```pawn
 // defina GetPlayerMoney o valor da variável do jogador chamada "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 
 // imprimirá o dinheiro que o jogador possui
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
-## Notas
+## Bom saber
 
 :::note
 

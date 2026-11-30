@@ -23,12 +23,12 @@ Dodaje sjenku na donju desnu stranu teksta u player-textdrawu. Font sjene odgova
 
 ## Primjeri
 
-```c
+```pawn
 new Text:MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Primjer Teksta");
 PlayerTextDrawSetShadow(playerid, MyTextDraw, 1);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

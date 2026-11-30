@@ -27,7 +27,7 @@ Pričvršćuje objekat za kost.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerHoldingObject(playerid, 1609, 2); // Prikvači kornjaču za playerid-evu glavu!
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

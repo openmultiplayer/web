@@ -22,7 +22,7 @@ tags: ["npc", "武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponactualreloadtime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 返回武器的原始游戏换弹时间
 - 这与使用`NPC_SetWeaponReloadTime`设置的自定义换弹时间不同

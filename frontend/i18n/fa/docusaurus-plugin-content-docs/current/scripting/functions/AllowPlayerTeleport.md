@@ -26,7 +26,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // به بازیکن اجازه تله‌پورت با کلیک راست روی نقشه را می‌دهد
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

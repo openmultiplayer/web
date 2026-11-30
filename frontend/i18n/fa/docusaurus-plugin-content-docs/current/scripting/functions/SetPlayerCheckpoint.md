@@ -25,7 +25,7 @@ tags: ["player", "checkpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // dar in mesal checkpoint e player vaghti spawn mishe set mishe.
 // vaghti vared checkpoint beshe 1000$ daryaft mikone va checkpoint khamos mishe.
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

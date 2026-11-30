@@ -23,7 +23,7 @@ Esta função retorna **true** se a captação do jogador for transmitida para o
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS]; // Crie uma variável para armazenar o ID de coleta do jogador
 
 public OnPlayerConnect(playerid)

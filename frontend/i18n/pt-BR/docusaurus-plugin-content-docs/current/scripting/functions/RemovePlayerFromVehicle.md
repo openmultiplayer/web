@@ -22,7 +22,7 @@ Remove/ejeta um jogador do seu veículo.
 
 ## Exemplos
 
-```c
+```pawn
 // Exemplo - Jogadores só podem dirigir veículos se tiverem 10 pontos.
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -34,7 +34,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

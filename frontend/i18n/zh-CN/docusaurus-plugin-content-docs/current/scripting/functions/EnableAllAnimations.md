@@ -21,7 +21,7 @@ tags: ["动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableAllAnimations(true); // 启用缺失动画资源
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

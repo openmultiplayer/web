@@ -20,7 +20,7 @@ Ang floatcmp ay maaaring gamitin upang ihambing ang mga halaga ng float sa bawat
 
 ## Examples
 
-```c
+```pawn
 floatcmp(2.0, 2.0); // Nagbabalik ng 0 dahil tugma ang mga ito.
 floatcmp(1.0, 2.0) // Nagbabalik -1 dahil mas malaki ang pangalawang value.
 floatcmp(2.0, 1.0) // Nagbabalik ng 1 dahil mas malaki ang unang value.

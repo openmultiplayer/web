@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // даје играчу максималан панцир (100%) на спавну.
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

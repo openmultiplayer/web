@@ -1,11 +1,12 @@
 ---
 title: "Anahtar Kelimeler: Başlatıcılar"
 sidebar_label: "Anahtar Kelimeler: Başlatıcılar"
+tags: ["pawn", "language"]
 ---
 
 ## `const`
 
-```c
+```pawn
 new const
     MY_CONSTANT[] = {1, 2, 3};
 ```
@@ -18,7 +19,7 @@ Sıralamalar (enum), büyük veri gruplarını ve sabitleri hızlı bir şekilde
 
 Şu anda en yaygın kullanım, dizi tanımlamaları olarak karşımıza çıkıyor:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -37,7 +38,7 @@ public OnPlayerConnect(playerid)
 
 Bu, her oyuncu için iki yuvaya sahip bir dizi oluşturacaktır. E_MY_ARRAY_MONEY tarafından referans alınan yuvaya bir oyuncu bağlandığında 0'ı ve E_MY_ARRAY_GUN tarafından referans alınan yuvaya 5'i koyacaktır. Enum olmadan bu şöyle görünürdü:
 
-```c
+```pawn
 new
     gPlayerData[MAX_PLAYERS][2];
 
@@ -50,7 +51,7 @@ public OnPlayerConnect(playerid)
 
 Ve bu, ilkini nasıl derleriz. Bu iyidir, ancak daha az okunabilir - Yuva 0 ne içindir ve Yuva 1 ne içindir? Ve daha az esnek, 0 ve 1 arasına başka bir yuva eklemek isterseniz, tüm 1'leri 2'ye, yeni olanı ekleyip hiçbir şeyi kaçırmadığınızı umarsınız, oysa enum ile sadece şunu yaparsınız:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -73,7 +74,7 @@ Yeniden derleyin ve her şey sizin için güncellenecektir.
 
 Peki bir enum nasıl şeylere değer verir? Bir enum'un tam biçimi şu şekildedir:
 
-```c
+```pawn
 enum NAME (modifier)
 {
     NAME_ENTRY_1 = value,
@@ -85,7 +86,7 @@ enum NAME (modifier)
 
 Ancak bunun birçoğu zımnen belirlenir. Varsayılan olarak, bir değiştirici belirtmezseniz, bu (+= 1) olur, bu da demektir ki enum'daki her değer, enum'daki son değer + 1'dir. Örneğin:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0,
@@ -96,7 +97,7 @@ enum E_EXAMPLE
 
 İlk değer (E_EXAMPLE_0) 0'dır (varsayılan olarak başka bir değer belirtilmezse), bu nedenle ikinci değer (E_EXAMPLE_1) 1'dir (0 + 1) ve üçüncü değer (E_EXAMPLE_2) 2'dir (1 + 1). Bu, E_EXAMPLE'ın değerinin 3 olduğu anlamına gelir (2 + 1), enum'un adı aynı zamanda enum'daki son değerdir. Eğer değiştiriciyi değiştirirseniz farklı değerler elde edersiniz:
 
-```c
+```pawn
 enum E_EXAMPLE (+= 5)
 {
     E_EXAMPLE_0,
@@ -107,14 +108,14 @@ enum E_EXAMPLE (+= 5)
 
 Bu örnekte her değer, önceki değer + 5 olduğu için, tekrar 0'dan başlayarak şu şekildedir: E_EXAMPLE_0 = 0, E_EXAMPLE_1 = 5, E_EXAMPLE_2 = 10, E_EXAMPLE = 15. Eğer bir dizi şu şekilde bildirilirse:
 
-```c
+```pawn
 new
     gEnumArray[E_EXAMPLE];
 ```
 
 E_EXAMPLE'ın değeri 15 hücreli bir dizi verecektir, ancak enum değerlerini kullanarak sadece hücreleri 0, 5 ve 10'a erişebilirsiniz (ancak normal sayıları hala kullanabilirsiniz). Başka bir örneğe bakalım:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0,
@@ -125,7 +126,7 @@ enum E_EXAMPLE (*= 2)
 
 Bu durumda tüm değerler 0'dır. Neden? İlk değer varsayılan olarak 0'dır, sonra 0 \* 2 = 0, sonra 0 \* 2 = 0 ve 0 \* 2 = 0. Peki bunu nasıl düzeltebiliriz? İşte bu durumda özel değerler devreye girer:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0 = 1,
@@ -136,7 +137,7 @@ enum E_EXAMPLE (*= 2)
 
 Bu, ilk değeri 1 olarak ayarlar, bu nedenle 1, 2, 4 ve 8 alırsınız. Bunu istediğiniz gibi ve istediğiniz kadar değeri ayarlayabilirsiniz:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0,
@@ -147,13 +148,13 @@ enum E_EXAMPLE (*= 2)
 
 Sonuç:
 
-```c
+```pawn
 0, 1, 2, 4
 ```
 
 İken:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0 = 1,
@@ -164,7 +165,7 @@ enum E_EXAMPLE (*= 2)
 
 Sonuç:
 
-```c
+```pawn
 1, 1, 1, 2
 ```
 
@@ -174,7 +175,7 @@ ir.
 
 Ayrıca enum'larda dizileri kullanabilirsiniz:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0[10],
@@ -187,7 +188,7 @@ Bu, E_EXAMPLE_0 = 0, E_EXAMPLE_1 = 10, E_EXAMPLE_2 = 11 ve E_EXAMPLE = 12'yi yap
 
 Enum öğeleri etiketlere sahip olabilir, bu yüzden orijinal örneğimiz için:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -212,7 +213,7 @@ Bu, bir etiket uyuşmazlığı vermeyecektir.
 
 Enum'lar aynı zamanda etiket olarak kullanılabilir:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -228,19 +229,19 @@ new
 
 Bu, yeni bir değişken oluşturacak ve ona değeri 6 (4 | 2) atayacaktır ve özel bir etikete sahip olacaktır, bu da şu şekilde kullanılabilir:
 
-```c
+```pawn
 gMyTagVar = 7;
 ```
 
 Etiket uyuşmazlığı uyarısı üretecektir, ancak etiket üzerine yazma kullanarak bunu atlayabilirsiniz:
 
-```c
+```pawn
 gMyTagVar = E_MY_TAG:7;
 ```
 
 Bu, bayrak verileri için (yani, bazı veriler için bir bit) veya hatta birleşik veriler için çok yararlı olabilir:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -259,7 +260,7 @@ Bu, 1543 değerini (0x0607) üretecektir.
 
 Son olarak, ilk olarak belirtildiği gibi, enum'lar define ifadelerini yerine koymak için kullanılabilir:
 
-```c
+```pawn
 #define TEAM_NONE   0
 #define TEAM_COP    1
 #define TEAM_ROBBER 2
@@ -270,7 +271,7 @@ Son olarak, ilk olarak belirtildiği gibi, enum'lar define ifadelerini yerine ko
 
 Bunun gibi bir sürü şeyi takımları tanımlamak için görmüşsünüzdür. Hepsi güzel ve iyi ama çok statiktir. Bu, sayısal atamaları otomatik olarak yönetmek için bir enum tarafından kolayca değiştirilebilir:
 
-```c
+```pawn
 enum
 {
     TEAM_NONE,
@@ -284,7 +285,7 @@ enum
 
 Bunlar hepsi aynı değerlere sahiptir ve tamamen aynı şekilde kullanılabilir:
 
-```c
+```pawn
 new
     gPlayerTeam[MAX_PLAYERS] = {TEAM_NONE, ...};
 
@@ -304,7 +305,7 @@ public OnPlayerRequestSpawn(playerid)
 
 Bu konuda olduğumuzda, bu yönteme dayalı olarak takımları daha iyi tanımlamanın daha iyi bir yolu vardır:
 
-```c
+```pawn
 enum (<<= 1)
 {
     TEAM_NONE,
@@ -318,7 +319,7 @@ enum (<<= 1)
 
 Şimdi TEAM_COP 1, TEAM_ROBBER 2, TEAM_CIV 4, vb. Bu, ikili olarak 0b00000001, 0b00000010 ve 0b00000100'te olduğu için bir oyuncunun takımının 3 olması durumunda, hem polis takımında hem de soyguncu takımında oldukları anlamına gelir. Bu belki anlamsız gibi görünebilir ancak bazı olasılıkları açar:
 
-```c
+```pawn
 enum (<<= 1)
 {
     TEAM_NONE,
@@ -335,19 +336,19 @@ Bunu kullanarak, sadece tek bir değişken kullanarak hem normal bir takımda he
 
 Bir oyuncuyu bir takıma eklemek için:
 
-```c
+```pawn
 gPlayerTeam[playerid] |= TEAM_COP;
 ```
 
 Bir oyuncuyu bir takımdan çıkarmak için:
 
-```c
+```pawn
 gPlayerTeam[playerid] &= ~TEAM_COP;
 ```
 
 Bir oyuncunun bir takımda olup olmadığını kontrol etmek için:
 
-```c
+```pawn
 if (gPlayerTeam[playerid] & TEAM_COP)
 ```
 
@@ -357,7 +358,7 @@ if (gPlayerTeam[playerid] & TEAM_COP)
 
 `forward`, derleyiciye bir işlevin daha sonra geleceğini bildirir. Tüm genel işlevler için zorunlu olup diğer yerlerde de kullanılabilir. Kullanımı şu şekildedir: "forward" ifadesinden sonra işlevin tam adı ve parametreleri, ardından noktalı virgül:
 
-```c
+```pawn
 forward MyPublicFunction(playerid, const string[]);
 
 public MyPublicFunction(playerid, const string[])
@@ -367,7 +368,7 @@ public MyPublicFunction(playerid, const string[])
 
 Tüm genel işlevler için zorunlu olmanın yanı sıra, forward, bir işlevin daha sonra bildirilmeden önce kullanılması durumunda ortaya çıkan nadir bir uyarıyı düzeltmek için de kullanılabilir.
 
-```c
+```pawn
 main()
 {
     new
@@ -382,7 +383,7 @@ Float:MyFloatFunction()
 
 Bu, derleyicinin işlemin nasıl bir sayıya veya ondalık sayıya dönüştürüleceğini bilmediği için bir yeniden ayrıştırma uyarısı verecektir. Bu örnekte açıkça bir ondalık sayı döndürdüğü görülmektedir. Bu, işlevin kullanıldığı kodun önünde bir noktaya yerleştirilerek veya işlemin ne türde bir değer döndürdüğünü bilmesi için işlemin öne bildirilmesiyle çözülebilir:
 
-```c
+```pawn
 Float:MyFloatFunction()
 {
     return 5.0;
@@ -397,7 +398,7 @@ main()
 
 veya derleyicinin ne yapması gerektiğini bildiği bir işlevi öne bildirerek:
 
-```c
+```pawn
 forward Float:MyFloatFunction();
 
 main()
@@ -418,13 +419,13 @@ Not: `forward`, geri dönüş etiketini de içerir.
 
 Bir doğal işlev, sanal makinede (yani, betikleri çalıştıran şeyde) tanımlanan bir işlevidir, doğrudan betikte değil. SA:MP veya bir eklentiye kodlanmışsa yalnızca doğal işlevleri tanımlayabilirsiniz, ancak sahte doğal işlevler oluşturabilirsiniz. .inc dosyalarındaki doğal işlevler pawno tarafından algılandığından ve pawno'nun sağ tarafındaki listede göründüğünden, kendi özel işlevlerinizi orada listelenmiş olarak görmek faydalı olabilir. Normal bir doğal deklarasyon şu şekilde görünebilir:
 
-```c
+```pawn
 native printf(const format[], {Float, _}:...);
 ```
 
 Eğer kendi işlevlerinizin doğal olarak listelenmesini istiyorsanız, şu şekilde bir şey yapabilirsiniz:
 
-```c
+```pawn
 /*
 native MyFunction(playerid);
 */
@@ -434,13 +435,13 @@ PAWNO bu tür yorumları tanımaz, bu nedenle bu işlevi listede ekler, ancak de
 
 `native` ile yapabileceğiniz başka ilginç bir şey de işlevleri yeniden adlandırma/aşırı yüklemedir:
 
-```c
+```pawn
 native my_print(const string[]) = print;
 ```
 
 Şimdi, print işlevi aslında mevcut değildir. SA:MP'de hala bulunur ve derleyici, gerçek adını "= print" kısmından bildiği için bu işlevi orada tanır, ancak PAWN'da çağrırsanız bir hata alırsınız çünkü print'i my_print adına içsel olarak yeniden adlandırdınız. Artık print işlevi mevcut olmadığı için onu normal bir işlev gibi tanımlayabilirsiniz:
 
-```c
+```pawn
 print(const string[])
 {
     my_print("Someone called print()");
@@ -454,14 +455,14 @@ Artık bir komut çağrıldığında önce başka bir iletişim kutusu görünt�
 
 Bu, değişkenlerin çekirdeği, en önemli kelimelerden biridir. `new`, yeni bir değişkeni bildirir:
 
-```c
+```pawn
 new
     myVar = 5;
 ```
 
 Bu, bir değişken oluşturacak, adını `myVar` olarak belirleyecek ve ona 5 değerini atayacaktır. Varsayılan olarak, hiçbir şey belirtilmemişse tüm değişkenler 0'dır:
 
-```c
+```pawn
 new
     myVar;
 
@@ -472,7 +473,7 @@ Bu "0" sonucunu verir.
 
 Bir değişkenin kapsamı, nerede kullanılabileceğini belirtir. Kapsam, ayraçlar (yani süslü parantezler - {} ) tarafından sınırlanır; bir dizi ayraç içinde bildirilen herhangi bir değişken, yalnızca bu ayraçlar içinde kullanılabilir.
 
-```c
+```pawn
 if (a == 1)
 {
     // Ayraçlar, bu satırın üstünden başlar
@@ -499,7 +500,7 @@ Eğer global bir değişken (yani, bir işlevin dışında bildirilen) yeni olar
 
 **File1.pwn:**
 
-```c
+```pawn
 MyFunc1()
 {
     // Hata, gMyVar henüz mevcut değil
@@ -522,7 +523,7 @@ MuFunc2()
 
 **file2.pwn:**
 
-```c
+```pawn
 MyFunc3()
 {
     // Bu da sorun değil, bu dosya, bildirimden sonra ilk dosyada dahil edildi ve yeni dosyalar için sınırlama yok
@@ -534,7 +535,7 @@ MyFunc3()
 
 Bu, özel etiketler için operatörleri aşırı yüklemenizi sağlar. Örneğin:
 
-```c
+```pawn
 stock BigEndian:operator=(b)
 {
     return BigEndian:(((b >>> 24) & 0x000000FF) | ((b >>> 8) & 0x0000FF00) | ((b << 8) & 0x00FF0000) | ((b << 24) & 0xFF000000));
@@ -550,13 +551,13 @@ main()
 
 Normal pawn sayıları, küçük uçlu olarak adlandırılan bir formatta depolanır. Bu operatör, normal bir sayıyı büyük uçlu bir sayıya dönüştürmek için atanmayı tanımlamanıza olanak tanır. Büyük uçlu ve küçük uçlu arasındaki fark, bayt sırasıdır. Küçük uçlu bir 7, şu şekilde depolanır:
 
-```c
+```pawn
 07 00 00 00
 ```
 
 Büyük uçlu bir 7, şu şekilde depolanır:
 
-```c
+```pawn
 00 00 00 07
 ```
 
@@ -564,13 +565,13 @@ Bu nedenle, büyük uçlu olarak depolanan bir sayının içeriğini yazdırırs
 
 Aşağıdaki operatörleri aşırı yükleyebilirsiniz:
 
-```c
+```pawn
 +, -, *, /, %, ++, --, ==, !=, <, >, <=, >=, ! ve =
 ```
 
 Ayrıca, onları istediğiniz gibi çalıştırabilirsiniz:
 
-```c
+```pawn
 stock BigEndian:operator+(BigEndian:a, BigEndian:b)
 {
     return BigEndian:42;
@@ -595,7 +596,7 @@ Bir `public` fonksiyonun amx dosyasında metinsel adının saklandığı unutulm
 
 **Adıyla bir fonksiyon çağırma örneği:**
 
-```c
+```pawn
 forward MyPublicFunc();
 
 main()
@@ -611,7 +612,7 @@ public MyPublicFunc()
 
 `public` fonksiyonlar ya "public" ya da "@" ile öneklenmiştir ve forward bölümünde belirtildiği gibi tümü yönlendirme gerektirir:
 
-```c
+```pawn
 forward MyPublicFunc();
 forward @MyOtherPublicFunc(var);
 
@@ -638,7 +639,7 @@ Bu örnek açıkça SetTimerEx'i kullanarak "MyOtherPublicFunc" fonksiyonunu 5 s
 
 Tüm SA:MP geriçağırımları otomatik olarak dış betikten çağrılır ve genelde şu şekildedir:
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     printf("%d bağlandı", playerid);
@@ -649,7 +650,7 @@ Birisi sunucuya katıldığında, sunucu otomatik olarak bu genel fonksiyonu tü
 
 Ancak betiğin içinden bir genel fonksiyonu çağırmak istiyorsanız, bunu adıyla çağırmanız gerekmez; genel fonksiyonlar aynı zamanda normal fonksiyonlar gibi davranır:
 
-```c
+```pawn
 forward MyPublicFunc();
 
 main()
@@ -671,7 +672,7 @@ Bu, CallLocalFunction veya başka bir native kullanmaktan çok daha hızlıdır.
 
 **file1.pwn**
 
-```c
+```pawn
 MyFunc1()
 {
     // Hata, gMyVar henüz mevcut değil
@@ -694,7 +695,7 @@ MuFunc2()
 
 **file2.pwn**
 
-```c
+```pawn
 MyFunc3()
 {
     // Sorun yok, bu dosya ilk dosyadan sonra dahil edildi ve new, dosya kısıtlamalı değildir
@@ -706,7 +707,7 @@ Ve bunu `static` ile değiştirirsek:
 
 **file1.pwn**
 
-```c
+```pawn
 MyFunc1()
 {
     // Hata, g_sMyVar henüz mevcut değil
@@ -729,7 +730,7 @@ MuFunc2()
 
 **file2.pwn**
 
-```c
+```pawn
 MyFunc3()
 {
     // Hata, g_sMyVar sadece bildirildiği dosya (veya bölge) ile sınırlıdır
@@ -743,7 +744,7 @@ Bu, aynı adı taşıyan iki global değişkeninizin farklı dosyalarda olmasın
 
 `static`i yerel olarak (yani bir fonksiyonda) kullanırsanız, değişkenin, yeni ile oluşturulan yerel değişkenler gibi, yalnızca bildirildiği kapsam içinde kullanılabilir. Ancak `new` değişkenlerinin aksine, `static` değişkenler çağrılar arasında değerlerini kaybetmez.
 
-```c
+```pawn
 main()
 {
     for (new loopVar = 0; loopVar < 4; loopVar++)
@@ -764,7 +765,7 @@ MyFunc()
 
 Her seferinde fonksiyon çağrıldığında i sıfırlanır, bu nedenle sonuçta çıktı şu olacaktır:
 
-```c
+```pawn
 0
 1
 0
@@ -777,7 +778,7 @@ Her seferinde fonksiyon çağrıldığında i sıfırlanır, bu nedenle sonuçta
 
 Eğer "new" ifadesini "static" ile değiştirirsek:
 
-```c
+```pawn
 main()
 {
     for (new loopVar = 0; loopVar < 4; loopVar++)
@@ -798,7 +799,7 @@ MyFunc()
 
 Ve çünkü `static` yerel değişkenler çağrılar arasında değerlerini korudukları için, sonuçta çıktı şu olacaktır:
 
-```c
+```pawn
 0
 1
 1
@@ -811,7 +812,7 @@ Ve çünkü `static` yerel değişkenler çağrılar arasında değerlerini koru
 
 Bildiride verilen değer (bir değer verilmişse, `new` değişkenleri gibi, `static` değişkenleri varsayılan olarak 0'dır) değişkenin ilk kez çağrıldığı zaman değişkene atanır. Bu nedenle, "static i = 5;" ifadesini kullanırsak, sonuç şu olacaktır:
 
-```c
+```pawn
 5
 6
 6
@@ -830,7 +831,7 @@ Bildiride verilen değer (bir değer verilmişse, `new` değişkenleri gibi, `st
 
 `stock` kelimesi, kullanılmayan uyarılar oluşturmak istemediğiniz değişkenleri ve fonksiyonları bildirmek için kullanılır. Değişkenlerle ilgili olarak, `stock`, bir `const` gibi bir değiştirici olup, tam bir bildirim değildir. Bu nedenle şöyle bir kullanım olabilir:
 
-```c
+```pawn
 new stock
     gMayBeUsedVar;
 
@@ -842,7 +843,7 @@ Değişken veya fonksiyon kullanılıyorsa derleyici onu dahil eder, kullanılm�
 
 `stock` genellikle özel kütüphaneler için kullanılır. Eğer bir kütüphane yazıyorsanız, başkalarının kullanması için bir dizi fonksiyon sağlarsınız ancak bunların kullanılıp kullanılmayacağını bilmezsiniz. Kodunuz bir kişinin kullanmadığı her fonksiyon için çok sayıda uyarı verirse, insanlar şikayet eder (bu bir değişkeni başlatmak için kullanılması zorunlu olmadıkça). Ancak YSI ile kişisel deneyime dayanarak, insanlar yine de şikayet eder.
 
-```c
+```pawn
 main()
 {
     Func1();
@@ -861,7 +862,7 @@ Func2()
 
 Burada `Func2` hiç çağrılmazsa derleyici bir uyarı verecek. Bu, normal bir betikte genellikle kullanılmayan bir fonksiyonu unuttuğunuz anlamına gelebilir, ancak `Func1` ve `Func2` bir kütüphanede ise kullanıcı belki de `Func2`'ye ihtiyaç duymaz, bu yüzden şu şekilde yaparsınız:
 
-```c
+```pawn
 main()
 {
     Func1();

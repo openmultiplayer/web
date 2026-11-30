@@ -2,6 +2,7 @@
 title: String Manipulation
 sidebar_label: String Manipulation
 description: "Tutorial amigável para iniciantes sobre tudo sobre manipulação de strings."
+tags: ["tutorial", "string"]
 ---
 
 

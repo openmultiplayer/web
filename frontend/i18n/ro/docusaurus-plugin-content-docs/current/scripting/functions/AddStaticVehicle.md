@@ -27,7 +27,7 @@ Codul vehiculului vehiculului creat (între 1 și MAX_VEHICLES).
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Add a Hydra to the game

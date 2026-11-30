@@ -23,7 +23,7 @@ Promjena primarne i sekundarne boje vozila.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Promjena primarne boje u crnu i sekundarne boje u bijelu
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

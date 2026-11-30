@@ -20,7 +20,7 @@ O [id da capa](../resources/skins). **0** se for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

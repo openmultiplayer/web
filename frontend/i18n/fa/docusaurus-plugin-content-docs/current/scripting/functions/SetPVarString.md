@@ -22,7 +22,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

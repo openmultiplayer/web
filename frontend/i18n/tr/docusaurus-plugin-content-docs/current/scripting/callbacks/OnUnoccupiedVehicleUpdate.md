@@ -27,7 +27,7 @@ Filterscript dosyalarında her zaman ilk olarak çağrılır, bu nedenle **0** d
 
 ## Örnek
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Uzaklık kontrolü.
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

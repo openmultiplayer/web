@@ -2,6 +2,7 @@
 id: shopnames
 title: Nama Toko
 description: Informasi tentang nama-nama toko
+tags: ["interior"]
 ---
 
 :::note

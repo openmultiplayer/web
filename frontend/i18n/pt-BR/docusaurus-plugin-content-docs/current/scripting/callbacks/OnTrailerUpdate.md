@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Essa callback é executada quando o jogador envia um update para um trailer.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Descrição
@@ -24,7 +24,7 @@ Sempre executada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

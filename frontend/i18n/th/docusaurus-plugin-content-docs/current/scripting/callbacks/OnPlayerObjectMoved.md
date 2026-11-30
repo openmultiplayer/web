@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: This callback is called when a player object is moved after MovePlayerObject (when it stops moving).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This callback is called when a player object is moved after MovePlayerObject (wh
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Player object moved: objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

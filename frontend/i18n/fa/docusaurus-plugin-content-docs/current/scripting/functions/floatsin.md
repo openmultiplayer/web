@@ -20,7 +20,7 @@ sine مقدار وارد شده.
 
 ## مثال‌ها
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // این تابع 0 برمیگردونه اگر بازیکن متصل نباشه
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

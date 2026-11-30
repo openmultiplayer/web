@@ -21,7 +21,7 @@ tags: ["npc", "冲浪", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingvehicle", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 未在任何车辆上冲浪则返回 `INVALID_VEHICLE_ID`
 - 冲浪允许 NPC 在保持相对位置的同时随车辆移动

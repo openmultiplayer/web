@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Kreira objekat na određenim kordinatama iz igre.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Kreira objekat na određenim kordinatama iz igre.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Objekt će se prikazati na zadanoj udaljenosti.
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

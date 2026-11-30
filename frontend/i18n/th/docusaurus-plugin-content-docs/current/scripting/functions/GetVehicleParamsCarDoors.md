@@ -27,7 +27,7 @@ Allows you to retrieve the current state of a vehicle's doors
 
 The vehicle's doors state is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::note
 

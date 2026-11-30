@@ -25,7 +25,7 @@ Ito ay palaging itinatawag una sa mga filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 

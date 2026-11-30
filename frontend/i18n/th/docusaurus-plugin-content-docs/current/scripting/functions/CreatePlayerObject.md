@@ -2,7 +2,7 @@
 title: CreatePlayerObject
 sidebar_label: CreatePlayerObject
 description: Creates an object which will be visible to only one player.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ The ID of the object that was created, or INVALID_OBJECT_ID if the object limit 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new pObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

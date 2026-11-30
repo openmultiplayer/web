@@ -2,7 +2,7 @@
 title: AttachObjectToPlayer
 sidebar_label: AttachObjectToPlayer
 description: Prikvači objekat za igrača.
-tags: ["player"]
+tags: ["object", "player"]
 ---
 
 ## Deskripcija
@@ -26,7 +26,7 @@ Ova funkcija uvijek returna(vraća) **0**.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyObject;
 gMyObject = CreateObject(19341, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
 AttachObjectToPlayer(gMyObject, playerid, 1.5, 0.5, 0.0, 0.0, 1.5, 2);

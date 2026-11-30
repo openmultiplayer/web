@@ -27,7 +27,7 @@ tags: ["npc", "移动", "玩家", "跟随"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcmovetoplayer", true))
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

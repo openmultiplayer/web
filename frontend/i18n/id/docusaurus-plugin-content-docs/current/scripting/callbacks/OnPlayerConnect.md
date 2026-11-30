@@ -23,7 +23,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new string[64], pName[MAX_PLAYER_NAME];
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

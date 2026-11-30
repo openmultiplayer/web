@@ -19,7 +19,7 @@
 
 .newBadge {
   padding: 0.1rem 0.4rem;
-  border-radius: 4px;
+  border-radius: var(--omp-radius-small);
   background: var(--omp-primary);
   color: #fff;
   font-size: 0.6875rem;
@@ -187,8 +187,10 @@
   margin: 1rem 0;
 }
 
+/* The open-source note under the releases, centred */
 .trust {
   margin-top: 0.75rem;
+  text-align: center;
 }
 
 .trustText {
@@ -197,6 +199,8 @@
 }
 
 .trustActions {
+  display: flex;
+  justify-content: center;
   margin-top: 0.875rem;
 }
 
@@ -210,13 +214,7 @@
   }
 
   .versionInfo,
-  .keyFeaturesTitle,
-  .trustText {
+  .keyFeaturesTitle {
     text-align: center;
-  }
-
-  .trustActions {
-    display: flex;
-    justify-content: center;
   }
 }

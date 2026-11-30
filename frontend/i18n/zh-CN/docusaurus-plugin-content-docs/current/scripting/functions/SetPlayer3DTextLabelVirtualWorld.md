@@ -19,7 +19,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 
@@ -29,7 +29,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 SetPlayer3DTextLabelVirtualWorld(playerid, playerTextId, 60);
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

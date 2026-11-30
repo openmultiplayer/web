@@ -28,7 +28,7 @@ A posição do objeto é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

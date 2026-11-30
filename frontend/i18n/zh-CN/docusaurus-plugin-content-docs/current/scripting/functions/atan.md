@@ -19,7 +19,7 @@ tags: ["数学"]
 
 ## 示例
 
-```c
+```pawn
 // 数值1.000000的反正切值为45.000000度
 
 public OnGameModeInit()

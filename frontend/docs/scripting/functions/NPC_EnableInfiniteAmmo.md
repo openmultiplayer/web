@@ -22,7 +22,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/toggleinfiniteammo", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - When enabled, the NPC will never run out of ammunition
 - This affects all weapons the NPC uses

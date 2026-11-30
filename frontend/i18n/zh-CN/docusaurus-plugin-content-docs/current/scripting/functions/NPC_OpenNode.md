@@ -21,7 +21,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcopennode ", true, 13))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 节点 ID 范围为 0 到 63
 - 节点必须先打开才能供 NPC 用于导航

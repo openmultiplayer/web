@@ -19,7 +19,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Igrac %i je napustio checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

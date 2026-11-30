@@ -11,7 +11,7 @@ Cette callback est appelée lorsqu'un filterscript a été déchargé. Elle n'es
 
 ## Exemple
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

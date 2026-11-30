@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Command be sadegi esme player ro be "Superman" taghir mide agar momken bashe, bedune error checking ya payam.
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -55,7 +55,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

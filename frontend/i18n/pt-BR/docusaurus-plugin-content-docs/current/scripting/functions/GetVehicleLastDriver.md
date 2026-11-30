@@ -26,7 +26,7 @@ Retorna o último driver ID (jogador ID).
 
 ## Exemplos
 
-```c
+```pawn
 new g_Vehicle;
 
 public OnGameModeInit()

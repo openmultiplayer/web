@@ -24,7 +24,7 @@ Exclua um arquivo.
 
 **Excluir um arquivo:**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("The file \"example.txt\" removed.");
@@ -36,7 +36,7 @@ else
 ```
 **Excluir um diretório:**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("The directory \"logs\" removed.");
@@ -46,7 +46,7 @@ else
     print("The directory \"logs\" does not exists, or it is not empty.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

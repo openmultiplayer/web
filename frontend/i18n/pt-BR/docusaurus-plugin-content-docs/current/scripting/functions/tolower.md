@@ -20,7 +20,7 @@ O valor ASCII do caractere fornecido em minúsculas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

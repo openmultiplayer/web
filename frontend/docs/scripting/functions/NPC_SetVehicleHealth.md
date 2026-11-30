@@ -22,7 +22,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setvehiclehealth ", true, 18))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works when NPC is in a vehicle
 - Health ranges from 0.0 (destroyed) to 1000.0 (perfect condition)

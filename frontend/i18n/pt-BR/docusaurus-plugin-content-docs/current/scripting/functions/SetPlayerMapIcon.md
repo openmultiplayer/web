@@ -29,7 +29,7 @@ Coloque um ícone/marcador no mapa de um jogador. Pode ser usado para marcar loc
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Este exemplo demonstra como criar um ícone de dólar no topo de um 24/7 localizado
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
     SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0, MAPICON_LOCAL);
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

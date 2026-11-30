@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: This callback is triggered when the gamemode starts.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Description
@@ -17,7 +17,7 @@ It is always called first in gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started!");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

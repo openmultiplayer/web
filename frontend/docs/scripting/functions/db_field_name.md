@@ -28,7 +28,7 @@ Returns 1 if result set handle is valid, otherwise 0.
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -89,7 +89,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

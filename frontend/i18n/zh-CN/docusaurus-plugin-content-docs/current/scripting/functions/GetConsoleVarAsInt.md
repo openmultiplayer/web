@@ -19,12 +19,12 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 new serverPort = GetConsoleVarAsInt("network.port");
 printf("服务器端口号: %i", serverPort);  // 输出整型端口数值
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

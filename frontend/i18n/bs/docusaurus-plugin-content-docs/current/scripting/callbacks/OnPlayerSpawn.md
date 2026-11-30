@@ -23,7 +23,7 @@ Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

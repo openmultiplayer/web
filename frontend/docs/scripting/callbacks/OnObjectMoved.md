@@ -19,7 +19,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Object %d finished moving.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

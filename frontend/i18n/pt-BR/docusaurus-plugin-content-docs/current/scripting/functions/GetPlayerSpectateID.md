@@ -22,7 +22,7 @@ Retorna o ID do jogador ou veículo.
 
 ## Exemplos
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -34,7 +34,7 @@ else if (spectateType == 2)
     new spectatePlayerId = GetPlayerSpectateID(playerid);
 }
 ```
-## Notas
+## Bom saber
 
 :::info
 

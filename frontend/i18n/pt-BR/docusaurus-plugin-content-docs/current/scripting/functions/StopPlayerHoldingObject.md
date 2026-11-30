@@ -20,7 +20,7 @@ Remove objetos anexados.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     if (IsPlayerHoldingObject(playerid))
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

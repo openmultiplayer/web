@@ -22,7 +22,7 @@ Toggle whether a textdraw uses a box or not.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

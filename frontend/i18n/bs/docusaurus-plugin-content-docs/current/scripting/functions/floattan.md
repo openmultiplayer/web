@@ -2,7 +2,7 @@
 title: floattan
 sidebar_label: floattan
 description: Uzmi tangentu iz zadanog ugla.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Tangenta iz unesene vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Tangent iz 30° je %f", floattan(30.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

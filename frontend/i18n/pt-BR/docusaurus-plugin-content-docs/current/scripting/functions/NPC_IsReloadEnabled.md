@@ -22,7 +22,7 @@ Retorna `true` se o recarregamento automático estiver habilitado, caso contrár
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkreloadenabled", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O recarregamento automático faz com que o NPCs seja recarregado automaticamente quando o clipe estiver vazio
 - NPCs sem recarga automática irá parar de gravar quando o clipe acabar

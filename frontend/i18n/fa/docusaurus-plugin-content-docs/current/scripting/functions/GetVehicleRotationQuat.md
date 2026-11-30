@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -37,7 +37,7 @@ new
 GetVehicleRotationQuat(vehicleid, w, x, y, z);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

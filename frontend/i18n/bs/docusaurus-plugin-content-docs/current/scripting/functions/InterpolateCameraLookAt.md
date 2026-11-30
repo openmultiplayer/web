@@ -2,7 +2,7 @@
 title: InterpolateCameraLookAt
 sidebar_label: InterpolateCameraLookAt
 description: Interpolirajte/pomjerajte tačku "pogleda u" kamere kamere između dve kordinatame zadanom brzinom.
-tags: []
+tags: ["player", "interpolate"]
 ---
 
 ## Deskripcija
@@ -27,7 +27,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/rotateme", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

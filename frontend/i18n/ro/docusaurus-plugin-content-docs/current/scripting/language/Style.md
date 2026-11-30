@@ -2,6 +2,7 @@
 title: "Ghid de aranjare Pawn"
 sidebar_label: "Ghid de aranjare Pawn"
 description: A short guide on the generally accepted naming conventions and other aspects of Pawn source code.
+tags: ["pawn", "language"]
 ---
 
 Acest document este un scurt ghid privind convențiile de denumire general acceptate și alte aspecte ale codului sursă Pawn pentru a facilita comunicarea intenției și a simplifica depanarea și partajarea codului.
@@ -17,19 +18,19 @@ Vezi si:
 
 O declarație este o bucată de cod care spune imperativ programului gazdă să facă ceva. O declarație este o bucată de cod validă care dă rezultate.
 
-```c
+```pawn
 a = b + c;
 ```
 
 Aceasta este o declarație compusă dintr-o variabilă căreia i se atribuie rezultatul unei [Expression](#expresie).
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 Aceasta este o declarație care spune programului să apeleze o funcție cu câteva argumente.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +40,7 @@ Aceasta _nu_ este o declarație, deoarece rezultatul nu este folosit nicăieri, 
 
 O declarație compusă este o colecție de declarații înconjurate de paranteze.
 
-```c
+```pawn
 {
     new message[] = "hi!";
     print(message);
@@ -48,7 +49,7 @@ O declarație compusă este o colecție de declarații înconjurate de paranteze
 
 Aceasta este o afirmație compusă compusă din două afirmații.
 
-```c
+```pawn
 if (a == b)
 {
     print("hello!");
@@ -57,7 +58,7 @@ if (a == b)
 
 Aceasta este o declarație compusă cu o condiție `if`, aceasta este denumită de obicei `o instrucțiune if`.
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -69,7 +70,7 @@ O expresie este o bucată de sintaxă care produce o valoare, nu este o declara�
 
 Expresiile sunt adesea compuse pentru a forma enunțuri.
 
-```c
+```pawn
 a + b
 ```
 

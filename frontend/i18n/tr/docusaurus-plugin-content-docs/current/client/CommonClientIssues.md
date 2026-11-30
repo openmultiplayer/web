@@ -1,6 +1,7 @@
 ---
 title: Ortak İstemci Sorunları
 sidebar_label: Ortak İstemci Sorunları
+tags: ["client", "troubleshooting"]
 ---
 
 ### "San Andreas cannot be found" hatası alıyorum

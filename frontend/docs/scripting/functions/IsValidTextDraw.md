@@ -23,7 +23,7 @@ Returns **true** if the textdraw is valid, otherwise **false**.
 
 ## Example Usage
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

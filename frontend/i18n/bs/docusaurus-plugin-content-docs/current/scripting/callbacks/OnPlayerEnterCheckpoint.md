@@ -19,7 +19,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 //U ovom primjeru, checkpoint je kreiran za tog igrača kada se spawnuje,
 //kada uđe u checkpoint kreira vozilo i onesposobljava (disable-uje) checkpoint.
 public OnPlayerSpawn(playerid)

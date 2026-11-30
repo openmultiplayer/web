@@ -28,7 +28,7 @@ Toggle camera targeting functions for a player. Disabled by default to save band
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, 1);

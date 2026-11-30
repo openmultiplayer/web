@@ -1,7 +1,7 @@
 ---
 title: OnIncomingConnection
 description: Este callback se llama cuando una dirección IP intenta establecer una conexión con el servidor.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Descripción
@@ -24,7 +24,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Conexión entrante del jugador ID %i [IP/puerto: %s:%i]", playerid, ip_address, port);

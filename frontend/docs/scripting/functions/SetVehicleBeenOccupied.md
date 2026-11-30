@@ -26,7 +26,7 @@ Sets the vehicle's occupancy.
 
 ## Examples
 
-```c
+```pawn
 SetVehicleBeenOccupied(vehicleid, true);
 ```
 

@@ -22,7 +22,7 @@ Retorna 1 se o jogador estiver usando o inicializador open.mp, caso contrário, 
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // O jogador está usando o iniciador open.mp

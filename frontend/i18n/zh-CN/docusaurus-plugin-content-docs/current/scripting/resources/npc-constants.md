@@ -78,7 +78,7 @@ tags: ["npc", "常量"]
 
 ### 移动类型
 
-```c
+```pawn
 // 让 NPC 缓慢步行
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK);
 
@@ -97,7 +97,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_AUTO);
 
 ### 移动速度
 
-```c
+```pawn
 // 使用自动速度
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK, NPC_MOVE_SPEED_AUTO);
 
@@ -113,7 +113,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_SPRINT, NPC_MOVE_SPEED_SPRINT);
 
 ### 实体检查标志
 
-```c
+```pawn
 // 瞄准时不进行碰撞检查
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_NONE);
 
@@ -133,7 +133,7 @@ NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_OBJE
 
 ### 子弹命中类型
 
-```c
+```pawn
 // 向特定位置射击（无目标）
 NPC_Shoot(npcid, WEAPON_SNIPER, INVALID_PLAYER_ID, BULLET_HIT_TYPE_NONE,
          x, y, z, 0.0, 0.0, 0.0, false);
@@ -145,7 +145,7 @@ NPC_Shoot(npcid, WEAPON_M4, playerid, BULLET_HIT_TYPE_PLAYER,
 
 ### 无效常量
 
-```c
+```pawn
 // 检查 NPC ID 是否有效
 new npcid = NPC_Create("Bot");
 if (npcid != INVALID_NPC_ID)
@@ -168,7 +168,7 @@ NPC_Kill(npcid, INVALID_PLAYER_ID, REASON_SUICIDE);
 
 ### 限制
 
-```c
+```pawn
 // 遍历所有可能的 NPC
 for (new i = 0; i < MAX_NPCS; i++)
 {

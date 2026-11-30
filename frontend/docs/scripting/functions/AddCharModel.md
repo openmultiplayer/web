@@ -26,7 +26,7 @@ Adds a new custom [character model](SetPlayerSkin) for download. The model files
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

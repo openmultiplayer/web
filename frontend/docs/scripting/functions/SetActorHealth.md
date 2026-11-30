@@ -24,7 +24,7 @@ Set the health of an actor.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

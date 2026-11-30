@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // اضافه کردن یک Hydra به بازی

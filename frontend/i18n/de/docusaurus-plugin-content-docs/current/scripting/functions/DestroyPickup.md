@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: Löscht ein mit CreatePickup erstelltes Pickup.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Beschreibung
@@ -19,7 +19,7 @@ Diese Funktion hat keinen Rückgabewert.
 
 ## Beispiel
 
-```c
+```pawn
 // Erstelle ein Pickup für Armor (Rüstung). ID wird in pickup_armor gespeichert.
 pickup_armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191);
 

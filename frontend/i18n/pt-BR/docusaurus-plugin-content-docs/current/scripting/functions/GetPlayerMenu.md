@@ -19,11 +19,11 @@ O ID do menu visualizado no momento pelo jogador, ou INVALID_MENU (255) se nenhu
 
 ## Exemplos
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // Armazena o menu atual do jogador em 'CurrentMenu'
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

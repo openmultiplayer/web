@@ -2,6 +2,7 @@
 title: Linux Server Installation
 sidebar_label: Linux Server Installation
 description: Comprehensive guide on installing an open.mp server on Ubuntu or another Debian based Linux.
+tags: ["server", "installation", "linux"]
 ---
 
 **This guide contains a comprehensive guide on installing an open.mp server on Ubuntu or another Debian based Linux.
@@ -48,32 +49,32 @@ Seek online guides or your hosting provider's documentation if you're unsure how
 2. Updating your Linux Instance:
    - Before proceeding, let's ensure your system is up to date by running:
 
-   ```
+   ```bash
    sudo apt update
    ```
 
-   ```
+   ```bash
    sudo apt upgrade
    ```
 
 3. Creating a secure service account:
    - For security reasons, we should create a dedicated service account without a home directory:
 
-   ```
+   ```bash
    sudo useradd -M svc-omp-server
    ```
 
 4. Locking the service account:
    - Let's prevent the service account from being used for login:
 
-   ```
+   ```bash
    sudo usermod -L svc-omp-server
    ```
 
 5. Adding your user to the service group:
    - Add your current user to the svc-omp-server group so you can manage files:
 
-   ```
+   ```bash
    sudo usermod -aG svc-omp-server $USER
    ```
 
@@ -86,32 +87,32 @@ Seek online guides or your hosting provider's documentation if you're unsure how
 6. Creating a directory for the server files:
    - We will use the /opt directory, this is the standard location for third-party applications:
 
-   ```
+   ```bash
    sudo mkdir /opt/omp-server
    ```
 
 7. Setting permissions for the directory:
    - Changing the group of the directory to match the service account:
 
-   ```
+   ```bash
    sudo chgrp svc-omp-server /opt/omp-server
    ```
 
    - Give the group read, write, and execute permissions:
 
-   ```
+   ```bash
    sudo chmod g+rwx /opt/omp-server
    ```
 
    - Setting the g+s flag so new files inherit the correct group:
 
-   ```
+   ```bash
    sudo chmod g+s /opt/omp-server
    ```
 
    - Remove access for others:
 
-   ```
+   ```bash
    sudo chmod o-rwx /opt/omp-server
    ```
 
@@ -122,14 +123,14 @@ Seek online guides or your hosting provider's documentation if you're unsure how
 8. Let's navigate to the server directory:
    - We need to move to the /opt/omp-server directory where the server will be stored:
 
-   ```
+   ```bash
    cd /opt/omp-server
    ```
 
 9. Downloading the open.mp server files:
    - Download the latest release of the open.mp server:
 
-   ```
+   ```bash
    sudo -u svc-omp-server wget https://github.com/openmultiplayer/open.mp/releases/download/vX.X.X.XXXX/open.mp-linux-x86.tar.gz
    ```
 
@@ -144,7 +145,7 @@ Seek online guides or your hosting provider's documentation if you're unsure how
 
 - Once downloaded, extract the files:
 
-```
+```bash
 sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
 ```
 
@@ -155,33 +156,33 @@ sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
 11. Installing the required packages:
     - Since the server runs as a 32-bit application, you need to enable 32-bit architecture support and install the required libraries plus screen:
 
-    ```
+    ```bash
     sudo dpkg --add-architecture i386
     ```
 
-    ```
+    ```bash
     sudo apt update
     ```
 
-    ```
+    ```bash
     sudo apt install libatomic1 libatomic1:i386 libc6:i386 screen
     ```
 
 12. Making the server executable:
     - Change the permissions so the server can be executed (only required once!):
 
-    ```
+    ```bash
     cd /opt/omp-server/Server/
     ```
 
-    ```
+    ```bash
     sudo chmod +x omp-server
     ```
 
 13. Starting the server:
     - Use screen to start the server in a detachable session as the service account:
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -dmS omp-server ./omp-server
     ```
 
@@ -198,7 +199,7 @@ sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
 14. Viewing the server console:
     - To attach to the running server and see the console output:
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -r omp-server
     ```
 
@@ -208,14 +209,14 @@ sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
     - Attach to the screen session (step 14), then stop the server gracefully by typing `/exit` in the console or pressing `Ctrl+C`
     - Alternatively, you can kill the screen session:
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -X -S omp-server quit
     ```
 
 16. Checking if the server is running:
     - To see all screen sessions:
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -ls
     ```
 
@@ -225,7 +226,12 @@ sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
 
 17. Upload your custom gamemodes and scripts:
     - Use WinSCP or Filezilla to transfer your gamemodes and scripts to the /opt/omp-server directory.
-      Important: Make sure to use .so files for Linux plugins, as .dll files are only supported on Windows.
+
+      :::warning
+
+      Make sure to use .so files for Linux plugins, as .dll files are only supported on Windows.
+
+      :::
 
 ## Help
 

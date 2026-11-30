@@ -31,7 +31,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/aim", true))
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 将持续瞄准指定位置，直到调用 `NPC_StopAim` 为止
 - 如果 `shoot` 为 `true`，NPC 将以指定间隔向目标位置开火

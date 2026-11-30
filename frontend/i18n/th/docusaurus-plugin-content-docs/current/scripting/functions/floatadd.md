@@ -2,7 +2,7 @@
 title: floatadd
 sidebar_label: floatadd
 description: Adds two floats together.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The sum of the two given floats.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; //Declares two floats, Number1 (2) and Number2 (3)

@@ -25,7 +25,7 @@ Retorna `true` se a rotação foi recuperada com sucesso, caso contrário, `fals
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkrot", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

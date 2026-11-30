@@ -26,13 +26,13 @@ tags: ["物体", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new vehicleid = GetPlayerVehicleID(playerid);
 AttachObjectToVehicle(objectid, vehicleid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

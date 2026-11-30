@@ -2,7 +2,7 @@
 title: DeletePVar
 sidebar_label: DeletePVar
 description: Deletes a previously set player variable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ Deletes a previously set player variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // Later on, when the variable is no longer needed...
@@ -30,7 +30,7 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

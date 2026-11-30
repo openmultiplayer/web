@@ -29,7 +29,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // 获取所有部件的损坏状态
@@ -50,7 +50,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

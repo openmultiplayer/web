@@ -23,7 +23,7 @@ tags: ["规则"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

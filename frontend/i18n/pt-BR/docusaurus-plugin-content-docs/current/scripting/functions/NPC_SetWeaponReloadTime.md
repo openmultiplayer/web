@@ -24,7 +24,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponreloadtime ", true, 21))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O tempo de recarga é medido em milissegundos
 - Use NPC_GetWeaponReloadTime para verificar o tempo de recarga atual

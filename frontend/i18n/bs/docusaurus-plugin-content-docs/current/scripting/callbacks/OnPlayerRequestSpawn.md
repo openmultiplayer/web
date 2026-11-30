@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Pozvano kada igrač pokuša da se spawnuje (stvori) preko selekcije klase bilo pritiskom SHIFT tipke ili klikom na 'Spawn' dugme.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Uvijek je pozvan prvi u filterskripti tako da return-ovanje **0** ovdje će blok
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

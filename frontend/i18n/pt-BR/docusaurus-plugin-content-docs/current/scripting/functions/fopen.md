@@ -25,7 +25,7 @@ Retorna o identificador do arquivo. Este identificador é usado para leitura e e
 
 **modo io_read:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -56,7 +56,7 @@ else
 
 **modo io_write:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente escrita"
 new File:handle = fopen("file.txt", io_write);
 
@@ -82,7 +82,7 @@ else
 
 **modo io_readwrite:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 
 new File:handle = fopen("file.txt", io_readwrite);
@@ -120,7 +120,7 @@ else
 
 **modo io_append:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 
@@ -141,7 +141,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

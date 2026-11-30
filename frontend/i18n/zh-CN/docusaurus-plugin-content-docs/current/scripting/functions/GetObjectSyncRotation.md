@@ -21,7 +21,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new parentid = CreateObject(...);
 AttachObjectToObject(objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, false);

@@ -22,13 +22,13 @@ True se a propriedade existir e false caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 if (existproperty(0, "", 123984334))
 {
     // A propriedade existe; faça algo
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

@@ -22,18 +22,18 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new string[4];
 new value = 250;
 valstr(string, value); // string agora é "250"
 ```
-## Notas
+## Bom saber
 
 :::warning
 
 Passar um valor alto para esta função pode fazer com que o servidor congele/trave. Correções estão disponíveis. Abaixo está uma correção que pode ser colocada diretamente no seu script (antes que valstr seja usado em qualquer lugar). open.mp inclui essa correção.
 
-```c
+```pawn
 // correção de valstr por Slice
 stock FIX_valstr(dest[], value, bool:pack = false)
 {

@@ -2,7 +2,7 @@
 title: NetStats_GetIpPort
 sidebar_label: NetStats_GetIpPort
 description: Nabavite IP adresu i port igrača.
-tags: []
+tags: ["network monitoring", "ip address"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ IP i port uređaja pohranjeni su u navedenom nizu.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ipandport"))

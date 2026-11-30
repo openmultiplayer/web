@@ -14,7 +14,7 @@ Use this function before any player connects ([OnGameModeInit](../callbacks/OnGa
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ManualVehicleEngineAndLights();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

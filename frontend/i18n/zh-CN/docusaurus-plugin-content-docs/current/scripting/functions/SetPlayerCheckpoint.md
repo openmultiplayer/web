@@ -25,7 +25,7 @@ tags: ["玩家", "检查点"]
 
 ## 示例代码
 
-```c
+```pawn
 // 本示例演示玩家重生时设置检查点
 // 进入检查点后获得$1000并禁用检查点
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

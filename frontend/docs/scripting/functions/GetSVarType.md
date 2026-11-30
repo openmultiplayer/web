@@ -21,7 +21,7 @@ Returns `SERVER_VARTYPE_NONE` (0) if a server variable with the given name does 
 
 ## Examples
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
     switch (GetSVarType(varname))

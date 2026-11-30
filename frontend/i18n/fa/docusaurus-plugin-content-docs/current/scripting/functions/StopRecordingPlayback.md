@@ -2,7 +2,7 @@
 title: StopRecordingPlayback
 sidebar_label: StopRecordingPlayback
 description: این تابع فایل .rec فعلی که توسط NPC در حال اجرا است را متوقف می‌کند و باعث می‌شود که تا زمان دریافت دستور دیگری بیکار بماند.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## توضیحات
@@ -11,7 +11,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnNPCExitVehicle(vehicleid, seatid)
 {
     StopRecordingPlayback();

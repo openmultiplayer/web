@@ -11,7 +11,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // ساختن یه فایل موقت
 new File:t_handle = ftemp();
 
@@ -103,7 +103,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

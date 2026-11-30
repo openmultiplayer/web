@@ -23,7 +23,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);
 

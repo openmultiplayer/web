@@ -2,6 +2,7 @@
 title: "أوامر العميل"
 sidebar_label: "أوامر العميل"
 description: "قائمة بجميع أوامر العميل."
+tags: ["client", "commands"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>

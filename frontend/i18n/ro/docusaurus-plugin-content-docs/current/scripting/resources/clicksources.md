@@ -2,6 +2,7 @@
 title: Sursa Clickului
 sidebar_label: Sursa Clickului
 description: Sursa Clickului
+tags: ["player", "textdraw"]
 ---
 
 Se foloseste cu [OnPlayerClickPlayer](../callbacks/OnPlayerClickPlayer)

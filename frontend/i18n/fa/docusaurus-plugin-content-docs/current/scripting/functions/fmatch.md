@@ -24,7 +24,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (fmatch("file.txt", "*.txt"))
 {
     print("The file matches the pattern.");
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

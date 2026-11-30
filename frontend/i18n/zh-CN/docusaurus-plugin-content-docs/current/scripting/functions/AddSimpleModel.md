@@ -27,7 +27,7 @@ tags: ["自定义模型", "简单模型"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

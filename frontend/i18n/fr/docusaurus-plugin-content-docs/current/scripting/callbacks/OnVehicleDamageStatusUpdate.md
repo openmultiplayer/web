@@ -26,7 +26,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemples
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     #pragma unused playerid
@@ -58,7 +58,7 @@ encode_lights(light1, light2, light3, light4)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

@@ -19,7 +19,7 @@ tags: ["玩家", "检查点", "竞速检查点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     DisablePlayerRaceCheckpoint(playerid); // 当玩家离开竞速检查点时禁用

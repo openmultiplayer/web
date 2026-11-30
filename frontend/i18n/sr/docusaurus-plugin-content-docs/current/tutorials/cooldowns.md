@@ -2,6 +2,7 @@
 title: Задржавања
 sidebar_label: Задржавања
 description: Туторијал за писање задржавања за ограничавање радњи корисника користећи временске интервале и избегавање коришћења тајмера.
+tags: ["tutorial", "timer"]
 ---
 
 Овај туторијал обрађује писање често коришћене механике игре у акционим играма: задржавања. Задржавање је алатка за ограничавање фреквенције са којом играч може извршавати одређену радњу. Ово може бити нешто као коришћење способности као што је лечење или слање порука у чету. Омогућава вам да успорите брзину извршавања радњи играча, било за потребе балансирања игре или како бисте спречили спамовање.
@@ -12,7 +13,7 @@ description: Туторијал за писање задржавања за ог
 
 Претпоставимо, на пример, да постоји одређена радња која може бити извршена само једном у одређеном временском интервалу. Видим да пуно људи (укључујући и Саутклоуза, пре много година) раде нешто слично овоме:
 
-```c
+```pawn
 static bool:IsPlayerAllowedToDoThing[MAX_PLAYERS];
 
 OnPlayerInteractWithServer(playerid)
@@ -59,7 +60,7 @@ public AllowPlayer(playerid)
 
 Ево још једног примера, ово је секундомер који мери колико времена је потребно играчу да изврши једну једноставну трку од тачке до тачке:
 
-```c
+```pawn
 static
     StopWatchTimerID[MAX_PLAYERS],
     StopWatchTotalTime[MAX_PLAYERS];
@@ -97,7 +98,7 @@ OnPlayerFinishRace(playerid)
 
 ### Cooldown
 
-```c
+```pawn
 static PlayerAllowedTick[MAX_PLAYERS];
 
 OnPlayerInteractWithServer(playerid)
@@ -122,7 +123,7 @@ OnPlayerInteractWithServer(playerid)
 
 Или, алтернативно, верзија са `gettime`:
 
-```c
+```pawn
 static PlayerAllowedSeconds[MAX_PLAYERS];
 
 OnPlayerInteractWithServer(playerid)
@@ -149,7 +150,7 @@ OnPlayerInteractWithServer(playerid)
 
 (У овом примеру користим SendFormatMessage)
 
-```c
+```pawn
 SendFormatMessage(
     playerid,
     -1,
@@ -164,7 +165,7 @@ SendFormatMessage(
 
 Надам се да можете видети колико је ово моћно за добијање интервала између догађаја, погледајмо други пример
 
-```c
+```pawn
 static Stopwatch[MAX_PLAYERS];
 
 StartPlayerRace(playerid)
@@ -191,13 +192,13 @@ OnPlayerFinishRace(playerid)
 
 Сада да распакујемо мало код.
 
-```c
+```pawn
 new Stopwatch[MAX_PLAYERS];
 ```
 
 Ово је глобална променљива, морамо је користити како бисмо могли да сачувамо број тикова и да добијемо вредност у другом тренутку (односно, да је користимо у другој функцији, касније).
 
-```c
+```pawn
 StartPlayerRace(playerid)
 {
     Stopwatch[playerid] = GetTickCount();
@@ -208,7 +209,7 @@ StartPlayerRace(playerid)
 
 Добро, сада имамо ту играчеву променљиву постављену на 60.000, сада он завршава трку 1 минут 40 секунди касније:
 
-```c
+```pawn
 OnPlayerFinishRace(playerid)
 {
     new

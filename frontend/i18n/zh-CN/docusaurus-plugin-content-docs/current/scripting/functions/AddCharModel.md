@@ -26,7 +26,7 @@ tags: ["自定义皮肤", "角色模型"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -21,7 +21,7 @@ This function returns **true** if the pickup is valid, or **false** if it is not
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

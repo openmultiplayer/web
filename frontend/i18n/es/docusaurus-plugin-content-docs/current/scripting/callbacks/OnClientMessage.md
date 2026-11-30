@@ -1,7 +1,7 @@
 ---
 title: OnClientMessage
 description: Este callback se llama cuando el NPC ve un ClientMessage.
-tags: [NPC, ClientMessage, SendClientMessageToAll]
+tags: ["npc", "chat"]
 ---
 
 ## Descripción
@@ -19,7 +19,7 @@ Este callback no controla devoluciones.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Balance Bancario: $0") != -1)

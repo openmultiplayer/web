@@ -33,7 +33,7 @@ It is always called first in filterscripts so returning 1 there blocks other fil
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], victim[MAX_PLAYER_NAME], attacker[MAX_PLAYER_NAME];
@@ -48,7 +48,7 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

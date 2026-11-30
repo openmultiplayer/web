@@ -24,7 +24,7 @@ Dobij oružje i streljivo u određenom igračevom slotu oružja (npr. oružje u 
 
 ## Primjeri
 
-```c
+```pawn
 // Uobičajena upotreba: nabavite sve oružje i pohranite podatke u niz koji sadrži 13 slotova
 // Prva vrijednost je ID oružja, a druga streljivo
 
@@ -36,7 +36,7 @@ for (new i = 0; i <= 12; i++)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -22,7 +22,7 @@ Set a vehicle's health. When a vehicle's health decreases the engine will produc
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new vehicleid = GetPlayerVehicleID(playerid);
@@ -32,7 +32,7 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

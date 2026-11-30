@@ -22,7 +22,7 @@ Returns the player-textdraw text alignment.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

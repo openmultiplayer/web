@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Acest callback este apelat atunci când un jucător răspunde unui dialog afișat prin ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Descriere
@@ -25,7 +25,7 @@ Mereu este apelat primul în filterscript-uri deci returnează 1 și blochează 
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definim ID-ul dialogului pentru a putea prelucra răspunsurile
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // În ceva comandă
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // În ceva comandă
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // În ceva comandă
@@ -151,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

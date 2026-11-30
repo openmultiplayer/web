@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: Destroys a pickup created with CreatePickup.
-tags: []
+tags: ["pickup"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Create a pickup for armor.
 pickup_armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191);
 

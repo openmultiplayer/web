@@ -37,7 +37,7 @@ A rotação do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:rightX,
     Float:rightY,

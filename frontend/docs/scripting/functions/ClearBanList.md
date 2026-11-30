@@ -2,7 +2,7 @@
 title: ClearBanList
 sidebar_label: ClearBanList
 description: Clears the ban list.
-tags: []
+tags: ["administration", "ban"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ Clears the ban list.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/clearbanlist", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: random
 sidebar_label: random
 description: Get a pseudo-random number.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -19,13 +19,13 @@ A random number ranging from 0 to max-1.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' might be 0, 1, 2, 3 or 4. 5 possible values.
 ```
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Positions, (X, Y, Z and Facing Angle)
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

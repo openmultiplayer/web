@@ -21,7 +21,7 @@ Retorna o tipo de PVar. Veja a tabela abaixo.
 
 ## Exemplos
 
-```c
+```pawn
 stock PrintPVar(playerid, varname[])
 {
     switch (GetPVarType(playerid, varname))

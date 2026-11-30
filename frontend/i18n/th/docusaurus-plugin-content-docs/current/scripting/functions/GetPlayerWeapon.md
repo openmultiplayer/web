@@ -19,7 +19,7 @@ The ID of the player's current weapon. Returns **-1** if the player specified do
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Check if the killerid is not an invalid player (which means is connected).
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

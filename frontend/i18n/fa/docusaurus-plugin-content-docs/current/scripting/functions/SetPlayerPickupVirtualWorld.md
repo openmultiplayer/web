@@ -23,7 +23,7 @@ ID virtual world یک player pickup رو تنظیم می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

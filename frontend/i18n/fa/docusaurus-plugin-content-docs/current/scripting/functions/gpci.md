@@ -2,7 +2,7 @@
 title: gpci
 sidebar_label: gpci
 description: دریافت CI (شناسایی کامپیوتر/کلاینت) یه کاربر که به SAMP/GTA روی کامپیوترشون مرتبطه.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## توضیحات
@@ -31,7 +31,7 @@ CI بازیکن منحصر به فرد نیست، بعضی بازیکنان مم
 
 **سرور SA-MP:**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined gpci
@@ -52,7 +52,7 @@ public OnPlayerConnect(playerid)
 
 **سرور open.mp:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnPlayerConnect(playerid)
@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

@@ -29,7 +29,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplaybackex ", true, 17))
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Recording must be pre-loaded with `NPC_LoadRecord`
 - Auto-unload saves memory when playback completes

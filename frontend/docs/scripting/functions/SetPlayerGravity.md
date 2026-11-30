@@ -24,7 +24,7 @@ Set a player's gravity.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Set moon-like gravity
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

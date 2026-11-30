@@ -22,7 +22,7 @@ Set a player's facing angle (Z rotation).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0); //Player faces north
 ```
 
@@ -34,7 +34,7 @@ SetPlayerFacingAngle(playerid, 0); //Player faces north
         south (180)
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

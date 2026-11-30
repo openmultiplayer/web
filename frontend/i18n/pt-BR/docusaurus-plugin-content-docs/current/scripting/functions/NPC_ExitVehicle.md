@@ -22,7 +22,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcexitbike", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve estar em um veículo para que esta função funcione, caso contrário esta função não terá efeito
 - O NPC realizará a animação de saída e após sair o NPC estará a pé próximo ao veículo

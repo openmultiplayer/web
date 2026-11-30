@@ -21,7 +21,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcpausenode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 正在播放节点时有效
 - 暂停的节点导航可以通过 NPC_ResumePlayingNode 恢复

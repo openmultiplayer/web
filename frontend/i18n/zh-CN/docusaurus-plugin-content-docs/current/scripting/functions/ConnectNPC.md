@@ -26,7 +26,7 @@ tags: ["NPC"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot"); // 连接名为[BOT]Pilot的NPC，使用pilot脚本
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

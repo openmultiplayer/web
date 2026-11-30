@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -33,7 +33,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

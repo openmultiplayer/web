@@ -17,7 +17,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("游戏模式已启动！");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意
+## 须知
 
 :::tip
 

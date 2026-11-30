@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: Objeyi objeye bağlar.
-tags: []
+tags: ["object"]
 ---
 
 ## Açıklama
@@ -30,14 +30,14 @@ Bağlanılacak ana objenin (bağlanılacak - attachtoid) oluşturulup oluşturul
 
 ## Örnekler
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

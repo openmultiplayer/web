@@ -2,7 +2,7 @@
 title: toupper
 sidebar_label: toupper
 description: Ova funkcija mijenja jedan znak u veliko slovo.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Vrijednost ASCII znaka, ali velikim slovima.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

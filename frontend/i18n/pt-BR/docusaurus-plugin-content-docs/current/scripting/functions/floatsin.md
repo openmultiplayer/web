@@ -21,7 +21,7 @@ O seno do valor inserido.
 
 ## Exemplos
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // esta função retorna 0 se o jogador não estiver conectado
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
     return 0; // retorne 0 se o jogador não estiver conectado
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

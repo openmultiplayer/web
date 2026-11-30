@@ -2,7 +2,7 @@
 title: IsValidActor
 sidebar_label: IsValidActor
 description: Checks if an actor ID is valid.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Checks if an actor ID is valid.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

@@ -19,7 +19,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 检查"file.txt"是否存在
 if (fexist("file.txt"))
 {

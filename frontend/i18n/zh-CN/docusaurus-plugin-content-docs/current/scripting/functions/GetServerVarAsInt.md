@@ -25,13 +25,13 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 // 获取服务器端口配置
 new serverPort = GetServerVarAsInt("port");
 printf("服务器端口号：%i", serverPort); // 输出示例："服务器端口号：7777"
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

@@ -19,7 +19,7 @@ The current ping of the player (expressed in milliseconds).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Declare an array of all possible timer identifiers for timers for kicking players with
 // generally high ping with default value of 0
 new
@@ -56,7 +56,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

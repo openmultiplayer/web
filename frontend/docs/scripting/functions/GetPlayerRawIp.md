@@ -21,7 +21,7 @@ Returns the player's Raw IP address as integer.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new rawIp = GetPlayerRawIp(playerid);
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

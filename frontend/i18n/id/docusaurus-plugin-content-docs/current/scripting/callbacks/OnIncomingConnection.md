@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Callback ini akan terpanggil ketika sebuah IP address mencoba untuk koneksi kedalam server.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Deskripsi
@@ -25,7 +25,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Pemain ID %d mencoba untuk koneksikan kedalam server [IP/Port: %s:%i]", playerid, ip_address, port);

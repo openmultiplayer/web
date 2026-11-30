@@ -2,7 +2,7 @@
 title: IsPlayerAdmin
 sidebar_label: IsPlayerAdmin
 description: Check if a player is logged in as an RCON admin.
-tags: ["administration"]
+tags: ["player", "rcon", "administration"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Check if a player is logged in as an RCON admin.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

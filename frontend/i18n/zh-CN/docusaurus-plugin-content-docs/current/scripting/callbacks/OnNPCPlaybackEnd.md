@@ -18,7 +18,7 @@ tags: ["npc", "回放", "录制"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCPlaybackEnd(npcid, recordid)
 {
     printf("[NPC] NPC %d 完成回放（录制：%d）", npcid, recordid);
@@ -38,7 +38,7 @@ public OnNPCPlaybackEnd(npcid, recordid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当录制自然到达结尾时调用此回调
 - 当使用 `NPC_StopPlayback` 手动停止回放时也会调用此回调

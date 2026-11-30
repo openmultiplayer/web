@@ -19,7 +19,7 @@ Veritabanı dosyasının dizinini döndürür. (**1'den başlar**.)
 
 ## Örnekler
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -63,7 +63,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

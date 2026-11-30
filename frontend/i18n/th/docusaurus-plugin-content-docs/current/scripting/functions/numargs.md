@@ -2,7 +2,7 @@
 title: numargs
 sidebar_label: numargs
 description: Get the number of arguments passed to a function.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Get the number of arguments passed to a function.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

@@ -1,6 +1,7 @@
 ---
 title: Alamat Crash
 sidebar_label: Alamat Crash
+tags: ["client", "troubleshooting", "crash"]
 ---
 
 Berikut adalah daftar tabel beberapa alamat crash yang umum terjadi di klien yang di mana dapat membantu Anda menelusuri masalah tersebut dan mencegahnya agar tidak terjadi lagi. Kasus yang sering terjadi, klien crash terjadi karena ada masalah di skrip, meskipun SA-MP sudah cukup stabil hingga saat ini.

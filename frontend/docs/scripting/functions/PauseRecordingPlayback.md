@@ -2,7 +2,7 @@
 title: PauseRecordingPlayback
 sidebar_label: PauseRecordingPlayback
 description: This will pause playing back the recording.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning

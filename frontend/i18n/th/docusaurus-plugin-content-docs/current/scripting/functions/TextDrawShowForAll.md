@@ -21,7 +21,7 @@ Shows a textdraw for all players.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:textid = TextDrawCreate(100.0, 100.0, "Hello!");
 TextDrawShowForAll(textid);
 ```

@@ -22,7 +22,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

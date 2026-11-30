@@ -31,7 +31,7 @@ tags: []
 
 **SA-MP 服务器:**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined gpci
@@ -52,7 +52,7 @@ public OnPlayerConnect(playerid)
 
 **open.mp 服务器:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnPlayerConnect(playerid)
@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

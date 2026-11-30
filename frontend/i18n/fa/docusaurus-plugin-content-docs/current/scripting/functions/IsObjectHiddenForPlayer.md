@@ -26,7 +26,7 @@ tags: ["player", "object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

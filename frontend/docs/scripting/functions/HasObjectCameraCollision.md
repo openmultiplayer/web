@@ -23,7 +23,7 @@ Checks if an object has camera collision enabled. ([SetObjectNoCameraCollision](
 
 ## Examples
 
-```c
+```pawn
 if (HasObjectCameraCollision(objectid))
 {
     printf("Object %d camera collision: enable", objectid);

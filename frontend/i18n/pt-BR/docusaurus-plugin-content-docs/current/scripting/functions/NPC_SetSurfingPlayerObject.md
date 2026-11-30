@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingplayerobject ", true, 24))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC se moverá junto com o objeto do jogador se ele se mover
 - Objetos de jogador são objetos do lado do cliente criados especificamente para jogadores individuais

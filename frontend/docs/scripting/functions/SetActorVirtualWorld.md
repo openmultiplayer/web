@@ -24,7 +24,7 @@ Set the virtual world of an actor. Only players in the same world will see the a
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

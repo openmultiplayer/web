@@ -2,7 +2,7 @@
 title: Spectate Types
 sidebar_label: Spectate Types
 description: Spectate Types used by GetPlayerSpectateType.
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

@@ -22,7 +22,7 @@ Retorna 1 se o handle do conjunto de resultados é válido, caso contrário 0.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -83,7 +83,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

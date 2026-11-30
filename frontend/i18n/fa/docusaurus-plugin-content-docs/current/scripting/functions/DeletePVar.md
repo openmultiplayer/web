@@ -22,7 +22,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // بعداً، زمانی که دیگر به متغیر نیازی نیست...
@@ -30,7 +30,7 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

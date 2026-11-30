@@ -23,7 +23,7 @@ Also returns 0 if actor specified does not exist.
 
 ## Examples
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

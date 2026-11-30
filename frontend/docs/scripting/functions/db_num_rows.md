@@ -25,7 +25,7 @@ The number of rows in the result.
 
 ## Examples
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -57,7 +57,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -108,7 +108,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

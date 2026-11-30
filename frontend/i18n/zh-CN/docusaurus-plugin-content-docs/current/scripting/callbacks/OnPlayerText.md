@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -33,7 +33,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

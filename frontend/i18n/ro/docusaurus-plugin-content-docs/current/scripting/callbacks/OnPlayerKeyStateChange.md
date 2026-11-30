@@ -20,7 +20,7 @@ Acest callback este apelat atunci când starea oricărei taste [acceptate](../re
 - This callback does not handle returns.
 - It is always called first in gamemode.
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 
@@ -50,7 +50,7 @@ The parameters to this function are a list of all keys currently being held down
 
 Să presupunem că doriți să detectați când un jucător apasă butonul FIRE, codul evident ar fi:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -60,7 +60,7 @@ Acest cod poate funcționa chiar și în testarea dvs., dar este greșit și tes
 
 Deci, dacă variabila poate conține mai multe chei simultan, cum verifici doar una singură? Răspunsul este un pic de mascare. Fiecare tastă are propriul bit în variabilă (unele taste au același bit, dar sunt taste onfoot/incar, deci nu pot fi apăsate niciodată în același timp) și trebuie să verificați doar acel singur bit:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -72,7 +72,7 @@ Acum, dacă testați acest cod, va funcționa indiferent dacă sunteți ghemuit 
 
 Aici intervine "oldkeys". Pentru a verifica dacă o tastă tocmai a fost apăsată, trebuie să verificați mai întâi dacă este setată în „tastele noi” - adică este ținută apăsată, apoi verificați că NU este în „tastele vechi” - adică este tocmai a fost ținut apăsat. Următorul cod face acest lucru:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -82,7 +82,7 @@ Acest lucru va fi adevărat NUMAI atunci când tasta FIRE este apăsată pentru 
 
 Exact același principiu ca mai sus, dar invers:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -90,19 +90,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Dacă doriți să verificați dacă jucătorii ȚINȚI se ghemuiesc și trag, atunci următorul cod va funcționa bine:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Cu toate acestea, dacă doriți să detectați când aceștia apăsați ÎNTÂI PRIME și vă ghemuiți, următorul cod NU VA funcționa. Va funcționa dacă reușesc să apese cele două taste exact în același timp, dar dacă sunt fracționat (cu mult mai puțin de jumătate de secundă), nu va:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 De ce nu? Deoarece OnPlayerKeyStateChange este apelat de fiecare dată când se schimbă o singură cheie. Așa că ei apasă „KEY_FIRE” - OnPlayerKeyStateChange este apelat cu „KEY_FIRE” în „newkeys” și nu în „oldkeys”, apoi apăsă „KEY_CROUCH” - OnPlayerKeyStateChange este apelat cu „KEY_CROUCH” și „KEY_FIRE” în „newkeys”, dar „ KEY_FIRE" este acum și în „oldkeys”, deoarece a fost deja apăsat, așa că „!(oldkeys & KEY_FIRE)” va eșua. Din fericire, soluția este foarte simplă (de fapt, mai simplă decât codul original):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -114,7 +114,7 @@ Acest lucru poate părea complicat, dar verifică dacă ambele chei sunt setate 
 
 Definiți:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -122,13 +122,13 @@ Definiți:
 
 Ținând apăsată o cheie:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Ținând apăsată mai multe chei:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -136,7 +136,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Definiți:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -144,13 +144,13 @@ Definiți:
 
 Apăsată o tastă:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Apăsate mai multe taste:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -158,7 +158,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Definiți:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -166,13 +166,13 @@ Definiți:
 
 Ținând apăsată o cheie:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Ținând apăsată mai multe chei:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -180,7 +180,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Definiți:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -188,13 +188,13 @@ Definiți:
 
 S-a eliberat o cheie:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 S-au eliberat mai multe chei:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -202,7 +202,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Atașați NOS când jucătorul apasă clic
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -218,7 +218,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Super saritura
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -236,7 +236,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Modul God în timp ce țineți apăsat
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

@@ -2,7 +2,7 @@
 title: GetSVarInt
 sidebar_label: GetSVarInt
 description: Dobija cjelobrojnu vrijednost server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Cijelobrojna vrijednost navedene varijable servera. I dalje će vraćati **0** a
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarInt("Version", 37);
 // ispisati će verziju koju server ima

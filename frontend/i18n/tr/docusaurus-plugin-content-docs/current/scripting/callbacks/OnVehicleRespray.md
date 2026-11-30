@@ -22,7 +22,7 @@ Her zaman ilk olarak oyun modunda çağrılır, bu yüzden **0** döndürerek di
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

@@ -28,7 +28,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -51,7 +51,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

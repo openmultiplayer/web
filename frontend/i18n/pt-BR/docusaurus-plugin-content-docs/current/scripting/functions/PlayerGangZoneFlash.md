@@ -26,7 +26,7 @@ Inicie o flash da gangzone do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id da gangzone
 // para que possamos usá-lo em todo o script
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};

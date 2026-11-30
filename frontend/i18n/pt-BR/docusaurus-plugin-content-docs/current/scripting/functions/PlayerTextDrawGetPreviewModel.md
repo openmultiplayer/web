@@ -23,7 +23,7 @@ Retorna o modelo de visualização 3D do player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

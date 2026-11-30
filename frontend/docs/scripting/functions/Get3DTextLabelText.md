@@ -19,7 +19,7 @@ Gets the 3D text label text.
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

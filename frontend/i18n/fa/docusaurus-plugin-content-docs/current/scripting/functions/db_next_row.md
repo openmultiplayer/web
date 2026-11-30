@@ -27,7 +27,7 @@ tags: ["sqlite"]
 
 </div>
 
-```c
+```pawn
 // انتخاب تمام ردیف‌ها از جدول "players"
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `players`");
 
@@ -59,7 +59,7 @@ db_free_result(db_result);
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: numargs
 sidebar_label: numargs
 description: Dohvatite broj argumenata proslijeđenih funkciji.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Dohvatite broj argumenata proslijeđenih funkciji.
 
 ## Primjeri
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

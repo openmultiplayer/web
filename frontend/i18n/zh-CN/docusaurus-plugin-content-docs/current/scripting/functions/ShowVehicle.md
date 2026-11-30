@@ -25,7 +25,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new g_Vehicle;
 
 public OnGameModeInit()

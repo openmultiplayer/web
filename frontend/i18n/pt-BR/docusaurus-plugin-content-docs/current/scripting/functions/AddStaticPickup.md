@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Esta função adiciona um pickup 'fixo' no jogo.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Descrição
@@ -26,7 +26,7 @@ Esta função adiciona um pickup 'fixo' no jogo. Esses pickups suportam armas, v
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Cria um pickup para colete.
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

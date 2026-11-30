@@ -28,7 +28,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 // 修改单个参数时需先获取当前状态
 new
     bool:engine, bool:lights, bool:alarm, bool:doors, bool:bonnet, bool:boot, bool:objective;
@@ -38,7 +38,7 @@ GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, object
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // 仅修改引擎状态
 ```
 
-```c
+```pawn
 // 全局变量声明
 new
     gVehicleAlarmTimer[MAX_VEHICLES] = {0, ...};
@@ -78,7 +78,7 @@ public DisableVehicleAlarm(vehicleid)
 - `VEHICLE_PARAMS_OFF` (0) 关闭
 - `VEHICLE_PARAMS_ON` (1) 开启
 
-## 注意事项
+## 须知
 
 :::note
 

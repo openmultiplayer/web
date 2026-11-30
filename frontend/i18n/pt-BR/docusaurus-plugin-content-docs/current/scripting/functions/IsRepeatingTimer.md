@@ -26,7 +26,7 @@ Verifica se um cronômetro está configurado para repetir.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

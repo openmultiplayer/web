@@ -22,7 +22,7 @@ Returns `true` if the weapon was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweapon ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Setting a weapon will equip the NPC with that weapon
 - Use NPC_SetAmmo to provide ammunition for the weapon

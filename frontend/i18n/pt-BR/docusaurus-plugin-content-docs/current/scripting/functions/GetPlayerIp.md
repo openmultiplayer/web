@@ -23,7 +23,7 @@ O endereço IP do jogador que está armazenado na array especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new plrIP[16];
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -20,7 +20,7 @@ L'index de la ligne à laquelle cet élément a été ajouté.
 
 ## Exemples
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::warning
 

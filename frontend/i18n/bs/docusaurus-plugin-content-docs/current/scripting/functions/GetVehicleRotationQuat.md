@@ -25,7 +25,7 @@ Vraća rotaciju vozila na svim osama kao kvaternion.
 
 Rotacija vozila pohranjena je u navedenim varijablama.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

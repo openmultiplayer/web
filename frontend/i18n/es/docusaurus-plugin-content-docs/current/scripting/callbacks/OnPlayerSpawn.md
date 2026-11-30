@@ -22,7 +22,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -34,7 +34,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

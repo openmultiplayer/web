@@ -26,7 +26,7 @@ tags: ["物体"]
 
 ## 应用示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 默认渲染距离的物体
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

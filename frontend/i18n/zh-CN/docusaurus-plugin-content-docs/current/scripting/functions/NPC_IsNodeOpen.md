@@ -21,7 +21,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodeopen ", true, 15))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 节点必须先通过 NPC_OpenNode 打开才能使用
 - 只有打开的节点才能被 NPC 播放

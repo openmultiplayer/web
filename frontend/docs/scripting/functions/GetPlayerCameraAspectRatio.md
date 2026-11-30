@@ -21,13 +21,13 @@ The aspect ratio can be one of three values: 4:3 (1.3333334, Float:0x3FAAAAAB) w
 
 ## Examples
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "Your aspect ratio: %f", GetPlayerCameraAspectRatio(playerid));
 SendClientMessage(playerid, -1, string);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

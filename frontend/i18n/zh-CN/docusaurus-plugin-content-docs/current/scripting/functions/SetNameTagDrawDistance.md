@@ -19,11 +19,11 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 SetNameTagDrawDistance(20.0);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

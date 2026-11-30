@@ -21,7 +21,7 @@ tags: ["player", "checkpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCheckpointActive(playerid))

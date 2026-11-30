@@ -1,7 +1,7 @@
 ---
 title: OnPlayerClickMap
 description: OnPlayerClickMap se llama cuando un jugador pone un objetivo/marca en el mapa del menú de pausa (usando click derecho).
-tags: ["jugador"]
+tags: ["player"]
 ---
 
 ## Descripción
@@ -25,7 +25,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -33,7 +33,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

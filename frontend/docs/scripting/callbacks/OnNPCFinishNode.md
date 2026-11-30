@@ -18,7 +18,7 @@ This callback is called when an NPC finishes navigating a complete node during n
 
 ## Examples
 
-```c
+```pawn
 public OnNPCFinishNode(npcid, nodeid)
 {
     printf("[NPC] NPC %d finished node %d", npcid, nodeid);
@@ -38,7 +38,7 @@ public OnNPCFinishNode(npcid, nodeid)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is only called when NPCs are using node-based navigation via `NPC_PlayNode`
 - It's called when the NPC has completed navigation through all points in the node

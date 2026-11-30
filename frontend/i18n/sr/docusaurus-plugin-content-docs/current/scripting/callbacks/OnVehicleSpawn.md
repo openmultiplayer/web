@@ -29,7 +29,7 @@ tags: ["vehicle"]
 
 ## Приемри
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vehicle %i spawned!", vehicleid);

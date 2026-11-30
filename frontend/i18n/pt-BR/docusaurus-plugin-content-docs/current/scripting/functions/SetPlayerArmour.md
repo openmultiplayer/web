@@ -23,7 +23,7 @@ Defina o nível de armadura de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Dê aos jogadores armadura completa (100%) quando eles aparecerem.
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

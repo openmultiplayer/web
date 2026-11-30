@@ -20,7 +20,7 @@ Este întotdeauna numit primul în filterscripts, așa că returnarea 1 acolo bl
 
 ## Exemple
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

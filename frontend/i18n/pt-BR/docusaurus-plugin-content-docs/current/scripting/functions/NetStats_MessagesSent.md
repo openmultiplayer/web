@@ -20,7 +20,7 @@ O número de mensagens que o servidor enviou ao jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgsent"))

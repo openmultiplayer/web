@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Adds a class to class selection.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## คำอธิบาย
@@ -31,7 +31,7 @@ The **ID of the class** which was just added.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn with either the CJ skin (0) or The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

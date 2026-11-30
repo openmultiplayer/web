@@ -22,7 +22,7 @@ Toggle whether a player is in spectator mode or not. While in spectator mode a p
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, 1);
@@ -31,7 +31,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

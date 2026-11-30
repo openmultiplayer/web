@@ -24,7 +24,7 @@ Define o tempo de jogo para um jogador. Se o relógio de um jogador estiver habi
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/noon", true))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

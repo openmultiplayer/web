@@ -38,7 +38,7 @@ tags: ["控制台"]
 
 ## 示例
 
-```c
+```pawn
 new number = 42;
 printf("数值为 %d。", number);  // 数值为 42。
 
@@ -49,7 +49,7 @@ new character = 64;
 printf("字符表示为：%c", character); // 字符表示为：@
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

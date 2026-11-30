@@ -2,7 +2,7 @@
 title: IsPlayerObjectMoving
 sidebar_label: IsPlayerObjectMoving
 description: Provjerava ako se dati player objectid pomjera.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Provjerava ako se dati player objectid pomjera.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerObjectMoving(playerid, objectid))
 {
     StopPlayerObject(playerid, objectid);

@@ -1,6 +1,7 @@
 ---
 title: Dialog Styles
 sidebar_label: Dialog Styles
+tags: ["dialog"]
 ---
 
 :::note
@@ -15,7 +16,7 @@ sidebar_label: Dialog Styles
 - For various limitations, visit the [Limits](limits) page.
 - For the response examples, this code will be used:
 
-```c
+```pawn
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("playerid = %d, dialogid = YOUR_DIALOGID, response = %d, listitem = %d, inputtext = '%s' (size: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
@@ -39,7 +40,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\n\tInfo", "Button 1", "");
 ```
 
@@ -52,7 +53,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\
 
 :::
 
-```c
+```pawn
 // pressed the button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -76,7 +77,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter information below:", "Button 1", "Button 2");
 ```
 
@@ -89,7 +90,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter 
 
 :::
 
-```c
+```pawn
 // wrote "input" and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -113,7 +114,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\n{FFFF00}Item 1\nItem 2", "Button 1", "Button 2");
 ```
 
@@ -126,7 +127,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\
 
 :::
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 0' (size: 6)
 
@@ -155,7 +156,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Enter private information below:", "Button 1", "Button 2");
 ```
 
@@ -168,7 +169,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Ent
 
 :::
 
-```c
+```pawn
 // wrote "input" and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -198,7 +199,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST, "Caption",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -213,7 +214,7 @@ Pistol\t$1000\t50",
 
 :::
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -244,7 +245,7 @@ Showing:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "Caption",
 "Header 1\tHeader 2\tHeader 3\n\
 Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
@@ -259,7 +260,7 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 :::
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 1 Column 1' (size: 15)
 

@@ -19,7 +19,7 @@ Define o ID do mundo virtual do rótulo de texto 3D.
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 10.0, 20, false);

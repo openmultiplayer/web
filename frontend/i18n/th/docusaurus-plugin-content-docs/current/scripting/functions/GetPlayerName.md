@@ -21,7 +21,7 @@ The player's name is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Get the name of the player that connected and display a join message to other players
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

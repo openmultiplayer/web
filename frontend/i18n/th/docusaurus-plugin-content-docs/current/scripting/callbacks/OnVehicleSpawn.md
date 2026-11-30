@@ -29,7 +29,7 @@ This callback is called when a vehicle **re**spawns.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vehicle %i spawned!", vehicleid);

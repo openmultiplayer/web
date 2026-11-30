@@ -27,7 +27,7 @@ Este întotdeauna numit primul în filterscript-uri, astfel încât returnarea 1
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], victim[MAX_PLAYER_NAME], attacker[MAX_PLAYER_NAME];
@@ -42,7 +42,7 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

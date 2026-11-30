@@ -2,7 +2,7 @@
 title: NPC_IsReloading
 sidebar_label: NPC_IsReloading
 description: Checks if an NPC is currently reloading their weapon.
-tags: ["npc", "weapon", "reloading"]
+tags: ["npc", "weapon", "reload"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -21,7 +21,7 @@ Returns `true` if the NPC is reloading, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkreloading", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true only during the actual reload animation
 - Reloading is automatic when ammo in clip runs out

@@ -2,6 +2,7 @@
 title: Hex Colors
 sidebar_label: Hex Colors
 description: "Trata da representação de cores em hexadecimal em SAMP."
+tags: ["color"]
 ---
 
 
@@ -13,7 +14,7 @@ O sistema numérico hexadecimal, ou comumente conhecido apenas como Hex, é um s
 
 ### Decimal (base 10)
 
-```c
+```pawn
 0
 1
 2
@@ -29,7 +30,7 @@ O sistema numérico hexadecimal, ou comumente conhecido apenas como Hex, é um s
 
 ### Hexadecimal (base 16)
 
-```c
+```pawn
 0
 1
 2
@@ -55,14 +56,14 @@ Agora vamos dar uma olhada em alguns números maiores.
 
 ### Decimal (base 10)
 
-```c
+```pawn
 255
 ```
 ---
 
 ### Hexadecimal (base 16)
 
-```c
+```pawn
 FF
 ```
 O número 255 é bastante compreensível, mas o que é ‘FF’? Vamos dar uma olhada em ambos em sua notação exponencial.
@@ -77,7 +78,7 @@ O número 255 é bastante compreensível, mas o que é ‘FF’? Vamos dar uma o
 
 ### Decimal (base 10)
 
-```c
+```pawn
 2 * (10^2) + 5 * (10^1) + 5 * (10^0)
 
 // que equivale a
@@ -94,7 +95,7 @@ Hex é exatamente o mesmo! A única diferença é que funciona com potências de
 
 ### Hexadecimal (base 16)
 
-```c
+```pawn
 F * (16^1) + F * (16^0)
 
 // que equivale a
@@ -117,12 +118,12 @@ Este é um exemplo complicado, não se preocupe se não entender.
 
 :::
 
-```c
+```pawn
 var = b & 0x04
 ```
 Isso deixa bem claro que eu quero os 4 bits altos do byte baixo de b, por outro lado:
 
-```c
+```pawn
 var = b & 4
 ```
 Não é nada amigável aos olhos.
@@ -135,7 +136,7 @@ Observe como '04' tem '0x' na frente dele. Este é um símbolo constante no Pawn
 
 As cores hexadecimais seguem este formato:
 
-```c
+```pawn
 RR - Two values for the red (Where FF is max, and 00 is the lowest).
 GG - Two values for the green (Where FF is max, and 00 is the lowest).
 BB - Two values for the blue (Where FF is max, and 00 is the lowest).
@@ -143,7 +144,7 @@ AA - Two values for the transparency (Where FF is max, and 00 is the lowest).
 ```
 Vamos dar uma olhada em algumas cores, começando pelo básico e passando para as combinações.
 
-```c
+```pawn
 // básicos
 
 0x00000000 - Black

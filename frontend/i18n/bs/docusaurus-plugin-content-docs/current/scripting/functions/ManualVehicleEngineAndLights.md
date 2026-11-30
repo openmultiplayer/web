@@ -11,7 +11,7 @@ Koristite ovu funkciju prije nego što se bilo koji igrač poveže ([OnGameModeI
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ManualVehicleEngineAndLights();
@@ -20,7 +20,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

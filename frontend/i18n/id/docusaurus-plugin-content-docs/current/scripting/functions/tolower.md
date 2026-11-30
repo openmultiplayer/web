@@ -19,7 +19,7 @@ Nilai ASCII dari karakter yang telah disediakan menjadi bentuk huruf kecil.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

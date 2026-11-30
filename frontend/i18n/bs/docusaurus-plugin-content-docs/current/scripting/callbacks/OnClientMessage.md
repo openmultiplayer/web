@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Ovaj callback se poziva kada god NPC vidi ClientMessage.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ovaj callback ne obrađuje povratne vrijednosti (returnove).
 
 ## Primjeri
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Bank Balance: $0") != -1)

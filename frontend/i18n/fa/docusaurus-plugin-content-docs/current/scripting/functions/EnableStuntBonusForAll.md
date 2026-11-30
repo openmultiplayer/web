@@ -2,7 +2,7 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: پاداش شیرین‌کاری را برای همه بازیکنان فعال یا غیرفعال می‌کند.
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableStuntBonusForAll(false);
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

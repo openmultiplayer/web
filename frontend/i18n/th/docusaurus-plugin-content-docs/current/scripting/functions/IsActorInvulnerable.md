@@ -2,7 +2,7 @@
 title: IsActorInvulnerable
 sidebar_label: IsActorInvulnerable
 description: Check if an actor is invulnerable.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Check if an actor is invulnerable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

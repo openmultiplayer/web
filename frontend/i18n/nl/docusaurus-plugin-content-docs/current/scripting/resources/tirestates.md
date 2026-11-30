@@ -2,6 +2,7 @@
 title: "Bandenstatussen"
 sidebar_label: "Bandenstatussen"
 description: Bits per band en statuswaarden.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

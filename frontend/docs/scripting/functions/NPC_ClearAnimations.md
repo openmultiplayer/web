@@ -21,7 +21,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -50,7 +50,7 @@ public ClearNPCAnimations(playerid, npcid)
 
 ```
 
-## Notes
+## Good to know
 
 - This function stops all currently playing animations including looping ones
 - The NPC will return to its default idle stance

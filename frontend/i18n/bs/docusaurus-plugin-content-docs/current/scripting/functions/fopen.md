@@ -2,7 +2,7 @@
 title: fopen
 sidebar_label: fopen
 description: Otvorite datoteku (za čitanje ili pisanje).
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Vraća upravitelj datoteke. Ovaj upravitelj se koristi za čitanje i pisanje. **
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -45,7 +45,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 
@@ -67,7 +67,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -98,7 +98,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -127,7 +127,7 @@ io_readwrite  Čita datoteku ili je kreira ako već ne postoji.
 io_append     Dodaje (dodaje) u datoteku, samo za pisanje. Ako datoteka ne postoji, ona se kreira.
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

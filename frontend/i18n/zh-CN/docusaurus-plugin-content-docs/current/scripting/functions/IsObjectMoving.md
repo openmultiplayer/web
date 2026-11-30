@@ -22,7 +22,7 @@ tags: ["物体"]
 
 ## 示例
 
-```c
+```pawn
 new gAirportGate;
 
 public OnGameModeInit()

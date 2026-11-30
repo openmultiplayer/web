@@ -21,7 +21,7 @@ The ID of the player the playerid is looking at
 
 ## Examples
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,7 +30,7 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

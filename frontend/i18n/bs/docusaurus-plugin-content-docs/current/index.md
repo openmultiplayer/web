@@ -1,17 +1,25 @@
-# SA-MP Wiki i open.mp Dokumentacija
+---
+tags: ["getting started"]
+---
 
-Dobrodošao na SA-MP wiki, kojeg održava open.mp tim i šira SA-MP zajednica!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Ova web stranica želi pružiti lako dostupan i jednostavan doprinos izvoru dokumentacije za SA-MP i, naposljetku, open.mp.
+# open.mp dokumentacija
 
-## SA-MP wiki je nestao
+Sve za pokretanje servera, skriptovanje u Pawnu i igranje na open.mp-u, uključujući cijeli SA-MP wiki, koji ažuriraju open.mp tim i zajednica.
 
-Nažalost, SA-MP Wiki stranica je ugašena krajem septembra te je povraćena u obliku arhive koja se ne može uređivati.
+<DocsIntroCards />
 
-Potrebna nam je pomoć zajednice da prenesemo stari wiki sadržaj u svoj novi dom, ovdje!
+## Dolaziš sa SA-MP-a?
 
-Ako ste zainteresovani provjerite [ovu stranicu](/docs/meta/Contributing) za više informacija.
+open.mp je kompatibilan sa SA-MP-om: tvoj gamemode, filterskripte i klijenti igrača i dalje rade. [Vodič za instalaciju](/docs/server/Installation) pokazuje kako prebaciti SA-MP server, a [open.mp funkcije](/docs/server/omp-functions) navode šta je novo.
 
-Ako nemate iskustva s korištenjem GitHub-a ili pretvaranjem HTML-a, ne brinite! Možete nam pomoći tako što ćete nas samo obavijestiti o problemima (putem [Discord-a](https://discord.gg/samp), [foruma](https://forum.open.mp) ili društvenih mreža) i najvažnija stvar: _širenje riječi!_ Svakako dodajte ovu stranicu u vaše bookmarks oznake i podijelite je sa svima koje poznajete i koji se pitaju kamo je otišao SA-MP Wiki.
+Tražiš nešto određeno? Pritisni <kbd>Ctrl</kbd> + <kbd>K</kbd> za pretragu svih stranica.
 
-Dobrodošli su doprinosi za poboljšanja dokumentacije, kao i upute i vodiče za uobičajene zadatke poput izrade jednostavnih gamemodova i korištenja zajedničkih "libraries-a" i plugina. Ako ste zainteresirani za doprinos, krenite na [GitHub stranicu](https://github.com/openmultiplayer/web).
+## Gdje je nestao SA-MP wiki
+
+Originalni SA-MP wiki je ugašen u septembru 2020. i vraćen samo kao arhiva za čitanje. Njegov sadržaj sada živi ovdje, prenesen od strane zajednice, gdje se može dalje ispravljati i proširivati.
+
+## Pomozi poboljšati dokumentaciju
+
+Svaka stranica ovdje se može uređivati. Pogledaj [Doprinos](/docs/meta/Contributing) za početak ili koristi **Uredi na GitHubu** na bilo kojoj stranici. Ne koristiš GitHub? Prijavljivanje grešaka na [Discordu](https://discord.gg/samp) ili [forumu](https://forum.open.mp) pomaže jednako. Vodiči i tutorijali za česte zadatke su posebno dobrodošli.

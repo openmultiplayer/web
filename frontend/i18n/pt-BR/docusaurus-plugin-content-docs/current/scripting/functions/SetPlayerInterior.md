@@ -23,7 +23,7 @@ Defina o interior de um jogador. Uma lista de interiores atualmente conhecidos e
 
 ## Exemplos
 
-```c
+```pawn
 // Definir o jogador para o interior padrão (externo)
 SetPlayerInterior(playerid, 0);
 ```

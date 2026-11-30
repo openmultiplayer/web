@@ -2,7 +2,7 @@
 title: IsValidVehicle
 sidebar_label: IsValidVehicle
 description: Provjerava da li je vozilo kreirano.
-tags: []
+tags: ["vehicle"]
 ---
 
 :::note
@@ -27,7 +27,7 @@ Provjerava da li je vozilo kreirano.
 
 ## Primjer upotrebe
 
-```c
+```pawn
 #if !defined IsValidVehicle
     native IsValidVehicle(vehicleid);
 #endif

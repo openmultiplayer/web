@@ -23,7 +23,7 @@ Redefine os limites do mundo do jogador para os limites padrão do mundo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -37,7 +37,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

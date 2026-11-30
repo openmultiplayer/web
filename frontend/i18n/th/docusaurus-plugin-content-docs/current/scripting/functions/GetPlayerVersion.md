@@ -25,7 +25,7 @@ The client version is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new string[24];
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

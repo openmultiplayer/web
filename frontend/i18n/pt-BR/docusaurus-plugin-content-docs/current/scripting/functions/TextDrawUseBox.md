@@ -23,7 +23,7 @@ Alterne se um textdraw usa uma caixa ou não.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

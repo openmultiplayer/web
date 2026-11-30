@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 /*
     TEXT_DRAW_ALIGN_LEFT
     TEXT_DRAW_ALIGN_CENTER
@@ -37,7 +37,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

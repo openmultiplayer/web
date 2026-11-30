@@ -22,7 +22,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "Level", 20);
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

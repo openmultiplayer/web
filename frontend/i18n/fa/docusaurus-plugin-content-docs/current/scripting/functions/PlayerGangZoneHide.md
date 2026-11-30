@@ -24,7 +24,7 @@ player gangzone رو پنهان می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 // In moteghayyar baraye negahdari id gangzone estefade mishe
 // ta betoonim dar tamame script azash estefade konim
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};

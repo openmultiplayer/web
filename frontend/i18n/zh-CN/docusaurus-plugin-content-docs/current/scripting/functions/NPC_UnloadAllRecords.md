@@ -17,7 +17,7 @@ tags: ["npc", "录制"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcunloadallrecords", true))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 这会释放已加载录制占用的内存
 - 此函数后所有录制 ID 变为无效

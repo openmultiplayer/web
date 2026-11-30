@@ -2,7 +2,7 @@
 title: SetPVarFloat
 sidebar_label: SetPVarFloat
 description: Set a float player variable's value.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -23,7 +23,7 @@ Set a float player variable's value.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward SavePos(playerid);
 public SavePos(playerid)
 {
@@ -36,7 +36,7 @@ public SavePos(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

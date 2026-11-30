@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterialText
 sidebar_label: SetPlayerObjectMaterialText
 description: Replace the texture of a player object with text.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -29,7 +29,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new myobject = CreatePlayerObject(playerid, 19353, 0, 0, 10, 0.0, 0.0, 90.0); //create the object
@@ -40,7 +40,7 @@ return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

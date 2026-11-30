@@ -22,7 +22,7 @@ Uništi 3D text label koji je kreiran koristeći [CreatePlayer3DTextLabel](Creat
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText3D:labelid = CreatePlayer3DTextLabel(...);
 
 // Later...

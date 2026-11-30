@@ -23,7 +23,7 @@ This function always returns **true**.
 
 ## Examples
 
-```c
+```pawn
 new Float:column1Width, Float:column2Width;
 GetMenuColumnWidth(menuid, column1Width, column2Width);
 

@@ -20,7 +20,7 @@ O valor flutuante solicitado.
 
 ## Exemplos
 
-```c
+```pawn
 new string[4] = "6.9"; // Um STRING segurando um FLOAT.
 
 new Float:value = floatstr(string);

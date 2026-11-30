@@ -26,7 +26,7 @@ Set the position of an actor.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -25,7 +25,7 @@ Memeriksa apakah pemain berada dalam jangkauan suatu titik. Fungsi asalnya lebih
 
 ## Contoh
 
-```c
+```pawn
 if (!strcmp("/stadium", cmdtext))
 {
     if (IsPlayerInRangeOfPoint(playerid, 7.0, 2695.6880, -1704.6300, 11.8438))

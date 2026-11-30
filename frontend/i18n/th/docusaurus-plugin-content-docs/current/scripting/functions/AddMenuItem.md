@@ -21,7 +21,7 @@ The index of the row this item was added to.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

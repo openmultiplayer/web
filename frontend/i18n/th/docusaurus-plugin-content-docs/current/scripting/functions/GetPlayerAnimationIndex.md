@@ -2,7 +2,7 @@
 title: GetPlayerAnimationIndex
 sidebar_label: GetPlayerAnimationIndex
 description: Returns the index of any running applied animations.
-tags: ["player"]
+tags: ["player", "animation"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ Returns the index of any running applied animations.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

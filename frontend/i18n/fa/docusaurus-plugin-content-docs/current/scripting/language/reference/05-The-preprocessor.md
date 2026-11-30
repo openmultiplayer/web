@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # پیش‌پردازنده
 
 ---
@@ -10,7 +14,7 @@ preprocessor فرآیندی هست که روی همه خطوط source بلافا
 
 directive #define macro های preprocessor رو تعریف می‌کنه. macro های ساده اینان:
 
-```c
+```pawn
 
 #define maxsprites          25
 #define CopyRightString     "(c) Copyright 2004 by me"
@@ -19,7 +23,7 @@ directive #define macro های preprocessor رو تعریف می‌کنه. macro
 
 در pawn script، بعد می‌تونی ازشون همونطور که از ثابت‌ها استفاده می‌کنی استفاده کنی. مثلاً:
 
-```c
+```pawn
 
 #define maxsprites          25
 #define CopyRightString     "(c) Copyright 2004 by me"
@@ -33,7 +37,7 @@ main()
 
 راستی، برای این macro های ساده construct های معادل pawn وجود دارن:
 
-```c
+```pawn
 
 const maxsprites = 25
 
@@ -47,7 +51,7 @@ macro های جایگزینی می‌تونن تا 10 پارامتر بگیرن.
 
 فهرست: macro "min"
 
-```c
+```pawn
 
 #define min(%1,%2) ((%1) < (%2) ? (%1) : (%2))
 
@@ -59,7 +63,7 @@ macro های جایگزینی می‌تونن تا 10 پارامتر بگیرن.
 
 فهرست: استفاده بد از macro "min"
 
-```c
+```pawn
 
 new a = 1, b = 4
 new min = min(++a,b)
@@ -68,7 +72,7 @@ new min = min(++a,b)
 
 preprocessor اینطوری ترجمه‌اش می‌کنه:
 
-```c
+```pawn
 
 new a = 1, b = 4
 new min = ((++a) < (b) ? (++a) : (b))
@@ -79,7 +83,7 @@ new min = ((++a) < (b) ? (++a) : (b))
 
 برای نشون دادن اینکه چرا محصور کردن آرگومنت‌های macro در پرانتز ایده خوبی هست، این macro رو در نظر بگیر:
 
-```c
+```pawn
 
 #define ceil_div(%1,%2) (%1 + %2 - 1) / %2
 
@@ -87,7 +91,7 @@ new min = ((++a) < (b) ? (++a) : (b))
 
 این macro آرگومنت اول رو بر آرگومنت دوم تقسیم می‌کنه، ولی به سمت بالا به نزدیک‌ترین integer گرد می‌کنه (عملگر تقسیم، "/"، به سمت پایین گرد می‌کنه). اگر اینطوری استفاده‌اش کنی:
 
-```c
+```pawn
 
 new a = 5
 new b = ceil_div(8, a - 2)
@@ -96,7 +100,7 @@ new b = ceil_div(8, a - 2)
 
 خط دوم به "new b = (8 + a - 2 - 1) / a - 2" expand می‌شه، که با در نظر گیری سطوح precedence عملگرهای pawn، باعث می‌شه "b" روی صفر تنظیم بشه (اگر "a" برابر 5 باشه). چیزی که از نگاه کردن به invocation macro انتظارش رو داشتی هشت تقسیم بر سه ("a - 2") بود، گرد شده به سمت بالا —بنابراین، که "b" روی مقدار 3 تنظیم بشه. تغییر macro برای محصور کردن هر پارامتر در پرانتز مشکل رو حل می‌کنه. به دلایل مشابه، توصیه می‌شه کل متن جایگزین رو هم در پرانتز محصور کنی. پایین macro ceil_div به همین ترتیب تغییر یافته:
 
-```c
+```pawn
 
 #define ceil_div(%1,%2) ( ((%1) + (%2) - 1) / (%2) )
 
@@ -106,7 +110,7 @@ pattern matching ظریف‌تر از تطبیق string هایی که شبیه �
 
 فهرست: macro ای که syntax برای دسترسی آرایه رو به فراخوانی تابع ترجمه می‌کنه
 
-```c
+```pawn
 
 #define Object[%1] CallObject(%1)
 
@@ -114,7 +118,7 @@ pattern matching ظریف‌تر از تطبیق string هایی که شبیه �
 
 وقتی expansion یک macro شامل متنی هست که با macro های دیگه تطبیق می‌کنه، expansion در زمان invocation انجام می‌شه، نه زمان تعریف. بنابراین کد:
 
-```c
+```pawn
 
 #define a(%1)       (1+b(%1))
 #define b(%1)       (2*(%1))

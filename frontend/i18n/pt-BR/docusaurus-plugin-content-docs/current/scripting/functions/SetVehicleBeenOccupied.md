@@ -27,7 +27,7 @@ Define a ocupação do veículo.
 
 ## Exemplos
 
-```c
+```pawn
 SetVehicleBeenOccupied(vehicleid, true);
 ```
 ## Funções Relacionadas

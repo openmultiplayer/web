@@ -17,7 +17,7 @@ tags: ["npc", "录制", "回放"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkrecordcount", true))
@@ -30,7 +30,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 返回内存中有效录制的总数
 - 只有成功加载的录制才会被计算

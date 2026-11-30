@@ -26,7 +26,7 @@ Gets the coordinates of a pickup.
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

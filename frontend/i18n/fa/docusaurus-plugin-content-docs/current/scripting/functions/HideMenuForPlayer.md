@@ -22,7 +22,7 @@ tags: ["player", "menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/menuhide", true) == 0)
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 کد قدیمی شاید اینطوری بود:
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(gShopMenu, playerid);
@@ -57,7 +57,7 @@ HideMenuForPlayer(gShopMenu, playerid);
 
 این همیشه منوی فعلی بازیکن رو می‌بست، فرقی نمی‌کرد واقعاً داره به کدومش نگاه می‌کنه. حالا باید یادت باشه که داره به کدومش نگاه می‌کنه، یا فقط بگیریش:
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(GetPlayerMenu(playerid), playerid);

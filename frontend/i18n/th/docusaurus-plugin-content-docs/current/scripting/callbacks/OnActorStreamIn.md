@@ -2,7 +2,7 @@
 title: OnActorStreamIn
 sidebar_label: OnActorStreamIn
 description: Callback นี้ถูกเรียกเมื่อแอคเตอร์ถูกสตรีมเข้าโดยไคลเอนต์ของผู้เล่น
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Callback นี้ถูกเรียกเมื่อแอคเตอร�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

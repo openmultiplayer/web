@@ -22,7 +22,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 // 移除玩家车辆的氮气加速组件
 new vehicleid = GetPlayerVehicleID(playerid);
 RemoveVehicleComponent(vehicleid, 1010);

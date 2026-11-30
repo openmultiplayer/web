@@ -20,7 +20,7 @@ Ele é sempre chamado primeiro em filtroscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerStreamIn(playerid, forplayerid)
 {
     new string[40];
@@ -30,7 +30,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

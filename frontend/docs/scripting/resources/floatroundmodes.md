@@ -2,6 +2,7 @@
 title: Floatround Modes
 sidebar_label: Floatround Modes
 description: The rounding modes used with floatround.
+tags: ["math", "floating-point"]
 ---
 
 :::info

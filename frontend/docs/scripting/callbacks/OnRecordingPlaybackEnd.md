@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: This callback is called when a recorded file being reproduced with StartRecordingPlayback has reached to its end.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Description
@@ -11,7 +11,7 @@ This callback is called when a .rec file, being played with [StartRecordingPlayb
 
 ## Examples
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // This will play the recording again once it has reached its end.

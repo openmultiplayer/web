@@ -24,7 +24,7 @@ Coördinaten worden in de variabelen opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new Float:x, Float:y, Float:z;
@@ -34,7 +34,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 Kan onbetrouwbaar zijn in [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect) en [OnPlayerRequestClass](../callbacks/OnPlayerRequestClass) (speler niet gespawned).
 

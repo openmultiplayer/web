@@ -23,7 +23,7 @@ Returns the player animation flags as an integer.
 
 In order to get each flag separately, bit masking is used.
 
-```c
+```pawn
 
 #define ANIM_FREEZE_FLAG   0b0000000000000100
 #define ANIM_LOCK_X_FLAG   0b0010000000000
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

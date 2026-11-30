@@ -21,7 +21,7 @@ This function returns the number of messages the server has received from the pl
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgs"))

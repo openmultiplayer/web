@@ -2,6 +2,7 @@
 title: Tire States
 sidebar_label: Tire States
 description: "Informações sobre o tamanho do byte e seus bits de estado do pneu correspondentes."
+tags: ["vehicle", "damage"]
 ---
 
 
@@ -55,112 +56,112 @@ x - popped tire
 
 0: (0000)
 
-```c
+```pawn
     o-o
     | |
     o-o
 ```
 1: (0001)
 
-```c
+```pawn
     o-o
     | |
     o-x
 ```
 2: (0010)
 
-```c
+```pawn
     o-x
     | |
     o-o
 ```
 3: (0011)
 
-```c
+```pawn
     o-x
     | |
     o-x
 ```
 4: (0100)
 
-```c
+```pawn
     o-o
     | |
     x-o
 ```
 5: (0101)
 
-```c
+```pawn
     o-o
     | |
     x-x
 ```
 6: (0110)
 
-```c
+```pawn
     o-x
     | |
     x-o
 ```
 7: (0111)
 
-```c
+```pawn
     o-x
     | |
     x-x
 ```
 8: (1000)
 
-```c
+```pawn
     x-o
     | |
     o-o
 ```
 9: (1001)
 
-```c
+```pawn
     x-o
     | |
     o-x
 ```
 10: (1010)
 
-```c
+```pawn
     x-x
     | |
     o-o
 ```
 11: (1011)
 
-```c
+```pawn
     x-x
     | |
     o-x
 ```
 12: (1100)
 
-```c
+```pawn
     x-o
     | |
     x-o
 ```
 13: (1101)
 
-```c
+```pawn
     x-o
     | |
     x-x
 ```
 14: (1110)
 
-```c
+```pawn
     x-x
     | |
     x-o
 ```
 15: (1111)
 
-```c
+```pawn
     x-x
     | |
     x-x
@@ -175,28 +176,28 @@ Depois de 15 os valores são repetidos, então 16 é 0, 17 é 1 e assim por dian
 
 0: (00)
 
-```c
+```pawn
     o
     |
     o
 ```
 1: (01)
 
-```c
+```pawn
     o
     |
     x
 ```
 2: (10)
 
-```c
+```pawn
     x
     |
     o
 ```
 3: (11)
 
-```c
+```pawn
     x
     |
     x
@@ -209,7 +210,7 @@ Depois de 3 os valores são repetidos, então 4 é 0, 5 é 1 e assim por diante.
 
 Para estourar os dois pneus traseiros de um veículo de 4 rodas, mantendo os dianteiros inalterados:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

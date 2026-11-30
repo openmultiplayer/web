@@ -2,7 +2,7 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: Move an object to a new position with a set speed.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -26,7 +26,7 @@ The time it will take for the object to move in milliseconds.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new obj; // Somewhere at the top of your script
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

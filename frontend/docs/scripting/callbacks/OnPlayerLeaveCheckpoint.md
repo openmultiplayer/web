@@ -19,7 +19,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Player %i left a checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

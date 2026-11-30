@@ -2,7 +2,7 @@
 title: AddVehicleComponent
 sidebar_label: AddVehicleComponent
 description: Girilen araç idsine modifikasyon yapar.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Açıklama
@@ -22,7 +22,7 @@ Girilen araç ID'sine uygun şekilde modifikasyon yapmanızı sağlar.
 
 ## Örnekler
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

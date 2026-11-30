@@ -20,7 +20,7 @@ Deze callback wordt aangeroepen wanneer de status van een [ondersteunde](../reso
 - Deze callback heeft geen returns.
 - Wordt altijd als eerste aangeroepen in gamemode.
 
-## Notities
+## Goed om te weten
 
 :::note
 
@@ -50,7 +50,7 @@ De parameters zijn een lijst van alle toetsen die momenteel ingedrukt zijn en al
 
 ### Hoe NIET te checken
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -58,27 +58,27 @@ Crouchen en schieten tegelijk laat dit stuk code falen, omdat `newkeys` dan meer
 
 ### Correct checken (bitmask)
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
 Gebruik `oldkeys` om “net ingedrukt”/“net losgelaten” te detecteren:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE)) // pressed
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE)) // released
 ```
 
 ### Meerdere toetsen
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH)
  && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
 ### Defines om te vereenvoudigen
 
-```c
+```pawn
 #define HOLDING(%0) (((newkeys & (%0)) == (%0)))
 #define PRESSED(%0) ((((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0))))
 #define PRESSING(%0,%1) ((%0) & (%1))
@@ -89,7 +89,7 @@ Voorbeelden met deze macros staan in het origineel en werken 1:1 in het Nederlan
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -103,7 +103,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 }
 ```
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -119,7 +119,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 }
 ```
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

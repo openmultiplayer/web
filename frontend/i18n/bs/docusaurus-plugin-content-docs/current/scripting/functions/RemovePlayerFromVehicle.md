@@ -21,7 +21,7 @@ Uklanja/izbacuje igrača iz njihovog vozila.
 
 ## Primjeri
 
-```c
+```pawn
 // Primjer - Igrači mogu da voze vozila samo ako imaju score 10.
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -33,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

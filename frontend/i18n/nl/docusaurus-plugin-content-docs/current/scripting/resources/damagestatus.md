@@ -2,6 +2,7 @@
 title: "Schadestatus"
 sidebar_label: "Schadestatus"
 description: Informatie over voertuigschade en voorbeeldcode.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

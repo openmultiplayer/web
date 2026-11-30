@@ -23,7 +23,7 @@ Ova funkcija ti omogućava da omogućite/onemogućite iscrtavanje nametag-ova, h
 
 ## Primjeri
 
-```c
+```pawn
 //igrač koji je napisao /nameoff neće biti u mogućnosti da vidi nametagove ostalih igrača.
 if (strcmp("/nameoff", cmdtext, true) == 0)
 {
@@ -36,7 +36,7 @@ if (strcmp("/nameoff", cmdtext, true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

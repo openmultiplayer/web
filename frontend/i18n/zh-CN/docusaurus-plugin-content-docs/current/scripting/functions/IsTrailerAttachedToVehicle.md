@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("车辆 %i 正在牵引拖车！", vehicleid);

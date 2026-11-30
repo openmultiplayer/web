@@ -19,7 +19,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[24];
 format(string, sizeof(string), "Your ping: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, string);
@@ -29,7 +29,7 @@ SendClientMessage(playerid, -1, string);
 
 **مثال برای kick کردن بازیکنان با پینگ بالا:**
 
-```c
+```pawn
 // Declare an array of all possible timer identifiers for timers for kicking players with
 // generally high ping with default value of 0
 new gPlayerPingTimer[MAX_PLAYERS] = {0, ...};
@@ -68,7 +68,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

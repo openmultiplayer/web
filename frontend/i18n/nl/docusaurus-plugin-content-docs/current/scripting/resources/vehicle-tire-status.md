@@ -2,6 +2,7 @@
 title: "Voertuig bandenstatus"
 sidebar_label: "Voertuig bandenstatus"
 description: Definities voor bandenstatus.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

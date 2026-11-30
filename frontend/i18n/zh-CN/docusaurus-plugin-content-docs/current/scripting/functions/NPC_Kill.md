@@ -23,7 +23,7 @@ tags: ["npc", "死亡", "杀死"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npckill", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若没有杀手，killerid 使用 `INVALID_PLAYER_ID`
 - reason 参数使用武器 ID（WEAPON 枚举）

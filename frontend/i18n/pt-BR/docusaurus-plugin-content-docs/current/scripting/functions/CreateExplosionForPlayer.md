@@ -24,7 +24,7 @@ Esta função sempre retorna **true**, mesmo se a função falhar ao executar (j
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/burnme", true) == 0)
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

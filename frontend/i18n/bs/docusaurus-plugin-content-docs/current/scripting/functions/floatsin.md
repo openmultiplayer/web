@@ -2,7 +2,7 @@
 title: floatsin
 sidebar_label: floatsin
 description: Uzmi sinus iz zadanog ugla.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Sinus unesene vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // ova funkcija vraća 0 ako Igrač nije konektiran.
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

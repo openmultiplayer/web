@@ -29,7 +29,7 @@ Uvijek je pozvan prvo u flterskripti te će return-ovanje 0 ovdje blokirati osta
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new szString[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

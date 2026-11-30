@@ -24,7 +24,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -42,7 +42,7 @@ public OnPlayerSpawn(playerid)
                 ymin
                (South)
 ```
-## Notas
+## Bom saber
 
 :::tip
 

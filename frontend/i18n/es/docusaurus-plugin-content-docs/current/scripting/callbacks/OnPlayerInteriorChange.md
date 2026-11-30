@@ -20,7 +20,7 @@ Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

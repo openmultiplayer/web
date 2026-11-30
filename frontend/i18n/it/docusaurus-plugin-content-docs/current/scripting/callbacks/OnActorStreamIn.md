@@ -38,7 +38,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Note
+## Buono a sapersi
 
 :::note
 

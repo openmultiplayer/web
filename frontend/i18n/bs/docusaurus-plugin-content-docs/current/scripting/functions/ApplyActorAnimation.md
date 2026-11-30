@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Primijeni animaciju na aktora.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 :::warning
@@ -35,7 +35,7 @@ Primijeni animaciju na aktora.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

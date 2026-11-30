@@ -31,7 +31,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 在游戏中添加一架九头蛇直升机（520），重生时间为60秒
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

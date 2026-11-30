@@ -11,7 +11,7 @@ tags: ["npc"]
 
 ## Пример
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("NPC spawned");

@@ -29,7 +29,7 @@ Elle est toujours appelée en premier dans le gamemode donc retourner **0** dans
 
 **Exemple - Débogage**
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // Si il ne se les inflige pas lui même
@@ -54,7 +54,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
 **Exemple - Lors d'un headshot au sniper le joueur meurt instantanément.**
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -66,7 +66,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

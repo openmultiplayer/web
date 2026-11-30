@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Primijeni animaciju igraču.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Deskripcija
@@ -28,11 +28,11 @@ Ova funkcija će uvijek return-ovati **1**, bilo da označeni igrač ne postoji 
 
 ## Primjeri
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

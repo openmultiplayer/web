@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: "Obtenha o nome de uma arma."
-tags: []
+tags: ["weapon"]
 ---
 
 
@@ -26,7 +26,7 @@ O nome da arma é armazenado no array especificado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Declarações de variáveis, com killerName tendo o valor padrão de "World".

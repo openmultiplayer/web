@@ -28,7 +28,7 @@ Place an icon/marker on a player's map. Can be used to mark locations such as ba
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // This example demonstrates how to create a dollar-icon on top of a 24/7 located
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,7 +2,7 @@
 title: Tipos de Espectador
 sidebar_label: Tipos de Espectador
 description: Tipos de espectador usados por GetPlayerSpectateType.
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

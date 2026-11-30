@@ -33,7 +33,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -50,7 +50,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
     
-## Notes
+## من المفيد معرفته
 
 :::note
 

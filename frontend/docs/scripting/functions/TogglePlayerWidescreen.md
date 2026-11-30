@@ -24,7 +24,7 @@ Toggle player's widescreen.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/widescreen", true))

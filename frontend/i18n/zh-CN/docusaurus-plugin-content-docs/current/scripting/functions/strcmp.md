@@ -26,7 +26,7 @@ tags: ["字符串"]
 
 ## 示例
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -47,7 +47,7 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 #endif
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: sa-mp கிளையன்ட் உள்ளமைவு கோப்பு.
+tags: ["client", "configuration"]
 ---
 
 ## விளக்கம்

@@ -2,7 +2,7 @@
 title: GetSVarInt
 sidebar_label: GetSVarInt
 description: Gets an integer server variable's value.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The integer value of the specified server variable. It will still return **0** i
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarInt("Version", 37);
 // will print version that server has

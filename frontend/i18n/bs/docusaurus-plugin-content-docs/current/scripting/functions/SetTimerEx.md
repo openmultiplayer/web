@@ -2,7 +2,7 @@
 title: SetTimerEx
 sidebar_label: SetTimerEx
 description: Postavlja tajmer za pozivanje funkcije nakon navedenog intervala.
-tags: []
+tags: ["timer"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ ID tajmera koji je pokrenut. ID-ovi odbrojavanja počinju na 1 i nikad se više 
 
 ## Primjeri
 
-```c
+```pawn
 SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 // EndAntiSpawnKill - funkcija koja će biti pozvana
 // 5000 - 5000 MS (5 sekundi). Ovo je interval. Tajmer će se pozvati nakon 5 sekundi.
@@ -59,7 +59,7 @@ public EndAntiSpawnKill(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

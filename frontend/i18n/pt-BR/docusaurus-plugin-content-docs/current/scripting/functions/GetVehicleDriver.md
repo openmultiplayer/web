@@ -26,7 +26,7 @@ Retorna o driver ID (jogador ID).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new driverid = GetVehicleDriver(vehicleid);

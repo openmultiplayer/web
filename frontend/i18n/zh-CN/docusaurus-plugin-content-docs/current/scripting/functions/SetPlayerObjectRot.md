@@ -25,7 +25,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 要点提示
+## 须知
 
 :::tip
 

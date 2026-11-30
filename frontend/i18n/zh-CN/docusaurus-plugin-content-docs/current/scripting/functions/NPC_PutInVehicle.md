@@ -23,7 +23,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcputinvehicle", true))
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | 后排右侧乘客       |
 | 4+  | 乘客座位（大巴等） |
 
-## 注意事项
+## 须知
 
 - NPC 会立即出现在车辆中，没有进入动画
 - 使用 NPC_GetVehicleID 检查 NPC 在哪辆车辆中

@@ -35,7 +35,7 @@ tags: ["player", "object", "attachment"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
 	modelid,
 	bone,

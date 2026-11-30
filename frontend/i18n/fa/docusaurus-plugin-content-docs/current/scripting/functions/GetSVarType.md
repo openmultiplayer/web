@@ -19,7 +19,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
     switch (GetSVarType(varname))

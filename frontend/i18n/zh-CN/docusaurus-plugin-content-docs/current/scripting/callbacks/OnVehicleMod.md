@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("车辆 %d 被玩家 %d 改装，使用组件ID %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -19,7 +19,7 @@ tags: ["物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("物体 %d 移动完成。", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

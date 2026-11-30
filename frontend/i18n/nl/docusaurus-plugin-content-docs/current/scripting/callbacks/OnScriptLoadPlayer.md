@@ -22,14 +22,14 @@ Deze callback behandelt geen returns.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnScriptLoadPlayer(playerid, bool:isEntryScript)
 {
     printf("Script loaded for player ID %d (isEntryScript: %s)", playerid, isEntryScript ? "Yes" : "No");
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

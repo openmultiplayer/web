@@ -29,7 +29,7 @@ Sempre é chamada primeiro em Filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Veículo ID %d renasceu!", vehicleid);

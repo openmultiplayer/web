@@ -20,7 +20,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerStreamOut(playerid, forplayerid)
 {
     new
@@ -33,7 +33,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

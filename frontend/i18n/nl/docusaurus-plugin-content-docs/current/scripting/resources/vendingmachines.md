@@ -2,6 +2,7 @@
 title: "Vendingmachines"
 sidebar_label: "Vendingmachines"
 description: Modellen en locaties van werkende automaten.
+tags: ["world"]
 ---
 
 :::info

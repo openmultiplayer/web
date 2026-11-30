@@ -17,7 +17,7 @@ tags: ["定时器"]
 
 ## 应用示例
 
-```c
+```pawn
 printf("运行中的定时器数量: %d", CountRunningTimers());
 ```
 

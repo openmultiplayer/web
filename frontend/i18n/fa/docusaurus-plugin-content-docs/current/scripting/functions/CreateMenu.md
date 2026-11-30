@@ -25,7 +25,7 @@ ID منوی جدید یا **-1** در صورت شکست.
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:exampleMenu;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

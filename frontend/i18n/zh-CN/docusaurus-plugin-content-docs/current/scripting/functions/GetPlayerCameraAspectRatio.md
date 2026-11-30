@@ -23,13 +23,13 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "当前宽高比: %f", GetPlayerCameraAspectRatio(playerid));
 SendClientMessage(playerid, -1, string);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

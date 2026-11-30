@@ -22,7 +22,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 保存玩家昵称到变量
@@ -42,7 +42,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

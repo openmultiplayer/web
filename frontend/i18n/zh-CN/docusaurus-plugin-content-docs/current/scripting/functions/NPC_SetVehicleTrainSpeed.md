@@ -22,7 +22,7 @@ tags: ["npc", "车辆", "火车", "速度"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/settrainspeed ", true, 15))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅适用于火车（模型 537、538）
 - 使用 NPC_GetVehicleTrainSpeed 检查当前速度

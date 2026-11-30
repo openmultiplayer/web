@@ -21,7 +21,7 @@ tags: ["npc", "玩家", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcmoving", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 使用 [NPC_MoveToPlayer](NPC_MoveToPlayer) 向玩家移动，则返回玩家 ID
 - 若 NPC 未向任何玩家移动，则返回 `INVALID_PLAYER_ID`

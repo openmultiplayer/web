@@ -22,14 +22,14 @@ tags: ["核心", "属性"]
 
 ## 示例
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("存储的整数值为: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,13 +40,13 @@ print(value);
 // 应该打印 :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // 其余操作与上述示例相同
 ```
 
-## 重要说明
+## 须知
 
 :::tip
 

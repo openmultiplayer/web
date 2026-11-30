@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 当玩家连接时，在圣安地列斯中心坐标(0.0, 0.0, 0.0)200.0半径范围内移除615号模型物体
@@ -33,7 +33,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 当玩家连接时，移除6000.0半径范围内的所有地图物体
@@ -42,7 +42,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意要点
+## 须知
 
 :::tip
 

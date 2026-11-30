@@ -20,7 +20,7 @@ Een file‑handle (te gebruiken met lees/schrijf functies), of **0** bij falen.
 
 ## Voorbeelden
 
-```c
+```pawn
 new File:handle = fopen("file.txt", io_read);
 new buf[128];
 if (handle)

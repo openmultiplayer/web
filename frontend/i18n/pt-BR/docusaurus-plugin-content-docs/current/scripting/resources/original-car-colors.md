@@ -2,6 +2,7 @@
 title: Original Car Colors
 sidebar_label: Original Car Colors
 description: "Uma lista das cores originais do carro no modo single player."
+tags: ["vehicle", "color"]
 ---
 
 

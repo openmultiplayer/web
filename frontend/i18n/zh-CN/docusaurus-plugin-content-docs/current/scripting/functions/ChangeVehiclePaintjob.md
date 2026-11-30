@@ -20,7 +20,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new rand = random(3); // 随机生成0、1或2（均为有效值）
 new vehicleid = GetPlayerVehicleID(playerid);
 
@@ -28,13 +28,13 @@ ChangeVehicleColor(vehicleid, 1, 1); // 确保车辆为白色以获得更好效�
 ChangeVehiclePaintjob(vehicleid, rand); // 将玩家当前车辆的涂装样式改为随机样式
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 
 若车辆颜色为黑色，涂装样式可能无法显示。建议应用涂装前先将车辆改为白色：
 
-```c
+```pawn
 ChangeVehicleColor(vehicleid, 1, 1);
 ```
 

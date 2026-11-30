@@ -2,7 +2,7 @@
 title: SetPVarInt
 sidebar_label: SetPVarInt
 description: Set an integer player variable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -23,14 +23,14 @@ Set an integer player variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set GetPlayerMoney the value of player variable named "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 // will print money that player has
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

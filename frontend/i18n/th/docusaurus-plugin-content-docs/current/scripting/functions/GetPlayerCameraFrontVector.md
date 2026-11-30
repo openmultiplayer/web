@@ -2,7 +2,7 @@
 title: GetPlayerCameraFrontVector
 sidebar_label: GetPlayerCameraFrontVector
 description: This function will return the current direction of player's aiming in 3-D space, the coords are relative to the camera position, see GetPlayerCameraPos.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // A simple command to manipulate this vector using the
 // positions from GetPlayerCameraPos. This command will create
 // a hydra missile in the direction of where the player is looking.
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

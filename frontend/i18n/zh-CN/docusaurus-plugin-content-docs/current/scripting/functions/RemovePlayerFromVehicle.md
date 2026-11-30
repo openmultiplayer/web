@@ -22,7 +22,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 // 示例 - 玩家必须拥有10分才能驾驶车辆
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -34,7 +34,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 注意要点
+## 须知
 
 :::note
 

@@ -25,7 +25,7 @@ Callback นี้ถูกเรียกเมื่อผู้เล่น�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

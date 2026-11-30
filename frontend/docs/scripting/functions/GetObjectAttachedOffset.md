@@ -29,7 +29,7 @@ Get the attachment offset and rotation of an object.
 
 ## Examples
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

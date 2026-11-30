@@ -24,7 +24,7 @@ Copie bytes de um local para outro.
 
 ## Exemplos
 
-```c
+```pawn
 // Concatenar duas strings com memcpy
 new
 	destination[64] = "This is ",

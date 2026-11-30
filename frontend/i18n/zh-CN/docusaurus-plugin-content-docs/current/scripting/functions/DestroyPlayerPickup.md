@@ -22,7 +22,7 @@ tags: ["玩家", "拾取物", "玩家拾取物"]
 
 ## 示例
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // 创建存储玩家专属拾取物ID的数组
 
 public OnPlayerConnect(playerid)

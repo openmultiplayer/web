@@ -25,7 +25,7 @@ Verifica se um textdraw é mostrado para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

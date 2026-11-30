@@ -22,7 +22,7 @@ Uključite ili isključite da li textdraw koristi box ili ne.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

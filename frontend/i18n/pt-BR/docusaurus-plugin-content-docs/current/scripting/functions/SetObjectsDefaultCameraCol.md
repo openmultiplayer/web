@@ -24,7 +24,7 @@ Esta função afeta apenas a colisão de câmeras de objetos criados AFTER seu u
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Desativar colisão de câmera
@@ -54,7 +54,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

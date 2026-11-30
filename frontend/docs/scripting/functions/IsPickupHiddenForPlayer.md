@@ -22,7 +22,7 @@ This function returns **true** if the pickup is hidden for the player, or **fals
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

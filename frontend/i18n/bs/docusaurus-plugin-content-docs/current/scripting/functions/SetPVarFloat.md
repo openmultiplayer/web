@@ -2,7 +2,7 @@
 title: SetPVarFloat
 sidebar_label: SetPVarFloat
 description: Postavi float vrijednost player (igračeve) varijable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ Postavi float vrijednost player (igračeve) varijable.
 
 ## Primjeri
 
-```c
+```pawn
 forward SavePos(playerid);
 public SavePos(playerid)
 {
@@ -38,7 +38,7 @@ public SavePos(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

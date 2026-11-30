@@ -2,6 +2,7 @@
 title: "Binary"
 sidebar_label: "Binary"
 description: An in depth look at binary and bitwise operators.
+tags: ["tutorial", "pawn", "binary"]
 ---
 
 ## Credits
@@ -14,7 +15,7 @@ Binary is a numeral system that uses two unique symbols to represent numbers. Wh
 
 **Decimal (base 10)**
 
-```c
+```pawn
 0
 1
 2
@@ -33,7 +34,7 @@ Binary is a numeral system that uses two unique symbols to represent numbers. Wh
 
 **Binary (Base 2)**
 
-```c
+```pawn
 0 //0
 1 //1
 10 //2
@@ -52,11 +53,15 @@ Binary is a numeral system that uses two unique symbols to represent numbers. Wh
 
 Looking at both systems beside one another, you'll notice they behave exactly the same. Once you reach the last available number you have to move on to another place. These places in binary are referred to as bits (**b**inary dig**its**) and are simply powers of two; just as places in the decimal system are powers of 10. To prove this, lets take a look at the number 13 in standard notation.
 
-**NOTE:** '^' is power in these next few examples, not bitwise exclusive (which we'll cover later.)
+:::note
+
+'^' is power in these next few examples, not bitwise exclusive (which we'll cover later.)
+
+:::
 
 **Decimal (base 10)**
 
-```c
+```pawn
 13
 
 //which equals
@@ -74,7 +79,7 @@ Looking at both systems beside one another, you'll notice they behave exactly th
 
 **Binary (base 2)**
 
-```c
+```pawn
 1101
 
 //which equals
@@ -94,19 +99,19 @@ We can see from the preceding example that if a bit is set to 0, we can ignore i
 
 Here are 12 powers of 2 just off the top of my head:
 
-```c
+```pawn
 4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1
 ```
 
 If you know nothing about working with powers, this probably makes no sense to you at all. A power is a number multiplied by itself x amount of times. With this information in mind, the preceding list of powers probably makes more sense; well with the exception of 1. You may be curious why 2 raised to the power of 0 gives a result of 1, all i can say to this is that it just does.
 
-```c
+```pawn
 2^1 = 2, 2^3 = 4, 2^4 = 8
 ```
 
 We can see that when we move to the right, our previous value is multiplied by 2; so its safe to assume that when we move to the left our new value is just the previous number divided by 2. With this in mind you can see how we can end up with 2 to the zeroth power equaling 1. If this isn't satisfying enough, im sure you can find more proof on **\*\***. All that being said, lets take a look at one final example, and lets make it somewhat complicated!
 
-```c
+```pawn
 111011001011111000 //242424
 
 //Remember, ignore the bits that arent turned on.
@@ -149,7 +154,7 @@ Most programming languages allow different data types which range in the amount 
 
 Have you ever noticed that when an integer in pawn gets to high it turns into a negative? This "wrapping" is due to you go OVER the maximum value in pawn which is:
 
-```c
+```pawn
 2^31 - 1 //Power, not bitwise exclusive. Also the -1 is because we count 0 (there ARE 2,147,483,648 values, but that is with 0, So technically 2,147,483,647 is the max).
 
 //which equals
@@ -167,7 +172,7 @@ Before i show a few negative values, i need to explain how negative values are r
 
 Lets take a look at a few negative values while this idea is still in your head:
 
-```c
+```pawn
 11111111111111111111111111111111 //all 32 bits turned on
 
 //equals
@@ -195,7 +200,7 @@ See, all negative numbers are simply the original positive number with all its b
 
 From this we can see that the number range in pawn is actually:
 
-```c
+```pawn
 &#8722;2^31 to +2^31 − 1
 ```
 
@@ -216,11 +221,15 @@ Binary operators allow you to manipulate individual bits of a bit pattern. Lets 
 
 ### Bitwise AND
 
-**NOTE:** Not to be confused by the logical AND operator '&&'
+:::note
+
+Not to be confused by the logical AND operator '&&'
+
+:::
 
 A binary AND simply takes the logical AND of the bits in each position of a number in binary form. This sounds a bit confusing, so lets take a look at it in action!
 
-```c
+```pawn
 1100 //12
 &
 0100 //4
@@ -230,7 +239,7 @@ A binary AND simply takes the logical AND of the bits in each position of a numb
 
 That was a little easy, lets take a look at a harder one:
 
-```c
+```pawn
 10111000 //184
 &
 01001000 //72
@@ -242,11 +251,15 @@ Looking at the examples should give you a pretty good idea what this operator do
 
 ### Bitwise OR
 
-**NOTE:** Not to be confused by the logical OR operator '||'
+:::note
+
+Not to be confused by the logical OR operator '||'
+
+:::
 
 Bitwise OR works almost exactly the same as bitwise AND. The only difference between the two is that bitwise OR only needs one of the two bit patterns to have a bit turned on in order for the result to have the same bit turned on. Lets take a look at a couple of examples!
 
-```c
+```pawn
 1100 //12
 |
 0100 //4
@@ -256,7 +269,7 @@ Bitwise OR works almost exactly the same as bitwise AND. The only difference bet
 
 Lets take a look at one more example.
 
-```c
+```pawn
 10111000 //184
 |
 01001000 //72
@@ -270,7 +283,7 @@ I think this is pretty self explanatory, if either of the numbers have a bit tur
 
 This operator is a little similar to the bitwise OR operator, but there is a bit of a difference. Lets look at the same example used in the bitwise OR section, and see if you can spot the difference.
 
-```c
+```pawn
 1100 //12
 ^
 0100 //4
@@ -280,7 +293,7 @@ This operator is a little similar to the bitwise OR operator, but there is a bit
 
 and finally:
 
-```c
+```pawn
 10111000 //184
 ^
 01001000 //72
@@ -294,7 +307,7 @@ The only difference between bitwise XOR and bitwise OR is that if **both** bit p
 
 This operator flips every bit in the bit pattern, turning all 1's to 0's and vise versa.
 
-```c
+```pawn
 ~0
 =
 11111111111111111111111111111111 //-1
@@ -318,7 +331,11 @@ If you dont understand why the negative values are sort of "backwards" please re
 
 Bit shifting does exactly what you would imagine it does; it shifts the bits in a number towards a certain direction. If you remember earlier in the article i mentioned that PAWN has a specific memory range (32 bits that can be used for storage). What happens when you shift a number past that range? The answer to this question lies in what shifting operator you are using, and what direction you are shifting in.
 
-**NOTE:** In the following examples, all binary numbers will be written out in full (all 32 bits) to avoid any confusions.
+:::note
+
+In the following examples, all binary numbers will be written out in full (all 32 bits) to avoid any confusions.
+
+:::
 
 #### Arithmetic shifts
 
@@ -326,7 +343,7 @@ Bit shifting does exactly what you would imagine it does; it shifts the bits in 
 
 All bits in a number are shifted x amount of times to the right when using this operator. Lets takes a quick look at a simple example.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>
 2
@@ -338,7 +355,7 @@ All bits in a number are shifted x amount of times to the right when using this 
 
 You can see from the preceding example that every bit has moved to the right by two places, and two zeros were added on the left side as padding. These two zeros are actually the value of the MSB (Most significant bit) and are very important when it comes to signed integer shifting. The reason the MSB is used as padding is so we keep the sign of the number that is being shifted. Lets take a look at the same example, except lets make it negative.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>
 2
@@ -354,7 +371,7 @@ Clearly this behaves exactly the same as the previous example, except the left b
 
 This is the exact opposite of the right arithmetic shifting operator. It shifts all the bits in a number to the left x amount of times. Lets look at an example.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 <<
 2
@@ -366,7 +383,7 @@ This is the exact opposite of the right arithmetic shifting operator. It shifts 
 
 The only difference between the left and right arithmetic shift (besides the direction of the shift) would be the way it handles padding. With the right arithmetic shift, the padding is the value of the MSB (Most significant bit), but with the left arithmetic shift the value is just 0. This is because there is no relevant information like a number's sign to keep track of.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 <<
 2
@@ -384,7 +401,7 @@ See? Even though the padding is always 0, the sign of the number is still kept. 
 
 This is the converse to the arithmetic left shift. The best way to describe it would be a hybrid between the two arithmetic shifts. Lets take a look at it in action!
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>>
 2
@@ -396,7 +413,7 @@ This is the converse to the arithmetic left shift. The best way to describe it w
 
 The bits in the number 8 where shifted 2 times to the right. So how is this any different from the arithmetic right shift? The answer is the padding. With the arithmetic right shift, the padding is the value of the MSB, but with the logical right shift the padding is just 0 (just as it is with the arithmetic left shift). This means that it will not keep the number of the sign, and our result will always be positive. To prove this, lets shift a negative number!
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>>
 2

@@ -29,7 +29,7 @@ Vraća stanje sirene vozila (upaljena/ugašena).
 
 ## Primjeri
 
-```c
+```pawn
 new
     siren = GetVehicleParamsSirenState(vehicleid);
 
@@ -47,7 +47,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

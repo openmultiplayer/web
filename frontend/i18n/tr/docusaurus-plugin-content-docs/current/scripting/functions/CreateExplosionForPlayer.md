@@ -24,7 +24,7 @@ Fonksiyon, oyuncu ID'si, patlama türü veya patlamanın yarıçapı geçersiz o
 
 ## Örnekler
 
-```c
+```pawn
 if (strcmp(cmdtext, "/burnme", true) == 0)
 {
     new Float: playerPos[3];
@@ -34,7 +34,7 @@ if (strcmp(cmdtext, "/burnme", true) == 0)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

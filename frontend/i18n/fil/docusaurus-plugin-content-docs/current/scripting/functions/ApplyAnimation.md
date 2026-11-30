@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Mag-apply ng animation sa isang player.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Description
@@ -28,11 +28,11 @@ Ang function na ito ay palaging nagbabalik ng **1**, kahit na ang tinukoy na pla
 
 ## Examples
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

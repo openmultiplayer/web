@@ -42,7 +42,7 @@ tags: ["控制台"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("游戏模式已启动。");

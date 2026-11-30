@@ -20,7 +20,7 @@ Filterscriptlerde her zaman ilk çağırılır, 1 değerini döndürmek diğer f
 
 ## Örnek
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

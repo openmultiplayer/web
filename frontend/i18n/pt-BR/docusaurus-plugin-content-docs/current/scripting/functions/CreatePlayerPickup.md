@@ -27,7 +27,7 @@ O ID do pickup de jogador criado, **-1** em caso de falha (limite máximo de pic
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // Cria uma variável para armazenar o ID do pickup de jogador
 
 public OnPlayerConnect(playerid)
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

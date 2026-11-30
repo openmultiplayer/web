@@ -19,7 +19,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 设置类似月球的重力
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

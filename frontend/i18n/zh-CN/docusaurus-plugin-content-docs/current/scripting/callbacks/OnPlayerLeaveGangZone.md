@@ -22,7 +22,7 @@ tags: ["玩家", "帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerLeaveGangZone(playerid, zoneid)
 {
     new string[128];

@@ -21,7 +21,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcremovefromvehicle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 会立即出现在车辆外，没有退出动画
 - 使用 NPC_ExitVehicle 进行带动画的退出

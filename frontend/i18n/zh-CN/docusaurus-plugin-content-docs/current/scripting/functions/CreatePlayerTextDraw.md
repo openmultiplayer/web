@@ -23,7 +23,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 // 此变量用于存储文本绘图的ID以便脚本全局调用
 new PlayerText:welcomeText[MAX_PLAYERS];
 
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

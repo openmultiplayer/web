@@ -22,7 +22,7 @@ Provjerava da li je igrač u određenom vozilu.
 
 ## Primjeri
 
-```c
+```pawn
 new gSpecialCar;
 
 public OnGameModeInit()

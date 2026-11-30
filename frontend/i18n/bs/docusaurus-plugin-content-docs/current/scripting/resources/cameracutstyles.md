@@ -1,6 +1,7 @@
 ---
 title: Stilovi Rezanja Kamere
 sidebar_label: Stilovi Rezanja Kamere
+tags: ["camera"]
 ---
 
 :::info

@@ -20,7 +20,7 @@ tags: ["player"]
 - Ова функција не обрађује повратне вредности.
 - Увек се прво позива у гамемод-у.
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 
@@ -50,7 +50,7 @@ tags: ["player"]
 
 Да претпоставимо да желите да детектујете када играч притисне свој FIRE тастер, очигледан код би био:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -60,7 +60,7 @@ if (newkeys == KEY_FIRE)
 
 Дакле, ако променљива може садржати више тастера у исто време, како да проверите само један? Одговор је битно маскирање. Сваком тастеру припада његов бит у променљивој (неки тастери имају исти бит, али то су тастери за пешачење/у возилу, тако да се никада не могу притискати истовремено) и треба да проверите само тај појединачни бит:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -72,7 +72,7 @@ if (newkeys & KEY_FIRE)
 
 Овде долази "oldkeys". Да бисте проверили да ли је тастер управо притиснут, прво морате проверити да ли је подешен у "newkeys" - што значи да је држан доле, а затим проверите да ли није у "oldkeys" - што значи да је управо почео да се држи. Следећи код то ради:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -82,7 +82,7 @@ if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 
 Тачно исти принцип као горе, али обрнуто:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -90,19 +90,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Ако желите да проверите да ли играч држи тастер за чучањ и пуцање, онда ће следећи код добро радити:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Међутим, ако желите да откријете када први пут притисну оба тастера, пуцањ и чучањ, следећи код НЕЋЕ радити. Радиће ако успеју да притисну оба тастера тачно у исто време, али ако су размаци између притиска оба тастера већи (много мањи од пола секунде), неће радити:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 Зашто? Зато што се OnPlayerKeyStateChange позива сваки пут када се промени један тастер. Дакле, ако притисну "KEY_FIRE" - OnPlayerKeyStateChange се позива са "KEY_FIRE" у "newkeys" и не у "oldkeys", затим притисну "KEY_CROUCH" - OnPlayerKeyStateChange се позива са "KEY_CROUCH" и "KEY_FIRE" у "newkeys", али "KEY_FIRE" је сада такође у "oldkeys" јер је већ био притиснут, тако да "!(oldkeys & KEY_FIRE)" неће проћи. Срећом, решење је веома једноставно (у ствари једноставније од оригиналног кода):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -114,7 +114,7 @@ if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys &
 
 Дефиниција:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -122,13 +122,13 @@ if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys &
 
 Држи једно дугме(тастер):
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Држи више њих(тастера):
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -136,7 +136,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Дефиниција:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -144,13 +144,13 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Притиснуо један тастер:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Притиснуо више њих:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -158,7 +158,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Дефиниција:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -166,13 +166,13 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Притиска један тастер:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Притиска више тастера:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -180,7 +180,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Дефиниција:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -188,13 +188,13 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Пушта један тастер
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Пушта више тастера:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -202,7 +202,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Прикачи NOS када играч притисне тастер за ватру
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -218,7 +218,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Супер скок
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -236,7 +236,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Мод Бога док држи TAB
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

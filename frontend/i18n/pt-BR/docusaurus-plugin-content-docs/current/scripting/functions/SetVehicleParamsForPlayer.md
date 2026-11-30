@@ -24,7 +24,7 @@ Defina os parâmetros de um veículo para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 // algum tempo antes:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, VEHICLE_PARAMS_ON, VEHICLE_PARAMS_OFF);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, VEHICLE_PARAMS_OFF);
 ```
 
-```c
+```pawn
 // Bloqueia o próprio carro de todos os jogadores, exceto o jogador que usou o comando.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Mostrará marcadores de veículos para jogadores fazendo streaming para 0.3a+
 new iVehicleObjective[MAX_VEHICLES][2];
 
@@ -88,7 +88,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 // No topo
 new myMarkedCar;
 
@@ -109,7 +109,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

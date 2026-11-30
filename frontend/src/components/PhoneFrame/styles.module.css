@@ -1,12 +1,36 @@
+/* An Android phone: thin even bezels, gently rounded corners, a punch-hole camera
+   and keys on the right edge. */
 .phone {
+  position: relative;
   width: 100%;
-  aspect-ratio: 9 / 19;
-  padding: 0.5rem;
-  border-radius: 2rem;
-  background: #0d0d10;
+  aspect-ratio: 9 / 19.5;
+  padding: 0.35rem;
+  border-radius: 1.6rem;
+  background: #111114;
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.12),
+    0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 0 0 2.5px #2a2a30,
     0 24px 60px -16px rgba(10, 8, 30, 0.75);
+}
+
+/* Volume rocker and power key, on the right as on most Android phones */
+.volume,
+.power {
+  position: absolute;
+  right: -4px;
+  width: 3px;
+  border-radius: 0 2px 2px 0;
+  background: #2a2a30;
+}
+
+.volume {
+  top: 17%;
+  height: 13%;
+}
+
+.power {
+  top: 34%;
+  height: 7%;
 }
 
 .screen {
@@ -14,22 +38,24 @@
   width: 100%;
   height: 100%;
   overflow: hidden;
-  border-radius: 1.55rem;
+  border-radius: 1.3rem;
   background: var(--omp-surface);
   color: var(--omp-ink);
 }
 
-.notch {
+.camera {
   position: absolute;
   z-index: 1;
-  top: 0.5rem;
+  top: 0.55rem;
   left: 50%;
-  width: 4.5rem;
-  height: 1.1rem;
-  border-radius: 999px;
-  background: #0d0d10;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #2c2c3a 0 22%, #08080b 40%);
+  box-shadow: 0 0 0 2px #050507;
   transform: translateX(-50%);
 }
+
 
 .placeholder {
   display: flex;
@@ -48,18 +74,26 @@
 @media (max-width: 720px) {
   .phone {
     aspect-ratio: 9 / 16;
-    padding: 0.25rem;
-    border-radius: 1.15rem;
-  }
-
-  .screen {
+    padding: 0.2rem;
     border-radius: 0.95rem;
   }
 
-  .notch {
+  .screen {
+    border-radius: 0.8rem;
+  }
+
+  .camera {
     top: 0.3rem;
-    width: 2.5rem;
-    height: 0.625rem;
+    width: 0.4rem;
+    height: 0.4rem;
+    box-shadow: 0 0 0 1px #050507;
+  }
+
+
+  .volume,
+  .power {
+    right: -3px;
+    width: 2px;
   }
 
   .placeholder img {

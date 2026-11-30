@@ -25,7 +25,7 @@ tags: ["菜单"]
 
 ## 应用示例
 
-```c
+```pawn
 new Menu:exampleMenu;
 
 public OnGameModeInit()
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

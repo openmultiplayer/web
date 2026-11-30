@@ -27,7 +27,7 @@ Reprodukujte 'audio stream' za igrač. Uobičajene audio datoteke takođe rade (
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/radio", cmdtext, true) == 0)

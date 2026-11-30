@@ -26,7 +26,7 @@ tags: ["玩家", "物体"]
 
 ## 示例
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

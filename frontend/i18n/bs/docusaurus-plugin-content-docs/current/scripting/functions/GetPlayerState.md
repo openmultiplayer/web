@@ -19,7 +19,7 @@ Trenutno **stanje** igrača kao cijeli broj (pogledaj: [Stanja Igrača](../resou
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new playerState = GetPlayerState(killerid); // Dobij stanje ubice

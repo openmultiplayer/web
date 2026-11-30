@@ -19,13 +19,13 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "Your camera zoom level: %f", GetPlayerCameraZoom(playerid));
 SendClientMessage(playerid, -1, string);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

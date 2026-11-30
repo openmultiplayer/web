@@ -1,6 +1,7 @@
 ---
 title: "Mengendalikan Server"
 description: Perintah yang berguna untuk mengendalikan server.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Mengganti gamemode

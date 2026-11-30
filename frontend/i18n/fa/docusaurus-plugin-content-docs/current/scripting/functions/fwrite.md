@@ -20,7 +20,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" با حالت "فقط نوشتن"
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 
 <br />
 
-```c
+```pawn
 // باز کردن "file.txt" با حالت "خوندن و نوشتن"
 new File:handle = fopen("file.txt");
 
@@ -80,7 +80,7 @@ else
 
 <br />
 
-```c
+```pawn
 // باز کردن "file.txt" با حالت "فقط اضافه کردن"
 new File:handle = fopen("file.txt", io_append);
 
@@ -102,7 +102,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

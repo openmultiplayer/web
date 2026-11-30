@@ -1,6 +1,7 @@
 ---
 title: "Objectbewerkings‑responstypen"
 sidebar_label: "Objectbewerkings‑responstypen"
+tags: ["object"]
 ---
 
 :::info

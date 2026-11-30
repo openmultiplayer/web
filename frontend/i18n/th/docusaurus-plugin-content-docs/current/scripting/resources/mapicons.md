@@ -2,6 +2,7 @@
 title: Map Icons
 sidebar_label: Map Icons
 description: A list of Map Icons
+tags: ["map icon"]
 ---
 
 | ID  | Icon                                                          | Name                              |

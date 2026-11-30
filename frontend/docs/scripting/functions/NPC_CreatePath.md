@@ -17,7 +17,7 @@ Returns the ID of the created path.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/createpatrol", true))
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The path is always created empty, use `NPC_AddPointToPath` to add waypoints
 - Multiple NPCs can use the same path simultaneously

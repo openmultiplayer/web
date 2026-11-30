@@ -25,7 +25,7 @@ Compara duas strings para ver se elas são iguais.
 
 ## Exemplos
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -39,7 +39,7 @@ else
     print("Strings are not equal.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

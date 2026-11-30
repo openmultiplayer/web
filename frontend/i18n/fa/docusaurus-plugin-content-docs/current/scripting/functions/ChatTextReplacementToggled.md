@@ -2,7 +2,7 @@
 title: ChatTextReplacementToggled
 sidebar_label: ChatTextReplacementToggled
 description: بررسی می‌کند که آیا فیلتر ورودی چت فعال یا غیرفعال است.
-tags: []
+tags: ["chat"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ false: غیرفعال.
 
 ## مثال‌ها
 
-```c
+```pawn
 printf("فیلتر ورودی چت %s است", ChatTextReplacementToggled() ? "فعال" : "غیرفعال");
 ```
 

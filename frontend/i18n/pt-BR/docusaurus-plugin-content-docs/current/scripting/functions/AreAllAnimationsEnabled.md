@@ -19,7 +19,7 @@ false: Desabilitado.
 
 ## Exemplos
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // Fazer algo

@@ -32,7 +32,7 @@ tags: ["玩家", "职业"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 玩家可选择：
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

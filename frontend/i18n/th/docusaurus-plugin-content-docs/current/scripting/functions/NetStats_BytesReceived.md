@@ -2,7 +2,7 @@
 title: NetStats_BytesReceived
 sidebar_label: NetStats_BytesReceived
 description: Gets the amount of data (in bytes) that the server has received from the player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function returns the number of bytes the server has received from the playe
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytesreceived"))

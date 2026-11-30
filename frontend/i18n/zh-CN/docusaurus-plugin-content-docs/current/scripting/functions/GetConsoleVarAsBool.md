@@ -19,7 +19,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetConsoleVarAsBool("enable_query");
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

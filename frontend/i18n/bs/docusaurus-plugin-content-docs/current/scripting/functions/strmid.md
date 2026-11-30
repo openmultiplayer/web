@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: Izvuci niz znakova iz stringa.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ Broj karaktera pohranjenih u `dest[]`
 
 ## Primjeri
 
-```c
+```pawn
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); //string sadrži "HELLO"
 ```
 

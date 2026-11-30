@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0.0); //بازیکن رو به شمال می‌کند
 ```
 
@@ -34,7 +34,7 @@ SetPlayerFacingAngle(playerid, 0.0); //بازیکن رو به شمال می‌ک
         جنوب (180)
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

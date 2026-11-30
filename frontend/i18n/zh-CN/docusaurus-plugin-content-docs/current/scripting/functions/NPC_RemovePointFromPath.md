@@ -22,7 +22,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strncmp(cmdtext, "/removepatrolpoint ", 19, true))
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 点索引从 0 开始
 - 移除点会将所有后续点的索引向下移动一位

@@ -15,7 +15,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

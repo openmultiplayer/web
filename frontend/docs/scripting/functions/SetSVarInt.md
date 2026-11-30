@@ -24,7 +24,7 @@ Set an integer server variable.
 
 ## Examples
 
-```c
+```pawn
 // set "Version"
 SetSVarInt("Version", 37);
 

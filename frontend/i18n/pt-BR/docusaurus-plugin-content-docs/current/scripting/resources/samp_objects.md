@@ -2,6 +2,7 @@
 title: SA-MP Objects
 sidebar_label: SA-MP Objects
 description: "Esta página contém uma lista dos objetos personalizados adicionados por SA-MP."
+tags: ["object"]
 ---
 
 

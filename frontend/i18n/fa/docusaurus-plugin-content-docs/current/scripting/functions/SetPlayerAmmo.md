@@ -23,11 +23,11 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // تنظیم مهمات تفنگ ساچمه‌ای به ۱۰۰ گلوله
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

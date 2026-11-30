@@ -1,6 +1,7 @@
 ---
 title: "Chaves"
 sidebar_label: "Chaves"
+tags: ["player", "keys"]
 ---
 
 :::note
@@ -44,7 +45,7 @@ SA-MP usa bitmasking para determinar quais teclas estão pressionadas e quais n�
 
 **(1):** Tecla não definida nos includes do SA:MP. Você deve definir
 
-```c
+```pawn
 #define KEY_AIM KEY_HANDBRAKE
 ```
 

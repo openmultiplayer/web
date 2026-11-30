@@ -1,6 +1,7 @@
 ---
 title: "Winkelnamen"
 sidebar_label: "Winkelnamen"
+tags: ["interior"]
 ---
 
 :::note

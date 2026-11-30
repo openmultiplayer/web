@@ -2,7 +2,7 @@
 title: SetPlayerFacingAngle
 sidebar_label: SetPlayerFacingAngle
 description: Define o ângulo para qual o jogador está voltado (olhando) (rotação Z).
-tags: []
+tags: ["player"]
 ---
 
 ## Descrição
@@ -22,11 +22,11 @@ Define o ângulo para qual o jogador está voltado (olhando) (rotação Z).
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0); // Posiciona o jogador para o norte.
 ```
 
-```c
+```pawn
         norte (0)
            |
 (90) oeste- -east (270) (Boa maneira de lembrar: Never Eat Shredded Wheat)
@@ -34,7 +34,7 @@ SetPlayerFacingAngle(playerid, 0); // Posiciona o jogador para o norte.
         sul (180)
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

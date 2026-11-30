@@ -13,7 +13,7 @@ Dobij najviši actorid kreiran na serveru. Imajte na umu da je u SA:MP-u ova fun
 
 ## Primjeri
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     for (new i = 0, j = GetActorPoolSize(); i <= j; i++)

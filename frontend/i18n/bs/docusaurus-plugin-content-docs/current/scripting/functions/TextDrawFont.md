@@ -26,7 +26,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

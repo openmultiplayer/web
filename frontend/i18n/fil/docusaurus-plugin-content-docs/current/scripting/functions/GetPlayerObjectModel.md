@@ -2,7 +2,7 @@
 title: GetPlayerObjectModel
 sidebar_label: GetPlayerObjectModel
 description: Kunin ang model ID ng isang player-object.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -24,7 +24,7 @@ Kung wala ang player o object, mag rereturn ito **-1** o **0** kung wala ang pla
 
 ## Examples
 
-```c
+```pawn
 new objectId = CreatePlayerObject(playerid, 1234, 0, 0, 0, 0, 0, 0);
 new modelId = GetPlayerObjectModel(playerid, objectId);
 ```

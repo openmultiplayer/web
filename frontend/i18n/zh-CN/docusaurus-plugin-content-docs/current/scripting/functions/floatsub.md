@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5.0, Float:Number2 = 2.0; // 声明两个浮点数 Number1(5.0) 和 Number2(2.0)

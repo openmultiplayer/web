@@ -27,7 +27,7 @@ killer 为无效值（`INVALID_PLAYER_ID`）是有效参数
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason); // 在玩家死亡时自动发送死亡信息
@@ -35,7 +35,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

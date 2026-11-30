@@ -19,7 +19,7 @@ ID objekta **u pokretu** kojim igrač surfuje. Ako igrač ne surfuje **pokretnim
 
 ## Primjeri
 
-```c
+```pawn
 /* kada igrač napše 'objectsurfing' u chat box, vidjeti će ovo.*/
 public OnPlayerText(playerid, text[])
 {

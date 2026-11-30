@@ -1,6 +1,7 @@
 ---
 title: سبک های دیالوگ
 sidebar_label: سبک های دیالوگ
+tags: ["dialog"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -19,7 +20,7 @@ sidebar_label: سبک های دیالوگ
 
 </div>
 
-```c
+```pawn
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("playerid = %d, dialogid = YOUR_DIALOGID, response = %d, listitem = %d, inputtext = '%s' (size: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
@@ -45,7 +46,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\n\tInfo", "Button 1", "");
 ```
 
@@ -62,7 +63,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\
 
 </div>
 
-```c
+```pawn
 // Dokme feshorde shod
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -88,7 +89,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter information below:", "Button 1", "Button 2");
 ```
 
@@ -105,7 +106,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter 
 
 </div>
 
-```c
+```pawn
 // wrote "input" and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -131,7 +132,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\n{FFFF00}Item 1\nItem 2", "Button 1", "Button 2");
 ```
 
@@ -148,7 +149,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\
 
 </div>
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 0' (size: 6)
 
@@ -179,7 +180,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Enter private information below:", "Button 1", "Button 2");
 ```
 
@@ -196,7 +197,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Ent
 
 </div>
 
-```c
+```pawn
 // wrote "input" and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -234,7 +235,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST, "Caption",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -252,7 +253,7 @@ Pistol\t$1000\t50",
 
 </div>
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -291,7 +292,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 </div>
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "Caption",
 "Header 1\tHeader 2\tHeader 3\n\
 Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
@@ -309,7 +310,7 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 </div>
 
-```c
+```pawn
 // selected the first list item and pressed the left button
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 1 Column 1' (size: 15)
 

@@ -19,7 +19,7 @@ The ID of the [fighting style](../resources/fightingstyles) of the player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/fightstyle", true))

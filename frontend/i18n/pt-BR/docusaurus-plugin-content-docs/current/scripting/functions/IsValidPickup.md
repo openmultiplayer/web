@@ -22,7 +22,7 @@ Esta função retorna **true** se o pickup for válido ou **false** se não for.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

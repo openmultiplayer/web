@@ -1,6 +1,7 @@
 ---
 title: Masalah Umum
 sidebar_label: Masalah Umum
+tags: ["client", "troubleshooting"]
 ---
 
 ## Konten

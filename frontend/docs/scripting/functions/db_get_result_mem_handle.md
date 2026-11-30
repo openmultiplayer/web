@@ -27,7 +27,7 @@ Returns the memory handle of the database result set handle.
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -77,7 +77,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

@@ -1,6 +1,7 @@
 ---
 title: "دکمه ها"
 sidebar_label: "دکمه ها"
+tags: ["player", "keys"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -44,7 +45,7 @@ sidebar_label: "دکمه ها"
 
 </div>
 
-```c
+```pawn
 #define KEY_AIM KEY_HANDBRAKE
 ```
 

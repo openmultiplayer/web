@@ -21,7 +21,7 @@ tags: ["npc", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcstopmove", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 这会让 NPC 在当前位置停止。
 - 如果 NPC 没有在移动，此函数无效。

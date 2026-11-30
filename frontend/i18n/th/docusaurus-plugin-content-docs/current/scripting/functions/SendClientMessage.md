@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: This function sends a message to a specific player with a chosen color in the chat.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## คำอธิบาย
@@ -23,7 +23,7 @@ This function sends a message to a specific player with a chosen color in the ch
 
 ## ตัวอย่าง
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

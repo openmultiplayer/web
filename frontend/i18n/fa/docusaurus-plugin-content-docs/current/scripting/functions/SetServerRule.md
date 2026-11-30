@@ -25,7 +25,7 @@ tags: ["rule"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetServerRule("discord", "discord.gg/samp");
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

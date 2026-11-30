@@ -19,7 +19,7 @@ An integer with the level of drunkenness of the player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, oldstate, newstate)
 {
     if (newstate == PLAYER_STATE_DRIVER && GetPlayerDrunkLevel(playerid) > 1999)
@@ -30,7 +30,7 @@ public OnPlayerStateChange(playerid, oldstate, newstate)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

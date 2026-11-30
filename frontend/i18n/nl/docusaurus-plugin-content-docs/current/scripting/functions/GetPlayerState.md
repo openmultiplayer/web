@@ -19,7 +19,7 @@ De huidige **staat** als integer (zie: [Player States](../resources/playerstates
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new PLAYER_STATE:playerState = GetPlayerState(killerid);

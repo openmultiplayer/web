@@ -29,14 +29,14 @@ tags: ["物体"]
 
 ## 示例
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

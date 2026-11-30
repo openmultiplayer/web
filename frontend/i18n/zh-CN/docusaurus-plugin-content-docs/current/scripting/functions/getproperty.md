@@ -22,7 +22,7 @@ tags: ["核心", "属性"]
 
 ## 示例代码
 
-```c
+```pawn
 new value[16];
 
 // 通过ID 123984334查询属性值
@@ -35,7 +35,7 @@ strunpack(value, value, sizeof(value));
 print(value);
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

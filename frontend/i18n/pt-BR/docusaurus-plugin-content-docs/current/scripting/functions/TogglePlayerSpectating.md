@@ -25,7 +25,7 @@ Alterne se um jogador está no modo espectador ou não. Enquanto estiver no modo
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, true);
@@ -33,7 +33,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

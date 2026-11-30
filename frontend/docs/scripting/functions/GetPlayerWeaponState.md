@@ -21,7 +21,7 @@ The [state of the player's weapon](../resources/weaponstates).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/wstate", true))

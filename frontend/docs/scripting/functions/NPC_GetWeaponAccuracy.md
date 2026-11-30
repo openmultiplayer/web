@@ -22,7 +22,7 @@ Returns the accuracy value (0.0 to 1.0), or -1.0 on error.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponaccuracy", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Accuracy is a value between 0.0 (0% accurate) and 1.0 (100% accurate)
 - Returns -1.0 if the NPC ID is invalid or weapon doesn't exist

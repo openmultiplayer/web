@@ -20,7 +20,7 @@ tags: ["ip地址"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // 如果输入了错误密码
@@ -31,7 +31,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

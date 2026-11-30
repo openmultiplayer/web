@@ -27,7 +27,7 @@ Attaches an object to a bone.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerHoldingObject(playerid, 1609, 2); //Attach a turtle to the playerid's head!
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

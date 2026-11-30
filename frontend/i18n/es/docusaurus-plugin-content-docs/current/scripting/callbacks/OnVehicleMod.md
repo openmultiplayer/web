@@ -22,7 +22,7 @@ Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("El vehículo %d fue modificado por ID %d con el id de componente %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

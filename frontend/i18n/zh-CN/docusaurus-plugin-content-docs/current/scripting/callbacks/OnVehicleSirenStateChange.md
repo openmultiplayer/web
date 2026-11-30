@@ -26,7 +26,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -41,7 +41,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

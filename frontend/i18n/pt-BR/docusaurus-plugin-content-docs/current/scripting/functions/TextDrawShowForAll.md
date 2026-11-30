@@ -22,7 +22,7 @@ Mostra um textdraw para todos os jogadores.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

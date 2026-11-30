@@ -1,6 +1,7 @@
 ---
 title: "Dialoogstijlen"
 sidebar_label: "Dialoogstijlen"
+tags: ["dialog"]
 ---
 
 :::note

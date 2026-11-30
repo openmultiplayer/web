@@ -2,7 +2,7 @@
 title: GetObjectModel
 sidebar_label: GetObjectModel
 description: Obtém o ID do modelo de um objeto (CreateObject).
-tags: []
+tags: ["object"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -21,7 +21,7 @@ O modelo ID do objeto. **-1** se o objeto não existir.
 
 ## Exemplos
 
-```c
+```pawn
 new objectid = CreateObject(1234, 0, 0, 0, 0, 0, 0);
 new modelid = GetObjectModel(objectid);
 ```

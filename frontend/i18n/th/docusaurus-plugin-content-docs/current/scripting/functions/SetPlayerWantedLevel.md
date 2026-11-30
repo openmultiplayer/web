@@ -22,7 +22,7 @@ Set a player's wanted level (6 brown stars under HUD).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/turnuptheheat", true) == 0)
 {
     SetPlayerWantedLevel(playerid, 6);

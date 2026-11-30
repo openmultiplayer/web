@@ -25,7 +25,7 @@ Textdraw IDs começa em **0**.
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id do textdraw
 // para que possamos usá-lo em todo o script
 new Text:gMyTextdraw;
@@ -45,7 +45,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

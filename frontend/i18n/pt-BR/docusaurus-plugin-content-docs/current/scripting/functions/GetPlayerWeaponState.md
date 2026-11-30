@@ -22,7 +22,7 @@ O [estado da arma do jogador](../resources/weaponstates).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/wstate", true))

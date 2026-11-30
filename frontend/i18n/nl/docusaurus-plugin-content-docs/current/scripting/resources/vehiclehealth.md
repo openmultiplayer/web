@@ -2,6 +2,7 @@
 title: "Voertuig health"
 sidebar_label: "Voertuig health"
 description: Waarden voor voertuig health.
+tags: ["vehicle", "health"]
 ---
 
 :::info

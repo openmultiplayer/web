@@ -27,7 +27,7 @@ tags: ["player"]
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/radio", cmdtext, true) == 0)

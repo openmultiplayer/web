@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Acest callback este apelat atunci când o comandă este trimisă prin consola serverului, RCON la distanță sau prin comanda „/rcon” din joc.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Descriere
@@ -19,7 +19,7 @@ It is always called first in filterscripts so returning **1** there blocks gamem
 
 ## Exemple
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: ați tastat „/rcon %s”!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

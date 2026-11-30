@@ -13,7 +13,7 @@ Get the number of used vehicle models on the server.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Used vehicle models: %d", GetVehicleModelsUsed());

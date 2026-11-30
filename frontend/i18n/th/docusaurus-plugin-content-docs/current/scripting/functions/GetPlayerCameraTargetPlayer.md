@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetPlayer
 sidebar_label: GetPlayerCameraTargetPlayer
 description: Allows you to retrieve the ID of the player the playerid is looking at.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The ID of the player the playerid is looking at
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -34,7 +34,7 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

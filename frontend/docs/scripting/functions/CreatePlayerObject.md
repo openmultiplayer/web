@@ -27,7 +27,7 @@ The ID of the object that was created, or INVALID_OBJECT_ID if the object limit 
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

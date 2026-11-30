@@ -23,7 +23,7 @@ true اگر تابع با موفقیت اجرا شود، در غیر این صو
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

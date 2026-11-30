@@ -2,7 +2,7 @@
 title: NetStats_MessagesRecvPerSecond
 sidebar_label: NetStats_MessagesRecvPerSecond
 description: Dobija broj poruka koje je igrač primio u posljednjoj sekundi.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Broj poruka koje je igrač primio u posljednjoj sekundi.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgpersec"))

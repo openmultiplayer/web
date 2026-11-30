@@ -25,7 +25,7 @@ Defina o mundo virtual de um ator. Apenas jogadores do mesmo mundo verão o ator
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

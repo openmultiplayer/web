@@ -21,7 +21,7 @@ Obtém a posição (na tela x e y) de um player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -25,7 +25,7 @@ Returns a vehicle's rotation on all axes as a [quaternion](https://en.wikipedia.
 
 The vehicle's rotation is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::note
 

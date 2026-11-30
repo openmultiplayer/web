@@ -23,7 +23,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new
 	colour1,
 	colour2;

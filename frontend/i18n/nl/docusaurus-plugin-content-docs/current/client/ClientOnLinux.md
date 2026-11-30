@@ -2,6 +2,7 @@
 title: "open.mp client op Linux"
 sidebar_label: "open.mp client op Linux"
 description: Uitleg hoe je de open.mp client op Linux draait.
+tags: ["client", "linux", "installation"]
 ---
 
 # Handleiding: de open.mp client op Linux draaien

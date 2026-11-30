@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Acest callback este apelat atunci când un actor iese din flux (streamed out) de către clientul unui jucător.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Mereu este apelat primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

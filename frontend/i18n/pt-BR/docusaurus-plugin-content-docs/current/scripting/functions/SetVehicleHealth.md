@@ -22,7 +22,7 @@ Define a vida de um veículo. Quando a vida do veículo diminui, o motor irá fa
 
 ## Exemplos
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new
@@ -34,7 +34,7 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

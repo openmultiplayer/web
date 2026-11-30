@@ -2,7 +2,7 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: "Esta função permite ativar nomes de zonas/áreas, como o texto \"Vinewood\" ou \"Doherty\" no canto inferior direito da tela à medida que entram na área."
-tags: []
+tags: ["zone"]
 ---
 
 
@@ -20,14 +20,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(true);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

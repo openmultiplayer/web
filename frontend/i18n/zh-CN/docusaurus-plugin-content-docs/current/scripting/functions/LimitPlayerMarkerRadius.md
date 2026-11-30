@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitPlayerMarkerRadius(100.0);

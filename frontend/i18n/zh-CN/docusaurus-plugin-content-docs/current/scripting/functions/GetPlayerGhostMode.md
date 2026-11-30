@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "你的幽灵模式已%s", GetPlayerGhostMode(playerid) ? "启用" : "禁用");
 SendClientMessage(playerid, -1, string);

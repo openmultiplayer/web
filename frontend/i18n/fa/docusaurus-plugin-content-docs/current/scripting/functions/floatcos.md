@@ -20,7 +20,7 @@ tags: ["math", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The cosine from 90° is %.0f", floatcos(90.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

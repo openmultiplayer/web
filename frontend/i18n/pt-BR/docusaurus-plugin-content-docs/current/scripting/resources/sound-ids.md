@@ -2,6 +2,7 @@
 title: Sound IDs
 sidebar_label: Sound IDs
 description: "Uma lista de sons IDs usados por PlayerPlaySound."
+tags: ["sound"]
 ---
 
 

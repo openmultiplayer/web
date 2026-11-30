@@ -2,7 +2,7 @@
 title: fremove
 sidebar_label: fremove
 description: Delete a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -21,11 +21,11 @@ Delete a file.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 fremove("Example.txt");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

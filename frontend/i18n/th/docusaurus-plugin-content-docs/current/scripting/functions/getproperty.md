@@ -2,7 +2,7 @@
 title: getproperty
 sidebar_label: getproperty
 description: Get a specific property from the memory, the string is returned as a packed string!.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The value of a property when the name is passed in; fills in the string argument
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);

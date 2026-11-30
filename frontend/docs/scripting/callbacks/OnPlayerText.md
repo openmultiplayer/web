@@ -22,7 +22,7 @@ It is always called first in filterscripts so returning 0 on it blocks other scr
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

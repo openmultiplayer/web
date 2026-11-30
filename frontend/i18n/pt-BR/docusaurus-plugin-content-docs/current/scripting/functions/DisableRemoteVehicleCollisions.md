@@ -24,7 +24,7 @@ Desativa as colisões entre veículos ocupados para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new bool:gPlayerVehicleCollision[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])

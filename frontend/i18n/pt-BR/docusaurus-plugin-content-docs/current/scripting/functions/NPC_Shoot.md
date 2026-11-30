@@ -2,7 +2,7 @@
 title: NPC_Shoot
 sidebar_label: NPC_Shoot
 description: "Faz um NPC disparar um tiro de arma."
-tags: ["npc", "weapon", "shoot", "combat"]
+tags: ["npc", "weapon", "shooting", "combat"]
 ---
 
 
@@ -33,7 +33,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcshoot", true))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve ter uma arma definida com `NPC_SetWeapon` antes de disparar
 - Use `isHit = false` para tiros de advertência ou fogo de supressão

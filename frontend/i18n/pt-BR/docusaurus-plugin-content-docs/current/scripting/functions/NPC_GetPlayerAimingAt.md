@@ -22,7 +22,7 @@ Retorna o ID do jogador alvo, ou `INVALID_PLAYER_ID` se não estiver mirando em 
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcaiming", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna o jogador ID se o NPC estiver mirando usando [NPC_AimAtPlayer](NPC_AimAtPlayer)
 - Retorna `INVALID_PLAYER_ID` se NPC não estiver mirando em nenhum jogador

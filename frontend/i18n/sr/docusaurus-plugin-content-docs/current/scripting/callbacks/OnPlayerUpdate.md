@@ -25,7 +25,7 @@ tags: ["player"]
 
 **Пример 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **Пример 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -86,7 +86,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

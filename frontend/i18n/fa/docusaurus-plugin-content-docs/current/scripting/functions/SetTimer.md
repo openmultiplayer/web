@@ -23,7 +23,7 @@ tags: ["timer"]
 
 ## مثال ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Starting timer...");
@@ -37,7 +37,7 @@ public OneSecondTimer()
 }
 ```
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

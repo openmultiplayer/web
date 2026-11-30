@@ -23,7 +23,7 @@ O ID do textdraw criado
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id do textdraw
 // para que possamos usá-lo em todo o script
 new PlayerText:welcomeText[MAX_PLAYERS];
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

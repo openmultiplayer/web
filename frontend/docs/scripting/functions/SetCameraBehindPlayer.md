@@ -21,7 +21,7 @@ Restore the camera to a place behind the player, after using a function like Set
 
 ## Examples
 
-```c
+```pawn
 SetCameraBehindPlayer(playerid);
 ```
 

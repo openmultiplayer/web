@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: SA-MP clientconfiguratiebestand.
+tags: ["client", "configuration"]
 ---
 
 ## Beschrijving

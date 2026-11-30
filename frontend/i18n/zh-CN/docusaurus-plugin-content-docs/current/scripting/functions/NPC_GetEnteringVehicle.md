@@ -21,7 +21,7 @@ tags: ["npc", "车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenterveh", true))
@@ -82,7 +82,7 @@ public CheckNPCEnteringVehicle(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 若 NPC 当前未进入车辆，则返回 `INVALID_VEHICLE_ID`
 - 此函数与 NPC 已乘坐的车辆不同

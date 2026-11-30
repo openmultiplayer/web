@@ -19,7 +19,7 @@ Delete a 3D text label (created with [Create3DTextLabel](Create3DTextLabel)).
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

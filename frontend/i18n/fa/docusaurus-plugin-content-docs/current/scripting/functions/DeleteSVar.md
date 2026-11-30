@@ -21,7 +21,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // بعداً، زمانی که دیگر به متغیر نیازی نیست...
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

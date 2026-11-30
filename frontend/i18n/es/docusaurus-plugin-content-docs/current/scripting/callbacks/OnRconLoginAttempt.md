@@ -1,7 +1,7 @@
 ---
 title: OnRconLoginAttempt
 description: Este callback se llama cuando alguien intenta identificarse como RCON adentro del juego, sin importar si tiene éxito o no.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Descripción
@@ -20,7 +20,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //Si la contraseña fue incorrecta
@@ -41,7 +41,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

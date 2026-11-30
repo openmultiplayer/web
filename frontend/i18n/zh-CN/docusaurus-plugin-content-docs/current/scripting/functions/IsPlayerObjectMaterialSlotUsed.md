@@ -29,7 +29,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 19371, 978.71143, -925.25708, 42.63720, 0.0, 0.0, 2.0);
 SetPlayerObjectMaterial(playerid, playerobjectid, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
 
@@ -39,7 +39,7 @@ new type = IsPlayerObjectMaterialSlotUsed(playerid, playerobjectid, 0);
 
 另一示例：
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 19174, 986.42767, -983.14850, 40.95220, 0.0, 0.0, 186.0);
 SetPlayerObjectMaterialText(playerid, playerobjectid, "OPEN.MP", 0,
     OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000,

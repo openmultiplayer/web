@@ -29,7 +29,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy v
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

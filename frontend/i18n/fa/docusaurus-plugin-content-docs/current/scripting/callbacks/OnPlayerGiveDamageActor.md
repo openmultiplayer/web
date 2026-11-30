@@ -29,7 +29,7 @@ tags: ["player", "actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

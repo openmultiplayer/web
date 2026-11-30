@@ -31,7 +31,7 @@ The **ID of the class** which was just added.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn with either the CJ skin (0) or The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

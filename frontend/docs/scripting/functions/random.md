@@ -19,7 +19,7 @@ A random number ranging from 0 to max-1.
 
 ## Examples
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' might be 0, 1, 2, 3 or 4. (5 possible values)
@@ -27,7 +27,7 @@ new value = random(5);
 
 Here's an example of how to script random spawnpoints:
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Positions, (X, Y, Z and Facing Angle)
@@ -50,7 +50,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

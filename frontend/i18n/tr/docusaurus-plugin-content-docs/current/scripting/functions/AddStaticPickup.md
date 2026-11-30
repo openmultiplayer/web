@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Bu işlev oyuna "statik" bir toplama ekler.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Açıklama
@@ -26,7 +26,7 @@ Bu işlev oyuna "statik" bir toplama ekler. Bu manyetikler, komut dosyası yazma
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Create a pickup for armor
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

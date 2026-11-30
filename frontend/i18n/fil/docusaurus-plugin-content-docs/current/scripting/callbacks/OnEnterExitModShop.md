@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: This callback is called when a player enters or exits a mod shop.
-tags: []
+tags: ["player"]
 ---
 
 ## Deskripsyon
@@ -21,7 +21,7 @@ Lagi itong na cacall una sa mga filterscript.
 
 ## Mga Halimbawa
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // if enterexit == 0 kapag umaalis mula sa mod shop.
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::warning
 

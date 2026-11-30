@@ -2,7 +2,7 @@
 title: SetActorInvulnerable
 sidebar_label: SetActorInvulnerable
 description: Toggle an actor's invulnerability.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Toggle an actor's invulnerability.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

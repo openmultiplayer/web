@@ -19,7 +19,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateVehicle(560, 2112.7607, -1308.3751, 23.6797, 90.0000, -1, -1, 100);

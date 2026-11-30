@@ -21,7 +21,7 @@ ID وسیله نقلیه یا **0** اگر در وسیله نقلیه نباشد
 
 ## مثال‌ها
 
-```c
+```pawn
 // Add 10x Nitro if the player is in a car. Might be called on a command.
 new vehicleId = GetPlayerVehicleID(playerid);
 if (vehicleId != 0)

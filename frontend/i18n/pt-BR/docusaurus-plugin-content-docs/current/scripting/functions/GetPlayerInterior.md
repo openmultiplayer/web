@@ -19,7 +19,7 @@ O ID do interior onde o jogador está atualmente.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, text[])
 {
     if (strcmp(cmdtext, "/int", true) == 0)
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, text[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

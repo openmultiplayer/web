@@ -36,7 +36,7 @@ SA-MP 0.3a R5 版本引入的 PVar 系统相比传统 MAX_PLAYERS 数组方案�
 | [GetPVarFloat](../scripting/functions/GetPVarFloat)   | 获取玩家变量的浮点数值 |
 | [DeletePVar](../scripting/functions/DeletePVar)       | 删除指定玩家变量       |
 
-```c
+```pawn
 #define PLAYER_VARTYPE_NONE   (0)  // 未定义类型
 #define PLAYER_VARTYPE_INT    (1)  // 整数类型
 #define PLAYER_VARTYPE_STRING (2)  // 字符串类型

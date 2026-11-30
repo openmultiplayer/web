@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: مقدار رشته‌ای یک متغیر کنسول را دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## توضیحات
@@ -23,7 +23,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

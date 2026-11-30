@@ -2,6 +2,7 @@
 title: "Textdraws"
 sidebar_label: "Textdraws"
 description: Een textdraw is tekst die op het scherm van een speler wordt getekend.
+tags: ["textdraw"]
 ---
 
 ## Wat is een textdraw?

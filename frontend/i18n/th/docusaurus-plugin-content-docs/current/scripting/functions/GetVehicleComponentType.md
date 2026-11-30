@@ -19,7 +19,7 @@ The component slot ID of the specified component or **-1** if the component is i
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new componentType = GetVehicleComponentType(componentid);

@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: I-ban ang isang manlalaro na kasalukuyang nasa server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Upang magpakita ng mensahe (hal. dahilan) para sa player bago isara ang koneksyon
 // kailangan mong gumamit ng timer para gumawa ng pagkaantala. Ang pagkaantala na ito ay kailangan lang ng ilang millisecond ang haba,
 // ngunit ang halimbawang ito ay gumagamit ng isang buong segundo para lamang maging ligtas.
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

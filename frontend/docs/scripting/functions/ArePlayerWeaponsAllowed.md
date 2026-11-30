@@ -23,7 +23,7 @@ Can the player use weapons?
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (ArePlayerWeaponsAllowed(playerid))

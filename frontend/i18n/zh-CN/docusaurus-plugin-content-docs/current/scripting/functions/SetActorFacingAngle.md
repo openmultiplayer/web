@@ -24,7 +24,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

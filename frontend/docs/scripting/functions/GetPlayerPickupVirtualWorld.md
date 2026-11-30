@@ -22,7 +22,7 @@ Returns the virtual world ID of the player-pickup.
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/boxing", true) == 0)
 {
     SetPlayerFightingStyle(playerid, FIGHT_STYLE_BOXING);
@@ -29,7 +29,7 @@ if (strcmp(cmdtext, "/boxing", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

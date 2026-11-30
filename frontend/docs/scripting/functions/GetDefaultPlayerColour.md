@@ -21,7 +21,7 @@ The player's default color.
 
 ## Examples
 
-```c
+```pawn
 new colour = GetDefaultPlayerColour(playerid);
 ```
 

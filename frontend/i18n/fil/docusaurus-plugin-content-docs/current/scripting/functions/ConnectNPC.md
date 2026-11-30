@@ -20,7 +20,7 @@ Ang function na ito ay palaging nag rereturn ng **1**.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

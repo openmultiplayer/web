@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Esta callback é chamada toda vez que um NPC ver uma ClientMessage.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Descrição
@@ -20,7 +20,7 @@ Esta callback não suporta retornos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Balanço Bancário: $0") != -1)

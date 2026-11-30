@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: Copy bytes from one location to another.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -23,7 +23,7 @@ True on success, false on failure.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //Concatenate two strings with memcpy
 new destination[64] = "This is ";
 new source[] = "a string in a 32 Bit Array";

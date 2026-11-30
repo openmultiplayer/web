@@ -27,7 +27,7 @@ Verifica se um objeto está oculto para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

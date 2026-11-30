@@ -2,7 +2,7 @@
 title: fputchar
 sidebar_label: fputchar
 description: Write one character to a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 if (handle)
@@ -41,7 +41,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

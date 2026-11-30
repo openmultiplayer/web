@@ -32,7 +32,7 @@ tags: ["玩家", "物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -83,7 +83,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

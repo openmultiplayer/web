@@ -2,6 +2,7 @@
 title: Starting IDs
 sidebar_label: Starting IDs
 description: "Tudo como objetos, jogadores ou veículos usam IDs."
+tags: ["limits"]
 ---
 
 

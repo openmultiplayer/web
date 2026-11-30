@@ -2,7 +2,7 @@
 title: SetSVarString
 sidebar_label: SetSVarString
 description: Postavi string server varijablu.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Postavi string server varijablu.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarString("Version", "0.3.7");
 // ispisati će verziju koju server ima

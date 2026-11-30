@@ -23,7 +23,7 @@ tags: ["玩家", "动画"]
 
 通过位掩码操作获取各个标志位：
 
-```c
+```pawn
 #define ANIM_FREEZE_FLAG   0b0000000000000100  // 冻结动画标志
 #define ANIM_LOCK_X_FLAG   0b0010000000000     // X轴锁定标志
 #define ANIM_LOCK_Y_FLAG   0b0001000000000     // Y轴锁定标志
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

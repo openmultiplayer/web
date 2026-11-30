@@ -26,7 +26,7 @@ Retorna `true` se o caminho tiver pelo menos um ponto dentro do intervalo especi
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointinrange ", true, 23))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Esta função é útil para verificar se um caminho NPC cruza com uma área ou local específico antes de iniciar o movimento do caminho
 - A função verifica a distância 3D entre a posição dada e cada ponto do caminho

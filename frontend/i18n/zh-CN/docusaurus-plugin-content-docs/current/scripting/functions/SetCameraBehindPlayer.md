@@ -21,7 +21,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 SetCameraBehindPlayer(playerid);
 ```
 

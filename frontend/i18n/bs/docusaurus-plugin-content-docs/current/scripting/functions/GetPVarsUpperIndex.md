@@ -2,7 +2,7 @@
 title: GetPVarsUpperIndex
 sidebar_label: GetPVarsUpperIndex
 description: Svaki PVar (igrač-varijabla) ima svoj jedinstveni identifikacijski broj za traženje, ova funkcija vraća najviši ID postavljen za igrača.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Najviši postavljeni PVar ID.
 
 ## Primjeri
 
-```c
+```pawn
 // Spremite gornji indeks u varijablu 'PVarUpperIndex' + 1
 new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
 

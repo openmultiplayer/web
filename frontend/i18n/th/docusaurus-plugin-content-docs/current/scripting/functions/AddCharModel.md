@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: Adds a new custom character model for download.
-tags: []
+tags: ["custom skin", "char model"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Adds a new custom character model for download. The model files will be stored i
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

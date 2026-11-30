@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: Interior içinde silah kullanımını kısıtlamanızı sağlar.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Bu fonksiyon geliştiriciye dönüt vermez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Bu kod interior içinde silah kullanımına izin verir
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: NetStats_MessagesRecvPerSecond
 sidebar_label: NetStats_MessagesRecvPerSecond
 description: Gets the number of messages the player has received in the last second.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ the number of messages the player has received in the last second.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgpersec"))

@@ -21,7 +21,7 @@ It is always called first in gamemode so returning **0** there also blocks other
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

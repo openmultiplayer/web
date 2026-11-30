@@ -2,6 +2,7 @@
 title: Cooldown-uri
 sidebar_label: Cooldown-uri
 description: Un tutorial pentru scrierea cooldown-urilor pentru limitarea acțiunilor utilizatorilor folosind numărul de bifări și evitarea utilizării cronometrelor.
+tags: ["tutorial", "timer"]
 ---
 
 Acest tutorial acoperă scrierea unui mecanic de joc utilizat în mod obișnuit în jocurile de acțiune: cooldowns. Un timp de răcire este un instrument pentru a limita frecvența la care un jucător poate face ceva. Poate fi vorba despre utilizarea unei abilități precum vindecarea sau scrierea mesajelor de chat. Vă permite să încetiniți ritmul cu care jucătorii fac lucruri fie în scop de echilibrare a jocului, fie pentru a preveni spamul.
@@ -12,7 +13,7 @@ Mai întâi voi exemplifica modul _bad_ de a face o răcire folosind `SetTimer` 
 
 Spuneți, de exemplu, că aveți o acțiune specifică care poate fi efectuată doar o dată la atât de multe secunde, văd o mulțime de oameni (inclusiv Southclaws, acum mulți ani) care fac așa ceva:
 
-```c
+```pawn
 static bool:IsPlayerAllowedToDoThing[MAX_PLAYERS];
 OnPlayerInteractWithServer(playerid)
 /* This can be any sort of input event a player makes such as:
@@ -53,7 +54,7 @@ Acum totul este bine, funcționează, jucătorul nu va mai putea face acel lucru
 
 Luați un alt exemplu aici, acesta este un cronometru care măsoară cât durează un jucător să facă o cursă simplă punct la punct:
 
-```c
+```pawn
 static
     StopWatchTimerID[MAX_PLAYERS],
     StopWatchTotalTime[MAX_PLAYERS];
@@ -86,7 +87,7 @@ Dacă apelați oricare dintre aceste funcții în două momente diferite și sc�
 
 ### Un cooldown
 
-```c
+```pawn
 static PlayerAllowedTick[MAX_PLAYERS];
 OnPlayerInteractWithServer(playerid)
 {
@@ -108,7 +109,7 @@ OnPlayerInteractWithServer(playerid)
 
 Sau, alternativ, versiunea `gettime`:
 
-```c
+```pawn
 static PlayerAllowedSeconds[MAX_PLAYERS];
 OnPlayerInteractWithServer(playerid)
 {
@@ -132,7 +133,7 @@ Există mult mai puțin cod acolo, nu este nevoie de o funcție publică sau de 
 
 (Folosesc SendFormatMessage în acest exemplu)
 
-```c
+```pawn
 SendFormatMessage(
     playerid,
     -1,
@@ -147,7 +148,7 @@ Acesta este un exemplu foarte de bază, ar fi mai bine să convertiți acea valo
 
 Sperăm că puteți vedea cât de puternic este acest lucru pentru a obține intervale între evenimente, să ne uităm la un alt exemplu
 
-```c
+```pawn
 static Stopwatch[MAX_PLAYERS];
 StartPlayerRace(playerid)
 {
@@ -170,13 +171,13 @@ OnPlayerFinishRace(playerid)
 
 Acum, să descompunem puțin codul.
 
-```c
+```pawn
 new Stopwatch[MAX_PLAYERS];
 ```
 
 Aceasta este o variabilă globală, trebuie să o folosim astfel încât să putem salva numărul de bifuri și să recuperăm valoarea într-un alt moment (cu alte cuvinte, folosiți-o în altă funcție, mai târziu)
 
-```c
+```pawn
 StartPlayerRace(playerid)
 {
     Stopwatch[playerid] = GetTickCount();
@@ -187,7 +188,7 @@ Acesta este momentul în care jucătorul începe cursa, numărul de bifuri de ac
 
 Bine, acum avem variabila acelui jucător stabilită la 60.000, acum el termină cursa 1 minut 40 secunde mai târziu:
 
-```c
+```pawn
 OnPlayerFinishRace(playerid)
 {
     new

@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // قرمز، با استفاده از نماد هگزادسیمال:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,7 +28,7 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

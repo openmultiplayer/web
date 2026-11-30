@@ -2,7 +2,7 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: مقدار integer یه متغیر سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -25,12 +25,12 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

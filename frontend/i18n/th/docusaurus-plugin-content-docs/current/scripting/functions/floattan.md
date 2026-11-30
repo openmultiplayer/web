@@ -2,7 +2,7 @@
 title: floattan
 sidebar_label: floattan
 description: Get the tangent from a given angle.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The tangent from the value entered.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The tangent from 30° is %f", floattan(30.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

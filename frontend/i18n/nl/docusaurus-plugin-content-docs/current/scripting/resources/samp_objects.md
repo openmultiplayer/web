@@ -2,6 +2,7 @@
 title: "SA-MP objecten"
 sidebar_label: "SA-MP objecten"
 description: Lijst van aangepaste SA-MP objecten per versie.
+tags: ["object"]
 ---
 
 :::info

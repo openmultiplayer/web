@@ -24,10 +24,10 @@ Defina a munição da arma de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Defina munição de espingarda para balas 100
 ```
-## Notas
+## Bom saber
 
 :::note
 

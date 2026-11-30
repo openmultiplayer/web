@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Callback ini akan terpanggil ketika filterscript dibongkar.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Deskripsi
@@ -11,7 +11,7 @@ Callback ini akan terpanggil ketika filterscript tidak dimuat lagi. Ini hanya te
 
 ## Contoh
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

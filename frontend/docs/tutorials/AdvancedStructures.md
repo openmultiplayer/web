@@ -1,6 +1,7 @@
 ---
 title: "Advanced Structures"
 sidebar_label: "Advanced Structures"
+tags: ["tutorial", "pawn", "arrays"]
 ---
 
 ## Array manipulation

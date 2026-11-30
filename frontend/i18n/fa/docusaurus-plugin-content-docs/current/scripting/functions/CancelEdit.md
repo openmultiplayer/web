@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: حالت ویرایش شی‌ء را برای بازیکن لغو می‌کند.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopedit", true))

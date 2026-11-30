@@ -21,7 +21,7 @@ true برمی‌گردونه اگه server rule معتبر باشه، وگرنه
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsValidServerRule("version"))
 {
     // Server rule is valid

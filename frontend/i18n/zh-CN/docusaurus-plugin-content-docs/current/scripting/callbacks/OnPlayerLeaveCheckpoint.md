@@ -19,7 +19,7 @@ tags: ["玩家", "检查点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("玩家 %i 离开了检查点！", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

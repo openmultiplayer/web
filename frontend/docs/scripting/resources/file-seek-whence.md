@@ -2,6 +2,7 @@
 title: File Seek Whence
 sidebar_label: File Seek Whence
 description: File seek whence definitions (fseek).
+tags: ["file management"]
 ---
 
 :::note

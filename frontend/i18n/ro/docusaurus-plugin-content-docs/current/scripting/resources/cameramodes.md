@@ -1,6 +1,7 @@
 ---
 title: Modurile camerei
 sidebar_label: Modurile camerei
+tags: ["camera"]
 ---
 
 ## Descriere

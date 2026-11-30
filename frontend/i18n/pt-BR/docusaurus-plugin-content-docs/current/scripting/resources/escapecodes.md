@@ -1,6 +1,7 @@
 ---
 title: Códigos de Escape
 sidebar_label: Códigos de Escape
+tags: ["string"]
 ---
 
 Ao criar uma string, você pode descobrir que alguns caracteres podem ser impossíveis ou extremamente difíceis de expressar no código-fonte do seu script. É aí que os códigos de escape se tornam úteis - eles permitem que você use os símbolos e expressões que se enquadram nesta categoria. Abaixo está uma lista de códigos de escape para a linguagem PAWN.

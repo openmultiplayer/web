@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Înapoi la serverele partenere"
   },
-  "serverInfo.quickJoin": {
-    "message": "Conectare rapidă"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Jucători online"
-  },
   "serverInfo.language": {
     "message": "Limbă"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Toate limbile",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Închide fereastra de adăugare a serverului",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Anterior",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Încearcă alt termen de căutare.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Închide",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Intră",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Distracție plăcută!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "lansatorul open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Părăsești open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Acest link a fost adăugat de {server}. Duce la un site pe care open.mp nu îl administrează și nu îl verifică.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Pentru orice ține de acest server, cum ar fi aplicări, facțiuni sau banuri, întreabă staff-ul serverului. open.mp nu te poate ajuta cu asta.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Înapoi",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Vizitează site-ul",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} pe open.mp: jucători online, mod de joc, reguli și adresa de conectare.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Partener",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Parolă",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} jucători",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Arată ID-ul vremii",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Site web",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Limbă",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Sortează după",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Anterior",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Următorul",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Serverul anterior: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Serverul următor: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Alte servere",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Pornește prezentarea",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Pune prezentarea pe pauză",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Lansator mobil",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Caută servere",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Clientul vine în curând",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Cel mai nou",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Noutăți, lansări și culise de la echipa open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Flux RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Articole mai vechi",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Înapoi la blog",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Această pagină",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Editează pe GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Vezi ca Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Copiază linkul",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Link copiat",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Pornește un server",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Instalează serverul, adu-ți gamemode-ul SA-MP și configurează-l.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Instalare și migrare",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Server Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Probleme frecvente ale serverului",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Limbajul Pawn și fiecare funcție, callback și listă de ID-uri cu care scrii scripturi.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Limbajul Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callback-uri, de la OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Ce adaugă open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID-uri: vehicule, skin-uri, arme...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Client și joc",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Comenzi, setări și soluții pentru jocul pe servere open.mp și SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Comenzile clientului",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Probleme frecvente ale clientului",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Jocul pe Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Tutoriale",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Ghiduri pas cu pas, de la port forwarding la scrierea de pluginuri.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Port forwarding",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Lucrul cu stringuri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Dezvoltarea de pluginuri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} funcții · {callbacks} callback-uri · {resources} liste de resurse",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedanuri",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Industriale",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Vehicule unice",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Sport",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Servicii publice",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Off-road",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Moto și biciclete",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Remorci",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Avioane",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Bărci",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Elicoptere",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowridere",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Vehicule RC",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Break-uri",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Decapotabile",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Copiază ID-ul",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Copiat",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Numele modelului",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Caută după nume, ID sau numele modelului",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Caută vehicule",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Șterge căutarea",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} din {total} vehicule",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Categorii",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Toate",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Niciun vehicul nu se potrivește. Încearcă alt nume sau arată toate categoriile.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} loc|{count} locuri|{count} de locuri",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Vezi în vizualizatorul de modele",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Masculin",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Feminin",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Caută după nume, ID, model sau loc",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Caută skin-uri",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} din {total} skin-uri",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Gen",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Niciun skin nu se potrivește. Încearcă alt nume sau arată ambele genuri.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Adăugat în SA-MP 0.3.7 RC3; clienții mai vechi nu îl au",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

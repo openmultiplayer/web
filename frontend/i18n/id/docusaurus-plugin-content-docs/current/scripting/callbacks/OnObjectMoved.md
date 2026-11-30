@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Callback ini akan terpanggil ketika sebuah object berpindah setelah MoveObject (ketika selesai bergerak).
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
@@ -19,7 +19,7 @@ Ini akan selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Object %d telah selesai bergerak", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

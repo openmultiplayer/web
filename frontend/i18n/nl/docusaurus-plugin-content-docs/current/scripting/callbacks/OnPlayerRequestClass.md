@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

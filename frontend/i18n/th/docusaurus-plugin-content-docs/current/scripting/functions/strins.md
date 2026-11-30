@@ -2,7 +2,7 @@
 title: strins
 sidebar_label: strins
 description: Insert a string into another string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Add an [AFK] tag to the start of players' names
 new playerName[MAX_PLAYER_NAME + 1];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);

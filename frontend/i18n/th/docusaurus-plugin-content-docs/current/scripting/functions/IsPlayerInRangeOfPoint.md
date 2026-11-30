@@ -25,7 +25,7 @@ Checks if a player is in range of a point. This native function is faster than t
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (!strcmp("/stadium", cmdtext))
 {
     if (IsPlayerInRangeOfPoint(playerid, 7.0, 2695.6880, -1704.6300, 11.8438))

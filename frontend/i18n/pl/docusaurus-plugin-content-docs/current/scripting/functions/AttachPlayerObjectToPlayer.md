@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToPlayer
 sidebar_label: AttachPlayerObjectToPlayer
 description: Odpowiednik AttachObjectToPlayer, tylko dla obiektów stworzonych dla danego gracza.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Opis
@@ -27,11 +27,11 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 AttachPlayerObjectToPlayer(objectplayer, objectid, attachplayer, 1.5, 0.5, 0, 0, 1.5, 2);
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

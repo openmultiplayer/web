@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Dados e declarações
 
 ---
@@ -75,7 +79,7 @@ Para declará-la, insira `const` entre a palavra-chave da declaração (`new`, `
 
 Exemplos:
 
-```c
+```pawn
 
 new const address[4] = { 192, 0, 168, 66 }
 
@@ -109,7 +113,7 @@ Dados não inicializados assumem zero.
 
 Listing: good declaration
 
-```c
+```pawn
 
 new i = 1
 new j                                   /* j is zero */
@@ -126,7 +130,7 @@ Exemplos inválidos:
 
 Listing: bad declarations
 
-```c
+```pawn
 
 new c[3] = 4                            /* an array cannot be set to a value */
 new i = "Good-bye"                      /* only an array can hold a string */
@@ -149,7 +153,7 @@ Exemplos:
 
 Listing: array initializers
 
-```c
+```pawn
 
 new a[10] = { 1, ... }                  /* sets all ten elements to 1 */
 new b[10] = { 1, 2, ... }               /* sets: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 */
@@ -166,7 +170,7 @@ A mesma lógica vale para a inicialização. Reaproveitando a enum `message` do 
 
 Listing: array initializers
 
-```c
+```pawn
 
 enum message /* declaration copied from "QUEUE.P" */
     {
@@ -187,7 +191,7 @@ Arrays multidimensionais armazenam referências aos subarrays∗ —um array bid
 
 Listing: Two-dimensional arrays
 
-```c
+```pawn
 
 new a[4][3]
 new b[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
@@ -216,7 +220,7 @@ Em arrays de uma dimensão, `sizeof` dá a quantidade total de células. O trech
 
 Listing: sizeof operator
 
-```c
+```pawn
 
 new msg[] = "Help"
 printf("%d", sizeof msg);
@@ -229,7 +233,7 @@ No exemplo abaixo, `sizeof matrix` retorna 3 (dimensão principal) e `sizeof mat
 
 Listing: sizeof operator and multidimensional arrays
 
-```c
+```pawn
 
 new matrix[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
 printf("%d %d", sizeof matrix, sizeof matrix[]);
@@ -254,7 +258,7 @@ Exemplos:
 
 Listing: tag names
 
-```c
+```pawn
 
 new bool:flag = true            /* "flag" can only hold "true" or "false" */
 
@@ -273,7 +277,7 @@ fatal and error, all with the tag error.
 
 Listing: enumerations
 
-```c
+```pawn
 
 enum error {
     success,
@@ -287,7 +291,7 @@ Um uso comum de enums tagueadas é com arrays em que cada posição tem um prop�
 
 Listing: enumerations and arrays
 
-```c
+```pawn
 
 enum rectangle
 {

@@ -18,7 +18,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCFinishNode(npcid, nodeid)
 {
     printf("[NPC] NPC %d 完成节点 %d", npcid, nodeid);
@@ -38,7 +38,7 @@ public OnNPCFinishNode(npcid, nodeid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 当 NPC 完成节点中所有点的导航时调用此回调

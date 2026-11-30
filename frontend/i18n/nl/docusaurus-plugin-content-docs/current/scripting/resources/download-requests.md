@@ -2,6 +2,7 @@
 title: "Download‑aanvraagtypen"
 sidebar_label: "Download‑aanvraagtypen"
 description: Gebruikt door OnPlayerRequestDownload.
+tags: ["custom model"]
 ---
 
 :::note

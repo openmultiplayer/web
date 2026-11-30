@@ -22,7 +22,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 /* 当玩家在聊天框输入'vendingmachine'时触发此函数 */
 public OnPlayerText(playerid, text[])
 {

@@ -19,7 +19,7 @@ Obtém o ângulo do reator do hydra do veículo.
 
 ## Exemplos
 
-```c
+```pawn
 new reactorAngle = GetVehicleHydraReactorAngle(vehicleid);
 ```
 

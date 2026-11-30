@@ -20,7 +20,7 @@ tags: ["管理"]
 
 ## 示例代码
 
-```c
+```pawn
 SendRconCommand("gmx");
 // 等效于在游戏内输入"/rcon gmx"
 // GMX命令将重启游戏模式
@@ -35,7 +35,7 @@ SendRconCommand(szCmd);
 SendRconCommand("game.map %s", szMapName);
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

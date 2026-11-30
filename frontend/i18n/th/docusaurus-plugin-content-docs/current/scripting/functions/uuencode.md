@@ -2,7 +2,7 @@
 title: uuencode
 sidebar_label: uuencode
 description: Encode a string to an UU-decoded string.
-tags: []
+tags: ["string", "encryption"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 uuencode(encodedString, normalString, 45);
 ```
 

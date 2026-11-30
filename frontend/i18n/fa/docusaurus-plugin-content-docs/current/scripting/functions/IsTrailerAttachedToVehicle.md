@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vehicle %i has a trailer!", vehicleid);

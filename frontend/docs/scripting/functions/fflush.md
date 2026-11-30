@@ -23,7 +23,7 @@ Flush a file to disk (ensure all writes are complete). Actually just calls [flen
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 

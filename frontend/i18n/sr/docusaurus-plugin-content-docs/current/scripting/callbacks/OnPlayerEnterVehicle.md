@@ -23,7 +23,7 @@ tags: ["player", "vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,7 +33,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

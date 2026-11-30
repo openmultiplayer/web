@@ -2,6 +2,7 @@
 title: "server.cfg"
 sidebar_label: "server.cfg"
 description: Server configuration file.
+tags: ["server", "configuration"]
 ---
 
 ## Description
@@ -119,7 +120,7 @@ description: Server configuration file.
 | myriad  | bool   | 0             | No        | No   | Unused. It probably enabled some compatibility with an old GTA San Andreas mod called "Myriad Islands" years ago, probably earlier than year 2008. |
 | nosign  | string |               | Yes       | No   | Unused.                                                                                                                                            |
 
-## Notes
+## Good to know
 
 - Values marked as "Read-only" (as shown by `/rcon varlist`) can not be changed during runtime. All other values can be (temporarily) changed by passing them to SendRconCommand.
 - Values marked as "Rule" (as shown by `/rcon varlist`) are displayed in the server browser in the Rules section.

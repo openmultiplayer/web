@@ -22,7 +22,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new Menu:gTestMenu;
 
 // 这个菜单有两列
@@ -35,7 +35,7 @@ AddMenuItem(gTestMenu, 0, "第一列项1");
 AddMenuItem(gTestMenu, 1, "第二列项1");
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

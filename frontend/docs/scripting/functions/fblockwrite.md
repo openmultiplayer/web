@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -56,7 +56,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

@@ -29,7 +29,7 @@ Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vehicle %i spawned!", vehicleid);

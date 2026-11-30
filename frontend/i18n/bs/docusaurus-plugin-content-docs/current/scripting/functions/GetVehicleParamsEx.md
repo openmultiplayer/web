@@ -30,14 +30,14 @@ Parametri vozila pohranjeni su u referentnim varijablama, a ne u povratnoj vrije
 
 ## Primjeri
 
-```c
+```pawn
 new
     engine, lights, alarm, doors, bonnet, boot, objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 //To bi uzrokovalo da sva gore navedena varijabla postane status subjekta.
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -22,7 +22,7 @@ Checks if a vehicle is streamed in for a player. Only nearby vehicles are stream
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new streamedVehicleCount;
 
 for (new v = 1; v <= MAX_VEHICLES; v++)

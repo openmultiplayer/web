@@ -19,7 +19,7 @@ Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples
 
-```c
+```pawn
 //Sa halimbawang ito, isang checkpoint ang ginawa para sa player kapag nag-spawn,
 //na lumilikha ng sasakyan at hindi pinapagana ang checkpoint.
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

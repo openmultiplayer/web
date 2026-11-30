@@ -22,7 +22,7 @@ Esta função sempre retorna **1**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mynetstats"))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

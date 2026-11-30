@@ -2,6 +2,7 @@
 title: "Open.MP Klien di linux"
 sidebar_label: "Open.MP Klien di linux"
 description: "Bagaimana cara menjalankan klien Open.MP di linux"
+tags: ["client", "linux", "installation"]
 ---
 
 # Bagaimana cara menjalankan klien Open.MP di linux

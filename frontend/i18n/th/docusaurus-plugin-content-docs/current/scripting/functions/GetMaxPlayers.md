@@ -14,13 +14,13 @@ Returns the maximum number of players that can join the server, as set by the se
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new str[128];
 format(str, sizeof(str), "There are %i slots on this server!", GetMaxPlayers());
 SendClientMessage(playerid, 0xFFFFFFFF, s);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

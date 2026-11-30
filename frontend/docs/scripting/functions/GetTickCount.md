@@ -13,7 +13,7 @@ Returns a value which increases every millisecond, it should be used to compare 
 
 Only allow a player to call a command once every ten seconds (10000 milliseconds):
 
-```c
+```pawn
 static gLastCommandUse[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -36,13 +36,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
 The difference in values that `GetTickCount` can handle is limited to just under 25 days (2147483647 milliseconds). As long as the events being compared are less than that amount apart this function works perfectly with one small caveat. Due to integer overflow, the following code may not work:
 
-```c
+```pawn
 new start = GetTickCount();
 // Long code.
 new end = GetTickCount();
@@ -54,7 +54,7 @@ if (start + 2000 > end)
 
 If `start` is very high this code will wrap around and may cause the check to pass erroneously. However, solving this is very simple:
 
-```c
+```pawn
 new start = GetTickCount();
 // Long code.
 new end = GetTickCount();

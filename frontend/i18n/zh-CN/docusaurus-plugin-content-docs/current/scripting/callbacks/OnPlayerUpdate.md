@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 **示例 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **示例 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -82,7 +82,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 <NoteNPCCallbacksZH_CN />
 

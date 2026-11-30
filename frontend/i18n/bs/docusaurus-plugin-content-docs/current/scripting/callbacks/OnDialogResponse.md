@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan ShowPlayerDialog funkcijom.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Deskripcija
@@ -25,7 +25,7 @@ Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definiramo ID dijaloga kako bismo mogli upravljati odgovorima
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // definiramo drugi dijalog, dajemo mu za jednu veću vrijednost od prošlog
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // definiramo treci dijalog, ponovno je vrijednost veca od vrijednosti proslog dijaloga
 #define DIALOG_WEAPONS 3
 
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // ovo je drugi nacin za prikaz i upravljanje za treci dijalog
 #define DIALOG_WEAPONS 3
 
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

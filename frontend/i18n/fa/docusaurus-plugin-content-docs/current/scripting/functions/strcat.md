@@ -21,7 +21,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

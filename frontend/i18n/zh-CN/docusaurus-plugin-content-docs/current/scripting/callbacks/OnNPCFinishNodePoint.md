@@ -19,7 +19,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCFinishNodePoint(npcid, nodeid, pointid)
 {
     // 通知追踪此 NPC 的玩家
@@ -37,7 +37,7 @@ public OnNPCFinishNodePoint(npcid, nodeid, pointid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 每次 NPC 到达节点内的路径点时都会调用此回调

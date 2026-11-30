@@ -22,7 +22,7 @@ Verifica se um veículo possui um trailer acoplado. Use [GetVehicleTrailer](GetV
 
 ## Exemplos
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vehicle %i has a trailer!", vehicleid);

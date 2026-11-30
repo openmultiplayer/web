@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Ez a visszahívás akkor hívódik meg, amikor egy játékmód véget ér.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Leírás
@@ -11,7 +11,7 @@ Ez a visszahívás akkor hívódik meg, amikor egy játékmód véget ér, akár
 
 ## Példák
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Játékmód véget ért.");
@@ -19,7 +19,7 @@ public OnGameModeExit()
 }
 ```
 
-## Megjegyzések
+## Jó tudni
 
 :::tip
 

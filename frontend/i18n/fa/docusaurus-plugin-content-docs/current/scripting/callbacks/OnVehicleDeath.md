@@ -20,7 +20,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -30,7 +30,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

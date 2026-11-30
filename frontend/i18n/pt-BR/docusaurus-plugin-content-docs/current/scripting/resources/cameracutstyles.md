@@ -1,6 +1,7 @@
 ---
 title: Estilos de corte de câmera
 sidebar_label: Estilos de corte de câmera
+tags: ["camera"]
 ---
 
 ## Descrição
@@ -9,7 +10,7 @@ Para ser usado com [SetPlayerCameraLookAt](../functions/SetPlayerCameraLookAt), 
 
 ## Estilos de corte
 
-```c
+```pawn
 1 - CAMERA_MOVE
 2 - CAMERA_CUT
 ```

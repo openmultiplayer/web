@@ -32,7 +32,7 @@ Verifica se um veículo está oculto.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsVehicleHidden(vehicleid))
 {
     // O veículo está oculto

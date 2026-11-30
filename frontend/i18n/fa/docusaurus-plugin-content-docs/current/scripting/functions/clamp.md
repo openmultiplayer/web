@@ -21,7 +21,7 @@ tags: ["core"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

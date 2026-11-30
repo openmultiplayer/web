@@ -22,7 +22,7 @@ tags: ["gametext"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // این مثال یه متن سفید و بزرگ نشون میده که میگه "[playerName] has
@@ -42,7 +42,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

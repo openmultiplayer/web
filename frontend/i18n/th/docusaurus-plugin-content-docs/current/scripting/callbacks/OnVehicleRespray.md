@@ -24,7 +24,7 @@ It is always called first in gamemode so returning 0 there also blocks other fil
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -34,7 +34,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

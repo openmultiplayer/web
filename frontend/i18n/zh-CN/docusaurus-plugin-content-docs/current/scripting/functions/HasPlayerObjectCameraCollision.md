@@ -24,7 +24,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例
 
-```c
+```pawn
 if (HasPlayerObjectCameraCollision(playerid, playerobjectid))
 {
     printf("玩家 %d 的私有物体 %d 视角碰撞状态: 已启用", playerid, playerobjectid);

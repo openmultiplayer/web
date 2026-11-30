@@ -29,7 +29,7 @@ tags: ["对话框"]
 
 **消息框样式 (DIALOG_STYLE_MSGBOX)**
 
-```c
+```pawn
 // 定义对话框ID
 #define DIALOG_RULES 1
 
@@ -58,7 +58,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **输入框样式 (DIALOG_STYLE_INPUT)**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // 在某个指令中
@@ -97,7 +97,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **列表样式 (DIALOG_STYLE_LIST)**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // 在某个指令中
@@ -126,7 +126,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **带表头的表格列表样式 (DIALOG_STYLE_TABLIST_HEADERS)**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // 在某个指令中
@@ -157,7 +157,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

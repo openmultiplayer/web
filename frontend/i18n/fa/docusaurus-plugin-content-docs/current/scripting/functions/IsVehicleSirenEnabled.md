@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsVehicleSirenEnabled(vehicleid))
 {
     // Vehicle siren is on

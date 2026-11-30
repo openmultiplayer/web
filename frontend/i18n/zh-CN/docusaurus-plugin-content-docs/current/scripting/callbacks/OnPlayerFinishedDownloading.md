@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xFFFFFFFF, "下载完成。");
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

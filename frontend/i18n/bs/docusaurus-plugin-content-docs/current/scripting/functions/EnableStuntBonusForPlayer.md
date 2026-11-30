@@ -22,7 +22,7 @@ Omogućuje ili onemogućava stunt bonuse za igrača. Omogućeno po zadanim posta
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
    EnableStuntBonusForPlayer(playerid, 0); // Onemogućite stunt bonuse kad se igrač konektuje na server.

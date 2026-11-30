@@ -20,7 +20,7 @@ Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay iblobloc
 
 ## Mga Halimbawa
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Mga dapat tandaan
+## Mabuting malaman
 
 :::warning
 

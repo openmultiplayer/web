@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Bu geri çağırma, bir oyuncu modifiye garajlarından birine giriş veya çıkış yaptığında tetiklenir.
-tags: []
+tags: ["player"]
 ---
 
 ## Açıklama
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

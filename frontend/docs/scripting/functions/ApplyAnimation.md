@@ -28,13 +28,13 @@ This function always returns **true**, even if the player specified does not exi
 
 ## Examples
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, 1);
 ```
 
 An example for open.mp:
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SYNC_NONE);
 // SYNC_NONE: Don't force sync to anyone else.
 
@@ -45,7 +45,7 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SY
 // SYNC_OTHER: Sync to all streamed-in players, except the player with the animation.
 ```
 
-## Notes
+## Good to know
 
 :::note
 

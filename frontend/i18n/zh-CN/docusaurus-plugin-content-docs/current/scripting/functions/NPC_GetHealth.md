@@ -21,7 +21,7 @@ tags: ["npc", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkhealth", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 生命值通常范围在 0.0 到 100.0 之间
 - 生命值为 0.0 的 NPC 被视为已死亡

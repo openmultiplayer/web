@@ -21,7 +21,7 @@ Remova um objeto anexado de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remove", true)) // Remover objetos anexados

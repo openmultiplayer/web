@@ -2,6 +2,7 @@
 title: "Remote Console (RCON)"
 sidebar_label: "Remote Console (RCON)"
 description: Remote serveradministratie.
+tags: ["server", "rcon", "administration"]
 ---
 
 De **Remote Console** is een command prompt waarmee je RCON-commands kunt uitvoeren zonder in-game op je server te zitten. Sinds 0.3b is de **Remote Console** uit de **Server Browser** verwijderd. Vanaf dat moment moet je op een andere manier **Remote RCON** benaderen, zoals hieronder uitgelegd.

@@ -1,6 +1,7 @@
 ---
 title: Pickup Guide
 sidebar_label: Pickup Guide
+tags: ["tutorial", "pickup"]
 ---
 
 Een korte guide over het gebruik van pickups.

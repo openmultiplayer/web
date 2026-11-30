@@ -23,7 +23,7 @@ tags: ["npc", "武器", "精准度"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponaccuracy ", true, 19))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 精准度值范围从 0.0（从不命中）到 1.0（总是命中）
 - 默认精准度因武器类型而异

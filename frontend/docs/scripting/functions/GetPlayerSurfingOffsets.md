@@ -24,7 +24,7 @@ This function does not return any specific value.
 
 ## Examples
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId != INVALID_VEHICLE_ID)
 {

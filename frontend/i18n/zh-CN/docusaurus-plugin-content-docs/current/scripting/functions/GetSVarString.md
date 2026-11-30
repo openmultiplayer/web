@@ -23,7 +23,7 @@ tags: ["服务器变量"]
 
 ## 示例
 
-```c
+```pawn
 // 设置版本号
 SetSVarString("Version", "0.3.7");
 

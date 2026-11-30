@@ -19,7 +19,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

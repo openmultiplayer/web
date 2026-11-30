@@ -2,7 +2,7 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: Callback ini terpanggil ketika player sudah selesai mengedit attached object dengan edit mode.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripsi
@@ -36,7 +36,7 @@ Selalu terpanggil pertama kali di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -81,7 +81,7 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## Notes
+## Perlu diketahui
 
 :::warning
 

@@ -20,7 +20,7 @@ Sempre é chamado primeiro na gamemode.
 
 ## Exemplos
 
-```c
+```pawn
 new pickup_Dinheiro;
 new pickup_Vida;
 

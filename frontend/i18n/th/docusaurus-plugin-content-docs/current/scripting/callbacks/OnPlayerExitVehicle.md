@@ -20,7 +20,7 @@ This callback is called when a player **starts** to exit a vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,7 +30,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

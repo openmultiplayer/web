@@ -23,7 +23,7 @@ Returns the type of the pickup.
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

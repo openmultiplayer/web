@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: İndirmek için yeni bir özel basit nesne modeli ekler.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -31,7 +31,7 @@ Bu işlev SA-MP 0.3.DL R1'e eklenmiştir ve önceki sürümlerde çalışmayacak
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

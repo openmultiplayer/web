@@ -2,7 +2,7 @@
 title: StopObject
 sidebar_label: StopObject
 description: Zaustavi objekat koji se kreće nakon što se MoveObject koristio.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new obj;

@@ -22,7 +22,7 @@ The object's rotation is stored in the referenced variables, not in the return v
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new objectid = CreateObject(652, 732.32690, 1940.21289, 4.27340, 357.00000, 0.00000, -76.00000);

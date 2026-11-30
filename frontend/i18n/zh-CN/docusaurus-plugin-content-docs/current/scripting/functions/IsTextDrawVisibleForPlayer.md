@@ -24,7 +24,7 @@ tags: ["文本绘图"]
 
 ## 示例代码
 
-```c
+```pawn
 new Text:gMyTextdraw; // 声明全局文本绘图变量
 
 public OnGameModeInit()

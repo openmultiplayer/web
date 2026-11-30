@@ -2,6 +2,7 @@
 id: weaponskills
 title: Keterampilan Senjata
 description: Nilai kemampuan senjata yang untuk digunakan dengan SetPlayerSkillLevel.
+tags: ["weapon", "skill"]
 ---
 
 ## Deskripsi
@@ -10,7 +11,7 @@ Daftar kemampuan senjata yang digunakan untuk menetapkan tingkat kemampuannya pl
 
 ## Tingkat Keterampilan
 
-```c
+```pawn
 0 - WEAPONSKILL_PISTOL
 1 - WEAPONSKILL_PISTOL_SILENCED
 2 - WEAPONSKILL_DESERT_EAGLE

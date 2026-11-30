@@ -21,7 +21,7 @@ This callback is called when the state of any supported key is changed (pressed/
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 if (newkeys & KEY_FIRE)
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
@@ -31,7 +31,7 @@ if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
     ((newkeys & (%0)) == (%0))
@@ -39,7 +39,7 @@ if (HOLDING( KEY_FIRE ))
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
     (((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -47,7 +47,7 @@ if (PRESSED( KEY_FIRE ))
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
     (%0 & (%1))
@@ -55,7 +55,7 @@ if (PRESSING( newkeys, KEY_FIRE ))
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
     (((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -63,7 +63,7 @@ if (RELEASED( KEY_FIRE ))
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
     if (PRESSED(KEY_FIRE))
@@ -77,7 +77,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 }
 ```
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
     if (PRESSED(KEY_JUMP))
@@ -93,7 +93,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 }
 ```
 
-```c
+```pawn
 new
     Float:gPlayerHealth[MAX_PLAYERS];
 
@@ -144,7 +144,7 @@ wanted  = 0b00101000
 ANDed   = 0b00101000
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -21,7 +21,7 @@ Suriin kung ang isang player ay isang aktwal na player o isang NPC.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

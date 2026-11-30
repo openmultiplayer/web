@@ -21,7 +21,7 @@ Oyunncunun baktığı aktörün ID'si.
 
 ## Örnekler
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 

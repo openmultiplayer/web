@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## Examples
 
-```c
+```pawn
 if (strcmp(cmdtext, "/spawn", true) == 0)
 {
     SpawnPlayer(playerid);
@@ -29,7 +29,7 @@ if (strcmp(cmdtext, "/spawn", true) == 0)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

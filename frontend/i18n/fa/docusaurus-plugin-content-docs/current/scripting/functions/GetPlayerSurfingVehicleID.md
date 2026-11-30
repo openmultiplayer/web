@@ -21,7 +21,7 @@ ID وسیله نقلیه‌ای که بازیکن روی آن surfing می‌ک�
 
 ## مثال‌ها
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId == INVALID_VEHICLE_ID)
 {

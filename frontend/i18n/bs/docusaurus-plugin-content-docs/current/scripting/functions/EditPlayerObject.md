@@ -22,7 +22,7 @@ Omogućuje igračima da uređuju player objekat (položaj i rotacija) s GUI-jem 
 
 ## Primjeri
 
-```c
+```pawn
 new object[MAX_PLAYERS];
 public OnPlayerSpawn(playerid)
 {
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

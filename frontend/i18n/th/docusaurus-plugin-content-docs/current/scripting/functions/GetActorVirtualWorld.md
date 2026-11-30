@@ -2,7 +2,7 @@
 title: GetActorVirtualWorld
 sidebar_label: GetActorVirtualWorld
 description: Get the virtual world of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The virtual world of the actor. By default this is 0. Also returns 0 if actor sp
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

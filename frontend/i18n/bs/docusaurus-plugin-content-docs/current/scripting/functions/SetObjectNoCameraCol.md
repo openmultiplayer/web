@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: Onemogućite sudare između kamera igrača i navedenog objekta.
-tags: []
+tags: ["camera"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Onemogućite sudare između kamera igrača i navedenog objekta.
 
 ## Primjeri
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -40,7 +40,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

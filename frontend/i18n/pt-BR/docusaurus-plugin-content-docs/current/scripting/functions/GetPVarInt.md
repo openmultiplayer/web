@@ -23,7 +23,7 @@ Ele ainda retornará **0** se a variável não estiver definida ou se o jogador 
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "Level", 20);
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

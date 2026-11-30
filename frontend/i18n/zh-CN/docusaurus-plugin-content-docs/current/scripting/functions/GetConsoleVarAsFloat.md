@@ -19,12 +19,12 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 new Float:radius = GetConsoleVarAsFloat("game.nametag_draw_radius");
 printf("玩家名牌绘制半径: %.2f", radius);  // 输出浮点数值保留两位小数
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

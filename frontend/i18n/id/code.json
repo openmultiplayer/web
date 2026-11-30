@@ -184,12 +184,6 @@
   "serverInfo.backToPartners": {
     "message": "← Kembali ke Server Mitra"
   },
-  "serverInfo.quickJoin": {
-    "message": "Bergabung Cepat"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Pemain Online"
-  },
   "serverInfo.language": {
     "message": "Bahasa"
   },
@@ -497,10 +491,6 @@
   "servers.language.all": {
     "message": "Semua bahasa",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Tutup jendela tambah server",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "Callback ini juga dapat dipanggil oleh NPC.",
@@ -1067,5 +1057,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Coba kata kunci lain.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Tutup",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Gabung",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Selamat bermain!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "launcher open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Meninggalkan open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Tautan ini ditambahkan oleh {server}. Tautan ini menuju situs yang tidak dikelola atau diperiksa oleh open.mp.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Untuk urusan server ini, seperti pendaftaran, faksi, atau ban, tanyakan ke staf server itu sendiri. open.mp tidak bisa membantu soal itu.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Kembali",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Kunjungi situs",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} di open.mp: pemain online, mode permainan, aturan, dan alamat untuk bergabung.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Mitra",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Kata sandi",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} pemain",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Tampilkan ID cuaca",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Situs web",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Bahasa",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Urutkan menurut",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Sebelumnya",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Berikutnya",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Server sebelumnya: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Server berikutnya: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Server lainnya",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Putar tayangan slide",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Jeda tayangan slide",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Launcher seluler",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Cari server",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Klien segera hadir",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Terbaru",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Berita, rilis, dan cerita di balik layar dari tim open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Umpan RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Postingan lama",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Kembali ke blog",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Halaman ini",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Sunting di GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Lihat sebagai Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Salin tautan",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Tautan disalin",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Jalankan server",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Pasang server, pindahkan gamemode SA-MP, lalu atur.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Instalasi dan migrasi",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Server Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Masalah server umum",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Bahasa Pawn serta setiap fungsi, callback, dan daftar ID yang kamu pakai.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Bahasa Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callback, mulai dari OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Yang ditambahkan open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID: kendaraan, skin, senjata...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Klien dan bermain",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Perintah, pengaturan, dan solusi untuk bermain di server open.mp dan SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Perintah klien",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Masalah klien umum",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Bermain di Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Tutorial",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Panduan langkah demi langkah, dari port forwarding hingga membuat plugin.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Port forwarding",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Manipulasi string",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Pengembangan plugin",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} fungsi · {callbacks} callback · {resources} daftar sumber daya",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedan",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Industri",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Kendaraan unik",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Mobil sport",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Layanan publik",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Off-road",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motor & sepeda",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Trailer",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Pesawat",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Kapal",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopter",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowrider",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Kendaraan RC",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Station wagon",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Convertible",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Salin ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Disalin",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Nama model",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Cari berdasarkan nama, ID, atau nama model",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Cari kendaraan",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Hapus pencarian",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} dari {total} kendaraan",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Kategori",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Semua",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Tidak ada kendaraan yang cocok. Coba nama lain atau tampilkan semua kategori.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} kursi",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Lihat di penampil model",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Laki-laki",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Perempuan",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Cari berdasarkan nama, ID, model, atau tempat",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Cari skin",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} dari {total} skin",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Jenis kelamin",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Tidak ada skin yang cocok. Coba nama lain atau tampilkan kedua jenis kelamin.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Ditambahkan di SA-MP 0.3.7 RC3; klien lama tidak memilikinya",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

@@ -21,7 +21,7 @@ Verifica se o objeto ID fornecido é válido para o jogador determinado.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

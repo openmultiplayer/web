@@ -17,7 +17,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCRespawn(npcid)
 {
     printf("[NPC] NPC %d 已重生", npcid);
@@ -37,7 +37,7 @@ public OnNPCRespawn(npcid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 NPC 使用 `NPC_Respawn` 重生后调用此回调
 - NPC 的生命值和护甲在重生期间会自动恢复

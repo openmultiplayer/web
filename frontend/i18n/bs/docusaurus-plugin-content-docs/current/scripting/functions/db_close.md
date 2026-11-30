@@ -21,7 +21,7 @@ Zatvara SQLite konekciju databaze kreirane sa [db_open](db_open).
 
 ## Primjeri
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -65,7 +65,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

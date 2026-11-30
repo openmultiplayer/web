@@ -19,7 +19,7 @@ ID modela vozila, ili **0** ako vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     if (GetVehicleModel(vehicleid) == 411) // 411 je model Infernusa

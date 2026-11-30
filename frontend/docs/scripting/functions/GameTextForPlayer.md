@@ -25,7 +25,7 @@ Shows 'game text' (on-screen text) for a certain length of time for a specific p
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);
@@ -41,7 +41,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

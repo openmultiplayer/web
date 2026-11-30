@@ -23,7 +23,7 @@ Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,7 +33,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

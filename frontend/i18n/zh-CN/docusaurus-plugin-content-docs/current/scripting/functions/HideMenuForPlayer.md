@@ -22,7 +22,7 @@ tags: ["玩家", "菜单"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/menuhide", true) == 0)
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 旧代码可能如下所示：
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(gShopMenu, playerid);
@@ -57,7 +57,7 @@ HideMenuForPlayer(gShopMenu, playerid);
 
 这种写法会始终关闭玩家当前查看的菜单，无论实际显示的是哪个菜单。现在你需要记录玩家当前查看的菜单，或直接获取：
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(GetPlayerMenu(playerid), playerid);

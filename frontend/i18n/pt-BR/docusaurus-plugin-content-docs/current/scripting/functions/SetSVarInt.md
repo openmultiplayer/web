@@ -25,7 +25,7 @@ Defina uma variável de servidor inteira.
 
 ## Exemplos
 
-```c
+```pawn
 // definir "Version"
 SetSVarInt("Version", 37);
 

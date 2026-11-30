@@ -2,6 +2,7 @@
 title: Material Text Sizes
 sidebar_label: Material Text Sizes
 description: "Uma lista de tamanhos de texto de material."
+tags: ["object", "material"]
 ---
 
 

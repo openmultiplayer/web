@@ -19,7 +19,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" در حالت "فقط خواندن"
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,7 +41,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

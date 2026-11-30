@@ -22,7 +22,7 @@ Returns the default reload time in milliseconds, or -1 on error.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponactualreloadtime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the original game reload time for the weapon
 - This is different from custom reload times set with `NPC_SetWeaponReloadTime`

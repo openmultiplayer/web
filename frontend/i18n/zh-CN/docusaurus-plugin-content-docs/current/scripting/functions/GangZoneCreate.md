@@ -22,7 +22,7 @@ tags: ["帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnGameModeInit()
              最小Y坐标
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

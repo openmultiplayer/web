@@ -1,17 +1,25 @@
-# SA-MP 維基(Wiki) 和 open.mp 文件
+---
+tags: ["getting started"]
+---
 
-這裡是由open.mp團隊以及來自各界SAMP的團體所共同維護的 SAMP維基!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-這個網站的目的在於，為SAMP以及open.mp提供可以更容易訪問、且更容易共同編輯的文件。
+# open.mp 文件
 
-## SA-MP 官方維基已逝
+架設伺服器、用 Pawn 撰寫腳本以及在 open.mp 上遊玩所需的一切，包括完整的 SA-MP Wiki，由 open.mp 團隊和社群持續更新。
 
-由SAMP官方經營的維基已經被關閉，雖然現在仍然可在網站歸檔資料庫可以找到。
+<DocsIntroCards />
 
-正因此，才需要大家的雙手來幫助我們重新完成這個新家。
+## 從 SA-MP 遷移？
 
-如果你願意提供幫助，可以參照 [貢獻](/docs/meta/Contributing) 這篇文章以獲得更多說明。
+open.mp 向下相容 SA-MP：你的遊戲模式、過濾腳本和玩家的用戶端都能繼續使用。[安裝指南](/docs/server/Installation)說明如何遷移 SA-MP 伺服器，[open.mp 函式](/docs/server/omp-functions)列出了新增內容。
 
-若沒有任何 Github 的使用經驗，或是 HTML 的相關知識，也別擔心！ 也可以直接告訴我們哪裡有問題、或是需要改進的地方 (可以從 [Discord](https://discord.gg/samp), [论坛](https://forum.open.mp)或是其他社交媒體網站)，最重要的是，可以幫助我們：_宣傳宣傳再宣傳！_ 還請幫我們收藏這個網站，並且分享給更多需要SAMP維基的各位朋友。
+想找特定內容？按 <kbd>Ctrl</kbd> + <kbd>K</kbd> 搜尋所有頁面。
 
-非常歡迎來一起幫忙構建這個新家，一起發布、編寫頁面，也可以製作一些比較常用到的內容教學（例如，編寫一些gamemode(腳本)，或是介紹 library(函式庫)和plugin(插件)的使用。如果對發布貢獻有興趣的話，可以訪問我們的[GitHub頁面](https://github.com/openmultiplayer/web)。
+## SA-MP Wiki 去哪了
+
+原版 SA-MP Wiki 於 2020 年 9 月下線，之後僅以唯讀封存的形式恢復。它的內容現在由社群遷移到這裡，並在這裡持續修正與擴充。
+
+## 幫忙改進文件
+
+這裡的每個頁面都可以編輯。先看看[貢獻指南](/docs/meta/Contributing)，或在任何頁面使用 **在 GitHub 上編輯**。不用 GitHub？在 [Discord](https://discord.gg/samp) 或[論壇](https://forum.open.mp)回報錯誤同樣很有幫助。我們特別歡迎針對常見任務的指南與教學。

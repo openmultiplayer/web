@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Crvena, koristeći se hexadecimalnom notacijom:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,7 +28,7 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

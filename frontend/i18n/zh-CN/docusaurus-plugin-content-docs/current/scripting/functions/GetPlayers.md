@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 假设服务器有 5 个在线玩家：
 
-```c
+```pawn
 new players[MAX_PLAYERS];
 new length;
 

@@ -21,7 +21,7 @@ ID بازیکن یا وسیله نقلیه را برمی‌گرداند.
 
 ## مثال‌ها
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -34,7 +34,7 @@ else if (spectateType == 2)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::info
 

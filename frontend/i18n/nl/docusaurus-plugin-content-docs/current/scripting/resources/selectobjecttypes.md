@@ -1,6 +1,7 @@
 ---
 title: "Select‑objecttypen"
 sidebar_label: "Select‑objecttypen"
+tags: ["object"]
 ---
 
 :::info

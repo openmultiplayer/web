@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: این کالبک زمانی فراخوانده می‌شود که فایل ضبط شده در حال بازپخش با StartRecordingPlayback به انتها برسد.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## توضیحات
@@ -11,7 +11,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // This will play the recording again once it has reached its end.

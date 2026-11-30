@@ -11,7 +11,7 @@ Bu geri çağırma, bir NPC doğduğunda çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("NPC doğdu");

@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // دادن زره کامل (۱۰۰٪) به بازیکنان هنگام تولد.
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

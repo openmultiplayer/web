@@ -2,7 +2,7 @@
 title: GetObjectPos
 sidebar_label: GetObjectPos
 description: Dobij poziciju objekta.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -24,7 +24,7 @@ Dobij poziciju objekta.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetObjectPos(objectid, x, y, z);
 ```

@@ -2,7 +2,7 @@
 title: NetStats_ConnectionStatus
 sidebar_label: NetStats_ConnectionStatus
 description: Dobija trenutni status veze igrača.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ IGračev [status konekcije](../resources/connectionstatus), kao cjelobrojna vrij
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectionstatus"))

@@ -2,7 +2,7 @@
 title: DeleteSVar
 sidebar_label: DeleteSVar
 description: Briše prethodno postavljenu server varijablu.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Briše prethodno postavljenu server varijablu.
 
 ## Primjeri
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // Kasnije, kada varijabla više nije potrebna
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

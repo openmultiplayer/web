@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: Afișează jucătorlui un dialog sincron (doar unul o dată).
-tags: ["player"]
+tags: ["player", "dialog"]
 ---
 
 ## Description
@@ -27,7 +27,7 @@ Afișează jucătorlui un dialog sincron (doar unul o dată).
 
 ## Exemple
 
-```c
+```pawn
 // Definim ID-urile dialogurilor folosind un enum:
 enum
 {
@@ -64,7 +64,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "Buy Weapon", "
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy Weapon", "Weapon\tPrice\tAmmo\nDeagle\t$5000\t100\nSawnoff\t$5000\t100\nPistol\t$1000\t50", "Select", "Cancel");
 ```
 
-## Note
+## Bine de știut
 
 :::tip
 

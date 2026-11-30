@@ -2,7 +2,7 @@
 title: CreatePlayerObject
 sidebar_label: CreatePlayerObject
 description: Kreira objekat koji će biti vidljiv samo jednom igraču.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -27,7 +27,7 @@ ID objekta koji je kreiran, ili INVALID_OBJECT_ID ako je dostignut limit objekat
 
 ## Primjeri
 
-```c
+```pawn
 new gObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -28,7 +28,7 @@ false - The function failed to execute. This means the player specified does not
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "Welcome to the server!", 5000, 3);

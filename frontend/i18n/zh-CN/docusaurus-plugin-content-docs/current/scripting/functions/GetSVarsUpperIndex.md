@@ -11,7 +11,7 @@ tags: ["服务器变量"]
 
 ## 示例
 
-```c
+```pawn
 // 将最大索引值存入变量'SVarUpperIndex'并加1
 new sVarUpperIndex = GetSVarsUpperIndex() + 1;
 

@@ -22,7 +22,7 @@ It is always called first in filterscripts so returning 1 there also blocks othe
 
 ## Examples
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -62,7 +62,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

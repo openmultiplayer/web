@@ -23,7 +23,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new
     Text3D:vehicle3Dtext[MAX_VEHICLES], // Creating the TextLabel for later use
     vehicle_id;

@@ -2,7 +2,7 @@
 title: GameModeExit
 sidebar_label: GameModeExit
 description: Završava trenutni gamemode.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Završava trenutni gamemode.
 
 ## Primjeri
 
-```c
+```pawn
 if (OneTeamHasWon)
 {
     GameModeExit();

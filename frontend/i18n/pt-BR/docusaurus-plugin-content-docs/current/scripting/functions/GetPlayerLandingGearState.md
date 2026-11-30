@@ -19,7 +19,7 @@ Obtém o [estado do trem de pouso](../resources/landinggearstate) do veículo at
 
 ## Exemplos
 
-```c
+```pawn
 new LANDING_GEAR_STATE:landingGearState = GetPlayerLandingGearState(playerid);
 ```
 

@@ -24,7 +24,7 @@ tags: ["npc", "冲浪"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingoffset", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 冲浪偏移表示 NPC 相对于其正在冲浪的物体/车辆的相对位置
 - 所有偏移值都以浮点数形式返回

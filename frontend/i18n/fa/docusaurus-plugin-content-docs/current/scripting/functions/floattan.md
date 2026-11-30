@@ -20,7 +20,7 @@ tangent مقدار وارد شده.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The tangent from 30° is %.0f", floattan(30.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

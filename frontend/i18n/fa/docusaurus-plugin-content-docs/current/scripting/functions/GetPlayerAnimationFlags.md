@@ -27,7 +27,7 @@ flagهای انیمیشن بازیکن رو به صورت عدد صحیح برم
 
 </div>
 
-```c
+```pawn
 
 #define ANIM_FREEZE_FLAG   0b0000000000000100
 #define ANIM_LOCK_X_FLAG   0b0010000000000
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

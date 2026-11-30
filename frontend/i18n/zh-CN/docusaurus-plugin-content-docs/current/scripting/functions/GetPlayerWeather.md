@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 SetPlayerWeather(playerid, 8);
 
 printf("玩家天气ID：%d", GetPlayerWeather(playerid));

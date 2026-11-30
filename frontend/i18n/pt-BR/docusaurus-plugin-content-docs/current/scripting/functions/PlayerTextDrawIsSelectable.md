@@ -25,7 +25,7 @@ Retorna **true** se o player-textdraw for selecionável, caso contrário **false
 
 ## Exemplo de uso
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

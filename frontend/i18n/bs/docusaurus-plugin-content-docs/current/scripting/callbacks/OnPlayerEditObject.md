@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: Ovaj callback je pozvan kada igrač dovrši uređivanje objekta (EditObject/EditPlayerObject).
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
@@ -32,7 +32,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -82,7 +82,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

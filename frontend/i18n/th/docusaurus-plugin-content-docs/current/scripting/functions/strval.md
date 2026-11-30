@@ -2,7 +2,7 @@
 title: strval
 sidebar_label: strval
 description: Convert a string to an integer.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The integer value of the string. **0** if the string is not numeric.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[4] = "250";
 new iValue = strval(string); // iValue is now '250'
 ```

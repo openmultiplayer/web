@@ -19,7 +19,7 @@ tags: ["字符串", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new string[4] = "6.9"; // 存储浮点数的字符串
 
 new Float:value = floatstr(string);

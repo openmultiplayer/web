@@ -19,7 +19,7 @@ This callback is called when a player leaves the checkpoint set for them by SetP
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Player %i left a checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

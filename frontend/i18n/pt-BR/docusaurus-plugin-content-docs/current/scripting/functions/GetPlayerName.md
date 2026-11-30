@@ -21,7 +21,7 @@ O nome do jogador é armazenado na array especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Obtém o nome do jogador que se conectou e exibe uma mensagem de entrada para outros jogadores.
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -30,7 +30,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Obține starea de deteriorare a tuturor componentelor
@@ -46,7 +46,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

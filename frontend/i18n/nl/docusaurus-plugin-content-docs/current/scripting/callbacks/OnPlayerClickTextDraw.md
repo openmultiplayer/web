@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts, dus return 1 blokkeert ook
 
 ## Voorbeelden
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

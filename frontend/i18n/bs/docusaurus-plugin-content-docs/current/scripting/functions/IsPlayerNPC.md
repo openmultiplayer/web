@@ -21,7 +21,7 @@ Provjerava ako je igrač pravi igrač ili NPC.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

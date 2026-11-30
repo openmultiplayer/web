@@ -25,7 +25,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 new PlayerDeaths[MAX_PLAYERS];
 new PlayerKills[MAX_PLAYERS];
 
@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

@@ -15,7 +15,7 @@ The number of arguments passed.
 
 ## Examples
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

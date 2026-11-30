@@ -2,6 +2,7 @@
 title: "Scripting: Taguri"
 sidebar_label: "Scripting: Taguri"
 description: Un ghid pentru taguri
+tags: ["pawn", "language"]
 ---
 
 ## Introducere
@@ -12,7 +13,7 @@ Există două tipuri de etichete - etichete puternice (începând cu o literă m
 
 Un exemplu foarte simplu este următorul:
 
-```c
+```pawn
 new
     File:myfile = fopen("file.txt", io_read);
 myFile += 4;
@@ -24,7 +25,7 @@ Funcția `fopen` va returna o valoare cu o etichetă de tip`Fișier:`, nu exist�
 
 După cum sa menționat mai sus, o etichetă puternică este orice etichetă care începe cu o literă mare. Exemple de acestea în SA: MP includ:
 
-```c
+```pawn
 Float:
 File:
 Text:
@@ -32,7 +33,7 @@ Text:
 
 Acestea nu pot fi amestecate cu alte tipuri de variabile și vor emite întotdeauna un avertisment atunci când încercați să faceți acest lucru:
 
-```c
+```pawn
 new
     Float:myFloat,
     File:myFile,
@@ -51,7 +52,7 @@ myBlank = myFloat; // _: (none) = Float:, "tag mismatch" warning
 
 O etichetă slabă se comportă în mare parte la fel ca o etichetă puternică, totuși compilatorul nu va emite un avertisment atunci când destinația este lipsită de etichete și sursa este o etichetă slabă. De exemplu, comparați următoarele coduri de etichete puternice și slabe, primul cu eticheta puternică va da un avertisment, al doilea cu eticheta slabă nu:
 
-```c
+```pawn
 new
     Strong:myStrong,
     weak:myWeak,
@@ -63,13 +64,13 @@ myNone = myWeak; // No warning
 
 Cu toate acestea, inversul nu este adevărat:
 
-```c
+```pawn
 myWeak = myNone; // Warning
 ```
 
 Acest lucru este valabil și în cazul funcțiilor, apelarea unei funcții cu un parametru fără etichetă, trecerea unei variabile slabe etichetate nu va da un avertisment:
 
-```c
+```pawn
 new
     weak:myWeak;
 MyFunction(myWeak);
@@ -84,7 +85,7 @@ MyFunction(myVar)
 
 Dar apelarea unei funcții cu un parametru marcat (slab sau puternic), trecerea unui parametru neetichetat va da un avertisment. Exemple de etichete slabe în SA: MP sunt mai puțin cunoscute ca atare, deși sunt adesea utilizate și includ:
 
-```c
+```pawn
 bool:
 filemode:
 floatround_method:
@@ -96,7 +97,7 @@ floatround_method:
 
 Declararea unei variabile cu o etichetă este foarte simplă, trebuie doar să scrieți eticheta, nu este necesar să definiți în prealabil o etichetă în orice mod, totuși acest lucru este posibil și are utilizările sale, așa cum va deveni evident mai târziu:
 
-```c
+```pawn
 new
     Mytag:myVariable;
 ```
@@ -107,7 +108,7 @@ Declararea unei variabile cu una dintre etichetele existente vă va permite să 
 
 Crearea unei funcții pentru preluarea sau returnarea unei etichete este foarte simplă, trebuie doar să prefixați partea relevantă cu tipul de etichetă dorit, de exemplu:
 
-```c
+```pawn
 Float:GetValue(File:fHnd, const name[])
 {
     ...
@@ -122,7 +123,7 @@ Operatorii precum `+`, `==`, `>` etc pot fi supraîncărcați pentru diferite et
 
 Un operator este exact ca o funcție normală, dar în locul unui nume de funcție folosiți "operator(**simbol**)" unde (**simbol**) este operatorul pe care doriți să îl suprascrieți. Operatorii valabili sunt:
 
-```c
+```pawn
 +
 -
 =
@@ -142,7 +143,7 @@ Un operator este exact ca o funcție normală, dar în locul unui nume de funcț
 
 Lucruri precum `\`, `*`, `=` etc se fac automat. Lucruri precum `&` etc nu pot fi supraîncărcate. De asemenea, puteți supraîncărca un operator de mai multe ori cu diferite combinații de etichete. De exemplu:
 
-```c
+```pawn
 stock Float:operator=(Mytag:oper)
 {
     return float(_:oper);
@@ -151,7 +152,7 @@ stock Float:operator=(Mytag:oper)
 
 Dacă adăugați acest lucru la cod și faceți:
 
-```c
+```pawn
 new
     Float:myFloat,
     Mytag:myTag;
@@ -165,13 +166,13 @@ Nu veți mai primi un avertisment de compilator așa cum ați avea înainte, deo
 
 În exemplul de supraîncărcare de mai sus linia funcțională a fost:
 
-```c
+```pawn
 return float(_:oper);
 ```
 
 Acesta este un exemplu de suprascriere a etichetelor, `_:` din fața oper înseamnă că compilatorul ignoră practic faptul că oper are un tip de etichetă Mytag: și îl tratează ca tip de etichetă `_:` (adică fără tip de etichetă). Funcția `float` etichetează un număr normal, așa că trebuie trecut unul. În acest exemplu, se presupune că `Mytag` stochează un număr întreg obișnuit, dar suprascrierea trebuie tratată foarte atent, de exemplu, următoarele vor da rezultate foarte ciudate:
 
-```c
+```pawn
 new
     Float:f1,
     Float:f2 = 4.0;

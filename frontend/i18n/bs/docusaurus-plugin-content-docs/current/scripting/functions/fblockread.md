@@ -2,7 +2,7 @@
 title: fblockread
 sidebar_label: fblockread
 description: Ova funkcija vam omogućuje čitanje podataka iz datoteke, bez kodiranja i završetaka linije.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Broj pročitanih ćelija. Nula, ako je dostignut kraj datoteke.
 
 ## Primjeri
 
-```c
+```pawn
 // Definiraj "some_enum" (neki enum)
 enum _:some_enum
 {
@@ -73,7 +73,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

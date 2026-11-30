@@ -27,7 +27,7 @@ Omogućava vam da doznate trenutno stanje prozora vozila.
 
 Stanje prozora vozila pohranjeno je u navedenim varijablama.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

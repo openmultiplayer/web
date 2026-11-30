@@ -2,7 +2,7 @@
 id: OnDialogResponse
 title: OnDialogResponse
 description: این کالبک زمانی  که بازیکن با ShowPlayerDialog پاسخ بدهد فرا خوانده میشود.
-tags: []
+tags: ["dialog"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -29,7 +29,7 @@ tags: []
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Tarif kardane id dialog ke mikhahim ejra shavad
 #define DIALOG_RULES 1
 
@@ -57,7 +57,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // Dar yek dastoor
@@ -94,7 +94,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Dar yek dastoor
@@ -123,7 +123,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Dar yek dastoor
@@ -157,7 +157,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::note
 

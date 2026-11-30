@@ -2,7 +2,7 @@
 title: OnVehicleStreamIn
 sidebar_label: OnVehicleStreamIn
 description: يتم استدعاء هذا الاستدعاء أو الكال باك عند تدفق سيارة بواسطة كلاينت اللاعب
-tags: []
+tags: ["vehicle"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -24,7 +24,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnVehicleStreamIn(vehicleid, forplayerid)
 {
     new string[32];
@@ -36,7 +36,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 <NoteNPCCallbacks />
 

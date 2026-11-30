@@ -2,6 +2,7 @@
 id: panelstates
 title: Keadaan Panel
 description: Information tentang ukuran byte dan bit status panel yang sesuai.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -42,7 +43,7 @@ Bagaimanapun, SA-MP mengembalikan nilai desimal, sehingga Anda harus mengubahnya
 
 Untuk menghapus bemper mobil bagian depan dan tidak mengubah panel lainnya:
 
-```c
+```pawn
 new panels, doors, lights, tires;
 GetVehicleDamageStatus(vehicleid, panels, doors, lights, tires);
 UpdateVehicleDamageStatus(vehicleid, (panels | 0b00000000001100000000000000000000), doors, lights, tires); // Bagian '0b' artinya adalah nilai panels dibaca dalam bentuk biner. Sama seperti '0x' menandakan bilangan heksadesimal.

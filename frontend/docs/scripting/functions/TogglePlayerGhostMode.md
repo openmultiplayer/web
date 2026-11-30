@@ -23,7 +23,7 @@ This function always returns true.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ghostmode", true))

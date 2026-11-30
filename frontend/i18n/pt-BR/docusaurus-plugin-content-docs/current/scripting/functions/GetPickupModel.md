@@ -22,7 +22,7 @@ Retorna o modelo ID do captador.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

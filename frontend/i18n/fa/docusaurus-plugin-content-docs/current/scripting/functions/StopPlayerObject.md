@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

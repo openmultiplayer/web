@@ -28,7 +28,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("车辆 %i 已重生！", vehicleid);

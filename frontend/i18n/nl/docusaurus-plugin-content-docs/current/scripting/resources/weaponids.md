@@ -1,6 +1,7 @@
 ---
 title: "Wapen-ID's"
 sidebar_label: "Wapen-ID's"
+tags: ["weapon"]
 ---
 
 :::info

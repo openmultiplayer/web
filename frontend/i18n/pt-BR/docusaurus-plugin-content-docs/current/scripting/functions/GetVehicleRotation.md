@@ -29,7 +29,7 @@ A rotação do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:x,
     Float:y,
@@ -37,7 +37,7 @@ new
 
 GetVehicleRotation(vehicleid, x, y, z);
 ```
-## Notas
+## Bom saber
 
 :::note
 

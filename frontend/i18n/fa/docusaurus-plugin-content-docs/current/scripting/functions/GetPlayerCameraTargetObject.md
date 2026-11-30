@@ -21,7 +21,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new globalObjectID;
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

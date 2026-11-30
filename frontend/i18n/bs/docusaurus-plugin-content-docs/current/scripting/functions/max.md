@@ -2,7 +2,7 @@
 title: max
 sidebar_label: max
 description: Funkcija korištena za usporedbu vrijednosti.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Returna/vraća najmanji od a i b. Ako su oba ekvivalentna, vraća se a.
 
 ## Primjeri
 
-```c
+```pawn
 //S obzirom da je b veće rezultat će biti 5.
 
 public OnGameModeInit()

@@ -2,7 +2,7 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: With this function you can enable or disable tire popping.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // This will disable tire popping on your gamemode.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

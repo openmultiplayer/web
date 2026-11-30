@@ -41,6 +41,19 @@ func (s *PooledScraper) Scrape(ctx context.Context, addresses []string) chan ser
 
 			result.Core.IP = result.IP
 
+			// Only open.mp servers answer the extra info query. A failed or
+			// timed-out query leaves Extra nil, which keeps the stored values.
+			if result.Active && result.Core.IsOmp {
+				if info, err := s.Q.ExtraInfo(c, addr); err == nil {
+					result.Extra = &server.Extra{
+						Discord:     info.Discord,
+						BannerLight: info.BannerLight,
+						BannerDark:  info.BannerDark,
+						Logo:        info.Logo,
+					}
+				}
+			}
+
 			out <- result
 		}(a)
 	}

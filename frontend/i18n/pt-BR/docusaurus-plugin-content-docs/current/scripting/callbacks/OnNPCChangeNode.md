@@ -23,7 +23,7 @@ Retorne `true` para permitir a mudança de nó, ou `false` para negá-la.
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 {
     printf("[NPC] NPC %d mudou do nó %d para o nó %d", npcid, oldnodeid, newnodeid);
@@ -43,7 +43,7 @@ public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 }
 ```
 
-## Notas
+## Bom saber
 
 - Este callback só é chamado quando NPCs estão usando navegação baseada em nós via `NPC_PlayNode`
 - Retornar `false` impedirá o NPC de mudar de nó e pode fazer com que ele pare de navegar

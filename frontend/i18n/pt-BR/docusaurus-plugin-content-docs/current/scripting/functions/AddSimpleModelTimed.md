@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Adiciona um novo modelo de objeto simples personalizado para download.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -29,7 +29,7 @@ Adiciona um novo [modelo de objeto](CreateObject) simples personalizado para dow
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Esta parede só renderiza das 9h às 18h
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

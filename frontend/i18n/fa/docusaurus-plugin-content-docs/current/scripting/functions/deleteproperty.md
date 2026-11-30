@@ -21,11 +21,11 @@ tags: ["core", "property"]
 
 ## مثال‌ها
 
-```c
+```pawn
 deleteproperty(0, "", 123984334);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

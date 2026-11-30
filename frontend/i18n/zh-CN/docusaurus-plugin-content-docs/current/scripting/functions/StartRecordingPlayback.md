@@ -22,7 +22,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnNPCEnterVehicle(vehicleid, seatid)
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "at400_lv_to_sf_x1");

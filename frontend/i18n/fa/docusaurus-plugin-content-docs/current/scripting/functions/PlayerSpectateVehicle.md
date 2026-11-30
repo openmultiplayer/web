@@ -23,12 +23,12 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 TogglePlayerSpectating(playerid, 1);
 PlayerSpectateVehicle(playerid, vehicleid);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

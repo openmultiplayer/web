@@ -20,7 +20,7 @@ This function returns the vector, that points to the upside of the camera's view
 
 The position is stored in the specified variables.
 
-## Notes
+## Good to know
 
 :::warning
 

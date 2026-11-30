@@ -19,7 +19,7 @@ ID vozila ili **0** ako nije u vozilu.
 
 ## Primjeri
 
-```c
+```pawn
 // Dodaj 10x Nitro ako je igrač u vozilu. Može biti pozvan u komandi.
 new vehicleId;
 vehicleId = GetPlayerVehicleID(playerid);

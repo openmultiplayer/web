@@ -23,7 +23,7 @@ tags: ["规则"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 添加并配置Discord服务器规则

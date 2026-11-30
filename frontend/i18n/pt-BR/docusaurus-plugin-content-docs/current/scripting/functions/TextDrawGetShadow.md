@@ -22,7 +22,7 @@ Retorna o tamanho da sombra do textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

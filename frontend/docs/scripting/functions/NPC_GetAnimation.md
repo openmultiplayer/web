@@ -28,7 +28,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/getanim", true))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This won't return data if used with [NPC_SetAnimation](NPC_SetAnimation)
 - All parameters except npcid are passed by reference and will be modified

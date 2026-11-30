@@ -13,7 +13,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     // 遍历所有可能的演员ID

@@ -22,7 +22,7 @@ Checks if a player is in a specific vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new specialcar;
 
 public OnGameModeInit()

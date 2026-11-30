@@ -27,7 +27,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 添加一架九头蛇战斗机到游戏中

@@ -22,7 +22,7 @@ tags: ["玩家变量"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 重要说明
+## 须知
 
 :::note
 

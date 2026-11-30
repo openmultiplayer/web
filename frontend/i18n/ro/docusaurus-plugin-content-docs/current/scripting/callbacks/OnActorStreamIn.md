@@ -2,6 +2,7 @@
 title: OnActorStreamIn
 sidebar_label: OnActorStreamIn
 description: Acest callback este apelat atunci când un actor este transmis în flux (streamed in) de către clientul unui jucător.
+tags: ["actor"]
 ---
 
 :::warning
@@ -25,7 +26,7 @@ Mereu este apelat primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[40];
@@ -35,7 +36,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

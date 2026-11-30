@@ -28,7 +28,7 @@ Ou **INVALID_DIALOG_ID** se o jogador não estiver conectado ou não tiver nenhu
 
 ## Exemplos
 
-```c
+```pawn
 new dialogID = GetPlayerDialog(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

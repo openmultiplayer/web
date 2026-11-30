@@ -21,7 +21,7 @@ Esta função sempre retorna **1**.
 
 ## Exemplos
 
-```c
+```pawn
 SendRconCommand("gmx");
 // Esta é uma versão com script de digitação "/rcon gmx" no jogo.
 // GMX reinicia o gamemode.
@@ -35,7 +35,7 @@ SendRconCommand(szCmd);
 // DICA PROFISSIONAL: Você não precisa de `format` em open.mp
 SendRconCommand("game.map %s", szMapName);
 ```
-## Notas
+## Bom saber
 
 :::note
 

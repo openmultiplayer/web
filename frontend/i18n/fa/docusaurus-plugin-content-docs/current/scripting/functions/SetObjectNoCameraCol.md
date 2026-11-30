@@ -23,7 +23,7 @@ tags: ["camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -36,7 +36,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

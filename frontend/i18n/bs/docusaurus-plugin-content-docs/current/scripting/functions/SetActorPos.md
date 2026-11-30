@@ -2,7 +2,7 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Postavi poziciju aktora.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Postavi poziciju aktora.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 1.0, 2.0, 3.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

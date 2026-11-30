@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Cette callback est appelée lorsqu'un joueur répond à une boîte de dialogue affichée à l'aide de ShowPlayerDialog.
-tags: [Dialog, DIALOG_STYLE_LIST, OnDialogReponse, listitem, dialogid]
+tags: ["dialog"]
 ---
 
 ## Paramètres
@@ -24,7 +24,7 @@ En revanche, return **0** à la fin de la callback.
 
 ## Exemple
 
-```c
+```pawn
 // Dans un premier temps, définir l'ID du dialog concerné.
 #define DIALOG_REGLES 1
 
@@ -50,7 +50,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notes
+## Bon à savoir
 
 :::note
 

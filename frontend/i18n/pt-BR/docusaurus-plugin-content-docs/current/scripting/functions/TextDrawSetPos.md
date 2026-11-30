@@ -20,7 +20,7 @@ Define a posição (na tela x e y) de um textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

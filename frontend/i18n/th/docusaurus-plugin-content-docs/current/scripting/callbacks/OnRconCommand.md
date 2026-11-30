@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: This callback is called when a command is sent through the server console, remote RCON, or via the in-game "/rcon command".
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ It is always called first in filterscripts so returning **1** there blocks gamem
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: You typed '/rcon %s'!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

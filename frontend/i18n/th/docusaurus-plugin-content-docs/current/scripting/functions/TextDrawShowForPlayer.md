@@ -22,7 +22,7 @@ Shows a textdraw for a specific player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text:textid = TextDrawCreate(100.0, 100.0, "Welcome!");
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

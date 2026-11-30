@@ -22,7 +22,7 @@ Returns `PLAYER_VARTYPE_NONE` (0) if a player variable with the given name does 
 
 ## Examples
 
-```c
+```pawn
 stock PrintPVar(playerid, varname[])
 {
     switch (GetPVarType(playerid, varname))

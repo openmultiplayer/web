@@ -22,7 +22,7 @@ tags: ["玩家", "文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

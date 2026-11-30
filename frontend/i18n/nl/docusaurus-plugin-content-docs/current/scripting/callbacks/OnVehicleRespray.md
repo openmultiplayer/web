@@ -22,7 +22,7 @@ Wordt altijd als eerste aangeroepen in gamemode; return **0** blokkeert ook ande
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

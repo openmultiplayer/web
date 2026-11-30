@@ -19,7 +19,7 @@ tags: ["管理", "IP地址"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UnBlockIpAddress("127.0.0.1"); // 解除本地IP地址的封禁

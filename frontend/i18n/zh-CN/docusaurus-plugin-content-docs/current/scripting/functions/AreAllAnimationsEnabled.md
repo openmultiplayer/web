@@ -19,7 +19,7 @@ false：未启用缺失动画支持
 
 ## 示例
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // 执行相关动画操作

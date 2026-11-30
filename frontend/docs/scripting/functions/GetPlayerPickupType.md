@@ -24,7 +24,7 @@ Returns the type of the player-pickup.
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

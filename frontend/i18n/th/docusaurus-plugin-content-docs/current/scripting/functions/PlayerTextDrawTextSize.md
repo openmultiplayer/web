@@ -22,12 +22,12 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Example TextDraw");
 PlayerTextDrawTextSize(playerid, MyTextDraw, 2.0, 3.6);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -21,7 +21,7 @@ This callback is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // If the password was incorrect
@@ -51,7 +51,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -23,7 +23,7 @@ The length of the string.
 
 ## Examples
 
-```c
+```pawn
 // set "Version"
 SetSVarString("Version", "0.3.7");
 

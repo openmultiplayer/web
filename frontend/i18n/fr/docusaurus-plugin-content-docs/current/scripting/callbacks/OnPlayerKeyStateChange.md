@@ -23,7 +23,7 @@ Cette callback est appelée lorsqu'un joueur appuie / lâche une touche de son c
 
 Elle est toujours appelée **1**, il faut donc la remplacer par **0** pour que les filterscripts ne s'en occupent pas.
 
-## Astuces
+## Bon à savoir
 
 :::note
 
@@ -59,7 +59,7 @@ Pour réduire le nombre de variables, un seul BIT est utilisé pour représenter
 
 Présumons que vous voulez détecter quand le joueur presse la touche `KEY_FIRE`, le code devrait être :
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -69,7 +69,7 @@ Ce code peut même fonctionner dans vos tests, mais il est incorrect et vos test
 
 Donc, si la variable peut contenir plusieurs clés à la fois, comment en vérifier une seule ? La réponse est le masquage de bits. Chaque touche a son propre bit dans la variable _(certaines touches ont le même bit, mais ce sont des touches onfoot / incar, donc ne peuvent jamais être pressées en même temps de toute façon)_ et vous devez vérifier juste ce seul bit :
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -81,7 +81,7 @@ Maintenant, si vous testez ce code, cela fonctionnera que vous soyez accroupi ou
 
 C'est là qu'intervient `oldkeys`. Pour vérifier si une touche vient d'être enfoncée, vous devez d'abord vérifier si elle est définie dans `newkeys` - ce qui signifie qu'elle est maintenue enfoncée, puis vérifier qu'elle n'est PAS dans `oldkeys` - ce qui signifie que c'est juste juste été maintenu. Le code suivant fait cela :
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -91,7 +91,7 @@ Cela ne sera vrai que lorsque `KEY_FIRE` est enfoncée pour la première fois, p
 
 C'est exactement le même principe que ci-dessus, mais inversé :
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -99,19 +99,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Si vous voulez vérifier qu'un joueur MAINTIEN `KEY_CROUCH` **et** `KEY_FIRE`, voici le code :
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Cependant, si vous voulez détecter lorsqu'ils appuient pour la première fois sur `KEY_FIRE` et s'accroupissent, le code suivant NE FONCTIONNERA PAS. Cela fonctionnera s'ils parviennent à appuyer sur les deux touches exactement en même temps, mais si les appuis sont partiellement espacés _(bien moins d'une demi-seconde)_, ce ne sera pas le cas:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 **Pourquoi pas?** Parce que `OnPlayerKeyStateChange` est appelé à chaque fois qu'une seule clé change. Alors ils appuient sur `KEY_FIRE` - `OnPlayerKeyStateChange` est appelé avec `KEY_FIRE` dans `newkeys` et pas dans `oldkeys`, puis ils appuient sur `KEY_CROUCH` - `OnPlayerKeyStateChange` est appelé avec `KEY_CROUCH` et `KEY_FIRE` dans `newkeys`, mais `KEY_FIRE` est maintenant aussi dans `oldkeys` car il a déjà été pressé, donc `! (Oldkeys & KEY_FIRE)` échouera. Heureusement la solution est très simple _(en fait plus simple que le code d'origine)_ :
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -123,7 +123,7 @@ Cela peut paraître compliqué, mais cela vérifie que les deux touches sont dé
 
 Le define :
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -131,13 +131,13 @@ Le define :
 
 Maintien d'une seule touche :
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Maintien de plusieurs touches :
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -145,7 +145,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Le define :
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -153,13 +153,13 @@ Le define :
 
 Pression d'une seule touche :
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Pression de plusieurs touches :
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -167,7 +167,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Le define :
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -175,13 +175,13 @@ Le define :
 
 Enfoncement d'une seule touche :
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Enfoncement de plusieurs touches :
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -189,7 +189,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Le define :
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -197,13 +197,13 @@ Le define :
 
 Relâchement d'une seule touche :
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Relâchement de plusieurs touches :
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -211,7 +211,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Super jump
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))

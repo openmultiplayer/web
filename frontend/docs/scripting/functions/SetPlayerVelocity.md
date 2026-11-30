@@ -24,7 +24,7 @@ Set a player's velocity on the X, Y and Z axes.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/jump", cmdtext))

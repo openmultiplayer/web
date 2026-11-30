@@ -27,7 +27,7 @@ Araç oluşturulmamışsa **INVALID_VEHICLE_ID (65535)** (araç sınırına ula�
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuna bir Hydra ekle.

@@ -2,7 +2,7 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Set the position of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ Set the position of an actor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeInit()
 SetActorPos(MyActor, 1.0, 2.0, 3.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

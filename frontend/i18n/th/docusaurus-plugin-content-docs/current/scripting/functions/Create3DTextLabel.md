@@ -26,7 +26,7 @@ The ID of the newly created 3D Text Label, or INVALID_3DTEXT_ID if the 3D Text L
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("I'm at the coordinates:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

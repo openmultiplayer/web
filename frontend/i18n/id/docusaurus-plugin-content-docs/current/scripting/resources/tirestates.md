@@ -2,6 +2,7 @@
 id: tirestates
 title: Keadaan Ban
 description: Information tentang ukuran byte dan bit status ban yang sesuai.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -49,7 +50,7 @@ x - popped tire
 
 0: (0000)
 
-```c
+```pawn
     o-o
     | |
     o-o
@@ -57,7 +58,7 @@ x - popped tire
 
 1: (0001)
 
-```c
+```pawn
     o-o
     | |
     o-x
@@ -65,7 +66,7 @@ x - popped tire
 
 2: (0010)
 
-```c
+```pawn
     o-x
     | |
     o-o
@@ -73,7 +74,7 @@ x - popped tire
 
 3: (0011)
 
-```c
+```pawn
     o-x
     | |
     o-x
@@ -81,7 +82,7 @@ x - popped tire
 
 4: (0100)
 
-```c
+```pawn
     o-o
     | |
     x-o
@@ -89,7 +90,7 @@ x - popped tire
 
 5: (0101)
 
-```c
+```pawn
     o-o
     | |
     x-x
@@ -97,7 +98,7 @@ x - popped tire
 
 6: (0110)
 
-```c
+```pawn
     o-x
     | |
     x-o
@@ -105,7 +106,7 @@ x - popped tire
 
 7: (0111)
 
-```c
+```pawn
     o-x
     | |
     x-x
@@ -113,7 +114,7 @@ x - popped tire
 
 8: (1000)
 
-```c
+```pawn
     x-o
     | |
     o-o
@@ -121,7 +122,7 @@ x - popped tire
 
 9: (1001)
 
-```c
+```pawn
     x-o
     | |
     o-x
@@ -129,7 +130,7 @@ x - popped tire
 
 10: (1010)
 
-```c
+```pawn
     x-x
     | |
     o-o
@@ -137,7 +138,7 @@ x - popped tire
 
 11: (1011)
 
-```c
+```pawn
     x-x
     | |
     o-x
@@ -145,7 +146,7 @@ x - popped tire
 
 12: (1100)
 
-```c
+```pawn
     x-o
     | |
     x-o
@@ -153,7 +154,7 @@ x - popped tire
 
 13: (1101)
 
-```c
+```pawn
     x-o
     | |
     x-x
@@ -161,7 +162,7 @@ x - popped tire
 
 14: (1110)
 
-```c
+```pawn
     x-x
     | |
     x-o
@@ -169,7 +170,7 @@ x - popped tire
 
 15: (1111)
 
-```c
+```pawn
     x-x
     | |
     x-x
@@ -183,7 +184,7 @@ Setelah nilai 15 terulang, maka 16 dianggap 0, 17 itu 1, dan seterusnya.
 
 0: (00)
 
-```c
+```pawn
     o
     |
     o
@@ -191,7 +192,7 @@ Setelah nilai 15 terulang, maka 16 dianggap 0, 17 itu 1, dan seterusnya.
 
 1: (01)
 
-```c
+```pawn
     o
     |
     x
@@ -199,7 +200,7 @@ Setelah nilai 15 terulang, maka 16 dianggap 0, 17 itu 1, dan seterusnya.
 
 2: (10)
 
-```c
+```pawn
     x
     |
     o
@@ -207,7 +208,7 @@ Setelah nilai 15 terulang, maka 16 dianggap 0, 17 itu 1, dan seterusnya.
 
 3: (11)
 
-```c
+```pawn
     x
     |
     x
@@ -219,7 +220,7 @@ Setelah nilai 3 terulang, maka 4 itu 0, 5 itu 1, dan seterusnya.
 
 Untuk memecahkan 2 ban dari kendaraan roda 4 tanpa mengubah ban depannya:
 
-```c
+```pawn
 new panels, doors, lights, tires;
 GetVehicleDamageStatus(vehicleid, panels, doors, lights, tires);
 UpdateVehicleDamageStatus(vehicleid, panels, doors, lights, (tires | 0b0101)); // Bagian '0b' artinya adalah nilai panels dibaca dalam bentuk biner. Sama seperti '0x' menandakan bilangan heksadesimal.

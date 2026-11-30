@@ -33,7 +33,7 @@ model، نوع و موقعیت pickup رو برای بازیکن خاصی تنظ
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

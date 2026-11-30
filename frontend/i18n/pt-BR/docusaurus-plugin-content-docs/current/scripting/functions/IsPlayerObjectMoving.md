@@ -21,7 +21,7 @@ Verifica se o objectid do jogador fornecido está se movendo.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

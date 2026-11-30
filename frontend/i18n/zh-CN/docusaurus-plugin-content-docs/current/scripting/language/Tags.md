@@ -17,7 +17,7 @@ description: "关于标签（Tags）的指南，这是Pawn语言中一种类类�
 
 以下是一个简单示例：
 
-```c
+```pawn
 new
     File:myfile = fopen("file.txt", io_read);
 myFile += 4;
@@ -29,7 +29,7 @@ myFile += 4;
 
 强标签以大写字母开头，SA:MP 中的常见示例包括：
 
-```c
+```pawn
 Float:
 File:
 Text:
@@ -37,7 +37,7 @@ Text:
 
 强标签变量不可与其他类型混用，以下操作都会触发警告：
 
-```c
+```pawn
 new
     Float:myFloat,
     File:myFile,
@@ -56,7 +56,7 @@ myBlank = myFloat; // _:（无标签） = Float:，"标签不匹配"警告
 
 弱标签的行为与强标签基本相似，但当目标变量无标签时，弱标签转换不会触发警告：
 
-```c
+```pawn
 new
     Strong:myStrong,
     weak:myWeak,
@@ -68,13 +68,13 @@ myNone = myWeak; // 无警告
 
 但反向操作仍会触发警告：
 
-```c
+```pawn
 myWeak = myNone; // 触发警告
 ```
 
 函数参数传递同理：向无标签参数传递弱标签变量不会触发警告：
 
-```c
+```pawn
 new
     weak:myWeak;
 MyFunction(myWeak);
@@ -89,7 +89,7 @@ MyFunction(myVar)
 
 但向带标签参数（无论强弱）传递无标签参数会触发警告。SA:MP 中弱标签的典型示例包括：
 
-```c
+```pawn
 bool:
 filemode:
 floatround_method:
@@ -101,7 +101,7 @@ floatround_method:
 
 声明带标签变量非常简单，直接书写标签即可（无需预先定义标签）：
 
-```c
+```pawn
 new
     Mytag:myVariable;
 ```
@@ -112,7 +112,7 @@ new
 
 定义带标签参数的函数时，只需在参数或返回值前添加标签：
 
-```c
+```pawn
 Float:GetValue(File:fHnd, const name[])
 {
     ...
@@ -127,7 +127,7 @@ Float:GetValue(File:fHnd, const name[])
 
 运算符重载函数的定义方式与普通函数类似，区别在于需使用"operator(**符号**)"语法代替函数名，其中(**符号**)代表被重载的运算符。可重载的合法运算符包括：
 
-```c
+```pawn
 +
 -
 =
@@ -147,7 +147,7 @@ Float:GetValue(File:fHnd, const name[])
 
 诸如`\`、`*`、`=`等运算符会被自动处理。而`&`等位运算符无法被重载。你还可以针对不同的标签组合多次重载同一个运算符。例如：
 
-```c
+```pawn
 stock Float:operator=(Mytag:oper)
 {
     return float(_:oper);
@@ -156,7 +156,7 @@ stock Float:operator=(Mytag:oper)
 
 添加此代码后，以下操作将不再触发警告：
 
-```c
+```pawn
 new
     Float:myFloat,
     Mytag:myTag;
@@ -170,13 +170,13 @@ myFloat = myTag;
 
 使用`_:`前缀可强制忽略变量标签。但需谨慎处理类型转换：
 
-```c
+```pawn
 return float(_:oper);
 ```
 
 这是标签覆盖的典型示例。操作数前的`_:`表示编译器将忽略`oper`变量原有的`Mytag:`标签类型，强制将其视为`_:`标签类型（即无标签类型）。`float`函数用于将普通数值标记为浮点类型，因此必须接收无标签数值。在此示例中，我们假设`Mytag`存储的是普通整型数值，但进行标签覆盖时必须格外谨慎。例如下列操作将产生异常结果：
 
-```c
+```pawn
 new
     Float:f1,
     Float:f2 = 4.0;

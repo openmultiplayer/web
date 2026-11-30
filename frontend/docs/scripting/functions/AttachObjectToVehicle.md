@@ -26,13 +26,13 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new vehicleid = GetPlayerVehicleID(playerid);
 AttachObjectToVehicle(objectid, vehicleid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

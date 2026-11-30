@@ -23,7 +23,7 @@ model یک pickup رو تنظیم می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

@@ -21,7 +21,7 @@ tags: ["字符串", "加密"]
 
 ## 示例
 
-```c
+```pawn
 uudecode(normalString, encodedString); // 将encodedString解码到normalString数组
 ```
 

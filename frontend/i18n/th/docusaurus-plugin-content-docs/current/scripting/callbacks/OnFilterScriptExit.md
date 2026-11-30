@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Callback นี้ถูกเรียกเมื่อฟิลเตอร์สคริปต์ยกเลิกการโหลด
-tags: []
+tags: ["filterscript"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Callback นี้ถูกเรียกเมื่อฟิลเตอร�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

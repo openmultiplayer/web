@@ -2,6 +2,7 @@
 title: "Binar"
 sidebar_label: "Binar"
 description: O privire aprofundată asupra operatorilor binari și bit-bit
+tags: ["tutorial", "pawn", "binary"]
 ---
 
 ## Credite
@@ -14,7 +15,7 @@ Binarul este un sistem numeric care folosește două simboluri unice pentru a re
 
 **Zecimal (baza 10)**
 
-```c
+```pawn
 0
 1
 2
@@ -33,7 +34,7 @@ Binarul este un sistem numeric care folosește două simboluri unice pentru a re
 
 **Binar (baza 2)**
 
-```c
+```pawn
 0 //0
 1 //1
 10 //2
@@ -56,7 +57,7 @@ Privind ambele sisteme unul lângă altul, veți observa că se comportă exact 
 
 **Zecimal (baza 10)**
 
-```c
+```pawn
 13
 
 //which equals
@@ -74,7 +75,7 @@ Privind ambele sisteme unul lângă altul, veți observa că se comportă exact 
 
 **Binar (baza 2)**
 
-```c
+```pawn
 1101
 
 //which equals
@@ -94,19 +95,19 @@ Putem vedea din exemplul precedent că, dacă un bit este setat la 0, îl putem 
 
 Iată 12 puteri de 2 chiar lângă vârful capului meu:
 
-```c
+```pawn
 4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2, 1
 ```
 
 Dacă nu știi nimic despre lucrul cu puteri, probabil că acest lucru nu are deloc sens pentru tine. O putere este un număr înmulțit cu el însuși x de câte ori. Având în vedere aceste informații, lista precedentă de puteri are probabil mai mult sens; Ei bine, cu excepția lui 1. S-ar putea să fiți curios de ce 2 ridicat la puterea lui 0 dă un rezultat de 1, tot ce pot spune la acest lucru este că doar o face.
 
-```c
+```pawn
 2^1 = 2, 2^3 = 4, 2^4 = 8
 ```
 
 Putem vedea că atunci când ne deplasăm spre dreapta, valoarea noastră anterioară este înmulțită cu 2; deci este sigur să presupunem că atunci când ne deplasăm spre stânga noua noastră valoare este doar numărul anterior împărțit la 2. Având în vedere acest lucru, puteți vedea cum putem ajunge cu 2 la puterea zero egal cu 1. Dacă nu este satisfăcător suficient, sunt sigur că puteți găsi mai multe dovezi pe **\*\***. Toate acestea fiind spuse, să aruncăm o privire la un ultim exemplu și să îl facem oarecum complicat!
 
-```c
+```pawn
 111011001011111000 //242424
 
 //Remember, ignore the bits that arent turned on.
@@ -149,7 +150,7 @@ Majoritatea limbajelor de programare permit diferite tipuri de date care variaz�
 
 Ați observat vreodată că atunci când un număr întreg din pion ajunge la mare se transformă într-un negativ? Această „împachetare” se datorează depășirii valorii maxime în pion, care este:
 
-```c
+```pawn
 2^31 - 1 //Power, not bitwise exclusive. Also the -1 is because we count 0 (there ARE 2,147,483,648 values, but that is with 0, So technically 2,147,483,647 is the max).
 
 //which equals
@@ -167,7 +168,7 @@ S-ar putea să vă întrebați de ce ACEASTA este valoarea maximă și nu 2 ^ 32
 
 Să aruncăm o privire asupra câtorva valori negative în timp ce această idee este încă în cap:
 
-```c
+```pawn
 11111111111111111111111111111111 //all 32 bits turned on
 
 //equals
@@ -195,7 +196,7 @@ Vezi, toate numerele negative sunt pur și simplu numărul pozitiv inițial, cu 
 
 Din aceasta putem vedea că intervalul numeric din pawn este de fapt:
 
-```c
+```pawn
 &#8722;2^31 to +2^31 − 1
 ```
 
@@ -220,7 +221,7 @@ Operatorii binari vă permit să manipulați biți individuali dintr-un model de
 
 Un AND binar ia pur și simplu AND-ul logic al biților din fiecare poziție a unui număr sub formă binară. Sună puțin confuz, așa că să aruncăm o privire în acțiune!
 
-```c
+```pawn
 1100 //12
 &
 0100 //4
@@ -230,7 +231,7 @@ Un AND binar ia pur și simplu AND-ul logic al biților din fiecare poziție a u
 
 A fost puțin ușor, să aruncăm o privire mai grea:
 
-```c
+```pawn
 10111000 //184
 &
 01001000 //72
@@ -246,7 +247,7 @@ Privirea exemplelor ar trebui să vă ofere o idee destul de bună despre ceea c
 
 Bitwise OR funcționează aproape exact la fel ca bitwise AND. Singura diferență dintre cele două este că SAU în biți are nevoie doar de unul dintre cele două modele de biți pentru a avea un bit activat pentru ca rezultatul să aibă același bit activat. Să aruncăm o privire la câteva exemple!
 
-```c
+```pawn
 1100 //12
 |
 0100 //4
@@ -256,7 +257,7 @@ Bitwise OR funcționează aproape exact la fel ca bitwise AND. Singura diferenț
 
 Să aruncăm o privire la încă un exemplu.
 
-```c
+```pawn
 10111000 //184
 |
 01001000 //72
@@ -270,7 +271,7 @@ Cred că acest lucru se explică destul de mult, dacă oricare dintre numere au 
 
 Acest operator este puțin asemănător cu operatorul OR în biți, dar există o diferență. Să ne uităm la același exemplu folosit în secțiunea OR bitwise și să vedem dacă puteți observa diferența.
 
-```c
+```pawn
 1100 //12
 ^
 0100 //4
@@ -280,7 +281,7 @@ Acest operator este puțin asemănător cu operatorul OR în biți, dar există 
 
 și, în sfârșit:
 
-```c
+```pawn
 10111000 //184
 ^
 01001000 //72
@@ -292,7 +293,7 @@ Acest operator este puțin asemănător cu operatorul OR în biți, dar există 
 
 Acest operator întoarce fiecare bit în modelul de biți, transformând toate 1 în 0 și vice versa.
 
-```c
+```pawn
 ~0
 =
 11111111111111111111111111111111 //-1
@@ -324,7 +325,7 @@ Bit shifting face exact ceea ce ți-ai imagina că face; deplasează biții înt
 
 Toți biții dintr-un număr sunt deplasați de câte ori spre dreapta atunci când se utilizează acest operator. Să aruncăm o privire rapidă la un exemplu simplu.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>
 2
@@ -336,7 +337,7 @@ Toți biții dintr-un număr sunt deplasați de câte ori spre dreapta atunci c�
 
 Puteți vedea din exemplul precedent că fiecare bit s-a deplasat la dreapta cu două locuri, iar două zerouri au fost adăugate pe partea stângă ca umplutură. Aceste două zerouri sunt de fapt valoarea MSB (Cel mai semnificativ bit) și sunt foarte importante atunci când vine vorba de deplasarea cu semn întreg. Motivul pentru care MSB este folosit ca umplutură este că păstrăm semnul numărului care este mutat. Să aruncăm o privire la același exemplu, cu excepția să îl facem negativ.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>
 2
@@ -352,7 +353,7 @@ Puteți vedea din exemplul precedent că fiecare bit s-a deplasat la dreapta cu 
 
 Acesta este exact opusul operatorului de schimbare aritmetică dreapta. Deplasează toți biții dintr-un număr la stânga x de câte ori. Să vedem un exemplu.
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 <<
 2
@@ -364,7 +365,7 @@ Acesta este exact opusul operatorului de schimbare aritmetică dreapta. Deplasea
 
 Singura diferență dintre deplasarea aritmetică stângă și dreaptă (în afară de direcția deplasării) ar fi modul în care gestionează umplutura. Cu schimbarea aritmetică dreaptă, umplerea este valoarea MSB (Cel mai semnificativ bit), dar cu schimbarea aritmetică stângă valoarea este doar 0. Acest lucru se datorează faptului că nu există informații relevante, cum ar fi semnul unui număr de care să țineți evidența.
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 <<
 2
@@ -382,7 +383,7 @@ Vedea? Chiar dacă umplerea este întotdeauna 0, semnul numărului este păstrat
 
 Aceasta este inversa schimbării aritmetice la stânga. Cel mai bun mod de a-l descrie ar fi un hibrid între cele două schimbări aritmetice. Să aruncăm o privire în acțiune!
 
-```c
+```pawn
 00000000000000000000000000001000  //8
 >>>
 2
@@ -394,7 +395,7 @@ Aceasta este inversa schimbării aritmetice la stânga. Cel mai bun mod de a-l d
 
 Biții din numărul 8 s-au deplasat de 2 ori spre dreapta. Deci, în ce fel este diferit acest lucru de schimbarea aritmetică dreaptă? Răspunsul este căptușeala. Cu deplasarea aritmetică la dreapta, umplerea este valoarea MSB, dar cu deplasarea logică la dreapta, umplerea este doar 0 (la fel cum este cu deplasarea aritmetică la stânga). Aceasta înseamnă că nu va păstra numărul semnului, iar rezultatul nostru va fi întotdeauna pozitiv. Pentru a demonstra acest lucru, să schimbăm un număr negativ!
 
-```c
+```pawn
 11111111111111111111111111111000 //-8
 >>>
 2

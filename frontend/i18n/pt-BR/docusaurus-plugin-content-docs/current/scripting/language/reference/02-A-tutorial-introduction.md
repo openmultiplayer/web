@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Introdução guiada
 
 ---
@@ -8,7 +12,7 @@ O primeiro programa demonstrado em praticamente qualquer linguagem costuma impri
 
 Listagem: hello.p
 
-```c
+```pawn
 main()
     printf "Hello world\n"
 ```
@@ -37,7 +41,7 @@ Se você conhece C, talvez ache que o exemplo anterior não se parece muito com 
 
 Listing: hello.p — C style
 
-```c
+```pawn
 #include <console>
 
 main()
@@ -75,7 +79,7 @@ Os elementos fundamentais de grande parte dos programas são cálculos, decisõe
 
 Listing: gcd.p
 
-```c
+```pawn
 /* the greatest common divisor of two values, using Euclides’ algorithm */
 
 main()
@@ -148,7 +152,7 @@ Além das variáveis simples de uma célula, pawn oferece “variáveis array”
 
 Listing: sieve.p
 
-```c
+```pawn
 /* Print all primes below 100, using the "Sieve of Eratosthenes" */
 
 main()
@@ -194,7 +198,7 @@ Essa série foi descrita por Leonardo “Fibonacci”, de Pisa, matemático ital
 
 Listing: fib.p
 
-```c
+```pawn
 /* Calculation of Fibonacci numbers by iteration */
 
 main()
@@ -262,7 +266,7 @@ O programa abaixo calcula o número de dias julianos a partir de uma data do cal
 
 Listing: julian.p
 
-```c
+```pawn
 /* calculate Julian Day number from a date, and vice versa */
 
 main()
@@ -366,7 +370,7 @@ Os racionais podem ser implementados como números de ponto flutuante ou de pont
 
 Listing: c2f.p
 
-```c
+```pawn
 main()
 {
     new Rational: Celsius
@@ -414,7 +418,7 @@ Among the simplest of encryption schemes is the one called “ROT13” — actua
 
 Listing: rot13.p
 
-```c
+```pawn
 /* Simple encryption, using ROT13 */
 
 main()
@@ -460,7 +464,7 @@ Ainda falando de strings e arrays, o próximo programa divide uma frase em palav
 
 Listing: wcount.p
 
-```c
+```pawn
 /* word count: count words on a string that the user types */
 
 main()
@@ -532,7 +536,7 @@ Em uma linguagem sem tipos, podemos atribuir funções diferentes a elementos es
 
 O exemplo a seguir é maior do que os anteriores e demonstra outros recursos, como variáveis globais e parâmetros nomeados.
 
-```c
+```pawn
 /* Priority queue (for simple text strings) */
 
 enum message
@@ -674,7 +678,7 @@ Below is the program that implements the algorithm described earlier to find all
 
 Listing: set.p
 
-```c
+```pawn
 /* Set operations, using bit arithmetic */
 
 main()
@@ -738,7 +742,7 @@ When working with sets, a typical task that pops up is to determine the number o
 
 Listing: simple bitcount function
 
-```c
+```pawn
 bitcount(set)
 {
     new count = 0
@@ -753,7 +757,7 @@ With a cell size of 32 bits, this function’s loop iterates 32 times to check f
 
 Listing: improved bitcount function
 
-```c
+```pawn
 bitcount(set)
 {
     new count = 0
@@ -796,7 +800,7 @@ O benefício dessa inversão é que os operadores aparecem na mesma ordem em que
 
 Listing: rpn.p
 
-```c
+```pawn
 /* a simple RPN calculator */
 
 #include strtok
@@ -818,7 +822,7 @@ O programa principal em si é bem curto; ele apenas inclui o código de três ar
 
 Listing: rpnparse.inc
 
-```c
+```pawn
 /* main rpn parser and lexical analysis, part of the RPN calculator */
 
 #include <rational>
@@ -903,7 +907,7 @@ If you know C/C⁺⁺ or Java, you may want to look at the switch statement. The
 
 Listing: strtok.inc
 
-```c
+```pawn
 /* extract words from a string (words must be separated by white space) */
 
 #include <string>
@@ -941,7 +945,7 @@ When discussing the merits of Reverse Polish Notation, I mentioned that a stack 
 
 Listing: stack.inc
 
-```c
+```pawn
 /* stack functions, part of the RPN calculator */
 
 #include <rational>
@@ -999,7 +1003,7 @@ The term “turtle graphics” was also used for drawing interactively with the 
 
 Listing: turtle.p
 
-```c
+```pawn
 @keypressed(key)
 {
     /* get current position */
@@ -1039,7 +1043,7 @@ As vantagens do modelo dirigido a eventos para construir programas reativos fica
 
 Listing: chat.p
 
-```c
+```pawn
 #include <datagram>
 
 @receivestring(const message[], const source[])
@@ -1092,7 +1096,7 @@ O diagrama acima corresponde à análise de comentários iniciados por `/*` e te
 
 Listing: comment.p
 
-```c
+```pawn
 /* parse C comments interactively, using events and a state machine */
 
 main()
@@ -1170,7 +1174,7 @@ Para fins de demonstração, este semáforo tem um extra: se o pedestre aperta o
 
 Listing: traffic.p
 
-```c
+```pawn
 /* traffic light synchronizer, using states in an event-driven model */
 
 #include <time>
@@ -1227,7 +1231,7 @@ The new state diagram for the pedestrian crossing light has two more states, but
 
 Listing: traffic2.p
 
-```c
+```pawn
 /* a more realistic traffic light synchronizer, including an
  * "override" for emergency vehicles */
 
@@ -1366,7 +1370,7 @@ The example below illustrates documentation comments in a simple script that has
 
 Listing: weekday.p
 
-```c
+```pawn
 /**
 * This program illustrates Zeller’s congruence algorithm to calculate
 * the day of the week given a date.

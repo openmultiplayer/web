@@ -27,7 +27,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy v
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], victim[MAX_PLAYER_NAME], attacker[MAX_PLAYER_NAME];
@@ -42,7 +42,7 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

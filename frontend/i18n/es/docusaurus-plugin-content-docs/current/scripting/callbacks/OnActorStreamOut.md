@@ -1,7 +1,7 @@
 ---
 title: OnActorStreamOut
 description: Este callback se llama cuando un actor se deja de cargar (se hace invisible) por el cliente de un jugador.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnES name='callback' version='SA-MP 0.3.7' />
@@ -21,7 +21,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -31,7 +31,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

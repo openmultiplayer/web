@@ -22,7 +22,7 @@ ID kreirane zone, returna/vraća -1 ako nije kreirana.
 
 ## Primjeri
 
-```c
+```pawn
 new gangzone;
 gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 ```
@@ -40,7 +40,7 @@ gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
                           MaxY
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

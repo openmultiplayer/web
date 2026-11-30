@@ -19,7 +19,7 @@ The [vehicle's model ID](../resources/vehicleid), or **0** if the vehicle doesn'
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     if (GetVehicleModel(vehicleid) == 411) // 411 is the Infernus model

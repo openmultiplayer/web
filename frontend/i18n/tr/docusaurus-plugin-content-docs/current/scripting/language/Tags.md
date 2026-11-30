@@ -2,6 +2,7 @@
 title: "Scripting: Etiketler (Tags)"
 sidebar_label: "Scripting: Etiketler (Tags)"
 description: Etiketlerin, Pawn dilinde farklı niyet değerleriyle çalışmak için güvenlik özellikleri sağlayan bir tür özellik olduğu bir rehber.
+tags: ["pawn", "language"]
 ---
 
 ## Giriş
@@ -12,7 +13,7 @@ Bir etiket, değişkenin belirli durumlar altında özel olarak işlenmesini sa�
 
 Aşağıda çok basit bir örnek bulunmaktadır:
 
-```c
+```pawn
 new
     File:myfile = fopen("file.txt", io_read);
 myFile += 4;
@@ -24,7 +25,7 @@ myFile += 4;
 
 Yukarıda belirtildiği gibi, güçlü bir etiket büyük harfle başlayan herhangi bir etikettir. SA:MP içinde bunlara örnekler şunlardır:
 
-```c
+```pawn
 Float:
 File:
 Text:
@@ -32,7 +33,7 @@ Text:
 
 Bu, diğer değişken türleriyle karıştırılamaz ve her zaman böyle bir şey yapmaya çalıştığınızda bir uyarı verecektir:
 
-```c
+```pawn
 new
     Float:myFloat,
     File:myFile,
@@ -51,7 +52,7 @@ myBlank = myFloat; // _: (hiçbiri) = Float:, "etiket uyumsuzluğu" uyarısı
 
 Zayıf bir etiket çoğunlukla güçlü bir etiket gibi davranır; ancak, derleyici zayıf etiketli bir kaynağa etiketsiz bir hedef verildiğinde uyarı vermeyecektir. Örneğin, aşağıdaki güçlü ve zayıf etiketli kodları karşılaştırın, ilk güçlü etiketle uyarı verecek, ikinci zayıf etiketle uyarı vermeyecektir:
 
-```c
+```pawn
 new
     Strong:myStrong,
     weak:myWeak,
@@ -63,13 +64,13 @@ myNone = myWeak; // Uyarı yok
 
 Ancak, tersi doğru değildir:
 
-```c
+```pawn
 myWeak = myNone; // Uyarı
 ```
 
 Bu, fonksiyonlarla da aynıdır; zayıf etiketli bir değişken geçirildiğinde, etiketsiz bir parametre uyarı vermeyecektir:
 
-```c
+```pawn
 new
     weak:myWeak;
 MyFunction(myWeak);
@@ -82,7 +83,7 @@ MyFunction(myVar)
 
 Ancak, etiketli bir parametre (zayıf veya güçlü) ile bir fonksiyon çağrılırken, etiketsiz bir parametre geçirmek uyarı verecektir. SA:MP'deki zayıf etiket örnekleri genellikle pek bilinmese de sıklıkla kullanılır ve şunları içerir:
 
-```c
+```pawn
 bool:
 filemode:
 floatround_method:
@@ -94,7 +95,7 @@ floatround_method:
 
 Bir değişkeni bir etiketle tanımlamak çok basittir, sadece etiketi yazın, önceden bir etiketi tanımlamak gerekmez ancak bu mümkündür ve ilerleyen zamanlarda neden önemli olduğu anlaşılacaktır:
 
-```c
+```pawn
 new
     Mytag:myVariable;
 ```
@@ -105,7 +106,7 @@ Bir değişkeni var olan etiketlerden biriyle tanımlamak, bu değişkeni zaten 
 
 Bir etiketi almak veya bir etiketle dönmek için bir işlev oluşturmak çok basittir, sadece ilgili bölümü istenen etiket türüyle önce ekleyin, örneğin:
 
-```c
+```pawn
 Float:GetValue(File:fHnd, const name[])
 {
     // ...
@@ -120,7 +121,7 @@ Bu işlev, bir dosya işaretçisini alır ve bir float değeri döndürür (muht
 
 Bir operatör, normal bir işlev gibi aynıdır, ancak bir işlev adı yerine "**operator(sembol)**" ifadesini kullanırsınız, burada (**sembol**), üzerine yazmak istediğiniz operatördür. Geçerli operatörler şunlardır:
 
-```c
+```pawn
 +
 -
 =
@@ -140,7 +141,7 @@ Bir operatör, normal bir işlev gibi aynıdır, ancak bir işlev adı yerine "*
 
 `\`, `*`, `=` gibi şeyler otomatik olarak yapılır. `&` gibi şeyler aşırı yüklenemez. Bir operatörü farklı etiket kombinasyonlarıyla birden çok kez aşırı yükleyebilirsiniz. Örneğin:
 
-```c
+```pawn
 stock Float:operator=(Mytag:oper)
 {
     return float(_:oper);
@@ -149,7 +150,7 @@ stock Float:operator=(Mytag:oper)
 
 Yukarıdaki kodu eklerseniz ve şunu yaparsanız:
 
-```c
+```pawn
 new
     Float:myFloat,
     Mytag:myTag;
@@ -163,7 +164,7 @@ Artık uyarı almayacaksınız, çünkü `=` operatörü için `Float: = Mytag:`
 
 Yukarıda aşırı yükleme örneğinde işlevsel satır şuydu:
 
-```c
+```pawn
 return float(_:oper);
 ```
 
@@ -171,7 +172,7 @@ Bu, etiket üzerine yazma örneğidir; oper önünde "\_:" ifadesi, derleyicinin
 
 u \_:(yani hiç etiket) etiketi olarak ele alması anlamına gelir. `float` fonksiyonu bir normal sayıyı etiketler, bu nedenle ona bir tane göndermek zorundadır. Bu örnekte, `Mytag`'in normal bir tamsayı sakladığı varsayılır, ancak üzerine yazma çok dikkatlice ele alınmalıdır, örneğin aşağıdaki garip sonuçları verecektir:
 
-```c
+```pawn
 new
     Float:f1,
     Float:f2 = 4.0;

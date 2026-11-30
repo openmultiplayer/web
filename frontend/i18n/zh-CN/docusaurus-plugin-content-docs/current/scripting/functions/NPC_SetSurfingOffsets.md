@@ -24,7 +24,7 @@ tags: ["npc", "冲浪"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingoffset ", true, 18))
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 冲浪偏移决定了 NPC 相对于其冲浪的物体/车辆的相对位置
 - 正 Z 值将 NPC 向上移动，负值向下移动

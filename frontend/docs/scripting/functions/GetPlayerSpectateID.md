@@ -21,7 +21,7 @@ Returns the ID of the player or vehicle.
 
 ## Examples
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -34,7 +34,7 @@ else if (spectateType == 2)
 }
 ```
 
-## Notes
+## Good to know
 
 :::info
 

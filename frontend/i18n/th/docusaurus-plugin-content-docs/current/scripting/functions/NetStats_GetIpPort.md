@@ -2,7 +2,7 @@
 title: NetStats_GetIpPort
 sidebar_label: NetStats_GetIpPort
 description: Get a player's IP and port.
-tags: []
+tags: ["network monitoring", "ip address"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The player's IP and port is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ipandport"))

@@ -29,7 +29,7 @@ O ID do rótulo de texto 3D do **jogador** recém-criado, ou `INVALID_3DTEXT_ID`
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

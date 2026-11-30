@@ -18,7 +18,7 @@ Retorna `true` se todos os registros foram descarregados com sucesso, caso contr
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcunloadallrecords", true))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Isso libera memória usada pelas gravações carregadas
 - Todos os registros IDs tornam-se inválidos após esta função

@@ -23,7 +23,7 @@ tags: ["npc", "节点", "导航"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 {
     printf("[NPC] NPC %d 正在从节点 %d 切换到节点 %d", npcid, oldnodeid, newnodeid);
@@ -43,7 +43,7 @@ public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 返回 `false` 将阻止 NPC 切换节点，并可能导致其停止导航

@@ -26,7 +26,7 @@ Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,7 +34,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

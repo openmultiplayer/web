@@ -119,7 +119,7 @@ description: 服务器配置文件
 | myriad | bool   | 0      | 否       | 否   | 历史遗留参数（原用于兼容 2008 年前的 Myriad Islands MOD） |
 | nosign | string |        | 是       | 否   | 历史遗留参数（无实际作用）                                |
 
-## 注意事项
+## 须知
 
 - **只读属性**：通过 `/rcon varlist` 标记为 Read-only 的参数不可在运行时修改，其他参数可通过 SendRconCommand 临时修改
 - **规则属性**：标记为 Rule 的参数会显示在服务器浏览器的规则栏

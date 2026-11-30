@@ -24,7 +24,7 @@ Retorna o tipo de pickup.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

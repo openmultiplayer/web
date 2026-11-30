@@ -21,7 +21,7 @@ tags: ["定时器"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("启动定时器...");
@@ -35,7 +35,7 @@ public OneSecondTimer()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

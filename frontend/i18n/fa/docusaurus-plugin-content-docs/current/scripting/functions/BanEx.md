@@ -18,7 +18,7 @@ tags: ["player", "administration"]
 
 این تابع هیچ مقدار خاصی برنمی‌گرداند.
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
@@ -28,7 +28,7 @@ tags: ["player", "administration"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <br />
 
-```c
+```pawn
 // برای نمایش پیام (مثل دلیل) برای بازیکن قبل از بسته شدن اتصال
 // باید از تایمر برای ایجاد تأخیر استفاده کنید. این تأخیر فقط نیاز به چند میلی‌ثانیه دارد،
 // اما این مثال یک ثانیه کامل استفاده می‌کند تا مطمئن باشیم.

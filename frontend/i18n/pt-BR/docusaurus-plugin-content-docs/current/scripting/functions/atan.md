@@ -19,7 +19,7 @@ O ângulo em graus, no intervalo [-90.0,+90.0].
 
 ## Exemplos
 
-```c
+```pawn
 //O arco tangente de 1.000000 é 45.000000 graus.
 
 public OnGameModeInit()

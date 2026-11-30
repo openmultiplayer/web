@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 SetVehicleVirtualWorld(GetPlayerVehicleID(playerid), 10);
 SetPlayerVirtualWorld(playerid, 10);
 ```

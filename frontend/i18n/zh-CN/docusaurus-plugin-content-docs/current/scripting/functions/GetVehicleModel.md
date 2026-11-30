@@ -19,7 +19,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     if (GetVehicleModel(vehicleid) == 411) // 411是Infernus车型

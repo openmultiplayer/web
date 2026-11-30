@@ -27,7 +27,7 @@ tags: ["npc", "武器", "射击"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     // 仅通知追踪此 NPC 的玩家
@@ -54,7 +54,7 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 每次射击都会调用此回调
 - `hittype` 参数指示命中的内容（无、玩家、车辆、物体等）

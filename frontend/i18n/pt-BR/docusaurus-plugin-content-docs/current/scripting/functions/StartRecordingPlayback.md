@@ -2,7 +2,7 @@
 title: StartRecordingPlayback
 sidebar_label: StartRecordingPlayback
 description: "Isso executará um arquivo .rec que deve ser salvo na pasta npcmodes/recordings."
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 
@@ -23,7 +23,7 @@ Isso executará um arquivo .rec que deve ser salvo na pasta `npcmodes/recordings
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCEnterVehicle(vehicleid, seatid)
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "at400_lv_to_sf_x1");

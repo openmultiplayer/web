@@ -32,7 +32,7 @@ Callback นี้ถูกเรียกเมื่อผู้เล่น�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -40,7 +40,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

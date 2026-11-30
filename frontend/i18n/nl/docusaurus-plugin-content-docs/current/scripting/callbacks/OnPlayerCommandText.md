@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts, dus return **1** blokkeert
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

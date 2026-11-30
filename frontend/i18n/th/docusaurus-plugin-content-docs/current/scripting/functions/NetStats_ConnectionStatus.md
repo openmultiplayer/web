@@ -2,7 +2,7 @@
 title: NetStats_ConnectionStatus
 sidebar_label: NetStats_ConnectionStatus
 description: Gets the player's current connection status.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The player's [connection status](../resources/connectionstatus), as an integer v
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectionstatus"))

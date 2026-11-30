@@ -26,7 +26,7 @@ Prikazuje objekat igraču koji je sakriven sa [HideObjectForPlayer](HideObjectFo
 
 ## Primjeri
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

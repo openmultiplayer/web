@@ -30,7 +30,7 @@ flag های یک server rule رو تنظیم می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

@@ -22,7 +22,7 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new player_pickup_Cash[MAX_PLAYERS];
 new player_pickup_Health[MAX_PLAYERS];
 

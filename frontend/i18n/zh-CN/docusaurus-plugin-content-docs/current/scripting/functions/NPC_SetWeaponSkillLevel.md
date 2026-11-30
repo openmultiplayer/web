@@ -23,7 +23,7 @@ tags: ["npc", "武器", "技能"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponskill ", true, 16))
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 武器技能影响准确度和射击行为
 - 技能等级范围从 0（差）到 999（杀手级）

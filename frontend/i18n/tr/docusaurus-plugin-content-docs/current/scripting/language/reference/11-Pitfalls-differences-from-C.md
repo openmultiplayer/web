@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Tuzağa Düşme: C'den Farklar
 
 ---

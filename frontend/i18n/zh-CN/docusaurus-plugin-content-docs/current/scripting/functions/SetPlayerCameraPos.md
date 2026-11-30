@@ -24,11 +24,11 @@ tags: ["玩家", "视角"]
 
 ## 示例
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

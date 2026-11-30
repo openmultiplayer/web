@@ -19,7 +19,7 @@ Retorna **true** se o texto 3D foi apagado, caso contrário **false**.
 
 ## exemplo
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

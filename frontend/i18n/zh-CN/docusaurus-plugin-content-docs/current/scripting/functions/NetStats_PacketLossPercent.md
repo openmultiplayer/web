@@ -19,7 +19,7 @@ tags: ["网络监控"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
@@ -32,13 +32,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 
 当前此函数的返回值可能存在偏差，实际结果与客户端显示数据存在差异。建议使用以下更精确的替代方案：
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* 返回指定玩家的丢包率百分比 - 由Fusez制作 */

@@ -31,7 +31,7 @@ tags: ["actor", "animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

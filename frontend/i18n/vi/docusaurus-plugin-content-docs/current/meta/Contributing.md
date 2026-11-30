@@ -1,6 +1,7 @@
 ---
 title: Contributing
 description: How to contribute to the SA-MP Wiki and open.mp documentation.
+tags: ["contributing", "documentation"]
 ---
 
 Tài liệu này mở để bất kỳ ai cũng có thể đóng góp thay đổi! Tất cả những gì bạn cần là một tài khoản [GitHub](https://github.com) và một chút thời gian rảnh. Bạn thậm chí không cần phải biết Git, bạn có thể thực hiện tất cả từ giao diện web!

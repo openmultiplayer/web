@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Make the player use single-handed sawn-off shotguns.
@@ -30,7 +30,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

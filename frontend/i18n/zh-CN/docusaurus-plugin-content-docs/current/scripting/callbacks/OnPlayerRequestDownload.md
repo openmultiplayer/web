@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (DOWNLOAD_REQUEST:0)       // 空请求
 #define DOWNLOAD_REQUEST_MODEL_FILE   (DOWNLOAD_REQUEST:1)       // 模型文件请求
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (DOWNLOAD_REQUEST:2)       // 纹理文件请求

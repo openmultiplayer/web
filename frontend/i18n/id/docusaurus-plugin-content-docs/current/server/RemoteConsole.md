@@ -1,6 +1,7 @@
 ---
 title: "Kendali Konsol Jarak Jauh (Remote Console - RCON)"
 description: Administrasi server jarak jauh.
+tags: ["server", "rcon", "administration"]
 ---
 
 **Kendali Konsole Jarak Jauh** (RCON) adalah sebuah perintah cepat yang di mana Anda dapat menggunakan perintah RCON tanpa harus di dalam game atau di server Anda. Sejak versi 0.3b, **RCON** dihapuskan dari **Penjelajah Server**. Mulai sekarang, Anda harus menggunakan cara lain untuk mengakses **RCON** seperti penjelasan berikut.

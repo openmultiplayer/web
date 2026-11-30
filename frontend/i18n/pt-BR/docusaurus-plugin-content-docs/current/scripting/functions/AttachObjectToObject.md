@@ -29,13 +29,13 @@ Você pode usar esta função para anexar objetos a outros objetos. Os objetos s
 
 ## Exemplos
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## Observações
+## Bom saber
 
 :::note
 

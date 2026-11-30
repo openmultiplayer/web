@@ -27,7 +27,7 @@ Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert verdere
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // Niet zelfschade
@@ -50,7 +50,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -62,7 +62,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

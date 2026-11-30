@@ -25,7 +25,7 @@ The ID of the targeted actor, or INVALID_ACTOR_ID if none.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new actorid = GetPlayerTargetActor(playerid);
@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

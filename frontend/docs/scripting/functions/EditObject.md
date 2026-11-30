@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: Allows a player to edit an object (position and rotation) using their mouse on a GUI (Graphical User Interface).
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Description
@@ -22,7 +22,7 @@ Allows a player to edit an object (position and rotation) using their mouse on a
 
 ## Examples
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

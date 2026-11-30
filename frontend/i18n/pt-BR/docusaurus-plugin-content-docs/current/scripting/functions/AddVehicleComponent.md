@@ -22,7 +22,7 @@ Adiciona um 'componente' (frequentemente chamado de 'mod' (modificação)) a um 
 
 ## Exemplos
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

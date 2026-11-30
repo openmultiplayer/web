@@ -27,7 +27,7 @@ Define o veículo para morto.
 
 ## Exemplos
 
-```c
+```pawn
 SetVehicleDead(vehicleid, true);
 ```
 ## Funções Relacionadas

@@ -23,7 +23,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 	
-## نکته ها
+## خوب است بدانید
 
 :::note
 

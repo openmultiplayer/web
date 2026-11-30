@@ -24,7 +24,7 @@ tags: ["npc", "位置", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkposmovingto", true))

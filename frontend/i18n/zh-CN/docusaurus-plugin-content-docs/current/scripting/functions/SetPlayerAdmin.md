@@ -22,7 +22,7 @@ tags: ["玩家", "远程控制台", "管理"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/admin", true))

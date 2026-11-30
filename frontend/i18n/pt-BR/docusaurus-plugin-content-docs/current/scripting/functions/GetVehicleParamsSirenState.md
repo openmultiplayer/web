@@ -26,7 +26,7 @@ Retorna o estado da sirene de um veículo (ligado/desligado).
 
 ## Exemplos
 
-```c
+```pawn
 new
     siren = GetVehicleParamsSirenState(vehicleid);
 
@@ -43,7 +43,7 @@ else
     // Veículo não possui sirene
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

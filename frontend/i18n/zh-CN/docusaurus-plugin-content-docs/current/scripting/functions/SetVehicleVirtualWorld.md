@@ -20,7 +20,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 // 将玩家及其车辆置于虚拟世界10
 SetVehicleVirtualWorld(GetPlayerVehicleID(playerid), 10);
 SetPlayerVirtualWorld(playerid, 10);

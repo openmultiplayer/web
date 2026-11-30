@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: Omogući/onemogući iscrtavanje nametag-ova, healthbar-ova i armora iznad igrača.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Ovo će u potpunosti onemogućiti sve nametag-ove
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

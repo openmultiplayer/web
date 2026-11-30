@@ -22,7 +22,7 @@ Sets the size of a textdraw's text's shadow.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

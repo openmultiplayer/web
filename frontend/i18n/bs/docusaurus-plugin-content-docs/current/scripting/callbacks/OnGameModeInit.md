@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Ovaj callback se aktivira kada se gamemode pokrene.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Ovaj callback se aktivira kada se gamemode pokrene.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode pokrenut!");
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

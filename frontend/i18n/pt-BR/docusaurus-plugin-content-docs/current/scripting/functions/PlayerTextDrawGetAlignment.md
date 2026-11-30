@@ -23,7 +23,7 @@ Retorna o alinhamento do texto player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

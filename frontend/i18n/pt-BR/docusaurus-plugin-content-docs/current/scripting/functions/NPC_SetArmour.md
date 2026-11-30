@@ -23,7 +23,7 @@ Retorna `true` se a armadura foi definida com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setarmour ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O valor da armadura varia de 0.0 (sem armadura) a 100.0 (armadura completa)
 - A armadura absorve o dano antes que a saúde seja afetada

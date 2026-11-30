@@ -1,11 +1,12 @@
 ---
 title: "Palavras-chave: inicializadores"
 sidebar_label: "Palavras-chave: inicializadores"
+tags: ["pawn", "language"]
 ---
 
 ## `const`
 
-```c
+```pawn
 new const
     MY_CONSTANT[] = {1, 2, 3};
 ```
@@ -18,7 +19,7 @@ Enums são úteis para agrupar dados relacionados, substituir longas listas de `
 
 Definição mais comum:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -37,7 +38,7 @@ public OnPlayerConnect(playerid)
 
 Isso cria dois slots por jogador. Sem enum, ficaria:
 
-```c
+```pawn
 new
     gPlayerData[MAX_PLAYERS][2];
 
@@ -50,7 +51,7 @@ public OnPlayerConnect(playerid)
 
 Funciona, mas é menos legível. Se quiser inserir um slot entre 0 e 1, teria de renumerar tudo. Com enum basta adicionar o novo campo:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -63,7 +64,7 @@ Ao recompilar, o compilador ajusta todos os índices.
 
 A forma completa de um enum é:
 
-```c
+```pawn
 enum NAME (modificador)
 {
     NAME_ENTRY_1 = valor,
@@ -73,7 +74,7 @@ enum NAME (modificador)
 
 Se você não definir um modificador, o padrão é `+= 1`. Ou seja, cada item vale o item anterior + 1. Exemplo:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0,
@@ -86,7 +87,7 @@ Aqui temos 0, 1, 2 e o valor do enum (`E_EXAMPLE`) é 3. Mudando o modificador p
 
 Também é possível usar outro modificador, como `*= 2`. Nesse caso, se não definir o primeiro valor manualmente, todos continuam 0. Para corrigir, basta atribuir um valor inicial:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0 = 1,
@@ -97,7 +98,7 @@ enum E_EXAMPLE (*= 2)
 
 Resultado: 1, 2, 4 e 8. Você pode definir quantos valores quiser:
 
-```c
+```pawn
 enum E_EXAMPLE (*= 2)
 {
     E_EXAMPLE_0,
@@ -108,7 +109,7 @@ enum E_EXAMPLE (*= 2)
 
 Arrays também são suportados:
 
-```c
+```pawn
 enum E_EXAMPLE
 {
     E_EXAMPLE_0[10],
@@ -119,7 +120,7 @@ enum E_EXAMPLE
 
 Itens podem ter tags. No exemplo inicial:
 
-```c
+```pawn
 enum E_MY_ARRAY
 {
     E_MY_ARRAY_MONEY,
@@ -133,7 +134,7 @@ Assim evitamos `tag mismatch` ao armazenar floats.
 
 Enums também podem servir como tags:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -149,14 +150,14 @@ new
 
 `gMyTagVar` terá valor 6 e tag personalizada. Atribuir um número puro gera aviso:
 
-```c
+```pawn
 gMyTagVar = 7;          // warning
 gMyTagVar = E_MY_TAG:7; // válido
 ```
 
 Muito útil para flags ou dados combinados:
 
-```c
+```pawn
 enum E_MY_TAG (<<= 1)
 {
     E_MY_TAG_NONE,
@@ -175,7 +176,7 @@ Valor final: 0x0607 (1543).
 
 Enums também podem substituir blocos de `#define`:
 
-```c
+```pawn
 enum
 {
     TEAM_NONE,
@@ -189,7 +190,7 @@ enum
 
 Os valores continuam 0–5 e o uso é idêntico. Você pode ainda transformá-los em bitmasks para permitir múltiplos times:
 
-```c
+```pawn
 enum (<<= 1)
 {
     TEAM_NONE,
@@ -212,7 +213,7 @@ Operações básicas:
 
 Informa ao compilador que uma função será declarada depois. Obrigatório para todas as `public`, mas útil em outros casos, como funções que retornam tags.
 
-```c
+```pawn
 forward MyPublicFunction(playerid, const string[]);
 
 public MyPublicFunction(playerid, const string[])
@@ -226,13 +227,13 @@ Sem o `forward`, o compilador precisa “reprocessar” quando encontra uma fun�
 
 Nativas são funções implementadas fora do script (no servidor ou em plugins). Você só pode declará-las se já existir uma implementação; porém, pode criar “falsas” nativas para listar funções no painel do Pawno.
 
-```c
+```pawn
 native printf(const format[], {Float, _}:...);
 ```
 
 Para exibir uma função personalizada na lista sem declará-la de fato:
 
-```c
+```pawn
 /*
 native MyFunction(playerid);
 */
@@ -242,7 +243,7 @@ O Pawno não interpreta comentários e adiciona o símbolo na lista, enquanto o 
 
 Também é possível renomear ou encapsular nativas:
 
-```c
+```pawn
 native my_print(const string[]) = print;
 
 print(const string[])
@@ -258,7 +259,7 @@ Agora toda chamada a `print` passa pelo wrapper.
 
 Declara variáveis; por padrão começam em 0.
 
-```c
+```pawn
 new
     myVar = 5;
 ```
@@ -269,7 +270,7 @@ O escopo depende das chaves onde é declarado. Variáveis globais (`new` fora de
 
 Permite sobrecarregar operadores para tags personalizadas. Exemplo para armazenar números em big endian:
 
-```c
+```pawn
 stock BigEndian:operator=(value)
 {
     return BigEndian:(((value >>> 24) & 0x000000FF) |
@@ -287,7 +288,7 @@ Eles podem executar qualquer lógica, inclusive ignorar o comportamento padrão.
 
 Transforma funções (ou variáveis) em símbolos acessíveis pelo servidor. Todas as callbacks do SA:MP são `public`. O nome textual da função é armazenado no AMX, o que permite chamá-la por `CallLocalFunction`, `SetTimerEx`, etc. Para isso é obrigatório declarar um `forward`.
 
-```c
+```pawn
 forward MyPublicFunc();
 
 main()
@@ -309,7 +310,7 @@ Funções públicas também podem ser chamadas normalmente dentro do script (`My
 
 Localmente, `static` mantém o valor entre chamadas:
 
-```c
+```pawn
 MyFunc()
 {
     static
@@ -325,7 +326,7 @@ A primeira chamada imprime 0, a segunda 1 e assim por diante. Com `new`, o valor
 
 `stock` serve para declarar funções ou variáveis opcionais, sem gerar avisos de “unused”. Se o símbolo for usado, o compilador o inclui; caso contrário, ele é descartado.
 
-```c
+```pawn
 stock Func1()
 {
     printf("Hello");

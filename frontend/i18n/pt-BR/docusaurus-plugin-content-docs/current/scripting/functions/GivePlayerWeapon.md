@@ -24,7 +24,7 @@ Dê ao jogador uma arma com uma quantidade específica de munição.
 
 ## Exemplos
 
-```c
+```pawn
 GivePlayerWeapon(playerid, WEAPON_SAWEDOFF, 64); // Dê ao playerid uma espingarda serrada com 64 munições
 ```
 ## Funções Relacionadas

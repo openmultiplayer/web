@@ -1,7 +1,7 @@
 ---
 title: OnClientMessage
 description: Acest callback este apelat oricand NPC-ul vede un ClientMessage
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Descriere
@@ -19,7 +19,7 @@ Acest callback nu accepta returns.
 
 ## Exemplu
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Bank Balance: $0") != -1)

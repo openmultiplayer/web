@@ -2,6 +2,7 @@
 title: Sistem de variabile pe jucător
 sidebar_label: Sistem de variabile pe jucător
 description: Sistemul de variabile per jucător (pe scurt, PVar) este un nou mod de a crea variabile de jucător într-o metodă eficientă creată dinamic la nivel global.
+tags: ["tutorial", "player variable", "pvar"]
 ---
 
 **Sistemul de variabile per jucător** (pe scurt, **PVar**) este un nou mod de a crea variabile de jucător într-o metodă eficientă creată dinamic la nivel global, ceea ce înseamnă că pot fi folosite în modul de joc al serverului și în scripturile filtrelor în același timp.
@@ -44,7 +45,7 @@ Funcțiile pentru setarea și recuperarea variabilelor playerului sunt:
 - [GetPVarFloat](../scripting/functions/GetPVarFloat): Obțineți floatul setat anterior de la o variabilă de jucător.
 - [DeletePVar](../scripting/functions/DeletePVar): Ștergeți o variabilă de jucător.
 
-```c
+```pawn
 #define PLAYER_VARTYPE_NONE   (0)
 #define PLAYER_VARTYPE_INT    (1)
 #define PLAYER_VARTYPE_STRING (2)

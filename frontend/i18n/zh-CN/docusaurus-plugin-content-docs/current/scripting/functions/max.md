@@ -22,7 +22,7 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new a, b, result;

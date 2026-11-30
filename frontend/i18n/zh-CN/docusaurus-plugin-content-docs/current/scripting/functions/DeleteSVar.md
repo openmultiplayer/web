@@ -21,7 +21,7 @@ tags: ["服务器变量"]
 
 ## 示例
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // 后续操作，当不再需要该变量时...
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

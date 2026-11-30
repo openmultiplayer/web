@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Ta funkcja jest dokładnie taka sama, jak funkcja AddPlayerClass, z wyjątkiem dodatkowego parametru na drużynę.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Opis
@@ -32,7 +32,7 @@ Ta funkcja jest dokładnie taka sama, jak funkcja [AddPlayerClass](AddPlayerClas
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Gracze mogą się zespawnować:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

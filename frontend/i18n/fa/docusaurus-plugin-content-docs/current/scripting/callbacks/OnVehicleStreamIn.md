@@ -20,7 +20,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleStreamIn(vehicleid, forplayerid)
 {
     new string[32];
@@ -30,7 +30,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

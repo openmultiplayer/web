@@ -22,7 +22,7 @@ De rotatie wordt in de variabele opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/angle", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - In voertuigen is de teruggegeven rotatie vaak onjuist; gebruik [GetVehicleZAngle](GetVehicleZAngle).
 - Hoeken zijn in GTA:SA gespiegeld: 90° is _West_ (i.p.v. _Oost_). Converteer met `360 - angle`.

@@ -24,7 +24,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new bool:gPlayerVehicleCollision[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])

@@ -1,6 +1,7 @@
 ---
 title: "Keys"
 sidebar_label: "Keys"
+tags: ["player", "keys"]
 ---
 
 :::note
@@ -44,7 +45,7 @@ SA-MP uses bitmasking to determine which keys are pressed and which are not. Her
 
 **(1):** Key not defined in SA:MP includes. You must
 
-```c
+```pawn
 #define KEY_AIM KEY_HANDBRAKE
 ```
 

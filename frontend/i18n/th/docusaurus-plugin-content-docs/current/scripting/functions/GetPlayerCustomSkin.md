@@ -25,7 +25,7 @@ The custom skin id that was specified in AddCharModel **newid**
 
 ## ตัวอย่าง
 
-```c
+```pawn
 playerskin = GetPlayerCustomSkin(playerid);
 ```
 

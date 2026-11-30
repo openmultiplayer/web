@@ -21,7 +21,7 @@ ID actor هدف گرفته شده، یا `INVALID_ACTOR_ID` اگر هیچ‌کد
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -34,7 +34,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

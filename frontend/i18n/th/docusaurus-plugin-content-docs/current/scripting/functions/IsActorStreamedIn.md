@@ -2,7 +2,7 @@
 title: IsActorStreamedIn
 sidebar_label: IsActorStreamedIn
 description: Checks if an actor is streamed in for a player.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ This function returns **1** if the actor is streamed in for the player, or **0**
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

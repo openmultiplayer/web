@@ -21,7 +21,7 @@ Show a gangzone for a player. Must be created with GangZoneCreate first.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Zone;
 
 public OnGameModeInit()

@@ -21,7 +21,7 @@ tags: ["npc", "近战攻击", "战斗风格"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcstopmelee", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 这会立即停止任何正在进行的近战攻击动画
 - NPC 将回到正常姿态

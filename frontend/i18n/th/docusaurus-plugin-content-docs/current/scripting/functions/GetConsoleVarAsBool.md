@@ -2,7 +2,7 @@
 title: GetConsoleVarAsBool
 sidebar_label: GetConsoleVarAsBool
 description: Get the boolean value of a console variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The value of the specified console variable. 0 if the specified console variable
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetConsoleVarAsBool("query");
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

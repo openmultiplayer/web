@@ -20,7 +20,7 @@ tags: ["player", "class"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

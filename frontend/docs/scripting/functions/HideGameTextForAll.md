@@ -21,7 +21,7 @@ This function does not return any specific value.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hidegametext3", true))

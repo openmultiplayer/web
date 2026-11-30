@@ -2,7 +2,7 @@
 title: ToggleChatTextReplacement
 sidebar_label: ToggleChatTextReplacement
 description: "Alterna o filtro de entrada do chat."
-tags: []
+tags: ["chat"]
 ---
 
 
@@ -24,14 +24,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ToggleChatTextReplacement(false);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

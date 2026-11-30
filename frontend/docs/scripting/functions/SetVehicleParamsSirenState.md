@@ -20,7 +20,7 @@ Turn the siren for a vehicle on or off.
 
 ## Examples
 
-```c
+```pawn
 SetVehicleParamsSirenState(vehicleid, true);
 ```
 

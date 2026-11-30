@@ -22,7 +22,7 @@ tags: ["core"]
 
 ## مثال‌ها
 
-```c
+```pawn
 
 public OnGameModeInit()
 {

@@ -21,7 +21,7 @@ Returns `true` if the node was opened successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcopennode ", true, 13))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Node IDs range from 0 to 63
 - Nodes must be opened before NPCs can use them for navigation

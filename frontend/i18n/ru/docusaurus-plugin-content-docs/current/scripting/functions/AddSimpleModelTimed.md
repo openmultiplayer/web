@@ -2,7 +2,7 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: Добавляет сторонний объект для скачивания.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -30,7 +30,7 @@ tags: []
 
 ## Примеры
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // Объект будет виден с 9:00 до 18:00
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

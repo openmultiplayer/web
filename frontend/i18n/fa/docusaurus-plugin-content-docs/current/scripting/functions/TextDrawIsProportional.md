@@ -23,7 +23,7 @@ tags: ["textdraw"]
 
 ## نحوه استفاده
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

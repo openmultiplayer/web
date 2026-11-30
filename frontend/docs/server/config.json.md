@@ -2,6 +2,7 @@
 title: config.json
 sidebar_label: config.json
 description: open.mp server configuration file.
+tags: ["server", "configuration"]
 ---
 
 ## Description
@@ -29,7 +30,11 @@ omp-server --dump-config
 ./omp-server --dump-config
 ```
 
-**Note:** If you have a config.json file in the directory, you may need to delete it before executing the above command.
+:::note
+
+If you have a config.json file in the directory, you may need to delete it before executing the above command.
+
+:::
 
 :::
 

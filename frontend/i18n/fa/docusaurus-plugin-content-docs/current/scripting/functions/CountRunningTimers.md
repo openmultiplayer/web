@@ -17,7 +17,7 @@ tags: ["timer"]
 
 ## مثال‌ها
 
-```c
+```pawn
 printf("Running timers: %d", CountRunningTimers()); // تایمرهای در حال اجرا
 ```
 

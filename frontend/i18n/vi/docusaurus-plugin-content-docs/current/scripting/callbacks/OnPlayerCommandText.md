@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy v
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

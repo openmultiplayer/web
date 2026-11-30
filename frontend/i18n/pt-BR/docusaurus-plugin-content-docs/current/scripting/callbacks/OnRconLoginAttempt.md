@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: Essa callback é executada quando algum jogador tenta login na RCON; seja ele bem sucedido ou não.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Descrição
@@ -21,7 +21,7 @@ Sempre executada primeiro nos filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) //Caso a senha esteja incorreta
@@ -42,7 +42,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

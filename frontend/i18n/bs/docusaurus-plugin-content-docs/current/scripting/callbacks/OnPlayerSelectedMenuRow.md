@@ -20,7 +20,7 @@ Uvijek je pozvan prvi u gamemode-u.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

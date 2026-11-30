@@ -22,7 +22,7 @@ Sets the drunk level of a player which makes the player's camera sway and vehicl
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/drunk", true) == 0)
 {
     SetPlayerDrunkLevel(playerid, 4000);
@@ -31,7 +31,7 @@ if (strcmp(cmdtext, "/drunk", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

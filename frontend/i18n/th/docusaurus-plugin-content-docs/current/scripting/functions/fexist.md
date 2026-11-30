@@ -2,7 +2,7 @@
 title: fexist
 sidebar_label: fexist
 description: Checks if a specific file exists in the scriptfiles directory.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The number of files that match the pattern.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Check, if "file.txt" exists
 if (fexist("file.txt"))
 {

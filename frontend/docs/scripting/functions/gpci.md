@@ -2,7 +2,7 @@
 title: gpci
 sidebar_label: gpci
 description: Fetch the CI (computer/client identification) of a user, this is linked to their SAMP/GTA on their computer.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -31,7 +31,7 @@ This function will return the string value of a user's CI.
 
 **SA-MP server:**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined gpci
@@ -52,7 +52,7 @@ public OnPlayerConnect(playerid)
 
 **open.mp server:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnPlayerConnect(playerid)
@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

@@ -24,7 +24,7 @@ As informações do veículo são armazenadas nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
 	Float: x, Float: y, Float: z;
 // Obtenha o tamanho do veículo de modelo 411 (Infernus)

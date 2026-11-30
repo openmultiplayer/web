@@ -24,7 +24,7 @@ Retorna os sinalizadores de animação do jogador como um número inteiro.
 
 Para obter cada sinalizador separadamente, é usado o mascaramento de bits.
 
-```c
+```pawn
 
 #define ANIM_FREEZE_FLAG   0b0000000000000100
 #define ANIM_LOCK_X_FLAG   0b0010000000000
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

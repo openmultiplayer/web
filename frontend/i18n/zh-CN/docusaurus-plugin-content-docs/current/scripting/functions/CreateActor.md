@@ -27,7 +27,7 @@ tags: ["演员"]
 
 ## 应用示例
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeExit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

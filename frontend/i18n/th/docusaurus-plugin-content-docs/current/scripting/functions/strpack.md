@@ -2,7 +2,7 @@
 title: strpack
 sidebar_label: strpack
 description: Pack a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The number of characters packed.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[32 char];
 strpack(string, "Hi, how are you?");
 ```

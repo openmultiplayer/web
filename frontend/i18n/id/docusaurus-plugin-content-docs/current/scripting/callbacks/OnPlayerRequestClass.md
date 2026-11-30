@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Callback ini akan terpanggil ketika seorang pemain mengubah kelas pada pemilihan kelas (dan saat pemilihan kelas pertama kali muncul).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripsi
@@ -20,7 +20,7 @@ Selalu terpanggil pertama di filterscript.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

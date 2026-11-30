@@ -2,7 +2,7 @@
 title: DeletePVar
 sidebar_label: DeletePVar
 description: Briše prethodno postavljenu varijablu igrača.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Briše prethodno postavljenu varijablu igrača.
 
 ## Primjeri
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // Kasnije, kada varijabla nije više potrebna...
@@ -30,7 +30,7 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

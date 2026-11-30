@@ -19,13 +19,13 @@ ID وسیله نقلیه تریلر یا 0 اگه هیچ تریلری وصل ن�
 
 ## مثال‌ها
 
-```c
+```pawn
 new
 	trailerId = GetVehicleTrailer(vehicleid);
 DetachTrailerFromVehicle(trailerId);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

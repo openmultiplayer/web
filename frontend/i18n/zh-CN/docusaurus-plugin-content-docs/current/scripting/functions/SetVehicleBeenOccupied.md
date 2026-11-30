@@ -26,7 +26,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 // 将指定车辆标记为已被占用
 SetVehicleBeenOccupied(vehicleid, true);
 ```

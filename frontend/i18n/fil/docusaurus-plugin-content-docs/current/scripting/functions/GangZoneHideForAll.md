@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 new gGangZoneId;
 gGangZoneId = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 GangZoneHideForAll(gGangZoneId);

@@ -25,7 +25,7 @@ Check if a vehicle is occupied.
 
 ## Examples
 
-```c
+```pawn
 if (HasVehicleBeenOccupied(vehicleid))
 {
     // Vehicle is occupied

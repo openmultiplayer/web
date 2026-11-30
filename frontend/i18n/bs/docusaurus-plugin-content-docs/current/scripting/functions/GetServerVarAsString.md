@@ -2,7 +2,7 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: Dobij string vrijednost server varijable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Dužina returnovanog/vraćenog stringa. 0 ako navedena varijabla servera nije st
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -23,7 +23,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // 将主色改为黑色(0)，副色改为白色(1)
@@ -34,7 +34,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## 颜色表
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] = {
 // 原始圣安地列斯颜色
 0x000000FF, 0xF5F5F5FF, 0x2A77A1FF, 0x840410FF, 0x263739FF, 0x86446EFF, 0xD78E10FF, 0x4C75B7FF, 0xBDBEC6FF, 0x5E7072FF,
@@ -43,7 +43,7 @@ new VehicleColoursTableRGBA[256] = {
 };
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

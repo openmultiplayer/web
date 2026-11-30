@@ -24,7 +24,7 @@ The keys are stored in the specified variables.
 
 The following example shows how you can regularly check the up/down/left/right values using [OnPlayerUpdate](../callbacks/OnPlayerUpdate).
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -54,7 +54,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

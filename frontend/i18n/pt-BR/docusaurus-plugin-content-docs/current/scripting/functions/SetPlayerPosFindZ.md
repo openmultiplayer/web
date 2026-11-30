@@ -25,10 +25,10 @@ Isso define a posição dos jogadores e depois ajusta a coordenada z dos jogador
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

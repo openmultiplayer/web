@@ -22,7 +22,7 @@ Se o jogador especificado não estiver conectado, `INVALID_VEHICLE_ID` também.
 
 ## Exemplos
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId == INVALID_VEHICLE_ID)
 {

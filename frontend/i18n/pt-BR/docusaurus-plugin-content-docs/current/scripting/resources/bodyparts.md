@@ -1,6 +1,7 @@
 ---
 title: Partes do Corpo
 sidebar_label: Partes do Corpo
+tags: ["player", "damage"]
 ---
 
 Para ser usado com [OnPlayerGiveDamage](../callbacks/OnPlayerGiveDamage), [OnPlayerTakeDamage](../callbacks/OnPlayerTakeDamage) e [OnPlayerGiveDamageActor](../callbacks/OnPlayerGiveDamageActor).

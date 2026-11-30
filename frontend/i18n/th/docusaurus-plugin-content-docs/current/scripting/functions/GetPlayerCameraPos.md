@@ -2,7 +2,7 @@
 title: GetPlayerCameraPos
 sidebar_label: GetPlayerCameraPos
 description: Get the position of the player's camera.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The player's position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -35,7 +35,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

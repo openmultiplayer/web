@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Ovaj callback se poziva kada igrač uđe ili izađe iz mod shopa.
-tags: []
+tags: ["player"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Ako je enterexit 0, to znači da izlaze iz modshop-a
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

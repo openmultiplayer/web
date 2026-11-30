@@ -1,6 +1,7 @@
 ---
 title: Ghid pentru pickup-uri
 sidebar_label: Ghid pentru pickup-uri
+tags: ["tutorial", "pickup"]
 ---
 
 Un scurt tutorial care descrie modul de utilizare a pickup-urilor.
@@ -9,7 +10,7 @@ Un scurt tutorial care descrie modul de utilizare a pickup-urilor.
 
 Primul lucru care trebuie făcut atunci când creezi pickup-uri este crearea unui loc unde să-ți stochezi ID-ul. Acest lucru se va face într-o variabilă globală, astfel încât să poată fi setat atunci când creați preluarea și să citiți când ridicați o preluare, apelând un apel invers cu ID-ul preluării pe care ați preluat-o. Pentru acest exemplu vom folosi numele "gMyPickup".
 
-```c
+```pawn
 new gMyPickup;
 ```
 
@@ -40,7 +41,7 @@ Pickup-urile sunt create cel mai frecvent la pornirea scriptului, în [OnGameMod
 
 Iată deci codul pentru a crea preluarea noastră și pentru a stoca ID-ul în „gMyPickup”:
 
-```c
+```pawn
 gMyPickup = CreatePickup(1274, 2, 2491.7900, -1668.1653, 13.3438, -1);
 ```
 
@@ -52,7 +53,7 @@ Unele tipuri de pickup sunt proiectate să funcționeze automat, deci nu este ne
 
 Când un jucător ridică noul nostru pick-up, vrem să le dăm 100 \$, pentru a face acest lucru mai întâi trebuie să verificăm dacă au ridicat pick-ul nostru în dolari și nu unul diferit. Când am făcut asta, le putem oferi cei 100 de dolari:
 
-```c
+```pawn
 public OnPlayerPickUpPickup(playerid, pickupid)
 {
     // Check that the pickup ID of the pickup they picked up is gMyPickup

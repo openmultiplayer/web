@@ -22,7 +22,7 @@ Float koji sadrži udaljenost od navedene tačke u kordinatama.
 
 ## Primjeri
 
-```c
+```pawn
 /* kada igrač napiše 'vendingmachine' u chat box, vidjeti će ovo.*/
 public OnPlayerText(playerid, text[])
 {

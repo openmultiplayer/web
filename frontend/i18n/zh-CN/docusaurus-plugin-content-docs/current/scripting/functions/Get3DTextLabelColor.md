@@ -25,7 +25,7 @@ tags: ["3D文本标签"]
 
 ## 示例
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);

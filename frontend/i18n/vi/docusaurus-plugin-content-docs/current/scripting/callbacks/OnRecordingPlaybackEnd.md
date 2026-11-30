@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: Callback này được gọi khi một tập tin đã được ghi lại và phát lại bằng StartRecordingPlayback đã đến cuối.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## Mô tả
@@ -11,7 +11,7 @@ Callback này được gọi khi một tập tin đã được ghi lại và ph�
 
 ## Ví dụ
 
-```c
+```pawn
 public OnRecordingPlaybackEnd()
 {
     StartRecordingPlayback(PLAYER_RECORDING_TYPE_DRIVER, "all_around_lv_bus"); // Điều này sẽ bắt đầu lại tập tin đã ghi khi nó kết thúc phát lại.

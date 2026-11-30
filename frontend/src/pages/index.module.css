@@ -153,7 +153,7 @@
 .launcherCrop {
   aspect-ratio: 10 / 7;
   overflow: hidden;
-  border-radius: 10px;
+  border-radius: var(--omp-radius);
   box-shadow: 0 0 0 1px var(--omp-line), 0 30px 70px -30px rgba(90, 75, 189, 0.5);
   container-type: inline-size;
 }

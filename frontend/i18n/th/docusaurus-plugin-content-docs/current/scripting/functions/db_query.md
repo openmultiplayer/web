@@ -20,7 +20,7 @@ The query result index (**starting at 1**).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new DB:db_handle;
 // ...
 public OnGameModeInit()
@@ -98,7 +98,7 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

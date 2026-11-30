@@ -2,7 +2,7 @@
 title: ResumeRecordingPlayback
 sidebar_label: ResumeRecordingPlayback
 description: ضبط متوقف شده رو از سر می‌گیره.
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## توضیحات

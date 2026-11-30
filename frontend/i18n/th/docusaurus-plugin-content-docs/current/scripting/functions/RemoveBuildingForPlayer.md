@@ -30,7 +30,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // When the player connects, objects with model 615 will be removed within a
@@ -40,7 +40,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // When the player connects, all map objects will be removed.
@@ -49,7 +49,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

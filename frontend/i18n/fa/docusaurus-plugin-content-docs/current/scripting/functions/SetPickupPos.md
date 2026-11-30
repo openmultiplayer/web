@@ -25,7 +25,7 @@ tags: ["pickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

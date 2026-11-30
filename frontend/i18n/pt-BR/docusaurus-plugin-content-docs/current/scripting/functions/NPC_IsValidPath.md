@@ -22,7 +22,7 @@ Retorna `true` se o caminho for válido, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidpath ", true, 16))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Sempre verifique se um caminho é válido antes de usá-lo com NPCs
 - Caminhos inválidos podem ter sido destruídos ou nunca criados corretamente

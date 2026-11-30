@@ -23,12 +23,12 @@ Sets a player to spectate another vehicle. Their camera will be attached to the 
 
 ## Examples
 
-```c
+```pawn
 TogglePlayerSpectating(playerid, 1);
 PlayerSpectateVehicle(playerid, vehicleid);
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

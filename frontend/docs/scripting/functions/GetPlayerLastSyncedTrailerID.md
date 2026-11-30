@@ -29,7 +29,7 @@ Returns the last synced trailer ID.
 
 ## Examples
 
-```c
+```pawn
 new trailerid = GetPlayerLastSyncedTrailerID(playerid);
 ```
 

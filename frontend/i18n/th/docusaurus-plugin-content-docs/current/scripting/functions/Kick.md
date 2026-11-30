@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: Kicks a player from the server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## คำอธิบาย
@@ -17,7 +17,7 @@ Kicks a player from the server. They will have to quit the game and re-connect i
 
 This function always returns **1**, even if the function failed to execute (player specified doesn't exist).
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
@@ -27,7 +27,7 @@ Any action taken directly before Kick (such as sending a message with SendClient
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay only needs to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

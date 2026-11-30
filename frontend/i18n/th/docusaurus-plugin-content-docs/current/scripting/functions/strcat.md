@@ -2,7 +2,7 @@
 title: strcat
 sidebar_label: strcat
 description: This function concatenates (joins together) two strings into the destination string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The length of the new destination string.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

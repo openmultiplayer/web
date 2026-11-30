@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: Dodaje novi prilagođen/custom prost model objekta za preuzimanje.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 :::warning
@@ -31,7 +31,7 @@ Dodaje novi prilagođen/custom prost [model objekta](CreateObject) za preuzimanj
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

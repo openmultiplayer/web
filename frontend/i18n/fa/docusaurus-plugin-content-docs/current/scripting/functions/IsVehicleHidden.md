@@ -31,7 +31,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsVehicleHidden(vehicleid))
 {
     // Vehicle is hidden

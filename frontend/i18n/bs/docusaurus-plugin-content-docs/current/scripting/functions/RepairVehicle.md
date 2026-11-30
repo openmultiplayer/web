@@ -21,7 +21,7 @@ U potpunosti popravlja vozilo, uključujući vidljivu štetu (neravnine, udublje
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/repair", cmdtext))

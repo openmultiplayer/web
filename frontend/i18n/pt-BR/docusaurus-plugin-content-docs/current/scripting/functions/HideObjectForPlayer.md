@@ -27,7 +27,7 @@ Esconda um objeto para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()

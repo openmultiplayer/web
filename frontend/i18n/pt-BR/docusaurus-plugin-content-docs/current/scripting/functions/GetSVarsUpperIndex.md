@@ -16,7 +16,7 @@ O conjunto mais alto SVar ID.
 
 ## Exemplos
 
-```c
+```pawn
 // Armazene o índice superior na variável 'SVarUpperIndex' + 1
 new sVarUpperIndex = GetSVarsUpperIndex() + 1;
 

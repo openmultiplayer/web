@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: جاذبه رو برای همه بازیکنا تنظیم می‌کنه.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Set moon-like gravity
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

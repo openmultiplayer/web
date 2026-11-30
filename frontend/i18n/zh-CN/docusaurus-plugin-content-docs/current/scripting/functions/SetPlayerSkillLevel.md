@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // 使玩家使用单手持短管霰弹枪
@@ -30,7 +30,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 重要说明
+## 须知
 
 :::warning
 

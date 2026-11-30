@@ -17,7 +17,7 @@ Dobiva najveći id vozila koji se trenutno koristi na serveru.
 
 ## Primjeri
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // vehicleids počinje sa 1

@@ -1,0 +1,320 @@
+/* Sizes are the mobile launcher's own StyleSheet values, in its 390px-wide layout.
+   Colours are src/constants/theme.ts in the mobile-launcher repo. */
+.fit {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  container-type: size;
+}
+
+.screen {
+  --background: #ffffff;
+  --border: #d5d9e2;
+  --green: #168653;
+  --input: #f3f6fc;
+  --primary: #897af1;
+  --primary-soft: #897af122;
+  --red: #c52e2a;
+  --surface: #f3f6fc;
+  --surface-strong: #e9ecf2;
+  --text: #1a1a1e;
+  --text-muted: #6d7071;
+  --text-secondary: #1a1a1e80;
+  display: flex;
+  width: 390px;
+  /* As tall as the phone's screen, at this width */
+  height: var(--mobile-height, calc(100cqh / tan(atan2(100cqw, 390px))));
+  flex-direction: column;
+  padding: 0 16px;
+  background: var(--background);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  font-size: 15px;
+  line-height: 1.25;
+  text-align: left;
+  transform: scale(var(--mobile-scale, tan(atan2(100cqw, 390px))));
+  transform-origin: 0 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+:global([data-theme="dark"]) .screen {
+  --background: #1a1a1e;
+  --border: #34343c;
+  --green: #7af1aa;
+  --input: #16161a;
+  --primary-soft: #897af126;
+  --red: #eb4034;
+  --surface: #222227;
+  --surface-strong: #303038;
+  --text: #fafafa;
+  --text-muted: #909090;
+  --text-secondary: #ffffff40;
+}
+
+.ellipsis {
+  overflow: hidden;
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.maskIcon {
+  display: inline-block;
+  flex: none;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+/* Android's status bar, around the punch-hole camera */
+.statusBar {
+  display: flex;
+  height: 36px;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 6px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.statusIcons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header {
+  display: flex;
+  min-height: 64px;
+  flex: none;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 0;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.brandCopy {
+  display: grid;
+  min-width: 0;
+}
+
+.brandCopy b {
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.brandCopy span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.iconButton {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  margin-left: 8px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-secondary);
+}
+
+.profile {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.nickname {
+  display: flex;
+  min-height: 48px;
+  flex: 1;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: var(--surface);
+  font-weight: 600;
+}
+
+.placeholder {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.profileBadge {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--text-secondary);
+}
+
+.addButton {
+  display: grid;
+  width: 42px;
+  height: 48px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--primary);
+  color: var(--background);
+}
+
+.tabs {
+  display: flex;
+  height: 48px;
+  flex: none;
+  margin-top: 8px;
+  padding: 4px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--input);
+}
+
+.tab {
+  display: flex;
+  min-width: 88px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
+  border-radius: 9px;
+  color: var(--text-muted);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tabActive {
+  background: var(--surface-strong);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.searchRow {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.search {
+  display: flex;
+  height: 46px;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border-radius: 12px;
+  background: var(--input);
+  color: var(--text-muted);
+}
+
+.filterButton {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-secondary);
+}
+
+.list {
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+  padding-top: 10px;
+}
+
+.item {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+
+.status {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  margin-right: 12px;
+  place-items: center;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--green) 10%, transparent);
+  color: var(--green);
+}
+
+
+
+.itemContent {
+  min-width: 0;
+  flex: 1;
+}
+
+.itemTitle {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 7px;
+  font-weight: 600;
+}
+
+.itemTitle img {
+  flex: none;
+}
+
+.itemMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 7px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+
+.itemMode {
+  flex: 1;
+}
+
+.navBar {
+  display: flex;
+  height: 48px;
+  flex: none;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0 -16px;
+  padding: 0 48px;
+  color: var(--text-muted);
+}

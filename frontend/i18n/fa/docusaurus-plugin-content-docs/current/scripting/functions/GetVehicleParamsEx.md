@@ -30,14 +30,14 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
 	bool:engine, bool:lights, bool:alarm, bool:doors, bool:bonnet, bool:boot, bool:objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 //This would cause all the variable above, to become the status of its subject.
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

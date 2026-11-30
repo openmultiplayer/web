@@ -23,7 +23,7 @@ tags: ["演员"]
 
 ## 示例
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

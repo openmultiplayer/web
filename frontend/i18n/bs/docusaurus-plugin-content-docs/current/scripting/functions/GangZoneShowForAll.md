@@ -22,7 +22,7 @@ Prikazuje gangzonu sa željenom bojom svim igračima.
 
 ## Primjeri
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

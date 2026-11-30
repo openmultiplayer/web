@@ -2,7 +2,7 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: "Exiba o cursor e permita que o jogador selecione um objeto."
-tags: []
+tags: ["player", "object"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/select", true))

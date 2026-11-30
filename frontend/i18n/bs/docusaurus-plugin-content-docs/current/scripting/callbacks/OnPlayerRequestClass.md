@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Pozvano kada igrač promijeni klasu na odabiru klase (i kada se odabir klase prvi put pojavi).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,7 +32,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

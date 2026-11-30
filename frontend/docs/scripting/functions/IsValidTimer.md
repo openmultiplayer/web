@@ -25,7 +25,7 @@ Checks if a timer is valid.
 
 ## Examples
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

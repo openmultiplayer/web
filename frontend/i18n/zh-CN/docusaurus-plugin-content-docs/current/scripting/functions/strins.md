@@ -22,7 +22,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 // 在玩家名称前添加[AFK]标签
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);

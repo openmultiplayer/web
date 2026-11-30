@@ -43,7 +43,7 @@ tags: ["字符串处理"]
 
 ## 示例
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "数值为 %i。", number); // 数值为 42
@@ -55,7 +55,7 @@ format(result, sizeof(result), "这是%s，包含数值%i。", string, number);
 
 <br />
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "你的得分：%d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFF8000FF, string); // 发送橙色消息给玩家
@@ -63,7 +63,7 @@ SendClientMessage(playerid, 0xFF8000FF, string); // 发送橙色消息给玩家
 
 <br />
 
-```c
+```pawn
 new string[32];
 new hour, minute, second;
 gettime(hour, minute, second);
@@ -73,13 +73,13 @@ format(string, sizeof(string), "当前时间：%02d:%02d:%02d", hour, minute, se
 
 <br />
 
-```c
+```pawn
 new string[32];
 format(string, sizeof(string), "43%s的衬衫是黑色。", "%%");
 SendClientMessage(playerid, 0xFF8000FF, string); // 显示"43%的衬衫是黑色"
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 创建一辆Sultan车辆并设置颜色

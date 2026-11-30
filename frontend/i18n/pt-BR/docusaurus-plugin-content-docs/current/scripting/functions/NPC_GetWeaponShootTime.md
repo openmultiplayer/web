@@ -23,7 +23,7 @@ Retorna o tempo de disparo em milissegundos para a arma especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponshoottime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O tempo de filmagem afeta o atraso entre as fotos
 - Valores mais baixos significam taxa de disparo mais rápida

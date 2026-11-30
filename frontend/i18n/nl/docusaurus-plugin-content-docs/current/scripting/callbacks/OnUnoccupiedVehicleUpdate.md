@@ -27,7 +27,7 @@ Wordt altijd als eerste aangeroepen in filterscripts; return **0** blokkeert ook
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Check of het ver bewoog
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 

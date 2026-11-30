@@ -17,7 +17,7 @@ tags: ["class"]
 
 </div>
 
-```c
+```pawn
 printf("Available classes: %d", GetAvailableClasses());
 ```
 

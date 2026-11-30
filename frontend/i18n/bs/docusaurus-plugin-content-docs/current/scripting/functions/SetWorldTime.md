@@ -2,7 +2,7 @@
 title: SetWorldTime
 sidebar_label: SetWorldTime
 description: Postavlja vrijeme svijeta (za sve igrače) na određeni sat.
-tags: []
+tags: ["worldtime"]
 ---
 
 ## Deskripcija
@@ -19,12 +19,12 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi vrijeme na 12 sati (podne)
 SetWorldTime(12);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

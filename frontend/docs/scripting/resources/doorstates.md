@@ -2,6 +2,7 @@
 title: Door States
 sidebar_label: Door States
 description: Information about byte size and its corresponding door state bits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -105,7 +106,7 @@ Static        Doors                    Hood / Trunk
 
 Useful little snippet to avoid working with the bits and bytes too much.
 
-```c
+```pawn
 enum Door
 {
     DOOR_HOOD,
@@ -131,7 +132,7 @@ stock GetDoorState(doorStates, Door:door, DoorState:doorState)
 
 ## Example usage
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -23,7 +23,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponstate ", true, 16))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O estado da arma controla a ação atual da arma do NPC
 - Use [NPC_GetWeaponState](NPC_GetWeaponState) para recuperar o estado atual

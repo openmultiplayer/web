@@ -21,7 +21,7 @@ Provjerava da li je igrač unutar bilo kojeg vozila (kao vozač ili suvozač).
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/invehicle", true) == 0)

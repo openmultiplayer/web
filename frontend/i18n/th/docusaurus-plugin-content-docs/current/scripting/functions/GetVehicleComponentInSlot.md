@@ -20,7 +20,7 @@ The ID of the component installed in the specified slot. Returns **0** if no com
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/myspoiler", cmdtext) && IsPlayerInAnyVehicle(playerid))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

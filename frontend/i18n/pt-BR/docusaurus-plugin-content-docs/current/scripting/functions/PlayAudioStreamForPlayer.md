@@ -28,7 +28,7 @@ Reproduza um 'stream de áudio' para um jogador. Arquivos de áudio normais tamb
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/radio", cmdtext, true) == 0)

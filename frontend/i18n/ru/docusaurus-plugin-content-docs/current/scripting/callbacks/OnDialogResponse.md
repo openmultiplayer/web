@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Этот коллбэк вызывается, когда игрок взаимодействует с диалогом, показанным ему через ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -27,7 +27,7 @@ tags: []
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Макрос ID диалога, с которым будет взаимодействие
 #define DIALOG_RULES 1
 
@@ -55,7 +55,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // В каком-либо месте кода
@@ -92,7 +92,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -153,7 +153,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

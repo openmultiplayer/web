@@ -25,7 +25,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new driverid = GetVehicleDriver(vehicleid);

@@ -22,7 +22,7 @@ tags: ["文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 // 此变量用于存储文本绘图ID
 // 以便在脚本中全局使用
 new Text:gMyTextdraw;
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: Добавляет новую стороннюю модель (скин) игрока для скачивания.
-tags: []
+tags: ["custom skin", "char model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -26,7 +26,7 @@ tags: []
 
 ## Примеры
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddCharModel(305, 20001, "lvpdpc2.dff", "lvpdpc2.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

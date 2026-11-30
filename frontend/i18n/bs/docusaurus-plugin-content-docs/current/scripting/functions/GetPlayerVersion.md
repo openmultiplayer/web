@@ -23,7 +23,7 @@ Verzija klijenta je pohranjena u navedenom nizu.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: Kopirajte bajtove s jedne lokacije na drugu.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ True/tačno pri uspješnom, false/netačno pri grešci.
 
 ## Primjeri
 
-```c
+```pawn
 //Spojite dva stinga s memcpy
 new
     destination[64] = "Ovo je ",

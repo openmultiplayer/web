@@ -2,7 +2,7 @@
 title: ftemp
 sidebar_label: ftemp
 description: Creates a file in the "tmp", "temp" or root directory with random name for reading and writing.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Creates a file in the "tmp", "temp" or root directory with random name for readi
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Create a temporary file stream
 new File:t_handle = ftemp(),
 
@@ -106,7 +106,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

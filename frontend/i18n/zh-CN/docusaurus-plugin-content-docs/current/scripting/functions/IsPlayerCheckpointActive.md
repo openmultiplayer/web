@@ -22,7 +22,7 @@ tags: ["玩家", "检查点"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCheckpointActive(playerid))

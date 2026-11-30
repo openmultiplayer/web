@@ -22,7 +22,7 @@ Ang function na ito ay nagbibigay-daan upang i-set ang mga player ng special act
 
 ## Examples
 
-```c
+```pawn
 if (strcmp(cmd, "/handsup", true) == 0)
 {
     SetPlayerSpecialAction(playerid, SPECIAL_ACTION_HANDSUP);
@@ -30,7 +30,7 @@ if (strcmp(cmd, "/handsup", true) == 0)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

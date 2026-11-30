@@ -1,7 +1,7 @@
 ---
 title: OnEnterExitModShop
 description: Este callback se llama cuando un jugador entra o sale de un taller de modificación.
-tags: []
+tags: ["player"]
 ---
 
 ## Descripción
@@ -20,7 +20,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Si enterexit es 0, esto quiere decir que está saliendo del taller
@@ -32,7 +32,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::warning
 

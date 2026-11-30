@@ -1,6 +1,7 @@
 ---
 title: "Client Commands"
 description: List semua command client.
+tags: ["client", "commands"]
 ---
 
 ## Commands

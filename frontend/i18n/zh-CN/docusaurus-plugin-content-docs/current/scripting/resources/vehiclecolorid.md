@@ -15,7 +15,7 @@ sidebar_label: 车辆颜色ID
 
 ![image2](https://assets.open.mp/assets/images/vehicleColorIds/Ext_vcolours_2013.jpg)
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] = {
     // 原始"data/carcols.dat"颜色数据
     0x000000FF, 0xF5F5F5FF, 0x2A77A1FF, 0x840410FF, 0x263739FF, 0x86446EFF, 0xD78E10FF, 0x4C75B7FF, 0xBDBEC6FF, 0x5E7072FF,

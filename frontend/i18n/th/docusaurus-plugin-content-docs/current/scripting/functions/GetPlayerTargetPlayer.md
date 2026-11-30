@@ -19,7 +19,7 @@ The ID of the target player, or INVALID_PLAYER_ID if none.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Store the ID
@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

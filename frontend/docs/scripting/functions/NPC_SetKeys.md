@@ -24,7 +24,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setkeys ", true, 9))
@@ -72,7 +72,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Keys affect NPC behavior in vehicles and on foot
 - Use NPC_GetKeys to check current key states

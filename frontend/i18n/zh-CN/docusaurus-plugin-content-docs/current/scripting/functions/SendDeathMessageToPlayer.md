@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 向"playerid"发送死亡信息，显示"killerid"因"reason"击杀了"playerid"

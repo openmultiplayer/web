@@ -25,7 +25,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerDeaths[MAX_PLAYERS];
 new PlayerKills[MAX_PLAYERS];
 
@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

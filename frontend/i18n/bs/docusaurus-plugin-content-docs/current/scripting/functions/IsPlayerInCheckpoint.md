@@ -19,7 +19,7 @@ Provjerite je li igrač trenutno u checkpointu/markeru, ovo bi se moglo koristit
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerInCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

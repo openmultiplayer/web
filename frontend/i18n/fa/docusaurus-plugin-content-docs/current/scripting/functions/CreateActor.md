@@ -27,7 +27,7 @@ INVALID_ACTOR_ID (65535) اگر به حد مجاز بازیگر (1000) رسید�
 
 ## مثال‌ها
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

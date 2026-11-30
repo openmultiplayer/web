@@ -2,6 +2,7 @@
 title: Tipos de Informação de Veículo
 sidebar_label: Tipos de Informação de Veículo
 description: Constantes de tipos de informação de veículo.
+tags: ["vehicle"]
 ---
 
 :::info

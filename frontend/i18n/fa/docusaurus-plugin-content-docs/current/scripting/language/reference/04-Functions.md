@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # توابع
 
 ---
@@ -10,7 +14,7 @@ statement return نتیجه تابع رو تنظیم می‌کنه. مثلاً،
 
 فهرست: تابع sum
 
-```c
+```pawn
 
 sum(a, b)
 return a + b
@@ -23,7 +27,7 @@ return a + b
 
 فهرست: تابع leapyear
 
-```c
+```pawn
 
 leapyear(y)
 return y % 4 == 0 && y % 100 != 0 || y % 400 == 0
@@ -36,7 +40,7 @@ return y % 4 == 0 && y % 100 != 0 || y % 400 == 0
 
 فهرست: تابع power (به توان رساندن)
 
-```c
+```pawn
 
 power(x, y)
 {
@@ -66,7 +70,7 @@ power(x, y)
 
 فهرست: faculty.p
 
-```c
+```pawn
 
 /* Calculation of the faculty of a value */
 
@@ -99,7 +103,7 @@ faculty(n)
 
 فهرست: تابع swap
 
-```c
+```pawn
 
 swap(&a, &b)
 {
@@ -116,7 +120,7 @@ swap(&a, &b)
 
 فهرست: تابع addvector
 
-```c
+```pawn
 
 addvector(a[], const b[], size)
 {
@@ -134,7 +138,7 @@ snippet زیر addvector رو صدا می‌زنه تا پنج رو به هر el
 
 فهرست: استفاده از addvector
 
-```c
+```pawn
 
 new vect[3] = { 1, 2, 3 }
 
@@ -164,7 +168,7 @@ syntax استاندارد برای فراخوانی یک تابع اینه که 
 
 فهرست: برنامه مثال برای تابع power
 
-```c
+```pawn
 
 main()
 {
@@ -220,7 +224,7 @@ syntax بدون پرانتز دور لیست پارامتر "procedure call" syn
 
 فهرست: تابع weekday
 
-```c
+```pawn
 
 weekday(month, day, year)
 {
@@ -238,7 +242,7 @@ weekday(month, day, year)
 
 فهرست: استفاده از weekday —positional parameter ها
 
-```c
+```pawn
 
 new wkday1 = weekday( .month = 12, .day = 31, .year = 1999)
 
@@ -262,7 +266,7 @@ new wkday3 = weekday( .year = 1999, .month = 12, .day = 31)
 
 فهرست: تابع increment —مقادیر پیش‌فرض
 
-```c
+```pawn
 
 increment(&value, incr=1) value += incr
 
@@ -272,7 +276,7 @@ increment(&value, incr=1) value += incr
 
 فهرست: استفاده از increment
 
-```c
+```pawn
 
 increment(a)
 increment(a, _)
@@ -284,7 +288,7 @@ increment(a, 1)
 
 فهرست: تابع divmod —مقادیر پیش‌فرض برای reference parameter ها
 
-```c
+```pawn
 
 divmod(a, b, &quotient=0, &remainder=0)
 {
@@ -298,7 +302,7 @@ divmod(a, b, &quotient=0, &remainder=0)
 
 فهرست: استفاده از divmod
 
-```c
+```pawn
 
 new p, q
 
@@ -314,7 +318,7 @@ divmod 10, 3, p, q
 
 فهرست: تابع print error
 
-```c
+```pawn
 
 print_error(const message[], const title[] = "Error: ")
 {
@@ -329,7 +333,7 @@ print_error(const message[], const title[] = "Error: ")
 
 فهرست: تابع addvector، بازنگری شده
 
-```c
+```pawn
 
 addvector(a[], const b[] = {1, 1, 1}, size = 3)
 {
@@ -353,7 +357,7 @@ addvector(a[], const b[] = {1, 1, 1}, size = 3)
 
 فهرست: randlist.p
 
-```c
+```pawn
 
 main()
 {
@@ -421,7 +425,7 @@ InSeries(Series[], Value, Top = sizeof Series)
 
 فهرست: تابع sqroot —tag های قوی
 
-```c
+```pawn
 
 Fixed: sqroot(Fixed: value)
 {
@@ -448,7 +452,7 @@ Fixed: sqroot(Fixed: value)
 
 فهرست: تابع intersection
 
-```c
+```pawn
 
 intersection(dest[rectangle], const src1[rectangle], const src2[rectangle])
 {
@@ -490,7 +494,7 @@ intersection(dest[rectangle], const src1[rectangle], const src2[rectangle])
 
 فهرست: تابع sum، بازنگری شده
 
-```c
+```pawn
 
 sum(...)
 {
@@ -506,7 +510,7 @@ sum(...)
 
 فهرست: استفاده از تابع sum
 
-```c
+```pawn
 
 new v = sum(1, 2, 3, 4, 5)
 
@@ -556,7 +560,7 @@ new v = sum(1, 2, 3, 4, 5)
 
 فهرست: hanoi.p
 
-```c
+```pawn
 
 /* The Towers of Hanoi, a game solved through recursion */
 
@@ -626,7 +630,7 @@ State classifier ها در forward declaration ها نادیده گرفته می
 
 فهرست: تابع onkey
 
-```c
+```pawn
 
 public onkey(keycode)
 {
@@ -648,7 +652,7 @@ public onkey(keycode)
 
 فهرست: تابع @onkey
 
-```c
+```pawn
 
 @onkey(keycode)
     return key=='~' ? 160 : key
@@ -691,7 +695,7 @@ attribute static می‌تونه با attribute "stock" ترکیب بشه.
 
 مثال‌ها:
 
-```c
+```pawn
 
 native getparam(a[], b[], size)
 
@@ -703,7 +707,7 @@ native openfile(const name[])
 
 نام‌های "getparam"، "multiply_matrix" و "openfile" نام‌های داخلی توابع native هستن؛ اینها نام‌هایی هستن که توابع در برنامه pawn باهاشون شناخته می‌شن. به صورت اختیاری، می‌تونی یک نام خارجی هم برای تابع native تنظیم کنی، که نام تابع همونطور که "host application" می‌شناسه‌اش هست. برای این کار، یک علامت مساوی به function prototype اضافه کن و بعدش نام خارجی. مثلاً:
 
-```c
+```pawn
 
 native getparam(a[], b[], size) = host_getparam
 
@@ -713,7 +717,7 @@ native multiply_matrix(a[], b[], size) = mtx_mul
 
 وقتی یک تابع native آرایه برمی‌گردونه، ابعاد و اندازه آرایه باید صریحاً اعلان بشه. مشخصات آرایه بین نام تابع و لیست پارامتر قرار می‌گیره. مثلاً:
 
-```c
+```pawn
 
 enum rect { left, top, right, bottom }
 native intersect[rect](src1[rect], src2[rect])
@@ -742,7 +746,7 @@ Tags: 68 معنی یک مقدار در یک cell به application خاص بست�
 
 فهرست: ones.p
 
-```c
+```pawn
 
 forward ones: operator+(ones: a, ones: b)
 forward ones: operator-(ones: a, ones: b)
@@ -856,7 +860,7 @@ Parser عملگرهای جابه‌جایی ("+", "\*", "==", و "!=") رو تش
 
 فهرست: تابع native operator+
 
-```c
+```pawn
 
 native Float: operator+(Float: val, Float: val) = float_add
 
@@ -866,7 +870,7 @@ native Float: operator+(Float: val, Float: val) = float_add
 
 فهرست: تابع operator=
 
-```c
+```pawn
 
 ones: operator=(a)
 
@@ -900,7 +904,7 @@ pawn فقط پشتیبانی ذاتی برای محاسبات integer داره (
 
 pawn parser پشتیبانی برای مقادیر literal با بخش کسری داره، که اونها رو "اعداد rational" می‌نامه. پشتیبانی برای literal های rational باید صریحاً با یک #pragma فعال بشه. #pragma نشون می‌ده که اعداد rational چطور باید ذخیره بشن —floating point یا fixed point. برای مقادیر rational fixed point، #pragma همچنین دقت رو در decimal ها مشخص می‌کنه. دو مثال برای #pragma:
 
-```c
+```pawn
 
 #pragma rational Float /* floating point format */
 #pragma rational Fixed(3) /* fixed point, with 3 decimals */
@@ -919,7 +923,7 @@ pawn parser پشتیبانی برای مقادیر literal با بخش کسری 
 
 include file † برای محاسبات fixed point شامل تعریف‌هایی مثل اینه:
 
-```c
+```pawn
 
 native Fixed: operator*(Fixed: val1, Fixed: val2) = fmul
 native Fixed: operator/(Fixed: val1, Fixed: val2) = fdiv
@@ -930,7 +934,7 @@ native Fixed: operator/(Fixed: val1, Fixed: val2) = fdiv
 
 یک عملگر native تعریف شده توسط کاربر دیگه برای تبدیل خودکار یک integer به fixed point راحته، اگر به متغیری با tag "Fixed:" assign بشه:
 
-```c
+```pawn
 
 native Fixed: operator=(oper) = fixed
 
@@ -944,7 +948,7 @@ native Fixed: operator=(oper) = fixed
 
 فهرست: عملگرهای جمعی، جابه‌جایی و غیرجابه‌جایی
 
-```c
+```pawn
 
 stock Fixed: operator+(Fixed: val1, val2)
     return val1 + fixed(val2)
@@ -963,7 +967,7 @@ stock Fixed: operator-(val1, Fixed: val2)
 
 فهرست: عملگرهای ممنوع روی مقادیر fixed point
 
-```c
+```pawn
 
 forward Fixed: operator%(Fixed: val1, Fixed: val2)
 forward Fixed: operator%(Fixed: val1, val2)

@@ -21,7 +21,7 @@ tags: ["sqlite"]
 
 ## مثال‌ها
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -65,7 +65,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

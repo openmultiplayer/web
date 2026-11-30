@@ -25,7 +25,7 @@ Retorna `true` se as chaves foram recuperadas com sucesso, caso contrário, `fal
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Todos os parâmetros exceto npcid são passados por referência e serão modificados
 - Os estados-chave são armazenados como sinalizadores de bits

@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Callback ini terpanggil ketika memuat gamemode.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Deskripsi
@@ -17,7 +17,7 @@ Selalu terpanggil pertama di gamemode.
 
 ## Contoh
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Mode Game berhasil dimuat");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::tip
 

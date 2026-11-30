@@ -23,7 +23,7 @@ Sets a player textdraw 2D preview sprite of a specified model ID.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new PlayerText:textdraw;
 
 public OnPlayerConnect(playerid)
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

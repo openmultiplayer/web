@@ -2,7 +2,7 @@
 title: GetPVarInt
 sidebar_label: GetPVarInt
 description: Dobiva vrijednost cijelog broja varijable igrača.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Cjelobrojna vrijednost navedene varijable igrača. I dalje će vraćati **0** ak
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     printf("money: %d", GetPVarInt(playerid, "money")); // dobij sačuvanu vrijednost ('money')
@@ -29,7 +29,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

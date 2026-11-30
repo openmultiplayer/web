@@ -22,7 +22,7 @@ Verifica se existe um objeto com o ID fornecido.
 
 ## Exemplos
 
-```c
+```pawn
 new objectid;
 
 public OnGameModeInit()
@@ -40,7 +40,7 @@ public OnGameModeExit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

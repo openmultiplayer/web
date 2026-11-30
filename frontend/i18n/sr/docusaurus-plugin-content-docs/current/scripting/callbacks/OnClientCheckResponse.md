@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Ова повратна функција се позива када се заврши SendClientCheck захтев.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Опис
@@ -22,7 +22,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,7 +39,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

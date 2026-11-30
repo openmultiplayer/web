@@ -22,7 +22,7 @@ tags: ["gangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnGameModeInit()
              MinY
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

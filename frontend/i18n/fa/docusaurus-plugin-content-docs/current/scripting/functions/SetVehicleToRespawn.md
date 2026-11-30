@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // hame vehicleha ro respawn mikone
 for (new i = 1; i < MAX_VEHICLES; i++)
 {

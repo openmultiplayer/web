@@ -21,7 +21,7 @@ O resultado de 'valor' elevado à potência de 'expoente'.
 
 ## Exemplos
 
-```c
+```pawn
 printf("2 to the power of 8 is %.1f", floatpower(2.0, 8.0));
 // Resultado: 256.0
 ```

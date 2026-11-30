@@ -2,6 +2,7 @@
 title: "Endereços de Crash"
 sidebar_label: "Endereços de Crash"
 description: Guia de endereços comuns de crash.
+tags: ["client", "troubleshooting", "crash"]
 ---
 
 A lista abaixo contém alguns endereços comuns de crash que você pode usar para ajudar a rastrear o problema e evitar que ele ocorra no futuro. Na maioria dos casos, crashes do cliente ocorrem devido a um problema no script. Entretanto, vale mencionar que o SA-MP está bastante estável atualmente.

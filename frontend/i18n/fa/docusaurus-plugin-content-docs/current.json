@@ -32,5 +32,137 @@
   "version.label": {
     "message": "بعدی",
     "description": "The label for version current"
+  },
+  "sidebar.docsSidebar.category.resources.ids": {
+    "message": "شناسه‌ها و مدل‌ها",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.player": {
+    "message": "بازیکن",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.vehicles": {
+    "message": "وسایل نقلیه",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.world": {
+    "message": "اشیا و جهان",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.text": {
+    "message": "متن و رنگ‌ها",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.server": {
+    "message": "سرور و اسکریپت‌نویسی",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.player": {
+    "message": "بازیکن",
+    "description": "The label for the Player group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.npcs": {
+    "message": "NPCها",
+    "description": "The label for the NPCs group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.vehicles": {
+    "message": "وسایل نقلیه",
+    "description": "The label for the Vehicles group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.actors": {
+    "message": "بازیگرها",
+    "description": "The label for the Actors group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.objects": {
+    "message": "اشیا",
+    "description": "The label for the Objects group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.textdraws": {
+    "message": "تکست‌دراها و منوها",
+    "description": "The label for the Textdraws and menus group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.world": {
+    "message": "جهان",
+    "description": "The label for the World group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.server": {
+    "message": "سرور",
+    "description": "The label for the Server group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.strings": {
+    "message": "رشته‌ها",
+    "description": "The label for the Strings group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.files": {
+    "message": "فایل‌ها و پایگاه‌داده",
+    "description": "The label for the Files and databases group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.other": {
+    "message": "سایر",
+    "description": "The label for the Other group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.player": {
+    "message": "بازیکن",
+    "description": "The label for the Player group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.npcs": {
+    "message": "NPCها",
+    "description": "The label for the NPCs group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.vehicles": {
+    "message": "وسایل نقلیه",
+    "description": "The label for the Vehicles group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.actors": {
+    "message": "بازیگرها",
+    "description": "The label for the Actors group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.objects": {
+    "message": "اشیا",
+    "description": "The label for the Objects group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.textdraws": {
+    "message": "تکست‌دراها و منوها",
+    "description": "The label for the Textdraws and menus group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.world": {
+    "message": "جهان",
+    "description": "The label for the World group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.server": {
+    "message": "سرور",
+    "description": "The label for the Server group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.strings": {
+    "message": "رشته‌ها",
+    "description": "The label for the Strings group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.files": {
+    "message": "فایل‌ها و پایگاه‌داده",
+    "description": "The label for the Files and databases group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.other": {
+    "message": "سایر",
+    "description": "The label for the Other group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.other": {
+    "message": "سایر",
+    "description": "The label for the Other group of Scripting → Resources in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.maths": {
+    "message": "ریاضی",
+    "description": "The label for the Maths group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.maths": {
+    "message": "ریاضی",
+    "description": "The label for the Maths group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.core": {
+    "message": "هسته",
+    "description": "The label for the Core group (Pawn built-ins) of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.core": {
+    "message": "هسته",
+    "description": "The label for the Core group (Pawn built-ins) of Scripting → Callbacks in the docs sidebar"
   }
 }

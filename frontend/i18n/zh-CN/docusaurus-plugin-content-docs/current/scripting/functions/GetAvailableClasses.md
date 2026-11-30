@@ -13,7 +13,7 @@ tags: ["职业"]
 
 ## 示例代码
 
-```c
+```pawn
 printf("可用职业数量: %d", GetAvailableClasses());  // 输出已定义职业总数
 ```
 

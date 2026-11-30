@@ -22,7 +22,7 @@ tags: ["npc", "武器", "子弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/toggleinfiniteammo", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 启用时，NPC 永远不会耗尽弹药
 - 这会影响 NPC 使用的所有武器

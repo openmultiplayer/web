@@ -22,7 +22,7 @@ Dodaje „komponent” (część tuningową) do pojazdu. Listę komponentów zna
 
 ## Przykłady
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

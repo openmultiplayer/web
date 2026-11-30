@@ -23,7 +23,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -33,7 +33,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

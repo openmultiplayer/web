@@ -25,7 +25,7 @@ tags: ["npc", "伤害"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     // 仅通知追踪此 NPC 的玩家
@@ -44,7 +44,7 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调在伤害实际应用到玩家之前调用
 - 返回 `false` 将阻止伤害生效

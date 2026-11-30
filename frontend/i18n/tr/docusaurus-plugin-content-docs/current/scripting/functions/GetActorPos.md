@@ -28,7 +28,7 @@ Aktörün XYZ değeri oluşturulan değişkenlerde saklanır.
 
 ## Örnekler
 
-```c
+```pawn
 new Float:x, Float:y, Float:z; // Herhangi bir yere aktörün koordinat değerlerinin saklanacağı değişkenleri tanıtıyoruz.
 GetActorPos(actorid, x, y, z);
 ```

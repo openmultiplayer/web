@@ -27,7 +27,7 @@ tags: ["menu"]
 
 </div>
 
-```c
+```pawn
 new Float:x, Float:y;
 GetMenuPos(menuid, x, y);
 ```

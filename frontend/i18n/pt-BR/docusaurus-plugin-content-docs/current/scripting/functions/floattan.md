@@ -21,7 +21,7 @@ A tangente do valor inserido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The tangent from 30° is %.0f", floattan(30.0, degrees));
@@ -29,7 +29,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

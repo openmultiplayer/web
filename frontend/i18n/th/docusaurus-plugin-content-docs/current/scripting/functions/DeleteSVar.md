@@ -2,7 +2,7 @@
 title: DeleteSVar
 sidebar_label: DeleteSVar
 description: Deletes a previously set server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Deletes a previously set server variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // Later on, when the variable is no longer needed...
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

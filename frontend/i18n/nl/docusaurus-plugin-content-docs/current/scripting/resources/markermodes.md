@@ -1,6 +1,7 @@
 ---
 title: "Markermodi"
 sidebar_label: "Markermodi"
+tags: ["player", "nametag"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: OnPlayerClickMap
 sidebar_label: OnPlayerClickMap
 description: OnPlayerClickMap est appelé quand un joueur place un point (clic droit) sur la map dans le menu pause.
-tags: [player, ClickMap, Map, target, waypoint]
+tags: ["player"]
 ---
 
 ## Paramètres
@@ -22,7 +22,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -31,7 +31,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Notes
+## Bon à savoir
 
 :::note
 

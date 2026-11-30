@@ -2,6 +2,7 @@
 title: "Noțiuni de bază: Variabile"
 sidebar_label: "Noțiuni de bază: Variabile"
 description: Un ghid pentru începători pentru variabilele din Pawn
+tags: ["pawn", "language"]
 ---
 
 ## Variabile
@@ -14,7 +15,7 @@ Motivul pentru care variabilele sunt atât de importante se datorează faptului 
 
 Urmează sintaxa pentru declarația variabilă:
 
-```c
+```pawn
 // Creating (more appropriately, 'declaring') a variable named 'myVariable
 
 new myVariable;
@@ -26,7 +27,7 @@ new myVariable;
 
 Sintaxa declarației poate fi mai bine înțeleasă examinând câteva exemple:
 
-```c
+```pawn
 new var;
 new ammo;
 new score;
@@ -36,13 +37,13 @@ new topScore;
 
 Fiecare dintre variabilele definite mai sus are o valoare implicită, care este zero. Există diferite moduri de atribuire a valorilor unei variabile. O metodă este atribuirea directă a unei variabile în timp ce este declarată:
 
-```c
+```pawn
 new letters = 25;
 ```
 
 În exemplul de mai sus, este declarată o variabilă numită 'litere', cu o valoare de 25. Veți observa un semn egal care este un simplu Operator de atribuire care poate fi utilizat pentru atribuirea de valori variabilelor. Evaluează expresia din dreapta și atribuie valoarea rezultată variabilei la care se face referire în partea stângă. În afară de atribuirea valorilor direct la declarație, o puteți face și în părțile ulterioare ale codului:
 
-```c
+```pawn
 new letters;
 
 letters = 25;
@@ -52,7 +53,7 @@ letters = 25;
 
 Modificarea valorii unei variabile este posibilă numai dacă partea codului în care faceți referire la variabilă se află în sfera acelei variabile. Domeniul de aplicare al unei variabile depinde de blocul de cod sau poziția în care a fost declarată variabila respectivă. De exemplu, o variabilă declarată în afara oricărui bloc de cod, de obicei la începutul scriptului, are un domeniu 'Global' și poate fi accesată de oriunde din script:
 
-```c
+```pawn
 #include <a_samp>
 
 new g_var = 5;
@@ -84,7 +85,7 @@ public OnPlayerConnect(playerid)
 
 În afară de variabilele 'globale' (cu scop), există variabile 'locale' sau 'private' care pot fi accesate numai din interiorul blocului de cod unde au fost declarate.
 
-```c
+```pawn
 #include <a_samp>
 
 public OnFilterScriptInit()
@@ -108,7 +109,7 @@ Dacă încercați să compilați codul de mai sus, compilatorul va afișa o eroa
 
 Un lucru important de remarcat este că nu puteți declara variabile cu aceleași nume dacă scopurile lor intercedează. De exemplu, dacă aveți deja o variabilă numită 'scor' pe un domeniu global, nu puteți crea o altă variabilă numită 'punctaj' pe domeniul global, precum și una locală, iar acest lucru este valabil și pentru invers (dacă au deja o variabilă locală, evitați declararea unei variabile globale cu același nume).
 
-```c
+```pawn
 #include <a_samp>
 
 new g_score;
@@ -131,7 +132,7 @@ Acum că știți cum să declarați variabile, trebuie să cunoașteți regulile
 
 #### Exemple:
 
-```c
+```pawn
 new new; // Incorrect: Using a reserved word
 new _new; // Correct
 
@@ -150,7 +151,7 @@ new Internet; // Correct
 
 După aceea, acum să analizăm câteva exemple despre ce tipuri de date pot fi stocate în variabilă și cum:
 
-```c
+```pawn
 new letter = 'M';
 
 
@@ -173,7 +174,7 @@ new sentence = "This is a sentence";
 
 O variabilă este capabilă să dețină un caracter, valoare întreagă, booleană (adevărată sau falsă) și o valoare float (valoare zecimală). Comentariile din codul de mai sus arată că stocarea unui șir într-o variabilă duce la o eroare (deoarece șirurile pot fi stocate numai în _Arrays_). În afară de aceasta, atribuirea unei valori float unei variabile va duce la un avertisment al compilatorului, care poate fi evitat prin adăugarea de 'etichete'. Fără etichete adecvate, scriptul va afișa avertismente la compilare, dar va fi executabil. Etichetele spun compilatorului despre tipul de date care este destinat să fie stocat în variabilă, care la rândul nostru ne informează sub formă de erori sau avertisment dacă facem o greșeală de rupere a programului în cod. Exemplu de etichete:
 
-```c
+```pawn
 new decimalValue = 1.0; // Incorrect
 new bool: decimalValue = 1.0 // Incorrect
 new Float: decimalValue = 1.0; // Correct
@@ -187,7 +188,7 @@ Utilizarea etichetelor corecte este importantă pentru a evita orice erori sau e
 
 Pawnul fiind un limbaj fără tip ne permite să stocăm diferite tipuri de date în aceeași variabilă, care poate fi utilă în unele cazuri și supărătoare în altele, dar o astfel de utilizare a variabilelor nu este recomandată.
 
-```c
+```pawn
 #include <a_samp>
 
 public OnFilterScriptInit()

@@ -18,7 +18,7 @@ tags: ["npc", "回放", "录制"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCPlaybackStart(npcid, recordid)
 {
     printf("[NPC] NPC %d 开始回放（录制：%d）", npcid, recordid);
@@ -38,7 +38,7 @@ public OnNPCPlaybackStart(npcid, recordid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 `NPC_StartPlayback` 成功执行时立即调用此回调
 - `recordid` 对应已加载的录制文件

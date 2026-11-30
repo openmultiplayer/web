@@ -21,7 +21,7 @@ Returns the skin/model ID of the NPC, or -1 if invalid.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkskin", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the current skin/model the NPC is using
 - Use [NPC_SetSkin](NPC_SetSkin) to change the NPC's skin

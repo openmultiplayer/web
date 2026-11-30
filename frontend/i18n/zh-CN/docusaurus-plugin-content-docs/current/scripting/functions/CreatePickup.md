@@ -24,7 +24,7 @@ tags: ["拾取物"]
 
 ## 应用示例
 
-```c
+```pawn
 new pickup_Armour; // 创建变量存储拾取物ID
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ DestroyPickup(pickup_Armour); // 使用ID销毁拾取物
 pickup_Armour = 0; // 重置变量避免冲突
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

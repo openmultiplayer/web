@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // 玩家生成时将其队伍设为4
@@ -29,7 +29,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

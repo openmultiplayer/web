@@ -2,6 +2,7 @@
 title: Przyczyń się do rozwoju
 sidebar_label: Przyczyń się do rozwoju
 description: Jak wnieść swój wkład do SA-MP Wiki i dokumentacji open.mp.
+tags: ["contributing", "documentation"]
 ---
 
 Kod źródłowy tej dokumentacji jest dostępny dla każdego, kto chce wnieść jakiekolwiek zmiany! Wszystko czego potrzebujesz to konto na [GitHubie](https://github.com) i trochę wolnego czasu. Nie musisz znać obsługi systemu Git, wszystko możesz zrobić przez wersję przeglądarkową!

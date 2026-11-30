@@ -22,7 +22,7 @@ O veículo ID do veículo que o jogador está olhando. `INVALID_VEHICLE_ID` se n
 
 ## Exemplos
 
-```c
+```pawn
 new globalVehicleID;
 
 public OnGameModeInit()
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

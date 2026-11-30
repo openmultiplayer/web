@@ -22,7 +22,7 @@ This function returns **true** if the pickup is streamed in for the player, or *
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

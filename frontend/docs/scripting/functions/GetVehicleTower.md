@@ -25,7 +25,7 @@ The vehicle ID of the cab or **0** if no cab is attached.
 
 ## Examples
 
-```c
+```pawn
 new cabId = GetVehicleTower(vehicleid);
 ```
 

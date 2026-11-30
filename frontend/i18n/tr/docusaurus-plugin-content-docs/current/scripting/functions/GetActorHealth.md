@@ -26,7 +26,7 @@ Aktörün can değerini çekin.
 
 ## Örnekler
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

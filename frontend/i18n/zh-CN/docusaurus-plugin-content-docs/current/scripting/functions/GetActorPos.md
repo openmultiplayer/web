@@ -28,7 +28,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

@@ -20,7 +20,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 以"只写"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 
 <br />
 
-```c
+```pawn
 // 以"读写"模式打开"file.txt"
 new File:handle = fopen("file.txt");
 
@@ -78,7 +78,7 @@ else
 
 <br />
 
-```c
+```pawn
 // 以"追加"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_append);
 
@@ -98,7 +98,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

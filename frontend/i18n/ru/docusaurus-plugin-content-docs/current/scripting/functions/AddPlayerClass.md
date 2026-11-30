@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Добавляет класс в выбор классов.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Описание
@@ -31,7 +31,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Игроки смогут выбрать появиться со скином 0 (CJ) или со скином 1 (The Truth).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

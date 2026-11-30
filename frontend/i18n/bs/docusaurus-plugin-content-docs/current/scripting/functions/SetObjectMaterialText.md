@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: Zamijeni teksturu objekta sa tekstom.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -30,7 +30,7 @@ Zamijeni teksturu objekta sa tekstom.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new objectId = CreateObject(19353, 0, 0, 10, 0.0, 0.0, 90.0); // kreiraj objekat
@@ -41,7 +41,7 @@ if (strcmp("/text", cmdtext, true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

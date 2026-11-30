@@ -24,7 +24,7 @@ tags: ["玩家", "帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerClickPlayerGangZone(playerid, zoneid)
 {
     new string[128];

@@ -23,7 +23,7 @@ Altere a cor primária e secundária de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Muda a cor primária para preto e a cor secundária para branco.
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

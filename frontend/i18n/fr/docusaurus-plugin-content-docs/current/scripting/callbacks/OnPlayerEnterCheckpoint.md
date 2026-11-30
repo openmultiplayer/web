@@ -19,7 +19,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 // Dans cet exemple, un checkpoint est créé pour un joueur lorsqu'il spawn,
 // lequel va faire spawn un véhicule et ensuite disparaître.
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

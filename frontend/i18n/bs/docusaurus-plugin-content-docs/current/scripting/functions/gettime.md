@@ -2,7 +2,7 @@
 title: gettime
 sidebar_label: gettime
 description: Dobij trenutno vrijeme servera koje će biti pohranjeno u varijablama &hour, &minute and &second.
-tags: []
+tags: ["time"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Sama funkcija vraća [Unix vremensku oznaku](https://en.wikipedia.org/wiki/Unix_
 
 ## Primjeri
 
-```c
+```pawn
 new
     hours,
     minutes,
@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", hours, minutes, seconds);
 printf("Sekunde od ponoći 1. januara 1970: %d", timestamp);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

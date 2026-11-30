@@ -19,7 +19,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[4] = "250";
 new iValue = strval(string); // iValue حالا ۲۵۰ است
 ```

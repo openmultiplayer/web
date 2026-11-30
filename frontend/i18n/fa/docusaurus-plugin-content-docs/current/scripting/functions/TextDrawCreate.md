@@ -24,7 +24,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // این متغیر برای ذخیره شناسه textdraw استفاده می‌شود
 // تا بتوانیم در سراسر اسکریپت از آن استفاده کنیم
 new Text:gMyTextdraw;
@@ -45,7 +45,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

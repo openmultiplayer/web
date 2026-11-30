@@ -21,7 +21,7 @@ Ang index ng row kung saan idinagdag ang item na ito.
 
 ## Examples
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

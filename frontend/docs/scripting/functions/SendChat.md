@@ -2,7 +2,7 @@
 title: SendChat
 sidebar_label: SendChat
 description: This will send a player text by the bot, just like using SendPlayerMessageToAll, but this function is to be used inside the NPC scripts.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning
@@ -21,7 +21,7 @@ This will send a player text by the bot, just like using [SendPlayerMessageToAll
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid)
 {
     new string[80], name[MAX_PLAYER_NAME];

@@ -21,7 +21,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,7 +30,7 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

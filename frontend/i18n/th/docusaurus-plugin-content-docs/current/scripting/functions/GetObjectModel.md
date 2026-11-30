@@ -2,7 +2,7 @@
 title: GetObjectModel
 sidebar_label: GetObjectModel
 description: Get the model ID of an object (CreateObject).
-tags: []
+tags: ["object"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The model ID of the object. **-1** if object does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new objectid = CreateObject(1234, 0, 0, 0, 0, 0, 0);
 new modelid = GetObjectModel(objectid);
 ```

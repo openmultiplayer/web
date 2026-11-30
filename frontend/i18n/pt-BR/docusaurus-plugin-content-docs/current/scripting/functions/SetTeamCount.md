@@ -2,7 +2,7 @@
 title: SetTeamCount
 sidebar_label: SetTeamCount
 description: "Esta função é usada para alterar a quantidade de times usados no modo de jogo."
-tags: []
+tags: ["player", "team"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Usamos equipes 18 neste modo Team-Deathmatch, defina-o;

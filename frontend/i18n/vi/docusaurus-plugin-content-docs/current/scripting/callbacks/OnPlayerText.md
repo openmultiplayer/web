@@ -20,7 +20,7 @@ Nó luôn được gọi đầu tiên trong filterscripts nên trả về **0** 
 
 ## Ví dụ
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

@@ -15,7 +15,7 @@ This function always returns **true**. It cannot fail to execute.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ManualVehicleEngineAndLights();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

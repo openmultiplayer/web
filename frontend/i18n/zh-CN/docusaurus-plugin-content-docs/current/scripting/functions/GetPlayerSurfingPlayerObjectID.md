@@ -21,7 +21,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例
 
-```c
+```pawn
 /* 当玩家在聊天框中输入 'objectsurfing' 时触发 */
 public OnPlayerText(playerid, text[])
 {

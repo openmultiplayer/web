@@ -31,7 +31,7 @@ tags: ["player", "class"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // بازیکن‌ها می‌توانند با اسکین CJ (0) یا اسکین The Truth (1) spawn شوند.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

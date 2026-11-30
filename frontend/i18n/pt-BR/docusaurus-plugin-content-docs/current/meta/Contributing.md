@@ -2,6 +2,7 @@
 title: Contribuição
 sidebar_label: Contribuição
 description: Como contribuir com SA-MP Wiki e a documentação open.mp.
+tags: ["contributing", "documentation"]
 ---
 
 Esta documentação está aberta para qualquer um contribuir para seu desenvolvimento e aperfeiçoamento! Tudo que você precisa é uma conta no [GitHub](https://github.com) e algum tempo livre. Você inclusive não necessita ter conhecimentos de Git, podendo fazer tudo pela interface da web.

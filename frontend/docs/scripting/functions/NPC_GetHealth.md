@@ -21,7 +21,7 @@ Returns the NPC's health as a float value.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkhealth", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Health values typically range from 0.0 to 100.0
 - An NPC with 0.0 health is considered dead

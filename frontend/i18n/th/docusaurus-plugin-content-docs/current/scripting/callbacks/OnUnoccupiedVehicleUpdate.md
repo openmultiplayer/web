@@ -27,7 +27,7 @@ It is always called first in filterscripts so returning **0** there also blocks 
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Check if it moved far
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

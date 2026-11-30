@@ -22,7 +22,7 @@ Postavite rezultat (score) igrača. Rezultati igrača prikazuju se na scoreboard
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Dodaj 1 na rezultat (score) ubice. Moramo provjeriti da li je validan prvo.

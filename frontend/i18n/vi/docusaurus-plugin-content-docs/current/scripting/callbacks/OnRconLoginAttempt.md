@@ -20,7 +20,7 @@ Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // Nếu mật khẩu không chính xác
@@ -50,7 +50,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 :::note
 

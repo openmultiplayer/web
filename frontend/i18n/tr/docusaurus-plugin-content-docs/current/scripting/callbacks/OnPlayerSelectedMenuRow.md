@@ -20,7 +20,7 @@ Oyun modunda her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

@@ -23,7 +23,7 @@ tags: ["物体"]
 
 ## 示例
 
-```c
+```pawn
 if (HasObjectCameraCollision(objectid))
 {
     printf("物体 %d 视角碰撞状态: 已启用", objectid);

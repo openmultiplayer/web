@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new colour = GetDefaultPlayerColour(playerid);  // 获取玩家的默认颜色
 ```
 

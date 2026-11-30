@@ -18,7 +18,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, 1); // descongela al jugador cuando este sale de un menú

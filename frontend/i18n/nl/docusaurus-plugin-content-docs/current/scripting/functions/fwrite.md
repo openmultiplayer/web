@@ -20,7 +20,7 @@ De lengte van de geschreven string (integer).
 
 ## Voorbeeld
 
-```c
+```pawn
 new File:handle = fopen("file.txt", io_append);
 if (handle)
 {

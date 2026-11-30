@@ -17,19 +17,19 @@ description: "关于Pawn源码通用命名规范及其他代码风格要素的�
 
 语句是命令式指示宿主程序执行操作的代码单元，由可产生结果的合法代码构成。
 
-```c
+```pawn
 a = b + c;
 ```
 
 这是由变量赋值操作组成的语句，其右侧使用了[表达式](#表达式expression)。
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 这是调用函数并传递参数的语句。
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +39,7 @@ x + 8
 
 由大括号包裹的多个语句集合。
 
-```c
+```pawn
 {
     new message[] = "hi!";
     print(message);
@@ -48,7 +48,7 @@ x + 8
 
 包含两个语句的复合语句。
 
-```c
+```pawn
 if (a == b)
 {
     print("hello!");
@@ -57,7 +57,7 @@ if (a == b)
 
 带有`if`条件的复合语句，通常称为"if 语句"。
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -69,7 +69,7 @@ return Function1(), Function2(), Function3();
 
 表达式通常组合形成语句。
 
-```c
+```pawn
 a + b
 ```
 

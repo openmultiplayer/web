@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: Melarang player yang sedang berada di dalam server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Deskripsi
@@ -19,7 +19,7 @@ Fungsi ini tidak me-return value yang spesifik.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Untuk memunculkan pesan (contoh: alasan) untuk player sebelum koneksi terputus
 // Anda harus menggunakan timer untuk membuat sebuah delay. Delay ini hanya membutuhkan beberapa milisekon saja,
 // akan  tetapi contoh ini menggunakan satu detik penuh hanya untuk berjaga-jaga.
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Perlu diketahui
 
 :::warning
 

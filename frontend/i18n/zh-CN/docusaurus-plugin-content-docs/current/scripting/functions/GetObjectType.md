@@ -26,7 +26,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new objectid = CreateObject(985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 
 new objectType = GetObjectType(playerid, objectid);
@@ -35,7 +35,7 @@ new objectType = GetObjectType(playerid, objectid);
 
 另一个示例：
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 19174, 978.88757, -986.34918, 40.95220,   0.00000, 0.00000, 228.00000);
 
 new objectType = GetObjectType(playerid, playerobjectid);

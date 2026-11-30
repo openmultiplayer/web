@@ -22,7 +22,7 @@ Returns the player's 3D text label colour.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:x, Float:y, Float:z;
 new colour;

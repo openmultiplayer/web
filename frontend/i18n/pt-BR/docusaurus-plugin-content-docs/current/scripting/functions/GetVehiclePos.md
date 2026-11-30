@@ -24,7 +24,7 @@ Obtém a posição de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehpos", true) == 0)

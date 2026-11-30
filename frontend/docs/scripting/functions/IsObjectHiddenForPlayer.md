@@ -26,7 +26,7 @@ Checks if an object is hidden for a player.
 
 ## Examples
 
-```c
+```pawn
 new gObject;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

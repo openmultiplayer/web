@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Ta "callback" se pokliče, ko se objekt premakne po MoveObject (ko se neha premikati).
-tags: []
+tags: ["object"]
 ---
 
 ## Opis
@@ -19,7 +19,7 @@ V filtrih je vedno poklican prvi.
 
 ## Primeri
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Predmet  %d je zaključil svoje gibanje.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

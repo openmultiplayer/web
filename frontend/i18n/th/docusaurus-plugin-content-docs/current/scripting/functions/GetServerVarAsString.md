@@ -2,7 +2,7 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: Get the string value of a server variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ The length of the returned string. 0 if the specified server variable is not a s
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

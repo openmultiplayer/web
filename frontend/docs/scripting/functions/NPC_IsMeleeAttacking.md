@@ -21,7 +21,7 @@ Returns `true` if the NPC is performing a melee attack, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmeleeattacking", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true during the melee attack animation
 - Melee attacks are started with NPC_MeleeAttack

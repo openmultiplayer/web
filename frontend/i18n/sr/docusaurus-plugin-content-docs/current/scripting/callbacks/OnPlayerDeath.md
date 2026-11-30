@@ -25,7 +25,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 new PlayerDeaths[MAX_PLAYERS];
 new PlayerKills[MAX_PLAYERS];
 
@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

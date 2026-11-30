@@ -22,7 +22,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId; // 声明玩家3D文本标签变量
 new Float:X, Float:Y, Float:Z;
 

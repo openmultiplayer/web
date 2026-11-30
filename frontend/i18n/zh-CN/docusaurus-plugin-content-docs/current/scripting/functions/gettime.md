@@ -21,7 +21,7 @@ tags: ["时间"]
 
 ## 示例
 
-```c
+```pawn
 new
 	hours,
 	minutes,
@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", hours, minutes, seconds);
 printf("自1970年1月1日午夜起的秒数: %d", timestamp);
 ```
 
-## 注意事项
+## 须知
 
 :::tip
 

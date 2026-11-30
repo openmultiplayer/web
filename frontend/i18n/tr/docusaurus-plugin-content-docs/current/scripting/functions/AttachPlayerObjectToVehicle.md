@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToVehicle
 sidebar_label: AttachPlayerObjectToVehicle
 description: Oyuncu objesini araca bağlama.
-tags: ["player", "vehicle"]
+tags: ["player", "object", "playerobject", "vehicle"]
 ---
 
 ## Açıklama
@@ -27,7 +27,7 @@ Bu fonksiyon belirli bir değer döndürmez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // Oyuncu durumu sürücü olarak değişirse.
@@ -39,7 +39,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

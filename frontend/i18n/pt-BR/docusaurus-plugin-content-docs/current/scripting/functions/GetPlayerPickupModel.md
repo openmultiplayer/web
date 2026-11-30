@@ -23,7 +23,7 @@ Retorna o modelo ID do player-pickup.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

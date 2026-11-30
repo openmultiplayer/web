@@ -21,7 +21,7 @@ Desativa (esconde/remove) o checkpoint ativo de um jogador. Cada jogador pode te
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     DisablePlayerCheckpoint(playerid);

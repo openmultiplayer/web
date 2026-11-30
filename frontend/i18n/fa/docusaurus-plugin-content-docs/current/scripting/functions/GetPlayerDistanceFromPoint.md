@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types '/vend' into the chat box, they'll see this.*/
 public OnPlayerCommandText(playerid, cmdtext[])
 {

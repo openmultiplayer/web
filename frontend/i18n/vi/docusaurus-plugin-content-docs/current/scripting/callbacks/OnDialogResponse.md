@@ -25,7 +25,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy t
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Định nghĩa ID của hộp thoại để chúng ta có thể xử lý các phản hồi
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // Trong một lệnh nào đó
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Trong một lệnh nào đó
@@ -128,7 +128,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Trong một lệnh nào đó
@@ -169,7 +169,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

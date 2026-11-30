@@ -2,7 +2,7 @@
 title: ClearAnimations
 sidebar_label: ClearAnimations
 description: Čisti sve animacije koje su date igraču.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ova funkcija uvijek returna/vraća **1**, bilo da odabrani igrač nije konektova
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

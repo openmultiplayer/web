@@ -2,7 +2,7 @@
 title: ftemp
 sidebar_label: ftemp
 description: Stvara datoteku u "tmp", "temp" ili root direktorijumu sa slučajnim imenom za čitanje i pisanje.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Stvara datoteku u "tmp", "temp" ili root direktorijumu sa slučajnim imenom za �
 
 ## Primjeri
 
-```c
+```pawn
 // Stvorite privremeni tok datoteka
 new File:t_handle = ftemp(),
 
@@ -103,7 +103,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

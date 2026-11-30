@@ -27,7 +27,7 @@ O ID do rótulo de texto 3D recém-criado, ou `INVALID_3DTEXT_ID` se o limite de
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Estou nas coordenadas:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

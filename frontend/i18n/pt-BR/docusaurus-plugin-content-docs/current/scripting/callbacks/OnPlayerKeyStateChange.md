@@ -20,7 +20,7 @@ Esta callback é chamada quando o estado de qualquer tecla [suportada](../resour
 - Esta callback não suporta retornos.
 - Sempre é chamado primeiro na gamemode.
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 
@@ -48,7 +48,7 @@ Os parâmetros desta função é uma lista de todoas as teclas que estão sendo 
 
 Vamos presumir que você deseja detectar quando um jogador pressiona o botão FIRE (de atirar), o código óbbio seria:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -58,7 +58,7 @@ Este código pode funcionar no seu teste, mas está errado e seu teste é insufi
 
 Então, se a variável pode conter múltiplas teclas, de uma vez, como você verifica por uma única tecla? Cada tecla contém seu única bit na variável (algumas teclas contém o mesmo bit, mas são teclas a pé/veículo, então não podem ser pressionadas ao mesmo tempo de qualquer maneira) e você precisa verificar por aquele determinado e único bit:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -72,7 +72,7 @@ Agora se testar o código irá funcionar, mesmo se agaixar ou levantar e pressio
 
 Aqui é onde o "oldkeys" entra. Para verificar se uma tecla acabou de ser pressionada você precisa primeiramente verificar se ela está no "newkeys", isso quer dizer que está pressionada, e verificar se não está no "oldkeys", isso quer dizer que apenas foi pressionada e segurada, o código a seguir exemplifica isso:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -82,7 +82,7 @@ Será verdadeiro quando a tecla "fire" for primeiramente pressionada, não quand
 
 O mesmo princípio que o visto acima, porém invertido:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -90,13 +90,13 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Se quer verificar se o jogador está pressionando "crouch" e "fire" então o código a seguir funcionará:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Não funcionará se quiser detectar quando primeiramente pressionarem "fire" e então o "crouch".
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
@@ -104,7 +104,7 @@ Why not? Because OnPlayerKeyStateChange is called every time a single key change
 
 Por que não? Pois OnPlayerKeyStateChange é chamada sempre que uma única tecla muda. Então ao pressionar "KEY_FIRE" OnPlayerKeyStateChange será chamado com "KEY_FIRE" no "newkeys" e não no "oldkeys", então ao pressionar "KEY_CROUCH" OnPlayerKeyStateChange será chamado com "KEY_CROUCH" e "KEY_FIRE" no "newkeys", mas "KEY_FIRE" agora também está no "oldkeys" pois já foi pressionado, então "!(oldkeys & KEY_FIRE)" irá falhar. Felizmente, a solução é bem simples:
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -116,7 +116,7 @@ Parece complicado, mas ele verifica ambas as teclas que estão no "newkeys" e am
 
 A definição:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -124,13 +124,13 @@ A definição:
 
 Pressionando uma tecla:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Pressionando múltiplas teclas:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -138,7 +138,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 A definição:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -146,13 +146,13 @@ A definição:
 
 Uma tecla que foi pressionada:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Múltiplas teclas que foram pressionadas:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -160,7 +160,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 A definição:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -168,13 +168,13 @@ A definição:
 
 Pressionando uma tecla:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Pressionando múltiplas teclas:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -182,7 +182,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 A definição:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -190,13 +190,13 @@ A definição:
 
 Uma tecla solta:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Múltiplas teclas soltas:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -204,7 +204,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Anexar NOS quando o jogador pressionar 'fire' (atirar)
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -220,7 +220,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Super pulo
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -238,7 +238,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Modo Deus ativado enquanto estiver pressionando uma tecla
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

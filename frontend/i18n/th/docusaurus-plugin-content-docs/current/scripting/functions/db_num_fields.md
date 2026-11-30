@@ -19,7 +19,7 @@ The number of fields in the result.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // ...
 // Declare "db_result" and select all rows and columns from "spawn_list"
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `spawn_list` WHERE 1;");
@@ -41,7 +41,7 @@ db_free_result(db_result);
 // ...
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

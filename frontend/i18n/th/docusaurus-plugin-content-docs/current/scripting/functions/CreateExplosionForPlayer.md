@@ -24,7 +24,7 @@ This function always returns **1**, even if the function failed to excute (playe
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/burnme", true) == 0)
 {
     new Float:POS[3];
@@ -34,7 +34,7 @@ if (strcmp(cmdtext, "/burnme", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

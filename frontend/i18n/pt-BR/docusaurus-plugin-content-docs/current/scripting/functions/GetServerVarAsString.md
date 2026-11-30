@@ -2,7 +2,7 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: "Obtenha o valor da string de uma variável de servidor."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
@@ -28,7 +28,7 @@ O comprimento da string retornada. 0 se a variável de servidor especificada nã
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,7 +36,7 @@ public OnGameModeInit()
     printf("Hostname: %s", hostname);
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

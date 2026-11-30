@@ -19,11 +19,11 @@ The ID of the player's currently shown menu, or INVALID_MENU (255) if no menu sh
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:CurrentMenu = GetPlayerMenu(playerid); // Store the player's current menu in 'CurrentMenu'
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

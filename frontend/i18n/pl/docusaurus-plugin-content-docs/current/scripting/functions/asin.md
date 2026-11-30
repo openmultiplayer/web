@@ -2,7 +2,7 @@
 title: asin
 sidebar_label: asin
 description: Podaje odwróconą wartość arcus sinusa w radianach.
-tags: []
+tags: ["math"]
 ---
 
 ## Opis
@@ -19,7 +19,7 @@ Wartość, której arcus sinus został obliczony, w przedziale [-1,+1]. Jeżeli 
 
 ## Przykłady
 
-```c
+```pawn
 //Arcus sinus dla 0.500000 wynosi 30.000000 stopni.
 
 public OnGameModeInit()

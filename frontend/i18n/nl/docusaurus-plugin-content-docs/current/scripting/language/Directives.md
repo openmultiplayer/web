@@ -1,6 +1,7 @@
 ---
 title: "Trefwoorden: Directives"
 sidebar_label: "Trefwoorden: Directives"
+tags: ["pawn", "language"]
 ---
 
 Directives zijn instructies voor de compiler die bepalen hoe jouw broncode wordt geïnterpreteerd.
@@ -9,21 +10,21 @@ Directives zijn instructies voor de compiler die bepalen hoe jouw broncode wordt
 
 Controleert of een constante expressie waar is en stopt anders de compilatie.
 
-```c
+```pawn
 #define MOO 10
 #assert MOO > 5
 ```
 
 Dit compileert zonder problemen.
 
-```c
+```pawn
 #define MOO 1
 #assert MOO > 5
 ```
 
 Dit compileert niet en geeft een fatale fout, vergelijkbaar met:
 
-```c
+```pawn
 #define MOO 1
 #if MOO <= 5
     #error MOO-controle mislukt
@@ -40,14 +41,14 @@ Assertion failed: 1 > 5
 
 `#define` is een tekstvervangingsdirective: waar het eerste symbool van de define voorkomt, wordt de rest ingevoegd.
 
-```c
+```pawn
 #define MOO 7
 printf("%d", MOO);
 ```
 
 Wordt:
 
-```c
+```pawn
 printf("%d", 7);
 ```
 
@@ -61,7 +62,7 @@ Zoals `else`, maar dan voor `#if` in plaats van `if`.
 
 Zoals `else if`, maar dan voor `#if`.
 
-```c
+```pawn
 #define MOO 10
 
 #if MOO == 9
@@ -93,7 +94,7 @@ Stopt de compiler direct met een eigen foutmelding. Zie ook `#assert`.
 
 De preprocessor-tegenhanger van `if`. Hiermee kies je wat wel/niet meegecompileerd wordt. De expressie moet constant zijn.
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -105,7 +106,7 @@ De preprocessor-tegenhanger van `if`. Hiermee kies je wat wel/niet meegecompilee
 
 Voegt de inhoud van een bestand in op de plek van de include. Er zijn relatieve includes met aanhalingstekens en systeem-includes met `< >` die zoeken in de include-map.
 
-```c
+```pawn
 #include "me.pwn"
 #include <me>
 ```
@@ -127,7 +128,7 @@ Een verzameling opties die het gedrag van je script/compilatie beïnvloeden. Voo
 
 ### Deprecated-voorbeeld
 
-```c
+```pawn
 new
     gOldVariable = 5;
 
@@ -144,7 +145,7 @@ Zoals `#include`, maar faalt niet als het bestand ontbreekt. Handig voor optione
 
 Verwijdert een eerder gedefinieerde macro of constant.
 
-```c
+```pawn
 #define MOO 10
 printf("%d", MOO);
 #undef MOO

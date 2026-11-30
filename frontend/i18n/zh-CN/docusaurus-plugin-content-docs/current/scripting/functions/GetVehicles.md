@@ -22,7 +22,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new vehicles[MAX_VEHICLES];
 
 GetVehicles(vehicles, sizeof(vehicles));

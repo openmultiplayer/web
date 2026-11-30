@@ -15,7 +15,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode démarré !");
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## Astuce
+## Bon à savoir
 
 :::tip
 

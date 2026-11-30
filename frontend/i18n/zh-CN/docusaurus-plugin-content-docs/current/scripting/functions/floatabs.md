@@ -19,7 +19,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new Float:value;
 
 value = floatabs(47.0); // 返回47.0

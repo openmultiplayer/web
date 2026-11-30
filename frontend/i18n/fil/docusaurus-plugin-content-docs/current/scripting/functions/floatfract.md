@@ -19,7 +19,7 @@ Ang fractional na bahagi ng float, bilang float value.
 
 ## Examples
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // Magbabalik nang 0.14159
 ```
 

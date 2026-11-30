@@ -22,7 +22,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 if (fcopy("example.txt", "file.txt"))
 {
     // 成功
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

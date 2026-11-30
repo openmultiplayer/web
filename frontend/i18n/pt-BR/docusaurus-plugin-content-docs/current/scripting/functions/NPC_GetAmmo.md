@@ -22,7 +22,7 @@ Retorna a quantidade de munição que o NPC possui para sua arma atual.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkammo", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna a contagem total de munição
 - Se o NPC não tiver arma, retorna 0

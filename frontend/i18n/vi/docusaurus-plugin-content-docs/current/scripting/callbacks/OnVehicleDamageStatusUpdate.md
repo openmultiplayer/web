@@ -27,7 +27,7 @@ Callback này được gọi khi một phần tử của xe như cửa, lốp, t
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Lấy trạng thái hư hỏng của tất cả các thành phần
@@ -48,7 +48,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

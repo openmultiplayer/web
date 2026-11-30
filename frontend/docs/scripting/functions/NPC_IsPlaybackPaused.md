@@ -21,7 +21,7 @@ Returns `true` if the playback is paused, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkplaybackpaused", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only returns true if the NPC is playing a recording and it's paused
 - NPCs not playing recordings will always return false

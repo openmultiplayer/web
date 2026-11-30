@@ -23,7 +23,7 @@ Esta função retorna **true** se o rótulo de texto 3D for transmitido para o j
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

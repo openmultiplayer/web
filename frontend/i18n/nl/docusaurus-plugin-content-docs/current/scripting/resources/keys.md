@@ -1,6 +1,7 @@
 ---
 title: "Keys"
 sidebar_label: "Keys"
+tags: ["player", "keys"]
 ---
 
 :::note
@@ -44,7 +45,7 @@ SA-MP gebruikt bitmasking om te bepalen welke toetsen ingedrukt zijn. Zie: [http
 
 **(1):** Niet gedefinieerd in SA:MP-includes. Je moet:
 
-```c
+```pawn
 #define KEY_AIM KEY_HANDBRAKE
 ```
 

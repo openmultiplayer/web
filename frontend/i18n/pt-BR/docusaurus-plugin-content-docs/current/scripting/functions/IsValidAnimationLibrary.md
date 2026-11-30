@@ -22,7 +22,7 @@ Retorna true se a biblioteca de animação for válida, caso contrário, false.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsValidAnimationLibrary("PED"))
 {
     // A biblioteca de animação é válida

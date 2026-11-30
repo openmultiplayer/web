@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # داده‌ها و اعلان‌ها
 
 ---
@@ -86,7 +90,7 @@ PAWN یک زبان بدون نوع (typeless) است. تمام عناصر داد
 
 نمونه‌ها:
 
-```c
+```pawn
 new const address[4] = { 192, 0, 168, 66 }
 
 public const status           /* initialized to zero */
@@ -121,7 +125,7 @@ public const status           /* initialized to zero */
 
 Listing: good declaration
 
-```c
+```pawn
 new i = 1
 new j                                   /* j is zero */
 new k = 'a'                             /* k has character code for letter ’a’ */
@@ -136,7 +140,7 @@ new s2[] = "Hello world..."             /* a unpacked string */
 
 Listing: bad declarations
 
-```c
+```pawn
 new c[3] = 4                            /* an array cannot be set to a value */
 new i = "Good-bye"                      /* only an array can hold a string */
 new q[]                                 /* unknown size of array */
@@ -157,7 +161,7 @@ new p[2] = { i + j, k - 3 }             /* array initiallers must be constants *
 
 Listing: array initializers
 
-```c
+```pawn
 new a[10] = { 1, ... }                  /* sets all ten elements to 1 */
 new b[10] = { 1, 2, ... }               /* sets: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 */
 new c[8] = { 1, 2, 40, 50, ... }        /* sets: 1, 2, 40, 50, 60, 70, 80, 90 */
@@ -172,7 +176,7 @@ new d[10] = { 10, 9, ... }              /* sets: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1 *
 
 Listing: array initializers
 
-```c
+```pawn
 enum message /* declaration copied from "QUEUE.P" */
     {
         text[40 char],
@@ -192,7 +196,7 @@ new msg[message] = { !"new message", 1 }
 
 Listing: Two-dimensional arrays
 
-```c
+```pawn
 new a[4][3]
 new b[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
 new c[3][3] = { { 1 }, { 2, ...}, { 3, 4, ... } }
@@ -219,7 +223,7 @@ new f[][] = { "OK", "Cancel" }
 
 Listing: sizeof operator
 
-```c
+```pawn
 new msg[] = "Help"
 printf("%d", sizeof msg);
 ```
@@ -229,7 +233,7 @@ printf("%d", sizeof msg);
 
 Listing: sizeof operator and multidimensional arrays
 
-```c
+```pawn
 new matrix[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
 printf("%d %d", sizeof matrix, sizeof matrix[]);
 ```
@@ -253,7 +257,7 @@ printf("%d %d", sizeof matrix, sizeof matrix[]);
 
 Listing: tag names
 
-```c
+```pawn
 new bool:flag = true            /* "flag" can only hold "true" or "false" */
 
 const error:success = 0
@@ -268,7 +272,7 @@ error:errno = fatal
 
 Listing: enumerations
 
-```c
+```pawn
 enum error {
     success,
     fatal,
@@ -280,7 +284,7 @@ enum error {
 
 Listing: enumerations and arrays
 
-```c
+```pawn
 enum rectangle
 {
     left,

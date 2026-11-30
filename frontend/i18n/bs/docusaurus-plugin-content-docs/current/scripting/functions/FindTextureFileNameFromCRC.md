@@ -2,7 +2,7 @@
 title: FindTextureFileNameFromCRC
 sidebar_label: FindTextureFileNameFromCRC
 description: Pronađite postojeću prilagođenu datoteku teksture kože ili jednostavnog objekta.
-tags: []
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 :::warning

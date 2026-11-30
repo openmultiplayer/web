@@ -23,7 +23,7 @@ Delete a file.
 
 **Delete a file:**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("The file \"example.txt\" removed.");
@@ -36,7 +36,7 @@ else
 
 **Delete a directory:**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("The directory \"logs\" removed.");
@@ -47,7 +47,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

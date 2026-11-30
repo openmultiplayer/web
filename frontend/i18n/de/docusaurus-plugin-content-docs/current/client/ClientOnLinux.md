@@ -1,3 +1,7 @@
+---
+tags: ["client", "linux", "installation"]
+---
+
 # Wie starte ich den OMP Client auf Linux
 
 ### Warnung! Du bekommst KEINE funktionierende Gui, du kannst das hier nur mit Wine im Terminal oder mit einem Batch Skript starten.

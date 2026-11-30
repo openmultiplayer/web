@@ -21,7 +21,7 @@ Wordt altijd als eerste aangeroepen in gamemode; return **0** blokkeert ook ande
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

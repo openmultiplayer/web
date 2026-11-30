@@ -23,7 +23,7 @@ tags: ["vehicle", "3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     Text3D:gVehicle3dText[MAX_VEHICLES], // ایجاد TextLabel برای استفاده بعدی
     gVehicleId;

@@ -105,7 +105,7 @@ SA-MP 实际返回十进制数值，需转换为二进制查看。上述示例�
 
 简化位操作的工具代码：
 
-```c
+```pawn
 enum Door
 {
     DOOR_HOOD,
@@ -131,7 +131,7 @@ stock GetDoorState(doorStates, Door:door, DoorState:doorState)
 
 ## 示例
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

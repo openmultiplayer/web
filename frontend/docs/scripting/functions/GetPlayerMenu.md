@@ -21,11 +21,11 @@ Value returned is tagged with **Menu:**
 
 ## Examples
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // Store the player's current menu in 'CurrentMenu'
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -23,7 +23,7 @@ Retorna `true` se o funcionamento foi definido com sucesso, caso contrário, `fa
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sethealth ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os valores de saúde normalmente variam de 0.0 a 100.0, mas podem ser definidos mais altos
 - Definir a saúde para 0.0 matará o NPC

@@ -19,7 +19,7 @@ Returns index (**starting at 1**) of the database connection.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new DB:db_handle;
 // ...
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

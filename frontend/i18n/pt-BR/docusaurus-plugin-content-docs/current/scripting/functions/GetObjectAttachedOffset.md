@@ -30,7 +30,7 @@ Obtenha o deslocamento e a rotação do anexo de um objeto.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

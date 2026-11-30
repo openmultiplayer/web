@@ -21,7 +21,7 @@ Esta função retorna o vetor, que aponta para a parte superior da visão da câ
 
 A posição é armazenada nas variáveis especificadas.
 
-## Notas
+## Bom saber
 
 :::warning
 

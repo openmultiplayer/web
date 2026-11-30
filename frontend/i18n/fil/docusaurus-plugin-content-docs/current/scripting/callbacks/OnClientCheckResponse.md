@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Tinatawag ang callback na ito kapag nakumpleto ang request sa SendClientCheck
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Description
@@ -22,7 +22,7 @@ Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,7 +39,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

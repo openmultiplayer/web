@@ -21,7 +21,7 @@ tags: ["string", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[4] = "6.9"; // یک رشته که یک عدد اعشاری در خود دارد.
 
 new Float:value = strfloat(string);
@@ -29,7 +29,7 @@ new Float:value = strfloat(string);
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

@@ -25,7 +25,7 @@ Acest callback este apelat atunci când un jucător solicită descărcarea unui 
 
 ## Exemple
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (0)
 #define DOWNLOAD_REQUEST_MODEL_FILE   (1)
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (2)

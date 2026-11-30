@@ -25,7 +25,7 @@ Trenutno vrijeme igre pohranjeno je u navedenim varijablama.
 
 ## Primjeri
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

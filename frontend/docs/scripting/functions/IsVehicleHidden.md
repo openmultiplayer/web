@@ -31,7 +31,7 @@ Checks if a vehicle is hidden.
 
 ## Examples
 
-```c
+```pawn
 if (IsVehicleHidden(vehicleid))
 {
     // Vehicle is hidden

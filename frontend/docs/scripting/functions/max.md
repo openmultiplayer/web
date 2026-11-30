@@ -22,7 +22,7 @@ If both are equivalent, `value1` is returned.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new a, b, result;

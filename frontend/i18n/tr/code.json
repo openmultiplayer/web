@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← İş Ortağı Sunuculara Dön"
   },
-  "serverInfo.quickJoin": {
-    "message": "Hızlı Katıl"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Çevrimiçi oyuncular"
-  },
   "serverInfo.language": {
     "message": "Dil"
   },
@@ -446,10 +440,6 @@
   "servers.language.all": {
     "message": "Tüm diller",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Sunucu ekleme penceresini kapat",
-    "description": "Accessible label for closing the add server modal"
   },
   "npcCallbacksNote.message": {
     "message": "Bu callback NPC'ler tarafından da çağrılabilir.",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Farklı bir arama terimi deneyin.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Kapat",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Katıl",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "İyi eğlenceler!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp başlatıcısı",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "open.mp'den ayrılıyorsun",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Bu bağlantıyı {server} ekledi. open.mp'nin yönetmediği ve denetlemediği bir siteye gidiyor.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Başvurular, oluşumlar veya yasaklar gibi bu sunucuyla ilgili her konuda sunucunun kendi yetkililerine sor. open.mp bu konularda yardımcı olamaz.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Geri dön",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Siteyi ziyaret et",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp'de {server}: çevrim içi oyuncular, oyun modu, kurallar ve katılma adresi.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Partner",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Şifreli",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} oyuncu",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Hava durumu ID'sini göster",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Web sitesi",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Dil",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Sırala",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Önceki",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Sonraki",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Önceki sunucu: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Sonraki sunucu: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Diğer sunucular",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Slayt gösterisini oynat",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Slayt gösterisini duraklat",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Mobil başlatıcı",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Sunucu ara",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "İstemci çok yakında",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "En yeni",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "open.mp ekibinden haberler, sürümler ve perde arkası.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS akışı",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Eski yazılar",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Bloga dön",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Bu sayfa",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "GitHub'da düzenle",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Markdown olarak görüntüle",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Bağlantıyı kopyala",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Bağlantı kopyalandı",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Sunucu çalıştır",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Sunucuyu kur, SA-MP gamemode'unu taşı ve ayarla.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Kurulum ve geçiş",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux sunucusu",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Sık görülen sunucu sorunları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Pawn dili ve kullanacağın tüm fonksiyonlar, callback'ler ve ID listeleri.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Pawn dili",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callback'ler, OnGameModeInit'ten başlayarak",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "open.mp'nin getirdikleri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID'ler: araçlar, skinler, silahlar...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "İstemci ve oynama",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "open.mp ve SA-MP sunucularında oynamak için komutlar, ayarlar ve çözümler.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "İstemci komutları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Sık görülen istemci sorunları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Linux'ta oynamak",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Rehberler",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Port yönlendirmeden eklenti yazmaya adım adım rehberler.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Port yönlendirme",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "String işlemleri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Eklenti geliştirme",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} fonksiyon · {callbacks} callback · {resources} kaynak listesi",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedanlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Ticari",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Özel araçlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Spor arabalar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Kamu hizmeti",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Arazi araçları",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motor ve bisikletler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Römorklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Uçaklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Tekneler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopterler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowrider'lar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "RC araçlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Station wagon'lar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Üstü açıklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "ID'yi kopyala",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Kopyalandı",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Model adı",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Ad, ID veya model adına göre ara",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Araç ara",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Aramayı temizle",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{total} araçtan {shown}",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Kategoriler",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Tümü",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Eşleşen araç yok. Başka bir ad dene ya da tüm kategorileri göster.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} koltuk|{count} koltuk",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Model görüntüleyicide aç",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Erkek",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Kadın",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Ad, ID, model veya yere göre ara",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Skin ara",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{total} skinden {shown}",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Cinsiyet",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Eşleşen skin yok. Başka bir ad dene ya da iki cinsiyeti de göster.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "SA-MP 0.3.7 RC3'te eklendi; eski istemcilerde yok",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

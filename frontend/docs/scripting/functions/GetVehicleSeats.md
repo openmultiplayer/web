@@ -23,7 +23,7 @@ Returns the number of seats.
 
 ## Examples
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 new modelid = GetVehicleModel(vehicleid);
 new seats = GetVehicleSeats(modelid);

@@ -2,7 +2,7 @@
 title: atan
 sidebar_label: atan
 description: Dobijte obrnutu vrijednost tangente luka u radijanima.
-tags: []
+tags: ["math"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Radijant ugla u radijanima.
 
 ## Primjeri
 
-```c
+```pawn
 //Ova funkcija returna(vraća) radijane. Budući da većina SA-MP funkcija koristi stupnjeve, savjetuje se da ih konvertiraju koristeći formulu: rezultat = atan (param) * 180 / PI
 
 public OnGameModeInit()

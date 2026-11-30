@@ -29,7 +29,7 @@ Este întotdeauna numit primul în filterscript-uri, așa că returnarea 0 acolo
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     new szString[144];
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

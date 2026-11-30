@@ -2,7 +2,7 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: Menghancurkan (menghapus) Object yang dibuat menggunakan CreateObject.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
@@ -19,7 +19,7 @@ Function ini tidak mengembalikan nilai tertentu.
 
 ## Contoh
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

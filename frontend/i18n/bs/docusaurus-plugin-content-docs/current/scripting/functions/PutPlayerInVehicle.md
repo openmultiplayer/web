@@ -23,7 +23,7 @@ Stavlja igrača u vozilo.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 4+ - Putnička sjedala (kauč i sl.)
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

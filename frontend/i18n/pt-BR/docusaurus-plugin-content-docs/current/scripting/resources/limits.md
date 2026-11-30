@@ -2,7 +2,7 @@
 title: Limits
 sidebar_label: Limits
 description: "Uma lista de todas as limitações impostas pelo jogo/servidor."
-tags: []
+tags: ["limits"]
 ---
 
 

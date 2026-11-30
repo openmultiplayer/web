@@ -20,7 +20,7 @@ Set the color of a vehicle in a player-textdraw model preview (if a vehicle is s
 
 This function does not return any specific values.
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

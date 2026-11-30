@@ -2,6 +2,7 @@
 title: Servervariabelensysteem
 sidebar_label: Servervariabelensysteem
 description: "Het server variable system (kort: SVar) is een efficiënte, dynamische manier om globale servervariabelen te maken."
+tags: ["tutorial", "server variable", "svar"]
 ---
 
 Het **server variable system** (kort: **SVar**) biedt een efficiënte, dynamische manier om globale servervariabelen te maken. Deze variabelen zijn tegelijk bruikbaar in de gamemode én in filterscripts.

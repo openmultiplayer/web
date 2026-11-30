@@ -21,7 +21,7 @@ Returns `true` if the recording is valid and loaded, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidrecord ", true, 18))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Recording must be loaded with NPC_LoadRecord before it becomes valid
 - Invalid recordings cannot be used for playback

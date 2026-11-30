@@ -1,11 +1,12 @@
 ---
 title: ID-urile de vreme
 sidebar_label: ID-urile de vreme
+tags: ["world", "weather"]
 ---
 
 Se foloseste in [SetWeather](../functions/SetWeather) si [SetPlayerWeather](../functions/SetPlayerWeather).
 
-```c
+```pawn
 0 = EXTRASUNNY_LA
 1 = SUNNY_LA
 2 = EXTRASUNNY_SMOG_LA

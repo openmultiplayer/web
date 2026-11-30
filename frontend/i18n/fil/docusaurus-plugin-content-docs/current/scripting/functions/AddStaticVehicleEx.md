@@ -29,7 +29,7 @@ Ang ID ng sasakyan ng sasakyang ginawa (1 - MAX_VEHICLES).
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Mag lagay ng Hydra (520) sa laro na respawn 15 segundo pagkatapos maiwan

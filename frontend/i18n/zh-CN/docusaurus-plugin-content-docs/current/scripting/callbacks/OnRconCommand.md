@@ -23,7 +23,7 @@ tags: ["远程控制台", "管理"]
 
 ## 示例
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: 你输入了 '/rcon %s'!", cmd);
@@ -31,7 +31,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -44,7 +44,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

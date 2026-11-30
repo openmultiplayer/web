@@ -25,7 +25,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 变量声明，killerName默认值为"World"

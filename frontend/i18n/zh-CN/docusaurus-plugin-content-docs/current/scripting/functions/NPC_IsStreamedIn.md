@@ -22,7 +22,7 @@ tags: ["npc", "流加载"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkstreamedin", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 仅在玩家的流加载距离内才会流加载
 - 流加载取决于距离和室内/虚拟世界匹配

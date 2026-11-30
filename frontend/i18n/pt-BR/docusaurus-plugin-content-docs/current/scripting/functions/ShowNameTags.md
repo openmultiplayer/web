@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: "Alterne o desenho de crachás, barras de saúde e barras de armadura acima dos jogadores."
-tags: []
+tags: ["player", "nametag"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Isso desativará totalmente todos os crachás dos jogadores
@@ -28,7 +28,7 @@ public OnGameModeInit()
     ShowNameTags(false);
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

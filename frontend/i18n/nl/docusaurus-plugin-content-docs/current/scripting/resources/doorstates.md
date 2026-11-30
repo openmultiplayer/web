@@ -2,6 +2,7 @@
 title: "Deurstatussen"
 sidebar_label: "Deurstatussen"
 description: Byte‑indeling en bijbehorende deurstatusbits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

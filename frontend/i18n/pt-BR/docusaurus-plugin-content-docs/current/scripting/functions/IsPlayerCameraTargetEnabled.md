@@ -24,7 +24,7 @@ Verifique se o alvo da câmera do jogador está habilitado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCameraTargetEnabled(playerid))

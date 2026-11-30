@@ -2,7 +2,7 @@
 title: Sequência de Callbacks
 sidebar_label: Sequência de Callbacks
 description: Uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequência de chamada
-tags: []
+tags: ["callbacks"]
 ---
 
 Abaixo está uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequência de chamada. A caixa marcada representa o callback chamado primeiro.

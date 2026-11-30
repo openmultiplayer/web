@@ -21,7 +21,7 @@ tags: ["npc", "路径", "验证"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidpath ", true, 16))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 在与 NPC 一起使用路径前始终检查其是否有效
 - 无效路径可能已被销毁或从未正确创建

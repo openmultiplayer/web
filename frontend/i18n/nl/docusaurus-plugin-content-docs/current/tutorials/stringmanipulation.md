@@ -2,6 +2,7 @@
 title: Stringmanipulatie
 sidebar_label: Stringmanipulatie
 description: Beginnersvriendelijke guide over stringmanipulatie in Pawn, met praktische tips en voorbeelden.
+tags: ["tutorial", "string"]
 ---
 
 ## Introductie

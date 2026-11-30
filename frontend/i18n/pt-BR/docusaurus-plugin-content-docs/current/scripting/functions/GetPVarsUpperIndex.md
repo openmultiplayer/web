@@ -20,7 +20,7 @@ O conjunto mais alto PVar ID.
 
 ## Exemplos
 
-```c
+```pawn
 // Armazene o índice superior na variável 'PVarUpperIndex' + 1
 new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
 

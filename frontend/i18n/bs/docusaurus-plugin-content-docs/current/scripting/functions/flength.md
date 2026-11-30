@@ -2,7 +2,7 @@
 title: flength
 sidebar_label: flength
 description: Vraća dužinu datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Dužina datoteke, u bajtovima.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,7 +41,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

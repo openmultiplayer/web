@@ -2,7 +2,7 @@
 title: setproperty
 sidebar_label: setproperty
 description: Add a new property or change an existing property.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
@@ -22,14 +22,14 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Value that was stored is: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,7 +40,7 @@ print(value);
 //should print :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // The rest is the same as above.

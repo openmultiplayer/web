@@ -22,7 +22,7 @@ This function always returns **1**, even if the object doesn't exist.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new objectid = CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0);

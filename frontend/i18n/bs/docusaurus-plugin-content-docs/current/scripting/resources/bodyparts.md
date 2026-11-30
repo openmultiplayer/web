@@ -1,6 +1,7 @@
 ---
 title: Dijelovi tijela
 sidebar_label: Dijelovi tijela
+tags: ["player", "damage"]
 ---
 
 :::info

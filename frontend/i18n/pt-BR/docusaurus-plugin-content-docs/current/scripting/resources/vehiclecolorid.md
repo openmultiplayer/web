@@ -1,6 +1,7 @@
 ---
 title: Vehicle Color IDs
 sidebar_label: Vehicle Color IDs
+tags: ["vehicle", "color"]
 ---
 
 
@@ -16,7 +17,7 @@ A partir de SA-MP 0.3x, as informações a seguir estão desatualizadas. A cor d
 
 ![imagem2](https://assets.open.mp/assets/images/vehicleColorIds/Ext_vcolours_2013.jpg)
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] = {
     // As cores existentes de "data/carcols.dat"
     0x000000FF, 0xF5F5F5FF, 0x2A77A1FF, 0x840410FF, 0x263739FF, 0x86446EFF, 0xD78E10FF, 0x4C75B7FF, 0xBDBEC6FF, 0x5E7072FF,

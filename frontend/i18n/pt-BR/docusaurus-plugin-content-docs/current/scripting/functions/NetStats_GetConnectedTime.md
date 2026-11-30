@@ -22,7 +22,7 @@ Esta função retorna a quantidade de tempo (em milissegundos) que um jogador es
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

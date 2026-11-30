@@ -21,7 +21,7 @@ Indeks reda u koji je dodana ova stavka/item.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

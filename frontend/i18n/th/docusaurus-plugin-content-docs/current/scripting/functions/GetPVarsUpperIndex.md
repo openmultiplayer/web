@@ -2,7 +2,7 @@
 title: GetPVarsUpperIndex
 sidebar_label: GetPVarsUpperIndex
 description: Each PVar (player-variable) has its own unique identification number for lookup, this function returns the highest ID set for a player.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The highest set PVar ID.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Store the upper index in the variable 'PVarUpperIndex' + 1
 new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
 

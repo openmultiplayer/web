@@ -2,6 +2,7 @@
 title: Port Forward-ovanje
 sidebar_label: Port Forward-ovanje
 description: Tutorial za Port Forward-ovanje servera.
+tags: ["tutorial", "server", "networking"]
 ---
 
 **Dobrodošli u tutorijal za Port Forward-ovanje!**

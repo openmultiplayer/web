@@ -21,7 +21,7 @@ Panjang dari Hasil string yang telah digabungkan.
 
 ## Contoh
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

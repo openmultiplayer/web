@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -34,7 +34,7 @@ else if (spectateType == 2)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::info
 

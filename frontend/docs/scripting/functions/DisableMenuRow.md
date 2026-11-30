@@ -22,7 +22,7 @@ If an invalid row is specified, nothing will happen.
 
 ## Examples
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

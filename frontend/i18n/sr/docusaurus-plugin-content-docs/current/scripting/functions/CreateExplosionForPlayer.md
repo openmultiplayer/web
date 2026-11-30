@@ -24,7 +24,7 @@ Kreira eksploziju koja je vidljiva samo jednom igracu. Funkcija moze da se koris
 
 ## Примери
 
-```c
+```pawn
 if (strcmp(cmdtext, "/burnme", true) == 0)
 {
     new Float: playerPos[3];
@@ -34,7 +34,7 @@ if (strcmp(cmdtext, "/burnme", true) == 0)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

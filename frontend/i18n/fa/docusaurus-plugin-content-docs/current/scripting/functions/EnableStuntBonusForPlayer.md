@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     EnableStuntBonusForPlayer(playerid, false); // غیرفعال کردن پاداش شیرین‌کاری زمانی که بازیکن به سرور متصل می‌شود.

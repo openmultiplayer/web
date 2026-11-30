@@ -19,7 +19,7 @@ Wordt altijd als eerste aangeroepen in filterscripts, dus return **0** blokkeert
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

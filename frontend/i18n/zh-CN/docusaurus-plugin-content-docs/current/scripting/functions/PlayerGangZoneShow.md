@@ -25,7 +25,7 @@ tags: ["玩家", "帮派区域", "玩家帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 // 全局变量存储帮派区域ID
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};
 

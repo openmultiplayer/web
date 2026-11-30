@@ -1,6 +1,7 @@
 ---
 title: Common Server Issues
 sidebar_label: Common Server Issues
+tags: ["server", "troubleshooting"]
 ---
 
 ## Server instantly crashes when started

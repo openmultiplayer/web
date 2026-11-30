@@ -27,7 +27,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerHoldingObject(playerid, 1609, 2); // 将乌龟附加到玩家头部
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

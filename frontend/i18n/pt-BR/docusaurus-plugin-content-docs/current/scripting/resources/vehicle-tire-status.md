@@ -2,6 +2,7 @@
 title: Estado dos Pneus do Veículo
 sidebar_label: Estado dos Pneus do Veículo
 description: Definições de estado dos pneus do veículo.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

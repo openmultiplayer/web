@@ -27,7 +27,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)
@@ -39,7 +39,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

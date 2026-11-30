@@ -21,7 +21,7 @@ Returns the vehicle ID, or `INVALID_VEHICLE_ID` if not surfing on a vehicle.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingvehicle", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns `INVALID_VEHICLE_ID` if the NPC is not surfing on any vehicle
 - Surfing allows NPCs to move along with vehicles while maintaining their relative position

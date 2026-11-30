@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Marcadores de jogadores visíveis apenas para jogadores próximos
@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1 | PLAYER_MARKERS_MODE_GLOBAL |
 | 2 | PLAYER_MARKERS_MODE_STREAMED |
 
-## Notas
+## Bom saber
 
 :::tip
 

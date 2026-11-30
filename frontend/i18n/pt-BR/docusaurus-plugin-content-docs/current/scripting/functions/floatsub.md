@@ -21,7 +21,7 @@ A diferença dos dois carros alegóricos fornecidos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5, Float:Number2 = 2; // Declara dois floats, Number1 (5) e Number2 (2)

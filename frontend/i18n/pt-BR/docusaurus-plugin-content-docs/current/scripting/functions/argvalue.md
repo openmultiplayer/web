@@ -19,7 +19,7 @@ Obter o número de argumentos passados para o script (aqueles após **--**).
 
 **true** - o argumento foi encontrado com valor, **false** - não foi.
 
-## Notas
+## Bom saber
 
 Parâmetros separados também contam para o índice aqui.
 Por exemplo, com `--load test --run` o argumento `--run` é o índice `2`.

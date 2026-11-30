@@ -21,14 +21,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Vermelho, usando notação hexadecimal:
 SetPlayerColor(playerid, 0xFF0000FF);
 
 // Vermelho, usando notação decimal:
 SetPlayerColor(playerid, 4278190335);
 ```
-## Notas
+## Bom saber
 
 :::note
 

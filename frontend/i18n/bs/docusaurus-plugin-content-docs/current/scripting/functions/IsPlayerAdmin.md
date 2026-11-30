@@ -2,7 +2,7 @@
 title: IsPlayerAdmin
 sidebar_label: IsPlayerAdmin
 description: Provjerite je li igrač prijavljen kao RCON administrator.
-tags: ["administration"]
+tags: ["player", "rcon", "administration"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Provjerite je li igrač prijavljen kao RCON administrator.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

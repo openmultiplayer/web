@@ -28,7 +28,7 @@ false - تابع در اجرا شکست خورد. یعنی بازیکن مشخص
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "Welcome to the server!", 5000, 3);

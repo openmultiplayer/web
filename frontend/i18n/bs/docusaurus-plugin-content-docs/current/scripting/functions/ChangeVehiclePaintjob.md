@@ -22,7 +22,7 @@ This function always returns **1** (success), even if the vehicle passed is not 
 
 Ukoliko je boja vozila crna, paintjob može da bude nevidljiv. Bolje je napraviti vozilo sa bijelom bojom prije postavljanja paintjob-a korištenjem:
 
-```c
+```pawn
 ChangeVehicleColor(vehicleid, 1, 1);
 ```
 
@@ -30,7 +30,7 @@ ChangeVehicleColor(vehicleid, 1, 1);
 
 ## Primjeri
 
-```c
+```pawn
 new rand = random(3); // biće ili 0 1 ili 2 (sve važeće)
 ChangeVehicleColor(GetPlayerVehicleID(playerid), 1, 1); // pazimo da li je bijela za bolji rezultat
 ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // mijenja paintjob igračevog trenutnog vozila u nasumičan

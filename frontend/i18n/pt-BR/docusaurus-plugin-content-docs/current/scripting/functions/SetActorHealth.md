@@ -2,7 +2,7 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: Define a vida de um ator.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -24,7 +24,7 @@ Define a vida de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

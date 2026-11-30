@@ -2,6 +2,7 @@
 title: Starting IDs
 sidebar_label: Starting IDs
 description: Everything like objects, players or vehicles use IDs.
+tags: ["limits"]
 ---
 
 This page contains all of the starting IDs for numerous entities.  

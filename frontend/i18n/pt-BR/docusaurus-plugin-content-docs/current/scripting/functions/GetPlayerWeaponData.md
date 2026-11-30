@@ -25,7 +25,7 @@ Obtenha a arma e a munição no slot de arma de um jogador específico (por exem
 
 ## Exemplos
 
-```c
+```pawn
 // Uso comum: obtenha todas as armas e armazene informações em uma matriz contendo 13 slots
 // O primeiro valor é o ID da arma e o segundo é a munição
 
@@ -38,7 +38,7 @@ for (new i = 0; i <= 12; i++)
 ```
 Outro exemplo:
 
-```c
+```pawn
 new
     weaponid,
     ammo;
@@ -46,7 +46,7 @@ new
 // Obtenha o ID da arma e munição do jogador no slot PISTOL
 GetPlayerWeaponData(playerid, WEAPON_SLOT_PISTOL, weaponid, ammo);
 ```
-## Notas
+## Bom saber
 
 :::note
 

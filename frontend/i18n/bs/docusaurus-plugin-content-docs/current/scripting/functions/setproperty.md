@@ -2,7 +2,7 @@
 title: setproperty
 sidebar_label: setproperty
 description: Dodaj novu imovinu ili promijeni već postojeću.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## Deskripcija
@@ -22,14 +22,14 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Vrijednost koja je sacuvana: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,13 +40,13 @@ print(value);
 // Ispisati će :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // Ostalo je isto kao i gore.
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

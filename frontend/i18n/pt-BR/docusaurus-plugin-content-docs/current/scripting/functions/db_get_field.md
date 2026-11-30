@@ -22,7 +22,7 @@ Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disp
 
 ## Exemplo
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -94,7 +94,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -145,7 +145,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

@@ -25,7 +25,7 @@ ID آخرین راننده (player ID) رو برمی‌گردونه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Vehicle;
 
 public OnGameModeInit()

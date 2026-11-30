@@ -2,7 +2,7 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: Obtém a gravidade atualmente definida.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Descrição
@@ -11,7 +11,7 @@ Obtém a [gravidade](SetGravity) atualmente definida.
 
 ## Exemplos
 
-```c
+```pawn
 #if !defined GetGravity
     native Float:GetGravity();
 #endif
@@ -19,7 +19,7 @@ Obtém a [gravidade](SetGravity) atualmente definida.
 printf("Gravidade atual: %f", GetGravity());
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

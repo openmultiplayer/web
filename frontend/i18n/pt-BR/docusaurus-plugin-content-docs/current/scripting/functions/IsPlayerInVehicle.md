@@ -22,7 +22,7 @@ Verifica se um jogador está em um veículo específico.
 
 ## Exemplos
 
-```c
+```pawn
 new gSpecialCar;
 
 public OnGameModeInit()

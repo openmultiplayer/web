@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "→ العودة إلى الخوادم الشريكة"
   },
-  "serverInfo.quickJoin": {
-    "message": "انضمام سريع"
-  },
-  "serverInfo.playersOnline": {
-    "message": "اللاعبون المتصلون"
-  },
   "serverInfo.language": {
     "message": "اللغة"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "جميع اللغات",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "إغلاق نافذة إضافة خادم",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "السابق",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "جرّب عبارة بحث أخرى.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "إغلاق",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "انضمام",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "استمتع!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "مشغّل open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "مغادرة open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "أضاف {server} هذا الرابط. يؤدي إلى موقع لا تديره open.mp ولا تتحقق منه.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "لأي أمر يخص هذا الخادم، مثل طلبات الانضمام أو الفصائل أو الحظر، تواصل مع طاقم الخادم نفسه. لا تستطيع open.mp المساعدة في ذلك.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "رجوع",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "زيارة الموقع",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} على open.mp: اللاعبون المتصلون ونمط اللعب والقواعد وعنوان الانضمام.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "شريك",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "كلمة مرور",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} لاعب",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "عرض معرّف الطقس",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "الموقع الإلكتروني",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "اللغة",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "ترتيب حسب",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "السابق",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "التالي",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "الخادم السابق: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "الخادم التالي: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "خوادم أخرى",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "تشغيل العرض",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "إيقاف العرض مؤقتًا",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "المشغّل للهاتف",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "ابحث عن الخوادم",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "العميل قريبًا",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "الأحدث",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "أخبار وإصدارات وكواليس من فريق open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "موجز RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "مقالات أقدم",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "→ العودة إلى المدونة",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "هذه الصفحة",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "تعديل على GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "عرض بصيغة Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "نسخ الرابط",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "تم نسخ الرابط",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "تشغيل خادم",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "ثبّت الخادم وانقل نمط لعب SA-MP إليه واضبطه.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "التثبيت والترحيل",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "خادم لينكس",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "مشاكل الخادم الشائعة",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "البرمجة",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "لغة Pawn وكل دالة واستدعاء وقائمة معرّفات ستبرمج بها.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "لغة Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "الاستدعاءات، بدءًا من OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "ما يضيفه open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "المعرّفات: مركبات، شخصيات، أسلحة...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "العميل واللعب",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "أوامر وإعدادات وحلول للعب على خوادم open.mp وSA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "أوامر العميل",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "مشاكل العميل الشائعة",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "اللعب على لينكس",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "الدروس",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "أدلة خطوة بخطوة، من فتح المنافذ إلى كتابة الإضافات.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "فتح المنافذ",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "التعامل مع النصوص",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "تطوير الإضافات",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} دالة · {callbacks} استدعاء · {resources} قائمة موارد",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "سيارات سيدان",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "صناعية",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "مركبات فريدة",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "رياضية",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "خدمة عامة",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "طرق وعرة",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "دراجات",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "مقطورات",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "طائرات",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "قوارب",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "مروحيات",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "لورايدر",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "مركبات تحكم عن بعد",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "ستيشن واغن",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "مكشوفة",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "نسخ المعرّف",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "تم النسخ",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "اسم النموذج",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "ابحث بالاسم أو المعرّف أو اسم النموذج",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "البحث في المركبات",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "مسح البحث",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} من {total} مركبة",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "الفئات",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "الكل",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "لا توجد مركبات مطابقة. جرّب اسمًا آخر أو اعرض كل الفئات.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "بلا مقاعد|مقعد واحد|مقعدان|{count} مقاعد|{count} مقعدًا|{count} مقعد",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "عرض في عارض النماذج",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "ذكر",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "أنثى",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "ابحث بالاسم أو المعرّف أو النموذج أو المكان",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "البحث في الشخصيات",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} من {total} شخصية",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "الجنس",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "لا توجد شخصيات مطابقة. جرّب اسمًا آخر أو اعرض الجنسين.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "أُضيفت في SA-MP 0.3.7 RC3؛ العملاء الأقدم لا يملكونها",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

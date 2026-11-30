@@ -23,7 +23,7 @@ This functions allows you to toggle the drawing of player nametags, healthbars a
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //The player who typed /nameoff will not be able to see any other players nametag.
 if (strcmp("/nameoff", cmdtext, true) == 0)
 {
@@ -33,7 +33,7 @@ if (strcmp("/nameoff", cmdtext, true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

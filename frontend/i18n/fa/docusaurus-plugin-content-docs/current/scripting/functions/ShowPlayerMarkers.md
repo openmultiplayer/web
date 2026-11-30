@@ -19,7 +19,7 @@ marker های پلیر (blip های روی radar) رو تغییر می‌ده. �
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Player marker ha faghat baraye playeraye nazdik ghabele mosha hede hastan
@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL   |
 | 2   | PLAYER_MARKERS_MODE_STREAMED |
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

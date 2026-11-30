@@ -28,14 +28,14 @@ Sets a vehicle's parameters for all players.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // If setting a single parameter, you should obtain the current parameters so they aren't ALL changed
 new engine, lights, alarm, doors, bonnet, boot, objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // ONLY the engine param was changed to VEHICLE_PARAMS_ON (1)
 ```
 
-```c
+```pawn
 new Timer_VehAlarm[MAX_VEHICLES];
 
 SetVehicleParamsEx_Fixed(vehicleid, &engine, &lights, &alarm, &doors, &bonnet, &boot, &objective)
@@ -60,7 +60,7 @@ public DisableVehicleAlarm(vehicleid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

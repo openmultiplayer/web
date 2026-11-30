@@ -25,7 +25,7 @@ tags: ["定时器"]
 
 ## 示例代码
 
-```c
+```pawn
 new g_Timer; // 全局定时器存储变量
 
 public OnGameModeInit()

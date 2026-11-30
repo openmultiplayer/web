@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: Oyuncuya animasyon uygulatma.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Açıklama
@@ -28,11 +28,11 @@ Fonksiyon parametre hatalarından bağımsız sürekli **1** sonucunu döndürü
 
 ## Örnekler
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

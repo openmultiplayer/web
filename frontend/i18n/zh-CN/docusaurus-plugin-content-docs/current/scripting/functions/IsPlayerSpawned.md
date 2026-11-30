@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (!IsPlayerSpawned(playerid))

@@ -21,7 +21,7 @@ The number of cells read. Zero, if the file end has been reached.
 
 ## Examples
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -73,7 +73,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

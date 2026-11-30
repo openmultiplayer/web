@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     SetPlayerArmedWeapon(playerid, WEAPON_FIST); // 禁用武器
@@ -30,7 +30,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-```c
+```pawn
 // SMG driveby by [03]Garsino
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -47,7 +47,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

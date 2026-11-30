@@ -27,7 +27,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 /*
     TEXT_DRAW_FONT_0
     TEXT_DRAW_FONT_1

@@ -2,7 +2,7 @@
 title: GetMyFacingAngle
 sidebar_label: GetMyFacingAngle
 description: Get the current facing angle of the NPC.
-tags: []
+tags: ["npc", "angle"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ The facing angle is stored in the specified variable.
 
 ## Examples
 
-```c
+```pawn
 new Float:Angle;
 GetMyFacingAngle(Angle);
 printf("I am currently facing %f!", Angle);

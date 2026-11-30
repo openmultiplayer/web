@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:TestMenu;
 
 // There are two rows in this menu
@@ -34,7 +34,7 @@ AddMenuItem(TestMenu, 0, "Row1 Item1");
 AddMenuItem(TestMenu, 1, "Row2 Item1");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

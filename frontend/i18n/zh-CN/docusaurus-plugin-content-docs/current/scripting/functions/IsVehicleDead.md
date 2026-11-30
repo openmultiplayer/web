@@ -25,7 +25,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsVehicleDead(vehicleid))
 {
     // 车辆已损毁

@@ -20,7 +20,7 @@ It is always called first in filterscripts so returning **0** there blocks other
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

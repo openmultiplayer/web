@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: Read a single line from a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The length of **string** (the read text) as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read),
 
@@ -47,7 +47,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -78,7 +78,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

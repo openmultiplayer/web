@@ -22,7 +22,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:x, Float:y, Float:z;
 new colour;

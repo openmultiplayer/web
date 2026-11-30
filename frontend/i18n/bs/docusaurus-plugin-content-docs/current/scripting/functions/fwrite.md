@@ -2,7 +2,7 @@
 title: fwrite
 sidebar_label: fwrite
 description: Napišite tekst u datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Duljina zapisanog niza kao cijeli broj.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,7 +42,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -73,7 +73,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -95,7 +95,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

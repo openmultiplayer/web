@@ -19,7 +19,7 @@ The number of rows in the result.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {
@@ -50,7 +50,7 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

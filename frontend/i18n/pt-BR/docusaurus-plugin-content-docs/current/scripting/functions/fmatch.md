@@ -25,7 +25,7 @@ Encontre um nome de arquivo que corresponda a um padrão.
 
 ## Exemplos
 
-```c
+```pawn
 if (fmatch("file.txt", "*.txt"))
 {
     print("The file matches the pattern.");
@@ -35,7 +35,7 @@ else
     print("The file \"file.txt\" does not exists, or pattern does not match.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

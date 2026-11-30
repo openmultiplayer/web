@@ -19,7 +19,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Create a packed string
 new string[24 char];
 

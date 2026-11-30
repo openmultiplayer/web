@@ -23,7 +23,7 @@ tags: ["玩家", "对话框"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsAccountRegistered(playerid)) // （假设函数，用于检查玩家昵称是否已注册）

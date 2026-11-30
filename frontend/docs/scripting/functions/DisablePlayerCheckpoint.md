@@ -21,7 +21,7 @@ Disables (hides/destroys) a player's set checkpoint. Players can only have a sin
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     DisablePlayerCheckpoint(playerid);

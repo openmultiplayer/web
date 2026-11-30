@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: Tệp cấu hình client của SA-MP.
+tags: ["client", "configuration"]
 ---
 
 ## Mô Tả

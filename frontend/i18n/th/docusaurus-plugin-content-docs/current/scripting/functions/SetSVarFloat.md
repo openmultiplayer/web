@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: Set a float server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Set a float server variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 // will print version that server has

@@ -31,7 +31,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsVehicleHidden(vehicleid))
 {
     // 车辆已隐藏

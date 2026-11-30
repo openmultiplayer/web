@@ -2,7 +2,7 @@
 title: SetObjectRot
 sidebar_label: SetObjectRot
 description: Set the rotation of an object on the three axes (X, Y and Z).
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ This function always returns **1**, even if the object doesn't exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetObjectRot(objectid, 45, 90, 180);
 ```
 

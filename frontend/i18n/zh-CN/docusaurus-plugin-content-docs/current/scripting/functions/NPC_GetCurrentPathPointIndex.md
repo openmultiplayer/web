@@ -21,7 +21,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // 创建路径和在路径上创建点的命令
@@ -84,7 +84,7 @@ public CheckPathProgress(playerid)
 
 ```
 
-## 注意事项
+## 须知
 
 - 如果 NPC 没有沿路径移动，返回-1
 - 这表示 NPC 当前正移动到的点

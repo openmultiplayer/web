@@ -23,7 +23,7 @@ A posição do jogador é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -33,7 +33,7 @@ public OnPlayerDisconnect(playerid, reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

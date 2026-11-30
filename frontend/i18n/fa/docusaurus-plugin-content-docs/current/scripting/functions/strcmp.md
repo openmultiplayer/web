@@ -30,7 +30,7 @@ tags: ["string"]
 
 </div>
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -53,7 +53,7 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

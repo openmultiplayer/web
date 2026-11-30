@@ -21,7 +21,7 @@ Postavlja vozila nazad na poziciju gdje je kreirano.
 
 ## Primjeri
 
-```c
+```pawn
 // Respawnuje prvo vozilo.
 SetVehicleToRespawn(1);
 for (new i = GetVehiclePoolSize(); i > 0; i--)

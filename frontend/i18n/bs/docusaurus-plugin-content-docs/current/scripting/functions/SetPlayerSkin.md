@@ -24,7 +24,7 @@ Zapamti da je 'success' (uspješno) prijavljeno i kada je ID skina nevažeći (n
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -86,7 +86,7 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

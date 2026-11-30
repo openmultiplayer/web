@@ -29,14 +29,14 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

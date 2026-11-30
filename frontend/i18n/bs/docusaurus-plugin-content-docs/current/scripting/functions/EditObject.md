@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: Omogućuje igraču da uređuje objekt (položaj i rotaciju) pomoću miša na GUI (grafičko korisničko sučelje / Graphical User Interface).
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Omogućuje igraču da uređuje objekt (položaj i rotaciju) pomoću miša na GUI
 
 ## Primjeri
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

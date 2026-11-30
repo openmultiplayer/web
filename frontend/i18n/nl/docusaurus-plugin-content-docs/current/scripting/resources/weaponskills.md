@@ -2,6 +2,7 @@
 title: "Wapenvaardigheden"
 sidebar_label: "Wapenvaardigheden"
 description: Wapenvaardigheidstypen en niveaus voor SetPlayerSkillLevel.
+tags: ["weapon", "skill"]
 ---
 
 ## Typen

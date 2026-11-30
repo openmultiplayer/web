@@ -57,7 +57,7 @@
   margin: 0;
   padding: 0 2.5rem 0 2.2rem;
   border: 1px solid var(--ifm-color-emphasis-200);
-  border-radius: 0.5rem;
+  border-radius: var(--omp-radius-small);
   background: var(--ifm-background-surface-color);
   color: var(--ifm-font-color-base);
   font: inherit;
@@ -281,7 +281,7 @@
 .treeRow:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: -2px;
-  border-radius: 4px;
+  border-radius: var(--omp-radius-small);
 }
 
 .staticList {

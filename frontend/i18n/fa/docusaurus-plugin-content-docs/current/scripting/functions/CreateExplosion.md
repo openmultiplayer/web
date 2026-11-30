@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: ایجاد انفجار در مختصات مشخص.
-tags: []
+tags: ["explosion"]
 ---
 
 ## توضیحات
@@ -23,7 +23,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // دریافت موقعیت بازیکن
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

@@ -19,11 +19,11 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // 返回5.0，因为5x5=25
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

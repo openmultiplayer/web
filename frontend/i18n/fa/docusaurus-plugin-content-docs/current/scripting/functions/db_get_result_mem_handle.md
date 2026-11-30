@@ -25,7 +25,7 @@ memory handle نتیجه پایگاه داده رو برمی‌گردونه.
 
 </div>
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -77,7 +77,7 @@ public OnGameModeExit()
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

@@ -19,7 +19,7 @@ This callback is called when a player leaves the race checkpoint.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     printf("Player %d left a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

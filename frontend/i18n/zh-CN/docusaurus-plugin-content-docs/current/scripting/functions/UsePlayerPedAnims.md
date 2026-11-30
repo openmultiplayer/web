@@ -15,7 +15,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims(); // 在游戏模式初始化时启用标准动画
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

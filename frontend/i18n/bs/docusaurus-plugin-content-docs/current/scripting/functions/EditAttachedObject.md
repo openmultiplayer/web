@@ -2,7 +2,7 @@
 title: EditAttachedObject
 sidebar_label: EditAttachedObject
 description: Pristupi modu uređivanja za prikvačeni objekat.
-tags: []
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Pristupi modu uređivanja za prikvačeni objekat.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

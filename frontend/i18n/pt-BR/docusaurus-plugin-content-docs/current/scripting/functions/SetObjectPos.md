@@ -23,7 +23,7 @@ Esta função sempre retorna **true**, mesmo que o objeto especificado não exis
 
 ## Exemplos
 
-```c
+```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
 ## Funções Relacionadas

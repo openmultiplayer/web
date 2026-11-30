@@ -19,7 +19,7 @@ tags: ["player", "menu"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, true); // Одледи играча када изађе из менија.

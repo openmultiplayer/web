@@ -11,7 +11,7 @@ Deze callback wordt aangeroepen wanneer een NPC spawnt.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("NPC spawned");

@@ -22,14 +22,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Value that was stored is: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,13 +40,13 @@ print(value);
 //deveria imprimir:)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // O resto é igual ao anterior.
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

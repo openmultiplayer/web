@@ -20,7 +20,7 @@ O [status da conexão](../resources/connectionstatus) do jogador, como um valor 
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectionstatus"))

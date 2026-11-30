@@ -25,7 +25,7 @@ tags: ["player", "checkpoint"]
 
 ## Пример
 
-```c
+```pawn
 // У овом примеру се checkpoint поставља када се играч спаун-ује
 // Када уђу у checkpoint, добијају 1000$ и checkpoint се гаси
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

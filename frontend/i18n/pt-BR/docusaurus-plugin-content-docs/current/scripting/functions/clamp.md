@@ -21,7 +21,7 @@ Força um valor a estar dentro de um intervalo.
 
 ## Exemplos
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

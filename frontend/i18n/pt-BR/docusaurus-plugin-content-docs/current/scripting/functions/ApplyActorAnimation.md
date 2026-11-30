@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Aplica uma animação a um ator.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -31,7 +31,7 @@ Aplica uma animação a um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -42,7 +42,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -21,7 +21,7 @@ tags: ["规则"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsValidServerRule("version"))
 {
     // 服务器规则有效

@@ -22,7 +22,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gSpecialCar;
 
 public OnGameModeInit()

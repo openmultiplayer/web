@@ -24,7 +24,7 @@ Verifique se um ator é invulnerável.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

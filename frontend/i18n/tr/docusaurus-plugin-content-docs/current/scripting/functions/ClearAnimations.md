@@ -2,7 +2,7 @@
 title: ClearAnimations
 sidebar_label: ClearAnimations
 description: Oyuncunun uyguladığı bütün animasyonları ipta eder.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Açıklama
@@ -20,7 +20,7 @@ Bu fonksiyon her zaman belirtilen ID oyunda olmasa bile her zaman **1** döner.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

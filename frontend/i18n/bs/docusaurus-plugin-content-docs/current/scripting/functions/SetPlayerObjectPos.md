@@ -2,7 +2,7 @@
 title: SetPlayerObjectPos
 sidebar_label: SetPlayerObjectPos
 description: Postavlja poziciju player-objekta u navedenim kordinatama.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -25,7 +25,7 @@ Postavlja poziciju player-objekta u navedenim kordinatama.
 
 ## Primjeri
 
-```c
+```pawn
 new obj = CreatePlayerObject(...);
 
 // Kasnije

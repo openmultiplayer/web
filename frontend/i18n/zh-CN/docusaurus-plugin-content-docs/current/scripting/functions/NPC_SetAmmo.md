@@ -22,7 +22,7 @@ tags: ["npc", "武器", "子弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setammo ", true, 9))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 将弹药设置为 0 会使武器无法使用
 - 不同武器有不同的最大弹药容量

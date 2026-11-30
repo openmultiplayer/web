@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Callback này được gọi khi gamemode bắt đầu.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Mô Tả
@@ -17,7 +17,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode đã bắt đầu!");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::tip
 

@@ -29,7 +29,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Obtiene el estado de daño de todos los componentes del vehículo
@@ -45,7 +45,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

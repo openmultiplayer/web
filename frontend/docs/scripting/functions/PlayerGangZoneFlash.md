@@ -25,7 +25,7 @@ Start player gangzone flash.
 
 ## Examples
 
-```c
+```pawn
 // This variable is used to store the id of the gangzone
 // so that we can use it throught the script
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};

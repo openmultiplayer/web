@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver entrando em um veículo, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenteringvehicle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true somente durante a entrada da animação/processo
 - Assim que NPC estiver totalmente dentro, isso retornará false

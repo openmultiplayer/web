@@ -22,7 +22,7 @@ tags: ["玩家", "拾取物", "玩家拾取物"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS]; // 声明玩家拾取物存储数组
 
 public OnPlayerConnect(playerid)

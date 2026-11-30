@@ -22,7 +22,7 @@ Uklanja ikonicu na mapi koja je prethodno postavljena za igrača koristeći [Set
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Kasnije

@@ -21,7 +21,7 @@ tags: ["player", "camera", "actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

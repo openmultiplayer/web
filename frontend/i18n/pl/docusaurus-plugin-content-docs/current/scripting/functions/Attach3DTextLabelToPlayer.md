@@ -25,7 +25,7 @@ Przyczepia tekst 3D do gracza.
 
 ## Przykłady
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Hej, jestem tu nowy!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

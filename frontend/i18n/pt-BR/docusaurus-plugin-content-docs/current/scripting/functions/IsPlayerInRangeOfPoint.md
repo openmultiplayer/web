@@ -26,7 +26,7 @@ Verifica se um jogador está ao alcance de um ponto. Esta função nativa é mai
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stadium", true))

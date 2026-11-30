@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Cette callback est appelée lorsqu'une commande est exécutée dans la console, ou via le jeu avec les commandes RCON.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Paramètres
@@ -21,7 +21,7 @@ Cette callback est appelée lorsqu'une commande est exécutée dans la console, 
 
 ## Exemples
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: Vous avez écrit '/rcon %s'!", cmd);
@@ -29,7 +29,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "bonjour", true))
@@ -42,7 +42,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

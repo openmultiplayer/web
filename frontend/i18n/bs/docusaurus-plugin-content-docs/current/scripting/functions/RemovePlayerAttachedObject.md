@@ -2,7 +2,7 @@
 title: RemovePlayerAttachedObject
 sidebar_label: RemovePlayerAttachedObject
 description: Ukloni prikvačeni objekat sa igrača.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Ukloni prikvačeni objekat sa igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remao", true)) // Ukloni prikvačene objekte

@@ -25,7 +25,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

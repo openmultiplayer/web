@@ -21,7 +21,7 @@ tags: ["npc", "冲浪"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/resetsurfing", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此函数清除 NPC 的所有冲浪相关数据，包括冲浪物体/车辆和偏移
 - 调用此函数后，NPC 将不再附着在任何表面上

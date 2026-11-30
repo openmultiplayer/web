@@ -23,7 +23,7 @@ tags: ["定时器"]
 
 ## 示例
 
-```c
+```pawn
 SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 // EndAntiSpawnKill - 将要调用的函数
 // 5000 - 5000毫秒（5秒）时间间隔
@@ -34,7 +34,7 @@ SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 
 <br />
 
-```c
+```pawn
 // 在玩家生成事件中启动定时器
 public OnPlayerSpawn(playerid)
 {
@@ -57,7 +57,7 @@ public EndAntiSpawnKill(playerid)
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

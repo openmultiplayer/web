@@ -2,7 +2,7 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: Clear any animations applied to an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Clear any animations applied to an actor.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Questo callback viene chiamato ogni volta che l'NPC riceve un messaggio client.
-tags: ["client", "npc"]
+tags: ["npc", "chat"]
 ---
 
 # OnClientMessage

@@ -23,7 +23,7 @@ A função em si não retorna um valor específico. As velocidades X, Y e Z são
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/velocity", true))

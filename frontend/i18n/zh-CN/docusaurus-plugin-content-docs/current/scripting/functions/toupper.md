@@ -19,7 +19,7 @@ tags: ["字符串处理"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

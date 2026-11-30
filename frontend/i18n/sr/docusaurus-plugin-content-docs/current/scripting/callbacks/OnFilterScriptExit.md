@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Ова повратна функција се позива када се филтер скрипта искључи (или уклони).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Опис
@@ -11,7 +11,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

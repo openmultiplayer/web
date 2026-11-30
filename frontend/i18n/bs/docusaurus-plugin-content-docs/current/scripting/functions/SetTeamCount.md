@@ -2,7 +2,7 @@
 title: SetTeamCount
 sidebar_label: SetTeamCount
 description: Ova se funkcija koristi za promjenu količine timova korištenih u gamemodeu.
-tags: []
+tags: ["player", "team"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Koristimo 18 timova, definirajmo ih;

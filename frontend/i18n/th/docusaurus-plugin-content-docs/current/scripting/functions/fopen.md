@@ -2,7 +2,7 @@
 title: fopen
 sidebar_label: fopen
 description: Open a file (to read from or write to).
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ Returns the file handle. This handle is used for reading and writing. **0** if f
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read),
 
@@ -45,7 +45,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -67,7 +67,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -98,7 +98,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -127,7 +127,7 @@ io_readwrite Reads the file or creates it if it doesn't already exist.
 io_append    Appends (adds) to file, write-only. If the file does not exist, it is created.
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

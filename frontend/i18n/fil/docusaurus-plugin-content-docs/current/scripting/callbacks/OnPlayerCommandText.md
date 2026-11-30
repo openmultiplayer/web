@@ -20,7 +20,7 @@ Ito ay palaging itinatawag una sa mga filterscript, kaya ang pag return ng **1**
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

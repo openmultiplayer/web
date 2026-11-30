@@ -2,11 +2,12 @@
 title: "Scripting Basis"
 sidebar_label: "Scripting Basis"
 description: Een korte tutorial die je door de basis van de Pawn-taal en SA-MP/open.mp API's leidt.
+tags: ["getting started", "pawn"]
 ---
 
 Hieronder een van de meest basale scripts die je kunt schrijven:
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -22,7 +23,7 @@ De onderdelen worden hieronder stap voor stap uitgelegd.
 
 ## Include
 
-```c
+```pawn
 #include <a_samp>
 ```
 
@@ -62,7 +63,7 @@ Variabelen zijn geheugenplaatsen (cellen van 32-bit) die data bewaren. Meercelli
 
 ## Declareren en instellen
 
-```c
+```pawn
 new myVariable;
 myVariable = 7;
 printf("%d", myVariable);
@@ -72,7 +73,7 @@ printf("%d", myVariable);
 
 ## Arrays
 
-```c
+```pawn
 new myArray[5];
 myArray[2] = 7; // derde element (index start bij 0)
 ```

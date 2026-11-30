@@ -21,7 +21,7 @@ tags: ["npc", "车辆", "火车"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicletrainspeed", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 驾驶火车车辆时有效
 - 若 NPC 不在火车中或不是驾驶员则返回 0.0

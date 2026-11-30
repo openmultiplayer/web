@@ -26,7 +26,7 @@ Retorna `true` se NPC começou a seguir o caminho, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startpatrol", true))
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O caminho deve ser criado com `NPC_CreatePath` e conter pelo menos um ponto antes de chamar esta função
 - Use `NPC_AddPointToPath` para construir a rota e `NPC_ClearPath` se precisar redefini-la

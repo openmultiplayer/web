@@ -20,7 +20,7 @@ tags: ["玩家", "帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

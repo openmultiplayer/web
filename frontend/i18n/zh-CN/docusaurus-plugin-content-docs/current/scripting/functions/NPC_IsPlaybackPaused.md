@@ -21,7 +21,7 @@ tags: ["npc", "录制", "回放"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkplaybackpaused", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 只有当 NPC 正在播放录制且已暂停时才返回 true
 - 未播放录制的 NPC 将始终返回 false

@@ -19,7 +19,7 @@ tags: ["sqlite"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -51,7 +51,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -102,7 +102,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

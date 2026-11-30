@@ -25,7 +25,7 @@ Cette callback est appelée quand un joueur inflige des dégâts à un autre jou
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new
@@ -46,7 +46,7 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
 }
 ```
 
-## Astuce
+## Bon à savoir
 
 :::note
 

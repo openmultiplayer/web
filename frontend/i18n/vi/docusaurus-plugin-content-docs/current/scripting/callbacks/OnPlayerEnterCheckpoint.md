@@ -19,7 +19,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 //Trong ví dụ này, một điểm kiểm tra được tạo cho người chơi khi xuất hiện,
 //điều này tạo ra một phương tiện và vô hiệu hóa điểm kiểm tra.
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

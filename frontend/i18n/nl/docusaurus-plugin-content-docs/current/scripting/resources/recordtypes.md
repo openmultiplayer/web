@@ -2,6 +2,7 @@
 title: "Opnametypen"
 sidebar_label: "Opnametypen"
 description: Typen voor StartRecordingPlayerData.
+tags: ["player"]
 ---
 
 :::info

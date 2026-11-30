@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 // 简单示例：无条件将玩家昵称设置为'Superman'（无错误检查）
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -54,7 +54,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

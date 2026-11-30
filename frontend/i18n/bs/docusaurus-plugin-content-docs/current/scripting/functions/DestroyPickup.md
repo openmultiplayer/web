@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: Uništava pickup kreiran sa CreatePickup.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Kreira pickup za pancir.
 pickup_armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191);
 

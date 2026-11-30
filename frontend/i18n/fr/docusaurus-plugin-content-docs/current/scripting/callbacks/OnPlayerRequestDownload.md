@@ -25,7 +25,7 @@ Cette callback est appelée quand un joueur sollicite le téléchargement des cu
 
 ## Exemple
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (0)
 #define DOWNLOAD_REQUEST_MODEL_FILE   (1)
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (2)

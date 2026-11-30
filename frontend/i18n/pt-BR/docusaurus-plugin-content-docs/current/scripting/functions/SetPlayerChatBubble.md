@@ -25,14 +25,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

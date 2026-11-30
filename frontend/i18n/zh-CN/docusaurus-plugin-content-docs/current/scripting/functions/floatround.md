@@ -20,21 +20,21 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new value = floatround(3.3, floatround_ceil);  // 使用向上取整模式
 printf("3.3四舍五入为 %d", value); // 输出：3.3四舍五入为 4
 ```
 
 <br />
 
-```c
+```pawn
 new value = floatround(50.996229);  // 使用默认四舍五入模式
 printf("50.996229四舍五入为 %d", value); // 输出：50.996229四舍五入为 51
 ```
 
 <br />
 
-```c
+```pawn
 new value = floatround(270.0034);  // 使用默认四舍五入模式
 printf("270.0034四舍五入为 %d", value); // 输出：270.0034四舍五入为 270
 ```

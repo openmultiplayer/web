@@ -22,7 +22,7 @@ Sempre é chamada primeiro no Gamemode então retornar **0** lá bloqueia Filter
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

@@ -21,7 +21,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,7 +30,7 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

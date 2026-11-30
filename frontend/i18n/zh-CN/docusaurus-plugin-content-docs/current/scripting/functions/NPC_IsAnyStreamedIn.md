@@ -21,7 +21,7 @@ tags: ["npc", "流加载"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkanystreamedin", true))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 当 NPC 在玩家的流加载范围内时已流加载
 

@@ -19,7 +19,7 @@ tags: ["玩家", "动画"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

@@ -23,7 +23,7 @@ Check if an actor is invulnerable.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

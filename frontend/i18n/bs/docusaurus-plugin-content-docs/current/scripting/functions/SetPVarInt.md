@@ -2,7 +2,7 @@
 title: SetPVarInt
 sidebar_label: SetPVarInt
 description: Postavi cjelobrojnu player (igračevu) varijablu.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -23,14 +23,14 @@ Postavi cjelobrojnu player (igračevu) varijablu.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi GetPlayerMoney vrijednost player varijable nazvane "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 // ispisati će da igrač ima
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

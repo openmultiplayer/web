@@ -31,7 +31,7 @@ Retorna **true** se a função foi executada com sucesso, caso contrário **fals
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddServerRule("discord", "discord.gg/samp");

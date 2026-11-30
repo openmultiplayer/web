@@ -23,11 +23,11 @@ Set the ammo of a player's weapon.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Set ammo of Shotgun to 100 bullets
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -29,13 +29,13 @@ tags: ["玩家", "检查点", "竞速检查点"]
 
 ## 示例
 
-```c
+```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
 
 另一个示例：
 
-```c
+```pawn
 // 来自Yagu的竞速滤镜脚本，版权所有：Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -58,7 +58,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## 注意
+## 须知
 
 :::warning
 

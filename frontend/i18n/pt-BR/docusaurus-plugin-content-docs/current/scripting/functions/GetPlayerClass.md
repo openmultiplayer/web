@@ -30,7 +30,7 @@ Obtenha os dados da classe.
 
 ## Exemplos
 
-```c
+```pawn
 new
     classid = 10,
     team,

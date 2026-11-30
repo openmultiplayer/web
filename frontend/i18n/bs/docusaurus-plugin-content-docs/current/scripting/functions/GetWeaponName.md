@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: Dobij ime oružja.
-tags: []
+tags: ["weapon"]
 ---
 
 ## Deskripcija
@@ -25,7 +25,7 @@ Ime oružja pohranjeno je u navedenom nizu.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Deklaracije varijabli, s killerName koji ima zadanu vrijednost "World".

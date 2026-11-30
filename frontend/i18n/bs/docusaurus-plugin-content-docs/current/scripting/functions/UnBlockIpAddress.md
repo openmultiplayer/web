@@ -2,7 +2,7 @@
 title: UnBlockIpAddress
 sidebar_label: UnBlockIpAddress
 description: Deblokirajte IP adresu koja je prethodno bila blokirana pomoću BlockIpAddress.
-tags: []
+tags: ["administration", "ip address"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UnBlockIpAddress("127.0.0.1");

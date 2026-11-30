@@ -19,7 +19,7 @@ Esse callback é chamado quando um NPC termina de se mover ao longo de um caminh
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCFinishMovePath(npcid, pathid)
 {
     // Encontre todos os jogadores rastreando este NPC
@@ -37,7 +37,7 @@ public OnNPCFinishMovePath(npcid, pathid)
 }
 
 ```
-## Notas
+## Bom saber
 
 - Este callback é acionado quando um NPC atinge o ponto final de um caminho
 - O NPC para de se mover automaticamente quando este callback é chamado

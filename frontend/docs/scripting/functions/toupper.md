@@ -19,7 +19,7 @@ The ASCII value of the character provided, but in uppercase.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

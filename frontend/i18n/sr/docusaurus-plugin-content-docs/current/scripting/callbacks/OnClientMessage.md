@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: Ова повратна функција је позван када год NPC види клијент поруку (ClientMessage).
-tags: []
+tags: ["npc", "chat"]
 ---
 
 ## Опис
@@ -20,7 +20,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnClientMessage(color, text[])
 {
     if (strfind(text, "Bank Balance: $0") != -1)

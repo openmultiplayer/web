@@ -22,7 +22,7 @@ Set a player's armor level.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Give players full armour (100%) when they spawn.
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

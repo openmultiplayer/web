@@ -26,11 +26,11 @@ Defina a direção para a qual a câmera do jogador olha. Geralmente destinado a
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 320.0, 50.0, 170.0);
 SetPlayerCameraLookAt(playerid, 324.34, 54.122, 173.35);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

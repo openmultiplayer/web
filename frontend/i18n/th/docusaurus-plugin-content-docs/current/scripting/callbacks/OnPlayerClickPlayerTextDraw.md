@@ -20,7 +20,7 @@ It is always called first in filterscripts so returning 1 there also blocks othe
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

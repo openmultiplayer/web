@@ -23,7 +23,7 @@ O comprimento da string.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid, reason)
 {
     new playerName[MAX_PLAYER_NAME];
@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     printf("%s died.", playerName);
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

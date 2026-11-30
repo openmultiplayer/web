@@ -20,7 +20,7 @@ Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,7 +30,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

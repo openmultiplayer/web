@@ -2,7 +2,7 @@
 title: "Limieten"
 sidebar_label: "Limieten"
 description: Overzicht van limieten opgelegd door game/server.
-tags: []
+tags: ["limits"]
 ---
 
 ## In-game entiteiten

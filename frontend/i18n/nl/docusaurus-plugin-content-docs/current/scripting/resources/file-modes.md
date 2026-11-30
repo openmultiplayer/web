@@ -2,6 +2,7 @@
 title: "Bestandsmodi"
 sidebar_label: "Bestandsmodi"
 description: Modi om een bestand mee te openen.
+tags: ["file management"]
 ---
 
 :::note

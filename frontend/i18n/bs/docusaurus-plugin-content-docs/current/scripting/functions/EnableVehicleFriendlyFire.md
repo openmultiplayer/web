@@ -11,7 +11,7 @@ Omogućite "friendly-fire" za timska vozila. Igrači neće moći oštetiti vozil
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

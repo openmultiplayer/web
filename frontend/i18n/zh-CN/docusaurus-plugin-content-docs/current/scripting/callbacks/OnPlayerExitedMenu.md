@@ -19,7 +19,7 @@ tags: ["玩家", "菜单"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, true); // 当玩家退出菜单时解除冻结状态

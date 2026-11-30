@@ -22,7 +22,7 @@ Retorna **false** se não houver nenhum ponto de verificação mostrado atualmen
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCheckpointActive(playerid))

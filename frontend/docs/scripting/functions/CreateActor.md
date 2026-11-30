@@ -27,7 +27,7 @@ INVALID_ACTOR_ID (65535) If the actor limit (1000) is reached.
 
 ## Examples
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

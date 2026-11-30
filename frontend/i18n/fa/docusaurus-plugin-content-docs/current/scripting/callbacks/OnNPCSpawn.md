@@ -15,7 +15,7 @@ tags: ["npc"]
 
 </div>
 
-```c
+```pawn
 public OnNPCSpawn()
 {
     print("NPC spawned");

@@ -22,7 +22,7 @@ Set a vehicle's health. When a vehicle's health decreases the engine will produc
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/fixengine", cmdtext, true) == 0)
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

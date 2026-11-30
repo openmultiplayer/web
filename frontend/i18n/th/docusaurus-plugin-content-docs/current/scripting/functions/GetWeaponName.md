@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: Get the name of a weapon.
-tags: []
+tags: ["weapon"]
 ---
 
 ## คำอธิบาย
@@ -25,7 +25,7 @@ The weapon's name is stored in the specified array.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new gunname[32], string[64], playername[MAX_PLAYER_NAME + 1], killername[MAX_PLAYER_NAME + 1];

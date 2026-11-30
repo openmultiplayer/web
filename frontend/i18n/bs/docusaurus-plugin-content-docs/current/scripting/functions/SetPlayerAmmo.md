@@ -23,11 +23,11 @@ Postavi streljivo igračevog oružja.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Postavi streljivo za Shotgun na 100 metaka
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

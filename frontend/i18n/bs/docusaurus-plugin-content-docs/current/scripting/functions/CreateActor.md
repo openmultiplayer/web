@@ -2,7 +2,7 @@
 title: CreateActor
 sidebar_label: CreateActor
 description: Kreiraj statičnog aktora u svijetu.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -31,7 +31,7 @@ INVALID_ACTOR_ID (65535) ako je dostignut limit aktora (1000).
 
 ## Primjeri
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -47,7 +47,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

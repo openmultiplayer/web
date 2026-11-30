@@ -42,7 +42,7 @@ Vecina sistema takodje podrzava svetlije/tamnije boje od ovih boja. Za highlight
 
 ## Пример
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started.");

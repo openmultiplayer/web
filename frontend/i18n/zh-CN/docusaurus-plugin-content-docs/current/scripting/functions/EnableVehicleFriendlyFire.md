@@ -15,7 +15,7 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire(); // 启用友军伤害

@@ -23,7 +23,7 @@ tags: ["文本绘图"]
 
 ## 示例代码
 
-```c
+```pawn
 new Text:gMyTextdraw; // 全局文本绘图存储变量
 
 public OnGameModeInit()

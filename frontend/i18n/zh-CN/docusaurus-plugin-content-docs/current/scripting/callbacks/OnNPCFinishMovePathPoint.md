@@ -19,7 +19,7 @@ tags: ["npc", "移动", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnNPCFinishMovePathPoint(npcid, pathid, pointid)
 {
     // 查找所有追踪此 NPC 的玩家
@@ -37,7 +37,7 @@ public OnNPCFinishMovePathPoint(npcid, pathid, pointid)
 }
 ```
 
-## 注意事项
+## 须知
 
 - 此回调函数会为路径中的每个点触发
 - 使用 [OnNPCFinishMovePath](OnNPCFinishMovePath) 来检测整个路径何时完成

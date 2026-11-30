@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Ова повратна функција се позива када IP адреса покуша да се повезе на сервер.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Опис
@@ -25,7 +25,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Incoming connection for player ID %i [IP/port: %s:%i]", playerid, ip_address, port);

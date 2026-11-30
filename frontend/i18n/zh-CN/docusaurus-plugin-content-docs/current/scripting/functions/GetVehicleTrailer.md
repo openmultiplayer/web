@@ -19,13 +19,13 @@ tags: ["车辆"]
 
 ## 示例
 
-```c
+```pawn
 new
 	trailerId = GetVehicleTrailer(vehicleid);
 DetachTrailerFromVehicle(trailerId);
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

@@ -21,7 +21,7 @@ tags: ["3D文本标签"]
 
 **父级玩家 ID** 示例：
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new parentPlayerid;
 new parentVehicleid;
@@ -34,7 +34,7 @@ Get3DTextLabelAttachedData(gMyLabel, parentPlayerid, parentVehicleid);
 
 **父级车辆 ID** 示例：
 
-```c
+```pawn
 new Text3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 

@@ -19,7 +19,7 @@ tags: ["车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new LANDING_GEAR_STATE:landingGearState = GetVehicleLandingGearState(vehicleid);
 ```
 

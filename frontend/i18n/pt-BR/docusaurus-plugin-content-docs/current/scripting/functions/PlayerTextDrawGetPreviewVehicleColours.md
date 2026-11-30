@@ -21,7 +21,7 @@ Obtém as cores do veículo de visualização de um player-textdraw de visualiza
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

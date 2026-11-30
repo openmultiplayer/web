@@ -20,7 +20,7 @@ Esta função sempre retorna **0**.
 
 ## Exemplos
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...};
 
 public OnPlayerConnect(playerid)

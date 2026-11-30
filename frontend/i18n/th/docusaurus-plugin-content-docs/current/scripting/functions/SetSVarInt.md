@@ -2,7 +2,7 @@
 title: SetSVarInt
 sidebar_label: SetSVarInt
 description: Set an integer server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Set an integer server variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarInt("Version", 37);
 // will print version that server has

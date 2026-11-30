@@ -19,7 +19,7 @@ Retorna o handle de memória da conexão do banco de dados.
 
 ## Exemplo
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 ## Funções Relacionadas
 

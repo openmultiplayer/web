@@ -20,7 +20,7 @@ tags: ["player", "vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,7 +30,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

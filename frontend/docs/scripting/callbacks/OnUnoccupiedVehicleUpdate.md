@@ -29,7 +29,7 @@ It is always called first in filterscripts so returning 0 there also blocks othe
 
 ## Examples
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Check if it moved far
@@ -43,7 +43,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

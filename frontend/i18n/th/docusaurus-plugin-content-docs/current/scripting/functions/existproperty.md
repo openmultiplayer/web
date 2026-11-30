@@ -2,7 +2,7 @@
 title: existproperty
 sidebar_label: existproperty
 description: Check if a property exist.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ True if the property exists and false otherwise.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (existproperty(0, "", 123984334))
 {
     //the property exists, do something

@@ -21,7 +21,7 @@ Force a value to be inside a range.
 
 ## Examples
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

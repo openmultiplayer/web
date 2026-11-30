@@ -2,7 +2,7 @@
 title: NetStats_MessagesSent
 sidebar_label: NetStats_MessagesSent
 description: Gets the number of messages the server has sent to the player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The number of messages the server has sent to the player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgsent"))

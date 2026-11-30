@@ -2,7 +2,7 @@
 title: fputchar
 sidebar_label: fputchar
 description: Napišite jedan znak u datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 if (handle)
@@ -41,7 +41,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

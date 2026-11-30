@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Data and declarations
 
 ---
@@ -76,7 +80,7 @@ To declare a constant variable, insert the keyword const between the keyword tha
 
 Examples:
 
-```c
+```pawn
 
 new const address[4] = { 192, 0, 168, 66 }
 
@@ -113,7 +117,7 @@ Examples:
 
 Listing: good declaration
 
-```c
+```pawn
 
 new i = 1
 new j                                   /* j is zero */
@@ -130,7 +134,7 @@ Examples of invalid declarations:
 
 Listing: bad declarations
 
-```c
+```pawn
 
 new c[3] = 4                            /* an array cannot be set to a value */
 new i = "Good-bye"                      /* only an array can hold a string */
@@ -153,7 +157,7 @@ Examples:
 
 Listing: array initializers
 
-```c
+```pawn
 
 new a[10] = { 1, ... }                  /* sets all ten elements to 1 */
 new b[10] = { 1, 2, ... }               /* sets: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 */
@@ -170,7 +174,7 @@ The sub-array syntax applies as well to the initialization of an “enumerated�
 
 Listing: array initializers
 
-```c
+```pawn
 
 enum message /* declaration copied from "QUEUE.P" */
     {
@@ -191,7 +195,7 @@ Below are a few examples of declarations of two-dimensional arrays.
 
 Listing: Two-dimensional arrays
 
-```c
+```pawn
 
 new a[4][3]
 new b[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
@@ -220,7 +224,7 @@ An array with one dimension holds a number of cells and the sizeof operator retu
 
 Listing: sizeof operator
 
-```c
+```pawn
 
 new msg[] = "Help"
 printf("%d", sizeof msg);
@@ -231,7 +235,7 @@ With multi-dimensional arrays, the sizeof operator can return the number of elem
 
 Listing: sizeof operator and multidimensional arrays
 
-```c
+```pawn
 
 new matrix[3][2] = { { 1, 2 }, { 3, 4 }, { 5, 6 } }
 printf("%d %d", sizeof matrix, sizeof matrix[]);
@@ -257,7 +261,7 @@ Examples of valid tagged variable and constant definitions are:
 
 Listing: tag names
 
-```c
+```pawn
 
 new bool:flag = true            /* "flag" can only hold "true" or "false" */
 
@@ -274,7 +278,7 @@ The enumeration instruction below creates four constants, success, fatal, non-fa
 
 Listing: enumerations
 
-```c
+```pawn
 
 enum error {
     success,
@@ -288,7 +292,7 @@ A typical use of “tagged” enum’s is in conjunction with arrays. If every f
 
 Listing: enumerations and arrays
 
-```c
+```pawn
 
 enum rectangle
 {

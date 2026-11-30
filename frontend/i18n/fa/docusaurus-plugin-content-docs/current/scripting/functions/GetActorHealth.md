@@ -26,7 +26,7 @@ tags: ["actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

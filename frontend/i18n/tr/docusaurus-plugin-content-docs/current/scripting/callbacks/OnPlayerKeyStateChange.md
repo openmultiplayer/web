@@ -20,7 +20,7 @@ Bu fonksiyon, desteklenen(../resources/keys) herhangi bir tuşun durumu değişt
 - Bu fonksiyon herhangi bir sonuç vermez.
 - Oyun modunda her zaman ilk olarak çağrılır.
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
@@ -54,7 +54,7 @@ Bu işlevin parametreleri, o anda basılı tutulan tüm tuşların ve bir süre 
 
 Bir oyuncunun ATEŞ ETME düğmesine bastığını tespit etmek istediğinizi varsayalım, bariz kod şöyle olacaktır:
 
-```c
+```pawn
 if (newkeys == KEY_FIRE)
 ```
 
@@ -64,7 +64,7 @@ Bu kod testinizde bile işe yarayabilir, ancak bu yanlış ve testiniz yetersiz.
 
 Öyleyse, değişken aynı anda birden fazla tuş içerebiliyorsa, yalnızca tek bir anahtarı nasıl kontrol edersiniz? Cevap biraz maskelemedir. Her tuşun değişkende kendi biti vardır (bazı tuşlar aynı bit'e sahiptir, ancak bunlar ayak üzerinde / boş tuşlardır, bu nedenle hiçbir zaman aynı anda basılamaz) ve sadece o tek biti kontrol etmeniz gerekir:
 
-```c
+```pawn
 if (newkeys & KEY_FIRE)
 ```
 
@@ -76,7 +76,7 @@ Tekli <strong>&</strong> 'nin doğru olduğunu unutmayın - bu, iki ve işareti 
 
 Burası "oldkeys" in devreye girdiği yerdir. Bir tuşa yeni basılmış olup olmadığını kontrol etmek için önce "yeni tuşlar" olarak ayarlanıp ayarlanmadığını kontrol etmeniz gerekir - yani basılı tutulduğu anlamına gelir ve sonra "oldkeys" de OLMADIĞINI kontrol edin - yani sadece tutuldu. Aşağıdaki kod bunu yapar:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
 ```
 
@@ -86,7 +86,7 @@ Bu YALNIZCA ATEŞ tuşuna ilk basıldığında doğru olacaktır, basılı tutul
 
 Yukarıdaki ile tamamen aynı prensip, ancak tersine çevirdik:
 
-```c
+```pawn
 if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 ```
 
@@ -94,19 +94,19 @@ if ((oldkeys & KEY_FIRE) && !(newkeys & KEY_FIRE))
 
 Çömelip ateş eden oyuncuları kontrol etmek istiyorsanız, aşağıdaki kod işe yarayacaktır:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && (newkeys & KEY_CROUCH))
 ```
 
 Ancak, İLK ateşe bastığında ve çömeldiklerinde tespit etmek istiyorsanız, bu kod ÇALIŞMAYACAKTIR. İki tuşa tam olarak aynı anda basmayı başarırlarsa işe yarayacak, ancak fraksiyonel olarak dışarıdaysa (yarım saniyeden çok daha az) işe yaramayacaktır:
 
-```c
+```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
 Neden olmasın? Çünkü OnPlayerKeyStateChange, tek bir tuş her değiştiğinde çağrılır. Böylece "KEY_FIRE" tuşuna basarlar - OnPlayerKeyStateChange, "oldkeys" değil "KEY_FIRE" ile çağrılır, sonra "KEY_CROUCH" tuşuna basarlar - OnPlayerKeyStateChange, "KEY_CROUCH" ve "KEY_FIRE" ile çağrılır "newkeys", ancak " KEY_FIRE "zaten basıldığı için artık "oldkeys"de bulunuyor, bu nedenle (oldkeys & KEY_FIRE) başarısız olacaktır. Neyse ki çözüm çok basittir (aslında orijinal koddan daha basit):
 
-```c
+```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
@@ -118,7 +118,7 @@ Bu karmaşık görünebilir, ancak her iki tuşun da "newkeys" olarak ayarlandı
 
 Tanım:
 
-```c
+```pawn
 // HOLDING(keys)
 #define HOLDING(%0) \
 	((newkeys & (%0)) == (%0))
@@ -126,13 +126,13 @@ Tanım:
 
 Bir tuşa basılu tutmak:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE ))
 ```
 
 Birden fazla tuşa basılması:
 
-```c
+```pawn
 if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -140,7 +140,7 @@ if (HOLDING( KEY_FIRE | KEY_CROUCH ))
 
 Tanım:
 
-```c
+```pawn
 // PRESSED(keys)
 #define PRESSED(%0) \
 	(((newkeys & (%0)) == (%0)) && ((oldkeys & (%0)) != (%0)))
@@ -148,13 +148,13 @@ Tanım:
 
 Tuşa basıldığında:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE ))
 ```
 
 Birden fazla tuşa basıldığında:
 
-```c
+```pawn
 if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -162,7 +162,7 @@ if (PRESSED( KEY_FIRE | KEY_CROUCH ))
 
 Tanım:
 
-```c
+```pawn
 // PRESSING(keyVariable, keys)
 #define PRESSING(%0,%1) \
 	(%0 & (%1))
@@ -170,13 +170,13 @@ Tanım:
 
 Bir tuşa basma:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE ))
 ```
 
 Birden fazla tuşa basma:
 
-```c
+```pawn
 if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -184,7 +184,7 @@ if (PRESSING( newkeys, KEY_FIRE | KEY_CROUCH ))
 
 Tanım:
 
-```c
+```pawn
 // RELEASED(keys)
 #define RELEASED(%0) \
 	(((newkeys & (%0)) != (%0)) && ((oldkeys & (%0)) == (%0)))
@@ -192,13 +192,13 @@ Tanım:
 
 Tuş bırakıldığında:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE ))
 ```
 
 Birden fazla tuş bırakıldığında:
 
-```c
+```pawn
 if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 ```
 
@@ -206,7 +206,7 @@ if (RELEASED( KEY_FIRE | KEY_CROUCH ))
 
 ### Oyuncu ateş etme tuşuna bastığında nitro ekleme.
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_FIRE))
@@ -222,7 +222,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Süper zıplama
 
-```c
+```pawn
 public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 {
 	if (PRESSED(KEY_JUMP))
@@ -240,7 +240,7 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 ### Kullanım sırasında ölümsüzlük
 
-```c
+```pawn
 new
 	Float:gPlayerHealth[MAX_PLAYERS];
 

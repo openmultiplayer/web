@@ -23,7 +23,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 new pVehicleHealthTimer[MAX_PLAYERS];
 
@@ -65,7 +65,7 @@ public UpdateVehicleHealthTextDraw(playerid)
 
 /* NOTA: Este exemplo é apenas para fins de demonstração, não é garantido que funcione no jogo. É apenas para mostrar o uso da função PlayerTextDrawSetString. */
 ```
-## Notas
+## Bom saber
 
 :::tip
 

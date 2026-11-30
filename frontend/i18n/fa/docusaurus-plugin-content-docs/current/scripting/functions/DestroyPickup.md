@@ -21,7 +21,7 @@ tags: ["pickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_PickupArmour;
 
 // ایجاد پیکاپ برای زره.

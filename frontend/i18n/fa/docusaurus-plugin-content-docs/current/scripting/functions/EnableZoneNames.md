@@ -2,7 +2,7 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: این تابع اجازه روشن کردن نام‌های منطقه / ناحیه مثل متن "Vinewood" یا "Doherty" در پایین-راست صفحه هنگام ورود به ناحیه را می‌دهد.
-tags: []
+tags: ["zone"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(true);
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

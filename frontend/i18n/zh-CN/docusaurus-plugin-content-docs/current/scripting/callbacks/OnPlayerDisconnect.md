@@ -31,7 +31,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -54,7 +54,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## 注意
+## 须知
 
 :::note
 

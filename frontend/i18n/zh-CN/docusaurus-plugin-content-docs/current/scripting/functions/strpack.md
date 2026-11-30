@@ -21,7 +21,7 @@ tags: ["字符串"]
 
 ## 示例代码
 
-```c
+```pawn
 new string[32 char];
 strpack(string, "Hi, how are you?");
 ```

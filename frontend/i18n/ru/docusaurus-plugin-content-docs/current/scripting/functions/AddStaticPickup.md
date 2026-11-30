@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Эта функция добавляет статический пикап в игру.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Описание
@@ -26,7 +26,7 @@ tags: []
 
 ## Примеры
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Создание пикапа с броней
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

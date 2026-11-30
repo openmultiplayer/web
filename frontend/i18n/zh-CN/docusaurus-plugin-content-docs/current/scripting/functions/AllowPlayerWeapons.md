@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     AllowPlayerWeapons(playerid, true); // 允许该玩家使用武器

@@ -1,13 +1,14 @@
 ---
 title: "Palavras-chave: Declarações"
 sidebar_label: "Palavras-chave: Declarações"
+tags: ["pawn", "language"]
 ---
 
 ## `assert`
 
 Aborta a execução com um erro em tempo de execução se a expressão for avaliada como logicamente falsa. Parece funcionar apenas no bloco main(). A declaração assert deve ser usada para indicar um erro lógico (do programador), nunca um erro em tempo de execução (do usuário).
 
-```c
+```pawn
 main()
 {
     assert (MAX_PLAYERS == GetMaxPlayers()); // garante que a definição de MAX_PLAYERS é igual ao número real de slots do servidor em uso
@@ -18,7 +19,7 @@ main()
 
 Sai de um loop instantaneamente, saindo apenas do loop de nível superior, não de todos os loops atuais.
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     printf("%d", i);
@@ -31,7 +32,7 @@ for (new i = 0; i < 10; i++)
 
 Produzirá:
 
-```c
+```pawn
 0
 1
 2
@@ -42,7 +43,7 @@ Produzirá:
 
 Enquanto:
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -55,7 +56,7 @@ for (new i = 0; i < 10; i++)
 
 Produzirá:
 
-```c
+```pawn
 0
 1
 2
@@ -69,7 +70,7 @@ Como o loop é instantaneamente encerrado, nenhum dos loops chega a 10 e o segun
 
 Trata um resultado específico em uma declaração switch. O resultado pode ser um único número, uma seleção de números ou um intervalo de números:
 
-```c
+```pawn
 new
     switchVar = 10;
 switch (switchVar)
@@ -101,7 +102,7 @@ switch (switchVar)
 
 Similar ao break, mas apenas avança para a próxima iteração do loop. É importante notar que o ponto para o qual ele pula varia dependendo do tipo de loop que você usa.
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -114,7 +115,7 @@ for (new i = 0; i < 10; i++)
 
 Produzirá:
 
-```c
+```pawn
 0
 1
 2
@@ -128,7 +129,7 @@ Produzirá:
 
 Um continue após o print basicamente não fará nada. Em um loop for, continue pula para a terceira declaração na instrução for (neste exemplo, a parte "i++;"), isso é diferente de como se comporta em um loop while:
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)
@@ -152,7 +153,7 @@ default trata resultados de declarações switch que não são tratados explicit
 
 do é um tipo de loop que pode ser usado com while para produzir um loop que sempre será executado pelo menos uma vez. Note o ponto e vírgula após o while () no exemplo a seguir:
 
-```c
+```pawn
 new
     i = 10;
 do
@@ -165,13 +166,13 @@ while (i < 10);
 
 "i" claramente não é menor que 10, mas este loop produzirá:
 
-```c
+```pawn
 10
 ```
 
 de qualquer forma. O loop while similar:
 
-```c
+```pawn
 new
     i = 10;
 while (i < 10)
@@ -185,7 +186,7 @@ Não dará nenhuma saída, pois a condição falha instantaneamente.
 
 Estes também são úteis para evitar verificações duplas:
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -202,7 +203,7 @@ if (checkVar == 10)
 
 Isso não é obviamente um grande problema, mas você está verificando checkVar duas vezes em rápida sucessão no início do loop, o que é bastante inútil, porém o if é necessário pois você precisa executar código se a condição for verdadeira, mas fora do loop (esta é uma situação bastante comum). Isso pode ser melhorado fazendo:
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -224,7 +225,7 @@ Neste caso, o resultado será exatamente o mesmo, mas crucialmente com uma verif
 
 else é chamado quando uma declaração if falha (assumindo que está presente):
 
-```c
+```pawn
 new
     checkVar = 5;
 if (checkVar == 10)
@@ -239,7 +240,7 @@ else
 
 else também pode ser combinado com if:
 
-```c
+```pawn
 new
     checkVar = 2;
 if (checkVar == 1)
@@ -260,7 +261,7 @@ else
 
 Isso encerra o programa atual instantaneamente.
 
-```c
+```pawn
 main()
 {
     exit;
@@ -272,7 +273,7 @@ main()
 
 Um loop for é um tipo de loop que envolve três estágios: inicialização, comparação e atualização. Cada um é separado por ponto e vírgula e cada um pode ser excluído simplesmente deixando um espaço em branco. O loop for mais básico é:
 
-```c
+```pawn
 for ( ; ; ) {}
 ```
 
@@ -280,7 +281,7 @@ Este não tem inicialização, nem comparação e nem atualização e, como resu
 
 Um dos loops mais comuns é:
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -289,7 +290,7 @@ for (new i = 0; i < MAX_PLAYERS; i++)
 
 A inicialização neste loop é:
 
-```c
+```pawn
 new i = 0;
 ```
 
@@ -297,7 +298,7 @@ O ponto e vírgula marca o fim da inicialização. Isso declara uma nova variáv
 
 O resultado deste loop é todos os números de 0 a 499 inclusive sendo impressos. O loop while equivalente (ignorando os efeitos do continue) seria:
 
-```c
+```pawn
 new
     i = 0;
 while (i < MAX_PLAYERS)
@@ -309,7 +310,7 @@ while (i < MAX_PLAYERS)
 
 Os três estágios podem ser tornados muito mais complexos se necessário, usando vírgulas para a primeira e última seções e comparações padrão para a seção do meio:
 
-```c
+```pawn
 for (new i = 0, j = 200; i < MAX_PLAYERS && j > 10; i++, j -= 2)
 {
     printf("%d %d", i, j);
@@ -320,7 +321,7 @@ Isso criará duas novas variáveis e as definirá como 0 e 200, então fará um 
 
 Como dito antes, o escopo das variáveis é geralmente limitado ao loop:
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -330,7 +331,7 @@ printf("%d", i);
 
 Isso produzirá um erro, pois "i" não existe após o loop terminar. No entanto:
 
-```c
+```pawn
 new
     i = 0;
 for ( ; i < MAX_PLAYERS; i++)
@@ -342,7 +343,7 @@ printf("%d", i);
 
 Está correto, pois "i" não é declarado no loop. Você também poderia inicializar "i" no loop, mas não declará-lo lá:
 
-```c
+```pawn
 new
     i;
 for (i = 0; i < MAX_PLAYERS; i++)
@@ -356,7 +357,7 @@ printf("%d", i);
 
 goto e rótulos são geralmente desencorajados na comunidade de programação, pois o que eles fazem geralmente pode ser feito melhor reestruturando seu código adequadamente. No entanto, basicamente um goto é um salto:
 
-```c
+```pawn
 goto my_label;
 printf("Isso nunca será impresso");
 my_label:
@@ -365,7 +366,7 @@ printf("Isso será impresso");
 
 O compilador, no entanto, não lida muito bem com goto, então isso não será otimizado de forma alguma e coisas como:
 
-```c
+```pawn
 stock MyFunction()
 {
     new
@@ -384,7 +385,7 @@ stock MyFunction()
 
 Darão um aviso sobre tipos de retorno inconsistentes, pois ele pensa que o ramo verdadeiro não retorna nada quando na verdade retorna, apenas de uma forma muito indireta. Além disso:
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -403,7 +404,7 @@ Dará um aviso de código inalcançável, apesar de que ele é de fato alcançá
 
 A sintaxe básica é:
 
-```c
+```pawn
 label:
 
 goto label;
@@ -415,7 +416,7 @@ O rótulo deve estar em uma linha sozinha e terminar com dois pontos, NÃO com p
 
 If é um dos operadores mais importantes. Ele determina se algo deve ser feito ou não e age de acordo, ele, junto com goto, é a base de quase todas as outras estruturas de controle:
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
 }
@@ -423,7 +424,7 @@ for (new i = 0; i < 10; i++)
 
 É equivalente a:
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -450,7 +451,7 @@ As condições que if pode aceitar são muitas demais para este post, porém alg
 
 Obviamente, com estes você pode construir condicionais complexas:
 
-```c
+```pawn
 if (a == b && (c != d || f < g))
 ```
 
@@ -460,7 +461,7 @@ Isso será verdadeiro se a for igual a b e f for menor que g ou c não for igual
 
 Isso sai de uma função e pode retornar dados para a função que a chamou:
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -475,7 +476,7 @@ OtherFunction()
 
 someVar agora será 5.
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -492,7 +493,7 @@ SomeFunction()
 
 Isso retornará 1 ou 0 para a declaração if da função que chamou. 1 é verdadeiro e 0 é falso, então o texto só será impresso se 1 for retornado. No entanto:
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -511,7 +512,7 @@ Isso retornará 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ou 10. Qualquer coisa que não seja
 
 Você também pode usar return com strings:
 
-```c
+```pawn
 MyFunction()
 {
     printf("%s", SomeFunction());
@@ -529,7 +530,7 @@ Imprimirá "Hello" (sem as aspas).
 
 Você também não precisa retornar nada:
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -543,7 +544,7 @@ SomeFunction()
 
 No entanto, se você fizer isso, deve garantir que o retorno da função nunca seja usado:
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -560,7 +561,7 @@ SomeFunction()
 
 Aqui SomeFunction não está retornando nada, porém MyFunction está verificando se o valor retornado de SomeFunction é verdadeiro ou não - não é nenhum dos dois, pois simplesmente não existe, então você receberá um erro do compilador. Nenhum retorno é o padrão, então:
 
-```c
+```pawn
 SomeFunction()
 {
     return;
@@ -569,7 +570,7 @@ SomeFunction()
 
 E:
 
-```c
+```pawn
 SomeFunction()
 {
 }
@@ -579,7 +580,7 @@ São a mesma coisa.
 
 Por fim, você não pode misturar valores de retorno:
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -600,7 +601,7 @@ SomeFunction()
 
 Isso dará um erro porque não sabe o que fazer.
 
-```c
+```pawn
 SomeFunction()
 {
     if (random(2))
@@ -616,7 +617,7 @@ Também não é permitido, pois o retorno padrão é nada.
 
 sleep é uma pseudo-função que faz a execução pausar por um determinado número de milissegundos:
 
-```c
+```pawn
 printf("Tempo 0s");
 sleep(1000);
 printf("Tempo 1s");
@@ -632,7 +633,7 @@ state faz parte do sistema de máquina de estados e autômatos do PAWN, veja [es
 
 switch é basicamente um sistema estruturado de if/else if/else:
 
-```c
+```pawn
 switch (someVar)
 {
     case 1:
@@ -656,7 +657,7 @@ switch (someVar)
 
 É apenas uma forma um pouco mais eficiente (e muito mais limpa) de fazer:
 
-```c
+```pawn
 if (someVar == 1)
 {
     printf("um");
@@ -679,7 +680,7 @@ else
 
 while é um tipo de loop similar ao for e do..while. A operação básica é uma declaração if que, se verdadeira, executa algum código e volta para o if. Se for falsa, vai para depois do código do loop - não há else. Voltando ao exemplo do goto:
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -692,7 +693,7 @@ if (i < 10)
 
 Isso também pode ser escrito como:
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)

@@ -21,7 +21,7 @@ Este întotdeauna numit primul în modul de joc, așa că întoarcerea **0** blo
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehiculul %d a fost modificat de ID %d cu componentul %d", vehicleid, playerid, componentid);
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

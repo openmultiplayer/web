@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 RemovePlayerWeapon(playerid, WEAPON_DEAGLE); // Desert-Eagle ro az bazikon hazf mikone
 ```
 

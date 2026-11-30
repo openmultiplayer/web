@@ -23,7 +23,7 @@ tags: ["文件管理"]
 
 **删除文件示例：**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("文件\"example.txt\"已删除。");
@@ -36,7 +36,7 @@ else
 
 **删除目录示例：**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("目录\"logs\"已删除。");
@@ -47,7 +47,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

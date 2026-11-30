@@ -23,7 +23,7 @@ The object's rotation is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 GetPlayerObjectRot(playerid, objectid, RotX, RotY, RotZ);
 ```
 

@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Callback นี้ถูกเรียกเมื่อผู้เล่นเข้าหรือออกจากร้านแต่งรถยนต์
-tags: []
+tags: ["player"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Callback นี้ถูกเรียกเมื่อผู้เล่น�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // หาก enterexit มีค่าเป็น 0 นั้นหมายถึงพวกเขากำลังจะออก
@@ -33,7 +33,7 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

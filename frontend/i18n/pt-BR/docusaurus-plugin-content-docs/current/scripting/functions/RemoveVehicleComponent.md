@@ -23,7 +23,7 @@ Remova um componente de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 // Remova o Nitro do veículo do jogador
 new vehicleid = GetPlayerVehicleID(playerid);
 RemoveVehicleComponent(vehicleid, 1010);

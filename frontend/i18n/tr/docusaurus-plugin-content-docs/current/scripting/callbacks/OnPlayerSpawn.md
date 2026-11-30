@@ -23,7 +23,7 @@ Filterscript komutlarında her zaman ilk olarak çağırılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

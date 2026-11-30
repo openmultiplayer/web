@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: Această funcție va determina dacă administratorii RCON vor fi teleportați la punctul lor de cale atunci când vor seta unul.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ Această funcție nu returnează valori specifice.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowAdminTeleport(1);

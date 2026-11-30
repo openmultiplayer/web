@@ -26,7 +26,7 @@ Define um ponto de verificação (cilindro vermelho) para um jogador. Também mo
 
 ## Exemplos
 
-```c
+```pawn
 // Neste exemplo, o checkpoint do jogador será definido quando ele aparecer.
 // Ao entrar no posto de controle eles receberão $1000 e o posto de controle será desabilitado.
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

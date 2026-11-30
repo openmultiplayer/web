@@ -19,7 +19,7 @@ Obriši 3D text label (kreiran sa [Create3DTextLabel](Create3DTextLabel)).
 
 ## Primjeri
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel(...);

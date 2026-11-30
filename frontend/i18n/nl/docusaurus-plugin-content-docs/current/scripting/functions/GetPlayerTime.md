@@ -23,7 +23,7 @@ Tijd wordt in de variabelen opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

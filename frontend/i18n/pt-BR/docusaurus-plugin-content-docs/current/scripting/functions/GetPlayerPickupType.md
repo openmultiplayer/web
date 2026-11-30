@@ -25,7 +25,7 @@ Retorna o tipo de coleta do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

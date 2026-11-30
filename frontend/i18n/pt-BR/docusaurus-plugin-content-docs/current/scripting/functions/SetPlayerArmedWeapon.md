@@ -22,7 +22,7 @@ Define qual arma (que o jogador já possui) o jogador está segurando.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     SetPlayerArmedWeapon(playerid, WEAPON_FIST); // desativa as armas
@@ -30,7 +30,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-```c
+```pawn
 // Drive-by com SMG por [03]Garsino
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -47,7 +47,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

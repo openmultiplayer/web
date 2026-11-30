@@ -2,7 +2,7 @@
 title: getarg
 sidebar_label: getarg
 description: Dobij argument koji je proslijeđen funkciji.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Vrijednost argumenta.
 
 ## Primjeri
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));

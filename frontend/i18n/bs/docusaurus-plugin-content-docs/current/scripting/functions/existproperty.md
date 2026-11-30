@@ -2,7 +2,7 @@
 title: existproperty
 sidebar_label: existproperty
 description: Provjeri da li imovina postoji.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## Deskripcija
@@ -21,14 +21,14 @@ Tačno (true) ako imovina postoji, uostalom netačno (false).
 
 ## Primjeri
 
-```c
+```pawn
 if (existproperty(0, "", 123984334))
 {
     //imovina postoji, radi nešto
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

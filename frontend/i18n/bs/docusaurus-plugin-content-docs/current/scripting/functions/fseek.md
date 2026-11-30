@@ -2,7 +2,7 @@
 title: fseek
 sidebar_label: fseek
 description: Promijenite trenutni položaj u datoteci.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -24,7 +24,7 @@ Nova pozicija; u odnosu na početak datoteke.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,7 +52,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

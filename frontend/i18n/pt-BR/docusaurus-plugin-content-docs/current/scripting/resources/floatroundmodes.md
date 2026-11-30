@@ -2,6 +2,7 @@
 title: Modos de Floatround
 sidebar_label: Modos de Floatround
 description: Os modos de arredondamento usados com floatround.
+tags: ["math", "floating-point"]
 ---
 
 :::info

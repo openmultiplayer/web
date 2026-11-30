@@ -31,7 +31,7 @@ Returns **true** if the actor is valid, otherwise returns **false**.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

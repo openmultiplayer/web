@@ -25,7 +25,7 @@ Adiciona uma morte ao 'killfeed' no lado direito da tela para um único jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Envia uma mensagem de morte para "playerid" mostra que "killerid" matou "playerid" para "reason"

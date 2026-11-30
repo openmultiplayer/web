@@ -25,7 +25,7 @@ tags: ["玩家", "对话框"]
 
 ## 示例代码
 
-```c
+```pawn
 new dialogID = GetPlayerDialog(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

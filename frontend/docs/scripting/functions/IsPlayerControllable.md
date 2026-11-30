@@ -23,7 +23,7 @@ Check if the player is controllable.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Unfreeze the player if it is freezed

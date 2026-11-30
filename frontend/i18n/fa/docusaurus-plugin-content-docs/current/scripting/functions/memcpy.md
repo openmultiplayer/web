@@ -23,7 +23,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Concatenate two strings with memcpy
 new
 	destination[64] = "This is ",

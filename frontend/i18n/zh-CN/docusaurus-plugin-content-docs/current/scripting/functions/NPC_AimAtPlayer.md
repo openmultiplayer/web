@@ -32,7 +32,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hostile", true))
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - NPC 在瞄准时会持续追踪玩家的移动
 - 如果目标玩家断开连接或变为无效状态，NPC 将停止瞄准/射击

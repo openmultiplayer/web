@@ -22,7 +22,7 @@ Retorna o ID do jogador que está sendo movido ou `INVALID_PLAYER_ID` se não es
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcmoving", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna o jogador ID se o NPC estiver se movendo usando [NPC_MoveToPlayer](NPC_MoveToPlayer)
 - Retorna `INVALID_PLAYER_ID` se NPC não estiver se movendo em direção a nenhum jogador

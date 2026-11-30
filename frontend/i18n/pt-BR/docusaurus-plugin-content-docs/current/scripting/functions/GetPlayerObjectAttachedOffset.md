@@ -31,7 +31,7 @@ Obtenha o deslocamento do anexo e a rotação de um objeto de jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:offsetX,
     Float:offsetY,

@@ -22,7 +22,7 @@ Retorna **false** se não houver nenhum ponto de verificação de corrida mostra
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerRaceCheckpointActive(playerid))

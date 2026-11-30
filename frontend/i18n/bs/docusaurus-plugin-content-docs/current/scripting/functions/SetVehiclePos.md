@@ -24,13 +24,13 @@ Postavlja poziciju vozila.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi vozilo igrača na kordinatama 0, 0, 3 (centar SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0, 0, 3);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -24,7 +24,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 if (fmatch("file.txt", "*.txt"))
 {
     print("文件匹配模式成功。");
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

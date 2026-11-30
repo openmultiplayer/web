@@ -27,7 +27,7 @@ Obtenha a saúde de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

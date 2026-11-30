@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← Bumalik sa mga kasaping server"
   },
-  "serverInfo.quickJoin": {
-    "message": "Mabilisang pagsali"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Mga manlalarong online"
-  },
   "serverInfo.language": {
     "message": "Wika"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "Lahat ng wika",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "Isara ang window para sa pagdagdag ng server",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "Naraaan",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "Sumubok ng ibang salita sa paghahanap.",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Isara",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Sumali",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Mag-enjoy!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp launcher",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Aalis sa open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Idinagdag ng {server} ang link na ito. Papunta ito sa site na hindi pinapatakbo o sinusuri ng open.mp.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Para sa anumang tungkol sa server na ito, gaya ng applications, factions o bans, magtanong sa sariling staff ng server. Hindi makakatulong ang open.mp diyan.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Bumalik",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Bisitahin ang site",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} sa open.mp: mga online na manlalaro, game mode, mga rule at ang address para sumali.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Katuwang",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Password",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} manlalaro",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Ipakita ang weather ID",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Website",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Wika",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Ayusin ayon sa",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Nakaraan",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Susunod",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Nakaraang server: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Susunod na server: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Iba pang server",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "I-play ang slideshow",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "I-pause ang slideshow",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Mobile launcher",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Maghanap ng server",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Paparating na ang client",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Pinakabago",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Mga balita, release at kuwento mula sa likod ng open.mp team.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS feed",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Mga mas lumang post",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Bumalik sa blog",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Ang pahinang ito",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "I-edit sa GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Tingnan bilang Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Kopyahin ang link",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Nakopya ang link",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Magpatakbo ng server",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "I-install ang server, ilipat ang SA-MP gamemode at i-set up ito.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Pag-install at paglipat",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux server",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Mga karaniwang isyu sa server",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Ang Pawn language at bawat function, callback at listahan ng ID na gagamitin mo.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Pawn language",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Mga callback, mula OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "Ang idinadagdag ng open.mp",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "Mga ID: sasakyan, skin, armas...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Client at paglalaro",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Mga command, setting at ayos para sa paglalaro sa open.mp at SA-MP server.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Mga client command",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Mga karaniwang isyu sa client",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Paglalaro sa Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Mga tutorial",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Mga gabay na sunud-sunod, mula port forwarding hanggang paggawa ng plugin.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Port forwarding",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Pag-manipula ng string",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Pagbuo ng plugin",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} function · {callbacks} callback · {resources} listahan ng resource",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedan",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Industriyal",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Natatanging sasakyan",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Sports car",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Pampublikong serbisyo",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Off-road",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motor at bisikleta",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Trailer",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Eroplano",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Bangka",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopter",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowrider",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "RC na sasakyan",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Station wagon",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Convertible",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Kopyahin ang ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Nakopya",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Pangalan ng model",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Maghanap ayon sa pangalan, ID o pangalan ng model",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Maghanap ng sasakyan",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "I-clear ang paghahanap",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} sa {total} sasakyan",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Mga kategorya",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Lahat",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Walang tugmang sasakyan. Subukan ang ibang pangalan o ipakita ang lahat ng kategorya.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} upuan|{count} upuan",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Tingnan sa model viewer",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Lalaki",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Babae",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Maghanap ayon sa pangalan, ID, model o lugar",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Maghanap ng skin",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} sa {total} skin",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Kasarian",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Walang tugmang skin. Subukan ang ibang pangalan o ipakita ang parehong kasarian.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Idinagdag sa SA-MP 0.3.7 RC3; wala ito sa mas lumang client",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

@@ -26,7 +26,7 @@ Ova funkcija ne return-a nikakve specifične vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Dozvoljava mogućnost teleportovanja igrača kada koristi desni klik na mapu
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -21,7 +21,7 @@ Löscht ein Fahrzeug. Fahrzeug verschwindet sofort.
 
 ## Beispiele
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/destroyveh", true) == 0)

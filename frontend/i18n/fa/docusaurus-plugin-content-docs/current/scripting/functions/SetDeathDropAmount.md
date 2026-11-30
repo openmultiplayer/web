@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: مقدار پول رها شده در مرگ رو تنظیم می‌کنه.
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 :::warning
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

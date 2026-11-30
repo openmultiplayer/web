@@ -19,7 +19,7 @@ Specijalnu akciju igrača (pogledaj: [Specijalne Akcije](../resources/specialact
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Banuje igrača ako ima jetpack

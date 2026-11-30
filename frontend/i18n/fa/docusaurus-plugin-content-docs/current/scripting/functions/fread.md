@@ -22,7 +22,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" در حالت "read only"
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,7 +52,7 @@ else
 
 <br />
 
-```c
+```pawn
 // باز کردن "file.txt" در حالت "read and write"
 new File:handle = fopen("file.txt");
 
@@ -86,7 +86,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

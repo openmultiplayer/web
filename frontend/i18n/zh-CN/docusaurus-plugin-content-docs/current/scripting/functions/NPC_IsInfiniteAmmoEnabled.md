@@ -21,7 +21,7 @@ tags: ["npc", "武器", "子弹"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinfiniteammo", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 无限弹药防止 NPC 耗尽弹药
 - 弹药计数可能仍显示为减少，但武器功能保持正常

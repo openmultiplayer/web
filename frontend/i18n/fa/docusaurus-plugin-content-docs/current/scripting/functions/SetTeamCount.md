@@ -2,7 +2,7 @@
 title: SetTeamCount
 sidebar_label: SetTeamCount
 description: این تابع برای تغییر تعداد تیم‌های استفاده شده در gamemode استفاده می‌شه.
-tags: []
+tags: ["player", "team"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // ma 18 team dar in Team-Deathmatch mode estefade mikonim, define konid;

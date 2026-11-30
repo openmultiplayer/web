@@ -26,7 +26,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/addpatrolpos", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 
 ```
-## Notas
+## Bom saber
 
 - Os pontos são adicionados sequencialmente para formar a rota do caminho
 - O parâmetro `stopRange` define o quão perto o NPC precisa chegar antes de passar para o próximo ponto

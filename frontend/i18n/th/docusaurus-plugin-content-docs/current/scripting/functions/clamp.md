@@ -2,7 +2,7 @@
 title: clamp
 sidebar_label: clamp
 description: Force a value to be inside a range.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ Force a value to be inside a range.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

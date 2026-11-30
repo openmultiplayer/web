@@ -2,7 +2,7 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: Uništi aktora koji je kreiran sa CreateActor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Uništi aktora koji je kreiran sa [CreateActor](CreateActor).
 
 ## Primjeri
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

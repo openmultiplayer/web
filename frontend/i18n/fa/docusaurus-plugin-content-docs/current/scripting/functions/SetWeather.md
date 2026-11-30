@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: آب و هوای دنیا را برای همه بازیکنان تنظیم کنید.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sandstorm", true))
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

@@ -24,7 +24,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcmeleeattack", true, 15))
@@ -62,7 +62,7 @@ public ComboStep3(playerid)
     SendClientMessage(playerid, 0xFF4000FF, "Combo: Finishing move!");
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve possuir arma branca ou usar punhos para o ataque
 - A duração afeta quanto tempo a animação do ataque é reproduzida

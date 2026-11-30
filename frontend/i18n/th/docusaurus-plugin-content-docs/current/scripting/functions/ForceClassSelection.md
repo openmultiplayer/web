@@ -2,7 +2,7 @@
 title: ForceClassSelection
 sidebar_label: ForceClassSelection
 description: Forces a player to go back to class selection.
-tags: []
+tags: ["class"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/class", true))
 {
     ForceClassSelection(playerid);
@@ -29,7 +29,7 @@ if (!strcmp(cmdtext, "/class", true))
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

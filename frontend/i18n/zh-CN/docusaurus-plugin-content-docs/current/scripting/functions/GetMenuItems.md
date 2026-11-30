@@ -22,7 +22,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 // 获取菜单第1列的行数
 new items = GetMenuItems(menuid, 1);
 ```

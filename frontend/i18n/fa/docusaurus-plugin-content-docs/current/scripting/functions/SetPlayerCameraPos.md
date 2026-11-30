@@ -24,11 +24,11 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

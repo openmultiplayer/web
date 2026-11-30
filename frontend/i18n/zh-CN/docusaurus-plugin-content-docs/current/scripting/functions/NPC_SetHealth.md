@@ -22,7 +22,7 @@ tags: ["npc", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sethealth ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 生命值通常范围从 0.0 到 100.0，但可以设置更高
 - 将生命值设置为 0.0 会杀死 NPC

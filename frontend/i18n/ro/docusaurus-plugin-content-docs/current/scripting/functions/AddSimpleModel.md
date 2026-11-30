@@ -2,7 +2,7 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: Adaugă un nou model de obiect simplu personalizat pentru descărcare.
-tags: []
+tags: ["custom model", "simple model"]
 ---
 
 <VersionWarn version='SA-MP 0.3.DL R1' />
@@ -27,7 +27,7 @@ Adaugă un nou model de obiect simplu personalizat pentru descărcare. Fișierel
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModel(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd");
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

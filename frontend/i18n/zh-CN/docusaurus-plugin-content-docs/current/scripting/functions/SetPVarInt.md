@@ -23,7 +23,7 @@ tags: ["玩家变量"]
 
 ## 示例代码
 
-```c
+```pawn
 // 将玩家当前金钱存储到名为"Money"的变量
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 
@@ -31,7 +31,7 @@ SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 printf("当前金钱: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

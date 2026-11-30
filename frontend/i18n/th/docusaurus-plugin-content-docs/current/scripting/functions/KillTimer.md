@@ -2,7 +2,7 @@
 title: KillTimer
 sidebar_label: KillTimer
 description: Kills (stops) a running timer.
-tags: []
+tags: ["timer"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function always returns **0**.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new connect_timer[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

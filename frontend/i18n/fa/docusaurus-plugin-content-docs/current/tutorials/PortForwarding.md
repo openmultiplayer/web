@@ -2,6 +2,7 @@
 title: Port Forward کردن
 sidebar_label: Port Forward کردن
 description: آموزش Port Forward کردن سرور.
+tags: ["tutorial", "server", "networking"]
 ---
 
 **به آموزش Port Forward خوش آمدید!**

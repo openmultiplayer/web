@@ -20,7 +20,7 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

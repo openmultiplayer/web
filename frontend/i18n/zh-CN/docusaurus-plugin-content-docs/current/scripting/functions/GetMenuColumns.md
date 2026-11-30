@@ -21,7 +21,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new columns = GetMenuColumns(menuid);  // 获取激活的列数
 ```
 

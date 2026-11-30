@@ -22,7 +22,7 @@ Retorna a integridade do veículo como um valor flutuante ou 0.0 se NPC não est
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehealth", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 
 ```
-## Notas
+## Bom saber
 
 - Retorna 0.0 se NPC não estiver em um veículo
 - A integridade do veículo normalmente varia de 0.0 a 1000.0

@@ -19,7 +19,7 @@ ID sjedišta u kojem je igrač. -1 ako nije u vozilu, 0 ako je vozač, 1 ako je 
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/myseat", true) == 0)
 {
     new

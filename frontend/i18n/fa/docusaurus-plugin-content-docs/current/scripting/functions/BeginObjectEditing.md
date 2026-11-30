@@ -24,7 +24,7 @@ tags: ["player", "object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new objectid;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

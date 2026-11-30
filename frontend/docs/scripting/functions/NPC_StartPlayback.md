@@ -29,7 +29,7 @@ Returns `true` if the playback was started successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplayback ", true, 15))
@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The recording file must exist in the `npcmodes\recordings` directory
 - If autoUnload is true, the recording is unloaded when playback ends

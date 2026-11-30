@@ -24,11 +24,11 @@ Ovo postavlja poziciju igrača a potom prilagođava igračevu Z-kordinatu na naj
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

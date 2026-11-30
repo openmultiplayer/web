@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Vaghti ke player vasel mishe, objecthayi ba model 615 dar
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Vaghti ke player vasel mishe, tamame objecthaye map hazf mishan.
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

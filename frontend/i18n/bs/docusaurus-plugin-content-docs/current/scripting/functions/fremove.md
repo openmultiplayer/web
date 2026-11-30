@@ -2,7 +2,7 @@
 title: fremove
 sidebar_label: fremove
 description: Obriši datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,11 +21,11 @@ Obriši datoteku.
 
 ## Primjeri
 
-```c
+```pawn
 fremove("Example.txt");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

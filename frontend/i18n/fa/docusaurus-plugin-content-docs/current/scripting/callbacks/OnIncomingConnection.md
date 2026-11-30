@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: این کالبک زمانی فرا خوانده می‌شود که یک آدرس IP تلاش برای اتصال به سرور کند.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -29,7 +29,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Incoming connection for player ID %i [IP/port: %s:%i]", playerid, ip_address, port);

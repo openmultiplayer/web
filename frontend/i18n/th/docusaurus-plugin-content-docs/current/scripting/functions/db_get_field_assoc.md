@@ -22,7 +22,7 @@ Returns **1** if successful, otherwise **0** if **DBResult:dbresult** is a _NULL
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {
@@ -53,7 +53,7 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

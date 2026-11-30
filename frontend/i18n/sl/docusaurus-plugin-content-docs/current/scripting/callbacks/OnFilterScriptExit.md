@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Ta "callback" imenuje se, ko je "filterscript" ustavil.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Opis
@@ -11,7 +11,7 @@ Ta "callback" imenuje se, ko je "filterscript" ustavil. Kliče se samo znotraj "
 
 ## Primeri
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

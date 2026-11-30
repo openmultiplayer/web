@@ -19,7 +19,7 @@ tags: ["math"]
 
 ## مثال‌ها
 
-```c
+```pawn
 //The arc sine of 0.500000 is 30.000000 degrees.
 
 public OnGameModeInit()

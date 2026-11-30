@@ -22,7 +22,7 @@ tags: ["菜单"]
 
 ## 示例
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

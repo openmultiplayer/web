@@ -24,7 +24,7 @@ The player's health is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Sets players health to 50 if it was lower than
 // 50 before, as soon as he typed /doctor
 
@@ -40,7 +40,7 @@ if (strcmp(cmdtext, "/doctor", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

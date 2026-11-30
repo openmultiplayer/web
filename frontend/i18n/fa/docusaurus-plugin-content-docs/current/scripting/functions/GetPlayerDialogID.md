@@ -23,7 +23,7 @@ ID دیالوگ را برمی گرداند.
 
 ## مثال‌ها
 
-```c
+```pawn
 new dialogID = GetPlayerDialogID(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

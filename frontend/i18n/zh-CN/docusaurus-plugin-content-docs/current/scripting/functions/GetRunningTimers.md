@@ -21,7 +21,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 printf("正在运行的定时器数量: %d", GetRunningTimers());
 ```
 

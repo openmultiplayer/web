@@ -1,6 +1,7 @@
 ---
 title: "Cameracut‑stijlen"
 sidebar_label: "Cameracut‑stijlen"
+tags: ["camera"]
 ---
 
 :::info

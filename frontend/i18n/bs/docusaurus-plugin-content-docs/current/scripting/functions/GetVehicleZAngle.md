@@ -24,7 +24,7 @@ Rotacija vozila pohranjena je u navedenoj varijabli.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehrot", true) == 0)

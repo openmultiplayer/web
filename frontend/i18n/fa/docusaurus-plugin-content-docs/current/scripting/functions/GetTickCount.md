@@ -17,7 +17,7 @@ tags: ["time"]
 
 </div>
 
-```c
+```pawn
 static gLastCommandUse[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -42,13 +42,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 
 تفاوت مقادیری که `GetTickCount` می‌تونه handle کنه محدود به کمتر از 25 روز (2147483647 میلی‌ثانیه) هست. تا زمانی که رویدادهای مقایسه شده کمتر از این مقدار فاصله داشته باشن این تابع کاملاً کار می‌کنه با یک نکته کوچیک. به خاطر integer overflow، کد زیر ممکنه کار نکنه:
 
-```c
+```pawn
 new start = GetTickCount();
 // Long code.
 new end = GetTickCount();
@@ -60,7 +60,7 @@ if (start + 2000 > end)
 
 اگه `start` خیلی بالا باشه این کد wrap around میشه و ممکنه چک به اشتباه pass بشه. ولی حل کردنش خیلی سادهست:
 
-```c
+```pawn
 new start = GetTickCount();
 // Long code.
 new end = GetTickCount();

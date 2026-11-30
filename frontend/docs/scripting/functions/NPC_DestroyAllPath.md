@@ -17,7 +17,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeExit()
 {
     // Get number of paths before clearing
@@ -38,7 +38,7 @@ public OnGameModeExit()
 
 ```
 
-## Notes
+## Good to know
 
 - This function destroys ALL paths on the server and NPCs currently following paths will stop moving
 - All path IDs become invalid after this function is called

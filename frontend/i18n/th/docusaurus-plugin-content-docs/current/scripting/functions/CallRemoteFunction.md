@@ -2,7 +2,7 @@
 title: CallRemoteFunction
 sidebar_label: CallRemoteFunction
 description: Calls a public function in any script that is loaded.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The value that the **last** public function returned.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward CallMe(number, const string[]);
 public CallMe(number, const string[])
 {
@@ -33,7 +33,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "this is a string");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

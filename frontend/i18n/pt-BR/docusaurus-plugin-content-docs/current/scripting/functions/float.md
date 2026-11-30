@@ -20,7 +20,7 @@ O inteiro fornecido como um float
 
 ## Exemplos
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // Converte Value(52) em um float e o armazena em 'FloatValue' (52.0)

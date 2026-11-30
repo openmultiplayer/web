@@ -2,7 +2,7 @@
 title: atan2
 sidebar_label: atan2
 description: Podaje odwróconą wartość arcus tangensa z y/x w radianach.
-tags: []
+tags: ["math"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Aby obliczyć tę wartość, funkcja bierze pod uwagę znak obu argumentów, aby
 
 ## Przykłady
 
-```c
+```pawn
 //Arcus tangens dla (x=-10.000000, y=10.000000) wynosi 135.000000 stopni.
 
 public OnGameModeInit()

@@ -2,7 +2,7 @@
 title: strins
 sidebar_label: strins
 description: Umetni string u drugi string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Dodaj [AFK] tag na početak igračevog imena
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);

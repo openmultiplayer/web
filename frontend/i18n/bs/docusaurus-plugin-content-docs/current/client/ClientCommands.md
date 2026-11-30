@@ -1,6 +1,7 @@
 ---
 title: "Client Commands"
 description: Lista svih client komandi.
+tags: ["client", "commands"]
 ---
 
 | Command        | Deskripcija                                                                                                                                                                                                                                                                                                                         |

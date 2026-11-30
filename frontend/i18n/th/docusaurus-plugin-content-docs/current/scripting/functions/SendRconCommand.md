@@ -17,7 +17,7 @@ Sends an RCON (Remote Console) command.
 
 This function always returns **1**.
 
-## บันทึก
+## ควรรู้
 
 :::note
 
@@ -29,7 +29,7 @@ This function always returns **1**.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SendRconCommand("gmx");
 // This is a scripted version of typing "/rcon gmx" in-game.
 // GMX restarts the game mode.

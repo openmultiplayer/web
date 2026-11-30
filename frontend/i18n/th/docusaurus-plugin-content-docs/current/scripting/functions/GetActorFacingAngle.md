@@ -2,7 +2,7 @@
 title: GetActorFacingAngle
 sidebar_label: GetActorFacingAngle
 description: Get the facing angle of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -30,7 +30,7 @@ The actor's facing angle is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:angle;
 GetActorFacingAngle(actorid, angle);
 ```

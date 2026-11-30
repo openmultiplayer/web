@@ -24,13 +24,13 @@ Set a vehicle's position
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Put the player's vehicle at the coordinates 0, 0, 3 (center of SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0, 0, 3);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

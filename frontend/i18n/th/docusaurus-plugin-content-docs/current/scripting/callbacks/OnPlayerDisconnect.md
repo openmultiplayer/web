@@ -24,7 +24,7 @@ This callback is called when a player disconnects from the server.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -47,7 +47,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

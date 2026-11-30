@@ -22,7 +22,7 @@ tags: ["npc", "车辆", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setvehiclehealth ", true, 18))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 仅在 NPC 在车辆中时有效
 - 生命值范围从 0.0（已摧毁）到 1000.0（完美状态）

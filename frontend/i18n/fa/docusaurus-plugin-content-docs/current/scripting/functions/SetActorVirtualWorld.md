@@ -24,7 +24,7 @@ virtual world ای actor رو تنظیم می‌کنه. فقط بازیکنای�
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

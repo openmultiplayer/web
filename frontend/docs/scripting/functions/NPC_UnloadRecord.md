@@ -21,7 +21,7 @@ Returns `true` if the record was unloaded successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcunloadrecord ", true, 17))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Frees memory used by the specific recording
 - The record ID becomes invalid after unloading

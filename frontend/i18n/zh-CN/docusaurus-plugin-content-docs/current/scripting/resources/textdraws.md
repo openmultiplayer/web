@@ -117,7 +117,7 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 
 全局文本绘图创建最为简单，只需单个变量。该变量用于后续修改文本绘图并向玩家展示。此类变量通常需要声明为全局变量，变量名应使用 _Text:_ 前缀，并初始化为 _Text:INVALID_TEXT_DRAW_。若省略初始化，可能与其他新增文本绘图产生冲突。
 
-```c
+```pawn
 new Text:gMyText = Text:INVALID_TEXT_DRAW;
 ```
 
@@ -127,7 +127,7 @@ new Text:gMyText = Text:INVALID_TEXT_DRAW;
 
 使用玩家专属文本绘图可有效规避全局文本绘图的数量限制（每个玩家可独立创建 256 个），同时在玩家断开连接时系统会自动销毁其专属文本绘图，显著降低资源管理复杂度。
 
-```c
+```pawn
 new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 ```
 
@@ -165,7 +165,7 @@ new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 
 创建示例：
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 240.0, "你好世界！");
@@ -213,7 +213,7 @@ SA-MP 0.3d 版本新增第四种字体（ID 4），需配合 [TextDrawCreate](..
 
 实现代码：
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 320.0, "你好世界！");

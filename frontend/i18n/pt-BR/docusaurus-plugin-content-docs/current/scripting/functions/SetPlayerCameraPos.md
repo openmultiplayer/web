@@ -25,10 +25,10 @@ Define a câmera para uma posição específica para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

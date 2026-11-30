@@ -25,7 +25,7 @@ Defina o ângulo de visão de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 // Em outro lugar
 SetActorFacingAngle(MyActor, 180.0);
 ```
-## Notas
+## Bom saber
 
 :::note
 

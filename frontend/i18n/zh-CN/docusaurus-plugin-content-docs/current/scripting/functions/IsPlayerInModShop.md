@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsPlayerInModShop(playerid))
 {
     SendClientMessage(playerid, 0xFFFF00FF, "你正处于改装店内");

@@ -2,7 +2,7 @@
 title: flength
 sidebar_label: flength
 description: Returns the length of a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The length of a file, in bytes.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,7 +41,7 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

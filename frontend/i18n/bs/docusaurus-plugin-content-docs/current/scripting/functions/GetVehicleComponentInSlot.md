@@ -20,7 +20,7 @@ ID instalirane komponente u određenom slotu. Returna/vraća **0** ako nema komp
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/myspoiler", cmdtext) && IsPlayerInAnyVehicle(playerid))
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -21,7 +21,7 @@ tags: ["时间", "日期"]
 
 ## 示例代码
 
-```c
+```pawn
 new Year, Month, Day, Days;
 Days = getdate(Year, Month, Day);
 printf("当前日期: %02d/%02d/%d", Day, Month, Year);  // 输出格式：日/月/年

@@ -21,7 +21,7 @@ Returns the draw distance of the 3D text label as float.
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new Float:drawDistance;
 

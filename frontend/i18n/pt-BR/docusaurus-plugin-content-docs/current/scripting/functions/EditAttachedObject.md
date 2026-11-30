@@ -20,7 +20,7 @@ Entra no modo de edição para um objeto anexado a um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Observações
+## Bom saber
 
 :::tip
 

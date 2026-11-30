@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: "Define a morte e deixa cair dinheiro."
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 
@@ -26,14 +26,14 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

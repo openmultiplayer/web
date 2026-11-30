@@ -6,7 +6,7 @@ description: 一份简短教程，引导你了解Pawn语言及SA-MP/open.mp API�
 
 以下是一个可实现的最基础脚本示例：
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -22,13 +22,13 @@ main()
 
 ## 头文件包含
 
-```c
+```pawn
 #include <a_samp>
 ```
 
 该指令将 pawno/include/a_samp.inc 文件内容载入脚本，使其所有功能可用。该文件本身包含：
 
-```c
+```pawn
 #include <core>
 #include <float>
 #include <string>
@@ -49,7 +49,7 @@ main()
 
 后续代码包含两个函数调用：main()是你编写的主函数，print(string[])是系统预定义的输出函数。当前脚本会在服务器控制台输出"Hello World!"（遵循编程语言传统）后结束。代码段：
 
-```c
+```pawn
 return 1;
 ```
 
@@ -61,19 +61,19 @@ return 1;
 
 print 和 return 语句末尾的';'表示语句结束（语句由一组函数调用和运算符构成，类似自然语言中的句子）。通常建议每行单独书写语句以提升可读性，但以下形式同样有效：
 
-```c
+```pawn
 main() { print("Hello World!"); return 1; }
 ```
 
 {}符号（花括号）用于界定语句组（类似自然语言中的段落）。若写作：
 
-```c
+```pawn
 main() print("Hello World!"); return 1;
 ```
 
 将引发错误，因为"return 1;"未被包含在 main 函数作用域内。花括号将多个语句合并为复合语句，而函数体必须由单个语句构成。通过逗号运算符可扩展复合语句：
 
-```c
+```pawn
 main() print("Hello World!"), return 1;
 ```
 
@@ -89,7 +89,7 @@ main() print("Hello World!"), return 1;
 
 ## 函数调用
 
-```c
+```pawn
 print("Hello World!");
 ```
 
@@ -97,7 +97,7 @@ print("Hello World!");
 
 函数由名称（如 print）和参数列表（置于()内）组成。参数机制避免了海量相似函数的产生：
 
-```c
+```pawn
 printa();
 printaa();
 printab();
@@ -107,7 +107,7 @@ printac();
 
 函数参数数量可从 0 至 128+不等，例如：
 
-```c
+```pawn
 printf("Hello World!", 1, 2, 3, 4, 5, 6);
 ```
 
@@ -119,7 +119,7 @@ printf("Hello World!", 1, 2, 3, 4, 5, 6);
 
 除调用现有函数外，你可创建自定义函数：
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -136,7 +136,7 @@ MyFunction()
 
 此实现与原始脚此函数相同但结构不同。当游戏模式启动时自动调用 main()，后者调用自定义的 MyFunction()。此函数输出信息后返回 1 至 main()，最终传回服务器。等效的简洁写法：
 
-```c
+```pawn
 #include <a_samp>
 
 main() return MyFunction();
@@ -150,7 +150,7 @@ MyFunction()
 
 但通常建议保持代码可读性。亦可直接调用函数：
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -172,7 +172,7 @@ MyFunction()
 
 参数是特殊的[变量](../language/Variables)类型，由调用方传递给函数：
 
-```c
+```pawn
 #include <a_samp>
 
 main()
@@ -199,7 +199,7 @@ MyFunction(string[])
 
 创建新变量需进行声明：
 
-```c
+```pawn
 new
     myVariable;
 ```
@@ -210,14 +210,14 @@ new
 
 ## 赋值
 
-```c
+```pawn
 new
     myVariable = 7;
 ```
 
 此声明同时将变量初始值设为 7，此时打印该变量将显示 7。要显示非字符串变量，需使用之前提到的 printf函数：
 
-```c
+```pawn
 new
     myVariable = 7;
 printf("%d", myVariable);
@@ -225,7 +225,7 @@ printf("%d", myVariable);
 
 当前阶段只需了解该代码会将 myVariable 的值（此时为 7）输出至服务器控制台。
 
-```c
+```pawn
 new
     myVariable = 7;
 printf("%d", myVariable);
@@ -235,31 +235,31 @@ printf("%d", myVariable);
 
 此代码将先输出 7，然后将变量值修改为 8 并再次输出。以下是变量操作的常见方式（更多内容详见其他文档）：
 
-```c
+```pawn
 myVariable = myVariable + 4;
 ```
 
 将 myVariable 的值增加 4，等效于：
 
-```c
+```pawn
 myVariable += 4;
 ```
 
 该语法表示"将 myVariable 增加 4"。
 
-```c
+```pawn
 myVariable -= 4;
 ```
 
 将值减少 4。
 
-```c
+```pawn
 myVariable *= 4;
 ```
 
 将值乘以 4。
 
-```c
+```pawn
 myVariable /= 4;
 ```
 
@@ -275,14 +275,14 @@ myVariable /= 4;
 
 数组是能同时存储多个数据的变量，支持动态访问。数组在编译时需确定固定长度，因此必须预先知道存储需求。典型示例是常见的 MAX_PLAYERS 数组，其为每个潜在连接玩家预留独立存储空间，确保不同玩家数据互不干扰（关于宏定义后续详述）。
 
-```c
+```pawn
 new
     myArray[5];
 ```
 
 该代码声明长度为 5 的数组，可存储 5 个常规数据。但以下写法不可行：
 
-```c
+```pawn
 new
     myVariable = 5,
     myArray[myVariable];
@@ -296,7 +296,7 @@ new
 
 数组赋值需指定存储位置，该位置可通过变量动态指定：
 
-```c
+```pawn
 new
     myArray[5];
 myArray[2] = 7;
@@ -335,7 +335,7 @@ myArray[2] = 7;
 
 特别注意：不存在索引 5 的单元，以下操作可能导致服务器崩溃：
 
-```c
+```pawn
 new
     myArray[5];
 myArray[5] = 7;
@@ -343,7 +343,7 @@ myArray[5] = 7;
 
 数组索引可以是数字、变量或返回值函数：
 
-```c
+```pawn
 new
     myArray[5],
     myIndex = 2;
@@ -352,7 +352,7 @@ myArray[myIndex] = 7;
 
 数组元素可像普通变量般操作：
 
-```c
+```pawn
 myArray[2] = myArray[2] + 1;
 myArray[2] += 1;
 myArray[2]++;
@@ -364,7 +364,7 @@ myArray[2]++;
 
 如前所述，MAX_PLAYERS 数组是常见的数组类型。MAX_PLAYERS 并非变量，而是一个宏定义（后续详述），现阶段可将其视为表示服务器最大玩家容量的常量（默认 500，即使你在 config.json 文件中修改该数值）。以下代码使用普通变量存储 4 个玩家的数据，并通过函数处理这些玩家数据（为简化示例，假设此时 MAX_PLAYERS 为 4）：
 
-```c
+```pawn
 new
     gPlayer0,
     gPlayer1,
@@ -387,7 +387,7 @@ SetPlayerValue(playerid, value)
 
 以下是与数组方案的对比。通过为每个玩家分配独立数组单元（注意数组索引可为任意有效值）：
 
-```c
+```pawn
 new
     gPlayers[MAX_PLAYERS];
 
@@ -411,7 +411,7 @@ SetPlayerValue(playerid, value)
 
 PAWN 中的字符串采用"NULL 终止"机制，即遇到数值 0 时标志字符串结束（注意：字符"0"对应数值 48，而 NULL 字符对应数值 0）。这意味着在 20 单元的字符串数组中，若第 4 个单元为 NULL 字符，则实际有效字符串长度为 3 字符。但最大有效长度总为数组长度减一，因必须保留 NULL 终止符。
 
-```c
+```pawn
 new
     myString[16] = "hello";
 ```
@@ -426,7 +426,7 @@ new
 
 字符串可像普通数组操作：
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 97;
@@ -434,7 +434,7 @@ myString[1] = 97;
 
 此代码将索引 1 的字符改为 97 对应的小写"a"，字符串变为"hallo"。更易读的写法：
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 'a';
@@ -442,7 +442,7 @@ myString[1] = 'a';
 
 单引号表示字符类型，无需 NULL 终止符。字符与对应数值可互换使用：
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = '\0';
@@ -450,7 +450,7 @@ myString[1] = '\0';
 
 '\\0'中的反斜杠为转义符，表示 NULL 字符，等效于：
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = 0;
@@ -458,7 +458,7 @@ myString[1] = 0;
 
 但不同于：
 
-```c
+```pawn
 new
     myString[16] = "hello";
 myString[1] = '0';
@@ -484,7 +484,7 @@ myString[1] = '0';
 
 将导致编译错误，因为反斜杠会转义后续字符，导致字符串未正确闭合。该特性可用于生成特殊字符，例如：
 
-```c
+```pawn
 new
     myString[4] = "\"";
 ```
@@ -511,20 +511,20 @@ new
 
 标签是变量的附加元信息，用于定义变量的使用场景和功能特性。标签可分为强标签（首字母大写）和弱标签。例如：
 
-```c
+```pawn
 new
     Float:a = 6.0;
 ```
 
 "Float" 部分即为标签，声明该变量为浮点类型（非整数/实数），并限定其使用范围。
 
-```c
+```pawn
 native SetGravity(Float:gravity);
 ```
 
 此声明表示 SetGravity 函数要求传入浮点型参数，例如：
 
-```c
+```pawn
 SetGravity(6.0);
 new
    Float:fGrav = 5.0;
@@ -533,7 +533,7 @@ SetGravity(fGrav);
 
 上述代码将重力分别设置为 6.0 和 5.0。若使用错误标签会导致类型不匹配错误：
 
-```c
+```pawn
 SetGravity(MyTag:7);
 ```
 
@@ -541,7 +541,7 @@ SetGravity(MyTag:7);
 
 用户可自定义标签：
 
-```c
+```pawn
 new myTag: variable = 0,
 
     AppleTag: another = 1;
@@ -555,7 +555,7 @@ new myTag: variable = 0,
 
 变量作用域决定其可见范围，主要分为四类：局部变量、静态局部变量、全局变量和静态全局变量。所有变量必须在声明后使用，因此：
 
-```c
+```pawn
 new
     var = 4;
 printf("%d", var);
@@ -563,7 +563,7 @@ printf("%d", var);
 
 为正确用法，而：
 
-```c
+```pawn
 printf("%d", var);
 new
     var = 4;
@@ -577,7 +577,7 @@ new
 
 在函数或代码块内部声明的变量：
 
-```c
+```pawn
 MyFunc()
 {
     new
@@ -596,7 +596,7 @@ MyFunc()
 
 局部变量每次初始化时重置：
 
-```c
+```pawn
 for (new i = 0; i < 3; i++)
 {
     new
@@ -622,7 +622,7 @@ for (new i = 0; i < 3; i++)
 
 使用 static 关键字声明，保持生命周期持续性：
 
-```c
+```pawn
 MyFunc()
 {
     static
@@ -641,7 +641,7 @@ MyFunc()
 
 表面行为与局部变量相同，但下列情况：
 
-```c
+```pawn
 for (new i = 0; i < 3; i++)
 {
     static
@@ -667,7 +667,7 @@ for (new i = 0; i < 3; i++)
 
 在函数外声明，全程序可见：
 
-```c
+```pawn
 new
     gMyVar = 4;
 
@@ -687,7 +687,7 @@ MyFunc()
 
 文件 1:
 
-```c
+```pawn
 static
     gsMyVar = 4;
 
@@ -701,7 +701,7 @@ MyFunc()
 
 文件 2:
 
-```c
+```pawn
 MyFunc2()
 {
     // 此处无法访问gsMyVar

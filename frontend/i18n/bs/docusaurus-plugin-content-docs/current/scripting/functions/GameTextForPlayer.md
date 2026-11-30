@@ -2,7 +2,7 @@
 title: GameTextForPlayer
 sidebar_label: GameTextForPlayer
 description: Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za određenog igrača.
-tags: ["player"]
+tags: ["player", "gametext"]
 ---
 
 ## Deskripcija
@@ -24,7 +24,7 @@ Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za određenog igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);
@@ -32,7 +32,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

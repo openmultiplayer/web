@@ -2,7 +2,7 @@
 title: SendCommand
 sidebar_label: SendCommand
 description: This will force the NPC to write a desired command, and this way, getting the effects it would produce.
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning
@@ -23,7 +23,7 @@ This will force the NPC to write a desired command, and this way, getting the ef
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     if (strfind(text, "stupid bot") != -1)

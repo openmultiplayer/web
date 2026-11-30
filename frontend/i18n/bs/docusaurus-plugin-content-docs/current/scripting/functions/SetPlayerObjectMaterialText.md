@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterialText
 sidebar_label: SetPlayerObjectMaterialText
 description: Zamijeni teksturu player objekta sa tekstom.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -29,7 +29,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new myObject = CreatePlayerObject(playerid, 19353, 0, 0, 10, 0.0, 0.0, 90.0); // kreiraj objekat
@@ -40,7 +40,7 @@ return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

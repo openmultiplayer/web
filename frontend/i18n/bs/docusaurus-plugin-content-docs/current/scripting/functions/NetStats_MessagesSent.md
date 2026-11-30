@@ -2,7 +2,7 @@
 title: NetStats_MessagesSent
 sidebar_label: NetStats_MessagesSent
 description: Dobija broj poruka koje je server poslao igraču za reprodukciju.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Broj poruka koje je server poslao igraču za reprodukciju.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgsent"))

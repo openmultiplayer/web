@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: Melarang player dengan alasan.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Deskripsi
@@ -20,7 +20,7 @@ Fungsi ini tidak me-return value yang spesifik.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 /*Untuk memunculkan pesan (contoh: alasan) untuk player sebelum koneksi terputus
 Anda harus menggunakan timer untuk membuat sebuah delay. Delay ini hanya membutuhkan beberapa milisekon saja,
 akan  tetapi contoh ini menggunakan satu detik penuh hanya untuk berjaga-jaga.*/
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

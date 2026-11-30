@@ -35,7 +35,7 @@ This callback is called when a vehicle **re**spawns.
 
 </div>
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vehicle %i spawned!", vehicleid);

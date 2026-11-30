@@ -2,6 +2,7 @@
 title: "Map-iconstijlen"
 sidebar_label: "Map-iconstijlen"
 description: Lijst met map-iconstijlen.
+tags: ["map icon"]
 ---
 
 :::info

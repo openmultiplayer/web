@@ -178,12 +178,6 @@
   "serverInfo.backToPartners": {
     "message": "← 返回合作夥伴伺服器"
   },
-  "serverInfo.quickJoin": {
-    "message": "快速加入"
-  },
-  "serverInfo.playersOnline": {
-    "message": "線上玩家"
-  },
   "serverInfo.language": {
     "message": "語言"
   },
@@ -462,10 +456,6 @@
   "servers.language.all": {
     "message": "所有語言",
     "description": "All languages filter option"
-  },
-  "servers.add.closeModal": {
-    "message": "關閉新增伺服器的對話框",
-    "description": "Accessible label for closing the add server modal"
   },
   "carousel.previous": {
     "message": "上一個",
@@ -1080,5 +1070,381 @@
   "theme.docs.sidebar.filterNoResultsHint": {
     "message": "請試試其他搜尋字詞。",
     "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "關閉",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "加入",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "玩得開心！",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp 啟動器",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "即將離開 open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "此連結由 {server} 新增，指向一個不由 open.mp 營運或審核的網站。",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "關於此伺服器的任何事務，例如申請、幫派或封鎖，請詢問該伺服器自己的管理團隊。open.mp 無法處理這些問題。",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "返回",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "前往網站",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp 上的 {server}：線上玩家、遊戲模式、規則以及加入位址。",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "合作夥伴",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "有密碼",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} 名玩家",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "顯示天氣 ID",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "網站",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "語言",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "排序方式",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "上一個",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "下一個",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "上一個伺服器：{server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "下一個伺服器：{server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "其他伺服器",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "播放投影片",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "暫停投影片",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "行動啟動器",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "搜尋伺服器",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "用戶端即將推出",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "最新",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "來自 open.mp 團隊的新聞、版本發布與幕後故事。",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS 訂閱",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "較早的文章",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← 返回部落格",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "本頁",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "在 GitHub 上編輯",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "以 Markdown 檢視",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "複製連結",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "連結已複製",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "架設伺服器",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "安裝伺服器、遷移 SA-MP 遊戲模式並完成設定。",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "安裝與遷移",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux 伺服器",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "常見伺服器問題",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "腳本撰寫",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Pawn 語言，以及撰寫腳本會用到的所有函式、回呼和 ID 清單。",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Pawn 語言",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "回呼，從 OnGameModeInit 開始",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "open.mp 新增內容",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID：載具、外觀、武器……",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "用戶端與遊玩",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "在 open.mp 和 SA-MP 伺服器上遊玩的指令、設定與問題排解。",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "用戶端指令",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "常見用戶端問題",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "在 Linux 上遊玩",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "教學",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "從連接埠轉送到撰寫外掛的逐步指南。",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "連接埠轉送",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "字串處理",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "外掛開發",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions}個函式 · {callbacks}個回呼 · {resources}個資源清單",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "轎車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "工業",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "特殊載具",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "跑車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "公共服務",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "越野",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "機車與自行車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "拖車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "飛機",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "船隻",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "直升機",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "低底盤車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "遙控載具",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "旅行車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "敞篷車",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "複製 ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "已複製",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "模型名稱",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "依名稱、ID 或模型名稱搜尋",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "搜尋載具",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "清除搜尋",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} / {total} 輛載具",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "分類",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "全部",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "沒有符合的載具。換個名稱試試，或顯示全部分類。",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} 個座位",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "在模型檢視器中檢視",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "男性",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "女性",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "依名稱、ID、模型或地點搜尋",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "搜尋外觀",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} / {total} 個外觀",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "性別",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "沒有符合的外觀。換個名稱試試，或顯示兩種性別。",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "於 SA-MP 0.3.7 RC3 新增，舊版用戶端沒有",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

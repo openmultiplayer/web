@@ -2,7 +2,7 @@
 title: floatsqroot
 sidebar_label: floatsqroot
 description: Izračunava kvadratni korijen zadate vrijednosti.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -19,11 +19,11 @@ Kvadratni korijen ulazne vrijednosti, kao float.
 
 ## Primjeri
 
-```c
+```pawn
 floatsqroot(25.0); // Vraća 5, zato što je 5x5 = 25
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

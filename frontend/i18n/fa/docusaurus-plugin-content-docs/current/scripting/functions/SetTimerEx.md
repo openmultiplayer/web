@@ -23,7 +23,7 @@ tags: ["timer"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 // EndAntiSpawnKill - این تابع فراوخوانی خواهد شد
 // 5000 - 5000 میلی‌ثانیه (5 ثانیه). این بازه زمانی است. تایمر پس از 5 ثانیه فراخوانی می‌شود.
@@ -34,7 +34,7 @@ SetTimerEx("EndAntiSpawnKill", 5000, false, "i", playerid);
 
 <br />
 
-```c
+```pawn
 // The event callback (OnPlayerSpawn) - Inja ma yek timer shoro mikonim.
 public OnPlayerSpawn(playerid)
 {
@@ -64,7 +64,7 @@ public EndAntiSpawnKill(playerid)
 }
 ```
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

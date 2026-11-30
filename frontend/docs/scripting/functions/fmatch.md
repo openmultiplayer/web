@@ -24,7 +24,7 @@ Find a filename matching a pattern.
 
 ## Examples
 
-```c
+```pawn
 if (fmatch("file.txt", "*.txt"))
 {
     print("The file matches the pattern.");
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

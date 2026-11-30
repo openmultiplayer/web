@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // 玩家重生时给予满护甲（100%）
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

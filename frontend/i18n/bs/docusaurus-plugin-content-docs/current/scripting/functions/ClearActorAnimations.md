@@ -2,7 +2,7 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: Uklanja bilo koju animaciju koja je postavljena aktoru.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -27,7 +27,7 @@ Uklanja bilo koju animaciju koja je postavljena aktoru.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

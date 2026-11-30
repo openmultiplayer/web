@@ -28,7 +28,7 @@ Uključite ili isključite funkcije ciljanja kamere za igrača. Po zadanim posta
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, 1);

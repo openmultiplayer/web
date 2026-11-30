@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new pVehicleHealthTimer[MAX_PLAYERS];
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 
@@ -58,7 +58,7 @@ NOTE: This example is purely for demonstration purposes, it is not guaranteed to
 */
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

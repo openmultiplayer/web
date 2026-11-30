@@ -2,7 +2,7 @@
 title: GetMyFacingAngle
 sidebar_label: GetMyFacingAngle
 description: Dobij trenutni ugao posmatranja NPC-a.
-tags: []
+tags: ["npc", "angle"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ugao posmatranja je pohranjen u navedenoj varijabli.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:Angle;
 GetMyFacingAngle(Angle);
 printf("Trenutno posmatram %f!", Angle);

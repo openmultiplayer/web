@@ -2,7 +2,7 @@
 title: GetPVarString
 sidebar_label: GetPVarString
 description: Gets a player variable as a string.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ The length of the string.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid, reason)
 {
     new playerName[MAX_PLAYER_NAME + 1];
@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

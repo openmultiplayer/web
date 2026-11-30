@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Membuat Object pada koordinat tertentu di dalam game.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
@@ -22,7 +22,7 @@ Membuat Object pada koordinat tertentu di dalam game.
 
 ## Contoh
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Object akan dirender pada jarak defaultnya.
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

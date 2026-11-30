@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
@@ -32,7 +32,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

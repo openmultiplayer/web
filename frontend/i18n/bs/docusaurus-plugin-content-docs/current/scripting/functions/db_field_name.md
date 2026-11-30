@@ -22,7 +22,7 @@ Returns 1 if result set handle is valid, otherwise 0.
 
 ## Primjeri
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -83,7 +83,7 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

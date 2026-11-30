@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: Mengatur cuaca untuk semua player.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## Deskripsi
@@ -19,7 +19,7 @@ Fungsi ini tidak mengembalikan nilai tertentu.
 
 ## Contoh
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/sandstorm", true))
 {
     SetWeather(19);
@@ -27,7 +27,7 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

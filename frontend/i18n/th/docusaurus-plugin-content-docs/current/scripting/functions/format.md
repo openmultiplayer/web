@@ -2,7 +2,7 @@
 title: format
 sidebar_label: format
 description: Formats a string to include variables and other strings inside it.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "The number is %i.", number);  //-> The number is 42.
@@ -31,13 +31,13 @@ format(result, sizeof(result), "This is a %s containing the number %i.", string,
 // This is a simple message containing the number 42.
 ```
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "Your score is: %d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFFFFFFAA, string);
 ```
 
-```c
+```pawn
 new hour, minute, second, string[32];
 gettime(hour, minute, second);
 
@@ -45,13 +45,13 @@ format(string, sizeof(string), "The time is %02d:%02d:%02d.", hour, minute, seco
 SendClientMessage(playerid, -1, string);
 ```
 
-```c
+```pawn
 new string[35];
 format(string, sizeof(string), "43%s of my shirts are black.", "%%");
 SendClientMessage(playerid, 0xFFFFFAA, string);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

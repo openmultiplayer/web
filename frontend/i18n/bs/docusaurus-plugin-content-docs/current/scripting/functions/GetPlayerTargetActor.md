@@ -25,7 +25,7 @@ ID naciljanog aktora, ili INVALID_ACTOR_ID ako ga nema.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -38,7 +38,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

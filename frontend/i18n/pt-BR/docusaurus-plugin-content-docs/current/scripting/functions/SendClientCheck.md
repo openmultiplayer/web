@@ -2,7 +2,7 @@
 title: SendClientCheck
 sidebar_label: SendClientCheck
 description: "Execute uma verificação de memória no cliente."
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 
@@ -26,7 +26,7 @@ Execute uma verificação de memória no cliente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -42,7 +42,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

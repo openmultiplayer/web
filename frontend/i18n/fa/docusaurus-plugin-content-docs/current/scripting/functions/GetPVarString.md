@@ -22,7 +22,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid, reason)
 {
     new playerName[MAX_PLAYER_NAME];
@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

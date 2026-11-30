@@ -22,7 +22,7 @@ Postavi nivo armora (pancira) igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Daje igraču full armor (100%) kada se spawnuje.
@@ -31,7 +31,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

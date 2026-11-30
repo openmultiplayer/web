@@ -22,7 +22,7 @@ Retorna o tipo de nó ID ou -1 se o nó for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodetype ", true, 15))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna -1 se o nó for inválido ou não estiver aberto
 - Diferentes tipos de nós são projetados para diferentes tipos de movimento

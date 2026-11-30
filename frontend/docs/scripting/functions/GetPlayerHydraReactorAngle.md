@@ -19,11 +19,11 @@ Gets the hydra reactor angle of the player's vehicle.
 
 ## Examples
 
-```c
+```pawn
 new reactorAngle = GetPlayerHydraReactorAngle(playerid);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

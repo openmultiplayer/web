@@ -22,7 +22,7 @@ Obtém a rotação e o zoom de um textdraw de visualização de modelo 3D.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

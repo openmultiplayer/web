@@ -20,7 +20,7 @@ Retorna o [tipo](../resources/svartypes) do SVar.
 
 ## Exemplos
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
     switch (GetSVarType(varname))

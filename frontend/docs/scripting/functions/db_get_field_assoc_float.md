@@ -26,7 +26,7 @@ Retrieved value as floating point number.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -61,7 +61,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -112,7 +112,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

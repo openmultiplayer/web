@@ -22,7 +22,7 @@ Postavi wanted level igrača (6 smeđih zvjetdica ispod HUD-a).
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/turnuptheheat", true) == 0)
 {
     SetPlayerWantedLevel(playerid, 6);

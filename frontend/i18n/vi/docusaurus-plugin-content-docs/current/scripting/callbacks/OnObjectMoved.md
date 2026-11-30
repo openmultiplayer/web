@@ -19,7 +19,7 @@ Callback này luôn được gọi đầu tiên trong các filterscript.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Đối tượng %d đã ngừng di chuyển.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

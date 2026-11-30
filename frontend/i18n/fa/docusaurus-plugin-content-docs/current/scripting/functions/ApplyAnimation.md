@@ -28,13 +28,13 @@ tags: ["player", "animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, 1);
 ```
 
 مثالی برای open.mp:
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SYNC_NONE);
 // SYNC_NONE: همگام‌سازی اجباری با هیچ کس دیگری نکن.
 
@@ -45,7 +45,7 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SY
 // SYNC_OTHER: با تمام بازیکنان استریم شده همگام‌سازی کن، به جز بازیکن دارای انیمیشن.
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

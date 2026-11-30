@@ -22,7 +22,7 @@ Permite que um jogador edite um objeto criado para ele (objeto de jogador) ajust
 
 ## Exemplos
 
-```c
+```pawn
 // Variável para armazenar objetos por jogador
 new playerObject[MAX_PLAYERS];
 
@@ -50,7 +50,7 @@ return 0;
 }
 ```
 
-## Observações
+## Bom saber
 
 :::tip
 

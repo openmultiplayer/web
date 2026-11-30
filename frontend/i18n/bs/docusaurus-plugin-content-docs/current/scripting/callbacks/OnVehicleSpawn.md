@@ -29,7 +29,7 @@ Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
     printf("Vozilo %i se spawnovalo!", vehicleid);

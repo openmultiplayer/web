@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Callback này được gọi khi một gamemode kết thúc, qua 'gmx', khi máy chủ bị tắt, hoặc GameModeExit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Mô Tả
@@ -17,7 +17,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode đã kết thúc.");
@@ -25,7 +25,7 @@ public OnGameModeExit()
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::tip
 

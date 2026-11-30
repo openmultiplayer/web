@@ -23,7 +23,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 

@@ -23,7 +23,7 @@ tags: ["npc", "武器", "换弹", "时间"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponreloadtime ", true, 21))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 - 重新装填时间以毫秒为单位
 - 使用 NPC_GetWeaponReloadTime 检查当前重新装填时间

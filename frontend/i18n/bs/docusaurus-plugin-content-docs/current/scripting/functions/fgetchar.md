@@ -2,7 +2,7 @@
 title: fgetchar
 sidebar_label: fgetchar
 description: Čita jedan znak iz datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Ako uspije, vraća proširenu ASCII ili UTF-8 vrijednost znaka na trenutnoj pozi
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -48,7 +48,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

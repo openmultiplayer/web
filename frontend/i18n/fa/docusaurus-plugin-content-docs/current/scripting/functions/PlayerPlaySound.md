@@ -27,12 +27,12 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Sedaye moshtzan player (baraye dastorat mesl /slap khoob hast). Seda aromiesh khahed bud, chon manba 10 meter balatar az player hast.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

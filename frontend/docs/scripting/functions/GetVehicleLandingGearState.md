@@ -19,7 +19,7 @@ Gets the current vehicle [landing gear state](../resources/landinggearstate) fro
 
 ## Examples
 
-```c
+```pawn
 new LANDING_GEAR_STATE:landingGearState = GetVehicleLandingGearState(vehicleid);
 ```
 

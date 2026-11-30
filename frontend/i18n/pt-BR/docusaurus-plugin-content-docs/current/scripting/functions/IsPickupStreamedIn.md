@@ -23,7 +23,7 @@ Esta função retorna **true** se a captação for transmitida para o jogador ou
 
 ## Exemplos
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

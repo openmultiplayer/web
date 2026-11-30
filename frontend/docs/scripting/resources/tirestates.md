@@ -2,6 +2,7 @@
 title: Tire States
 sidebar_label: Tire States
 description: Information about byte size and its corresponding tire state bits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -55,7 +56,7 @@ x - popped tire
 
 0: (0000)
 
-```c
+```pawn
     o-o
     | |
     o-o
@@ -63,7 +64,7 @@ x - popped tire
 
 1: (0001)
 
-```c
+```pawn
     o-o
     | |
     o-x
@@ -71,7 +72,7 @@ x - popped tire
 
 2: (0010)
 
-```c
+```pawn
     o-x
     | |
     o-o
@@ -79,7 +80,7 @@ x - popped tire
 
 3: (0011)
 
-```c
+```pawn
     o-x
     | |
     o-x
@@ -87,7 +88,7 @@ x - popped tire
 
 4: (0100)
 
-```c
+```pawn
     o-o
     | |
     x-o
@@ -95,7 +96,7 @@ x - popped tire
 
 5: (0101)
 
-```c
+```pawn
     o-o
     | |
     x-x
@@ -103,7 +104,7 @@ x - popped tire
 
 6: (0110)
 
-```c
+```pawn
     o-x
     | |
     x-o
@@ -111,7 +112,7 @@ x - popped tire
 
 7: (0111)
 
-```c
+```pawn
     o-x
     | |
     x-x
@@ -119,7 +120,7 @@ x - popped tire
 
 8: (1000)
 
-```c
+```pawn
     x-o
     | |
     o-o
@@ -127,7 +128,7 @@ x - popped tire
 
 9: (1001)
 
-```c
+```pawn
     x-o
     | |
     o-x
@@ -135,7 +136,7 @@ x - popped tire
 
 10: (1010)
 
-```c
+```pawn
     x-x
     | |
     o-o
@@ -143,7 +144,7 @@ x - popped tire
 
 11: (1011)
 
-```c
+```pawn
     x-x
     | |
     o-x
@@ -151,7 +152,7 @@ x - popped tire
 
 12: (1100)
 
-```c
+```pawn
     x-o
     | |
     x-o
@@ -159,7 +160,7 @@ x - popped tire
 
 13: (1101)
 
-```c
+```pawn
     x-o
     | |
     x-x
@@ -167,7 +168,7 @@ x - popped tire
 
 14: (1110)
 
-```c
+```pawn
     x-x
     | |
     x-o
@@ -175,7 +176,7 @@ x - popped tire
 
 15: (1111)
 
-```c
+```pawn
     x-x
     | |
     x-x
@@ -191,7 +192,7 @@ After 15 the values are repeated, so 16 is 0, 17 is 1 and so on.
 
 0: (00)
 
-```c
+```pawn
     o
     |
     o
@@ -199,7 +200,7 @@ After 15 the values are repeated, so 16 is 0, 17 is 1 and so on.
 
 1: (01)
 
-```c
+```pawn
     o
     |
     x
@@ -207,7 +208,7 @@ After 15 the values are repeated, so 16 is 0, 17 is 1 and so on.
 
 2: (10)
 
-```c
+```pawn
     x
     |
     o
@@ -215,7 +216,7 @@ After 15 the values are repeated, so 16 is 0, 17 is 1 and so on.
 
 3: (11)
 
-```c
+```pawn
     x
     |
     x
@@ -229,7 +230,7 @@ After 3 the values are repeated, so 4 is 0, 5 is 1 and so on.
 
 To pop the back two tires of a 4-wheeled vehicle while keeping the front unchanged:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

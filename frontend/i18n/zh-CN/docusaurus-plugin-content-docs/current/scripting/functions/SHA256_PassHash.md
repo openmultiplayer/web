@@ -30,7 +30,7 @@ tags: ["加密"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new MyHash[64 + 1]; // +1用于空终止符
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

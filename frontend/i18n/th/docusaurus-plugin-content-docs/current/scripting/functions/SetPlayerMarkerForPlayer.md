@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Make player 42 see player 1 as a red marker
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

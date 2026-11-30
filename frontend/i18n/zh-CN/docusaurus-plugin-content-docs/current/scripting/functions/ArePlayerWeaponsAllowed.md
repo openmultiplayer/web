@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (ArePlayerWeaponsAllowed(playerid))

@@ -22,7 +22,7 @@ This function always returns **true**.
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()

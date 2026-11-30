@@ -26,7 +26,7 @@ tags: ["物体"]
 
 ## 示例
 
-```c
+```pawn
 new gAirportGate; // 在脚本顶部定义
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

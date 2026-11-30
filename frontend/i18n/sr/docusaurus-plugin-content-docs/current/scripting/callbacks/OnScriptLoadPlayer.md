@@ -22,14 +22,14 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnScriptLoadPlayer(playerid, bool:isEntryScript)
 {
     printf("Script loaded for player ID %d (isEntryScript: %s)", playerid, isEntryScript ? "Yes" : "No");
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

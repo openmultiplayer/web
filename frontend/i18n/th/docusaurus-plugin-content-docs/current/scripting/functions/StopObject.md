@@ -2,7 +2,7 @@
 title: StopObject
 sidebar_label: StopObject
 description: Stop a moving object after MoveObject has been used.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new obj;

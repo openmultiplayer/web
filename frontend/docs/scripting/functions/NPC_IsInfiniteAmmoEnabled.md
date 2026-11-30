@@ -21,7 +21,7 @@ Returns `true` if infinite ammo is enabled, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinfiniteammo", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Infinite ammo prevents the NPC from running out of ammunition
 - The ammo count may still display as decreasing but weapon functionality remains

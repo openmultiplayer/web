@@ -18,7 +18,7 @@ Nó luôn được gọi đầu tiên trong filterscripts, vì vậy việc tr�
 
 ## Ví dụ
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     // Lưu lại tất cả các lệnh RCON vào log file
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "broadcast", true))
@@ -40,7 +40,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 :::note
 

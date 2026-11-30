@@ -23,7 +23,7 @@ Her zaman öncelikle filterscriptlerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

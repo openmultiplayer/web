@@ -25,7 +25,7 @@ Returns `true` if the path has at least one point within the specified range, `f
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointinrange ", true, 23))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This function is useful for checking if an NPC path intersects with a specific area or location before starting path movement
 - The function checks the 3D distance between the given position and each path point

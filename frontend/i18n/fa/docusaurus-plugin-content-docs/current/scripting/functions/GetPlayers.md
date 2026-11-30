@@ -24,7 +24,7 @@ tags: ["player"]
 
 فرض کنید 5 بازیکن در سرور وجود دارد:
 
-```c
+```pawn
 new players[MAX_PLAYERS];
 new length;
 

@@ -2,6 +2,7 @@
 title: "Kliens parancsok"
 sidebar_label: "Kliens parancsok"
 description: Az összes kliens parancs listája.
+tags: ["client", "commands"]
 ---
 
 | Parancs        | Leírás                                                                                                                                                                                                                                                                                                                                                                                                         |

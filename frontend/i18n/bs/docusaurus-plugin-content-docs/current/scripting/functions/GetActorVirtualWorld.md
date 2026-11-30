@@ -2,7 +2,7 @@
 title: GetActorVirtualWorld
 sidebar_label: GetActorVirtualWorld
 description: Dobij id virtual world-a određenog actora.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -21,7 +21,7 @@ Virtual World actora. Po defaultu je ovo 0. Također on uvijek returna 0 ako nav
 
 ## Primjeri
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

@@ -26,7 +26,7 @@ Esta função não retorna valores específicos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Permite que o jogador se teletransporte clicando com o botão direito no mapa
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

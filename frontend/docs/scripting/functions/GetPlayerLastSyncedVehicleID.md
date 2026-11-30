@@ -29,7 +29,7 @@ Returns the last synced vehicle ID.
 
 ## Examples
 
-```c
+```pawn
 new vehicleid = GetPlayerLastSyncedVehicleID(playerid);
 ```
 

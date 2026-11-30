@@ -24,7 +24,7 @@ Set the facing angle of an actor.
 
 ## Examples
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

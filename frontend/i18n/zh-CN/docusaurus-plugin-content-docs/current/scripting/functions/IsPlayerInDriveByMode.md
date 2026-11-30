@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 if (IsPlayerInDriveByMode(playerid))
 {
     // 执行相关操作

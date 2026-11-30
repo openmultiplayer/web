@@ -2,7 +2,7 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: "Obtenha o valor inteiro de uma variável de servidor."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
@@ -26,11 +26,11 @@ O valor da variável de servidor especificada. 0 se a variável de servidor espe
 
 ## Exemplos
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

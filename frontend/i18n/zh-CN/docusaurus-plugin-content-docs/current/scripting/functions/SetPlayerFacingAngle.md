@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0.0); // 玩家面向北方
 ```
 
@@ -34,7 +34,7 @@ SetPlayerFacingAngle(playerid, 0.0); // 玩家面向北方
         南方 (180)
 ```
 
-## 注意事项
+## 须知
 
 :::warning
 

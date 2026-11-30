@@ -20,7 +20,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 LoadPlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -34,7 +34,7 @@ LoadPlayerPos(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

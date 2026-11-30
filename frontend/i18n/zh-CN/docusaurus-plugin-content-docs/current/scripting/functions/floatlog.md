@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("数值15.0以10.0为底的对数结果为 %.1f", floatlog(15.0, 10.0));

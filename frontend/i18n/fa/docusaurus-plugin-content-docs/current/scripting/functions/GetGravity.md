@@ -2,7 +2,7 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: گرویتی فعلی سرور رو برمیگردونه.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -17,7 +17,7 @@ tags: []
 
 **سرور SA-MP:**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined GetGravity
@@ -33,7 +33,7 @@ public OnGameModeInit()
 
 **سرور open.mp:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnGameModeInit()
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

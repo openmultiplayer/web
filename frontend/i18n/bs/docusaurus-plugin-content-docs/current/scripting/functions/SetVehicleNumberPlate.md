@@ -22,13 +22,13 @@ Postavite registarsku tablicu vozila.
 
 ## Primjeri
 
-```c
+```pawn
 new
     vehicleid = CreateVehicle(542, 2074.73, 1089.89, 10.51, 0.0, -1, -1, -1);
 SetVehicleNumberPlate(vehicleid, "ABCD 123");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

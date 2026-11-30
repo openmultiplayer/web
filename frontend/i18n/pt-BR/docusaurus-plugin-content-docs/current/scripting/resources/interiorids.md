@@ -1,5 +1,6 @@
 ---
 description: "Esta página contém a maioria dos interiores disponíveis em SAMP."
+tags: ["interior"]
 ---
 
 
@@ -9,7 +10,7 @@ description: "Esta página contém a maioria dos interiores disponíveis em SAMP
 
 Se você estiver dentro de um tipo de interior
 
-```c
+```pawn
 /interior
 ```
 e você verá o ID do universo interior. Agora você pode usar com segurança [SetPlayerInterior](../functions/SetPlayerInterior) e [LinkVehicleToInterior](../functions/LinkVehicleToInterior) antes de usar [SetPlayerPos](../functions/SetPlayerPos).

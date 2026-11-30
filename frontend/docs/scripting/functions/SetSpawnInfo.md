@@ -31,7 +31,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // This simple example demonstrates how to spawn every player automatically with
@@ -41,7 +41,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

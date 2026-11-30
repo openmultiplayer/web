@@ -21,7 +21,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[17];
 new pstring[17 char] = !"Hi, how are you?";
 strunpack(string, pstring);

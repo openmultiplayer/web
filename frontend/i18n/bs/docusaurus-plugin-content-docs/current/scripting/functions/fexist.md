@@ -2,7 +2,7 @@
 title: fexist
 sidebar_label: fexist
 description: Provjerava postoji li određena datoteka u direktoriju skripti datoteka.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Broj datoteka koje odgovaraju obrascu.
 
 ## Primjeri
 
-```c
+```pawn
 // Provjeri da li "file.txt" postoji
 if (fexist("file.txt"))
 {

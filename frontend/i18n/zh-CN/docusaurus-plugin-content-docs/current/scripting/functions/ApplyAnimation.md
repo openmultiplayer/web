@@ -28,13 +28,13 @@ tags: ["玩家", "动画"]
 
 ## 示例
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, 1);
 ```
 
 open.mp 扩展示例：
 
-```c
+```pawn
 ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SYNC_NONE);
 // SYNC_NONE: 不向其他玩家同步
 
@@ -45,7 +45,7 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SY
 // SYNC_OTHER: 仅同步给其他玩家（自身不同步）
 ```
 
-## 注意事项
+## 须知
 
 :::note
 

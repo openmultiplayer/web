@@ -25,7 +25,7 @@ A integridade do veículo é armazenada na variável referenciada, não no valor
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/repair", true) == 0)
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

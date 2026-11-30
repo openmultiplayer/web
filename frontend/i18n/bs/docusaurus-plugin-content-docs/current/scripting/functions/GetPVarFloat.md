@@ -2,7 +2,7 @@
 title: GetPVarFloat
 sidebar_label: GetPVarFloat
 description: Dobija varijablu igrača kao float.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Float navedene varijable igrača.
 
 ## Primjeri
 
-```c
+```pawn
 forward LoadPos(playerid);
 public LoadPos(playerid)
 {
@@ -29,7 +29,7 @@ public LoadPos(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

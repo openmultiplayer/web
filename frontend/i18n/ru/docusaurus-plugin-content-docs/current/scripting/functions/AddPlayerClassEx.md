@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Аналог функции AddPlayerClass, только с дополнительным параметром teamid.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Описание
@@ -32,7 +32,7 @@ tags: ["player"]
 
 ## Примеры
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Игроки смогут выбрать появиться:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

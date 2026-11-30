@@ -2,7 +2,7 @@
 title: strlen
 sidebar_label: strlen
 description: Get the length of a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The length of the string as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new stringLength = strlen("This is an example string."); // stringLength is now set to 26
 ```
 

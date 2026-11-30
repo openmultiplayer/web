@@ -20,14 +20,14 @@ Ta funkcja zawsze zwraca **1**, nawet jeśli żadne z podanych ID pojazdów nie 
 
 ## Przykłady
 
-```c
+```pawn
 new vehicleId = CreateVehicle(...);
 new trailerId = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

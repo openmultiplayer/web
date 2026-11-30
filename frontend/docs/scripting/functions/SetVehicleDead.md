@@ -26,7 +26,7 @@ Sets the vehicle to dead.
 
 ## Examples
 
-```c
+```pawn
 SetVehicleDead(vehicleid, true);
 ```
 

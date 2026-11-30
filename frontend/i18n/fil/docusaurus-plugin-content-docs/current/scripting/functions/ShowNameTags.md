@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: I-toggle ang drawing ng mga nametag, health bar at armor bar sa itaas ng mga manlalaro.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## Description
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Ito ay ganap na hindi paganahin ang lahat ng mga nametag ng manlalaro
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

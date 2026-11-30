@@ -2,7 +2,7 @@
 title: IsAdminTeleportAllowed
 sidebar_label: IsAdminTeleportAllowed
 description: "Verifica se os administradores do RCON têm permissão para se teletransportar clicando com o botão direito no mapa."
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 
@@ -20,7 +20,7 @@ false: Não permitido.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsAdminTeleportAllowed())
 {
     // Faça alguma coisa

@@ -26,7 +26,7 @@ Toggles a player object camera collision.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -39,7 +39,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

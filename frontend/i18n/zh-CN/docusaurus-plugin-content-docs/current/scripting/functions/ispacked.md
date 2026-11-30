@@ -20,7 +20,7 @@ tags: ["字符串"]
 
 ## 示例
 
-```c
+```pawn
 // 创建打包字符串
 new string[24 char];
 

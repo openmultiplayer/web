@@ -17,7 +17,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeExit()
 {
     // 获取清除前的路径数量
@@ -38,7 +38,7 @@ public OnGameModeExit()
 
 ```
 
-## 注意事项
+## 须知
 
 - 此函数会销毁服务器上的所有路径，当前正在沿路径移动的 NPC 将停止移动
 - 调用此函数后，所有路径 ID 都变为无效

@@ -23,7 +23,7 @@ O comprimento da **string** (o texto lido) como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,7 +52,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 new File:handle = fopen("file.txt");
 
@@ -85,7 +85,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

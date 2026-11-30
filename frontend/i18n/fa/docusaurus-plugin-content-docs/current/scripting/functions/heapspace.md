@@ -11,7 +11,7 @@ tags: ["core"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Heapspace: %i kilobytes", heapspace() / 1024);

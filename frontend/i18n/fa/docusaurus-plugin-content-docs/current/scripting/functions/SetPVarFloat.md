@@ -23,7 +23,7 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SavePlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

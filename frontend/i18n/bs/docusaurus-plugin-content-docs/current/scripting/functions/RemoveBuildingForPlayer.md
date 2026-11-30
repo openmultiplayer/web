@@ -24,7 +24,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Kada se igrač konektuje, objekat sa modelom 615 će biti uklonjen u
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Kada se igrač konektuje, svi objekti sa mape će se ukloniti.
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

@@ -22,7 +22,7 @@ Ukloni komponentu sa vozila.
 
 ## Primjeri
 
-```c
+```pawn
 //ukloni Nitro sa vozila broj 1
 RemoveVehicleComponent(1, 1010);
 ```

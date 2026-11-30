@@ -19,7 +19,7 @@ tags: ["服务器变量"]
 
 ## 示例
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
     switch (GetSVarType(varname))

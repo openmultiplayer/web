@@ -2,7 +2,7 @@
 title: GetPVarString
 sidebar_label: GetPVarString
 description: Dobija igračevu varijablu kao string.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -22,7 +22,7 @@ Dužina stringa.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid, reason)
 {
     new playerName[MAX_PLAYER_NAME + 1];
@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

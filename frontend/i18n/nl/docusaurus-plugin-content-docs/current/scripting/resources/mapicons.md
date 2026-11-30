@@ -2,6 +2,7 @@
 title: "Map-iconen"
 sidebar_label: "Map-iconen"
 description: Lijst met map-iconen.
+tags: ["map icon"]
 ---
 
 :::info

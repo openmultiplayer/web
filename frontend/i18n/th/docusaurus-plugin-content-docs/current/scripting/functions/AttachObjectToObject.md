@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: You can use this function to attach objects to other objects.
-tags: []
+tags: ["object"]
 ---
 
 :::warning
@@ -35,14 +35,14 @@ You can use this function to attach objects to other objects. The objects will f
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new attachtoid = CreateObject(...);
 
 AttachObjectToObject(objectid, attachtoid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

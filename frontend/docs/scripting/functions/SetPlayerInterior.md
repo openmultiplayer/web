@@ -22,7 +22,7 @@ Set a player's interior. A list of currently known interiors and their positions
 
 ## Examples
 
-```c
+```pawn
 // Set player to default interior (outside)
 SetPlayerInterior(playerid, 0);
 ```

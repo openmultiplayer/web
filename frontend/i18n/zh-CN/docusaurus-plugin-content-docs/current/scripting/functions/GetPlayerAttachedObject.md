@@ -35,7 +35,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例代码
 
-```c
+```pawn
 new
 	modelid,
 	bone,

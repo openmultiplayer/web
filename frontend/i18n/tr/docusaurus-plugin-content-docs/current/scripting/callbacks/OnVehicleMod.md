@@ -21,7 +21,7 @@ Oyun modunda her zaman ilk olarak çağrılır, bu nedenle **0** döndürülürs
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("%d ID'li oyuncu %d ID'li araca %d numaralı bileşeni ekledi.", playerid, vehicleid, componentid);
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

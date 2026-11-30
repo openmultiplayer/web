@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Ta "callback" se pokliče, ko se "gamemode" izklopi prek 'gmx', kadar koli se strežnik izklopi, bodisi pod GameModeExit
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Opis
@@ -15,7 +15,7 @@ Ta "callback" se ne obdeluje (return).
 
 ## Primeri
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode se ustavil.");
@@ -23,7 +23,7 @@ public OnGameModeExit()
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::tip
 

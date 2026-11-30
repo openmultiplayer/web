@@ -21,7 +21,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("游戏模式已结束。");
@@ -29,7 +29,7 @@ public OnGameModeExit()
 }
 ```
 
-## 注意
+## 须知
 
 :::tip
 

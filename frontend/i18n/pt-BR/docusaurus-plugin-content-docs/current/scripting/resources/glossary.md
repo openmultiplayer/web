@@ -2,7 +2,7 @@
 title: Glossário
 sidebar_label: Glossário
 description: Glossário de termos
-tags: []
+tags: ["glossary"]
 ---
 
 | Word                                              | Meaning                                                                                             |

@@ -2,7 +2,7 @@
 title: NetStats_PacketLossPercent
 sidebar_label: NetStats_PacketLossPercent
 description: Gets the packet loss percentage of a player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The percentage packet loss as a float. **0** if player not connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

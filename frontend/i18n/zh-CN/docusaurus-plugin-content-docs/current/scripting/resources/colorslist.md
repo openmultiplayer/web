@@ -26,7 +26,7 @@ _RR_ 表示红色分量，_GG_ 表示绿色分量，_BB_ 表示蓝色分量。_A
 
 由于颜色本质是数值，可进行数学运算（尽管并非所有运算都有实际意义）。例如动态调整玩家地图标记的可见度：
 
-```c
+```pawn
 SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 {
     new oldcolor, newcolor;
@@ -45,7 +45,7 @@ SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 
 使用以下函数将"RRGGBBAA"格式字符串转换为颜色数值：
 
-```c
+```pawn
 stock HexToInt(string[])
 {
     if (!string[0])
@@ -92,7 +92,7 @@ stock HexToInt(string[])
 
 #### 示例
 
-```c
+```pawn
 {FFFFFF}白色文本 {00FF00}绿色文本 {FF0000}红色文本
 ```
 
@@ -106,13 +106,13 @@ stock HexToInt(string[])
 ![复杂颜色嵌入](https://assets.open.mp/assets/images/colorList/Cembed.png)  
 实现代码：
 
-```c
+```pawn
 SendClientMessage(playerid, COLOR_WHITE, "欢迎来到 {00FF00}M{FFFFFF}a{FF0000}r{FFFFFF}c{00FF00}o{FFFFFF}'{FF0000}s {FFFFFF}B{00FF00}i{FFFFFF}s{FF0000}t{FFFFFF}r{00FF00}o{FFFFFF}！");
 ```
 
 颜色宏定义建议：
 
-```c
+```pawn
 #define COLOR_RED_EMBED "{FF0000}"
 
 SendClientMessage(playerid, -1, "这是白色文本"COLOR_RED_EMBED"这是红色文本。");
@@ -120,7 +120,7 @@ SendClientMessage(playerid, -1, "这是白色文本"COLOR_RED_EMBED"这是红色
 
 或者
 
-```c
+```pawn
 #define COLOR_RED_EMBED "FF0000"
 
 SendClientMessage(playerid, -1, "白色文本{"COLOR_RED_EMBED"}红色文本");
@@ -134,7 +134,7 @@ SendClientMessage(playerid, -1, "白色文本{"COLOR_RED_EMBED"}红色文本");
 
 要使用玩家的颜色作为嵌入颜色，你必须首先移除 alpha 值。为此，执行逻辑右移。
 
-```c
+```pawn
 new msg[128];
 format(msg, sizeof(msg), "{ffffff}白色文本 {%06x}玩家颜色文本", GetPlayerColor(playerid) >>> 8);
 SendClientMessage(playerid, 0xffffffff, msg);
@@ -169,7 +169,7 @@ SendClientMessage(playerid, 0xffffffff, msg);
 
 使用特殊标签设置游戏文本颜色：
 
-```c
+```pawn
 ~r~    红
 ~g~    绿
 ~b~    蓝
@@ -182,7 +182,7 @@ SendClientMessage(playerid, 0xffffffff, msg);
 
 通过叠加颜色标签可轻松创建渐变效果（注意以下颜色与基础标签颜色存在差异）：
 
-```c
+```pawn
 ~y~                纯黄
 ~r~~h~             浅红
 ~r~~h~~h~          粉红色
@@ -204,7 +204,7 @@ SendClientMessage(playerid, 0xffffffff, msg);
 
 ### 示例
 
-```c
+```pawn
 ~w~白色 ~b~蓝色 ~r~红色
 ```
 
@@ -213,7 +213,7 @@ SendClientMessage(playerid, 0xffffffff, msg);
 
 添加`~h~`提亮颜色：
 
-```c
+```pawn
 ~w~白色 ~b~~h~亮蓝 ~r~~h~亮红
 ```
 

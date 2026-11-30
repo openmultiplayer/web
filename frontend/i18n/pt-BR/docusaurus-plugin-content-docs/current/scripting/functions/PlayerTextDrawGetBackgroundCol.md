@@ -23,7 +23,7 @@ Retorna a cor de fundo do player-textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

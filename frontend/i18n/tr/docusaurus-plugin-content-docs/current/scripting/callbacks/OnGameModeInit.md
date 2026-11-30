@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Bu geri çağırma oyun modu başladığında tetiklenir.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Açıklama
@@ -17,7 +17,7 @@ Her zaman ilk olarak gamemode'da çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started!");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 

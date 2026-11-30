@@ -23,7 +23,7 @@ tags: ["player", "animation"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

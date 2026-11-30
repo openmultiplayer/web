@@ -30,7 +30,7 @@ Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Doznajte status oštećenja svih ovih dijelova
@@ -46,7 +46,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
