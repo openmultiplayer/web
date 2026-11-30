@@ -2,7 +2,7 @@
 title: IsActorStreamedIn
 sidebar_label: IsActorStreamedIn
 description: 检查演员是否已为玩家流加载
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

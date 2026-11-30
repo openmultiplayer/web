@@ -2,7 +2,7 @@
 title: IsPlayerCuffed
 sidebar_label: IsPlayerCuffed
 description: 检查玩家是否被手铐铐住
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

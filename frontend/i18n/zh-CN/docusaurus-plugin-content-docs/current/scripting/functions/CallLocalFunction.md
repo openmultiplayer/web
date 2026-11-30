@@ -2,7 +2,7 @@
 title: CallLocalFunction
 sidebar_label: CallLocalFunction
 description: 调用当前脚本中的公共函数。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

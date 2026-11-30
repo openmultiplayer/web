@@ -2,7 +2,7 @@
 title: PlayerTextDrawDestroy
 sidebar_label: PlayerTextDrawDestroy
 description: 销毁一个玩家文本绘图。
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

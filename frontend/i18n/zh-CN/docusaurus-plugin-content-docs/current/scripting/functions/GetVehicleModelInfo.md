@@ -2,7 +2,7 @@
 title: GetVehicleModelInfo
 sidebar_label: GetVehicleModelInfo
 description: 获取特定车辆模型的详细信息，例如尺寸或座位位置
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

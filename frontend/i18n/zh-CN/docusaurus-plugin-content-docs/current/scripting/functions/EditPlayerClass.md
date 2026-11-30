@@ -2,7 +2,7 @@
 title: EditPlayerClass
 sidebar_label: EditPlayerClass
 description: 编辑一个职业数据。
-tags: ["职业"]
+tags: ["class"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

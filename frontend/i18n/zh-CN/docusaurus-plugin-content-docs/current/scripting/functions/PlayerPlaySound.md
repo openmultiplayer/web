@@ -2,7 +2,7 @@
 title: PlayerPlaySound
 sidebar_label: PlayerPlaySound
 description: 为指定玩家播放特定音效
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_StopPlayingNode
 sidebar_label: NPC_StopPlayingNode
 description: 停止 NPC 的节点播放。
-tags: ["npc", "节点"]
+tags: ["npc", "node"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

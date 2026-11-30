@@ -2,7 +2,7 @@
 title: ShowMenuForPlayer
 sidebar_label: ShowMenuForPlayer
 description: 向指定玩家显示已创建的菜单界面。
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述

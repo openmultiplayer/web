@@ -2,7 +2,7 @@
 title: GetPickupModel
 sidebar_label: GetPickupModel
 description: 获取拾取物的模型ID
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

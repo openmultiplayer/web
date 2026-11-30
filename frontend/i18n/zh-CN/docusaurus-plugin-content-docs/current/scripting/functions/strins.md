@@ -2,7 +2,7 @@
 title: strins
 sidebar_label: strins
 description: 将字符串插入到另一个字符串中
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

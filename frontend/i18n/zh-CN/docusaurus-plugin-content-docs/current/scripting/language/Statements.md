@@ -1,6 +1,7 @@
 ---
 title: "关键字：语句"
 sidebar_label: "关键字：语句"
+tags: ["pawn", "language"]
 ---
 
 ## `assert`

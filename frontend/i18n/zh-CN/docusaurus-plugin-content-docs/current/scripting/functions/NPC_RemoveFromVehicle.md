@@ -2,7 +2,7 @@
 title: NPC_RemoveFromVehicle
 sidebar_label: NPC_RemoveFromVehicle
 description: 将 NPC 从其当前车辆中移出。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

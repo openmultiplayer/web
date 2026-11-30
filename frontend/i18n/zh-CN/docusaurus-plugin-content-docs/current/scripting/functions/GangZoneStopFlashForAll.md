@@ -2,7 +2,7 @@
 title: GangZoneStopFlashForAll
 sidebar_label: GangZoneStopFlashForAll
 description: 停止所有玩家的帮派区域闪烁。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述

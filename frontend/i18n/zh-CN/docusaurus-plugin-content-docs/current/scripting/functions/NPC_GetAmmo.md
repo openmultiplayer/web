@@ -2,7 +2,7 @@
 title: NPC_GetAmmo
 sidebar_label: NPC_GetAmmo
 description: 获取 NPC 当前武器的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

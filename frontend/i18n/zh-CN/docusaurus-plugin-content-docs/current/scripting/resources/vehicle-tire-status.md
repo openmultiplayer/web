@@ -2,6 +2,7 @@
 title: 车辆轮胎状态
 sidebar_label: 车辆轮胎状态
 description: 车辆轮胎状态定义表。
+tags: ["vehicle", "damage"]
 ---
 
 :::note

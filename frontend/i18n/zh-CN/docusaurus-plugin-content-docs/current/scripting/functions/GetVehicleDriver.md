@@ -2,7 +2,7 @@
 title: GetVehicleDriver
 sidebar_label: GetVehicleDriver
 description: 获取驾驶指定车辆的玩家ID
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

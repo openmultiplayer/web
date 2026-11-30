@@ -2,7 +2,7 @@
 title: SetVehicleRespawnTick
 sidebar_label: SetVehicleRespawnTick
 description: 设置车辆的重生滴答数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

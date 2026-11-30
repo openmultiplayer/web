@@ -2,7 +2,7 @@
 title: IsPlayerRaceCheckpointActive
 sidebar_label: IsPlayerRaceCheckpointActive
 description: 检测玩家当前是否显示竞速检查点。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

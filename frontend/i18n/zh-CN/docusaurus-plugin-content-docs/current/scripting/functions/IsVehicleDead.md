@@ -2,7 +2,7 @@
 title: IsVehicleDead
 sidebar_label: IsVehicleDead
 description: 检测车辆是否处于损毁状态
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

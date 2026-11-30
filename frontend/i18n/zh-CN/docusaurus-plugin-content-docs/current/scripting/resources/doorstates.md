@@ -2,6 +2,7 @@
 title: 车门状态
 sidebar_label: 车门状态
 description: 字节大小与对应车门状态位的关联信息
+tags: ["vehicle", "damage"]
 ---
 
 :::note

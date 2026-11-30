@@ -2,7 +2,7 @@
 title: NPC_SetRot
 sidebar_label: NPC_SetRot
 description: 设置 NPC 在所有轴上的旋转。
-tags: ["npc", "旋转", "角度"]
+tags: ["npc", "rotation", "angle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

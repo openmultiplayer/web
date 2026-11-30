@@ -2,7 +2,7 @@
 title: NPC_PlayNode
 sidebar_label: NPC_PlayNode
 description: 让 NPC 通过预定义的导航节点进行导航。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: SetPlayerObjectNoCameraCollision
 sidebar_label: SetPlayerObjectNoCameraCollision
 description: 切换玩家物体的视角碰撞状态。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

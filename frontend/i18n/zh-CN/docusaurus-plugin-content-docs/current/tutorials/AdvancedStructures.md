@@ -1,6 +1,7 @@
 ---
 title: 高级数据结构
 sidebar_label: 高级数据结构
+tags: ["tutorial", "pawn", "arrays"]
 ---
 
 ## 数组操作

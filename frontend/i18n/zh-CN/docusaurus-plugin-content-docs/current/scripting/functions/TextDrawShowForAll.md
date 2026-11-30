@@ -2,7 +2,7 @@
 title: TextDrawShowForAll
 sidebar_label: TextDrawShowForAll
 description: 为所有玩家显示文本绘图。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

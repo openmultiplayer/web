@@ -2,7 +2,7 @@
 title: GetVehicleNumberPlate
 sidebar_label: GetVehicleNumberPlate
 description: 获取车辆的牌照号码。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

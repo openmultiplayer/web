@@ -2,7 +2,7 @@
 title: DisableMenu
 sidebar_label: DisableMenu
 description: 禁用一个菜单。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: HideMenuForPlayer
 sidebar_label: HideMenuForPlayer
 description: 隐藏玩家的菜单
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述

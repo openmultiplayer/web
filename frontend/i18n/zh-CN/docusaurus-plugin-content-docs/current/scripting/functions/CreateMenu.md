@@ -2,7 +2,7 @@
 title: CreateMenu
 sidebar_label: CreateMenu
 description: 创建可交互的菜单界面。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

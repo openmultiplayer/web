@@ -2,7 +2,7 @@
 title: strdel
 sidebar_label: strdel
 description: 删除字符串的一部分。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

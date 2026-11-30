@@ -1,6 +1,7 @@
 ---
 title: 按键定义
 sidebar_label: 按键定义
+tags: ["player", "keys"]
 ---
 
 :::note

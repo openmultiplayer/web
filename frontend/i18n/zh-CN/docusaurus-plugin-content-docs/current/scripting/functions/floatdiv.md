@@ -2,7 +2,7 @@
 title: floatdiv
 sidebar_label: floatdiv
 description: 将一个浮点数除以另一个浮点数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

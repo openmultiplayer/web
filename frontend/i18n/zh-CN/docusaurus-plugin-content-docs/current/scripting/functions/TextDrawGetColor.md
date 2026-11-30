@@ -2,7 +2,7 @@
 title: TextDrawGetColor
 sidebar_label: TextDrawGetColor
 description: 获取文本绘图的字体颜色。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

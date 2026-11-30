@@ -2,7 +2,7 @@
 title: OnPlayerRequestDownload
 sidebar_label: OnPlayerRequestDownload
 description: 当玩家请求下载自定义模型时触发此回调函数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN name='回调' version='SA-MP 0.3.DL R1' />

@@ -2,7 +2,7 @@
 title: SetObjectMaterial
 sidebar_label: SetObjectMaterial
 description: 用游戏中其他模型的纹理替换物体的材质。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

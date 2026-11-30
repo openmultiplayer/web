@@ -2,7 +2,7 @@
 title: HasVehicleBeenOccupied
 sidebar_label: HasVehicleBeenOccupied
 description: 检查车辆是否曾被占用过。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

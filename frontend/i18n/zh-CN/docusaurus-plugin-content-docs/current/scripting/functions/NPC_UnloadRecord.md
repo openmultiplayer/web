@@ -2,7 +2,7 @@
 title: NPC_UnloadRecord
 sidebar_label: NPC_UnloadRecord
 description: 从内存中卸载特定的 NPC 录制。
-tags: ["npc", "录制"]
+tags: ["npc", "recording"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

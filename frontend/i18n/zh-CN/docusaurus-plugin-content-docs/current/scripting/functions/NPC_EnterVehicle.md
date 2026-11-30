@@ -2,7 +2,7 @@
 title: NPC_EnterVehicle
 sidebar_label: NPC_EnterVehicle
 description: 使 NPC 进入车辆。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

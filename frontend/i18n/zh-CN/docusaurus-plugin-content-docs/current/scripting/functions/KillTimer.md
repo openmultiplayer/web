@@ -2,7 +2,7 @@
 title: KillTimer
 sidebar_label: KillTimer
 description: 终止（停止）正在运行的定时器。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 ## 描述

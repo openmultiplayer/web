@@ -2,7 +2,7 @@
 title: TextDrawTextSize
 sidebar_label: TextDrawTextSize
 description: 调整文本绘图的尺寸（当启用TextDrawUseBox时控制文本框大小，或配合TextDrawSetSelectable定义可点击区域）
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

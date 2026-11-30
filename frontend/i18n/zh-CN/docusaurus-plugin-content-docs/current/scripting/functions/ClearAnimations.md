@@ -2,7 +2,7 @@
 title: ClearAnimations
 sidebar_label: ClearAnimations
 description: 清除指定玩家的所有动画效果（同时取消当前所有任务，如使用喷气背包、跳伞、进入车辆、驾驶（将玩家移出车辆）、游泳等）
-tags: ["玩家", "动画"]
+tags: ["player", "animation"]
 ---
 
 ## 描述

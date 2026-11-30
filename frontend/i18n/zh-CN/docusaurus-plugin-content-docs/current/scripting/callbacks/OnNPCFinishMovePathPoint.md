@@ -2,7 +2,7 @@
 title: OnNPCFinishMovePathPoint
 sidebar_label: OnNPCFinishMovePathPoint
 description: 当NPC完成路径中特定点的移动时被调用
-tags: ["npc", "移动", "路径"]
+tags: ["npc", "path", "movement"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

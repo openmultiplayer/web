@@ -2,7 +2,7 @@
 title: GetVehicleVelocity
 sidebar_label: GetVehicleVelocity
 description: 获取车辆在XYZ轴上的三维速度。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

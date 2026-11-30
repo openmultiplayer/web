@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: 当玩家通过职业选择界面尝试生成角色时触发此回调函数（按下SHIFT或点击生成按钮）。
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述

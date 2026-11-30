@@ -2,7 +2,7 @@
 title: SetPVarInt
 sidebar_label: SetPVarInt
 description: 设置整数型玩家变量。
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

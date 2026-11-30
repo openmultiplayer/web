@@ -2,7 +2,7 @@
 title: GetRunningTimers
 sidebar_label: GetRunningTimers
 description: 获取当前运行的定时器数量
-tags: []
+tags: ["timer"]
 ---
 
 :::warning

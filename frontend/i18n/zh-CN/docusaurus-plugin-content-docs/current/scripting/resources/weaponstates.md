@@ -2,6 +2,7 @@
 title: 武器状态
 sidebar_label: 武器状态
 description: 武器状态常量。
+tags: ["weapon"]
 ---
 
 以下为 [GetPlayerWeaponState](../functions/GetPlayerWeaponState) 函数使用的武器状态定义：

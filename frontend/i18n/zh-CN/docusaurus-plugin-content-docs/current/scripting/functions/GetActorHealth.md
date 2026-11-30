@@ -2,7 +2,7 @@
 title: GetActorHealth
 sidebar_label: GetActorHealth
 description: 获取演员的生命值。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

@@ -2,7 +2,7 @@
 title: NPC_ClearAnimations
 sidebar_label: NPC_ClearAnimations
 description: 清除 NPC 的所有动画。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: 此函数用于向指定玩家发送带有特定颜色的聊天消息。
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## 描述

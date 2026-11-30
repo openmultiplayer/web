@@ -2,7 +2,7 @@
 title: random
 sidebar_label: random
 description: 获取伪随机数
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

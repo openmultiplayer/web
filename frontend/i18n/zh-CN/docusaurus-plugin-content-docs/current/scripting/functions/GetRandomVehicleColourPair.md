@@ -2,7 +2,7 @@
 title: GetRandomVehicleColourPair
 sidebar_label: GetRandomVehicleColourPair
 description: 获取指定车辆模型的有效随机颜色索引组合
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

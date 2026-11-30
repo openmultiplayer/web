@@ -2,7 +2,7 @@
 title: OnPlayerStreamIn
 sidebar_label: OnPlayerStreamIn
 description: 当某个玩家的客户端流加载其他玩家时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

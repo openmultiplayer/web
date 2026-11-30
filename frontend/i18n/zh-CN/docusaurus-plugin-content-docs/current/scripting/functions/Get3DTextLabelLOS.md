@@ -2,7 +2,7 @@
 title: Get3DTextLabelLOS
 sidebar_label: Get3DTextLabelLOS
 description: 获取3D文本标签的视线检测设置
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

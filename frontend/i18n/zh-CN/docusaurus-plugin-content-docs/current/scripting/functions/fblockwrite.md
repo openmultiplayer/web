@@ -2,7 +2,7 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: 以二进制格式将数据写入文件，忽略换行符和编码。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

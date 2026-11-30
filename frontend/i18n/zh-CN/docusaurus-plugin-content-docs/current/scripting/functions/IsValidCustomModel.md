@@ -2,7 +2,7 @@
 title: IsValidCustomModel
 sidebar_label: IsValidCustomModel
 description: 检测自定义模型ID是否有效。
-tags: ["自定义模型", "自定义皮肤", "简单模型"]
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

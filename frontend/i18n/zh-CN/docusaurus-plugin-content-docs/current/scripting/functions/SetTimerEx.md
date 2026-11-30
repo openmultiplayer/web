@@ -2,7 +2,7 @@
 title: SetTimerEx
 sidebar_label: SetTimerEx
 description: 设置定时器以在指定间隔后调用函数，并可传递参数。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 ## 描述

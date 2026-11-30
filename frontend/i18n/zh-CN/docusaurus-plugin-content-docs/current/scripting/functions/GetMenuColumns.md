@@ -2,7 +2,7 @@
 title: GetMenuColumns
 sidebar_label: GetMenuColumns
 description: 获取菜单中当前激活的列数。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

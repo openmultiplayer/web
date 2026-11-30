@@ -2,7 +2,7 @@
 title: GetPlayerSurfingObjectID
 sidebar_label: GetPlayerSurfingObjectID
 description: 获取玩家正在“冲浪”的物体ID。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

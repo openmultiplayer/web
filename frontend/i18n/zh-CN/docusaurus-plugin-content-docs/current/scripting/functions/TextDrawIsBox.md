@@ -2,7 +2,7 @@
 title: TextDrawIsBox
 sidebar_label: TextDrawIsBox
 description: 检测文本绘图是否启用方框
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

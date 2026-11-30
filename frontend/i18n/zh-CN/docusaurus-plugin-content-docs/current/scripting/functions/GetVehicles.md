@@ -2,7 +2,7 @@
 title: GetVehicles
 sidebar_label: GetVehicles
 description: 获取服务器上已创建车辆的ID数组。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

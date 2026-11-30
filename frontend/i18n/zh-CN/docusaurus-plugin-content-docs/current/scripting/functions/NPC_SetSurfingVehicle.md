@@ -2,7 +2,7 @@
 title: NPC_SetSurfingVehicle
 sidebar_label: NPC_SetSurfingVehicle
 description: 设置 NPC 正在冲浪的车辆。
-tags: ["npc", "冲浪", "车辆"]
+tags: ["npc", "surfing", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

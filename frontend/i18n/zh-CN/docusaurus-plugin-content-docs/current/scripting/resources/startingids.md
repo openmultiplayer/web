@@ -2,6 +2,7 @@
 title: 起始ID
 sidebar_label: 起始ID
 description: 各类实体（如物体、玩家或车辆）的ID起始编号规则
+tags: ["limits"]
 ---
 
 本文档列出了多种实体类型的起始 ID 编号规则。  

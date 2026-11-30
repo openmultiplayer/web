@@ -2,7 +2,7 @@
 title: PlayerTextDrawUseBox
 sidebar_label: PlayerTextDrawUseBox
 description: 切换玩家文本绘图的方框显示
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

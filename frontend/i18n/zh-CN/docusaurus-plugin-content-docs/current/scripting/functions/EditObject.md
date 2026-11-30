@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: 允许玩家通过图形界面（GUI）编辑物体的位置和旋转。
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述

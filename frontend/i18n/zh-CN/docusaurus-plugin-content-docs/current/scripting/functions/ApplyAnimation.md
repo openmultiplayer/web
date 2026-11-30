@@ -2,7 +2,7 @@
 title: ApplyAnimation
 sidebar_label: ApplyAnimation
 description: 为玩家应用指定的动画效果
-tags: ["玩家", "动画"]
+tags: ["player", "animation"]
 ---
 
 ## 描述

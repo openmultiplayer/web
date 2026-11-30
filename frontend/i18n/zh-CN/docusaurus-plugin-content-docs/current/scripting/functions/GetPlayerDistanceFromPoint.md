@@ -2,7 +2,7 @@
 title: GetPlayerDistanceFromPoint
 sidebar_label: GetPlayerDistanceFromPoint
 description: 计算玩家与指定地图坐标点之间的距离
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

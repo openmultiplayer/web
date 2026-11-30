@@ -2,7 +2,7 @@
 title: SetNameTagDrawDistance
 sidebar_label: SetNameTagDrawDistance
 description: 设置显示玩家名牌的最大距离。
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetTimerInterval
 sidebar_label: GetTimerInterval
 description: 获取定时器的间隔时间。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

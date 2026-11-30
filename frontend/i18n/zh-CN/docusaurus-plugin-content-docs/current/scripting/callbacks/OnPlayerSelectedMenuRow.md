@@ -2,7 +2,7 @@
 title: OnPlayerSelectedMenuRow
 sidebar_label: OnPlayerSelectedMenuRow
 description: 当玩家从菜单中选择项目时触发此回调函数（通过ShowMenuForPlayer显示菜单）。
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述

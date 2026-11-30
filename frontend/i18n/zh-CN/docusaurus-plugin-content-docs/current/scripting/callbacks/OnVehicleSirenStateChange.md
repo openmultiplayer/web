@@ -2,7 +2,7 @@
 title: OnVehicleSirenStateChange
 sidebar_label: OnVehicleSirenStateChange
 description: 当车辆警报器状态发生变更时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />

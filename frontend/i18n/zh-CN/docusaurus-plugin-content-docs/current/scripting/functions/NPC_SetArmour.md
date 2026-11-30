@@ -2,7 +2,7 @@
 title: NPC_SetArmour
 sidebar_label: NPC_SetArmour
 description: 设置 NPC 的护甲等级。
-tags: ["npc", "护甲值", "生命值"]
+tags: ["npc", "armour", "health"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

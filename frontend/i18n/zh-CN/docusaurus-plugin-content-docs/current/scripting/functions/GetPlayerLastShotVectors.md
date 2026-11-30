@@ -2,7 +2,7 @@
 title: GetPlayerLastShotVectors
 sidebar_label: GetPlayerLastShotVectors
 description: 获取玩家最后一次射击子弹的起始点和命中点坐标
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

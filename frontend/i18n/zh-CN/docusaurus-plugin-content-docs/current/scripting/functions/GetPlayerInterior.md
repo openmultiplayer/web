@@ -2,7 +2,7 @@
 title: GetPlayerInterior
 sidebar_label: GetPlayerInterior
 description: 获取玩家当前所在的室内场景
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

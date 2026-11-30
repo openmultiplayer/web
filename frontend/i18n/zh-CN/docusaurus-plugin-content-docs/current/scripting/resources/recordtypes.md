@@ -2,7 +2,7 @@
 title: 记录类型
 sidebar_label: 记录类型
 description: 用于StartRecordingPlayerData的记录类型定义。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 :::info

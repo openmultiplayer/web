@@ -2,7 +2,7 @@
 title: HideObjectForPlayer
 sidebar_label: HideObjectForPlayer
 description: 对玩家隐藏物体
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: PlayerSpectatePlayer
 sidebar_label: PlayerSpectatePlayer
 description: 使玩家观战其他玩家
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

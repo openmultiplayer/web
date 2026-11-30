@@ -2,7 +2,7 @@
 title: GetVehicleModelsUsed
 sidebar_label: GetVehicleModelsUsed
 description: 获取服务器上已使用的车辆模型数量。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

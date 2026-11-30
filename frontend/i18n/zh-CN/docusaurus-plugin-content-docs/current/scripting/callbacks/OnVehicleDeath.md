@@ -2,7 +2,7 @@
 title: OnVehicleDeath
 sidebar_label: OnVehicleDeath
 description: 当车辆被摧毁（爆炸或浸没水中）时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

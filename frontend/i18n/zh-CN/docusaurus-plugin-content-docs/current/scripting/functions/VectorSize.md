@@ -2,7 +2,7 @@
 title: VectorSize
 sidebar_label: VectorSize
 description: 返回指定向量的范数（长度）。
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述

@@ -2,6 +2,7 @@
 title: 室内场景列表
 sidebar_label: 室内场景
 description: SA-MP全室内场景坐标与ID对照表
+tags: ["interior"]
 ---
 
 ## 如何获取室内 ID

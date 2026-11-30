@@ -2,7 +2,7 @@
 title: NetStats_GetConnectedTime
 sidebar_label: NetStats_GetConnectedTime
 description: 获取玩家已连接服务器的持续时间（单位：毫秒）
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

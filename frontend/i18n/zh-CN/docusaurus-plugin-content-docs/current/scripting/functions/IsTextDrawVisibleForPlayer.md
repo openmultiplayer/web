@@ -2,7 +2,7 @@
 title: IsTextDrawVisibleForPlayer
 sidebar_label: IsTextDrawVisibleForPlayer
 description: 检测玩家的文本绘图是否可见。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

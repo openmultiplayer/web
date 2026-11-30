@@ -2,7 +2,7 @@
 title: filecrc
 sidebar_label: filecrc
 description: 返回文件的32位CRC值。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

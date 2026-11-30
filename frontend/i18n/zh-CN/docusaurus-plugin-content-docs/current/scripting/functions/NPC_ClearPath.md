@@ -2,7 +2,7 @@
 title: NPC_ClearPath
 sidebar_label: NPC_ClearPath
 description: 清除 NPC 路径中的所有路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

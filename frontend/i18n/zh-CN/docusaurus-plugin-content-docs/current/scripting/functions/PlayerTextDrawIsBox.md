@@ -2,7 +2,7 @@
 title: PlayerTextDrawIsBox
 sidebar_label: PlayerTextDrawIsBox
 description: 检查玩家文本绘图是否启用了方框
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

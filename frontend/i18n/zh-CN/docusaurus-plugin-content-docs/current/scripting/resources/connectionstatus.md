@@ -2,6 +2,7 @@
 title: 连接状态
 sidebar_label: 连接状态
 description: NetStats_ConnectionStatus函数使用的连接状态
+tags: ["network monitoring"]
 ---
 
 ## 描述

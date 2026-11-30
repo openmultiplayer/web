@@ -2,7 +2,7 @@
 title: SetActorInvulnerable
 sidebar_label: SetActorInvulnerable
 description: 切换演员的无敌状态。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

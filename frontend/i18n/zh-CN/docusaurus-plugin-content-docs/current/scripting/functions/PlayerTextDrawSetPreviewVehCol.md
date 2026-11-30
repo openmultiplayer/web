@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetPreviewVehCol
 sidebar_label: PlayerTextDrawSetPreviewVehCol
 description: 设置玩家文本绘图3D预览中车辆的配色
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

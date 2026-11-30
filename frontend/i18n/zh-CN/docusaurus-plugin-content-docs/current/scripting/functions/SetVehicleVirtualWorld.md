@@ -2,7 +2,7 @@
 title: SetVehicleVirtualWorld
 sidebar_label: SetVehicleVirtualWorld
 description: 设置车辆所属的虚拟世界。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

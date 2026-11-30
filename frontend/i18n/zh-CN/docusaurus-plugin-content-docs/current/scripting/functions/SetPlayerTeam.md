@@ -2,7 +2,7 @@
 title: SetPlayerTeam
 sidebar_label: SetPlayerTeam
 description: 设置玩家所属的队伍。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

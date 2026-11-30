@@ -2,7 +2,7 @@
 title: Attach3DTextLabelToPlayer
 sidebar_label: Attach3DTextLabelToPlayer
 description: 将3D文本标签附加到玩家身上。
-tags: ["玩家", "3d文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 ## 描述

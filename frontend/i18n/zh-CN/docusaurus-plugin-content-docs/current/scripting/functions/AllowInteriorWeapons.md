@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: 控制是否允许在室内场景使用武器
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## 描述

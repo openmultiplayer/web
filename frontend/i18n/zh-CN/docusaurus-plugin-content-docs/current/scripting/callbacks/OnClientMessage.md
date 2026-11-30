@@ -2,7 +2,7 @@
 title: OnClientMessage
 sidebar_label: OnClientMessage
 description: 当NPC接收到客户端消息时触发此回调
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning

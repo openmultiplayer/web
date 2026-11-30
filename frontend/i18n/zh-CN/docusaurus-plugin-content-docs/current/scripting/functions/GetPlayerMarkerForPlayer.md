@@ -2,7 +2,7 @@
 title: GetPlayerMarkerForPlayer
 sidebar_label: GetPlayerMarkerForPlayer
 description: 获取指定玩家在另一玩家视角下的名牌和雷达标记颜色
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

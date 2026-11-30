@@ -2,7 +2,7 @@
 title: DestroyMenu
 sidebar_label: DestroyMenu
 description: 销毁指定的菜单。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

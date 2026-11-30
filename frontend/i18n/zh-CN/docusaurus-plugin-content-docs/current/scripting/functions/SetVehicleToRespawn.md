@@ -2,7 +2,7 @@
 title: SetVehicleToRespawn
 sidebar_label: SetVehicleToRespawn
 description: 将车辆重置到其初始创建位置。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

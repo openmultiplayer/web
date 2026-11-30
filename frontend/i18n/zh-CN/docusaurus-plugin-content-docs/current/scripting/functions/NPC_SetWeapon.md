@@ -2,7 +2,7 @@
 title: NPC_SetWeapon
 sidebar_label: NPC_SetWeapon
 description: 设置 NPC 的当前武器。
-tags: ["npc", "武器", "战斗"]
+tags: ["npc", "weapon", "combat"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

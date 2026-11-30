@@ -2,7 +2,7 @@
 title: GetTimerRemaining
 sidebar_label: GetTimerRemaining
 description: 获取定时器的剩余间隔时间。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

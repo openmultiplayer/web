@@ -2,7 +2,7 @@
 title: ShowVehicle
 sidebar_label: ShowVehicle
 description: 显示被隐藏的车辆。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

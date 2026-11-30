@@ -2,7 +2,7 @@
 title: GetPlayer3DTextLabelDrawDist
 sidebar_label: GetPlayer3DTextLabelDrawDist
 description: 获取玩家3D文本标签的绘制距离
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 :::warning

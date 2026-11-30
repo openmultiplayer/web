@@ -2,7 +2,7 @@
 title: GetPlayerCameraMode
 sidebar_label: GetPlayerCameraMode
 description: 返回指定玩家当前的GTA视角模式。
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

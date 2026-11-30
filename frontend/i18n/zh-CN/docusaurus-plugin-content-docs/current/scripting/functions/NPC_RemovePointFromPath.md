@@ -2,7 +2,7 @@
 title: NPC_RemovePointFromPath
 sidebar_label: NPC_RemovePointFromPath
 description: 从 NPC 路径中移除路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

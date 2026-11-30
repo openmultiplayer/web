@@ -2,7 +2,7 @@
 title: fputchar
 sidebar_label: fputchar
 description: 向文件写入单个字符。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

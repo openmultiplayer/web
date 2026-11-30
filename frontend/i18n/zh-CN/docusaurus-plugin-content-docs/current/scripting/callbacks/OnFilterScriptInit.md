@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: 当滤镜脚本初始化（加载）时触发此回调
-tags: []
+tags: ["filterscript"]
 ---
 
 ## 描述

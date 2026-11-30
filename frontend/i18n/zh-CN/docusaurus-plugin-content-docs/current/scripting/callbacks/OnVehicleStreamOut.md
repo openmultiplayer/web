@@ -2,7 +2,7 @@
 title: OnVehicleStreamOut
 sidebar_label: OnVehicleStreamOut
 description: 当车辆从玩家客户端流卸载时触发此回调函数（车辆距离过远超出可视范围）。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

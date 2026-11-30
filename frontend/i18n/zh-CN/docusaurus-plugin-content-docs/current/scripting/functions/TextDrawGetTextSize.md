@@ -2,7 +2,7 @@
 title: TextDrawGetTextSize
 sidebar_label: TextDrawGetTextSize
 description: 获取文本绘图的X轴和Y轴尺寸。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

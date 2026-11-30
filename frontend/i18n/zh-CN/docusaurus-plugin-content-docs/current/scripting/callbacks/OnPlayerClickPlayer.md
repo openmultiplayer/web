@@ -2,7 +2,7 @@
 title: OnPlayerClickPlayer
 sidebar_label: OnPlayerClickPlayer
 description: 当玩家在记分牌上双击其他玩家时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

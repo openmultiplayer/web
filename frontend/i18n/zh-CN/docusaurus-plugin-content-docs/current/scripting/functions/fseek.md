@@ -2,7 +2,7 @@
 title: fseek
 sidebar_label: fseek
 description: 修改文件指针位置。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

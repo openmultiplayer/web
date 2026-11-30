@@ -2,7 +2,7 @@
 title: SendRconCommand
 sidebar_label: SendRconCommand
 description: 发送RCON（远程控制台）命令
-tags: ["管理"]
+tags: ["administration"]
 ---
 
 ## 描述

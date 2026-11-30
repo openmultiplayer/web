@@ -2,7 +2,7 @@
 title: GetObjectAttachedData
 sidebar_label: GetObjectAttachedData
 description: 获取物体的附加数据
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

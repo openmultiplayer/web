@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: 为所有玩家设置世界天气。
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## 描述

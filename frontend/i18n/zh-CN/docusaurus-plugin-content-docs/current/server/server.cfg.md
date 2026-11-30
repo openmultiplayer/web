@@ -2,6 +2,7 @@
 title: server.cfg
 sidebar_label: server.cfg
 description: 服务器配置文件
+tags: ["server", "configuration"]
 ---
 
 ## 描述

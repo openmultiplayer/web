@@ -2,7 +2,7 @@
 title: GetMenuItems
 sidebar_label: GetMenuItems
 description: 获取指定列中的行数。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

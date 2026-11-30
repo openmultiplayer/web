@@ -1,6 +1,7 @@
 ---
 title: 视角模式
 sidebar_label: 视角模式
+tags: ["camera"]
 ---
 
 ## 描述

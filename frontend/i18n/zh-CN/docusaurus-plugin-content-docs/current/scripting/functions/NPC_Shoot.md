@@ -2,7 +2,7 @@
 title: NPC_Shoot
 sidebar_label: NPC_Shoot
 description: 让 NPC 开火射击。
-tags: ["npc", "武器", "射击", "战斗"]
+tags: ["npc", "weapon", "shooting", "combat"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

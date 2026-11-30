@@ -2,6 +2,7 @@
 title: 十六进制颜色
 sidebar_label: 十六进制颜色
 description: SA-MP中的十六进制颜色表示方法
+tags: ["color"]
 ---
 
 ## 什么是十六进制？

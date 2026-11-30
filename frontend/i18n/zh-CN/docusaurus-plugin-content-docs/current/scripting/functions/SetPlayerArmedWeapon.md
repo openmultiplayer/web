@@ -2,7 +2,7 @@
 title: SetPlayerArmedWeapon
 sidebar_label: SetPlayerArmedWeapon
 description: 设置玩家当前手持的武器（必须是玩家已拥有的武器）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: 为所有玩家设置重力值。
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## 描述

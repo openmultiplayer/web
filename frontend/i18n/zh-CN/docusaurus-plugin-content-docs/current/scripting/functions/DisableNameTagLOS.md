@@ -2,7 +2,7 @@
 title: DisableNameTagLOS
 sidebar_label: DisableNameTagLOS
 description: 禁用名牌的视线检测，使玩家可以透过物体查看名牌。
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## 描述

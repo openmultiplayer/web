@@ -2,7 +2,7 @@
 title: UpdatePlayer3DTextLabelText
 sidebar_label: UpdatePlayer3DTextLabelText
 description: 更新玩家3D文本标签的文本内容及颜色。
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 ## 描述

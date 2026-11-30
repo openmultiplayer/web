@@ -2,7 +2,7 @@
 title: flength
 sidebar_label: flength
 description: 返回文件的长度。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

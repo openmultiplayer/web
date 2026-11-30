@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: 当游戏模式结束时触发此回调（可能由'gmx'指令、服务器关闭或GameModeExit函数触发）
-tags: []
+tags: ["gamemode"]
 ---
 
 ## 描述

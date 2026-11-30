@@ -2,7 +2,7 @@
 title: GetPlayerMenu
 sidebar_label: GetPlayerMenu
 description: 获取玩家当前正在查看的菜单ID（由ShowMenuForPlayer显示）
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述

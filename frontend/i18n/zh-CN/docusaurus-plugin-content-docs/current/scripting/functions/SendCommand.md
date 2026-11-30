@@ -2,7 +2,7 @@
 title: SendCommand
 sidebar_label: SendCommand
 description: 强制 NPC 执行指定控制台命令。
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning

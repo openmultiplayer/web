@@ -2,7 +2,7 @@
 title: SetPlayerWorldBounds
 sidebar_label: SetPlayerWorldBounds
 description: 设置玩家的世界边界。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

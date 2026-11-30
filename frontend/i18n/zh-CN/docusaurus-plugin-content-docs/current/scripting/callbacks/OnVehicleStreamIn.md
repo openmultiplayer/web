@@ -2,7 +2,7 @@
 title: OnVehicleStreamIn
 sidebar_label: OnVehicleStreamIn
 description: 当车辆被流加载到玩家客户端时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

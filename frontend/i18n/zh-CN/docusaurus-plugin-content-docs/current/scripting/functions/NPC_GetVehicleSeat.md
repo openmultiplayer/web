@@ -2,7 +2,7 @@
 title: NPC_GetVehicleSeat
 sidebar_label: NPC_GetVehicleSeat
 description: 获取 NPC 在车辆中的座位ID。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

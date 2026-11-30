@@ -2,7 +2,7 @@
 title: NPC_GetWeaponReloadTime
 sidebar_label: NPC_GetWeaponReloadTime
 description: 获取 NPC 武器的换弹时间。
-tags: ["npc", "武器", "换弹"]
+tags: ["npc", "weapon", "reload"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

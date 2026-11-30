@@ -2,7 +2,7 @@
 title: SetVehicleNumberPlate
 sidebar_label: SetVehicleNumberPlate
 description: 设置车辆车牌。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

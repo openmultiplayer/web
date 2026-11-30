@@ -2,7 +2,7 @@
 title: GetPlayerPos
 sidebar_label: GetPlayerPos
 description: 获取玩家的三维坐标位置
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetSVarInt
 sidebar_label: GetSVarInt
 description: 获取整型服务器变量的值。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7 R2' />

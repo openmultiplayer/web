@@ -2,7 +2,7 @@
 title: ResumeRecordingPlayback
 sidebar_label: ResumeRecordingPlayback
 description: 恢复已暂停的录制回放。
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning

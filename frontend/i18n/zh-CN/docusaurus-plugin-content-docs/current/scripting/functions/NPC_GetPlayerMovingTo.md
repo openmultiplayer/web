@@ -2,7 +2,7 @@
 title: NPC_GetPlayerMovingTo
 sidebar_label: NPC_GetPlayerMovingTo
 description: 获取NPC当前正移向的玩家ID
-tags: ["npc", "玩家", "移动"]
+tags: ["npc", "player", "movement"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

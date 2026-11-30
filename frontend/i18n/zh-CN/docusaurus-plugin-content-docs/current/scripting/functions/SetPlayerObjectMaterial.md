@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterial
 sidebar_label: SetPlayerObjectMaterial
 description: 替换玩家专属物体的纹理为游戏内其他模型的纹理
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

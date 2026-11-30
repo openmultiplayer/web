@@ -2,7 +2,7 @@
 title: GetPlayerObjectMovingTargetRot
 sidebar_label: GetPlayerObjectMovingTargetRot
 description: 获取玩家物体的移动目标旋转
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

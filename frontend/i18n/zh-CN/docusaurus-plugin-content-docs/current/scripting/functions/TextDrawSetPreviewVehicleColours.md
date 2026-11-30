@@ -2,7 +2,7 @@
 title: TextDrawSetPreviewVehicleColours
 sidebar_label: TextDrawSetPreviewVehicleColours
 description: 当3D预览文本绘图使用车辆模型时，设置该车辆的两个颜色值。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: SetVehicleDead
 sidebar_label: SetVehicleDead
 description: 设置车辆为损毁状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

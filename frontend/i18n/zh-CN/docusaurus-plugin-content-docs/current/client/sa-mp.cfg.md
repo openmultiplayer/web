@@ -2,6 +2,7 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: SA-MP客户端配置文件
+tags: ["client", "configuration"]
 ---
 
 ## 配置文件说明

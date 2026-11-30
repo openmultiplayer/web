@@ -2,7 +2,7 @@
 title: strcat
 sidebar_label: strcat
 description: 此函数用于将两个字符串拼接（连接）到目标字符串中。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

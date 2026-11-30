@@ -2,7 +2,7 @@
 title: OnActorStreamIn
 sidebar_label: OnActorStreamIn
 description: 当演员被玩家客户端流加载时触发此回调。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />

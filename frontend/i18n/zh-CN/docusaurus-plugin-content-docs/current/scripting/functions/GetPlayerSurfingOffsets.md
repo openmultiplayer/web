@@ -2,7 +2,7 @@
 title: GetPlayerSurfingOffsets
 sidebar_label: GetPlayerSurfingOffsets
 description: 获取玩家“冲浪”时的坐标偏移量。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

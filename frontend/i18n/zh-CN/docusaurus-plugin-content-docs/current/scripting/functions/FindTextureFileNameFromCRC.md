@@ -2,7 +2,7 @@
 title: FindTextureFileNameFromCRC
 sidebar_label: FindTextureFileNameFromCRC
 description: 查找现有的自定义皮肤或简单物体纹理文件。
-tags: ["自定义模型", "自定义皮肤", "简单模型"]
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.DL R1' />

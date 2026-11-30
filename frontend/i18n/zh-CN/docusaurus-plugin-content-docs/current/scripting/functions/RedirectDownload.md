@@ -2,7 +2,7 @@
 title: RedirectDownload
 sidebar_label: RedirectDownload
 description: 将玩家自定义的AddCharModel或AddSimpleModel模型下载请求重定向到指定的HTTP网页。
-tags: ["自定义模型", "自定义皮肤", "简单模型"]
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.DL R1' />

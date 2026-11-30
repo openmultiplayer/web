@@ -2,7 +2,7 @@
 title: GetPlayerAmmo
 sidebar_label: GetPlayerAmmo
 description: 获取玩家当前武器的弹药量
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

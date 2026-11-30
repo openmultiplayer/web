@@ -2,7 +2,7 @@
 title: OnPlayerLeaveCheckpoint
 sidebar_label: OnPlayerLeaveCheckpoint
 description: 当玩家离开通过SetPlayerCheckpoint设置的检查点时触发此回调函数。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述

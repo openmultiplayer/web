@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: 获取服务器的网络统计数据并存储到字符串中
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## 描述

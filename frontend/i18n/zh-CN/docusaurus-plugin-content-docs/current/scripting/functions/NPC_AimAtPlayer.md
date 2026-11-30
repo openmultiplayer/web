@@ -2,7 +2,7 @@
 title: NPC_AimAtPlayer
 sidebar_label: NPC_AimAtPlayer
 description: 使 NPC 瞄准玩家。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

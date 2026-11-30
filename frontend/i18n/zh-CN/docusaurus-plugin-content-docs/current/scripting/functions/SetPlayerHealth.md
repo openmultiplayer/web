@@ -2,7 +2,7 @@
 title: SetPlayerHealth
 sidebar_label: SetPlayerHealth
 description: 设置玩家的生命值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

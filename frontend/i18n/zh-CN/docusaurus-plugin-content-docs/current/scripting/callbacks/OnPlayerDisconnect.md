@@ -2,7 +2,7 @@
 title: OnPlayerDisconnect
 sidebar_label: OnPlayerDisconnect
 description: 当玩家与服务器断开连接时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

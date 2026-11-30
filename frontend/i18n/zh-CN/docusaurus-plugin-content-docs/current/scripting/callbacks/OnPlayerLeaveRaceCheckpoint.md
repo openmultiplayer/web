@@ -2,7 +2,7 @@
 title: OnPlayerLeaveRaceCheckpoint
 sidebar_label: OnPlayerLeaveRaceCheckpoint
 description: 当玩家离开竞速检查点时触发此回调函数。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 ## 描述

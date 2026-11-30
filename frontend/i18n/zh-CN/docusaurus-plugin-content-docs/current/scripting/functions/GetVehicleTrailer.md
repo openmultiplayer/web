@@ -2,7 +2,7 @@
 title: GetVehicleTrailer
 sidebar_label: GetVehicleTrailer
 description: 获取车辆所连接拖车的ID编号。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: UsePlayerPedAnims
 sidebar_label: UsePlayerPedAnims
 description: 强制所有玩家使用标准骨骼动画（CJ角色动画），覆盖皮肤专属动画（如滑板皮肤的滑行动作）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

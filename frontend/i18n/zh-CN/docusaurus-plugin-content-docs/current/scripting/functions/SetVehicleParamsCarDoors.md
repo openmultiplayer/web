@@ -2,7 +2,7 @@
 title: SetVehicleParamsCarDoors
 sidebar_label: SetVehicleParamsCarDoors
 description: 控制车辆车门的开关状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

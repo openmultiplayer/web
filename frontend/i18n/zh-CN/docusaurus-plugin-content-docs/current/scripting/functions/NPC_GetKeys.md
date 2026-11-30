@@ -2,7 +2,7 @@
 title: NPC_GetKeys
 sidebar_label: NPC_GetKeys
 description: 获取 NPC 当前的按键状态。
-tags: ["npc", "按键"]
+tags: ["npc", "keys"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

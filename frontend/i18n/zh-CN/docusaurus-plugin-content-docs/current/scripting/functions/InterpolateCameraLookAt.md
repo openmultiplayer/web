@@ -2,7 +2,7 @@
 title: InterpolateCameraLookAt
 sidebar_label: InterpolateCameraLookAt
 description: 以指定速度平滑过渡玩家视角的注视点坐标
-tags: ["玩家", "插值过渡"]
+tags: ["player", "interpolate"]
 ---
 
 ## 描述

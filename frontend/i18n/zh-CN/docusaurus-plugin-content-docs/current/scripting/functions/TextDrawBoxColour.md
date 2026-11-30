@@ -2,7 +2,7 @@
 title: TextDrawBoxColour
 sidebar_label: TextDrawBoxColour
 description: 调整文本绘图的方框颜色（仅在 TextDrawUseBox 的 'enableBox' 参数为 'true' 时生效）。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

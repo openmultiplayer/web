@@ -2,7 +2,7 @@
 title: floatfract
 sidebar_label: floatfract
 description: 获取浮点数的小数部分。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

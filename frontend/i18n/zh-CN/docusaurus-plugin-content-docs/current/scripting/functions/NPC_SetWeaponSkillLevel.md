@@ -2,7 +2,7 @@
 title: NPC_SetWeaponSkillLevel
 sidebar_label: NPC_SetWeaponSkillLevel
 description: 设置NPC的武器技能等级
-tags: ["npc", "武器", "技能"]
+tags: ["npc", "weapon", "skill"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

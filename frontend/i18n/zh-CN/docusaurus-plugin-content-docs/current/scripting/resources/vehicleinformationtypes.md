@@ -2,6 +2,7 @@
 title: 车辆信息类型
 sidebar_label: 车辆信息类型
 description: 车辆模型信息类型常量表。
+tags: ["vehicle"]
 ---
 
 :::info

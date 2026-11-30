@@ -2,7 +2,7 @@
 title: SetPlayerSpecialAction
 sidebar_label: SetPlayerSpecialAction
 description: 设置玩家执行特殊动作。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

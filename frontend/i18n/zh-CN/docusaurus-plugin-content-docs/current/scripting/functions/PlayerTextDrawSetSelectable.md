@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetSelectable
 sidebar_label: PlayerTextDrawSetSelectable
 description: 设置玩家文本绘图的可选状态
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

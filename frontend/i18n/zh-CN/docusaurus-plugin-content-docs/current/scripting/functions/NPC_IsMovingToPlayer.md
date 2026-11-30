@@ -2,7 +2,7 @@
 title: NPC_IsMovingToPlayer
 sidebar_label: NPC_IsMovingToPlayer
 description: 检查NPC是否正在向指定玩家移动
-tags: ["npc", "玩家", "移动"]
+tags: ["npc", "player", "movement"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

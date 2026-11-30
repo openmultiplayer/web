@@ -2,7 +2,7 @@
 title: GetVehicleRotationQuat
 sidebar_label: GetVehicleRotationQuat
 description: 获取车辆的四元数旋转参数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

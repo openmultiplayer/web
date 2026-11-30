@@ -2,7 +2,7 @@
 title: GetActorAnimation
 sidebar_label: GetActorAnimation
 description: 获取演员当前正在播放的动画信息。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_ChangeNode
 sidebar_label: NPC_ChangeNode
 description: 更改 NPC 当前正在播放的节点。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

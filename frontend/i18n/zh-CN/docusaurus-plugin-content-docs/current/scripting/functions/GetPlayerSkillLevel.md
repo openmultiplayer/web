@@ -2,7 +2,7 @@
 title: GetPlayerSkillLevel
 sidebar_label: GetPlayerSkillLevel
 description: 获取玩家特定武器类型的技能等级
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

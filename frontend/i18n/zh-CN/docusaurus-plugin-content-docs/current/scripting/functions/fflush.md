@@ -2,7 +2,7 @@
 title: fflush
 sidebar_label: fflush
 description: 将文件刷入磁盘（确保所有写入完成）。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

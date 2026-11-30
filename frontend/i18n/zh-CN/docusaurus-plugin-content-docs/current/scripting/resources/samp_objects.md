@@ -2,6 +2,7 @@
 title: SA-MP物体
 sidebar_label: SA-MP物体
 description: 本页面包含由SA-MP添加的自定义物体列表。
+tags: ["object"]
 ---
 
 :::info

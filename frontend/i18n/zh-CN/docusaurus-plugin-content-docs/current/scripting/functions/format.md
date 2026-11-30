@@ -2,7 +2,7 @@
 title: format
 sidebar_label: format
 description: 格式化字符串以嵌入变量及其他字符串。
-tags: ["字符串处理"]
+tags: ["string"]
 ---
 
 ## 描述

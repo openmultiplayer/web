@@ -1,6 +1,7 @@
 ---
 title: 关键字：初始化器
 sidebar_label: 关键字：初始化器
+tags: ["pawn", "language"]
 ---
 
 ## `const`

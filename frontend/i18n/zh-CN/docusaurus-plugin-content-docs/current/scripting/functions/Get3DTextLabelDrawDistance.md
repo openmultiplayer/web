@@ -2,7 +2,7 @@
 title: Get3DTextLabelDrawDistance
 sidebar_label: Get3DTextLabelDrawDistance
 description: 获取3D文本标签的可见绘制距离
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: GetPlayerTargetPlayer
 sidebar_label: GetPlayerTargetPlayer
 description: 检查玩家正在瞄准的目标玩家
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

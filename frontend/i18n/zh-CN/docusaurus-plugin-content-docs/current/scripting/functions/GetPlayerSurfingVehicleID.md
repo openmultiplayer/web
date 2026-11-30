@@ -2,7 +2,7 @@
 title: GetPlayerSurfingVehicleID
 sidebar_label: GetPlayerSurfingVehicleID
 description: 获取玩家正在“冲浪”（停留在车顶）的车辆ID。
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

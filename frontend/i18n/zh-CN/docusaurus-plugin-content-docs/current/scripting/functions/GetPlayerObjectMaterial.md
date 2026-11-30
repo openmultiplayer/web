@@ -2,7 +2,7 @@
 title: GetPlayerObjectMaterial
 sidebar_label: GetPlayerObjectMaterial
 description: 获取玩家物体指定索引的材质数据
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

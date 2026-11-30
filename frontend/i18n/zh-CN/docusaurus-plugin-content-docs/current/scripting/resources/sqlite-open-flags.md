@@ -2,6 +2,7 @@
 title: SQLite 打开标志
 sidebar_label: SQLite 打开标志
 description: SQLite 数据库打开标志定义
+tags: ["sqlite"]
 ---
 
 :::note

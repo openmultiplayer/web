@@ -2,7 +2,7 @@
 title: TextDrawBackgroundColor
 sidebar_label: TextDrawBackgroundColor
 description: 调整文本绘图区域的背景颜色（轮廓/阴影部分，非盒子背景）
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

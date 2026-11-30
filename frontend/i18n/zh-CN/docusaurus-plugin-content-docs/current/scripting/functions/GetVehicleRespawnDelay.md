@@ -2,7 +2,7 @@
 title: GetVehicleRespawnDelay
 sidebar_label: GetVehicleRespawnDelay
 description: 获取车辆的重生延迟时间。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

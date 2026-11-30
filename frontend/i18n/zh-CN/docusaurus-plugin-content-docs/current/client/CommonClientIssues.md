@@ -1,6 +1,7 @@
 ---
 title: 常见客户端问题
 sidebar_label: 常见客户端问题
+tags: ["client", "troubleshooting"]
 ---
 
 ### 出现"San Andreas 无法找到"错误

@@ -2,7 +2,7 @@
 title: deleteproperty
 sidebar_label: deleteproperty
 description: 删除先前设置的属性（setproperty）。
-tags: ["核心", "属性"]
+tags: ["core", "property"]
 ---
 
 ## 描述

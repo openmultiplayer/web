@@ -2,7 +2,7 @@
 title: existpubvar
 sidebar_label: existpubvar
 description: 检查当前脚本中是否存在特定公共变量。
-tags: ["核心", "公共变量"]
+tags: ["core", "pubvar", "public variable"]
 ---
 
 ## 描述

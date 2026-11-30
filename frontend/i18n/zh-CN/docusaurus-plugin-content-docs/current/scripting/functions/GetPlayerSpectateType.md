@@ -2,7 +2,7 @@
 title: GetPlayerSpectateType
 sidebar_label: GetPlayerSpectateType
 description: 获取玩家的观战类型（车辆或玩家）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

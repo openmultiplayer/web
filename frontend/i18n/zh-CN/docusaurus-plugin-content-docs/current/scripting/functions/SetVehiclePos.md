@@ -2,7 +2,7 @@
 title: SetVehiclePos
 sidebar_label: SetVehiclePos
 description: 设置车辆坐标。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

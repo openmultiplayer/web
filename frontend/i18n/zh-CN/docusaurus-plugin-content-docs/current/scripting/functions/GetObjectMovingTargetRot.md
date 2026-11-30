@@ -2,7 +2,7 @@
 title: GetObjectMovingTargetRot
 sidebar_label: GetObjectMovingTargetRot
 description: 获取物体的移动目标旋转参数
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

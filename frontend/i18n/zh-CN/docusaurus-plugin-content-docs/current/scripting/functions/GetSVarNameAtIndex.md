@@ -2,7 +2,7 @@
 title: GetSVarNameAtIndex
 sidebar_label: GetSVarNameAtIndex
 description: 通过索引获取服务器变量名称
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 ## 描述

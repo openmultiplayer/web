@@ -2,7 +2,7 @@
 title: NPC_GetVelocity
 sidebar_label: NPC_GetVelocity
 description: 获取NPC的速度
-tags: ["npc", "速度", "移动"]
+tags: ["npc", "velocity", "movement"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

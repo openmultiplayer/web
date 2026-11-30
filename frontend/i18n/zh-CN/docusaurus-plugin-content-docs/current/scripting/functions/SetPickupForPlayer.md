@@ -2,7 +2,7 @@
 title: SetPickupForPlayer
 sidebar_label: SetPickupForPlayer
 description: 为指定玩家调整拾取物的模型、类型和位置。
-tags: ["玩家", "拾取物"]
+tags: ["player", "pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

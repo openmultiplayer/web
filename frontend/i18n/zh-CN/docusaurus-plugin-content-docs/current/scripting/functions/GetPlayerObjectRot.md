@@ -2,7 +2,7 @@
 title: GetPlayerObjectRot
 sidebar_label: GetPlayerObjectRot
 description: 获取玩家物体的旋转角度
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player"]
 ---
 
 ## 描述

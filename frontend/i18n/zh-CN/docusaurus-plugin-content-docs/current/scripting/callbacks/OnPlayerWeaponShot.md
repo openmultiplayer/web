@@ -2,7 +2,7 @@
 title: OnPlayerWeaponShot
 sidebar_label: OnPlayerWeaponShot
 description: 当玩家射击时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetVehicleComponentInSlot
 sidebar_label: GetVehicleComponentInSlot
 description: 获取车辆指定改装槽位中安装的组件ID
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

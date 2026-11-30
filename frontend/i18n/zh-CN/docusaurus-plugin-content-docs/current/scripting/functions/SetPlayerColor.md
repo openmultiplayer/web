@@ -2,7 +2,7 @@
 title: SetPlayerColor
 sidebar_label: SetPlayerColor
 description: 设置玩家的名牌和地图标记（雷达点）颜色
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

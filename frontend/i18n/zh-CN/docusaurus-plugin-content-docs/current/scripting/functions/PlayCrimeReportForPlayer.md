@@ -2,7 +2,7 @@
 title: PlayCrimeReportForPlayer
 sidebar_label: PlayCrimeReportForPlayer
 description: 为玩家播放犯罪报告（模拟单机模式警用通报）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

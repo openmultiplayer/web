@@ -2,7 +2,7 @@
 title: NPC_GetCustomSkin
 sidebar_label: NPC_GetCustomSkin
 description: 获取NPC的自定义皮肤ID。
-tags: ["npc", "皮肤", "模型"]
+tags: ["npc", "skin", "model"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

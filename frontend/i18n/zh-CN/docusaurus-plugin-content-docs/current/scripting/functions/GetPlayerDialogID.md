@@ -2,7 +2,7 @@
 title: GetPlayerDialogID
 sidebar_label: GetPlayerDialogID
 description: 获取当前显示给玩家的对话框ID
-tags: ["玩家", "对话框"]
+tags: ["player", "dialog"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

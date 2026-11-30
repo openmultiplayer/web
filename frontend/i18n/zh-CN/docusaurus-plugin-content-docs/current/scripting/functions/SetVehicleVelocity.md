@@ -2,7 +2,7 @@
 title: SetVehicleVelocity
 sidebar_label: SetVehicleVelocity
 description: 设置车辆在三维空间中的运动速度。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

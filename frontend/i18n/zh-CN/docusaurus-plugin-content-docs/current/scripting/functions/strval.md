@@ -2,7 +2,7 @@
 title: strval
 sidebar_label: strval
 description: 将字符串转换为整数值
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

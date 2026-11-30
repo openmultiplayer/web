@@ -2,7 +2,7 @@
 title: Get3DTextLabelText
 sidebar_label: Get3DTextLabelText
 description: 获取3D文本标签的文字内容
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

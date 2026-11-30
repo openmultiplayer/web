@@ -2,7 +2,7 @@
 title: GetPlayerVirtualWorld
 sidebar_label: GetPlayerVirtualWorld
 description: 获取玩家当前所在的虚拟世界
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_IsReloading
 sidebar_label: NPC_IsReloading
 description: 检查 NPC 是否正在换弹。
-tags: ["npc", "武器", "换弹"]
+tags: ["npc", "weapon", "reload"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

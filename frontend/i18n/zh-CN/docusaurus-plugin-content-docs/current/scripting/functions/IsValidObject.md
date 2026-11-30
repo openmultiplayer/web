@@ -2,7 +2,7 @@
 title: IsValidObject
 sidebar_label: IsValidObject
 description: 检测指定ID的物体是否存在。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

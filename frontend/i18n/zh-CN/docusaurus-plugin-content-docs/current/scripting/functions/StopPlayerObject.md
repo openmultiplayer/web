@@ -2,7 +2,7 @@
 title: StopPlayerObject
 sidebar_label: StopPlayerObject
 description: 停止正在移动的玩家物体（需配合MovePlayerObject使用后生效）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

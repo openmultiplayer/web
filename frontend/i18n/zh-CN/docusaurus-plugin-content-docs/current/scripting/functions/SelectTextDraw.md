@@ -2,7 +2,7 @@
 title: SelectTextDraw
 sidebar_label: SelectTextDraw
 description: 显示光标并允许玩家选择文本绘图
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

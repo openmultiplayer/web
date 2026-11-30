@@ -2,7 +2,7 @@
 title: SpawnPlayer
 sidebar_label: SpawnPlayer
 description: 生成或重新生成玩家。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

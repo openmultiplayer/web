@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: 封禁当前在线的玩家。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述

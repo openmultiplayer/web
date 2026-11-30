@@ -2,7 +2,7 @@
 title: IsValidTimer
 sidebar_label: IsValidTimer
 description: 检测定时器有效性
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

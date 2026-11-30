@@ -2,7 +2,7 @@
 title: ChangeVehiclePaintjob
 sidebar_label: ChangeVehiclePaintjob
 description: 修改车辆的涂装样式
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

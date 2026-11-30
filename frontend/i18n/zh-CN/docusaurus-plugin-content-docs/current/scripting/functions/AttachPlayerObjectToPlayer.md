@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToPlayer
 sidebar_label: AttachPlayerObjectToPlayer
 description: 功能与AttachObjectToPlayer相同，但针对玩家创建的物体。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

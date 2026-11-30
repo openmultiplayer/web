@@ -2,7 +2,7 @@
 title: ResetPlayerMoney
 sidebar_label: ResetPlayerMoney
 description: 将玩家的金钱重置为$0
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

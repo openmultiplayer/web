@@ -2,6 +2,7 @@
 title: 文本绘图
 sidebar_label: 文本绘图
 description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期显示动态内容
+tags: ["textdraw"]
 ---
 
 ## 什么是文本绘图？

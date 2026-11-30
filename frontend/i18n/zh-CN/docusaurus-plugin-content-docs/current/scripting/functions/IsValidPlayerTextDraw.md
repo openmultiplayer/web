@@ -2,7 +2,7 @@
 title: IsValidPlayerTextDraw
 sidebar_label: IsValidPlayerTextDraw
 description: 检测玩家文本绘图有效性
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

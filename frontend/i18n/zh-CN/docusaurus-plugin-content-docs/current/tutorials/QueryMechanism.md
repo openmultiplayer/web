@@ -1,6 +1,7 @@
 ---
 title: SA:MP 查询机制
 sidebar_label: SA:MP 查询机制
+tags: ["tutorial", "server", "networking"]
 ---
 
 ## 机制概述

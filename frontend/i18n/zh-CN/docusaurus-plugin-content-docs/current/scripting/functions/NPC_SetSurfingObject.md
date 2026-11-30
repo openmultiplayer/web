@@ -2,7 +2,7 @@
 title: NPC_SetSurfingObject
 sidebar_label: NPC_SetSurfingObject
 description: 设置 NPC 正在冲浪的物体。
-tags: ["npc", "冲浪"]
+tags: ["npc", "surfing"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

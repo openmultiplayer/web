@@ -2,7 +2,7 @@
 title: getarg
 sidebar_label: getarg
 description: 获取传递给函数的参数。
-tags: ["核心", "参数"]
+tags: ["core", "arguments", "args"]
 ---
 
 ## 描述

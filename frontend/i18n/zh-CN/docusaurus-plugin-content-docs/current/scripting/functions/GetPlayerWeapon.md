@@ -2,7 +2,7 @@
 title: GetPlayerWeapon
 sidebar_label: GetPlayerWeapon
 description: 获取玩家当前持有的武器ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

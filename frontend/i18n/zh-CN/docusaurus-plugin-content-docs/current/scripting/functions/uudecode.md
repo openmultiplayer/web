@@ -2,7 +2,7 @@
 title: uudecode
 sidebar_label: uudecode
 description: 解码UU编码字符串
-tags: ["字符串", "加密"]
+tags: ["string", "encryption"]
 ---
 
 ## 描述

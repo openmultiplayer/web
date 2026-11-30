@@ -2,7 +2,7 @@
 title: TextDrawShowForPlayer
 sidebar_label: TextDrawShowForPlayer
 description: 为特定玩家显示文本绘图。
-tags: ["玩家", "文本绘图"]
+tags: ["player", "textdraw"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: 当通过服务器控制台、RCON或游戏内"/rcon command"发送命令时触发此回调函数。
-tags: ["远程控制台", "管理"]
+tags: ["rcon", "administration"]
 ---
 
 ## 描述

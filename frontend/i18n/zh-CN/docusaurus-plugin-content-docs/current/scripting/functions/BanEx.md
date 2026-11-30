@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: 封禁玩家并指定原因。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述

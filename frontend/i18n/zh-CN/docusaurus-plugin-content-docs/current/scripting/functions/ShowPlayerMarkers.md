@@ -2,7 +2,7 @@
 title: ShowPlayerMarkers
 sidebar_label: ShowPlayerMarkers
 description: 切换玩家雷达标记（小地图上的光点显示状态）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

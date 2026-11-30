@@ -2,7 +2,7 @@
 title: HideVehicle
 sidebar_label: HideVehicle
 description: 将车辆从游戏中隐藏
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

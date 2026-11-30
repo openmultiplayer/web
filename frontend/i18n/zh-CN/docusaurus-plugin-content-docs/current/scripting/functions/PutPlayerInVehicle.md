@@ -2,7 +2,7 @@
 title: PutPlayerInVehicle
 sidebar_label: PutPlayerInVehicle
 description: 将玩家放置到车辆中
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

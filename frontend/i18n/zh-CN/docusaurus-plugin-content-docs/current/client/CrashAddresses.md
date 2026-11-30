@@ -1,6 +1,7 @@
 ---
 title: 崩溃地址
 sidebar_label: 崩溃地址
+tags: ["client", "troubleshooting", "crash"]
 ---
 
 下表列出了常见崩溃地址，可用于问题追踪和预防。多数客户端崩溃由脚本问题引发，但需注意当前 SA:MP 已具备较高稳定性。

@@ -2,7 +2,7 @@
 title: NPC_IsStreamedIn
 sidebar_label: NPC_IsStreamedIn
 description: 检查 NPC 是否对特定玩家流加载。
-tags: ["npc", "流加载"]
+tags: ["npc", "streaming"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

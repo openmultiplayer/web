@@ -2,7 +2,7 @@
 title: GetVehicleModel
 sidebar_label: GetVehicleModel
 description: 获取车辆的模型ID。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: Get3DTextLabelAttachedData
 sidebar_label: Get3DTextLabelAttachedData
 description: 获取3D文本标签的附加数据
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

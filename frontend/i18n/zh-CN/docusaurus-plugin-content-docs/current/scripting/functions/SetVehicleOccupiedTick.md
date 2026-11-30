@@ -2,7 +2,7 @@
 title: SetVehicleOccupiedTick
 sidebar_label: SetVehicleOccupiedTick
 description: 设置车辆的占用时间戳。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

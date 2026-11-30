@@ -1,6 +1,7 @@
 ---
 title: 拾取物指南
 sidebar_label: 拾取物指南
+tags: ["tutorial", "pickup"]
 ---
 
 本简短教程将讲解如何在游戏中使用拾取物系统。

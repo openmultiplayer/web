@@ -2,7 +2,7 @@
 title: NPC_SetVehicleHealth
 sidebar_label: NPC_SetVehicleHealth
 description: 设置 NPC 车辆的生命值。
-tags: ["npc", "车辆", "生命值"]
+tags: ["npc", "vehicle", "health"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

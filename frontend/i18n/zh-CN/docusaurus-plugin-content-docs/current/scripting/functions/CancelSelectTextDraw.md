@@ -2,7 +2,7 @@
 title: CancelSelectTextDraw
 sidebar_label: CancelSelectTextDraw
 description: 取消玩家通过鼠标选择文本绘图的功能
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

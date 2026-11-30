@@ -2,7 +2,7 @@
 title: OnPlayerText
 sidebar_label: OnPlayerText
 description: 当玩家发送聊天消息时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

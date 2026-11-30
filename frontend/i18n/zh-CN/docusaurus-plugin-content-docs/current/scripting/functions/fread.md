@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: 从文件中读取单行内容。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

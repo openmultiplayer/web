@@ -2,7 +2,7 @@
 title: SetPlayerHoldingObject
 sidebar_label: SetPlayerHoldingObject
 description: 将物体附加到骨骼上。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

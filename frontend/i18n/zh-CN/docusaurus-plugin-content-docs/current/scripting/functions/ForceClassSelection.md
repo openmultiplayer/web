@@ -2,7 +2,7 @@
 title: ForceClassSelection
 sidebar_label: ForceClassSelection
 description: 强制玩家返回职业选择界面。
-tags: ["职业"]
+tags: ["class"]
 ---
 
 ## 描述

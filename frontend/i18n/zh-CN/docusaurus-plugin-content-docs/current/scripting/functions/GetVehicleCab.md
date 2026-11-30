@@ -2,7 +2,7 @@
 title: GetVehicleCab
 sidebar_label: GetVehicleCab
 description: 获取连接到车辆的驾驶室ID
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

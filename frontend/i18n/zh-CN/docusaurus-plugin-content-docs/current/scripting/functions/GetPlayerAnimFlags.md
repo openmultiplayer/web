@@ -2,7 +2,7 @@
 title: GetPlayerAnimFlags
 sidebar_label: GetPlayerAnimFlags
 description: 获取玩家动画标志位
-tags: ["玩家", "动画"]
+tags: ["player", "animation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

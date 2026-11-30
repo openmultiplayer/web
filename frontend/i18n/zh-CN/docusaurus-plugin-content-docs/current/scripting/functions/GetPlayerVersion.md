@@ -2,7 +2,7 @@
 title: GetPlayerVersion
 sidebar_label: GetPlayerVersion
 description: 返回玩家客户端的SA-MP版本信息
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

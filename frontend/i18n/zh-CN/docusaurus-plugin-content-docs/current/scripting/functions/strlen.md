@@ -2,7 +2,7 @@
 title: strlen
 sidebar_label: strlen
 description: 获取字符串长度。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

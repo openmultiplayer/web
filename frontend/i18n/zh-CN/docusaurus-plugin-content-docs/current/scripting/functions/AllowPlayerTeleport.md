@@ -2,7 +2,7 @@
 title: AllowPlayerTeleport
 sidebar_label: AllowPlayerTeleport
 description: 启用/禁用玩家通过右键点击地图进行传送的能力
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 :::warning

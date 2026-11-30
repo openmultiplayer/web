@@ -2,7 +2,7 @@
 title: NPC_IsReloadEnabled
 sidebar_label: NPC_IsReloadEnabled
 description: 检查 NPC 是否启用了自动换弹。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

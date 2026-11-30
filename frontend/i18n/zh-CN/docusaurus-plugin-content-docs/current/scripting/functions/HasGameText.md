@@ -2,7 +2,7 @@
 title: HasGameText
 sidebar_label: HasGameText
 description: 检测玩家当前是否显示指定样式的游戏文本。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

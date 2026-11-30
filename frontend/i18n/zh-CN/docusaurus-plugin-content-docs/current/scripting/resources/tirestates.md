@@ -2,6 +2,7 @@
 title: 轮胎状态
 sidebar_label: 轮胎状态
 description: 关于字节大小及其对应轮胎状态位的说明。
+tags: ["vehicle", "damage"]
 ---
 
 :::note

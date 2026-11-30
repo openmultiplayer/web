@@ -2,7 +2,7 @@
 title: GetVehicleParamsEx
 sidebar_label: GetVehicleParamsEx
 description: 获取车辆的扩展参数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetMyPos
 sidebar_label: SetMyPos
 description: 设置NPC的位置
-tags: ["NPC"]
+tags: ["npc"]
 ---
 
 :::warning

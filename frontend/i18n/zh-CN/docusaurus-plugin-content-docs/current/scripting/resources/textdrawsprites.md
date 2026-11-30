@@ -2,6 +2,7 @@
 title: 文本绘图精灵图
 sidebar_label: 文本绘图精灵图
 description: 适用于文本绘图字体4的精灵图列表
+tags: ["textdraw"]
 ---
 
 :::info

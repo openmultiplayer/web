@@ -2,7 +2,7 @@
 title: GetMenuColumnWidth
 sidebar_label: GetMenuColumnWidth
 description: 获取菜单中一列或两列的宽度。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

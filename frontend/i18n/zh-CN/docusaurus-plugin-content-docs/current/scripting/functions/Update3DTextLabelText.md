@@ -2,7 +2,7 @@
 title: Update3DTextLabelText
 sidebar_label: Update3DTextLabelText
 description: 更新3D文本标签的文本内容及颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 ## 描述

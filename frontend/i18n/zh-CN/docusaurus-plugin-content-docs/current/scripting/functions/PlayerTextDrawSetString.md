@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetString
 sidebar_label: PlayerTextDrawSetString
 description: 修改玩家文本绘图的文本内容
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

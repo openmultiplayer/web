@@ -2,7 +2,7 @@
 title: ClearBanList
 sidebar_label: ClearBanList
 description: 清空服务器封禁列表
-tags: []
+tags: ["administration", "ban"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

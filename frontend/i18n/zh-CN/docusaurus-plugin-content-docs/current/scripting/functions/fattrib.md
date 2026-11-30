@@ -2,7 +2,7 @@
 title: fattrib
 sidebar_label: fattrib
 description: 设置文件属性。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

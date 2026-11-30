@@ -2,7 +2,7 @@
 title: GetVehicleInterior
 sidebar_label: GetVehicleInterior
 description: 获取车辆的室内空间ID。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

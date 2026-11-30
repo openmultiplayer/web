@@ -1,6 +1,7 @@
 ---
 title: 选择物体类型
 sidebar_label: 选择物体类型
+tags: ["object"]
 ---
 
 :::info

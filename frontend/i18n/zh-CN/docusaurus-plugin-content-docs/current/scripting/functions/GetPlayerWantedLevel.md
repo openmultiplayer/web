@@ -2,7 +2,7 @@
 title: GetPlayerWantedLevel
 sidebar_label: GetPlayerWantedLevel
 description: 获取玩家的通缉等级
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

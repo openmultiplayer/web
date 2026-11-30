@@ -2,7 +2,7 @@
 title: GetPickupType
 sidebar_label: GetPickupType
 description: 获取拾取物的类型
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

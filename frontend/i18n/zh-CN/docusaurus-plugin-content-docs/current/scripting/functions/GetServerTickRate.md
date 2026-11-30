@@ -2,7 +2,7 @@
 title: GetServerTickRate
 sidebar_label: GetServerTickRate
 description: 获取服务器的 Tick 速率（类似 FPS）
-tags: []
+tags: ["server", "network monitoring"]
 ---
 
 ## 描述

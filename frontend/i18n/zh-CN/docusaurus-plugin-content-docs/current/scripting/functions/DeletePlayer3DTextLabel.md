@@ -2,7 +2,7 @@
 title: DeletePlayer3DTextLabel
 sidebar_label: DeletePlayer3DTextLabel
 description: 销毁通过CreatePlayer3DTextLabel创建的3D文本标签。
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: CountRunningTimers
 sidebar_label: CountRunningTimers
 description: 获取当前运行的定时器数量。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

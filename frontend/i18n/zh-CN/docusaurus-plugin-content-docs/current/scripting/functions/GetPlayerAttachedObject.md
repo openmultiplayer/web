@@ -2,7 +2,7 @@
 title: GetPlayerAttachedObject
 sidebar_label: GetPlayerAttachedObject
 description: 通过索引获取玩家附加物体的数据
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

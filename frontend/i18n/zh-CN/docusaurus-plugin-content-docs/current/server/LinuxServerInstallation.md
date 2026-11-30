@@ -2,6 +2,7 @@
 title: Linux 服务器安装指南
 sidebar_label: Linux 服务器安装
 description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp 服务器的完整指南。
+tags: ["server", "installation", "linux"]
 ---
 
 **本指南包含了在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp 服务器的完整教程。

@@ -2,6 +2,7 @@
 title: 面板状态
 sidebar_label: 面板状态
 description: 关于字节存储结构及其对应面板状态位的技术说明
+tags: ["vehicle", "damage"]
 ---
 
 :::note

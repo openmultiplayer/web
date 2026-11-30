@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: 将玩家踢出服务器，玩家需要退出游戏并重新连接才能继续游玩。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述

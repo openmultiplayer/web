@@ -2,7 +2,7 @@
 title: NPC_ResetSurfingData
 sidebar_label: NPC_ResetSurfingData
 description: 重置 NPC 的所有冲浪数据。
-tags: ["npc", "冲浪"]
+tags: ["npc", "surfing"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

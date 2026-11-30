@@ -2,7 +2,7 @@
 title: CreatePlayer3DTextLabel
 sidebar_label: CreatePlayer3DTextLabel
 description: 为指定玩家创建专属的3D文本标签。
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 ## 描述

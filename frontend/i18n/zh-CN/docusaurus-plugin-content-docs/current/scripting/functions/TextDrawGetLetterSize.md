@@ -2,7 +2,7 @@
 title: TextDrawGetLetterSize
 sidebar_label: TextDrawGetLetterSize
 description: 获取字符的宽度和高度。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

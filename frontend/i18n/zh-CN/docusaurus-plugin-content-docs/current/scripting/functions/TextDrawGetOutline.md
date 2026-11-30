@@ -2,7 +2,7 @@
 title: TextDrawGetOutline
 sidebar_label: TextDrawGetOutline
 description: 获取文本绘图文字描边厚度
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

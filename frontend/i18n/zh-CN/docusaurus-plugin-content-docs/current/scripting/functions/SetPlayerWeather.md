@@ -2,7 +2,7 @@
 title: SetPlayerWeather
 sidebar_label: SetPlayerWeather
 description: 设置玩家的天气。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

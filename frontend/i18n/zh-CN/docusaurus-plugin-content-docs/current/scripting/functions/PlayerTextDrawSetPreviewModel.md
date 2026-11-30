@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetPreviewModel
 sidebar_label: PlayerTextDrawSetPreviewModel
 description: 设置玩家文本绘图的3D预览模型
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

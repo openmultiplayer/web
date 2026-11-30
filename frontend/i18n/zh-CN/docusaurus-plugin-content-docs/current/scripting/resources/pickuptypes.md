@@ -1,6 +1,7 @@
 ---
 title: 拾取物类型
 sidebar_label: 拾取物类型
+tags: ["pickup"]
 ---
 
 ### 可用拾取类型

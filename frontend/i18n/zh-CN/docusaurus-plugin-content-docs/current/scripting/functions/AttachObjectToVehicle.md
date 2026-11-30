@@ -2,7 +2,7 @@
 title: AttachObjectToVehicle
 sidebar_label: AttachObjectToVehicle
 description: 将物体附加到车辆上。
-tags: ["物体", "车辆"]
+tags: ["object", "vehicle"]
 ---
 
 ## 描述

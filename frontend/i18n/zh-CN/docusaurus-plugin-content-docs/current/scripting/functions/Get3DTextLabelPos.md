@@ -2,7 +2,7 @@
 title: Get3DTextLabelPos
 sidebar_label: Get3DTextLabelPos
 description: 获取3D文本标签的位置坐标
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

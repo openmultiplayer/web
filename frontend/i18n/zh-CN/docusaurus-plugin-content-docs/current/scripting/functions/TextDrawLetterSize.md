@@ -2,7 +2,7 @@
 title: TextDrawLetterSize
 sidebar_label: TextDrawLetterSize
 description: 设置文本字符的宽高比例
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: 获取当前服务器的全局重力值。
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## 描述

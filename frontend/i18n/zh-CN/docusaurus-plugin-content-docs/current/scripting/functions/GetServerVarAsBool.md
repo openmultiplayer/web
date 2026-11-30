@@ -2,7 +2,7 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: 获取服务器布尔型变量的值
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning

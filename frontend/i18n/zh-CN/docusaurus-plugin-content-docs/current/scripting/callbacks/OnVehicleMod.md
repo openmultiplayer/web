@@ -2,7 +2,7 @@
 title: OnVehicleMod
 sidebar_label: OnVehicleMod
 description: 当车辆被改装时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_SetPos
 sidebar_label: NPC_SetPos
 description: 瞬间设置 NPC 的位置，无需移动动画。
-tags: ["npc", "位置"]
+tags: ["npc", "position"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

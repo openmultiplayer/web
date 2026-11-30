@@ -2,7 +2,7 @@
 title: SetTeamCount
 sidebar_label: SetTeamCount
 description: 此函数用于设置游戏模式中使用的队伍数量。
-tags: []
+tags: ["player", "team"]
 ---
 
 ## 描述

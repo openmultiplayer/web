@@ -2,7 +2,7 @@
 title: SetPlayerShopName
 sidebar_label: SetPlayerShopName
 description: 加载或卸载玩家的室内脚本（例如武器店菜单）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetPlayerTeam
 sidebar_label: GetPlayerTeam
 description: 获取玩家所属队伍的ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

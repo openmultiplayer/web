@@ -2,7 +2,7 @@
 title: GetConsoleVarAsBool
 sidebar_label: GetConsoleVarAsBool
 description: 获取控制台变量的布尔类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述

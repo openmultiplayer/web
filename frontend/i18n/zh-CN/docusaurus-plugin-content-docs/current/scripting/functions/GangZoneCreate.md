@@ -2,7 +2,7 @@
 title: GangZoneCreate
 sidebar_label: GangZoneCreate
 description: 创建帮派区域（彩色雷达区域）。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述

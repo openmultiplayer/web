@@ -1,6 +1,7 @@
 ---
 title: 拾取物ID
 sidebar_label: 拾取物ID
+tags: ["pickup"]
 ---
 
 :::note

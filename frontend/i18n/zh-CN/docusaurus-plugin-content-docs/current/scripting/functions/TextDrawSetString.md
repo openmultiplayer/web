@@ -2,7 +2,7 @@
 title: TextDrawSetString
 sidebar_label: TextDrawSetString
 description: 修改文本绘图中的文字内容。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

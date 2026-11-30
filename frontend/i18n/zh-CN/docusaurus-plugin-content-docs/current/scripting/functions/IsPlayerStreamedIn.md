@@ -2,7 +2,7 @@
 title: IsPlayerStreamedIn
 sidebar_label: IsPlayerStreamedIn
 description: 检测玩家是否在另一玩家的客户端中完成流加载。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

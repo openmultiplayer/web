@@ -2,7 +2,7 @@
 title: SetServerRule
 sidebar_label: SetServerRule
 description: 添加服务器规则。
-tags: ["规则"]
+tags: ["rule"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

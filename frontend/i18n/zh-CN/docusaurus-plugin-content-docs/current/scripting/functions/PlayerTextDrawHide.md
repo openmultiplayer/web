@@ -2,7 +2,7 @@
 title: PlayerTextDrawHide
 sidebar_label: PlayerTextDrawHide
 description: 隐藏为指定玩家创建的玩家文本绘图
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

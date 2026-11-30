@@ -2,7 +2,7 @@
 title: NPC_GetPathPointCount
 sidebar_label: NPC_GetPathPointCount
 description: 获取 NPC 路径中点的数量。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

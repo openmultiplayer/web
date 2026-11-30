@@ -2,7 +2,7 @@
 title: GetPVarInt
 sidebar_label: GetPVarInt
 description: 获取玩家变量的整数值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

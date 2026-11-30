@@ -2,6 +2,7 @@
 title: 游戏文本样式
 sidebar_label: 游戏文本样式
 description: 文本绘图与游戏文本的样式说明
+tags: ["gametext", "textdraw"]
 ---
 
 本文详细说明在[文本绘图（TextDraw）](../functions/TextDrawCreate)和玩家游戏文本（GameText）中使用的样式规则，主要应用于[GameTextForPlayer](../functions/GameTextForPlayer)和[GameTextForAll](../functions/GameTextForAll)函数。

@@ -2,7 +2,7 @@
 title: fopen
 sidebar_label: fopen
 description: 打开文件（用于读取或写入）。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

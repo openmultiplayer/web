@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: 设置玩家死亡时掉落的金额。
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 :::warning

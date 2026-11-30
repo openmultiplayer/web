@@ -2,7 +2,7 @@
 title: BlockIpAddress
 sidebar_label: BlockIpAddress
 description: 阻止指定IP地址与服务器通信（允许使用通配符），持续指定时长。
-tags: ["ip地址"]
+tags: ["ip address"]
 ---
 
 ## 描述

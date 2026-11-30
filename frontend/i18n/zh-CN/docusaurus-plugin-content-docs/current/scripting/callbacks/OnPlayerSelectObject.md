@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: 当玩家使用BeginObjectSelecting后选择物体时触发此回调函数。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述

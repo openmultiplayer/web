@@ -2,7 +2,7 @@
 title: OnPlayerClickMap
 sidebar_label: OnPlayerClickMap
 description: 当玩家在暂停菜单地图上右键点击放置目标/路径点时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetPlayerMapIcon
 sidebar_label: SetPlayerMapIcon
 description: 在玩家地图上放置图标/标记。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: CallRemoteFunction
 sidebar_label: CallRemoteFunction
 description: 调用任意已加载脚本中的公共函数。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

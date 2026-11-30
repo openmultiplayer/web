@@ -2,7 +2,7 @@
 title: GetPlayerTrainSpeed
 sidebar_label: GetPlayerTrainSpeed
 description: 获取玩家火车的行驶速度
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

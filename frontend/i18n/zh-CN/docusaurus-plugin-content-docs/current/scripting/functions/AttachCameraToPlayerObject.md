@@ -2,7 +2,7 @@
 title: AttachCameraToPlayerObject
 sidebar_label: AttachCameraToPlayerObject
 description: 将玩家的视角附加到玩家创建的物体上。
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

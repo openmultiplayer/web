@@ -2,7 +2,7 @@
 title: 观战模式
 sidebar_label: 观战模式
 description: PlayerSpectatePlayer和PlayerSpectateVehicle函数使用的观战模式
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

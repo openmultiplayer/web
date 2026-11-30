@@ -2,7 +2,7 @@
 title: ShowPlayerNameTagForPlayer
 sidebar_label: ShowPlayerNameTagForPlayer
 description: 此函数允许你切换玩家头顶显示的玩家名称标签、生命条和护甲条的绘制。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

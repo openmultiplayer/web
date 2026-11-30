@@ -2,7 +2,7 @@
 title: IsValidTextDraw
 sidebar_label: IsValidTextDraw
 description: 检测文本绘图有效性
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

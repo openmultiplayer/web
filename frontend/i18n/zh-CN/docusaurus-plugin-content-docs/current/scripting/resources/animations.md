@@ -2,7 +2,7 @@
 title: 动画列表
 sidebar_label: 动画列表
 description: 所有动画的列表
-tags: []
+tags: ["animation"]
 ---
 
 :::note

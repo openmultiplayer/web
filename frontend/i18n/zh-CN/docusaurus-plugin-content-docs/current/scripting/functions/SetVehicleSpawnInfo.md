@@ -2,7 +2,7 @@
 title: SetVehicleSpawnInfo
 sidebar_label: SetVehicleSpawnInfo
 description: 设置车辆重生参数（模型、坐标、颜色、重生延迟及所属室内空间）。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

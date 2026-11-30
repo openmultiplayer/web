@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: 取消玩家的物体编辑模式
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述

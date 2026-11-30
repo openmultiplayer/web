@@ -2,7 +2,7 @@
 title: NetStats_MessagesReceived
 sidebar_label: NetStats_MessagesReceived
 description: 获取服务器从玩家接收的消息数量
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

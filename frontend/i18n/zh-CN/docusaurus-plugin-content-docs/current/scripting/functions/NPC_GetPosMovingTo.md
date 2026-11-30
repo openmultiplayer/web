@@ -2,7 +2,7 @@
 title: NPC_GetPosMovingTo
 sidebar_label: NPC_GetPosMovingTo
 description: 获取NPC当前正在移动前往的目标位置。
-tags: ["npc", "位置", "移动"]
+tags: ["npc", "position", "movement"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

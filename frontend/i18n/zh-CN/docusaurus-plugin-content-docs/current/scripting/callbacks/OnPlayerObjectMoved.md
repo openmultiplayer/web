@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: 当玩家物体通过MovePlayerObject移动完成后触发此回调函数。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

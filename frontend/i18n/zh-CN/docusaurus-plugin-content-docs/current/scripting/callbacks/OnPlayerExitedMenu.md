@@ -2,7 +2,7 @@
 title: OnPlayerExitedMenu
 sidebar_label: OnPlayerExitedMenu
 description: 当玩家退出菜单时触发此回调函数。
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述

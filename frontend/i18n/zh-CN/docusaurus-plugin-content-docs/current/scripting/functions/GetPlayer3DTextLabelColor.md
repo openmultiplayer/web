@@ -2,7 +2,7 @@
 title: GetPlayer3DTextLabelColor
 sidebar_label: GetPlayer3DTextLabelColor
 description: 获取玩家3D文本标签的颜色
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 :::warning

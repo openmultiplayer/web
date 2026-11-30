@@ -2,7 +2,7 @@
 title: OnPlayerStateChange
 sidebar_label: OnPlayerStateChange
 description: 当玩家状态发生改变时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

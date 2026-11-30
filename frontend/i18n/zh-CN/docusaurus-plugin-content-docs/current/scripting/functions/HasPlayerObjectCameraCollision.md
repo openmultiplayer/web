@@ -2,7 +2,7 @@
 title: HasPlayerObjectCameraCollision
 sidebar_label: HasPlayerObjectCameraCollision
 description: 检查玩家私有物体是否启用了视角碰撞功能。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

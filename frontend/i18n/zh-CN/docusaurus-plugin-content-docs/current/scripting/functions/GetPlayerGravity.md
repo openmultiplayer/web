@@ -2,7 +2,7 @@
 title: GetPlayerGravity
 sidebar_label: GetPlayerGravity
 description: 获取玩家当前重力值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

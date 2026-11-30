@@ -2,7 +2,7 @@
 title: IsPlayerInCheckpoint
 sidebar_label: IsPlayerInCheckpoint
 description: 检测玩家是否处于检查点内，可用于房产或传送点等场景
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述

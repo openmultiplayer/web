@@ -2,7 +2,7 @@
 title: ftemp
 sidebar_label: ftemp
 description: 在"tmp"、"temp"目录或根目录创建随机命名的临时文件用于读写。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

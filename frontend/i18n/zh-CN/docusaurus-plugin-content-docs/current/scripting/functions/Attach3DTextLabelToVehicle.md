@@ -2,7 +2,7 @@
 title: Attach3DTextLabelToVehicle
 sidebar_label: Attach3DTextLabelToVehicle
 description: 将3D文本标签附加到指定车辆上。
-tags: ["车辆", "3d文本标签"]
+tags: ["vehicle", "3dtextlabel"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: TextDrawSetPos
 sidebar_label: TextDrawSetPos
 description: 设置文本绘图的位置
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

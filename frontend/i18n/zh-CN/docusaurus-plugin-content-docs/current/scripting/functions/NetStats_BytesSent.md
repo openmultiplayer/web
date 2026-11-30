@@ -2,7 +2,7 @@
 title: NetStats_BytesSent
 sidebar_label: NetStats_BytesSent
 description: 获取服务器向玩家发送的数据量（单位：字节）
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: DestroyVehicle
 sidebar_label: DestroyVehicle
 description: 销毁一辆车辆。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

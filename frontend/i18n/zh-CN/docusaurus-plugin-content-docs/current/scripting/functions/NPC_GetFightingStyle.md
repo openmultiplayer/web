@@ -2,7 +2,7 @@
 title: NPC_GetFightingStyle
 sidebar_label: NPC_GetFightingStyle
 description: 获取 NPC 的战斗风格。
-tags: ["npc", "战斗风格"]
+tags: ["npc", "fighting"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

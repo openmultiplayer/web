@@ -2,7 +2,7 @@
 title: Set3DTextLabelLOS
 sidebar_label: Set3DTextLabelLOS
 description: 设置3D文本标签视线检测功能
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

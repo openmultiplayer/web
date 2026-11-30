@@ -2,7 +2,7 @@
 title: NPC_MoveByPath
 sidebar_label: NPC_MoveByPath
 description: 使 NPC 沿预定义路径移动
-tags: ["npc", "移动", "路径"]
+tags: ["npc", "movement", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

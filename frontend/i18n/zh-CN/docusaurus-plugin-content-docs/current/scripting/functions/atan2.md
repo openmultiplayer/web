@@ -2,7 +2,7 @@
 title: atan2
 sidebar_label: atan2
 description: 计算多值反正切角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 :::warning

@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: 当滤镜脚本卸载时触发此回调
-tags: []
+tags: ["filterscript"]
 ---
 
 ## 描述

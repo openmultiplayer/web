@@ -2,7 +2,7 @@
 title: GetMaxPlayers
 sidebar_label: GetMaxPlayers
 description: 返回服务器配置中设置的最大玩家数量（由config.json决定）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

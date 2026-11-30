@@ -2,7 +2,7 @@
 title: IsValidPickup
 sidebar_label: IsValidPickup
 description: 检测拾取物是否有效。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: SetPickupVirtualWorld
 sidebar_label: SetPickupVirtualWorld
 description: 设置拾取物的虚拟世界ID。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

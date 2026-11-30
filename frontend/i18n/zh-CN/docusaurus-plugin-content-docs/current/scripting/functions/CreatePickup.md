@@ -2,7 +2,7 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: 创建可追踪的拾取物，功能类似AddStaticPickup但支持后续销毁和拾取检测。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 ## 描述

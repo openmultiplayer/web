@@ -1,6 +1,7 @@
 ---
 title: 菜单指南
 sidebar_label: 菜单指南
+tags: ["tutorial", "menu"]
 ---
 
 本简短教程将解释如何使用游戏的菜单系统。该菜单系统与 SA-MP 对话框不同，更贴近原版游戏的传统 UI 设计。

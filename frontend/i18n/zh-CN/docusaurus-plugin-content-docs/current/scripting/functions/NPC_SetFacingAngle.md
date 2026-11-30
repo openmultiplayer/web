@@ -2,7 +2,7 @@
 title: NPC_SetFacingAngle
 sidebar_label: NPC_SetFacingAngle
 description: 设置 NPC 的朝向角度。
-tags: ["npc", "角度", "旋转"]
+tags: ["npc", "angle", "rotation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,6 +2,7 @@
 title: 纹理文本尺寸
 sidebar_label: 纹理文本尺寸
 description: 纹理文本尺寸参数列表。
+tags: ["object", "material"]
 ---
 
 :::info

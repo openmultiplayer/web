@@ -2,7 +2,7 @@
 title: Set3DTextLabelDrawDistance
 sidebar_label: Set3DTextLabelDrawDistance
 description: 设置3D文本标签的可视距离
-tags: ["3d文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: GetVehicleMatrix
 sidebar_label: GetVehicleMatrix
 description: 获取车辆的实际旋转矩阵。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

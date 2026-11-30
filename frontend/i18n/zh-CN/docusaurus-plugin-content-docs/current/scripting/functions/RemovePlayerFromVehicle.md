@@ -2,7 +2,7 @@
 title: RemovePlayerFromVehicle
 sidebar_label: RemovePlayerFromVehicle
 description: 将玩家移出所在车辆。
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

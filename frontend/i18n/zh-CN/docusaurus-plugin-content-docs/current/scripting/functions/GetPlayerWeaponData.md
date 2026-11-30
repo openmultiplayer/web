@@ -2,7 +2,7 @@
 title: GetPlayerWeaponData
 sidebar_label: GetPlayerWeaponData
 description: 获取玩家指定武器槽的武器及弹药信息
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

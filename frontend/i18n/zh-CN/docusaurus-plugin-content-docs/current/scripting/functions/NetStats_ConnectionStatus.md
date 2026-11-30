@@ -2,7 +2,7 @@
 title: NetStats_ConnectionStatus
 sidebar_label: NetStats_ConnectionStatus
 description: 获取玩家当前连接状态
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

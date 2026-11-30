@@ -2,7 +2,7 @@
 title: 路径节点
 sidebar_label: 路径节点
 description: GTA SA 路径节点系统文档
-tags: ["节点", "路径", "ai", "导航", "车辆", "行人"]
+tags: ["node", "path", "navigation", "vehicle", "pedestrians"]
 ---
 
 :::info 来源归属

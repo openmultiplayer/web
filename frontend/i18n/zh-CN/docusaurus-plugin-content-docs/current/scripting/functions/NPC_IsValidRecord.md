@@ -2,7 +2,7 @@
 title: NPC_IsValidRecord
 sidebar_label: NPC_IsValidRecord
 description: 检查录制文件是否有效且已加载。
-tags: ["npc", "录制", "验证"]
+tags: ["npc", "recording", "validation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

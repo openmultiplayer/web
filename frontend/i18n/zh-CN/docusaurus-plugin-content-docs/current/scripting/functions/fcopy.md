@@ -2,7 +2,7 @@
 title: fcopy
 sidebar_label: fcopy
 description: 复制文件。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

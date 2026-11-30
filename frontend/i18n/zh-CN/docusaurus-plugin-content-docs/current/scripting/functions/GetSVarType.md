@@ -2,7 +2,7 @@
 title: GetSVarType
 sidebar_label: GetSVarType
 description: 获取服务器变量的类型（整型/浮点型/字符串型）
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 ## 描述

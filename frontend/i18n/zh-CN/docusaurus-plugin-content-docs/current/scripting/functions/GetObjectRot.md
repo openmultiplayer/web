@@ -2,7 +2,7 @@
 title: GetObjectRot
 sidebar_label: GetObjectRot
 description: 使用此函数获取物体当前的旋转角度
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

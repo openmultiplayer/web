@@ -2,7 +2,7 @@
 title: NPC_GetHealth
 sidebar_label: NPC_GetHealth
 description: 获取 NPC 的生命值。
-tags: ["npc", "生命值"]
+tags: ["npc", "health"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

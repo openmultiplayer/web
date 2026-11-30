@@ -2,7 +2,7 @@
 title: IsPlayerAdmin
 sidebar_label: IsPlayerAdmin
 description: 检查玩家是否以RCON管理员身份登录
-tags: ["玩家", "远程控制台", "管理"]
+tags: ["player", "rcon", "administration"]
 ---
 
 ## 描述

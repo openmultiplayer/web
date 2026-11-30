@@ -2,7 +2,7 @@
 title: GetPlayer3DTextLabelAttached
 sidebar_label: GetPlayer3DTextLabelAttached
 description: 获取玩家3D文本标签的附加数据
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 :::warning

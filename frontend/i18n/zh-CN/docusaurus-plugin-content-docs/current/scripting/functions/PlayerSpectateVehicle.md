@@ -2,7 +2,7 @@
 title: PlayerSpectateVehicle
 sidebar_label: PlayerSpectateVehicle
 description: 设置玩家观战指定车辆
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

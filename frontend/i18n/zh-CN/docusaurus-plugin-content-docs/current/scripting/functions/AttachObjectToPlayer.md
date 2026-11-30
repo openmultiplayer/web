@@ -2,7 +2,7 @@
 title: AttachObjectToPlayer
 sidebar_label: AttachObjectToPlayer
 description: 将物体附加到玩家身上。
-tags: ["物体", "玩家"]
+tags: ["object", "player"]
 ---
 
 ## 描述

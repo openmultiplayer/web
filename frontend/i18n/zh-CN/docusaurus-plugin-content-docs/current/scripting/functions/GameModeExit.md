@@ -2,7 +2,7 @@
 title: GameModeExit
 sidebar_label: GameModeExit
 description: 结束当前游戏模式。
-tags: []
+tags: ["gamemode"]
 ---
 
 ## 描述

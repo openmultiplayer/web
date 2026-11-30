@@ -2,7 +2,7 @@
 title: ispacked
 sidebar_label: ispacked
 description: 检查字符串是否已打包
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

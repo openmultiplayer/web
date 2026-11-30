@@ -2,7 +2,7 @@
 title: SetSVarString
 sidebar_label: SetSVarString
 description: 设置字符串型服务器变量。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7 R2' />

@@ -2,7 +2,7 @@
 title: NetStats_MessagesSent
 sidebar_label: NetStats_MessagesSent
 description: 获取服务器向玩家发送的消息数量
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

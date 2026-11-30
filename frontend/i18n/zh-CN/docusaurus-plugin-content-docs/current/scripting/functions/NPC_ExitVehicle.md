@@ -2,7 +2,7 @@
 title: NPC_ExitVehicle
 sidebar_label: NPC_ExitVehicle
 description: 使 NPC 退出其当前车辆。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

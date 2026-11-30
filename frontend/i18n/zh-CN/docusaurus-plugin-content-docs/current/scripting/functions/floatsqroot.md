@@ -2,7 +2,7 @@
 title: floatsqroot
 sidebar_label: floatsqroot
 description: 计算指定浮点数的平方根。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

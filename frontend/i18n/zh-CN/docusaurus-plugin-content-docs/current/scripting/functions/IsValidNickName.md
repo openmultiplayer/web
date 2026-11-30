@@ -2,7 +2,7 @@
 title: IsValidNickName
 sidebar_label: IsValidNickName
 description: 检测昵称是否符合规范。
-tags: []
+tags: ["player", "name", "validation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

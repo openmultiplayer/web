@@ -2,7 +2,7 @@
 title: Get3DTextLabelColour
 sidebar_label: Get3DTextLabelColour
 description: 获取3D文本标签颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

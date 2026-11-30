@@ -2,7 +2,7 @@
 title: ChatTextReplacementToggled
 sidebar_label: ChatTextReplacementToggled
 description: 检查聊天输入过滤功能是否启用
-tags: []
+tags: ["chat"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

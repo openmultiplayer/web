@@ -2,7 +2,7 @@
 title: PlayerHasClockEnabled
 sidebar_label: PlayerHasClockEnabled
 description: 检测玩家是否启用游戏内时钟
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

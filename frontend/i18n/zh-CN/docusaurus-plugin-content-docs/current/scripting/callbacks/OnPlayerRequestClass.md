@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: 当玩家在职业选择界面切换职业类别（或首次进入选择界面）时触发此回调函数。
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述

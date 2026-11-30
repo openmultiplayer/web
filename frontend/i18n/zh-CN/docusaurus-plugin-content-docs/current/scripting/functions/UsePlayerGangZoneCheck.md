@@ -2,7 +2,7 @@
 title: UsePlayerGangZoneCheck
 sidebar_label: UsePlayerGangZoneCheck
 description: 启用玩家进出区域时的回调触发
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

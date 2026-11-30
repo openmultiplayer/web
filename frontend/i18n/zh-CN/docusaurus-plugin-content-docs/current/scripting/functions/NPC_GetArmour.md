@@ -2,7 +2,7 @@
 title: NPC_GetArmour
 sidebar_label: NPC_GetArmour
 description: 获取 NPC 的护甲值。
-tags: ["npc", "生命值"]
+tags: ["npc", "health"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: SetPlayerTime
 sidebar_label: SetPlayerTime
 description: 设置玩家的游戏时间。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

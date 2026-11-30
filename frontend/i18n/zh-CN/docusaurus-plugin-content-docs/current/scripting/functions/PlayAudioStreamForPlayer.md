@@ -2,7 +2,7 @@
 title: PlayAudioStreamForPlayer
 sidebar_label: PlayAudioStreamForPlayer
 description: 为玩家播放音频流
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

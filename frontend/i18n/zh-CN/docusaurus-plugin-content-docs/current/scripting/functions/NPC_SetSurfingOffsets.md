@@ -2,7 +2,7 @@
 title: NPC_SetSurfingOffsets
 sidebar_label: NPC_SetSurfingOffsets
 description: 设置 NPC 的冲浪偏移。
-tags: ["npc", "冲浪"]
+tags: ["npc", "surfing"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

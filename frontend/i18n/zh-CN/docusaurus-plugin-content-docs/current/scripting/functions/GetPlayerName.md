@@ -2,7 +2,7 @@
 title: GetPlayerName
 sidebar_label: GetPlayerName
 description: 获取玩家的昵称
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

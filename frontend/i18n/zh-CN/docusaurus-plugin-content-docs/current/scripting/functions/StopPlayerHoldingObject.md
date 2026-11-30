@@ -2,7 +2,7 @@
 title: StopPlayerHoldingObject
 sidebar_label: StopPlayerHoldingObject
 description: 移除附加物体
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

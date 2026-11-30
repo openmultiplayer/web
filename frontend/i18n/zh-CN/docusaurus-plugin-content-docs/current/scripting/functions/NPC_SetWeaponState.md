@@ -2,7 +2,7 @@
 title: NPC_SetWeaponState
 sidebar_label: NPC_SetWeaponState
 description: 设置NPC的武器状态
-tags: ["npc", "武器", "状态"]
+tags: ["npc", "weapon", "state"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: GetPlayerCheckpoint
 sidebar_label: GetPlayerCheckpoint
 description: 获取玩家当前检查点的位置信息
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

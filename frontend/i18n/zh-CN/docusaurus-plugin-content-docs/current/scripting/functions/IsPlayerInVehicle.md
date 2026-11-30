@@ -2,7 +2,7 @@
 title: IsPlayerInVehicle
 sidebar_label: IsPlayerInVehicle
 description: 验证玩家是否乘坐于特定车辆实例
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

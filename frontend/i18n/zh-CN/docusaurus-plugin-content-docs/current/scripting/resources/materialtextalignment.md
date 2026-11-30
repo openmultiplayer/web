@@ -2,6 +2,7 @@
 title: 纹理文本对齐方式
 sidebar_label: 纹理文本对齐方式
 description: 纹理文本对齐方式列表。
+tags: ["object", "material"]
 ---
 
 :::info

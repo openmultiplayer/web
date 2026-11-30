@@ -2,7 +2,7 @@
 title: DisablePlayerCheckpoint
 sidebar_label: DisablePlayerCheckpoint
 description: 禁用（隐藏/销毁）玩家设置的检查点。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述

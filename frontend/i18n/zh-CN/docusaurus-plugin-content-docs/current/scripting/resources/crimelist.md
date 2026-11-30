@@ -2,6 +2,7 @@
 title: 犯罪类型清单
 sidebar_label: 犯罪类型清单
 description: 用于PlayCrimeReportForPlayer函数的犯罪类型清单
+tags: ["player", "sound"]
 ---
 
 :::info

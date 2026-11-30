@@ -2,7 +2,7 @@
 title: SendDeathMessageToPlayer
 sidebar_label: SendDeathMessageToPlayer
 description: 向指定玩家屏幕右侧的击杀信息栏添加死亡记录
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: 允许玩家通过图形界面编辑其专属物体的位置和旋转。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

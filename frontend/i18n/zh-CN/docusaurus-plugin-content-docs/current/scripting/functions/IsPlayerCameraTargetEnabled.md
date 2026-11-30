@@ -2,7 +2,7 @@
 title: IsPlayerCameraTargetEnabled
 sidebar_label: IsPlayerCameraTargetEnabled
 description: 检查玩家视角目标功能是否启用
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

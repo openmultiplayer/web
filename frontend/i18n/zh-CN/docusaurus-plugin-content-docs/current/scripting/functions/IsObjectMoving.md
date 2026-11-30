@@ -2,7 +2,7 @@
 title: IsObjectMoving
 sidebar_label: IsObjectMoving
 description: 检查指定物体是否处于移动状态
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

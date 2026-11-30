@@ -2,7 +2,7 @@
 title: NPC_IsMeleeAttacking
 sidebar_label: NPC_IsMeleeAttacking
 description: 检查 NPC 是否正在进行近战攻击。
-tags: ["npc", "近战攻击", "战斗风格"]
+tags: ["npc", "melee", "fighting"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

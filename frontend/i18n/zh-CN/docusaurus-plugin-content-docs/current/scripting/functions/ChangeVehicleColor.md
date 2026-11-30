@@ -2,7 +2,7 @@
 title: ChangeVehicleColor
 sidebar_label: ChangeVehicleColor
 description: 修改车辆的主色和副色
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

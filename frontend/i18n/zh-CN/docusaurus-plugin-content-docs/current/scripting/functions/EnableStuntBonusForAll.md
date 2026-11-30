@@ -2,7 +2,7 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: 为所有玩家启用或禁用特技奖励。
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 ## 描述

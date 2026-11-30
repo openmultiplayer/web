@@ -2,7 +2,7 @@
 title: NPC_SetWeaponShootTime
 sidebar_label: NPC_SetWeaponShootTime
 description: 设置 NPC 武器的射击间隔。
-tags: ["npc", "武器", "射击", "时间"]
+tags: ["npc", "weapon", "shooting", "time"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

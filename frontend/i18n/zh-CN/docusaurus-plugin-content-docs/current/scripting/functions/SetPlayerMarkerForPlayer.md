@@ -2,7 +2,7 @@
 title: SetPlayerMarkerForPlayer
 sidebar_label: SetPlayerMarkerForPlayer
 description: 为特定玩家修改另一玩家的名牌颜色与雷达标记颜色。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

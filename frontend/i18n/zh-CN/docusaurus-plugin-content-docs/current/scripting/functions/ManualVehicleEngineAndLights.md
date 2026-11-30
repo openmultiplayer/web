@@ -2,7 +2,7 @@
 title: ManualVehicleEngineAndLights
 sidebar_label: ManualVehicleEngineAndLights
 description: 启用脚本对车辆引擎和灯光的完全控制
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

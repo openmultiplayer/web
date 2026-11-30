@@ -2,7 +2,7 @@
 title: LinkVehicleToInterior
 sidebar_label: LinkVehicleToInterior
 description: 将车辆与指定室内空间绑定
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

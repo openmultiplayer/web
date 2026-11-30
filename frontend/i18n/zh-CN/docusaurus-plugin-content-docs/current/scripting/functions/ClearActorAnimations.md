@@ -2,7 +2,7 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: 清除演员当前应用的所有动画效果
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

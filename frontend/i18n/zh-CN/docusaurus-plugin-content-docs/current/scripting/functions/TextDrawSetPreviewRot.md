@@ -2,7 +2,7 @@
 title: TextDrawSetPreviewRot
 sidebar_label: TextDrawSetPreviewRot
 description: 设置3D模型预览文本绘图的旋转角度和缩放比例。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

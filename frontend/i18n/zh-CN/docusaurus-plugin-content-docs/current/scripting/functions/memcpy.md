@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: 将字节从一个位置复制到另一个位置
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

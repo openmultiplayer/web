@@ -2,7 +2,7 @@
 title: CreatePlayerObject
 sidebar_label: CreatePlayerObject
 description: 创建一个仅对单个玩家可见的物体。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

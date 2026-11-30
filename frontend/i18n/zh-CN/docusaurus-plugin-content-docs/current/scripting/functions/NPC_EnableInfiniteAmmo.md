@@ -2,7 +2,7 @@
 title: NPC_EnableInfiniteAmmo
 sidebar_label: NPC_EnableInfiniteAmmo
 description: 启用或禁用 NPC 的无限弹药。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

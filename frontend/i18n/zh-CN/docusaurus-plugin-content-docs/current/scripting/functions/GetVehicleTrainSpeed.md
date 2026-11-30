@@ -2,7 +2,7 @@
 title: GetVehicleTrainSpeed
 sidebar_label: GetVehicleTrainSpeed
 description: 获取列车的当前行驶速度。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

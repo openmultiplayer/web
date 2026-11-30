@@ -2,7 +2,7 @@
 title: DeleteSVar
 sidebar_label: DeleteSVar
 description: 删除先前设置的服务器变量。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 ## 描述

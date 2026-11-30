@@ -2,7 +2,7 @@
 title: GetPlayerColor
 sidebar_label: GetPlayerColor
 description: 获取玩家昵称颜色及雷达标记颜色
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

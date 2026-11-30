@@ -2,7 +2,7 @@
 title: NPC_IsValidPath
 sidebar_label: NPC_IsValidPath
 description: 检查路径 ID 是否有效且存在。
-tags: ["npc", "路径", "验证"]
+tags: ["npc", "path", "validation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

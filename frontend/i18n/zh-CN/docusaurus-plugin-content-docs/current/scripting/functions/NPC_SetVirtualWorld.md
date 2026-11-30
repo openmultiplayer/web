@@ -2,7 +2,7 @@
 title: NPC_SetVirtualWorld
 sidebar_label: NPC_SetVirtualWorld
 description: 设置 NPC 的虚拟世界。
-tags: ["npc", "虚拟世界", "维度"]
+tags: ["npc", "virtual world", "dimension"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

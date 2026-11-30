@@ -2,7 +2,7 @@
 title: GetVehicleSpawnInfo
 sidebar_label: GetVehicleSpawnInfo
 description: 获取车辆的生成位置与颜色参数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

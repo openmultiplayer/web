@@ -2,7 +2,7 @@
 title: argstr
 sidebar_label: argstr
 description: 通过参数名称获取字符串值
-tags: ["参数", "命令行参数"]
+tags: ["arguments", "args"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: IsPlayerConnected
 sidebar_label: IsPlayerConnected
 description: 检查玩家是否已连接
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

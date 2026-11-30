@@ -2,7 +2,7 @@
 title: NPC_GetWeaponSkillLevel
 sidebar_label: NPC_GetWeaponSkillLevel
 description: 获取NPC的武器技能等级
-tags: ["npc", "武器", "技能"]
+tags: ["npc", "weapon", "skill"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

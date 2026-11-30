@@ -2,7 +2,7 @@
 title: GetPlayerWeaponState
 sidebar_label: GetPlayerWeaponState
 description: 检查玩家武器的当前状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

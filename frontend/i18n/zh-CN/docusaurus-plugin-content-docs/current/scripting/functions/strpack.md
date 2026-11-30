@@ -2,7 +2,7 @@
 title: strpack
 sidebar_label: strpack
 description: 压缩字符串。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

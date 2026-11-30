@@ -2,7 +2,7 @@
 title: OnVehicleDamageStatusUpdate
 sidebar_label: OnVehicleDamageStatusUpdate
 description: 当车辆部件（车门/轮胎/面板/车灯）的损坏状态发生变更时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::tip

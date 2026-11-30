@@ -2,7 +2,7 @@
 title: NPC_PutInVehicle
 sidebar_label: NPC_PutInVehicle
 description: 将 NPC 放入车辆的指定座位。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

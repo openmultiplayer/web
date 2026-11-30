@@ -2,7 +2,7 @@
 title: SetVehicleZAngle
 sidebar_label: SetVehicleZAngle
 description: 设置车辆Z轴旋转角度（偏航角）。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

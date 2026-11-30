@@ -2,7 +2,7 @@
 title: uuencode
 sidebar_label: uuencode
 description: 将字符串编码为UU格式字符串。
-tags: ["字符串处理", "加密"]
+tags: ["string", "encryption"]
 ---
 
 ## 描述

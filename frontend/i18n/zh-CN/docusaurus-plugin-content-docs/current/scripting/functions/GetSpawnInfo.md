@@ -2,7 +2,7 @@
 title: GetSpawnInfo
 sidebar_label: GetSpawnInfo
 description: 获取玩家的当前重生数据，即下一次重生的位置信息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

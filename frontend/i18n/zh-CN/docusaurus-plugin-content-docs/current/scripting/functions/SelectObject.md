@@ -2,7 +2,7 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: 显示光标并允许玩家选取物体
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述

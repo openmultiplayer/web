@@ -2,7 +2,7 @@
 title: GetPlayerFacingAngle
 sidebar_label: GetPlayerFacingAngle
 description: 获取玩家当前朝向角度
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

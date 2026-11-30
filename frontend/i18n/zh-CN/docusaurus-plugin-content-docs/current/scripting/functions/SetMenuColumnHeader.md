@@ -2,7 +2,7 @@
 title: SetMenuColumnHeader
 sidebar_label: SetMenuColumnHeader
 description: 设置菜单列的标题。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

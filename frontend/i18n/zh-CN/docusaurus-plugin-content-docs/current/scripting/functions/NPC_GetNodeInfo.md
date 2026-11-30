@@ -2,7 +2,7 @@
 title: NPC_GetNodeInfo
 sidebar_label: NPC_GetNodeInfo
 description: 获取 NPC 节点的信息。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

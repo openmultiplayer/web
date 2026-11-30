@@ -2,7 +2,7 @@
 title: TextDrawHideForAll
 sidebar_label: TextDrawHideForAll
 description: 隐藏所有玩家可见的文本绘图
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

@@ -2,6 +2,7 @@
 title: 自动售货机
 sidebar_label: 自动售货机
 description: 所有自动售货机位置列表，玩家使用时需保持2单位距离内。
+tags: ["world"]
 ---
 
 :::info

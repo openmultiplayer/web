@@ -2,7 +2,7 @@
 title: OnPlayerPickupStreamOut
 sidebar_label: OnPlayerPickupStreamOut
 description: 当玩家专属拾取物流卸载时触发此回调函数
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />

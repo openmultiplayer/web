@@ -2,7 +2,7 @@
 title: IsObjectMaterialSlotUsed
 sidebar_label: IsObjectMaterialSlotUsed
 description: 检查物体材质槽位是否被使用
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

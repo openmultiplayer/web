@@ -2,7 +2,7 @@
 title: GetPlayerHealth
 sidebar_label: GetPlayerHealth
 description: 获取玩家当前生命值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_GetNodePointCount
 sidebar_label: NPC_GetNodePointCount
 description: 获取 NPC 节点中点的数量。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

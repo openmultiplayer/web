@@ -2,7 +2,7 @@
 title: IsPlayerGangZoneFlashing
 sidebar_label: IsPlayerGangZoneFlashing
 description: 检查玩家的私人帮派区域是否处于闪烁状态
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

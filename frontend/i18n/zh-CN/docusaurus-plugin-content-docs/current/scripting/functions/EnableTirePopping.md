@@ -2,7 +2,7 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: 通过此函数可以启用或禁用轮胎爆胎效果。
-tags: []
+tags: ["vehicle"]
 ---
 
 ## 描述

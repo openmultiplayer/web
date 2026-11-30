@@ -2,7 +2,7 @@
 title: GetPVarType
 sidebar_label: GetPVarType
 description: 获取玩家变量的数据类型（整型、浮点型或字符串）
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

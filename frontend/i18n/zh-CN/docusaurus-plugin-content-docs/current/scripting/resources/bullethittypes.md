@@ -1,6 +1,7 @@
 ---
 title: 子弹命中类型
 sidebar_label: 子弹命中类型
+tags: ["weapon", "shooting"]
 ---
 
 :::info

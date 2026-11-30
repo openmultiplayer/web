@@ -2,7 +2,7 @@
 title: GetPickupPos
 sidebar_label: GetPickupPos
 description: 获取拾取物的坐标
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

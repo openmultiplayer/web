@@ -2,7 +2,7 @@
 title: TextDrawAlignment
 sidebar_label: TextDrawAlignment
 description: 设置文本绘图中文字的对齐方式。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetTickCount
 sidebar_label: GetTickCount
 description: 返回一个每毫秒递增的数值。
-tags: ["时间"]
+tags: ["time"]
 ---
 
 ## 描述

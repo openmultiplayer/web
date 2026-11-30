@@ -2,7 +2,7 @@
 title: GameTextForAll
 sidebar_label: GameTextForAll
 description: 为所有玩家显示指定持续时间的'游戏文本'（屏幕文本）。
-tags: ["游戏文本"]
+tags: ["gametext"]
 ---
 
 ## 描述

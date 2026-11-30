@@ -2,7 +2,7 @@
 title: NPC_SetWeaponClipSize
 sidebar_label: NPC_SetWeaponClipSize
 description: 设置 NPC 武器的弹匣容量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: EditAttachedObject
 sidebar_label: EditAttachedObject
 description: 进入附加物体的编辑模式。
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: TextDrawDestroy
 sidebar_label: TextDrawDestroy
 description: 销毁先前创建的文本绘图。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

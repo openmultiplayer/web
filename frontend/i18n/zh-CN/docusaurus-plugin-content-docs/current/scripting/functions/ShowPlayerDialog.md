@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: 向玩家显示同步对话框（同一时间只能显示一个）。
-tags: ["玩家", "对话框"]
+tags: ["player", "dialog"]
 ---
 
 ## 描述

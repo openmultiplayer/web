@@ -2,7 +2,7 @@
 title: asin
 sidebar_label: asin
 description: 获取正弦值的反正弦角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述

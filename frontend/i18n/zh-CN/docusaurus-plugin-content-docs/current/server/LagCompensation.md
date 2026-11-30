@@ -2,6 +2,7 @@
 title: 延迟补偿机制
 sidebar_label: 延迟补偿机制
 description: 延迟补偿机制说明。
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 SA-MP 服务器默认启用子弹射击的延迟补偿机制。

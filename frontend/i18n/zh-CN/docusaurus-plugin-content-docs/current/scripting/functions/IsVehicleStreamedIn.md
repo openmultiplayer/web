@@ -2,7 +2,7 @@
 title: IsVehicleStreamedIn
 sidebar_label: IsVehicleStreamedIn
 description: 检测玩家是否加载了指定车辆
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

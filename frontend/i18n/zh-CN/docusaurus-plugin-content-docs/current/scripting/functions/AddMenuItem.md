@@ -2,7 +2,7 @@
 title: AddMenuItem
 sidebar_label: AddMenuItem
 description: 向指定菜单添加一个项目
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

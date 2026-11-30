@@ -2,6 +2,7 @@
 title: 声音ID列表
 sidebar_label: 声音ID列表
 description: PlayerPlaySound使用的声音ID列表
+tags: ["sound"]
 ---
 
 这里列出了所有[PlayerPlaySound](../functions/PlayerPlaySound)函数使用的声音 ID。

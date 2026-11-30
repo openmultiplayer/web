@@ -2,7 +2,7 @@
 title: NPC_DestroyPath
 sidebar_label: NPC_DestroyPath
 description: 销毁特定的 NPC 路径。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

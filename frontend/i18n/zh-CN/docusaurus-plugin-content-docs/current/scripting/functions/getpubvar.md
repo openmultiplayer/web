@@ -2,7 +2,7 @@
 title: getpubvar
 sidebar_label: getpubvar
 description: 获取当前脚本中的特定公共变量
-tags: ["核心", "公共变量"]
+tags: ["core", "pubvar", "public variable"]
 ---
 
 ## 描述

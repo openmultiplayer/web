@@ -2,7 +2,7 @@
 title: floatlog
 sidebar_label: floatlog
 description: 计算浮点数的对数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

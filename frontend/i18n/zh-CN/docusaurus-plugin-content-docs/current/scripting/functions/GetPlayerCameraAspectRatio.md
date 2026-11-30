@@ -2,7 +2,7 @@
 title: GetPlayerCameraAspectRatio
 sidebar_label: GetPlayerCameraAspectRatio
 description: 获取玩家视角的宽高比
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

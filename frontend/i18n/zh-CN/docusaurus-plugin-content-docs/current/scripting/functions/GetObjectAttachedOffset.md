@@ -2,7 +2,7 @@
 title: GetObjectAttachedOffset
 sidebar_label: GetObjectAttachedOffset
 description: 获取物体的附加偏移和旋转参数
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

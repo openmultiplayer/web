@@ -2,7 +2,7 @@
 title: TextDrawSetOutline
 sidebar_label: TextDrawSetOutline
 description: 设置文本绘图文本的描边粗细。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

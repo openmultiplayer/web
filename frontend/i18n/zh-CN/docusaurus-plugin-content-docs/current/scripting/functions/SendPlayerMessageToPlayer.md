@@ -2,7 +2,7 @@
 title: SendPlayerMessageToPlayer
 sidebar_label: SendPlayerMessageToPlayer
 description: 以玩家名义向指定玩家发送私聊消息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: IsValidPlayerGangZone
 sidebar_label: IsValidPlayerGangZone
 description: 检测玩家帮派区域有效性
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

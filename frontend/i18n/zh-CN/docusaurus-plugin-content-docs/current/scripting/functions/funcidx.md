@@ -2,7 +2,7 @@
 title: funcidx
 sidebar_label: funcidx
 description: 通过函数名获取公共函数的ID。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

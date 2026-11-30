@@ -2,7 +2,7 @@
 title: GetObjectMaterial
 sidebar_label: GetObjectMaterial
 description: 从物体的材质索引获取材质数据
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

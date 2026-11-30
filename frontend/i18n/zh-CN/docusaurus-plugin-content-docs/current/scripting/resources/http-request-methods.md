@@ -2,6 +2,7 @@
 title: HTTP请求方法
 sidebar_label: HTTP请求方法
 description: HTTP请求类型说明
+tags: ["http"]
 ---
 
 :::note

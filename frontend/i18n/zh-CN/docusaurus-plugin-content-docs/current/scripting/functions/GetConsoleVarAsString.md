@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: 获取控制台变量的字符串类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述

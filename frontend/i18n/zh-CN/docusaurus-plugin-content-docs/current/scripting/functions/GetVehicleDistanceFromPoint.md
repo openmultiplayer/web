@@ -2,7 +2,7 @@
 title: GetVehicleDistanceFromPoint
 sidebar_label: GetVehicleDistanceFromPoint
 description: 计算车辆与指定坐标点之间的距离（浮点型）
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

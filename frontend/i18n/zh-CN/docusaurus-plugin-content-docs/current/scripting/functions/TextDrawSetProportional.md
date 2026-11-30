@@ -2,7 +2,7 @@
 title: TextDrawSetProportional
 sidebar_label: TextDrawSetProportional
 description: 此函数用于将文本间距按比例缩放。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

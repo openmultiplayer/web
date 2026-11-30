@@ -2,7 +2,7 @@
 title: SetPlayerPickupVirtualWorld
 sidebar_label: SetPlayerPickupVirtualWorld
 description: 设置玩家专属拾取物的虚拟世界ID。
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

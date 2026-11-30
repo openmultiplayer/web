@@ -2,7 +2,7 @@
 title: IsMenuDisabled
 sidebar_label: IsMenuDisabled
 description: 检查菜单是否被禁用
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

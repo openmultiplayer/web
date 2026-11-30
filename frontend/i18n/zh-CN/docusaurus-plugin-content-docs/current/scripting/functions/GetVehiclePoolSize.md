@@ -2,7 +2,7 @@
 title: GetVehiclePoolSize
 sidebar_label: GetVehiclePoolSize
 description: 获取服务器当前使用的最大车辆ID。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

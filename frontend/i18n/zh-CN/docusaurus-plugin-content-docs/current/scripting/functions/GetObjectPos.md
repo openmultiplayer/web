@@ -2,7 +2,7 @@
 title: GetObjectPos
 sidebar_label: GetObjectPos
 description: 获取物体的当前位置
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

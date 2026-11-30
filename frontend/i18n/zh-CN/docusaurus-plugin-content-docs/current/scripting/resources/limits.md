@@ -2,7 +2,7 @@
 title: 限制
 sidebar_label: 限制
 description: 游戏/服务器施加的所有限制列表。
-tags: []
+tags: ["limits"]
 ---
 
 ## 游戏内实体

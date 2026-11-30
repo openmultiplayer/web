@@ -2,7 +2,7 @@
 title: GetPlayerWeather
 sidebar_label: GetPlayerWeather
 description: 获取玩家的天气ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

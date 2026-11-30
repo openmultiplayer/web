@@ -2,7 +2,7 @@
 title: SetPlayerPickupPos
 sidebar_label: SetPlayerPickupPos
 description: 设置玩家专属拾取物的位置。
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

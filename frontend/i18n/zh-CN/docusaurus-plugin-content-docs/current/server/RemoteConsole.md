@@ -2,6 +2,7 @@
 title: 远程控制台 (RCON)
 sidebar_label: 远程控制台 (RCON)
 description: 远程服务器管理。
+tags: ["server", "rcon", "administration"]
 ---
 
 **远程控制台**（RCON）是一个无需进入游戏即可管理服务器的命令行工具。自 0.3b 版本起，**RCON** 功能已从**服务器浏览器**中移除，需通过以下方式访问：

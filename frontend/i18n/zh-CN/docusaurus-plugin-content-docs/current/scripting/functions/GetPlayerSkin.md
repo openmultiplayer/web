@@ -2,7 +2,7 @@
 title: GetPlayerSkin
 sidebar_label: GetPlayerSkin
 description: 获取玩家的皮肤ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

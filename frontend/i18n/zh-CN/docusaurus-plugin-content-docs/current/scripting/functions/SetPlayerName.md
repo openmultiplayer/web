@@ -2,7 +2,7 @@
 title: SetPlayerName
 sidebar_label: SetPlayerName
 description: 设置玩家的昵称
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

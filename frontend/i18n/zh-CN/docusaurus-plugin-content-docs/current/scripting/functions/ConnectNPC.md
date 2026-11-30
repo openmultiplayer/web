@@ -2,7 +2,7 @@
 title: ConnectNPC
 sidebar_label: ConnectNPC
 description: 连接一个NPC到服务器
-tags: ["NPC"]
+tags: ["npc"]
 ---
 
 :::warning

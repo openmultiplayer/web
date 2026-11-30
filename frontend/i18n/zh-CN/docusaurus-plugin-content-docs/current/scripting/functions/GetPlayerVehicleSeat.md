@@ -2,7 +2,7 @@
 title: GetPlayerVehicleSeat
 sidebar_label: GetPlayerVehicleSeat
 description: 获取玩家所在的车辆座位号
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

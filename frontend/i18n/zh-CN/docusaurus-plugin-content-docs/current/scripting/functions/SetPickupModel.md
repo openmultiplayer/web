@@ -2,7 +2,7 @@
 title: SetPickupModel
 sidebar_label: SetPickupModel
 description: 设置拾取物的模型。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

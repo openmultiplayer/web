@@ -2,7 +2,7 @@
 title: GetPVarNameAtIndex
 sidebar_label: GetPVarNameAtIndex
 description: 通过索引获取玩家变量的名称
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

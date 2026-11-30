@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: 在指定坐标位置创建爆炸效果。
-tags: []
+tags: ["explosion"]
 ---
 
 ## 描述

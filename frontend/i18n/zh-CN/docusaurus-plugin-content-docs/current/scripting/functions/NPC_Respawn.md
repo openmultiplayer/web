@@ -2,7 +2,7 @@
 title: NPC_Respawn
 sidebar_label: NPC_Respawn
 description: 让 NPC 重生到其出生位置，重置其状态。
-tags: ["npc", "出生", "重生"]
+tags: ["npc", "spawn", "respawn"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

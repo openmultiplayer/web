@@ -2,7 +2,7 @@
 title: OnRconLoginAttempt
 sidebar_label: OnRconLoginAttempt
 description: 当玩家尝试在游戏中登录RCON时触发此回调函数（无论成功与否）。
-tags: ["远程控制台", "管理"]
+tags: ["rcon", "administration"]
 ---
 
 ## 描述

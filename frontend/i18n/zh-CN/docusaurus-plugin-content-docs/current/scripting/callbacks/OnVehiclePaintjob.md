@@ -2,7 +2,7 @@
 title: OnVehiclePaintjob
 sidebar_label: OnVehiclePaintjob
 description: 当玩家在改装店预览车辆涂装时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

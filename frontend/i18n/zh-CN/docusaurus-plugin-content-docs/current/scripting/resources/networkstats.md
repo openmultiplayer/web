@@ -2,7 +2,7 @@
 title: 网络状态
 sidebar_label: 网络状态
 description: 连接服务器时按住F5键显示的网络状态信息。
-tags: []
+tags: ["network monitoring"]
 ---
 
 | 数据                                                     | **说明**                                                                                |

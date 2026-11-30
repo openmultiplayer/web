@@ -2,7 +2,7 @@
 title: GetPlayerPickupType
 sidebar_label: GetPlayerPickupType
 description: 获取玩家拾取物的类型
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

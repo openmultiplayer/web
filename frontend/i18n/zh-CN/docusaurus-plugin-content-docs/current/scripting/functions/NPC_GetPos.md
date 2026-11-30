@@ -2,7 +2,7 @@
 title: NPC_GetPos
 sidebar_label: NPC_GetPos
 description: 获取 NPC 的位置。
-tags: ["npc", "位置"]
+tags: ["npc", "position"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

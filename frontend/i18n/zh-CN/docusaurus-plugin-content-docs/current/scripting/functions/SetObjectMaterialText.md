@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: 用文本替换物体的材质纹理。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

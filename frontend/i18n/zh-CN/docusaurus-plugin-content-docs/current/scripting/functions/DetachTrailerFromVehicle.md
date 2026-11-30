@@ -2,7 +2,7 @@
 title: DetachTrailerFromVehicle
 sidebar_label: DetachTrailerFromVehicle
 description: 断开车辆与其拖车之间的连接（如果存在）。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

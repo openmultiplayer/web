@@ -2,7 +2,7 @@
 title: NPC_Kill
 sidebar_label: NPC_Kill
 description: 使用特定武器/原因杀死NPC
-tags: ["npc", "死亡", "杀死"]
+tags: ["npc", "death", "kill"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

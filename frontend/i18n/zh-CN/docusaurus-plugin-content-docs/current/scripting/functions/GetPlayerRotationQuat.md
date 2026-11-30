@@ -2,7 +2,7 @@
 title: GetPlayerRotationQuat
 sidebar_label: GetPlayerRotationQuat
 description: 以四元数形式获取玩家三维旋转参数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

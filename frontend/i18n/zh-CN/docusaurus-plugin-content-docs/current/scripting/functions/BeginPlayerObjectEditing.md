@@ -2,7 +2,7 @@
 title: BeginPlayerObjectEditing
 sidebar_label: BeginPlayerObjectEditing
 description: 允许玩家通过图形用户界面（GUI）使用鼠标编辑玩家物体（位置和旋转）。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_IsShooting
 sidebar_label: NPC_IsShooting
 description: 检查 NPC 是否正在射击。
-tags: ["npc", "武器", "射击"]
+tags: ["npc", "weapon", "shooting"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

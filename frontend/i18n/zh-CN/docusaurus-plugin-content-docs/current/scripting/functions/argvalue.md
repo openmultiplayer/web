@@ -2,7 +2,7 @@
 title: argvalue
 sidebar_label: argvalue
 description: 获取命令行参数的数值类型值
-tags: ["参数", "命令行参数"]
+tags: ["arguments", "args"]
 ---
 
 ## 描述

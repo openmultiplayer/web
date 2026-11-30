@@ -2,7 +2,7 @@
 title: NPC_IsMoving
 sidebar_label: NPC_IsMoving
 description: 检查 NPC 当前是否正在移动。
-tags: ["npc", "移动"]
+tags: ["npc", "movement"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

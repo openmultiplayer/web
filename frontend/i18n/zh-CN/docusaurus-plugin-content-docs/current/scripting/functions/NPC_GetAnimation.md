@@ -2,7 +2,7 @@
 title: NPC_GetAnimation
 sidebar_label: NPC_GetAnimation
 description: 获取 NPC 的当前动画数据。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

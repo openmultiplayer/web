@@ -2,7 +2,7 @@
 title: GetVehiclePos
 sidebar_label: GetVehiclePos
 description: 获取车辆的坐标位置。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

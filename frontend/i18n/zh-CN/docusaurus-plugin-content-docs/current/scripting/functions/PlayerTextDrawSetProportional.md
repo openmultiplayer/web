@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetProportional
 sidebar_label: PlayerTextDrawSetProportional
 description: 按比例缩放玩家文本绘图的字符间距
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_GetVehicle
 sidebar_label: NPC_GetVehicle
 description: 获取 NPC 当前乘坐的车辆ID。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

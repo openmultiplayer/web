@@ -2,7 +2,7 @@
 title: OnPlayerDeath
 sidebar_label: OnPlayerDeath
 description: 当玩家死亡时触发此回调（自杀或被其他玩家击杀）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

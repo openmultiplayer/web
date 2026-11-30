@@ -1,6 +1,7 @@
 ---
 title: 身体部位
 sidebar_label: 身体部位
+tags: ["player", "damage"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: NPC_GetVehicleTrainSpeed
 sidebar_label: NPC_GetVehicleTrainSpeed
 description: 获取 NPC 驾驶的火车的速度。
-tags: ["npc", "车辆", "火车"]
+tags: ["npc", "vehicle", "train"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

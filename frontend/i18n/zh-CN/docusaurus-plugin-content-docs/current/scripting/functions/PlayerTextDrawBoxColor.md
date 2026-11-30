@@ -2,7 +2,7 @@
 title: PlayerTextDrawBoxColor
 sidebar_label: PlayerTextDrawBoxColor
 description: 设置玩家文本绘图方框的颜色（需启用PlayerTextDrawUseBox）。
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

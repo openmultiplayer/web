@@ -2,7 +2,7 @@
 title: SetPlayerPos
 sidebar_label: SetPlayerPos
 description: 设置玩家的位置。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

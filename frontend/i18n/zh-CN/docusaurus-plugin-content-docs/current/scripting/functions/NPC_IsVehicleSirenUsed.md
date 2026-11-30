@@ -2,7 +2,7 @@
 title: NPC_IsVehicleSirenUsed
 sidebar_label: NPC_IsVehicleSirenUsed
 description: 检查 NPC 是否正在使用车辆警报器。
-tags: ["npc", "车辆", "警报器"]
+tags: ["npc", "vehicle", "siren"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

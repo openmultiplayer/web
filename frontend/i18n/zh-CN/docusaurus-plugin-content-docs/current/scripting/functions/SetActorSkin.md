@@ -2,7 +2,7 @@
 title: SetActorSkin
 sidebar_label: SetActorSkin
 description: 设置演员的皮肤。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_SetAngleToPos
 sidebar_label: NPC_SetAngleToPos
 description: 旋转NPC，使其朝向特定的世界坐标位置。
-tags: ["npc", "角度", "位置"]
+tags: ["npc", "angle", "position"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

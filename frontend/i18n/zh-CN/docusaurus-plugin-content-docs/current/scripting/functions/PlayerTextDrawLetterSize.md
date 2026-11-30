@@ -2,7 +2,7 @@
 title: PlayerTextDrawLetterSize
 sidebar_label: PlayerTextDrawLetterSize
 description: 设置玩家文本绘图的字符尺寸
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

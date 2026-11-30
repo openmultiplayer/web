@@ -1,6 +1,7 @@
 ---
 title: 骨骼ID
 sidebar_label: 骨骼ID
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

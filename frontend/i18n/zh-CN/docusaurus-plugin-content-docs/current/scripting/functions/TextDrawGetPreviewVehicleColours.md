@@ -2,7 +2,7 @@
 title: TextDrawGetPreviewVehicleColours
 sidebar_label: TextDrawGetPreviewVehicleColours
 description: 获取3D预览文本绘图的车辆配色方案
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

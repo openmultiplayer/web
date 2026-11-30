@@ -2,7 +2,7 @@
 title: TogglePlayerSpectating
 sidebar_label: TogglePlayerSpectating
 description: 切换玩家观察者模式状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

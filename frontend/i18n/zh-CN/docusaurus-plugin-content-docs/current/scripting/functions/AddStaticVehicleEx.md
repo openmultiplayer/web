@@ -2,7 +2,7 @@
 title: AddStaticVehicleEx
 sidebar_label: AddStaticVehicleEx
 description: 在游戏模式中添加可自定义重生时间的静态车辆（模型会预加载给玩家）
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetPlayerRaceCheckpoint
 sidebar_label: SetPlayerRaceCheckpoint
 description: 创建竞速检查点。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 ## 描述

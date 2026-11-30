@@ -2,7 +2,7 @@
 title: TextDrawGetShadow
 sidebar_label: TextDrawGetShadow
 description: 获取文本绘图阴影尺寸
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: GetPlayerVehicleID
 sidebar_label: GetPlayerVehicleID
 description: 获取玩家当前所在的车辆ID
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

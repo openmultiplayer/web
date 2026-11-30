@@ -2,7 +2,7 @@
 title: NPC_GetRot
 sidebar_label: NPC_GetRot
 description: 获取 NPC 的旋转角度。
-tags: ["npc", "旋转"]
+tags: ["npc", "rotation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

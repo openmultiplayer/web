@@ -2,7 +2,7 @@
 title: fexist
 sidebar_label: fexist
 description: 检查指定文件是否存在于scriptfiles目录中。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

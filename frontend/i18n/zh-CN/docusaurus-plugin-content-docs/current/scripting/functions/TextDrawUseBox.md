@@ -2,7 +2,7 @@
 title: TextDrawUseBox
 sidebar_label: TextDrawUseBox
 description: 切换文本框显示状态
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

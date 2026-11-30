@@ -2,7 +2,7 @@
 title: heapspace
 sidebar_label: heapspace
 description: 返回堆/栈内存的可用空间（单位：字节）。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

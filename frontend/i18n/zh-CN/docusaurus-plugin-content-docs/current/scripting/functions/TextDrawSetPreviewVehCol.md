@@ -2,7 +2,7 @@
 title: TextDrawSetPreviewVehCol
 sidebar_label: TextDrawSetPreviewVehCol
 description: 若在3D预览文本绘图中使用车辆模型，此函数用于设置该车辆的两个颜色值。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

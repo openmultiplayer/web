@@ -2,7 +2,7 @@
 title: RemoveVehicleComponent
 sidebar_label: RemoveVehicleComponent
 description: 移除车辆的组件
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

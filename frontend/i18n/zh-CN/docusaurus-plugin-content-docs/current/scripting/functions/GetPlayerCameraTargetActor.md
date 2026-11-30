@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetActor
 sidebar_label: GetPlayerCameraTargetActor
 description: 允许你获取玩家当前正在注视的演员（若有）的ID。
-tags: ["玩家", "视角", "演员"]
+tags: ["player", "camera", "actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

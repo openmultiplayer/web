@@ -2,7 +2,7 @@
 title: GetPlayerPickupModel
 sidebar_label: GetPlayerPickupModel
 description: 获取玩家拾取物的模型ID
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

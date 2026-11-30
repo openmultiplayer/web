@@ -2,7 +2,7 @@
 title: GetPVarFloat
 sidebar_label: GetPVarFloat
 description: 获取玩家变量的浮点数值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: OnPlayerClickTextDraw
 sidebar_label: OnPlayerClickTextDraw
 description: 当玩家点击文本绘图或按ESC键取消选择模式时触发此回调
-tags: ["玩家", "文本绘图"]
+tags: ["player", "textdraw"]
 ---
 
 ## 描述

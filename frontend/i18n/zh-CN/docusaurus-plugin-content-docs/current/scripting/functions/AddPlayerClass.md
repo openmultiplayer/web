@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: 添加玩家职业到职业选择系统
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述

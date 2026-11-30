@@ -2,7 +2,7 @@
 title: SetPlayerSkin
 sidebar_label: SetPlayerSkin
 description: 设置玩家的皮肤（角色模型）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NetStats_PacketLossPercent
 sidebar_label: NetStats_PacketLossPercent
 description: 获取玩家网络丢包百分比
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: ShowPickupForPlayer
 sidebar_label: ShowPickupForPlayer
 description: 为特定玩家显示一个拾取物。
-tags: ["玩家", "拾取物"]
+tags: ["player", "pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

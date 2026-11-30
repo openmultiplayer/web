@@ -2,6 +2,7 @@
 title: "脚本编写: 标签"
 sidebar_label: "脚本编写: 标签"
 description: "关于标签（Tags）的指南，这是Pawn语言中一种类类型特性，为处理不同用途的值提供安全机制。"
+tags: ["pawn", "language"]
 ---
 
 ## 引言

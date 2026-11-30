@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: 为演员应用指定的动画效果
-tags: ["演员", "动画"]
+tags: ["actor", "animation"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

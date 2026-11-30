@@ -2,6 +2,7 @@
 title: 损坏状态
 sidebar_label: 损坏状态
 description: 车辆损坏状态信息及代码示例
+tags: ["vehicle", "damage"]
 ---
 
 :::note

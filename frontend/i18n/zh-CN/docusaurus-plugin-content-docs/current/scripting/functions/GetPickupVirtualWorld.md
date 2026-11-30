@@ -2,7 +2,7 @@
 title: GetPickupVirtualWorld
 sidebar_label: GetPickupVirtualWorld
 description: 获取拾取物所属的虚拟世界ID
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

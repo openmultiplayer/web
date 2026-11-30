@@ -2,7 +2,7 @@
 title: GetPlayerSpectateID
 sidebar_label: GetPlayerSpectateID
 description: 获取玩家正在观战的目标ID（玩家或车辆）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

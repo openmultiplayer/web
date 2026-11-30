@@ -2,7 +2,7 @@
 title: 术语表
 sidebar_label: 术语表
 description: 核心术语解释
-tags: []
+tags: ["glossary"]
 ---
 
 ## 脚本编写

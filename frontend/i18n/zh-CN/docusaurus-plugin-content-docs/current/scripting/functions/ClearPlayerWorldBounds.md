@@ -2,7 +2,7 @@
 title: ClearPlayerWorldBounds
 sidebar_label: ClearPlayerWorldBounds
 description: 重置玩家的世界边界至默认状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

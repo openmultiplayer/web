@@ -2,7 +2,7 @@
 title: OnPlayerClickPlayerTextDraw
 sidebar_label: OnPlayerClickPlayerTextDraw
 description: 当玩家点击个人文本绘图时触发此回调
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

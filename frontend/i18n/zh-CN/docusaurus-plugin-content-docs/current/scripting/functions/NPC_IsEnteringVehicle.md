@@ -2,7 +2,7 @@
 title: NPC_IsEnteringVehicle
 sidebar_label: NPC_IsEnteringVehicle
 description: 检查 NPC 是否正在进入车辆。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

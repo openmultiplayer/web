@@ -2,7 +2,7 @@
 title: NPC_ResumePlayingNode
 sidebar_label: NPC_ResumePlayingNode
 description: 恢复 NPC 的暂停节点导航。
-tags: ["npc", "节点"]
+tags: ["npc", "node"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

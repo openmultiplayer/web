@@ -2,7 +2,7 @@
 title: NetStats_GetIpPort
 sidebar_label: NetStats_GetIpPort
 description: 获取玩家IP地址与端口号
-tags: ["网络监控", "IP地址"]
+tags: ["network monitoring", "ip address"]
 ---
 
 ## 描述

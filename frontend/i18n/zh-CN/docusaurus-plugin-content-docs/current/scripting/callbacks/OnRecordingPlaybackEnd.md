@@ -2,7 +2,7 @@
 title: OnRecordingPlaybackEnd
 sidebar_label: OnRecordingPlaybackEnd
 description: 当使用StartRecordingPlayback回放的录制文件结束时触发此回调函数。
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 ## 描述

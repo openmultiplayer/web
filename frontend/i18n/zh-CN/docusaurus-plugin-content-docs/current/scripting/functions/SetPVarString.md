@@ -2,7 +2,7 @@
 title: SetPVarString
 sidebar_label: SetPVarString
 description: 将字符串保存到玩家变量中。
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

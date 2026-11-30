@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetObject
 sidebar_label: GetPlayerCameraTargetObject
 description: 获取玩家当前正在注视的物体ID
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

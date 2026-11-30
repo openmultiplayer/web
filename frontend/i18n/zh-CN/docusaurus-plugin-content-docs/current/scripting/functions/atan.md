@@ -2,7 +2,7 @@
 title: atan
 sidebar_label: atan
 description: 计算单值反正切角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述

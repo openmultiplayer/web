@@ -2,7 +2,7 @@
 title: GetPlayerTargetActor
 sidebar_label: GetPlayerTargetActor
 description: 获取指定玩家正在瞄准的演员ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

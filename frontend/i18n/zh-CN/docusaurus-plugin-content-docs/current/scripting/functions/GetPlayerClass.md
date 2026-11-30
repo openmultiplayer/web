@@ -2,7 +2,7 @@
 title: GetPlayerClass
 sidebar_label: GetPlayerClass
 description: 获取职业配置数据
-tags: ["职业"]
+tags: ["class"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: TextDrawSetShadow
 sidebar_label: TextDrawSetShadow
 description: 设置文本绘图中文本阴影的大小。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

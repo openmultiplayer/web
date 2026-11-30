@@ -2,7 +2,7 @@
 title: IsPlayerControllable
 sidebar_label: IsPlayerControllable
 description: 检查玩家是否可被控制
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

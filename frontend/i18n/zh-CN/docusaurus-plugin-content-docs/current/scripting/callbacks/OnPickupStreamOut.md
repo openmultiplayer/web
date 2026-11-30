@@ -2,7 +2,7 @@
 title: OnPickupStreamOut
 sidebar_label: OnPickupStreamOut
 description: 当拾取物离开玩家的可视范围时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />

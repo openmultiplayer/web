@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: 根据动画索引获取对应的动画库名称和动画名称。
-tags: []
+tags: ["animation"]
 ---
 
 ## 描述

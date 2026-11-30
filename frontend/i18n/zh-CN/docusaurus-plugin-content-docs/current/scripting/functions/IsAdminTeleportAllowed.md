@@ -2,7 +2,7 @@
 title: IsAdminTeleportAllowed
 sidebar_label: IsAdminTeleportAllowed
 description: 检查是否允许远程控制台管理员通过右键点击地图传送
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

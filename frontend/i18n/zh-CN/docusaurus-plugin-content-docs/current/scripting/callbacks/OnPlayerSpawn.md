@@ -2,7 +2,7 @@
 title: OnPlayerSpawn
 sidebar_label: OnPlayerSpawn
 description: 当玩家生成时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

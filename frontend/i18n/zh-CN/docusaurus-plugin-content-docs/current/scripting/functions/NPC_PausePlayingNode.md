@@ -2,7 +2,7 @@
 title: NPC_PausePlayingNode
 sidebar_label: NPC_PausePlayingNode
 description: 暂停 NPC 的节点导航。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

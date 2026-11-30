@@ -2,7 +2,7 @@
 title: OnPlayerClickPlayerGangZone
 sidebar_label: OnPlayerClickPlayerGangZone
 description: 当玩家在暂停菜单地图上右键点击个人帮派区域时触发此回调
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

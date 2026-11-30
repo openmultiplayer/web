@@ -2,7 +2,7 @@
 title: GangZoneFlashForAll
 sidebar_label: GangZoneFlashForAll
 description: 为所有玩家闪烁显示帮派区域。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述

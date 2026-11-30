@@ -2,7 +2,7 @@
 title: NPC_SetVelocity
 sidebar_label: NPC_SetVelocity
 description: 设置NPC的速度
-tags: ["npc", "速度", "移动"]
+tags: ["npc", "velocity", "movement"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

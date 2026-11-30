@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: 当玩家响应通过ShowPlayerDialog显示的对话框时触发此回调。
-tags: ["对话框"]
+tags: ["dialog"]
 ---
 
 ## 描述

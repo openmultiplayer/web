@@ -2,7 +2,7 @@
 title: GetPlayerAnimationIndex
 sidebar_label: GetPlayerAnimationIndex
 description: 获取玩家当前播放的动画索引
-tags: ["玩家", "动画"]
+tags: ["player", "animation"]
 ---
 
 ## 描述

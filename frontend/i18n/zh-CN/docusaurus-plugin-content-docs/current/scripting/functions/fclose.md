@@ -2,7 +2,7 @@
 title: fclose
 sidebar_label: fclose
 description: 关闭一个文件。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

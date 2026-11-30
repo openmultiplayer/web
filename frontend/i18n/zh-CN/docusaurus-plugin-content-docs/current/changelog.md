@@ -2,6 +2,7 @@
 title: 更新日志
 sidebar_label: 更新日志
 description: open.mp开发进度与更新日志。
+tags: ["changelog"]
 ---
 
 ## **[v1.5.8.3079](https://github.com/openmultiplayer/open.mp/releases/tag/v1.5.8.3079) (最新版)**

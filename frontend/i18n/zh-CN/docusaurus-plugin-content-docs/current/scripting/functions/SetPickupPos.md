@@ -2,7 +2,7 @@
 title: SetPickupPos
 sidebar_label: SetPickupPos
 description: 设置拾取物的位置
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

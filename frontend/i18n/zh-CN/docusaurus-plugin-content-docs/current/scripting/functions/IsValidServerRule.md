@@ -2,7 +2,7 @@
 title: IsValidServerRule
 sidebar_label: IsValidServerRule
 description: 检测服务器规则有效性
-tags: ["规则"]
+tags: ["rule"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

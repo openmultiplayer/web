@@ -2,7 +2,7 @@
 title: TextDrawBackgroundColour
 sidebar_label: TextDrawBackgroundColour
 description: 设置文本绘图的背景颜色（轮廓/阴影颜色，非文本框颜色）。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

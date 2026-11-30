@@ -2,7 +2,7 @@
 title: AddCharModel
 sidebar_label: AddCharModel
 description: 添加可供下载的新自定义角色模型
-tags: ["自定义皮肤", "角色模型"]
+tags: ["custom skin", "char model"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.DL R1' />

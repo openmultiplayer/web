@@ -2,7 +2,7 @@
 title: getproperty
 sidebar_label: getproperty
 description: 从内存中获取特定属性，返回的字符串为打包格式
-tags: ["核心", "属性"]
+tags: ["core", "property"]
 ---
 
 ## 描述

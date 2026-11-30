@@ -2,7 +2,7 @@
 title: OnPlayerUpdate
 sidebar_label: OnPlayerUpdate
 description: 当客户端/玩家向服务器发送状态更新时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_GetEnteringVehicleSeat
 sidebar_label: NPC_GetEnteringVehicleSeat
 description: 获取 NPC 在车辆中正在进入的座位。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

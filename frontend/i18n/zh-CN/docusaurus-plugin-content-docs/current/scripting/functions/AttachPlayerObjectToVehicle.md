@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToVehicle
 sidebar_label: AttachPlayerObjectToVehicle
 description: 将玩家物体附加到车辆上。
-tags: ["玩家", "物体", "玩家物体", "车辆"]
+tags: ["player", "object", "playerobject", "vehicle"]
 ---
 
 ## 描述

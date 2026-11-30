@@ -2,7 +2,7 @@
 title: CreateExplosionForPlayer
 sidebar_label: CreateExplosionForPlayer
 description: 为指定玩家创建仅其可见的爆炸效果。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

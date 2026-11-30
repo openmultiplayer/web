@@ -2,7 +2,7 @@
 title: GetVehicleLastDriver
 sidebar_label: GetVehicleLastDriver
 description: 获取车辆的最后驾驶员。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

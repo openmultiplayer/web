@@ -2,7 +2,7 @@
 title: IsPickupStreamedIn
 sidebar_label: IsPickupStreamedIn
 description: 检查指定拾取物是否已为玩家流加载
-tags: ["玩家", "拾取物"]
+tags: ["player", "pickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,6 +2,7 @@
 title: 安装
 sidebar_label: 安装
 description: 将游戏模式从 SA:MP 服务器迁移至 open.mp 服务器的指南。
+tags: ["server", "installation", "migration"]
 ---
 
 **本教程适用于需要将游戏模式从 SA:MP 服务器迁移至 open.mp 服务器的开发者**

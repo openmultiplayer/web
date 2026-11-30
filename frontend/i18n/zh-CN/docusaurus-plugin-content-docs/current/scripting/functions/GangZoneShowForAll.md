@@ -2,7 +2,7 @@
 title: GangZoneShowForAll
 sidebar_label: GangZoneShowForAll
 description: 为所有玩家显示指定颜色的帮派区域。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述

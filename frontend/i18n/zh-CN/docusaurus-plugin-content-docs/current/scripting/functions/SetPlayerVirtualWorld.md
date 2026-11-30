@@ -2,7 +2,7 @@
 title: SetPlayerVirtualWorld
 sidebar_label: SetPlayerVirtualWorld
 description: 设置玩家所在的虚拟世界。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,6 +2,7 @@
 title: 地图图标样式
 sidebar_label: 地图图标样式
 description: 可用的地图图标样式列表
+tags: ["map icon"]
 ---
 
 :::info

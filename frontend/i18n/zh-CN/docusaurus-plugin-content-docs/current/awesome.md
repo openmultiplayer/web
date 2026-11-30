@@ -2,6 +2,7 @@
 title: 推荐清单
 sidebar_label: 推荐清单
 description: 精心整理的实用工具、库、游戏模式、滤镜脚本和插件列表，用于SA-MP/open.mp开发。
+tags: ["community", "resources"]
 ---
 
 ## 工具

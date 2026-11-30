@@ -2,7 +2,7 @@
 title: IsActorInvulnerable
 sidebar_label: IsActorInvulnerable
 description: 检查演员是否处于无敌状态
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

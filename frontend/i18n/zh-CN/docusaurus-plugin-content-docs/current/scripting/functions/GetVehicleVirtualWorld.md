@@ -2,7 +2,7 @@
 title: GetVehicleVirtualWorld
 sidebar_label: GetVehicleVirtualWorld
 description: 获取车辆所在的虚拟世界编号。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,6 +2,7 @@
 title: 文件模式
 sidebar_label: 文件模式
 description: 文件打开模式说明
+tags: ["file management"]
 ---
 
 :::note

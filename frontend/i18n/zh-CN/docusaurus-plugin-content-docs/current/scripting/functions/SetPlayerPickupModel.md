@@ -2,7 +2,7 @@
 title: SetPlayerPickupModel
 sidebar_label: SetPlayerPickupModel
 description: 设置玩家拾取物的模型。
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_GetWeaponClipSize
 sidebar_label: NPC_GetWeaponClipSize
 description: 获取 NPC 武器的弹夹容量设置。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

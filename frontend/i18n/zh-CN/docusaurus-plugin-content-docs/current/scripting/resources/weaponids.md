@@ -1,6 +1,7 @@
 ---
 title: 武器ID
 sidebar_label: 武器ID
+tags: ["weapon"]
 ---
 
 :::info

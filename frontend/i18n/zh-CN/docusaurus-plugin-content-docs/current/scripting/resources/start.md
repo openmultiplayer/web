@@ -2,6 +2,7 @@
 title: 脚本基础
 sidebar_label: 脚本基础
 description: 一份简短教程，引导你了解Pawn语言及SA-MP/open.mp API的基础知识。
+tags: ["getting started", "pawn"]
 ---
 
 以下是一个可实现的最基础脚本示例：

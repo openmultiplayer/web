@@ -2,7 +2,7 @@
 title: SetPlayerSkillLevel
 sidebar_label: SetPlayerSkillLevel
 description: 设置玩家特定武器类型的技能等级。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

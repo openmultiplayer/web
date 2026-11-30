@@ -2,6 +2,7 @@
 title: config.json
 sidebar_label: config.json
 description: open.mp 服务器配置文件。
+tags: ["server", "configuration"]
 ---
 
 ## 描述

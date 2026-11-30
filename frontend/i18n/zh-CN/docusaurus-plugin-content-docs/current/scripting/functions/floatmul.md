@@ -2,7 +2,7 @@
 title: floatmul
 sidebar_label: floatmul
 description: 将两个浮点数相乘。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

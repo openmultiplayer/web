@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: 当玩家完成物体编辑时（通过BeginObjectEditing/BeginPlayerObjectEditing）会触发此回调函数。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述

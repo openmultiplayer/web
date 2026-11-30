@@ -2,7 +2,7 @@
 title: SetPlayerAttachedObject
 sidebar_label: SetPlayerAttachedObject
 description: 将物体附加到玩家指定骨骼上。
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetObjectsDefaultCameraCol
 sidebar_label: SetObjectsDefaultCameraCol
 description: 设置新创建物体的默认视角碰撞状态
-tags: ["物体", "视角"]
+tags: ["object", "camera"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

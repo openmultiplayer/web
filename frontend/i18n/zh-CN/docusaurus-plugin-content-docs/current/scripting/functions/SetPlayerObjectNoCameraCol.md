@@ -2,7 +2,7 @@
 title: SetPlayerObjectNoCameraCol
 sidebar_label: SetPlayerObjectNoCameraCol
 description: 切换玩家物体的视角碰撞状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

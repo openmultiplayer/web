@@ -2,6 +2,7 @@
 title: open.mp 新增函数
 sidebar_label: open.mp 新增函数
 description: open.mp 新增函数与回调说明。
+tags: ["server", "migration"]
 ---
 
 本文档完整收录 open.mp 版本新增的所有函数与回调

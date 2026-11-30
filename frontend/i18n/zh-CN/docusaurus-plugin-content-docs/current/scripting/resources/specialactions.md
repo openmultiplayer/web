@@ -2,7 +2,7 @@
 title: 特殊动作
 sidebar_label: 特殊动作
 description: 包含所有玩家特殊动作的列表，适用于GetPlayerSpecialAction和SetPlayerSpecialAction函数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 本页整理了[GetPlayerSpecialAction](../functions/GetPlayerSpecialAction)和[SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)函数使用的所有玩家特殊动作。这两个页面都包含如何使用下列参数的示例。

@@ -2,7 +2,7 @@
 title: existproperty
 sidebar_label: existproperty
 description: 检查属性是否存在。
-tags: ["核心", "属性"]
+tags: ["core", "property"]
 ---
 
 ## 描述

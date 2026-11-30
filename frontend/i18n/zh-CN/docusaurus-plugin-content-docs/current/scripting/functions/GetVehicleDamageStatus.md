@@ -2,7 +2,7 @@
 title: GetVehicleDamageStatus
 sidebar_label: GetVehicleDamageStatus
 description: 获取车辆的损坏状态信息
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::tip

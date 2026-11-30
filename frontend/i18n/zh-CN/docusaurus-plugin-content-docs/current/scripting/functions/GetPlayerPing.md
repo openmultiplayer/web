@@ -2,7 +2,7 @@
 title: GetPlayerPing
 sidebar_label: GetPlayerPing
 description: 获取玩家的网络延迟（Ping）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

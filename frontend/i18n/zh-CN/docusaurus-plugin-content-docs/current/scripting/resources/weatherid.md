@@ -1,6 +1,7 @@
 ---
 title: 天气ID列表
 sidebar_label: 天气ID列表
+tags: ["world", "weather"]
 ---
 
 [SetWeather](../functions/SetWeather) 和 [SetPlayerWeather](../functions/SetPlayerWeather) 函数使用的天气 ID 列表。

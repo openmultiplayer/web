@@ -2,7 +2,7 @@
 title: strfind
 sidebar_label: strfind
 description: 在字符串中搜索子字符串。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

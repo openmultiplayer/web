@@ -2,7 +2,7 @@
 title: TextDrawGetString
 sidebar_label: TextDrawGetString
 description: 获取文本绘图的文字内容
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

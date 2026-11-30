@@ -2,7 +2,7 @@
 title: GetVehicleHealth
 sidebar_label: GetVehicleHealth
 description: 获取车辆的健康值
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

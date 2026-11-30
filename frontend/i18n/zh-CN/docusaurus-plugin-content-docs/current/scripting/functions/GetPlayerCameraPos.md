@@ -2,7 +2,7 @@
 title: GetPlayerCameraPos
 sidebar_label: GetPlayerCameraPos
 description: 获取玩家视角的三维坐标位置
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

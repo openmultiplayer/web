@@ -2,7 +2,7 @@
 title: DisableMenuRow
 sidebar_label: DisableMenuRow
 description: 为所有玩家禁用菜单中的特定行。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

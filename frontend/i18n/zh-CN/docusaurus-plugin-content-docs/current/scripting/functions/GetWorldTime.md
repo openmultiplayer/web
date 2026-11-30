@@ -2,7 +2,7 @@
 title: GetWorldTime
 sidebar_label: GetWorldTime
 description: 获取当前世界时间。
-tags: ["世界时间"]
+tags: ["worldtime"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

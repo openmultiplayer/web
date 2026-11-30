@@ -2,7 +2,7 @@
 title: NPC_SetSpecialAction
 sidebar_label: NPC_SetSpecialAction
 description: 设置 NPC 的特殊动作状态，如坐下、吸烟、饮酒等。
-tags: ["npc", "动作", "特殊"]
+tags: ["npc", "action", "special"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

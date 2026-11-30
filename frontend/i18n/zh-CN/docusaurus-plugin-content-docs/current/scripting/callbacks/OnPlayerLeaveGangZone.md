@@ -2,7 +2,7 @@
 title: OnPlayerLeaveGangZone
 sidebar_label: OnPlayerLeaveGangZone
 description: 当玩家离开帮派区域时触发此回调函数
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />

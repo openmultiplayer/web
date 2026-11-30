@@ -2,7 +2,7 @@
 title: IsValidVehicle
 sidebar_label: IsValidVehicle
 description: 检测车辆是否已创建
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::note

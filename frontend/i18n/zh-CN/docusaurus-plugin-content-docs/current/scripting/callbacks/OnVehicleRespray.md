@@ -2,7 +2,7 @@
 title: OnVehicleRespray
 sidebar_label: OnVehicleRespray
 description: 当玩家离开改装店时触发此回调函数，即使颜色未发生变更。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

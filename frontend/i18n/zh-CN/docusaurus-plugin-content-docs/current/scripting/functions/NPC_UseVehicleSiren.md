@@ -2,7 +2,7 @@
 title: NPC_UseVehicleSiren
 sidebar_label: NPC_UseVehicleSiren
 description: 让 NPC 使用或停止使用车辆警报器。
-tags: ["npc", "车辆", "警报器"]
+tags: ["npc", "vehicle", "siren"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

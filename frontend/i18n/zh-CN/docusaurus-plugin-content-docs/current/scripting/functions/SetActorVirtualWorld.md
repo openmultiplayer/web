@@ -2,7 +2,7 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: 设置演员的虚拟世界。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

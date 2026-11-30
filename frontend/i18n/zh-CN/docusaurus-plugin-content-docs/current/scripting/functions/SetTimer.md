@@ -2,7 +2,7 @@
 title: SetTimer
 sidebar_label: SetTimer
 description: 设置定时器在指定时间后调用函数。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 ## 描述

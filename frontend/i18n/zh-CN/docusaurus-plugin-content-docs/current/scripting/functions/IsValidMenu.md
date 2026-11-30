@@ -2,7 +2,7 @@
 title: IsValidMenu
 sidebar_label: IsValidMenu
 description: 检测菜单ID是否有效。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述

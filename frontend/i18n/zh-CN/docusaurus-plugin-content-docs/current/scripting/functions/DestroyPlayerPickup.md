@@ -2,7 +2,7 @@
 title: DestroyPlayerPickup
 sidebar_label: DestroyPlayerPickup
 description: 销毁通过 CreatePlayerPickup 创建的玩家专属拾取物。
-tags: ["玩家", "拾取物", "玩家拾取物"]
+tags: ["player", "pickup", "playerpickup"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -1,6 +1,7 @@
 ---
 title: 改装插槽
 sidebar_label: 改装插槽
+tags: ["vehicle", "component"]
 ---
 
 :::info

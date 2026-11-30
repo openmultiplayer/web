@@ -2,7 +2,7 @@
 title: OnNPCWeaponShot
 sidebar_label: OnNPCWeaponShot
 description: 当 NPC 开火时调用此回调。
-tags: ["npc", "武器", "射击"]
+tags: ["npc", "weapon", "shooting"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />

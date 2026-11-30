@@ -2,6 +2,7 @@
 title: 车辆组件ID
 sidebar_label: 车辆组件ID
 description: 关于车辆组件ID、模型名称、部件、类型、支持车辆及价格的信息。
+tags: ["vehicle", "component"]
 ---
 
 | ID   | 模型名称       | 部件     | 类型                | 支持车辆                   | 价格  |

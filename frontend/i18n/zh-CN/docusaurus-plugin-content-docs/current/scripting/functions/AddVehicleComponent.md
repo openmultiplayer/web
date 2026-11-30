@@ -2,7 +2,7 @@
 title: AddVehicleComponent
 sidebar_label: AddVehicleComponent
 description: 为车辆添加一个「组件」（通常称为「改装件」）
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: floatabs
 sidebar_label: floatabs
 description: 返回浮点数的绝对值。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: HideGameTextForAll
 sidebar_label: HideGameTextForAll
 description: 隐藏所有玩家的指定样式游戏文本。
-tags: ["玩家", "游戏文本"]
+tags: ["player", "gametext"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

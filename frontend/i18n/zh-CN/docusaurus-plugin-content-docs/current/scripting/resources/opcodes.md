@@ -2,7 +2,7 @@
 title: 操作码
 sidebar_label: 操作码
 description: SendClientCheck的动作ID
-tags: []
+tags: ["anti-cheat"]
 ---
 
 :::note

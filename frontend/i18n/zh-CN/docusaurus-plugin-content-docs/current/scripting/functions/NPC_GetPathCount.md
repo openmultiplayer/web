@@ -2,7 +2,7 @@
 title: NPC_GetPathCount
 sidebar_label: NPC_GetPathCount
 description: 获取服务器上 NPC 路径的总数。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

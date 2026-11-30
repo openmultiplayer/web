@@ -2,7 +2,7 @@
 title: NPC_GetInterior
 sidebar_label: NPC_GetInterior
 description: 获取 NPC 的室内场景ID。
-tags: ["npc", "室内场景"]
+tags: ["npc", "interior"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

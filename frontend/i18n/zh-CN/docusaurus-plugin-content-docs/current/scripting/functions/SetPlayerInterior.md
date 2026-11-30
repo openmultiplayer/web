@@ -2,7 +2,7 @@
 title: SetPlayerInterior
 sidebar_label: SetPlayerInterior
 description: 设置玩家的室内场景。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

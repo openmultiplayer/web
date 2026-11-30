@@ -2,7 +2,7 @@
 title: OnPlayerExitVehicle
 sidebar_label: OnPlayerExitVehicle
 description: 当玩家开始退出车辆时触发此回调函数。
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

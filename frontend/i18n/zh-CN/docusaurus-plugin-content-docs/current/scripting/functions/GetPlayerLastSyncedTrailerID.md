@@ -2,7 +2,7 @@
 title: GetPlayerLastSyncedTrailerID
 sidebar_label: GetPlayerLastSyncedTrailerID
 description: 获取玩家最后同步的拖车ID
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

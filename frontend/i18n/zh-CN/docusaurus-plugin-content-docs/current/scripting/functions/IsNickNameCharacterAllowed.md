@@ -2,7 +2,7 @@
 title: IsNickNameCharacterAllowed
 sidebar_label: IsNickNameCharacterAllowed
 description: 检查字符是否允许在昵称中使用
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

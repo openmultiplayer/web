@@ -2,7 +2,7 @@
 title: IsValidGangZone
 sidebar_label: IsValidGangZone
 description: 检测帮派区域是否有效。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

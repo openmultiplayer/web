@@ -2,7 +2,7 @@
 title: OnPlayerEnterCheckpoint
 sidebar_label: OnPlayerEnterCheckpoint
 description: 当玩家进入为其设置的检查点时触发此回调函数。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述

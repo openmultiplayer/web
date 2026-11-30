@@ -2,7 +2,7 @@
 title: SetPlayerChatBubble
 sidebar_label: SetPlayerChatBubble
 description: 在玩家名牌上方创建聊天气泡。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

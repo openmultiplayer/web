@@ -2,7 +2,7 @@
 title: SetPlayerAmmo
 sidebar_label: SetPlayerAmmo
 description: 设置玩家武器的弹药量。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

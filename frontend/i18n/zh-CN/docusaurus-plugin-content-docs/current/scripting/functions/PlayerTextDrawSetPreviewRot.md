@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetPreviewRot
 sidebar_label: PlayerTextDrawSetPreviewRot
 description: 设置3D模型预览玩家文本绘图的旋转和缩放参数
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

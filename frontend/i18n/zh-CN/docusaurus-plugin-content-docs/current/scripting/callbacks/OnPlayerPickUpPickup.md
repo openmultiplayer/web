@@ -2,7 +2,7 @@
 title: OnPlayerPickUpPickup
 sidebar_label: OnPlayerPickUpPickup
 description: 当玩家拾取通过CreatePickup创建的拾取物时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

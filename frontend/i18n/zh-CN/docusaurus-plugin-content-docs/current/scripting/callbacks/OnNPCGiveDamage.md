@@ -2,7 +2,7 @@
 title: OnNPCGiveDamage
 sidebar_label: OnNPCGiveDamage
 description: 当 NPC 对玩家造成伤害时调用此回调。
-tags: ["npc", "伤害"]
+tags: ["npc", "damage"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />

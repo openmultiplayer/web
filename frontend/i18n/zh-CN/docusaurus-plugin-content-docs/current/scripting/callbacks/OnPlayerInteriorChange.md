@@ -2,7 +2,7 @@
 title: OnPlayerInteriorChange
 sidebar_label: OnPlayerInteriorChange
 description: 当玩家切换室内区域时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

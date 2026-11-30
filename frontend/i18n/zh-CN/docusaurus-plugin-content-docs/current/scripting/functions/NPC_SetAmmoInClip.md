@@ -2,7 +2,7 @@
 title: NPC_SetAmmoInClip
 sidebar_label: NPC_SetAmmoInClip
 description: 设置 NPC 武器弹匣中的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

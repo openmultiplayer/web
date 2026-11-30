@@ -2,7 +2,7 @@
 title: TextDrawSetSelectable
 sidebar_label: TextDrawSetSelectable
 description: 设置文本绘图是否可被选中（点击）。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

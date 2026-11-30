@@ -2,7 +2,7 @@
 title: NPC_GetFacingAngle
 sidebar_label: NPC_GetFacingAngle
 description: 获取 NPC 的朝向角度。
-tags: ["npc", "角度"]
+tags: ["npc", "angle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

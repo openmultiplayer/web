@@ -2,7 +2,7 @@
 title: NPC_SetWeaponReloadTime
 sidebar_label: NPC_SetWeaponReloadTime
 description: 设置 NPC 武器的重新装填时间。
-tags: ["npc", "武器", "换弹", "时间"]
+tags: ["npc", "weapon", "reload", "time"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

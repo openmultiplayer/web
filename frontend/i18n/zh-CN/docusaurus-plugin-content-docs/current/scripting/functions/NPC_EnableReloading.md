@@ -2,7 +2,7 @@
 title: NPC_EnableReloading
 sidebar_label: NPC_EnableReloading
 description: 启用或禁用 NPC 的自动重新装弹。
-tags: ["npc", "武器", "换弹"]
+tags: ["npc", "weapon", "reload"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: OnUnoccupiedVehicleUpdate
 sidebar_label: OnUnoccupiedVehicleUpdate
 description: 当玩家的客户端同步未驾驶车辆的位置时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetPlayerMoney
 sidebar_label: GetPlayerMoney
 description: 获取玩家当前持有的金钱数额
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

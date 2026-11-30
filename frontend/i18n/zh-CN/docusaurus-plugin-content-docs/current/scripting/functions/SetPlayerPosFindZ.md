@@ -2,7 +2,7 @@
 title: SetPlayerPosFindZ
 sidebar_label: SetPlayerPosFindZ
 description: 设置玩家坐标并自动寻找地面高度。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

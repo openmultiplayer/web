@@ -2,7 +2,7 @@
 title: ToggleVehicleSirenEnabled
 sidebar_label: ToggleVehicleSirenEnabled
 description: 切换车辆警报器的启用状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

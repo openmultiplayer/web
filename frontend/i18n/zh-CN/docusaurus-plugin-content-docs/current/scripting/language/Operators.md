@@ -1,6 +1,7 @@
 ---
 title: "关键字：操作符"
 sidebar_label: "关键字：操作符"
+tags: ["pawn", "language"]
 ---
 
 ## `char`

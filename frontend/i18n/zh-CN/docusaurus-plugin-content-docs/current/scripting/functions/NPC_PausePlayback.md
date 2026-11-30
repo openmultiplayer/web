@@ -2,7 +2,7 @@
 title: NPC_PausePlayback
 sidebar_label: NPC_PausePlayback
 description: 暂停或恢复 NPC 的录制回放。
-tags: ["npc", "录制", "回放"]
+tags: ["npc", "recording", "playback"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

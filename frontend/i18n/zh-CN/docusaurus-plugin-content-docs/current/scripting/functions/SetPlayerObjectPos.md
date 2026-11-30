@@ -2,7 +2,7 @@
 title: SetPlayerObjectPos
 sidebar_label: SetPlayerObjectPos
 description: 设置玩家物体到指定坐标位置。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

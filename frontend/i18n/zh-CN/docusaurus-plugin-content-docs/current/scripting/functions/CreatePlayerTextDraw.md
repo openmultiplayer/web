@@ -2,7 +2,7 @@
 title: CreatePlayerTextDraw
 sidebar_label: CreatePlayerTextDraw
 description: 为单个玩家创建文本绘图，用于规避全局文本绘图数量限制。
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

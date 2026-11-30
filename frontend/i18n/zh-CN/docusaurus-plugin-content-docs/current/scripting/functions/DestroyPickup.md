@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: 销毁通过 CreatePickup 创建的拾取物。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 ## 描述

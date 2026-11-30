@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: 在游戏中添加一个静态拾取物
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 ## 描述

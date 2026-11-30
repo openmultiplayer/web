@@ -2,7 +2,7 @@
 title: RemoveBuildingForPlayer
 sidebar_label: RemoveBuildingForPlayer
 description: 为单个玩家在指定范围内移除圣安地列斯的标准模型。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

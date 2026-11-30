@@ -2,7 +2,7 @@
 title: fgetchar
 sidebar_label: fgetchar
 description: 从文件中读取单个字符。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

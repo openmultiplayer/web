@@ -2,7 +2,7 @@
 title: floatpower
 sidebar_label: floatpower
 description: 对给定数值进行幂运算。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

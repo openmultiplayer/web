@@ -2,7 +2,7 @@
 title: SendPlayerMessageToAll
 sidebar_label: SendPlayerMessageToAll
 description: 以玩家名义向服务器全体玩家发送仿冒消息
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

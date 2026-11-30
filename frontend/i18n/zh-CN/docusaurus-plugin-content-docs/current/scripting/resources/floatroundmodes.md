@@ -2,6 +2,7 @@
 title: 浮点数舍入模式
 sidebar_label: 浮点数舍入模式
 description: floatround函数使用的舍入模式说明
+tags: ["math", "floating-point"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: SetVehicleParamsEx
 sidebar_label: SetVehicleParamsEx
 description: 为所有玩家设置车辆的参数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

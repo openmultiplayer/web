@@ -2,7 +2,7 @@
 title: SendClientCheck
 sidebar_label: SendClientCheck
 description: 在客户端执行内存检查
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## 描述

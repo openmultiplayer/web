@@ -2,7 +2,7 @@
 title: IsPlayerObjectMaterialSlotUsed
 sidebar_label: IsPlayerObjectMaterialSlotUsed
 description: 检测玩家物体材质槽位是否被使用
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

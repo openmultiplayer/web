@@ -2,7 +2,7 @@
 title: GetPlayerRaceCheckpoint
 sidebar_label: GetPlayerRaceCheckpoint
 description: 获取玩家当前竞速检查点的位置信息
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

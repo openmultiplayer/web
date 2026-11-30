@@ -2,7 +2,7 @@
 title: GetPlayerCameraUpVector
 sidebar_label: GetPlayerCameraUpVector
 description: 此函数用于获取玩家视角垂直方向向量，即指向屏幕顶部中间的坐标向量
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

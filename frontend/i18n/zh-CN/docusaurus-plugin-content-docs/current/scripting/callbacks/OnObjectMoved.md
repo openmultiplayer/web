@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: 当物体通过MoveObject移动并停止时触发此回调
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

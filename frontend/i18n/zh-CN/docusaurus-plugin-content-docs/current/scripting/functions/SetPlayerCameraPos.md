@@ -2,7 +2,7 @@
 title: SetPlayerCameraPos
 sidebar_label: SetPlayerCameraPos
 description: 设置玩家的视角到指定位置
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

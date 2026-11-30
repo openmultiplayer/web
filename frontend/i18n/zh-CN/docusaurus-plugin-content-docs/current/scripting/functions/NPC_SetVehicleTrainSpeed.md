@@ -2,7 +2,7 @@
 title: NPC_SetVehicleTrainSpeed
 sidebar_label: NPC_SetVehicleTrainSpeed
 description: 设置 NPC 火车的速度。
-tags: ["npc", "车辆", "火车", "速度"]
+tags: ["npc", "vehicle", "train", "speed"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

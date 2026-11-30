@@ -2,7 +2,7 @@
 title: NPC_GetVehicleHydraThrusters
 sidebar_label: NPC_GetVehicleHydraThrusters
 description: 获取 NPC 的九头蛇战机推进器方向。
-tags: ["npc", "车辆", "九头蛇战机"]
+tags: ["npc", "vehicle", "hydra"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

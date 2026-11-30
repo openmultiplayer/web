@@ -2,7 +2,7 @@
 title: GetWeaponSlot
 sidebar_label: GetWeaponSlot
 description: 获取武器的槽位编号。
-tags: ["武器"]
+tags: ["weapon"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

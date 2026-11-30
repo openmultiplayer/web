@@ -2,7 +2,7 @@
 title: swapchars
 sidebar_label: swapchars
 description: 交换变量中的字节顺序。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

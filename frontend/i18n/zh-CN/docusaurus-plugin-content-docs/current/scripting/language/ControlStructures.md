@@ -2,6 +2,7 @@
 title: 控制结构
 sidebar_label: 控制结构
 description: Pawn语言中的控制结构概述
+tags: ["pawn", "language"]
 ---
 
 ## 条件语句

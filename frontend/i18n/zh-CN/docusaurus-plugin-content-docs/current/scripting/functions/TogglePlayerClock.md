@@ -2,7 +2,7 @@
 title: TogglePlayerClock
 sidebar_label: TogglePlayerClock
 description: 切换指定玩家的游戏内时钟显示（位于右上角）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

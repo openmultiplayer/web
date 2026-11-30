@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: 从字符串中提取指定范围的字符
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

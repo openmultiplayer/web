@@ -2,7 +2,7 @@
 title: GivePlayerMoney
 sidebar_label: GivePlayerMoney
 description: 给予或扣除玩家的资金。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

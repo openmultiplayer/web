@@ -2,7 +2,7 @@
 title: NPC_Move
 sidebar_label: NPC_Move
 description: 让 NPC 移动到指定位置。
-tags: ["npc", "移动"]
+tags: ["npc", "movement"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

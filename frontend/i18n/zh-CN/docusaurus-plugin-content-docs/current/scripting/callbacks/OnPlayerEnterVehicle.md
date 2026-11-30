@@ -2,7 +2,7 @@
 title: OnPlayerEnterVehicle
 sidebar_label: OnPlayerEnterVehicle
 description: 当玩家开始进入车辆时触发此回调函数（此时玩家尚未完全进入车辆）。
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

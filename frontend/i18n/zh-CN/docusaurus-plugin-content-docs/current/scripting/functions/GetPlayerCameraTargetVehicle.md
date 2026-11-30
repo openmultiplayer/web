@@ -2,7 +2,7 @@
 title: GetPlayerCameraTargetVehicle
 sidebar_label: GetPlayerCameraTargetVehicle
 description: 获取玩家当前正在注视的车辆ID
-tags: ["玩家", "车辆", "视角"]
+tags: ["player", "vehicle", "camera"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

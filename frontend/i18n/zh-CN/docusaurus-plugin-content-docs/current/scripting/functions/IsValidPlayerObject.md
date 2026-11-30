@@ -2,7 +2,7 @@
 title: IsValidPlayerObject
 sidebar_label: IsValidPlayerObject
 description: 检测玩家专属物体有效性
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

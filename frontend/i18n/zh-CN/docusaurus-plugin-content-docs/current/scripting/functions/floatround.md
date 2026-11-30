@@ -2,7 +2,7 @@
 title: floatround
 sidebar_label: floatround
 description: 将浮点数四舍五入为整数值。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述

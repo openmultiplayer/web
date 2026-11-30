@@ -2,7 +2,7 @@
 title: TextDrawCreate
 sidebar_label: TextDrawCreate
 description: 创建文本绘图
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

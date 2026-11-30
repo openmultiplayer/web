@@ -2,7 +2,7 @@
 title: Get3DTextLabelColor
 sidebar_label: Get3DTextLabelColor
 description: 获取3D文本标签颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 :::warning

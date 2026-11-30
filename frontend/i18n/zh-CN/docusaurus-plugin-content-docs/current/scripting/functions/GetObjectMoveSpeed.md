@@ -2,7 +2,7 @@
 title: GetObjectMoveSpeed
 sidebar_label: GetObjectMoveSpeed
 description: 获取物体的移动速度
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

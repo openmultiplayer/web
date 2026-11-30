@@ -2,7 +2,7 @@
 title: GetPlayerDrunkLevel
 sidebar_label: GetPlayerDrunkLevel
 description: 检测玩家当前的醉酒等级
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

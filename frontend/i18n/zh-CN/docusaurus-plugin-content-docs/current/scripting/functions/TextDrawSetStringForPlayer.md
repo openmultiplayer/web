@@ -2,7 +2,7 @@
 title: TextDrawSetStringForPlayer
 sidebar_label: TextDrawSetStringForPlayer
 description: 为特定玩家更改文本绘图中的文字内容
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,6 +2,7 @@
 title: 皮肤
 sidebar_label: 皮肤
 description: 本页面包含 SA-MP 中所有可用皮肤。
+tags: ["skin"]
 ---
 
 import SkinBrowser from "@site/src/components/SkinBrowser";

@@ -2,7 +2,7 @@
 title: GetPlayerCameraFrontVector
 sidebar_label: GetPlayerCameraFrontVector
 description: 此函数将返回玩家当前在三维空间中的瞄准方向坐标，该坐标相对于视角位置，具体位置信息请参见[GetPlayerCameraPos](GetPlayerCameraPos)。
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

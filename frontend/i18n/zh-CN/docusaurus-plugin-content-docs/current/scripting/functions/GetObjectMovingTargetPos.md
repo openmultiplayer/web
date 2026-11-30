@@ -2,7 +2,7 @@
 title: GetObjectMovingTargetPos
 sidebar_label: GetObjectMovingTargetPos
 description: 获取物体的移动目标位置
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

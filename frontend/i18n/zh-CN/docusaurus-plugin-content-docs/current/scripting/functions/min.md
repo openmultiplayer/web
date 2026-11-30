@@ -2,7 +2,7 @@
 title: min
 sidebar_label: min
 description: 返回两个数值中的较小者
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

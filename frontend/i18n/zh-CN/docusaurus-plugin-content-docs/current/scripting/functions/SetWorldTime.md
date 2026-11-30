@@ -2,7 +2,7 @@
 title: SetWorldTime
 sidebar_label: SetWorldTime
 description: 为所有玩家设置世界时间至指定小时。
-tags: ["世界时间"]
+tags: ["worldtime"]
 ---
 
 ## 描述

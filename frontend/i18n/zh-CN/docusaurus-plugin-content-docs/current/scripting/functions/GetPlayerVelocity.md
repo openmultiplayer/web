@@ -2,7 +2,7 @@
 title: GetPlayerVelocity
 sidebar_label: GetPlayerVelocity
 description: 获取玩家在X/Y/Z轴上的运动速度
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

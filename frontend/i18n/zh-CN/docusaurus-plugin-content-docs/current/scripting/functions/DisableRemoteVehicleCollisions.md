@@ -2,7 +2,7 @@
 title: DisableRemoteVehicleCollisions
 sidebar_label: DisableRemoteVehicleCollisions
 description: 禁用玩家已占用车辆之间的碰撞。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

@@ -2,6 +2,7 @@
 title: 原版车辆颜色
 sidebar_label: 原版车辆颜色
 description: 单人模式中所有车辆的原版颜色配置列表。
+tags: ["vehicle", "color"]
 ---
 
 以下是单人模式中各类型车辆使用的原版颜色组合。

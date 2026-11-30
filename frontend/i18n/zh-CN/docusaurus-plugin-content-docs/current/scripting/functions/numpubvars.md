@@ -2,7 +2,7 @@
 title: numpubvars
 sidebar_label: numpubvars
 description: 统计脚本中公共变量的数量
-tags: ["核心", "公共变量"]
+tags: ["core", "pubvar", "public variable"]
 ---
 
 ## 描述

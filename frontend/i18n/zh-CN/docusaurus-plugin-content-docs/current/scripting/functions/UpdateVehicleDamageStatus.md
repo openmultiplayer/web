@@ -2,7 +2,7 @@
 title: UpdateVehicleDamageStatus
 sidebar_label: UpdateVehicleDamageStatus
 description: 设置车辆的各类视觉损坏状态，包括爆胎、车灯破损和车身面板损伤。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::tip

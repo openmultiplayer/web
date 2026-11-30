@@ -2,7 +2,7 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: 获取服务器整型变量的值
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning

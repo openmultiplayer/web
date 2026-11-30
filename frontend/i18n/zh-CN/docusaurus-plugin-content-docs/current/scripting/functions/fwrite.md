@@ -2,7 +2,7 @@
 title: fwrite
 sidebar_label: fwrite
 description: 向文件写入文本内容。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

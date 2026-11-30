@@ -2,7 +2,7 @@
 title: NPC_SetAngleToPlayer
 sidebar_label: NPC_SetAngleToPlayer
 description: 使一个NPC朝向特定的玩家旋转。
-tags: ["npc", "角度", "玩家"]
+tags: ["npc", "angle", "player"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />

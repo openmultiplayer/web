@@ -2,7 +2,7 @@
 title: GivePlayerWeapon
 sidebar_label: GivePlayerWeapon
 description: 给予玩家指定武器及弹药。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

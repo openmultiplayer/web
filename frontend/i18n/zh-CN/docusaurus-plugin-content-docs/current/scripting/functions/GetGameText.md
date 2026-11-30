@@ -2,7 +2,7 @@
 title: GetGameText
 sidebar_label: GetGameText
 description: 获取指定玩家游戏文本样式的所有相关信息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: 将物体附加到其他物体上。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

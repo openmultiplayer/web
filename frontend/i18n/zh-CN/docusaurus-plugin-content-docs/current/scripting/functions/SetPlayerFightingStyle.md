@@ -2,7 +2,7 @@
 title: SetPlayerFightingStyle
 sidebar_label: SetPlayerFightingStyle
 description: 设置玩家的特殊战斗风格。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

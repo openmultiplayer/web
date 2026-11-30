@@ -2,7 +2,7 @@
 title: StopObject
 sidebar_label: StopObject
 description: 停止通过MoveObject移动的物体。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

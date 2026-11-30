@@ -2,7 +2,7 @@
 title: SetPlayerCheckpoint
 sidebar_label: SetPlayerCheckpoint
 description: 为玩家设置检查点（红色圆柱体）。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述

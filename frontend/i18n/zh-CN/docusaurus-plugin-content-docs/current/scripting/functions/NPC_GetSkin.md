@@ -2,7 +2,7 @@
 title: NPC_GetSkin
 sidebar_label: NPC_GetSkin
 description: 获取NPC的皮肤/模型ID
-tags: ["npc", "皮肤", "模型"]
+tags: ["npc", "skin", "model"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

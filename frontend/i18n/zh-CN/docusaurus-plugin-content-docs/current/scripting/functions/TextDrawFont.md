@@ -2,7 +2,7 @@
 title: TextDrawFont
 sidebar_label: TextDrawFont
 description: 更改文本字体
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

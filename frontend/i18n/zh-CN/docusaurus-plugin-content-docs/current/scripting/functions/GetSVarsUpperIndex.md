@@ -2,7 +2,7 @@
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
 description: 获取服务器变量的最大索引值（每个服务器变量都有唯一的标识号用于查找，此函数返回当前最大索引值）。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 ## 描述

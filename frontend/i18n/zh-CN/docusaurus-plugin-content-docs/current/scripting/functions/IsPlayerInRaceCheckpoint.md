@@ -2,7 +2,7 @@
 title: IsPlayerInRaceCheckpoint
 sidebar_label: IsPlayerInRaceCheckpoint
 description: 检测玩家是否处于当前设置的竞速检查点内
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 ## 描述

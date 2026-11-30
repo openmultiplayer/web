@@ -2,7 +2,7 @@
 title: EnableVehicleFriendlyFire
 sidebar_label: EnableVehicleFriendlyFire
 description: 启用队伍车辆的友军伤害机制。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

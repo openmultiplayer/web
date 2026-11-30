@@ -2,7 +2,7 @@
 title: ftell
 sidebar_label: ftell
 description: 获取当前文件指针位置。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

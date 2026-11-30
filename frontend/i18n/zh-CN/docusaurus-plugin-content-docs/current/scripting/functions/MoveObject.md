@@ -2,7 +2,7 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: 以指定速度将物体移动到新位置
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

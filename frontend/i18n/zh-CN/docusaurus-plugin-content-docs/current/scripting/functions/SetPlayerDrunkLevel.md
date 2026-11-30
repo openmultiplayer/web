@@ -2,7 +2,7 @@
 title: SetPlayerDrunkLevel
 sidebar_label: SetPlayerDrunkLevel
 description: 设置玩家的醉酒等级，这将导致玩家的视角摇晃且难以控制车辆。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

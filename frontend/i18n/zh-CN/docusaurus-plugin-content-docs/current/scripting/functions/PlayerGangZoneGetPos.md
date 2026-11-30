@@ -2,7 +2,7 @@
 title: PlayerGangZoneGetPos
 sidebar_label: PlayerGangZoneGetPos
 description: 获取帮派区域的坐标范围（最小X/Y，最大X/Y）
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

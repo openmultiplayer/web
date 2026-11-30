@@ -2,7 +2,7 @@
 title: GetPlayerObjectPos
 sidebar_label: GetPlayerObjectPos
 description: 获取玩家物体的位置（通过CreatePlayerObject创建）
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

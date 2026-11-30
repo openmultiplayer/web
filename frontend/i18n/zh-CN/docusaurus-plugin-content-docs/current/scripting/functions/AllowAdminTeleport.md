@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: 控制远程控制台管理员是否可通过设置路径点传送
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning

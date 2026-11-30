@@ -2,7 +2,7 @@
 title: OnPlayerKeyStateChange
 sidebar_label: OnPlayerKeyStateChange
 description: 当玩家操作任何受支持的按键状态发生改变（按下/释放）时触发此回调。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

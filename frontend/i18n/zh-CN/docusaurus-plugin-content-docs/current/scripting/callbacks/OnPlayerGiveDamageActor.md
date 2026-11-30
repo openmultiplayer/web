@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: 当玩家对演员造成伤害时触发此回调函数。
-tags: ["玩家", 演员]
+tags: ["player", "actor"]
 ---
 
 <VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />

@@ -2,7 +2,7 @@
 title: NPC_UpdateNodePoint
 sidebar_label: NPC_UpdateNodePoint
 description: 将 NPC 更新到当前播放节点中的特定点。
-tags: ["npc", "节点"]
+tags: ["npc", "node"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

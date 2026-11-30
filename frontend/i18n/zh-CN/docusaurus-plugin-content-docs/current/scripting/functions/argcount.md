@@ -2,7 +2,7 @@
 title: argcount
 sidebar_label: argcount
 description: 获取传递给脚本的参数数量（在--之后传递的参数）
-tags: ["参数", "命令行参数"]
+tags: ["arguments", "args"]
 ---
 
 ## 描述

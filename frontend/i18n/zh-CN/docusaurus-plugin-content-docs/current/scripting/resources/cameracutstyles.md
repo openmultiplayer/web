@@ -1,6 +1,7 @@
 ---
 title: 视角切换样式
 sidebar_label: 视角切换样式
+tags: ["camera"]
 ---
 
 :::info

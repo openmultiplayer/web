@@ -2,7 +2,7 @@
 title: NPC_SetWeaponAccuracy
 sidebar_label: NPC_SetWeaponAccuracy
 description: 设置 NPC 特定武器的精准度。
-tags: ["npc", "武器", "精准度"]
+tags: ["npc", "weapon", "accuracy"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

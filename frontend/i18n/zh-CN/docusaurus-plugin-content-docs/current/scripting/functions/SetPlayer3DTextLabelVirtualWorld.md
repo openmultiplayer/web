@@ -2,7 +2,7 @@
 title: SetPlayer3DTextLabelVirtualWorld
 sidebar_label: SetPlayer3DTextLabelVirtualWorld
 description: 设置玩家3D文本标签的虚拟世界ID
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

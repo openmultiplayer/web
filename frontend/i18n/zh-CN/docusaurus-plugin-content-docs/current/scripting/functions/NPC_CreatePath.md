@@ -2,7 +2,7 @@
 title: NPC_CreatePath
 sidebar_label: NPC_CreatePath
 description: 创建新的 NPC 路径。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

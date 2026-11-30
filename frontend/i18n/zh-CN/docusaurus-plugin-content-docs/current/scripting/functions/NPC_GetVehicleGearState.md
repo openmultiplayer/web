@@ -2,7 +2,7 @@
 title: NPC_GetVehicleGearState
 sidebar_label: NPC_GetVehicleGearState
 description: 获取 NPC 飞机的起落架状态。
-tags: ["npc", "车辆", "飞机", "起落架"]
+tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

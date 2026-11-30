@@ -2,7 +2,7 @@
 title: InterpolateCameraPos
 sidebar_label: InterpolateCameraPos
 description: 在设定时间内将玩家的视角从一个位置平滑移动到另一个位置
-tags: ["玩家", "插值过渡"]
+tags: ["player", "interpolate"]
 ---
 
 ## 描述

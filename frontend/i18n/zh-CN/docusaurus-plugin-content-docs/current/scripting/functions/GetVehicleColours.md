@@ -2,7 +2,7 @@
 title: GetVehicleColours
 sidebar_label: GetVehicleColours
 description: 获取车辆颜色
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

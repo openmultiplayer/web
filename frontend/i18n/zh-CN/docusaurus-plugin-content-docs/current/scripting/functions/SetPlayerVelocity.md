@@ -2,7 +2,7 @@
 title: SetPlayerVelocity
 sidebar_label: SetPlayerVelocity
 description: 在X、Y、Z轴上设置玩家的速度。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

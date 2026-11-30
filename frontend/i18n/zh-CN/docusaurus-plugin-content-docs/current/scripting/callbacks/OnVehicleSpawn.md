@@ -2,7 +2,7 @@
 title: OnVehicleSpawn
 sidebar_label: OnVehicleSpawn
 description: 当车辆重生时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::warning

@@ -2,7 +2,7 @@
 title: GetVehicleRotation
 sidebar_label: GetVehicleRotation
 description: 返回车辆的欧拉角旋转。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

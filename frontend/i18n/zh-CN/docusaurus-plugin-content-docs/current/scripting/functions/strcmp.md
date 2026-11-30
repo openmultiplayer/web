@@ -2,7 +2,7 @@
 title: strcmp
 sidebar_label: strcmp
 description: 比较两个字符串是否相同。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

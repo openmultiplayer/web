@@ -2,6 +2,7 @@
 title: HTTP 错误响应代码
 sidebar_label: HTTP 错误响应代码
 description: HTTP 错误响应代码说明
+tags: ["http"]
 ---
 
 :::note

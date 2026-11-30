@@ -2,7 +2,7 @@
 title: OnPlayerConnect
 sidebar_label: OnPlayerConnect
 description: 当玩家连接到服务器时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

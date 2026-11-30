@@ -2,7 +2,7 @@
 title: GetVehicleParamsCarDoors
 sidebar_label: GetVehicleParamsCarDoors
 description: 获取车辆车门的当前状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

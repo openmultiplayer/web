@@ -2,7 +2,7 @@
 title: MovePlayerObject
 sidebar_label: MovePlayerObject
 description: 以指定速度移动玩家专属物体
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

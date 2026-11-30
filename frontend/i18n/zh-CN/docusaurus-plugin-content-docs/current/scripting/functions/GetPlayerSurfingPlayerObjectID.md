@@ -2,7 +2,7 @@
 title: GetPlayerSurfingPlayerObjectID
 sidebar_label: GetPlayerSurfingPlayerObjectID
 description: 获取玩家正在“冲浪”的玩家私有物体ID。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

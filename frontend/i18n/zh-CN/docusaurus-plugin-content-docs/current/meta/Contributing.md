@@ -2,6 +2,7 @@
 title: 贡献指南
 sidebar_label: 贡献指南
 description: 参与SA-MP Wiki与open.mp文档贡献的完整指南
+tags: ["contributing", "documentation"]
 ---
 
 本文档源码向所有人开放贡献！你只需拥有[GitHub](https://github.com)账号即可参与，无需掌握 Git 技术，所有操作均可通过网页界面完成！

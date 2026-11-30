@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamage
 sidebar_label: OnPlayerGiveDamage
 description: 当玩家对另一名玩家造成伤害时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

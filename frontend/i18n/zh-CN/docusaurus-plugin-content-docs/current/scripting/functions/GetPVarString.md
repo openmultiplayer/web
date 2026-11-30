@@ -2,7 +2,7 @@
 title: GetPVarString
 sidebar_label: GetPVarString
 description: 获取玩家变量的字符串值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

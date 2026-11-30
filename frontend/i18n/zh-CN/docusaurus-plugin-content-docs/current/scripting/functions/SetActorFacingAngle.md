@@ -2,7 +2,7 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: 设置演员的朝向角度。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

@@ -2,7 +2,7 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: 销毁通过 CreateObject 创建的物体。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

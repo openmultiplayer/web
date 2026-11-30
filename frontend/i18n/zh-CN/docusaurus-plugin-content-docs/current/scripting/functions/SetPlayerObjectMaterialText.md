@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterialText
 sidebar_label: SetPlayerObjectMaterialText
 description: 将玩家物体的材质替换为文本。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

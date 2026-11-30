@@ -2,7 +2,7 @@
 title: NetStats_MessagesRecvPerSecond
 sidebar_label: NetStats_MessagesRecvPerSecond
 description: 获取玩家每秒接收的消息数量
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: argindex
 sidebar_label: argindex
 description: 获取在--之后指定索引位置的参数名称
-tags: ["参数", "命令行参数"]
+tags: ["arguments", "args"]
 ---
 
 ## 描述

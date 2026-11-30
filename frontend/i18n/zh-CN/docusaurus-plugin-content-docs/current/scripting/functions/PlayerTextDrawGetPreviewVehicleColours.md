@@ -2,7 +2,7 @@
 title: PlayerTextDrawGetPreviewVehicleColours
 sidebar_label: PlayerTextDrawGetPreviewVehicleColours
 description: 获取3D预览玩家文本绘图的车辆颜色
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToObject
 sidebar_label: AttachPlayerObjectToObject
 description: 将玩家物体附加到其他玩家物体上。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

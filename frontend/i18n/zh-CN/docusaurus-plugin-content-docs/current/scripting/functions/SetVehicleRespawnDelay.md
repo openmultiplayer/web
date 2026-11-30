@@ -2,7 +2,7 @@
 title: SetVehicleRespawnDelay
 sidebar_label: SetVehicleRespawnDelay
 description: 设置车辆的重生延迟时间。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

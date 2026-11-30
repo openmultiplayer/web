@@ -2,7 +2,7 @@
 title: GetPlayerArmour
 sidebar_label: GetPlayerArmour
 description: 获取玩家当前护甲值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetVehicleParamsSirenState
 sidebar_label: GetVehicleParamsSirenState
 description: 获取车辆警报器的开关状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

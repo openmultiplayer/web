@@ -2,7 +2,7 @@
 title: ResetPlayerWeapons
 sidebar_label: ResetPlayerWeapons
 description: 移除玩家所有武器。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

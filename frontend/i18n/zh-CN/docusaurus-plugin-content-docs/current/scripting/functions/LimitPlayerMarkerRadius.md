@@ -2,7 +2,7 @@
 title: LimitPlayerMarkerRadius
 sidebar_label: LimitPlayerMarkerRadius
 description: 设置玩家标记的显示半径
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

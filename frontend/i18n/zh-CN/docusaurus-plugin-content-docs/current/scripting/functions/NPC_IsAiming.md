@@ -2,7 +2,7 @@
 title: NPC_IsAiming
 sidebar_label: NPC_IsAiming
 description: 检查 NPC 是否正在瞄准。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

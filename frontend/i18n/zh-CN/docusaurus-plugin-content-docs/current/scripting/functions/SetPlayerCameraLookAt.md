@@ -2,7 +2,7 @@
 title: SetPlayerCameraLookAt
 sidebar_label: SetPlayerCameraLookAt
 description: 设置玩家视角的观察方向。
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述

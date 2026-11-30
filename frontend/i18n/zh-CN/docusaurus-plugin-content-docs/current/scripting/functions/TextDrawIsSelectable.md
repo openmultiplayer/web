@@ -2,7 +2,7 @@
 title: TextDrawIsSelectable
 sidebar_label: TextDrawIsSelectable
 description: 检测文本绘图是否处于可选状态
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_SetFightingStyle
 sidebar_label: NPC_SetFightingStyle
 description: 设置 NPC 的战斗风格，用于近身战斗。
-tags: ["npc", "战斗", "战斗风格", "近战攻击"]
+tags: ["npc", "combat", "fighting", "melee"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

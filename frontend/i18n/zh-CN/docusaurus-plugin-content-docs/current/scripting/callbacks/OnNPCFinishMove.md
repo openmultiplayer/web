@@ -2,7 +2,7 @@
 title: OnNPCFinishMove
 sidebar_label: OnNPCFinishMove
 description: 当 NPC 完成移动到目标位置时调用此回调。
-tags: ["npc", "移动"]
+tags: ["npc", "movement"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />

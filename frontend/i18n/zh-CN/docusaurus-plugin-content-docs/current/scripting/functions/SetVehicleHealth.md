@@ -2,7 +2,7 @@
 title: SetVehicleHealth
 sidebar_label: SetVehicleHealth
 description: 设置车辆的生命值。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

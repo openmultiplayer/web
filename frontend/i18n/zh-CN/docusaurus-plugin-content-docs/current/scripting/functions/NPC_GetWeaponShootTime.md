@@ -2,7 +2,7 @@
 title: NPC_GetWeaponShootTime
 sidebar_label: NPC_GetWeaponShootTime
 description: 获取 NPC 武器的射击时间。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

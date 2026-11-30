@@ -2,7 +2,7 @@
 title: fmatch
 sidebar_label: fmatch
 description: 根据匹配模式查找文件名。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

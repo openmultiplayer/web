@@ -2,7 +2,7 @@
 title: GetVehicleModelCount
 sidebar_label: GetVehicleModelCount
 description: 获取指定车辆模型的数量。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

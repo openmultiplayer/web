@@ -2,7 +2,7 @@
 title: PlayerTextDrawTextSize
 sidebar_label: PlayerTextDrawTextSize
 description: 设置玩家文本绘图的尺寸（方框尺寸或可点击区域）
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

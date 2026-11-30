@@ -2,7 +2,7 @@
 title: NPC_StartPlaybackEx
 sidebar_label: NPC_StartPlaybackEx
 description: 使用预加载的录制 ID 为 NPC 开始回放，支持扩展选项。
-tags: ["npc", "回放", "录制"]
+tags: ["npc", "playback", "recording"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

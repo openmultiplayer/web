@@ -2,7 +2,7 @@
 title: tickcount
 sidebar_label: tickcount
 description: 返回服务器启动至今经过的毫秒数。
-tags: ["时间"]
+tags: ["time"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: TextDrawColor
 sidebar_label: TextDrawColor
 description: 设置文本绘图的文字颜色
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: GetVehicleComponentType
 sidebar_label: GetVehicleComponentType
 description: 根据组件ID获取其类型
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

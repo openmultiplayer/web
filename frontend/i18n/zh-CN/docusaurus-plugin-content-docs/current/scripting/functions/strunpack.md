@@ -2,7 +2,7 @@
 title: strunpack
 sidebar_label: strunpack
 description: 此函数用于解包字符串。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述

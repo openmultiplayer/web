@@ -2,6 +2,7 @@
 title: 车辆车门状态
 sidebar_label: 车辆车门状态
 description: 车辆车门状态定义表。
+tags: ["vehicle", "damage"]
 ---
 
 :::note

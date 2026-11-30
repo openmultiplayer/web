@@ -2,7 +2,7 @@
 title: SetPlayerFacingAngle
 sidebar_label: SetPlayerFacingAngle
 description: 设置玩家的朝向角度（Z轴旋转）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: LimitGlobalChatRadius
 sidebar_label: LimitGlobalChatRadius
 description: 设置聊天信息的可见范围
-tags: []
+tags: ["chat"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: IsPlayerInAnyVehicle
 sidebar_label: IsPlayerInAnyVehicle
 description: 检查玩家是否处于任何车辆内（作为驾驶员或乘客）
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: 当玩家进入或离开改装店时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

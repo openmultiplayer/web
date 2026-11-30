@@ -2,6 +2,7 @@
 title: 车辆涂装
 sidebar_label: 车辆涂装
 description: 可应用于特定车辆的预设涂装方案。
+tags: ["vehicle", "paintjob"]
 ---
 
 :::info

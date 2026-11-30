@@ -2,7 +2,7 @@
 title: Delete3DTextLabel
 sidebar_label: Delete3DTextLabel
 description: 删除通过Create3DTextLabel创建的3D文本标签。
-tags: ["3d文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 ## 描述

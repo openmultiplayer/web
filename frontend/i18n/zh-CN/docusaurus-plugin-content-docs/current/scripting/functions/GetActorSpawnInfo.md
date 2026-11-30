@@ -2,7 +2,7 @@
 title: GetActorSpawnInfo
 sidebar_label: GetActorSpawnInfo
 description: 获取演员的初始生成点信息。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

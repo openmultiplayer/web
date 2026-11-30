@@ -2,7 +2,7 @@
 title: NPC_GetAmmoInClip
 sidebar_label: NPC_GetAmmoInClip
 description: 获取 NPC 武器当前弹夹中的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

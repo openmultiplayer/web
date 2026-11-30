@@ -2,7 +2,7 @@
 title: Create3DTextLabel
 sidebar_label: Create3DTextLabel
 description: 在游戏世界中指定坐标位置创建3D文本标签。
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 ## 描述

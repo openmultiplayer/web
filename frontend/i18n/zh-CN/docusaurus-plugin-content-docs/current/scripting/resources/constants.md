@@ -2,7 +2,7 @@
 title: 常量
 sidebar_label: 常量
 description: 标准库常量定义全集，包含各模块常量值及释义
-tags: []
+tags: ["constants"]
 ---
 
 # a_samp

@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: 获取武器的名称。
-tags: []
+tags: ["weapon"]
 ---
 
 ## 描述

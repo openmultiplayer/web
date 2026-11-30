@@ -2,7 +2,7 @@
 title: IsValidAnimationLibrary
 sidebar_label: IsValidAnimationLibrary
 description: 检测指定动画库是否有效。
-tags: ["动画"]
+tags: ["animation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

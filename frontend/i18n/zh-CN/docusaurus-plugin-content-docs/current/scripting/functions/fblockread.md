@@ -2,7 +2,7 @@
 title: fblockread
 sidebar_label: fblockread
 description: 从文件读取原始数据块（不处理编码和行终止符）。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述

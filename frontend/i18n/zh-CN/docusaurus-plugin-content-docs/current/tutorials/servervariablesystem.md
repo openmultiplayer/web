@@ -2,6 +2,7 @@
 title: 服务器变量系统
 sidebar_label: 服务器变量系统
 description: 服务器变量系统（简称SVar）是一种高效动态创建全局服务器变量的新方法，支持在游戏模式(GameMode)与滤镜脚本(FilterScript)中同时使用。
+tags: ["tutorial", "server variable", "svar"]
 ---
 
 **服务器变量系统**（简称**SVar**）通过动态分配内存的方式创建全局服务器变量，支持在游戏模式与滤镜脚本中跨脚本共享数据。

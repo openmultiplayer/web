@@ -2,7 +2,7 @@
 title: PlayerGangZoneDestroy
 sidebar_label: PlayerGangZoneDestroy
 description: 销毁玩家专属帮派区域
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

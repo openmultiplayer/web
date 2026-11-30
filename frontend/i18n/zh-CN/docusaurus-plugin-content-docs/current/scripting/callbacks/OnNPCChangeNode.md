@@ -2,7 +2,7 @@
 title: OnNPCChangeNode
 sidebar_label: OnNPCChangeNode
 description: 当 NPC 在基于节点的移动过程中尝试从一个导航节点切换到另一个节点时调用此回调。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />

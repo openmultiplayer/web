@@ -2,7 +2,7 @@
 title: VehicleColourIndexToColour
 sidebar_label: VehicleColourIndexToColour
 description: 将车辆颜色索引转换为HEX格式颜色值（RGBA）。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

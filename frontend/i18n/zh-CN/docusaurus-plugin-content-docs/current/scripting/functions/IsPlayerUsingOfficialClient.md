@@ -2,7 +2,7 @@
 title: IsPlayerUsingOfficialClient
 sidebar_label: IsPlayerUsingOfficialClient
 description: 检测玩家是否使用官方SA-MP客户端。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

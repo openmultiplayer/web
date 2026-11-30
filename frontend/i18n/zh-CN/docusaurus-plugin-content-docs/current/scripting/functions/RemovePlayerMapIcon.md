@@ -2,7 +2,7 @@
 title: RemovePlayerMapIcon
 sidebar_label: RemovePlayerMapIcon
 description: 移除玩家之前通过SetPlayerMapIcon设置的地图图标。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

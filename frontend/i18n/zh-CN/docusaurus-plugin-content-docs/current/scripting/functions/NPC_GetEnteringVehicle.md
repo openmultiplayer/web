@@ -2,7 +2,7 @@
 title: NPC_GetEnteringVehicle
 sidebar_label: NPC_GetEnteringVehicle
 description: 获取 NPC 当前正在进入的车辆。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

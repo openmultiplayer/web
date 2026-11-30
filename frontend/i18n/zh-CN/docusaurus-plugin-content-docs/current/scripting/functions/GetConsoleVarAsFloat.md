@@ -2,7 +2,7 @@
 title: GetConsoleVarAsFloat
 sidebar_label: GetConsoleVarAsFloat
 description: 获取控制台变量的浮点类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述

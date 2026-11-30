@@ -1,6 +1,7 @@
 ---
 title: 车辆颜色ID
 sidebar_label: 车辆颜色ID
+tags: ["vehicle", "color"]
 ---
 
 :::danger

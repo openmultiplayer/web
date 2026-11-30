@@ -1,6 +1,7 @@
 ---
 title: 对话框样式
 sidebar_label: 对话框样式
+tags: ["dialog"]
 ---
 
 :::note

@@ -2,7 +2,7 @@
 title: TextDrawGetBackgroundColour
 sidebar_label: TextDrawGetBackgroundColour
 description: 获取文本绘图的背景颜色
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

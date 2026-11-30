@@ -2,7 +2,7 @@
 title: SetPVarFloat
 sidebar_label: SetPVarFloat
 description: 设置浮点型玩家变量的值。
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: NPC_GetVehicleHealth
 sidebar_label: NPC_GetVehicleHealth
 description: 获取 NPC 车辆的生命值。
-tags: ["npc", "车辆"]
+tags: ["npc", "vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

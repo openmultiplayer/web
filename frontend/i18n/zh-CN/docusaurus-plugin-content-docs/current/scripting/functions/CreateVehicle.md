@@ -2,7 +2,7 @@
 title: CreateVehicle
 sidebar_label: CreateVehicle
 description: 在游戏世界中创建车辆。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

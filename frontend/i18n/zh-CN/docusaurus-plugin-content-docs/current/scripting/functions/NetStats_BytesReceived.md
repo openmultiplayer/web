@@ -2,7 +2,7 @@
 title: NetStats_BytesReceived
 sidebar_label: NetStats_BytesReceived
 description: 获取服务器从玩家接收的数据量（单位：字节）
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述

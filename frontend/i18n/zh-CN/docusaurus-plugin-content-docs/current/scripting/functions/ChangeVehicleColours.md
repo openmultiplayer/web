@@ -2,7 +2,7 @@
 title: ChangeVehicleColours
 sidebar_label: ChangeVehicleColours
 description: 修改车辆的主色和副色
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

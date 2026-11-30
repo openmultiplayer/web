@@ -2,7 +2,7 @@
 title: HasObjectCameraCollision
 sidebar_label: HasObjectCameraCollision
 description: 检查物体是否启用了视角碰撞功能。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

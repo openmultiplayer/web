@@ -2,7 +2,7 @@
 title: GetActorPos
 sidebar_label: GetActorPos
 description: 获取演员的坐标位置。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

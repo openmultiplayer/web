@@ -2,7 +2,7 @@
 title: DestroyPlayerObject
 sidebar_label: DestroyPlayerObject
 description: 销毁通过 CreatePlayerObject 创建的玩家专属物体。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

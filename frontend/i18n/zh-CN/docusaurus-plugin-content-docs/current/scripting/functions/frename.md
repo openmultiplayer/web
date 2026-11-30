@@ -2,7 +2,7 @@
 title: frename
 sidebar_label: frename
 description: 重命名文件。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

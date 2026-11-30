@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: 当SendClientCheck请求完成时触发此回调
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## 描述

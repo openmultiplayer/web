@@ -2,7 +2,7 @@
 title: NPC 常量
 sidebar_label: NPC 常量
 description: NPC 函数和回调中使用的常量。
-tags: ["npc", "常量"]
+tags: ["npc", "constants"]
 ---
 
 本页面列出了 open.mp 中所有 NPC 函数特有的常量。

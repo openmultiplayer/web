@@ -2,7 +2,7 @@
 title: GetPlayerNetworkStats
 sidebar_label: GetPlayerNetworkStats
 description: 获取玩家的网络统计信息并保存到字符串中
-tags: ["玩家", "网络监控"]
+tags: ["player", "network monitoring"]
 ---
 
 ## 描述

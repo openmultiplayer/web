@@ -2,7 +2,7 @@
 title: NPC_GetWeapon
 sidebar_label: NPC_GetWeapon
 description: 获取 NPC 当前持有的武器。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

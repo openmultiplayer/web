@@ -2,7 +2,7 @@
 title: OnPlayerCommandText
 sidebar_label: OnPlayerCommandText
 description: 当玩家在聊天窗口输入命令时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

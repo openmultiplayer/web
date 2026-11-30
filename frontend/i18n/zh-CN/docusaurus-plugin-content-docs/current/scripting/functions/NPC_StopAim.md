@@ -2,7 +2,7 @@
 title: NPC_StopAim
 sidebar_label: NPC_StopAim
 description: 停止 NPC 的瞄准状态。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

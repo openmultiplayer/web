@@ -2,7 +2,7 @@
 title: SetVehicleBeenOccupied
 sidebar_label: SetVehicleBeenOccupied
 description: 设置车辆的占用状态。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

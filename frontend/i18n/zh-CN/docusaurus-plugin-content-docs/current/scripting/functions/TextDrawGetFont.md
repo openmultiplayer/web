@@ -2,7 +2,7 @@
 title: TextDrawGetFont
 sidebar_label: TextDrawGetFont
 description: 获取文本绘图字体
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

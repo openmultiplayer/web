@@ -2,6 +2,7 @@
 title: 灯光状态
 sidebar_label: 灯光状态
 description: 关于字节大小及其对应灯光状态位的信息。
+tags: ["vehicle", "damage"]
 ---
 
 :::note

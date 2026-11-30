@@ -2,7 +2,7 @@
 title: StopAudioStreamForPlayer
 sidebar_label: StopAudioStreamForPlayer
 description: 停止玩家当前正在播放的音频流。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

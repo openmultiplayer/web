@@ -2,7 +2,7 @@
 title: GetAvailableClasses
 sidebar_label: GetAvailableClasses
 description: 获取已定义的职业数量。
-tags: ["职业"]
+tags: ["class"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

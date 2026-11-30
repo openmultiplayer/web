@@ -2,7 +2,7 @@
 title: floatstr
 sidebar_label: floatstr
 description: 将字符串转换为浮点数。
-tags: ["字符串", "浮点数"]
+tags: ["string", "floating-point"]
 ---
 
 ## 描述

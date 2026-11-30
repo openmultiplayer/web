@@ -1,6 +1,7 @@
 ---
 title: 商店名称
 sidebar_label: 商店名称
+tags: ["interior"]
 ---
 
 :::note

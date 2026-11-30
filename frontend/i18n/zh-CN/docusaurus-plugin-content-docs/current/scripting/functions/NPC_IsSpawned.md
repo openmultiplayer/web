@@ -2,7 +2,7 @@
 title: NPC_IsSpawned
 sidebar_label: NPC_IsSpawned
 description: 检查NPC是否已在游戏世界中生成
-tags: ["npc", "生成"]
+tags: ["npc", "spawn"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

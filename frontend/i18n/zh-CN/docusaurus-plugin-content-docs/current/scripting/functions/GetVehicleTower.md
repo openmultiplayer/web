@@ -2,7 +2,7 @@
 title: GetVehicleTower
 sidebar_label: GetVehicleTower
 description: 获取车辆连接的驾驶室ID（已弃用）
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::warning

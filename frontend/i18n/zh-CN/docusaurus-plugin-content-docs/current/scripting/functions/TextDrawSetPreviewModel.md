@@ -2,7 +2,7 @@
 title: TextDrawSetPreviewModel
 sidebar_label: TextDrawSetPreviewModel
 description: 设置文本绘图的模型预览。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

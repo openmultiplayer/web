@@ -2,7 +2,7 @@
 title: NPC_GetPlayerAimingAt
 sidebar_label: NPC_GetPlayerAimingAt
 description: 获取NPC当前瞄准的玩家ID
-tags: ["npc", "玩家", "瞄准", "武器"]
+tags: ["npc", "player", "aiming", "weapon"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

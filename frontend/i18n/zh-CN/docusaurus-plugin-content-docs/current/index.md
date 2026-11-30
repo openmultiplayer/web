@@ -3,6 +3,7 @@ title: 简介
 sidebar_label: 简介
 description: 关于 open.mp 和 SA-MP 修改版的文档
 sidebar_position: 0
+tags: ["getting started"]
 ---
 
 import DocsIntroCards from "@site/src/components/DocsIntro";

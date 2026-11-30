@@ -2,6 +2,7 @@
 title: 车辆健康值
 sidebar_label: 车辆健康值
 description: 车辆健康值参数说明。
+tags: ["vehicle", "health"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: RemovePlayerWeapon
 sidebar_label: RemovePlayerWeapon
 description: 移除玩家指定的武器。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

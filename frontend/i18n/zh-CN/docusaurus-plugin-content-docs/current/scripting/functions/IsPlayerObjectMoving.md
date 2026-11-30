@@ -2,7 +2,7 @@
 title: IsPlayerObjectMoving
 sidebar_label: IsPlayerObjectMoving
 description: 检测指定玩家物体是否处于移动中
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述

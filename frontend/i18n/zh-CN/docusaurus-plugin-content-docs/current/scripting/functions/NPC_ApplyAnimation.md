@@ -2,7 +2,7 @@
 title: NPC_ApplyAnimation
 sidebar_label: NPC_ApplyAnimation
 description: 对 NPC 应用特定动画。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

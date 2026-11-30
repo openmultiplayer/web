@@ -2,7 +2,7 @@
 title: SHA256_PassHash
 sidebar_label: SHA256_PassHash
 description: 使用SHA-256算法对密码进行哈希处理。
-tags: ["加密"]
+tags: ["encryption"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7 R1' />

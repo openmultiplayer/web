@@ -2,7 +2,7 @@
 title: SetPlayerArmour
 sidebar_label: SetPlayerArmour
 description: 设置玩家的护甲等级。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

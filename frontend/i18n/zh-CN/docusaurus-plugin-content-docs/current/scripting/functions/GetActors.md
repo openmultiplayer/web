@@ -2,7 +2,7 @@
 title: GetActors
 sidebar_label: GetActors
 description: 获取服务器上已创建的演员ID数组。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

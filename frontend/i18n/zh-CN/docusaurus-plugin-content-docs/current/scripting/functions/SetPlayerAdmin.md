@@ -2,7 +2,7 @@
 title: SetPlayerAdmin
 sidebar_label: SetPlayerAdmin
 description: 设置玩家为RCON管理员。
-tags: ["玩家", "远程控制台", "管理"]
+tags: ["player", "rcon", "administration"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

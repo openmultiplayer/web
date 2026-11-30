@@ -2,7 +2,7 @@
 title: OnPlayerStreamOut
 sidebar_label: OnPlayerStreamOut
 description: 当某个玩家的客户端流卸载其他玩家时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: SetVehicleAngularVelocity
 sidebar_label: SetVehicleAngularVelocity
 description: 设置车辆在X、Y、Z轴上的角速度。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 :::info

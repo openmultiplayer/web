@@ -1,6 +1,7 @@
 ---
 title: 常见服务器问题
 sidebar_label: 常见服务器问题
+tags: ["server", "troubleshooting"]
 ---
 
 ## 服务器启动后立即崩溃

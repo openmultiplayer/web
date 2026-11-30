@@ -2,7 +2,7 @@
 title: IsTrailerAttachedToVehicle
 sidebar_label: IsTrailerAttachedToVehicle
 description: 检测车辆是否连接有拖车。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetShadow
 sidebar_label: PlayerTextDrawSetShadow
 description: 为玩家文本绘图的文本添加右下角阴影
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述

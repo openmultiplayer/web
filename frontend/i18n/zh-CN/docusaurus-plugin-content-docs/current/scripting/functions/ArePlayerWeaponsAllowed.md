@@ -2,7 +2,7 @@
 title: ArePlayerWeaponsAllowed
 sidebar_label: ArePlayerWeaponsAllowed
 description: 检测玩家是否具有武器使用权限
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

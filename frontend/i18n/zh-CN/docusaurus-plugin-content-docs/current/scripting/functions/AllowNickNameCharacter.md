@@ -2,7 +2,7 @@
 title: AllowNickNameCharacter
 sidebar_label: AllowNickNameCharacter
 description: 允许或禁止特定字符在玩家昵称中使用
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: EnablePlayerCameraTarget
 sidebar_label: EnablePlayerCameraTarget
 description: 切换玩家的视角目标功能（默认禁用以节省带宽）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

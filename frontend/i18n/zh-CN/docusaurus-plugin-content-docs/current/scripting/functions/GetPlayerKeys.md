@@ -2,7 +2,7 @@
 title: GetPlayerKeys
 sidebar_label: GetPlayerKeys
 description: 检测玩家当前按下的按键状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

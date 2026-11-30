@@ -2,7 +2,7 @@
 title: RepairVehicle
 sidebar_label: RepairVehicle
 description: 完全修复车辆，包含外观损伤（凹陷、划痕、爆胎等）
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

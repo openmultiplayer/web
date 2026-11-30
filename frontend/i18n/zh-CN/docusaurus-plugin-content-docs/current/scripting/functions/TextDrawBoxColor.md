@@ -2,7 +2,7 @@
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
 description: 调整文本框颜色（仅在TextDrawUseBox的'use'参数为1时生效）。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述

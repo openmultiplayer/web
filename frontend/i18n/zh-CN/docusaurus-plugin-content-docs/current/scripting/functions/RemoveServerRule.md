@@ -2,7 +2,7 @@
 title: RemoveServerRule
 sidebar_label: RemoveServerRule
 description: 移除服务器规则
-tags: ["规则"]
+tags: ["rule"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

@@ -2,7 +2,7 @@
 title: NPC_AddPointToPath
 sidebar_label: NPC_AddPointToPath
 description: 向 NPC 路径添加路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

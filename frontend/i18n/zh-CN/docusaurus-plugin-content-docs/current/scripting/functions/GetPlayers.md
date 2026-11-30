@@ -2,7 +2,7 @@
 title: GetPlayers
 sidebar_label: GetPlayers
 description: 获取当前在线玩家的ID数组
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

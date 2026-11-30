@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: 设置浮点型服务器变量。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7 R2' />

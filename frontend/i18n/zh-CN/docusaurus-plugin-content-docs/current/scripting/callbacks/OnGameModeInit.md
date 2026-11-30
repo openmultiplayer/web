@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: 当游戏模式启动时触发此回调
-tags: []
+tags: ["gamemode"]
 ---
 
 ## 描述

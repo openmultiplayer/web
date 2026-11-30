@@ -2,7 +2,7 @@
 title: GetActorVirtualWorld
 sidebar_label: GetActorVirtualWorld
 description: 获取演员所在的虚拟世界。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

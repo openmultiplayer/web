@@ -2,7 +2,7 @@
 title: GetWeather
 sidebar_label: GetWeather
 description: 获取当前全局天气。
-tags: []
+tags: ["world", "weather"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

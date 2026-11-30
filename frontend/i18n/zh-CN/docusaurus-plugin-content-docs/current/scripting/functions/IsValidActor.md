@@ -2,7 +2,7 @@
 title: IsValidActor
 sidebar_label: IsValidActor
 description: 检测演员ID是否有效。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
 <VersionWarnZH_CN version='SA-MP 0.3.7' />

@@ -2,7 +2,7 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: 向所有玩家的聊天框发送消息。
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## 描述

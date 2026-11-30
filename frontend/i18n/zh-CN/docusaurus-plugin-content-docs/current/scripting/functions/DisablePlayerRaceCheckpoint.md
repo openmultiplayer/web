@@ -2,7 +2,7 @@
 title: DisablePlayerRaceCheckpoint
 sidebar_label: DisablePlayerRaceCheckpoint
 description: 禁用指定玩家已初始化的所有竞速检查点（同一时间只能存在一个）。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 ## 描述

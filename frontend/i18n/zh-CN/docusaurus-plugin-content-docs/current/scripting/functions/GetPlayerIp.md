@@ -2,7 +2,7 @@
 title: GetPlayerIp
 sidebar_label: GetPlayerIp
 description: 获取指定玩家的IP地址并存储到字符串中
-tags: ["玩家", "IP地址"]
+tags: ["player", "ip address"]
 ---
 
 ## 描述

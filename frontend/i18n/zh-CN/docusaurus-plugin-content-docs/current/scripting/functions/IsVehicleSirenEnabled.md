@@ -2,7 +2,7 @@
 title: IsVehicleSirenEnabled
 sidebar_label: IsVehicleSirenEnabled
 description: 检测车辆警报器状态
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

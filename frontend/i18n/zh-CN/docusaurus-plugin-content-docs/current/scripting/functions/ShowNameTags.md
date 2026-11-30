@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: 切换玩家头顶名称标签、血条和护甲条的显示。
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## 描述

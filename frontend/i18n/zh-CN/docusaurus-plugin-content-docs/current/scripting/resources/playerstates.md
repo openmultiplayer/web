@@ -2,7 +2,7 @@
 title: 玩家状态
 sidebar_label: 玩家状态
 description: 通过GetPlayerState函数或OnPlayerStateChange回调使用的所有玩家状态列表。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 本文档整理了[GetPlayerState](../functions/GetPlayerState)函数和[OnPlayerStateChange](../callbacks/OnPlayerStateChange)回调所使用的玩家状态列表。相关页面包含如何使用下列状态值的示例说明。

@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: 此函数与AddPlayerClass功能相同，新增团队参数
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述

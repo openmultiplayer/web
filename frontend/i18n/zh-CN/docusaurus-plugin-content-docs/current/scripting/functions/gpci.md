@@ -2,7 +2,7 @@
 title: gpci
 sidebar_label: gpci
 description: 获取玩家的客户端识别码（CI），该编码关联玩家的SAMP/GTA客户端实例。
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## 描述

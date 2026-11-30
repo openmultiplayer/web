@@ -2,7 +2,7 @@
 title: GetVehicleZAngle
 sidebar_label: GetVehicleZAngle
 description: 获取车辆在Z轴（水平方向）的旋转角度。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

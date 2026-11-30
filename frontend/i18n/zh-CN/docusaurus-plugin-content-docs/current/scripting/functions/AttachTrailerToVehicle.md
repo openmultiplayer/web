@@ -2,7 +2,7 @@
 title: AttachTrailerToVehicle
 sidebar_label: AttachTrailerToVehicle
 description: 将一个车辆作为拖车附加到另一个车辆上。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述

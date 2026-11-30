@@ -2,7 +2,7 @@
 title: SetSpawnInfo
 sidebar_label: SetSpawnInfo
 description: 设置指定玩家的生成信息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

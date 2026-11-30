@@ -2,7 +2,7 @@
 title: SetMyFacingAngle
 sidebar_label: SetMyFacingAngle
 description: 设置NPC的朝向角度。
-tags: []
+tags: ["npc", "angle"]
 ---
 
 :::warning

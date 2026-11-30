@@ -2,7 +2,7 @@
 title: NPC_SetInterior
 sidebar_label: NPC_SetInterior
 description: 设置 NPC 的室内场景。
-tags: ["npc", "室内场景"]
+tags: ["npc", "interior"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

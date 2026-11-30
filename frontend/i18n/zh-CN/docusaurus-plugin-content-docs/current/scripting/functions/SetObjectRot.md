@@ -2,7 +2,7 @@
 title: SetObjectRot
 sidebar_label: SetObjectRot
 description: 设置物体在三个轴（X/Y/Z）上的旋转角度
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

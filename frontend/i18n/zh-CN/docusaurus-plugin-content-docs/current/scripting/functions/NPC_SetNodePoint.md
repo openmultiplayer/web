@@ -2,7 +2,7 @@
 title: NPC_SetNodePoint
 sidebar_label: NPC_SetNodePoint
 description: 在 NPC 节点中设置一个点。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

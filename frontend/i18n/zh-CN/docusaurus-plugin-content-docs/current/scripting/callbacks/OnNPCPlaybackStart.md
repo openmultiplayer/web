@@ -2,7 +2,7 @@
 title: OnNPCPlaybackStart
 sidebar_label: OnNPCPlaybackStart
 description: 当 NPC 开始回放录制文件时调用此回调。
-tags: ["npc", "回放", "录制"]
+tags: ["npc", "playback", "recording"]
 ---
 
 <VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />

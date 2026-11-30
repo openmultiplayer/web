@@ -2,7 +2,7 @@
 title: GangZoneShowForPlayer
 sidebar_label: GangZoneShowForPlayer
 description: 为指定玩家显示帮派区域。
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone"]
 ---
 
 ## 描述

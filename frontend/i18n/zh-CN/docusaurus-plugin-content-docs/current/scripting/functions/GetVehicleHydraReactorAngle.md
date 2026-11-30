@@ -2,7 +2,7 @@
 title: GetVehicleHydraReactorAngle
 sidebar_label: GetVehicleHydraReactorAngle
 description: 获取九头蛇战机推进器角度
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

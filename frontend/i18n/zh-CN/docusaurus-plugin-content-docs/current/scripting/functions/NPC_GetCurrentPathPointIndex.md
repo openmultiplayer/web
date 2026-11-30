@@ -2,7 +2,7 @@
 title: NPC_GetCurrentPathPointIndex
 sidebar_label: NPC_GetCurrentPathPointIndex
 description: 获取 NPC 当前正在移动的路径点索引。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
 <VersionWarnZH_CN version='omp v1.5.8.3079' />

@@ -2,7 +2,7 @@
 title: GetMenuColumnHeader
 sidebar_label: GetMenuColumnHeader
 description: 获取指定列标题中的文本内容。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

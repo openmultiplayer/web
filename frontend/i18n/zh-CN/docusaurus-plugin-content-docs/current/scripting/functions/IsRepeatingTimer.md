@@ -2,7 +2,7 @@
 title: IsRepeatingTimer
 sidebar_label: IsRepeatingTimer
 description: 检测定时器是否设置为循环执行。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 <VersionWarnZH_CN version='omp v1.1.0.2612' />

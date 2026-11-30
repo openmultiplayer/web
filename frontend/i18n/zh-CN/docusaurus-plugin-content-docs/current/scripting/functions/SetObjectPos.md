@@ -2,7 +2,7 @@
 title: SetObjectPos
 sidebar_label: SetObjectPos
 description: 设置物体的坐标位置
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述

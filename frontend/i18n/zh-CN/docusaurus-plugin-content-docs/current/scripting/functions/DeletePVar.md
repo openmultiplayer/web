@@ -2,7 +2,7 @@
 title: DeletePVar
 sidebar_label: DeletePVar
 description: 删除先前设置的玩家变量。
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述
