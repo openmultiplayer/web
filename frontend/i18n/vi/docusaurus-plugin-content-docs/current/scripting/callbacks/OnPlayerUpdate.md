@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Cập nhật biến vũ khí
     }
-    return 1; // Gửi cập nhật này cho các người chơi khác.
+    return 1; // Gửi cập nhật này cho các người chơi khác
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -67,8 +67,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Sức khỏe của người chơi đã thay đổi kể từ lần cập nhật trước -> server, vì vậy rõ ràng đây là điều đã được cập nhật.
-        // Thực hiện các kiểm tra thêm để xem anh ta đã mất hoặc tăng sức khỏe, chống gian lận sức khỏe? ;)
+        // Sức khỏe của người chơi đã thay đổi kể từ lần cập nhật trước -> server, vì vậy rõ ràng đây là điều đã được cập nhật
+        // Thực hiện các kiểm tra thêm để xem anh ta đã mất hoặc tăng sức khỏe
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

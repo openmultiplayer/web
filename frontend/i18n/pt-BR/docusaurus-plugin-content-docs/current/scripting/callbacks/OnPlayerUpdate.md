@@ -33,7 +33,7 @@ public OnPlayerUpdate(playerid)
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Atualiza a váriavel da arma
     }
-    return 1; // Envia o update para os outros jogadores.
+    return 1; // Envia o update para os outros jogadores
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -60,8 +60,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // A vida do jogador mudou desde o último update -> server, então obviamente foi atualizada.
-        // Vamos fazer uma checagem mais profunda para ver se o mesmo esta ganhando ou perdendo vida, anti-health cheat? ;)
+        // A vida do jogador mudou desde o último update -> server, então obviamente foi atualizada
+        // Vamos fazer uma checagem mais profunda para ver se o mesmo esta ganhando ou perdendo vida
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
