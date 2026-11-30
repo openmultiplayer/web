@@ -127,7 +127,7 @@
     "description": "The title of the tag list page"
   },
   "animations.title": {
-    "message": "open.mp动画预览器",
+    "message": "open.mp 动画查看器",
     "description": "Animations page title"
   },
   "animations.subtitle": {
@@ -135,11 +135,11 @@
     "description": "Animations page subtitle"
   },
   "animations.library": {
-    "message": "动作库：",
+    "message": "动画库：",
     "description": "Library label"
   },
   "animations.selectLibrary": {
-    "message": "选择动作库...",
+    "message": "选择动画库...",
     "description": "Select library option"
   },
   "animations.animation": {
@@ -1807,5 +1807,173 @@
   "faq.help.forum": {
     "message": "论坛",
     "description": "Button to the open.mp forum"
+  },
+  "serverInfo.joined.opening": {
+    "message": "启动器现在应该正在打开游戏。",
+    "description": "Shown after pressing Join, while the launcher opens"
+  },
+  "serverInfo.joined.didntWork": {
+    "message": "没成功？{retry}重试。",
+    "description": "Shown after pressing Join. {retry} opens the server with samp:// instead."
+  },
+  "serverInfo.joined.retry": {
+    "message": "点击这里",
+    "description": "Link that retries joining through samp://"
+  },
+  "serverInfo.joined.download": {
+    "message": "还是没反应？你可能需要安装 {link}。",
+    "description": "Shown after pressing Join, under the retry line. {link} links to the launcher download page."
+  },
+  "docsIntro.tools.animations": {
+    "message": "动画",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.animations.copy": {
+    "message": "全部动画，附视频预览。",
+    "description": "Docs intro tool description"
+  },
+  "docsIntro.tools.vehicles": {
+    "message": "载具",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.vehicles.copy": {
+    "message": "浏览全部载具模型及其 ID。",
+    "description": "Docs intro tool description"
+  },
+  "docsIntro.tools.models": {
+    "message": "模型查看器",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.models.copy": {
+    "message": "在 open.mp 模型库中查找物体模型。",
+    "description": "Docs intro tool description"
+  },
+  "docsIntro.tools.playground": {
+    "message": "Pawn 演练场",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.playground.copy": {
+    "message": "在浏览器中编写、编译并运行 Pawn 代码。",
+    "description": "Docs intro tool description"
+  },
+  "docsIntro.tools.packages": {
+    "message": "包索引",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.packages.copy": {
+    "message": "为你的游戏模式寻找 include 与插件。",
+    "description": "Docs intro tool description"
+  },
+  "docsIntro.tools.uid": {
+    "message": "UID 生成器",
+    "description": "Docs intro tool name"
+  },
+  "docsIntro.tools.uid.copy": {
+    "message": "为 open.mp 组件生成唯一 ID。",
+    "description": "Docs intro tool description"
+  },
+  "idBrowser.copied": {
+    "message": "已复制",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "复制 ID",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "复制代码",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "没有匹配项。换个关键词，或显示全部分类。",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "槽位 {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "模型 {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "弹匣容量 {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "击杀提示图标",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "按名称、ID 或 WEAPON_ 常量搜索",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "搜索武器",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} / {total} 个武器与死亡原因",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "按名称或室内场景 ID 搜索",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "搜索室内场景",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} / {total} 个室内场景",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "开启图例后查看地图会导致游戏崩溃",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "按名称或 ID 搜索",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "搜索地图图标",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} / {total} 个地图图标",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "按名称或模型 ID 搜索",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "搜索拾取物",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} / {total} 个拾取物模型",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "观看预览",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "全部动画库",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "按动画库、名称、描述或索引搜索",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "搜索动画",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} / {total} 个动画",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

@@ -12,7 +12,7 @@ tags: ["community", "resources"]
 - **[Plugin Runner](https://github.com/Y-Less/samp-plugin-runner)** - 直接从命令行运行轻量级服务器版本的工具（无需server.cfg），用于测试插件。
 - **[samp-plugin-boilerplate](https://github.com/Southclaws/samp-plugin-boilerplate)** - 通过模板快速创建插件。
 - **[SA:MP Plugin Template Library](https://github.com/katursis/samp-ptl)** - 使用此模板库快速轻松地创建自定义插件。
-- **[Pawn Playground](https://pg.open.mp)** - 由 open.mp 官方提供的在线 Pawn 代码运行平台。
+- **[Pawn 演练场](https://pg.open.mp)** - 由 open.mp 官方提供的在线 Pawn 代码运行平台。
 - **[Pawn Syntax (Sublime Text)](https://packagecontrol.io/packages/Pawn%20syntax)** - Sublime Text的Pawn自动补全插件。
 - **[Pawn Syntax (Visual Studio Code)](https://marketplace.visualstudio.com/items?itemName=southclaws.vscode-pawn)** - Visual Studio Code的Pawn自动补全插件。
 - **[SA-MP 区域编辑器 (Zone Editor)](https://bitbucket.org/Grimrandomer/samp-zone-editor/downloads)** - 用于创建区域和其他内容的区域编辑器。

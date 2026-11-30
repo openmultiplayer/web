@@ -190,7 +190,7 @@ omp-server --dump-config
 
 <FaqItem question="脚本是用什么语言编写的？">
 
-大多数服务器使用 Pawn——一种类似 C 的小型语言。游戏模式和滤镜脚本由 `.pwn` 文件编译成服务器运行的 `.amx` 文件。可以从 [Pawn 语言](scripting/language/Variables)系列页面入手。如果想在不架设服务器的情况下试写代码，可以使用 [Pawn Playground](https://pg.open.mp/)。
+大多数服务器使用 Pawn——一种类似 C 的小型语言。游戏模式和滤镜脚本由 `.pwn` 文件编译成服务器运行的 `.amx` 文件。可以从 [Pawn 语言](scripting/language/Variables)系列页面入手。如果想在不架设服务器的情况下试写代码，可以使用 [Pawn 演练场](https://pg.open.mp/)。
 
 不过你并不局限于 Pawn。借助 open.mp 的 [C API](https://github.com/openmultiplayer/open.mp-capi)，社区项目可以让你用其他语言编写完整的游戏模式：
 
@@ -199,7 +199,7 @@ omp-server --dump-config
 - **Go**：[ompgo](https://github.com/ompgo-dev/ompgo)
 - **Rust**：[omprs](https://github.com/Sreyas-Sreelal/omprs)
 
-这些项目由社区而非 open.mp 团队维护，使用前请查看各项目的文档并留意其维护活跃度。还有更多项目：在 [Packages](https://packages.open.mp/) 中搜索，或查看推荐清单页面的 [GDK/SDK](awesome#gdksdk) 一节。
+这些项目由社区而非 open.mp 团队维护，使用前请查看各项目的文档并留意其维护活跃度。还有更多项目：在[包索引](https://packages.open.mp/)中搜索，或查看推荐清单页面的 [GDK/SDK](awesome#gdksdk) 一节。
 
 </FaqItem>
 
@@ -223,7 +223,7 @@ open.mp 内置了 NPC 支持：用 [NPC_Create](scripting/functions/NPC_Create) 
 
 <FaqItem question="在哪里能找到 include 文件和插件？">
 
-在 Pawn 包索引 [Packages](https://packages.open.mp/) 中搜索，或浏览[推荐清单](awesome)中的社区列表。
+在 Pawn [包索引](https://packages.open.mp/) 中搜索，或浏览[推荐清单](awesome)中的社区列表。
 
 </FaqItem>
 
