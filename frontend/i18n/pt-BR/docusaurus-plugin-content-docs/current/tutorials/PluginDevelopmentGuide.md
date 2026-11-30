@@ -22,17 +22,17 @@ Eu vejo muitas pessoas perguntarem questões completamente validas e terminarem 
 
 Dito isso, separei alguns sites ótimos para perguntas frequentes e tutorias além da documentação oficial do C/++.
 
-cprogramming.com
+[cprogramming.com](https://www.cprogramming.com/)
 
-cplusplus.com
+[cplusplus.com](https://cplusplus.com/)
 
-learncpp.com
+[learncpp.com](https://www.learncpp.com/)
 
 Se você precisar de assistencia com C/++, você pode perguntar nesses foruns:
 
-dreamincode.net
+[dreamincode.net](https://web.archive.org/web/20220105235917/https://www.dreamincode.net/) (arquivado)
 
-stackoverflow.com
+[stackoverflow.com](https://stackoverflow.com/)
 
 ## FAQ
 
