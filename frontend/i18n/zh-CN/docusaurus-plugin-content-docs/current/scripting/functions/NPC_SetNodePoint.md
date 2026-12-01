@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 在设置点之前必须打开节点
 - 点索引通常从 0 开始
@@ -58,9 +58,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_OpenNode](NPC_OpenNode): 打开节点进行编辑
-- [NPC_GetNodePointPosition](NPC_GetNodePointPosition): 获取点坐标
-- [NPC_GetNodePointCount](NPC_GetNodePointCount): 获取点数量
+- [NPC_OpenNode](NPC_OpenNode): 打开节点以进行编辑
+- [NPC_GetNodePointPosition](NPC_GetNodePointPosition): 获取点的位置
+- [NPC_GetNodePointCount](NPC_GetNodePointCount): 获取点的数量
 - [NPC_UpdateNodePoint](NPC_UpdateNodePoint): 更新现有点
 
 ## 相关回调

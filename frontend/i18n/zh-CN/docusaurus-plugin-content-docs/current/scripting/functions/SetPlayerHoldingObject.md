@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

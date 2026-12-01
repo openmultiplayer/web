@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -54,12 +54,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [CreateMenu](CreateMenu): 创建新菜单
-- [AddMenuItem](AddMenuItem): 添加菜单选项
+- [CreateMenu](CreateMenu): 创建菜单
+- [AddMenuItem](AddMenuItem): 为菜单添加项目
 - [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
 - [DestroyMenu](DestroyMenu): 销毁菜单
 
 ## 相关回调
 
-- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 玩家选择菜单项时触发
-- [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): 玩家退出菜单时触发
+- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 当玩家选择菜单行时触发
+- [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): 当玩家退出菜单时触发

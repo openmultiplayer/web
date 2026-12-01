@@ -38,6 +38,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerVelocity](GetPlayerVelocity): 获取玩家速度
-- [SetVehicleVelocity](SetVehicleVelocity): 设置车辆速度
-- [GetVehicleVelocity](GetVehicleVelocity): 获取车辆速度
+- [GetPlayerVelocity](GetPlayerVelocity): 获取玩家的三维速度
+- [SetVehicleVelocity](SetVehicleVelocity): 设置载具的运动速度
+- [GetVehicleVelocity](GetVehicleVelocity): 获取载具速度

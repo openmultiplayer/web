@@ -1,7 +1,7 @@
 ---
 title: CreatePickup
 sidebar_label: CreatePickup
-description: 创建可追踪的拾取物，功能类似AddStaticPickup但支持后续销毁和拾取检测。
+description: 创建拾取物，功能与 AddStaticPickup 完全相同，但会返回拾取物 ID，可用于后续销毁和拾取检测。
 tags: ["pickup"]
 ---
 
@@ -20,7 +20,7 @@ tags: ["pickup"]
 
 ## 返回值
 
-成功返回拾取物 ID，达到数量上限时返回-1。
+返回创建的拾取物 ID，失败时返回 -1（[拾取物数量上限](../resources/limits)）。
 
 ## 应用示例
 
@@ -39,14 +39,14 @@ DestroyPickup(pickup_Armour); // 使用ID销毁拾取物
 pickup_Armour = 0; // 重置变量避免冲突
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 仅类型 **14** 的拾取物支持车辆内拾取（特殊类型如贿赂物品例外）
+- 仅类型 **14** 的拾取物支持载具内拾取（特殊类型如贿赂物品例外）
 - 所有玩家可见且可拾取
-- 使用 DestroyPickup 时可能出现多人同时拾取（需通过变量控制）
-- 特定模型会触发自动响应（如 M4 模型自动给予武器）
+- 由于延迟，如果在拾取物被拾取的瞬间调用 DestroyPickup，可能出现多名玩家同时拾取同一个拾取物；可通过变量规避。
+- 某些拾取物类型带有「自动响应」，例如在拾取物中使用 M4 模型会自动给予玩家武器和部分弹药。
 
 :::
 
@@ -62,34 +62,34 @@ pickup_Armour = 0; // 重置变量避免冲突
 
 :::
 
-## 关联函数
+## 相关函数
 
-- [AddStaticPickup](AddStaticPickup): 创建静态拾取物
+- [AddStaticPickup](AddStaticPickup): 添加静态拾取物
 - [DestroyPickup](DestroyPickup): 销毁拾取物
-- [IsValidPickup](IsValidPickup): 验证有效性
-- [IsPickupStreamedIn](IsPickupStreamedIn): 检测流加载状态
-- [IsPickupHiddenForPlayer](IsPickupHiddenForPlayer): 检测玩家可见性
-- [SetPickupPos](SetPickupPos): 设置坐标
-- [GetPickupPos](GetPickupPos): 获取坐标
-- [SetPickupModel](SetPickupModel): 更换模型
-- [GetPickupModel](GetPickupModel): 获取当前模型
-- [SetPickupType](SetPickupType): 修改行为类型
-- [GetPickupType](GetPickupType): 获取当前类型
-- [SetPickupVirtualWorld](SetPickupVirtualWorld): 设置虚拟世界
-- [GetPickupVirtualWorld](GetPickupVirtualWorld): 获取虚拟世界
-- [ShowPickupForPlayer](ShowPickupForPlayer): 对玩家显示
-- [HidePickupForPlayer](HidePickupForPlayer): 对玩家隐藏
-- [SetPickupForPlayer](SetPickupForPlayer): 自定义玩家专属属性
-- [CreatePlayerPickup](CreatePlayerPickup): 创建玩家私有拾取物
-- [DestroyPlayerPickup](DestroyPlayerPickup): 销毁私有拾取物
+- [IsValidPickup](IsValidPickup): 检查拾取物是否有效
+- [IsPickupStreamedIn](IsPickupStreamedIn): 检查拾取物是否已为指定玩家流加载
+- [IsPickupHiddenForPlayer](IsPickupHiddenForPlayer): 检查拾取物是否对指定玩家隐藏
+- [SetPickupPos](SetPickupPos): 设置拾取物的位置
+- [GetPickupPos](GetPickupPos): 获取拾取物的坐标
+- [SetPickupModel](SetPickupModel): 设置拾取物的模型
+- [GetPickupModel](GetPickupModel): 获取拾取物的模型 ID
+- [SetPickupType](SetPickupType): 设置拾取物的类型
+- [GetPickupType](GetPickupType): 获取拾取物的类型
+- [SetPickupVirtualWorld](SetPickupVirtualWorld): 设置拾取物的虚拟世界 ID
+- [GetPickupVirtualWorld](GetPickupVirtualWorld): 获取拾取物的虚拟世界 ID
+- [ShowPickupForPlayer](ShowPickupForPlayer): 为指定玩家显示拾取物
+- [HidePickupForPlayer](HidePickupForPlayer): 为指定玩家隐藏拾取物
+- [SetPickupForPlayer](SetPickupForPlayer): 为指定玩家调整拾取物的模型、类型和位置
+- [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
+- [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
 
-## 关联回调
+## 相关回调
 
-- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 玩家拾取时触发
-- [OnPickupStreamIn](../callbacks/OnPickupStreamIn): 流加载时触发
-- [OnPickupStreamOut](../callbacks/OnPickupStreamOut): 流卸载时触发
+- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取拾取物时触发
+- [OnPickupStreamIn](../callbacks/OnPickupStreamIn): 当拾取物进入玩家的可视范围时触发
+- [OnPickupStreamOut](../callbacks/OnPickupStreamOut): 当拾取物离开玩家的可视范围时触发
 
-## 扩展阅读
+## 相关资源
 
 - [拾取物模型列表](../resources/pickupids)
 - [拾取物类型说明](../resources/pickuptypes)

@@ -1,7 +1,7 @@
 ---
 title: ShowVehicle
 sidebar_label: ShowVehicle
-description: 显示被隐藏的车辆。
+description: 显示被隐藏的载具。
 tags: ["vehicle"]
 ---
 
@@ -15,13 +15,13 @@ tags: ["vehicle"]
 
 ## 描述
 
-显示被隐藏的车辆。
+显示被隐藏的载具。
 
 ## 参数
 
 | 参数      | 说明              |
 | --------- | ----------------- |
-| vehicleid | 要显示的车辆 ID。 |
+| vehicleid | 要显示的载具 ID。 |
 
 ## 示例
 
@@ -51,5 +51,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [HideVehicle](HideVehicle): 从游戏中隐藏车辆
-- [IsVehicleHidden](IsVehicleHidden): 检查车辆是否被隐藏
+- [HideVehicle](HideVehicle): 从游戏中隐藏载具
+- [IsVehicleHidden](IsVehicleHidden): 检查载具是否隐藏

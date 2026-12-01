@@ -25,7 +25,7 @@ tags: ["core", "property"]
 ```pawn
 new value[16];
 
-// 通过ID 123984334查询属性值
+// 通过 ID 123984334 查询属性名称
 getproperty(0, "", 123984334, value);
 
 // 解包压缩字符串
@@ -35,7 +35,7 @@ strunpack(value, value, sizeof(value));
 print(value);
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -46,5 +46,5 @@ print(value);
 ## 相关函数
 
 - [setproperty](setproperty): 设置属性值
-- [deleteproperty](deleteproperty): 删除指定属性
-- [existproperty](existproperty): 检测属性是否存在
+- [deleteproperty](deleteproperty): 删除属性
+- [existproperty](existproperty): 检查属性是否存在

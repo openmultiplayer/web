@@ -5,7 +5,7 @@ description: 旋转NPC，使其朝向特定的世界坐标位置。
 tags: ["npc", "angle", "position"]
 ---
 
-<VersionWarn version='omp v1.5.8.3079' />
+<VersionWarnZH_CN version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetFacingAngle](NPC_SetFacingAngle)：设置精确的角度值。
+- [NPC_SetFacingAngle](NPC_SetFacingAngle)：设置 NPC 的朝向角度
 - [NPC_SetAngleToPlayer](NPC_SetAngleToPlayer)：自动朝向特定玩家。
-- [NPC_GetFacingAngle](NPC_GetFacingAngle)：获取 NPC 当前的朝向角度。
-- [NPC_Move](NPC_Move)：将 NPC 移动至指定坐标位置。
+- [NPC_GetFacingAngle](NPC_GetFacingAngle)：获取 NPC 当前的朝向角度
+- [NPC_Move](NPC_Move)：使 NPC 移动到指定位置

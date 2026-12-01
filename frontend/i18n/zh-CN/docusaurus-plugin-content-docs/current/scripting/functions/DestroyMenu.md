@@ -30,10 +30,10 @@ DestroyMenu(exampleMenu);
 ## 相关函数
 
 - [CreateMenu](CreateMenu): 创建菜单
-- [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列的标题
-- [AddMenuItem](AddMenuItem): 向菜单添加项目
+- [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
+- [AddMenuItem](AddMenuItem): 为菜单添加项目
 
 ## 相关回调
 
-- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 当玩家选择菜单中的某一行时触发
+- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 当玩家选择菜单行时触发
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): 当玩家退出菜单时触发

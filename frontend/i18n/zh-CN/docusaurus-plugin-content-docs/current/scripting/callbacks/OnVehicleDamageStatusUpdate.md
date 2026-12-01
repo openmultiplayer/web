@@ -1,24 +1,24 @@
 ---
 title: OnVehicleDamageStatusUpdate
 sidebar_label: OnVehicleDamageStatusUpdate
-description: 当车辆部件（车门/轮胎/面板/车灯）的损坏状态发生变更时触发此回调函数。
+description: 当载具部件（车门/轮胎/面板/车灯）的损坏状态发生变更时触发此回调函数。
 tags: ["vehicle"]
 ---
 
 :::tip
 
-处理车辆损坏状态的相关实用函数请参阅[此处](../resources/damagestatus)
+处理载具损坏状态的相关实用函数请参阅[此处](../resources/damagestatus)
 
 :::
 
 ## 描述
 
-当车辆部件（车门、轮胎、面板或车灯）的损坏状态发生变更时触发此回调函数。
+当载具部件（车门、轮胎、面板或车灯）的损坏状态发生变更时触发此回调函数。
 
 | 参数      | 说明                                                 |
 | --------- | ---------------------------------------------------- |
-| vehicleid | 损坏状态发生变化的车辆ID                             |
-| playerid  | 同步损坏状态变更的玩家ID（造成损坏或修复车辆的玩家） |
+| vehicleid | 损坏状态发生变化的载具ID                             |
+| playerid  | 同步损坏状态变更的玩家ID（其载具被损坏或修复的玩家） |
 
 ## 返回值
 
@@ -44,23 +44,23 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
     // 将轮胎状态重置为未爆胎
     tyres = VEHICLE_TYRE_STATUS_NONE;
 
-    // 更新车辆损坏状态（修复所有轮胎）
+    // 更新载具损坏状态（修复所有轮胎）
     UpdateVehicleDamageStatus(vehicleid, panels, doors, lights, tyres);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-此回调不包含车辆生命值（Health）变化的检测
+此回调不包含载具耐久度变化的检测
 
 :::
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [GetVehicleDamageStatus](../functions/GetVehicleDamageStatus): 获取车辆各部件损坏状态
-- [UpdateVehicleDamageStatus](../functions/UpdateVehicleDamageStatus): 更新车辆损坏状态
+- [GetVehicleDamageStatus](../functions/GetVehicleDamageStatus): 获取载具各部件损坏状态
+- [UpdateVehicleDamageStatus](../functions/UpdateVehicleDamageStatus): 更新载具损坏状态

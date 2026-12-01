@@ -1,7 +1,7 @@
 ---
 title: OnVehicleSirenStateChange
 sidebar_label: OnVehicleSirenStateChange
-description: 当车辆警报器状态发生变更时触发此回调函数。
+description: 当载具警报器状态发生变更时触发此回调函数。
 tags: ["vehicle"]
 ---
 
@@ -9,12 +9,12 @@ tags: ["vehicle"]
 
 ## 描述
 
-当车辆的警报器状态被切换时触发此回调函数。
+当载具的警报器状态被切换时触发此回调函数。
 
 | 参数      | 说明                             |
 | --------- | -------------------------------- |
 | playerid  | 切换警报器状态的玩家ID（驾驶员） |
-| vehicleid | 警报器状态发生变更的车辆ID       |
+| vehicleid | 警报器状态发生变更的载具ID       |
 | newstate  | 警报器新状态（0=关闭，1=开启）   |
 
 ## 返回值
@@ -41,7 +41,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -51,11 +51,6 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [GetVehicleParamsSirenState](../functions/GetVehicleParamsSirenState): 检测车辆警报器当前状态
-- [SetVehicleParamsSirenState](../functions/SetVehicleParamsSirenState): 设置车辆警报器状态
-
-## 相关资源
-
-- [车辆参数类型](../functions/SetVehicleParamsEx)
+- [GetVehicleParamsSirenState](../functions/GetVehicleParamsSirenState): 检测载具警报器状态

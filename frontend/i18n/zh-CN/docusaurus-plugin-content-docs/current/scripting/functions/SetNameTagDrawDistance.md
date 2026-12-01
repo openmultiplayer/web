@@ -23,7 +23,7 @@ tags: ["player", "nametag"]
 SetNameTagDrawDistance(20.0);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -33,6 +33,6 @@ SetNameTagDrawDistance(20.0);
 
 ## 相关函数
 
-- [LimitGlobalChatRadius](LimitGlobalChatRadius): 限制玩家之间的聊天可见距离
-- [ShowNameTags](ShowNameTags): 控制名牌显示开关
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 为指定玩家设置名牌可见性
+- [LimitGlobalChatRadius](LimitGlobalChatRadius): 限制玩家之间可见聊天消息的距离
+- [ShowNameTags](ShowNameTags): 设置名称标签显示开关
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 显示/隐藏指定玩家的名称标签

@@ -1,20 +1,20 @@
 ---
 title: PlayerTextDrawSetPreviewVehCol
 sidebar_label: PlayerTextDrawSetPreviewVehCol
-description: 设置玩家文本绘图3D预览中车辆的配色
+description: 设置玩家文本绘图3D预览中载具的配色
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述
 
-设置玩家文本绘图 3D 预览中显示的车辆主副配色（需预览模型为车辆）
+设置玩家文本绘图 3D 预览中显示的载具主副配色（需预览模型为载具）
 
 | 参数              | 说明                                         |
 | ----------------- | -------------------------------------------- |
 | playerid          | 要修改的玩家 ID                              |
 | PlayerText:textid | 要修改的玩家文本绘图的 ID                    |
-| colour1           | 车辆主[颜色 ID](../resources/vehiclecolorid) |
-| colour2           | 车辆副[颜色 ID](../resources/vehiclecolorid) |
+| colour1           | 载具主[颜色 ID](../resources/vehiclecolorid) |
+| colour2           | 载具副[颜色 ID](../resources/vehiclecolorid) |
 
 ## 返回值
 
@@ -34,29 +34,29 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawTextSize(playerid, gTextDraw[playerid], 40.0, 40.0);
 
     PlayerTextDrawSetPreviewModel(playerid, gTextDraw[playerid], 411); // 设置预览模型为Infernus
-    PlayerTextDrawSetPreviewVehCol(playerid, gTextDraw[playerid], 3, 6); // 主颜色3(亮红)，副颜色6(亮蓝)
+    PlayerTextDrawSetPreviewVehCol(playerid, gTextDraw[playerid], 3, 6);
 
     PlayerTextDrawShow(playerid, gTextDraw[playerid]);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
 生效条件需同时满足：
 
 1. 使用`TEXT_DRAW_FONT_MODEL_PREVIEW`字体类型
-2. 已通过 PlayerTextDrawSetPreviewModel 设置车辆模型
+2. 已通过 PlayerTextDrawSetPreviewModel 设置载具模型
 
 :::
 
 ## 相关函数
 
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置玩家文本绘图的 3D 预览模型
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置玩家文本绘图的 3D 预览旋转
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体类型
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置玩家文本绘图 3D 预览的模型 ID
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 玩家文本绘图的预览旋转角度
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
 
 ## 相关回调
 

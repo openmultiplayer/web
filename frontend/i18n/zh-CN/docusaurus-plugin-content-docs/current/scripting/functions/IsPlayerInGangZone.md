@@ -22,7 +22,7 @@ tags: ["player", "gangzone"]
 
 **false** - 玩家未处于帮派区域内
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -35,9 +35,9 @@ tags: ["player", "gangzone"]
 
 - [GangZoneDestroy](GangZoneDestroy): 销毁帮派区域
 - [GangZoneShowForPlayer](GangZoneShowForPlayer): 为玩家显示帮派区域
-- [GangZoneShowForAll](GangZoneShowForAll): 为全体玩家显示帮派区域
+- [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
 - [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
-- [GangZoneHideForAll](GangZoneHideForAll): 为全体玩家隐藏帮派区域
+- [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
 - [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
 - [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁

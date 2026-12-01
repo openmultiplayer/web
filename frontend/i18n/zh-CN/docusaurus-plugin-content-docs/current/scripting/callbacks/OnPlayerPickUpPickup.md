@@ -46,27 +46,16 @@ public OnPlayerPickUpPickup(playerid, pickupid)
 }
 ```
 
-## 注意事项
-
-:::tip
-
-- 仅适用于通过[CreatePickup](../functions/CreatePickup)创建的常规拾取物
-- 武器拾取物（通过CreateWeaponPickup创建）不会触发此回调
-- 使用前请用IsValidPickup验证拾取物有效性
-
-:::
-
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPickupStreamIn](OnPickupStreamIn): 当拾取物进入玩家可视范围时触发
+- [OnPickupStreamIn](OnPickupStreamIn): 当拾取物进入玩家的可视范围时触发
 - [OnPickupStreamOut](OnPickupStreamOut): 当拾取物离开玩家可视范围时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [CreatePickup](../functions/CreatePickup): 创建常规拾取物
+- [CreatePickup](../functions/CreatePickup): 创建拾取物
 - [DestroyPickup](../functions/DestroyPickup): 销毁拾取物
-- [IsValidPickup](../functions/IsValidPickup): 验证拾取物ID有效性

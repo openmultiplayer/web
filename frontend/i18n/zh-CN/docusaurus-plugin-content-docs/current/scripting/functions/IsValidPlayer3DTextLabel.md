@@ -9,11 +9,11 @@ tags: ["player", "3dtextlabel"]
 
 ## 描述
 
-检测指定玩家的专属 3D 文本标签是否有效。
+检测玩家 3D 文本标签是否有效。
 
 | 参数                | 说明                  |
 | ------------------- | --------------------- |
-| playerid            | 要检测的玩家 ID       |
+| playerid            | 玩家 ID               |
 | PlayerText3D:textid | 玩家的 3D 文本标签 ID |
 
 ## 返回值
@@ -37,5 +37,5 @@ if (IsValidPlayer3DTextLabel(playerid, playerTextId))
 
 ## 相关函数
 
-- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 创建玩家专属 3D 文本标签
-- [IsValid3DTextLabel](IsValid3DTextLabel): 检测全局 3D 文本标签有效性
+- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
+- [IsValid3DTextLabel](IsValid3DTextLabel): 验证 3D 文本标签是否有效

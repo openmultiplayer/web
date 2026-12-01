@@ -45,7 +45,7 @@ public OnGameModeInit()
              最小Y坐标
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

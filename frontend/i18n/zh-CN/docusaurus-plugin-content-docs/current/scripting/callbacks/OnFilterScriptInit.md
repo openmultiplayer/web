@@ -23,7 +23,7 @@ public OnFilterScriptInit()
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnFilterScriptExit](OnFilterScriptExit)：当滤镜脚本卸载时触发
 - [OnGameModeInit](OnGameModeInit)：当游戏模式启动时触发

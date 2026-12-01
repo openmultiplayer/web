@@ -43,7 +43,7 @@ public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 返回 `false` 将阻止 NPC 切换节点，并可能导致其停止导航
@@ -51,14 +51,14 @@ public OnNPCChangeNode(npcid, newnodeid, oldnodeid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_PlayNode](../functions/NPC_PlayNode): 开始 NPC 基于节点的导航
-- [NPC_OpenNode](../functions/NPC_OpenNode): 打开导航节点文件
-- [NPC_CloseNode](../functions/NPC_CloseNode): 关闭导航节点文件
+- [NPC_PlayNode](../functions/NPC_PlayNode): 让 NPC 开始基于节点的导航
+- [NPC_OpenNode](../functions/NPC_OpenNode): 打开节点供使用
+- [NPC_CloseNode](../functions/NPC_CloseNode): 关闭节点
 - [NPC_StopPlayingNode](../functions/NPC_StopPlayingNode): 停止 NPC 节点导航
 
 ## 相关回调
 
-- [OnNPCFinishNode](OnNPCFinishNode): 当 NPC 完成导航完整节点时调用
+- [OnNPCFinishNode](OnNPCFinishNode): NPC 完成节点时调用
 - [OnNPCFinishNodePoint](OnNPCFinishNodePoint): 当 NPC 到达节点中的特定点时调用

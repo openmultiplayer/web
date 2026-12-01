@@ -32,12 +32,13 @@ strunpack(string, pstring);  // 解包已压缩字符串
 ## 相关函数
 
 - [ispacked](ispacked): 检测字符串是否已打包
-- [strpack](strpack): 打包字符串
-- [strcmp](strcmp): 比较字符串是否相同
+- [strpack](strpack): 将字符串打包到目标字符串
+- [strcmp](strcmp): 比较两个字符串是否相同
 - [strfind](strfind): 在字符串中搜索子串
-- [strins](strins): 插入字符串内容
+- [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strmid](strmid): 截取子字符串
-- [strval](strval): 字符串转整型
-- [strcat](strcat): 字符串拼接
-- [strdel](strdel): 删除字符串片段
+- [strmid](strmid): 提取字符串片段
+- [strpack](strpack): 将字符串打包到目标字符串
+- [strval](strval): 将字符串转换为整数值
+- [strcat](strcat): 连接两个字符串到目标引用
+- [strdel](strdel): 删除字符串的部分或全部

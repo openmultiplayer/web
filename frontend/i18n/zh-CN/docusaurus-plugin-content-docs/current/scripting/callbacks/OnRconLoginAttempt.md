@@ -39,7 +39,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 
             GetPlayerIp(i, ipAddress, sizeof(ipAddress));
 
-            if (!strcmp(ip, ipAddress, true)) // 匹配IP地址
+            if (!strcmp(ip, ipAddress, true)) // 若玩家 IP 正是登录失败的 IP
             {
                 SendClientMessage(i, 0xFFFFFFFF, "密码错误，即将踢出！");
                 Kick(i); // 踢出玩家
@@ -51,7 +51,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -62,13 +62,13 @@ public OnRconLoginAttempt(ip[], password[], success)
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnRconCommand](OnRconCommand): 当发送RCON命令时触发
+- [OnRconCommand](OnRconCommand): 当发送 RCON 命令时触发
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [IsPlayerAdmin](../functions/IsPlayerAdmin): 检测玩家是否为RCON管理员
 - [SetPlayerAdmin](../functions/SetPlayerAdmin): 设置玩家为RCON管理员

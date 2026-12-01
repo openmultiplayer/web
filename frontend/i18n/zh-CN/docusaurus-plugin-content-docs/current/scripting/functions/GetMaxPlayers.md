@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## 描述
 
-获取服务器配置文件(config.json)中设置的最大玩家容量。
+返回服务器配置(config.json)中由服务器变量 `max_players` 决定、可加入服务器的最大玩家数量。
 
 ## 示例代码
 
@@ -17,15 +17,15 @@ format(string, sizeof(string), "本服务器最大玩家数量: %i 人！", GetM
 SendClientMessage(playerid, 0xFFFFFFFF, string);  // 向玩家发送服务器最大人数信息
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-此函数不能替代 MAX_PLAYERS 宏定义，不可用于编译时数组大小定义应始终将 MAX_PLAYERS 宏定义为与 max_players 配置相同或更大的值
+此函数不能替代 `MAX_PLAYERS` 宏定义，也不能用于编译时（例如定义数组大小）。应始终将 `MAX_PLAYERS` 重新定义为 `max_players` 变量的值或更大的值。
 
 :::
 
 ## 相关函数
 
-- [GetPlayerPoolSize](GetPlayerPoolSize): 获取当前已连接玩家的最高 ID
+- [GetPlayerPoolSize](GetPlayerPoolSize): 获取当前连接服务器的最大玩家 ID
 - [IsPlayerConnected](IsPlayerConnected): 检测玩家是否已连接服务器

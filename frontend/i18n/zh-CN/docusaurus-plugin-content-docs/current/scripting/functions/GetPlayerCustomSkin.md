@@ -9,7 +9,7 @@ tags: ["player"]
 
 ## 描述
 
-获取玩家通过[AddCharModel](AddCharModel)下载的自定义皮肤类 ID
+获取玩家[从服务器下载](AddCharModel)的自定义皮肤类 ID
 
 | 参数名   | 说明                  |
 | -------- | --------------------- |
@@ -17,7 +17,7 @@ tags: ["player"]
 
 ## 返回值
 
-通过 [AddCharModel](AddCharModel) 函数设置的 **newid** 参数值（若未使用自定义皮肤则返回 0）
+通过 [AddCharModel](AddCharModel) 函数设置的 **newid** 参数值
 
 ## 示例代码
 
@@ -39,5 +39,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerSkin](GetPlayerSkin): 获取玩家当前使用的皮肤 ID
-- [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤模型
+- [GetPlayerSkin](GetPlayerSkin): 获取玩家当前皮肤 ID
+- [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤

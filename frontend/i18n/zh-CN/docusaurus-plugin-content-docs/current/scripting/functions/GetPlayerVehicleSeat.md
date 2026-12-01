@@ -1,13 +1,13 @@
 ---
 title: GetPlayerVehicleSeat
 sidebar_label: GetPlayerVehicleSeat
-description: 获取玩家所在的车辆座位号
+description: 获取玩家所在的载具座位号
 tags: ["player", "vehicle"]
 ---
 
 ## 描述
 
-获取指定玩家当前在车辆中的座位编号
+获取指定玩家当前在载具中的座位编号
 
 | 参数     | 说明                      |
 | -------- | ------------------------- |
@@ -17,7 +17,7 @@ tags: ["player", "vehicle"]
 
 玩家当前所在的座位编号：
 
-- **-1** 未处于车辆中
+- **-1** 未处于载具中
 - **0** 驾驶位
 - **1** 前排乘客位
 - **2** 后排左侧乘客位
@@ -61,5 +61,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerVehicleID](GetPlayerVehicleID): 获取玩家所在车辆的 ID
-- [PutPlayerInVehicle](PutPlayerInVehicle): 将玩家放置到指定车辆座位
+- [GetPlayerVehicleID](GetPlayerVehicleID): 获取玩家当前所在载具 ID
+- [PutPlayerInVehicle](PutPlayerInVehicle): 将玩家放入载具中

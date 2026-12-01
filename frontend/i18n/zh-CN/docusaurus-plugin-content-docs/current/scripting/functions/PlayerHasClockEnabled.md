@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,6 +44,6 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [SetPlayerTime](SetPlayerTime): 设置玩家个人时间
+- [SetPlayerTime](SetPlayerTime): 设置玩家时间
 - [SetWorldTime](SetWorldTime): 设置全局服务器时间
 - [TogglePlayerClock](TogglePlayerClock): 切换右上角时钟显示

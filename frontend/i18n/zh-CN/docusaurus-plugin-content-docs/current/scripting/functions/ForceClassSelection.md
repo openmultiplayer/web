@@ -9,9 +9,9 @@ tags: ["class"]
 
 此函数强制指定玩家返回职业选择界面。
 
-| 参数     | 说明              |
-| -------- | ----------------- |
-| playerid | 需要操作的玩家 ID |
+| 参数     | 说明                        |
+| -------- | --------------------------- |
+| playerid | 要送回职业选择界面的玩家 ID |
 
 ## 返回值
 
@@ -33,18 +33,19 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-当结合使用 [TogglePlayerSpectating](TogglePlayerSpectating) 函数时（如上例所示），此函数不会将玩家状态切换为 PLAYER_STATE_WASTED（濒死状态）。
+- 玩家在重生之前不会回到职业选择界面。可以借助 [TogglePlayerSpectating](TogglePlayerSpectating) 实现，如上例所示。
+- 与 [TogglePlayerSpectating](TogglePlayerSpectating) 配合使用时（如上例所示），此函数不会触发到 `PLAYER_STATE_WASTED` 的[状态变化](../callbacks/OnPlayerStateChange)，该状态见[这里](../resources/playerstates)。
 
 :::
 
 ## 相关函数
 
-- [AddPlayerClass](AddPlayerClass): 添加新职业配置
-- [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤外观
+- [AddPlayerClass](AddPlayerClass): 添加职业类别
+- [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤
 - [GetPlayerSkin](GetPlayerSkin): 获取玩家当前皮肤 ID
 
 ## 相关回调

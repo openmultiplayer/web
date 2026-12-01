@@ -17,7 +17,7 @@ tags: ["server variable", "svar"]
 
 **true** - 函数执行成功
 
-**false** - 函数执行失败。可能原因：不存在指定名称的变量。
+**false** - 函数执行失败。不存在指定名称的变量。
 
 ## 示例
 
@@ -29,7 +29,7 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -39,9 +39,9 @@ DeleteSVar("SomeVarName");
 
 ## 相关函数
 
-- [SetSVarInt](SetSVarInt): 为服务器变量设置整型值
-- [GetSVarInt](GetSVarInt): 获取服务器变量的整数值
-- [SetSVarString](SetSVarString): 为服务器变量设置字符串值
-- [GetSVarString](GetSVarString): 从服务器变量获取字符串值
-- [SetSVarFloat](SetSVarFloat): 为服务器变量设置浮点数值
-- [GetSVarFloat](GetSVarFloat): 从服务器变量获取浮点数值
+- [SetSVarInt](SetSVarInt): 设置整型服务器变量
+- [GetSVarInt](GetSVarInt): 获取整型服务器变量
+- [SetSVarString](SetSVarString): 设置字符串型服务器变量
+- [GetSVarString](GetSVarString): 获取字符串型服务器变量
+- [SetSVarFloat](SetSVarFloat): 设置浮点型服务器变量
+- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量

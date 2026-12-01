@@ -6,7 +6,7 @@ tags: ["camera"]
 
 :::info
 
-以下函数使用视角切换样式：
+以下原生函数等使用视角切换样式：
 [SetPlayerCameraLookAt](../functions/SetPlayerCameraLookAt)、[InterpolateCameraPos](../functions/InterpolateCameraPos) 和 [InterpolateCameraLookAt](../functions/InterpolateCameraLookAt)
 
 :::

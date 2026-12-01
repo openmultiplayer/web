@@ -25,7 +25,7 @@ tags: ["player"]
 // 使玩家42看到玩家1的标记为红色
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 
-// 设置半透明白色标记（聊天文字保持白色但标记不可见）
+// 设置不可见的白色标记（聊天文字保持白色但标记消失）
 SetPlayerMarkerForPlayer(42, 1, 0xFFFFFF00);
 
 // 保持聊天颜色不变，仅隐藏标记（需配合SetPlayerColor使用）
@@ -37,8 +37,8 @@ SetPlayerMarkerForPlayer(42, 1, (GetPlayerColor(1) | 0x000000FF));
 
 ## 相关函数
 
-- [ShowPlayerMarkers](ShowPlayerMarkers): 控制服务器是否显示雷达标记
+- [ShowPlayerMarkers](ShowPlayerMarkers): 控制玩家雷达标记的显示
 - [LimitPlayerMarkerRadius](LimitPlayerMarkerRadius): 限制玩家标记显示半径
 - [SetPlayerColor](SetPlayerColor): 设置玩家全局颜色
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 控制特定玩家名牌的可见性
-- [GetPlayerMarkerForPlayer](GetPlayerMarkerForPlayer): 获取玩家间的标记颜色配置
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 显示/隐藏指定玩家的名称标签
+- [GetPlayerMarkerForPlayer](GetPlayerMarkerForPlayer): 获取指定玩家在另一玩家视角下的名牌与雷达标记颜色

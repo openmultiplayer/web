@@ -24,7 +24,7 @@ tags: ["player"]
 ```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
-    // 当玩家离开车辆时
+    // 当玩家离开载具时
     if (oldstate == PLAYER_STATE_DRIVER || oldstate == PLAYER_STATE_PASSENGER)
     {
         StopAudioStreamForPlayer(playerid); // 停止音频流

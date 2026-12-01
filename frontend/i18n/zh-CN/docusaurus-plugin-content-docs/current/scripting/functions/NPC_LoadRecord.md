@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 在使用 NPC_StartPlayback 之前加载录制
 

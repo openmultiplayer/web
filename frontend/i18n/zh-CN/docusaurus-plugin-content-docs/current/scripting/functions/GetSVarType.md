@@ -17,6 +17,8 @@ tags: ["server variable", "svar"]
 
 返回服务器变量的[类型](../resources/svartypes)
 
+若指定名称的服务器变量不存在，则返回 `SERVER_VARTYPE_NONE`（0）。
+
 ## 示例
 
 ```pawn

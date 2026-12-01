@@ -37,11 +37,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-对车辆中的玩家使用此函数会立即将其移出车辆。可用于快速弹出玩家。
+对载具中的玩家使用此函数会立即将其移出载具。可用于快速弹出玩家。
 
 :::
 
@@ -54,6 +54,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [SetPlayerPosFindZ](SetPlayerPosFindZ): 设置玩家位置并寻找地面高度
-- [GetPlayerPos](GetPlayerPos): 获取玩家位置
-- [SetVehiclePos](SetVehiclePos): 设置车辆位置
-- [GetVehiclePos](GetVehiclePos): 获取车辆位置
+- [GetPlayerPos](GetPlayerPos): 获取玩家的位置
+- [SetVehiclePos](SetVehiclePos): 设置载具的位置
+- [GetVehiclePos](GetVehiclePos): 获取载具的位置

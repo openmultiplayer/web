@@ -29,13 +29,13 @@ public OnPlayerExitedMenu(playerid)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerSelectedMenuRow](OnPlayerSelectedMenuRow): 当玩家选择菜单中的某行时触发
+- [OnPlayerSelectedMenuRow](OnPlayerSelectedMenuRow): 当玩家选择菜单行时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [CreateMenu](../functions/CreateMenu): 创建菜单
 - [DestroyMenu](../functions/DestroyMenu): 销毁菜单

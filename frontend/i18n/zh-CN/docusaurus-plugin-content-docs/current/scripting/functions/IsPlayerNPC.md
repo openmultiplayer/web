@@ -7,7 +7,7 @@ tags: ["player", "npc"]
 
 ## 描述
 
-检测指定玩家是否属于系统控制的非玩家角色（NPC）
+检测指定玩家是否属于非玩家角色（NPC）
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -17,7 +17,7 @@ tags: ["player", "npc"]
 
 **true** - 目标为 NPC 角色
 
-**false** - 目标为真实玩家
+**false** - 目标不是 NPC
 
 ## 示例代码
 
@@ -37,4 +37,4 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [ConnectNPC](ConnectNPC): 建立 NPC 角色连接
-- [IsPlayerAdmin](IsPlayerAdmin): 验证玩家管理员权限状态
+- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为RCON管理员

@@ -19,4 +19,4 @@ tags: ["time"]
 
 ## 相关函数
 
-- [GetTickCount](GetTickCount): 返回一个每毫秒递增的时间戳数值
+- [GetTickCount](GetTickCount): 获取服务器的运行时长。

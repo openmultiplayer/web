@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 射击时间以每次射击之间的毫秒为单位
 - 使用 NPC_GetWeaponShootTime 检查当前射击时间
@@ -54,11 +54,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetWeaponShootTime](NPC_GetWeaponShootTime): 获取射击时间
-- [NPC_IsShooting](NPC_IsShooting): 检查是否正在射击
+- [NPC_IsShooting](NPC_IsShooting): 检查 NPC 是否正在射击
 - [NPC_Shoot](NPC_Shoot): 让 NPC 射击
-- [NPC_GetWeapon](NPC_GetWeapon): 获取当前武器
+- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
 
 ## 相关回调
 
-- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 射击时调用
-- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对他人造成伤害时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

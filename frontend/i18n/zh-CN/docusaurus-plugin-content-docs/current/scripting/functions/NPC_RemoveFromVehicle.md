@@ -1,7 +1,7 @@
 ---
 title: NPC_RemoveFromVehicle
 sidebar_label: NPC_RemoveFromVehicle
-description: 将 NPC 从其当前车辆中移出。
+description: 将 NPC 从其当前载具中移出。
 tags: ["npc", "vehicle"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["npc", "vehicle"]
 
 ## 描述
 
-将 NPC 从其当前车辆中移出。
+将 NPC 从其当前载具中移出。
 
 | 参数  | 说明      |
 | ----- | --------- |
@@ -17,7 +17,7 @@ tags: ["npc", "vehicle"]
 
 ## 返回值
 
-如果 NPC 成功从车辆中移出则返回`true`，否则返回`false`。
+如果 NPC 成功从载具中移出则返回`true`，否则返回`false`。
 
 ## 示例
 
@@ -35,26 +35,26 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new bool:success = NPC_RemoveFromVehicle(npcid);
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 从车辆中移出：%s", npcid, success ? "成功" : "失败");
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 从载具中移出：%s", npcid, success ? "成功" : "失败");
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
-- NPC 会立即出现在车辆外，没有退出动画
+- NPC 会立即出现在载具外，没有退出动画
 - 使用 NPC_ExitVehicle 进行带动画的退出
-- 如果 NPC 不在车辆中则返回 false
-- NPC 位置将设置在车辆附近
+- 如果 NPC 不在载具中则返回 false
+- NPC 位置将设置在载具附近
 
 ## 相关函数
 
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [NPC_ExitVehicle](NPC_ExitVehicle): 让 NPC 带动画退出车辆
-- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的车辆
-- [NPC_GetVehicleSeat](NPC_GetVehicleSeat): 获取 NPC 的座位
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [NPC_ExitVehicle](NPC_ExitVehicle): 使 NPC 带动画退出载具
+- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的载具
+- [NPC_GetVehicleSeat](NPC_GetVehicleSeat): 获取 NPC 在载具中的座位
 
 ## 相关回调
 

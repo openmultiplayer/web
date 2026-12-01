@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [CreateMenu](CreateMenu): 创建一个菜单
-- [DestroyMenu](DestroyMenu): 销毁一个菜单
+- [CreateMenu](CreateMenu): 创建菜单
+- [DestroyMenu](DestroyMenu): 销毁菜单
 - [AddMenuItem](AddMenuItem): 为菜单添加项目
 - [IsMenuDisabled](IsMenuDisabled): 检查菜单是否被禁用

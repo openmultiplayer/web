@@ -49,7 +49,7 @@ GetObjectMaterial(objectid, 0, modelid, textureLibrary, sizeof(textureLibrary), 
 
 ## 相关函数
 
-- [SetObjectMaterial](SetObjectMaterial): 用游戏中其他模型的纹理替换物体的材质
+- [SetObjectMaterial](SetObjectMaterial): 将物体的纹理替换为游戏中其他模型的纹理
 - [SetObjectMaterialText](SetObjectMaterialText): 使用文本替换物体的材质纹理
 - [IsObjectMaterialSlotUsed](IsObjectMaterialSlotUsed): 检查物体材质槽位是否被使用
 - [GetObjectMaterialText](GetObjectMaterialText): 从物体的材质索引获取文本材质数据

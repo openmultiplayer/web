@@ -38,5 +38,5 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [Create3DTextLabel](Create3DTextLabel): 在指定坐标创建全局 3D 文本标签
-- [IsValidPlayer3DTextLabel](IsValidPlayer3DTextLabel): 检测玩家 3D 文本标签有效性
+- [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
+- [IsValidPlayer3DTextLabel](IsValidPlayer3DTextLabel): 检查玩家的 3D 文本标签是否有效

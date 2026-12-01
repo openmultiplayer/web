@@ -19,15 +19,15 @@ tags: ["player", "gangzone"]
 ## 返回值
 
 **true** - 帮派区域对玩家可见  
-**false** - 帮派区域不可见或未加载
+**false** - 帮派区域对玩家不可见
 
 ## 相关函数
 
 - [GangZoneDestroy](GangZoneDestroy): 销毁帮派区域
 - [GangZoneShowForPlayer](GangZoneShowForPlayer): 为玩家显示帮派区域
 - [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
-- [GangZoneHideForPlayer](GangZoneHideForPlayer): 对玩家隐藏帮派区域
-- [GangZoneHideForAll](GangZoneHideForAll): 对所有玩家隐藏帮派区域
+- [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
+- [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
 - [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
 - [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁

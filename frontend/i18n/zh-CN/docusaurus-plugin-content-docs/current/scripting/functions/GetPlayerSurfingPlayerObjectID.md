@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSurfingPlayerObjectID
 sidebar_label: GetPlayerSurfingPlayerObjectID
-description: 获取玩家正在“冲浪”的玩家私有物体ID。
+description: 获取玩家正在“冲浪”的玩家物体ID。
 tags: ["player", "object", "playerobject"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["player", "object", "playerobject"]
 
 ## 描述
 
-获取玩家当前正在“冲浪”的玩家私有物体 ID。
+获取玩家当前正在“冲浪”的玩家物体 ID。
 
 | 参数     | 说明                       |
 | -------- | -------------------------- |
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
         new
             szMessage[46];
 
-        format(szMessage, sizeof(szMessage), "你正在“冲浪”玩家私有物体 #%d。", GetPlayerSurfingPlayerObjectID(playerid));
+        format(szMessage, sizeof(szMessage), "你正在“冲浪”玩家物体 #%d。", GetPlayerSurfingPlayerObjectID(playerid));
         SendClientMessage(playerid, 0xA9C4E4FF, szMessage);
     }
     return 0;
@@ -40,5 +40,5 @@ public OnPlayerText(playerid, text[])
 ## 相关函数
 
 - [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): 获取玩家正在“冲浪”的物体 ID
-- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的车辆 ID
+- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的载具 ID
 - [GetPlayerSurfingOffsets](GetPlayerSurfingOffsets): 获取玩家“冲浪”时的坐标偏移量

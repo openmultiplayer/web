@@ -30,5 +30,5 @@ public OnFilterScriptInit()
 
 ## 相关函数
 
-- [CallLocalFunction](CallLocalFunction): 调用脚本内的函数
+- [CallLocalFunction](CallLocalFunction): 调用当前脚本中的函数
 - [CallRemoteFunction](CallRemoteFunction): 跨脚本调用函数

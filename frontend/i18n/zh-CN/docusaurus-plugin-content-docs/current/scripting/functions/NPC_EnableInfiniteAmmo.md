@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 启用时，NPC 永远不会耗尽弹药
 - 这会影响 NPC 使用的所有武器
@@ -50,9 +50,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_IsInfiniteAmmoEnabled](NPC_IsInfiniteAmmoEnabled): 检查是否启用了无限弹药
-- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 弹药
+- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 的弹药
 - [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
 
 ## 相关回调
 

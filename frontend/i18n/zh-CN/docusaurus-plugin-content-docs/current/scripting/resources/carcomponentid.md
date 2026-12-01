@@ -1,38 +1,38 @@
 ---
-title: 车辆组件ID
-sidebar_label: 车辆组件ID
-description: 关于车辆组件ID、模型名称、部件、类型、支持车辆及价格的信息。
+title: 载具组件ID
+sidebar_label: 载具组件ID
+description: 关于载具组件ID、模型名称、部件、类型、支持载具及价格的信息。
 tags: ["vehicle", "component"]
 ---
 
-| ID   | 模型名称       | 部件     | 类型                | 支持车辆                   | 价格  |
+| ID   | 模型名称       | 部件     | 类型                | 支持载具                   | 价格  |
 | ---- | -------------- | -------- | ------------------- | -------------------------- | ----- |
-| 1000 | spl_b_mar_m    | 扰流板   | 专业版              | 特定 Transfender 车辆      | $400  |
-| 1001 | spl_b_bab_m    | 扰流板   | 胜利版              | 特定 Transfender 车辆      | $550  |
-| 1002 | spl_b_bar_m    | 扰流板   | 直线加速版          | 特定 Transfender 车辆      | $200  |
-| 1003 | spl_b_mab_m    | 扰流板   | 阿尔法版            | 特定 Transfender 车辆      | $250  |
-| 1004 | bnt_b_sc_m     | 引擎盖   | 冠军版进气口        | 特定 Transfender 车辆      | $100  |
-| 1005 | bnt_b_sc_l     | 引擎盖   | 狂暴版进气口        | 特定 Transfender 车辆      | $150  |
-| 1006 | rf_b_sc_r      | 车顶     | 车顶进气口          | 特定 Transfender 车辆      | $80   |
-| 1007 | wg_l_b_ssk     | 侧裙     | 右侧侧裙            | 特定 Transfender 车辆      | $500  |
-| 1008 | nto_b_l        | 氮气加速 | 5 次使用            | 多数车辆、多数飞机和直升机 | $500  |
-| 1009 | nto_b_s        | 氮气加速 | 2 次使用            | 多数车辆、多数飞机和直升机 | $200  |
-| 1010 | nto_b_tw       | 氮气加速 | 10 次使用           | 多数车辆、多数飞机和直升机 | $1000 |
-| 1011 | bnt_b_sc_p_m   | 引擎盖   | 竞赛版进气口        | 特定 Transfender 车辆      | $220  |
-| 1012 | bnt_b_sc_p_l   | 引擎盖   | 工作版进气口        | 特定 Transfender 车辆      | $250  |
-| 1013 | lgt_b_rspt     | 车灯     | 圆形雾灯            | 特定 Transfender 车辆      | $100  |
-| 1014 | spl_b_bar_l    | 扰流板   | 冠军版              | 特定 Transfender 车辆      | $400  |
-| 1015 | spl_b_bbr_l    | 扰流板   | 竞赛版              | 特定 Transfender 车辆      | $500  |
-| 1016 | spl_b_bbr_m    | 扰流板   | 工作版              | 特定 Transfender 车辆      | $200  |
-| 1017 | wg_r_b_ssk     | 侧裙     | 左侧侧裙            | 特定 Transfender 车辆      | $500  |
-| 1018 | exh_b_ts       | 排气管   | 上扬式              | 多数车辆                   | $350  |
-| 1019 | exh_b_t        | 排气管   | 双出式              | 多数车辆                   | $300  |
-| 1020 | exh_b_l        | 排气管   | 大型                | 多数车辆                   | $250  |
-| 1021 | exh_b_m        | 排气管   | 中型                | 多数车辆                   | $200  |
-| 1022 | exh_b_s        | 排气管   | 小型                | 多数车辆                   | $150  |
-| 1023 | spl_b_bbb_m    | 扰流板   | 狂暴版              | 特定 Transfender 车辆      | $350  |
-| 1024 | lgt_b_sspt     | 车灯     | 方形雾灯            | 特定 Transfender 车辆      | $50   |
-| 1025 | wheel_or1      | 轮毂     | 越野型              | 特定 Transfender 车辆      | $1000 |
+| 1000 | spl_b_mar_m    | 扰流板   | 专业版              | 特定 Transfender 载具      | $400  |
+| 1001 | spl_b_bab_m    | 扰流板   | 胜利版              | 特定 Transfender 载具      | $550  |
+| 1002 | spl_b_bar_m    | 扰流板   | 直线加速版          | 特定 Transfender 载具      | $200  |
+| 1003 | spl_b_mab_m    | 扰流板   | 阿尔法版            | 特定 Transfender 载具      | $250  |
+| 1004 | bnt_b_sc_m     | 引擎盖   | 冠军版进气口        | 特定 Transfender 载具      | $100  |
+| 1005 | bnt_b_sc_l     | 引擎盖   | 狂暴版进气口        | 特定 Transfender 载具      | $150  |
+| 1006 | rf_b_sc_r      | 车顶     | 车顶进气口          | 特定 Transfender 载具      | $80   |
+| 1007 | wg_l_b_ssk     | 侧裙     | 右侧侧裙            | 特定 Transfender 载具      | $500  |
+| 1008 | nto_b_l        | 氮气加速 | 5 次                | 多数载具、多数飞机和直升机 | $500  |
+| 1009 | nto_b_s        | 氮气加速 | 2 次                | 多数载具、多数飞机和直升机 | $200  |
+| 1010 | nto_b_tw       | 氮气加速 | 10 次               | 多数载具、多数飞机和直升机 | $1000 |
+| 1011 | bnt_b_sc_p_m   | 引擎盖   | 竞赛版进气口        | 特定 Transfender 载具      | $220  |
+| 1012 | bnt_b_sc_p_l   | 引擎盖   | Worx 进气口         | 特定 Transfender 载具      | $250  |
+| 1013 | lgt_b_rspt     | 车灯     | 圆形雾灯            | 特定 Transfender 载具      | $100  |
+| 1014 | spl_b_bar_l    | 扰流板   | 冠军版              | 特定 Transfender 载具      | $400  |
+| 1015 | spl_b_bbr_l    | 扰流板   | 竞赛版              | 特定 Transfender 载具      | $500  |
+| 1016 | spl_b_bbr_m    | 扰流板   | Worx                | 特定 Transfender 载具      | $200  |
+| 1017 | wg_r_b_ssk     | 侧裙     | 左侧侧裙            | 特定 Transfender 载具      | $500  |
+| 1018 | exh_b_ts       | 排气管   | 上扬式              | 多数载具                   | $350  |
+| 1019 | exh_b_t        | 排气管   | 双出式              | 多数载具                   | $300  |
+| 1020 | exh_b_l        | 排气管   | 大型                | 多数载具                   | $250  |
+| 1021 | exh_b_m        | 排气管   | 中型                | 多数载具                   | $200  |
+| 1022 | exh_b_s        | 排气管   | 小型                | 多数载具                   | $150  |
+| 1023 | spl_b_bbb_m    | 扰流板   | 狂暴版              | 特定 Transfender 载具      | $350  |
+| 1024 | lgt_b_sspt     | 车灯     | 方形雾灯            | 特定 Transfender 载具      | $50   |
+| 1025 | wheel_or1      | 轮毂     | 越野型              | 特定 Transfender 载具      | $1000 |
 | 1026 | wg_l_a_s       | 侧裙     | 右侧外星人侧裙      | Sultan                     | $480  |
 | 1027 | wg_r_a_s       | 侧裙     | 左侧外星人侧裙      | Sultan                     | $480  |
 | 1028 | exh_a_s        | 排气管   | 外星人版            | Sultan                     | $770  |
@@ -50,7 +50,7 @@ tags: ["vehicle", "component"]
 | 1040 | wg_r_a_l       | 侧裙     | 左侧外星人侧裙      | Elegy                      | $500  |
 | 1041 | wg_r_c_l       | 侧裙     | 右侧 X-Flow 侧裙    | Elegy                      | $390  |
 | 1042 | wg_l_lr_br1    | 侧裙     | 右侧镀铬侧裙        | Broadway                   | $1000 |
-| 1043 | exh_lr_br2     | 排气管   | 极速版              | Broadway                   | $500  |
+| 1043 | exh_lr_br2     | 排气管   | Slamin              | Broadway                   | $500  |
 | 1044 | exh_lr_br1     | 排气管   | 镀铬版              | Broadway                   | $500  |
 | 1045 | exh_c_f        | 排气管   | X-Flow 版           | Flash                      | $510  |
 | 1046 | exh_a_f        | 排气管   | 外星人版            | Flash                      | $710  |
@@ -80,21 +80,21 @@ tags: ["vehicle", "component"]
 | 1070 | wg_l_c_j       | 侧裙     | 右侧 X-Flow 侧裙    | Jester                     | $450  |
 | 1071 | wg_r_a_j       | 侧裙     | 左侧外星人侧裙      | Jester                     | $550  |
 | 1072 | wg_r_c_j       | 侧裙     | 左侧 X-Flow 侧裙    | Jester                     | $450  |
-| 1073 | wheel_sr6      | 轮毂     | 暗影版              | 多数车辆                   | $1100 |
-| 1074 | wheel_sr3      | 轮毂     | 巨型版              | 多数车辆                   | $1030 |
-| 1075 | wheel_sr2      | 轮毂     | 轮辋闪光版          | 多数车辆                   | $980  |
-| 1076 | wheel_lr4      | 轮毂     | 辐条版              | 多数车辆                   | $1560 |
-| 1077 | wheel_lr1      | 轮毂     | 经典版              | 多数车辆                   | $1620 |
-| 1078 | wheel_lr3      | 轮毂     | 扭曲版              | 多数车辆                   | $1200 |
-| 1079 | wheel_sr1      | 轮毂     | 切割版              | 多数车辆                   | $1030 |
-| 1080 | wheel_sr5      | 轮毂     | 切换版              | 多数车辆                   | $900  |
-| 1081 | wheel_sr4      | 轮毂     | 沟槽版              | 多数车辆                   | $1230 |
-| 1082 | wheel_gn1      | 轮毂     | 进口版              | 多数车辆                   | $820  |
-| 1083 | wheel_lr2      | 轮毂     | 美元版              | 多数车辆                   | $1560 |
-| 1084 | wheel_lr5      | 轮毂     | 恍惚版              | 多数车辆                   | $1350 |
-| 1085 | wheel_gn2      | 轮毂     | 原子版              | 多数车辆                   | $770  |
-| 1086 | stereo         | 音响     | 立体声音响          | 多数车辆                   | $100  |
-| 1087 | hydralics      | 液压系统 | 液压装置            | 多数车辆                   | $1500 |
+| 1073 | wheel_sr6      | 轮毂     | 暗影版              | 多数载具                   | $1100 |
+| 1074 | wheel_sr3      | 轮毂     | 巨型版              | 多数载具                   | $1030 |
+| 1075 | wheel_sr2      | 轮毂     | 轮辋闪光版          | 多数载具                   | $980  |
+| 1076 | wheel_lr4      | 轮毂     | 辐条版              | 多数载具                   | $1560 |
+| 1077 | wheel_lr1      | 轮毂     | 经典版              | 多数载具                   | $1620 |
+| 1078 | wheel_lr3      | 轮毂     | 扭曲版              | 多数载具                   | $1200 |
+| 1079 | wheel_sr1      | 轮毂     | 切割版              | 多数载具                   | $1030 |
+| 1080 | wheel_sr5      | 轮毂     | 切换版              | 多数载具                   | $900  |
+| 1081 | wheel_sr4      | 轮毂     | Grove               | 多数载具                   | $1230 |
+| 1082 | wheel_gn1      | 轮毂     | 进口版              | 多数载具                   | $820  |
+| 1083 | wheel_lr2      | 轮毂     | 美元版              | 多数载具                   | $1560 |
+| 1084 | wheel_lr5      | 轮毂     | 恍惚版              | 多数载具                   | $1350 |
+| 1085 | wheel_gn2      | 轮毂     | 原子版              | 多数载具                   | $770  |
+| 1086 | stereo         | 音响     | 立体声音响          | 多数载具                   | $100  |
+| 1087 | hydralics      | 液压系统 | 液压装置            | 多数载具                   | $1500 |
 | 1088 | rf_a_u         | 车顶     | 外星人版            | Uranus                     | $150  |
 | 1089 | exh_c_u        | 排气管   | X-Flow 版           | Uranus                     | $650  |
 | 1090 | wg_l_a_u       | 侧裙     | 右侧外星人侧裙      | Uranus                     | $450  |
@@ -103,56 +103,56 @@ tags: ["vehicle", "component"]
 | 1093 | wg_l_c_u       | 侧裙     | 左侧 X-Flow 侧裙    | Uranus                     | $350  |
 | 1094 | wg_r_a_u       | 侧裙     | 左侧外星人侧裙      | Uranus                     | $450  |
 | 1095 | wg_r_c_u       | 侧裙     | 右侧 X-Flow 侧裙    | Uranus                     | $350  |
-| 1096 | wheel_gn3      | 轮毂     | 阿哈布版            | 多数车辆                   | $1000 |
-| 1097 | wheel_gn4      | 轮毂     | 虚拟版              | 多数车辆                   | $620  |
-| 1098 | wheel_gn5      | 轮毂     | 入门版              | 多数车辆                   | $1140 |
+| 1096 | wheel_gn3      | 轮毂     | 阿哈布版            | 多数载具                   | $1000 |
+| 1097 | wheel_gn4      | 轮毂     | 虚拟版              | 多数载具                   | $620  |
+| 1098 | wheel_gn5      | 轮毂     | 入门版              | 多数载具                   | $1140 |
 | 1099 | wg_r_lr_br1    | 侧裙     | 左侧镀铬侧裙        | Broadway                   | $1000 |
-| 1100 | misc_c_lr_rem1 | 前保险杠 | 镀铬格栅            | Remington                  | $940  |
+| 1100 | misc_c_lr_rem1 | 防撞杆   | 镀铬格栅            | Remington                  | $940  |
 | 1101 | wg_r_lr_rem1   | 侧裙     | 左侧`镀铬火焰`侧裙  | Remington                  | $780  |
 | 1102 | wg_r_lr_sv     | 侧裙     | 左侧`镀铬条纹`侧裙  | Savanna                    | $830  |
 | 1103 | rf_lr_bl2      | 车顶     | 敞篷版              | Blade                      | $3250 |
 | 1104 | exh_lr_bl1     | 排气管   | 镀铬版              | Blade                      | $1610 |
-| 1105 | exh_lr_bl2     | 排气管   | 极速版              | Blade                      | $1540 |
+| 1105 | exh_lr_bl2     | 排气管   | Slamin              | Blade                      | $1540 |
 | 1106 | wg_l_lr_rem2   | 侧裙     | 右侧`镀铬拱门`侧裙  | Remington                  | $780  |
 | 1107 | wg_r_lr_bl1    | 侧裙     | 左侧`镀铬条纹`侧裙  | Blade                      | $780  |
 | 1108 | wg_l_lr_bl1    | 侧裙     | 右侧`镀铬条纹`侧裙  | Blade                      | $780  |
-| 1109 | bbb_lr_slv1    | 后保险杠 | 镀铬版              | Slamvan                    | $1610 |
-| 1110 | bbb_lr_slv2    | 后保险杠 | 极速版              | Slamvan                    | $1540 |
+| 1109 | bbb_lr_slv1    | 后防撞杆 | 镀铬版              | Slamvan                    | $1610 |
+| 1110 | bbb_lr_slv2    | 后防撞杆 | Slamin              | Slamvan                    | $1540 |
 | 1111 | bnt_lr_slv1    | 前标牌   | 小标牌?             | Slamvan                    | $0    |
 | 1112 | bnt_lr_slv2    | 前标牌   | 小标牌?             | Slamvan                    | $0    |
 | 1113 | exh_lr_slv1    | 排气管   | 镀铬版              | Slamvan                    | $3340 |
-| 1114 | exh_lr_slv2    | 排气管   | 极速版              | Slamvan                    | $3250 |
-| 1115 | fbb_lr_slv1    | 前保险杠 | 镀铬版              | Slamvan                    | $2130 |
-| 1116 | fbb_lr_slv2    | 前保险杠 | 极速版              | Slamvan                    | $2050 |
+| 1114 | exh_lr_slv2    | 排气管   | Slamin              | Slamvan                    | $3250 |
+| 1115 | fbb_lr_slv1    | 前防撞杆 | 镀铬版              | Slamvan                    | $2130 |
+| 1116 | fbb_lr_slv2    | 前防撞杆 | Slamin              | Slamvan                    | $2050 |
 | 1117 | fbmp_lr_slv1   | 前保险杠 | 镀铬版              | Slamvan                    | $2040 |
 | 1118 | wg_l_lr_slv1   | 侧裙     | 右侧`镀铬饰边`侧裙  | Slamvan                    | $780  |
 | 1119 | wg_l_lr_slv2   | 侧裙     | 右侧`轮毂罩`侧裙    | Slamvan                    | $940  |
 | 1120 | wg_r_lr_slv1   | 侧裙     | 左侧`镀铬饰边`侧裙  | Slamvan                    | $780  |
 | 1121 | wg_r_lr_slv2   | 侧裙     | 左侧`轮毂罩`侧裙    | Slamvan                    | $940  |
 | 1122 | wg_l_lr_rem1   | 侧裙     | 右侧`镀铬火焰`侧裙  | Remington                  | $780  |
-| 1123 | misc_c_lr_rem2 | 前保险杠 | 镀铬横杆前保险杠    | Remington                  | $860  |
+| 1123 | misc_c_lr_rem2 | 防撞杆   | 镀铬横杆            | Remington                  | $860  |
 | 1124 | wg_r_lr_rem2   | 侧裙     | 左侧`镀铬拱门`侧裙  | Remington                  | $780  |
-| 1125 | misc_c_lr_rem3 | 前保险杠 | 镀铬灯饰前保险杠    | Remington                  | $1120 |
+| 1125 | misc_c_lr_rem3 | 防撞杆   | 镀铬灯饰            | Remington                  | $1120 |
 | 1126 | exh_lr_rem1    | 排气管   | 镀铬排气管          | Remington                  | $3340 |
 | 1127 | exh_lr_rem2    | 排气管   | 极速排气管          | Remington                  | $3250 |
 | 1128 | rf_lr_bl1      | 车顶     | 乙烯基硬顶          | Blade                      | $3340 |
 | 1129 | exh_lr_sv1     | 排气管   | 镀铬版              | Savanna                    | $1650 |
 | 1130 | rf_lr_sv1      | 车顶     | 硬顶版              | Savanna                    | $3380 |
 | 1131 | rf_lr_sv2      | 车顶     | 软顶版              | Savanna                    | $3290 |
-| 1132 | exh_lr_sv2     | 排气管   | 极速版              | Savanna                    | $1590 |
+| 1132 | exh_lr_sv2     | 排气管   | Slamin              | Savanna                    | $1590 |
 | 1133 | wg_l_lr_sv     | 侧裙     | 右侧`镀铬条纹`侧裙  | Savanna                    | $830  |
 | 1134 | wg_l_lr_t1     | 侧裙     | 右侧`镀铬条纹`侧裙  | Tornado                    | $800  |
-| 1135 | exh_lr_t2      | 排气管   | 极速版              | Tornado                    | $1500 |
+| 1135 | exh_lr_t2      | 排气管   | Slamin              | Tornado                    | $1500 |
 | 1136 | exh_lr_t1      | 排气管   | 镀铬版              | Tornado                    | $1000 |
 | 1137 | wg_r_lr_t1     | 侧裙     | 左侧`镀铬条纹`侧裙  | Tornado                    | $800  |
 | 1138 | spl_a_s_b      | 扰流板   | 外星人版            | Sultan                     | $580  |
 | 1139 | spl_c_s_b      | 扰流板   | X-Flow 版           | Sultan                     | $470  |
 | 1140 | rbmp_c_s       | 后保险杠 | X-Flow 版           | Sultan                     | $870  |
 | 1141 | rbmp_a_s       | 后保险杠 | 外星人版            | Sultan                     | $980  |
-| 1142 | bntr_b_ov      | 通风口   | 左侧椭圆通风口      | 特定 Transfender 车辆      | $150  |
-| 1143 | bntl_b_ov      | 通风口   | 右侧椭圆通风口      | 特定 Transfender 车辆      | $150  |
-| 1144 | bntr_b_sq      | 通风口   | 左侧方形通风口      | 特定 Transfender 车辆      | $100  |
-| 1145 | bntl_b_sq      | 通风口   | 右侧方形通风口      | 特定 Transfender 车辆      | $100  |
+| 1142 | bntr_b_ov      | 通风口   | 左侧椭圆通风口      | 特定 Transfender 载具      | $150  |
+| 1143 | bntl_b_ov      | 通风口   | 右侧椭圆通风口      | 特定 Transfender 载具      | $150  |
+| 1144 | bntr_b_sq      | 通风口   | 左侧方形通风口      | 特定 Transfender 载具      | $100  |
+| 1145 | bntl_b_sq      | 通风口   | 右侧方形通风口      | 特定 Transfender 载具      | $100  |
 | 1146 | spl_c_l_b      | 扰流板   | X-Flow 版           | Elegy                      | $490  |
 | 1147 | spl_a_l_b      | 扰流板   | 外星人版            | Elegy                      | $600  |
 | 1148 | rbmp_c_l       | 后保险杠 | X-Flow 版           | Elegy                      | $890  |
@@ -182,29 +182,29 @@ tags: ["vehicle", "component"]
 | 1172 | fbmp_c_l       | 前保险杠 | X-Flow 版           | Elegy                      | $900  |
 | 1173 | fbmp_c_j       | 前保险杠 | X-Flow 版           | Jester                     | $950  |
 | 1174 | fbmp_lr_br1    | 前保险杠 | 镀铬版              | Broadway                   | $1000 |
-| 1175 | fbmp_lr_br2    | 前保险杠 | 极速版              | Broadway                   | $900  |
+| 1175 | fbmp_lr_br2    | 前保险杠 | Slamin              | Broadway                   | $900  |
 | 1176 | rbmp_lr_br1    | 后保险杠 | 镀铬版              | Broadway                   | $1000 |
-| 1177 | rbmp_lr_br2    | 后保险杠 | 极速版              | Broadway                   | $900  |
-| 1178 | rbmp_lr_rem2   | 后保险杠 | 极速版              | Remington                  | $2050 |
+| 1177 | rbmp_lr_br2    | 后保险杠 | Slamin              | Broadway                   | $900  |
+| 1178 | rbmp_lr_rem2   | 后保险杠 | Slamin              | Remington                  | $2050 |
 | 1179 | fbmp_lr_rem1   | 前保险杠 | 镀铬版              | Remington                  | $2150 |
 | 1180 | rbmp_lr_rem1   | 后保险杠 | 镀铬版              | Remington                  | $2130 |
-| 1181 | fbmp_lr_bl2    | 前保险杠 | 极速版              | Blade                      | $2050 |
+| 1181 | fbmp_lr_bl2    | 前保险杠 | Slamin              | Blade                      | $2050 |
 | 1182 | fbmp_lr_bl1    | 前保险杠 | 镀铬版              | Blade                      | $2130 |
-| 1183 | rbmp_lr_bl2    | 后保险杠 | 极速版              | Blade                      | $2040 |
+| 1183 | rbmp_lr_bl2    | 后保险杠 | Slamin              | Blade                      | $2040 |
 | 1184 | rbmp_lr_bl1    | 后保险杠 | 镀铬版              | Blade                      | $2150 |
-| 1185 | fbmp_lr_rem2   | 前保险杠 | 极速版              | Remington                  | $2040 |
-| 1186 | rbmp_lr_sv2    | 后保险杠 | 极速版              | Savanna                    | $2095 |
+| 1185 | fbmp_lr_rem2   | 前保险杠 | Slamin              | Remington                  | $2040 |
+| 1186 | rbmp_lr_sv2    | 后保险杠 | Slamin              | Savanna                    | $2095 |
 | 1187 | rbmp_lr_sv1    | 后保险杠 | 镀铬版              | Savanna                    | $2175 |
-| 1188 | fbmp_lr_sv2    | 前保险杠 | 极速版              | Savanna                    | $2080 |
+| 1188 | fbmp_lr_sv2    | 前保险杠 | Slamin              | Savanna                    | $2080 |
 | 1189 | fbmp_lr_sv1    | 前保险杠 | 镀铬版              | Savanna                    | $2200 |
-| 1190 | fbmp_lr_t2     | 前保险杠 | 极速版              | Tornado                    | $1200 |
+| 1190 | fbmp_lr_t2     | 前保险杠 | Slamin              | Tornado                    | $1200 |
 | 1191 | fbmp_lr_t1     | 前保险杠 | 镀铬版              | Tornado                    | $1040 |
 | 1192 | rbmp_lr_t1     | 后保险杠 | 镀铬版              | Tornado                    | $940  |
-| 1193 | rbmp_lr_t2     | 后保险杠 | 极速版              | Tornado                    | $1100 |
+| 1193 | rbmp_lr_t2     | 后保险杠 | Slamin              | Tornado                    | $1100 |
 
-## 各车辆可用组件对照表
+## 各载具可用组件对照表
 
-| 车辆名称          | 车辆 ID | 支持组件 ID 列表                                                                                                                                                                                                                                                       |
+| 载具名称          | 载具 ID | 支持组件 ID 列表                                                                                                                                                                                                                                                       |
 | ----------------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Landstalker       | 400     | 1008, 1009, 1010, 1013, 1018, 1019, 1020, 1021, 1024, 1025, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1096, 1097, 1098                                                                                                 |
 | Bravura           | 401     | 1001, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1013, 1017, 1019, 1020, 1025, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1096, 1097, 1098, 1142, 1143, 1144, 1145                                                 |

@@ -10,7 +10,7 @@ tags: ["server", "installation", "linux"]
 
 :::warning
 
-如果你正在使用 SA:MP 服务器且尚未转换到 open.mp，**[请先停止并阅读此指南](Installation)**。
+如果你正在使用 SA:MP 服务器且尚未转换到 open.mp，**[请先停在这里，并先阅读此指南](Installation)**。
 
 :::
 
@@ -153,7 +153,7 @@ tags: ["server", "installation", "linux"]
 ## 第三阶段：配置和启动服务器
 
 11. 安装所需软件包：
-    - 由于服务器作为 32 位应用程序运行，你需要启用 32 位架构支持并安装 screen：
+    - 由于服务器作为 32 位应用程序运行，你需要启用 32 位架构支持，并安装所需库以及 screen：
 
     ```bash
     sudo dpkg --add-architecture i386

@@ -1,7 +1,7 @@
 ---
 title: SetVehicleAngularVelocity
 sidebar_label: SetVehicleAngularVelocity
-description: 设置车辆在X、Y、Z轴上的角速度。
+description: 设置载具在X、Y、Z轴上的角速度。
 tags: ["vehicle"]
 ---
 
@@ -13,11 +13,11 @@ tags: ["vehicle"]
 
 ## 描述
 
-设置车辆在 X、Y、Z 轴上的角速度
+设置载具在 X、Y、Z 轴上的角速度
 
 | 参数      | 说明                  |
 | --------- | --------------------- |
-| vehicleid | 要设置角速度的车辆 ID |
+| vehicleid | 要设置角速度的载具 ID |
 | Float:x   | X 轴方向的角速度量    |
 | Float:y   | Y 轴方向的角速度量    |
 | Float:z   | Z 轴方向的角速度量    |
@@ -26,7 +26,7 @@ tags: ["vehicle"]
 
 **true** - 函数执行成功。
 
-**false** - 函数执行失败。车辆不存在。
+**false** - 函数执行失败。载具不存在。
 
 ## 示例
 
@@ -44,15 +44,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-此函数对无人车辆无效且不影响火车。
+此函数对无人载具无效且不影响火车。
 
 :::
 
 ## 相关函数
 
-- [SetVehicleVelocity](SetVehicleVelocity): 设置车辆线速度
-- [GetVehicleVelocity](GetVehicleVelocity): 获取车辆线速度
+- [SetVehicleVelocity](SetVehicleVelocity): 设置载具的运动速度
+- [GetVehicleVelocity](GetVehicleVelocity): 获取载具速度

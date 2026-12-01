@@ -37,6 +37,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerGravity](SetPlayerGravity): 设置玩家重力值
-- [GetGravity](GetGravity): 获取全局重力值
+- [SetPlayerGravity](SetPlayerGravity): 设置单个玩家的重力值
+- [GetGravity](GetGravity): 获取当前全局重力参数
 - [SetGravity](SetGravity): 设置全局重力值

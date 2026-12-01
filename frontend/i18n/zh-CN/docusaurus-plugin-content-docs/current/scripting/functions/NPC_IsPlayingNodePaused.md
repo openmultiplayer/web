@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 如果 NPC 没有播放节点则返回`false`
 
@@ -50,9 +50,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 - [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停节点播放
-- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复节点播放
-- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止播放节点
+- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复暂停的节点导航
+- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止 NPC 节点导航
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用

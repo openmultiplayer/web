@@ -33,7 +33,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 worldid = GetPlayer3DTextLabelVirtualWorld(playerid, playerTextId);
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

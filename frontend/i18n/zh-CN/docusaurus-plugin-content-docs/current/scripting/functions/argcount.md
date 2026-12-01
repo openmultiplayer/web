@@ -15,6 +15,6 @@ tags: ["arguments", "args"]
 
 ## 相关函数
 
-- [argindex](argindex): 获取指定索引位置的参数名称
+- [argindex](argindex): 通过索引获取参数名称
 - [argstr](argstr): 通过参数名获取字符串值
 - [argvalue](argvalue): 获取命令行参数的数值形式

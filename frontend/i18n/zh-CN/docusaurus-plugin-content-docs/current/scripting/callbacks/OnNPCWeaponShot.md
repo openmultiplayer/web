@@ -41,7 +41,7 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
             static hitTypeNames[5][32] = {
                 "无",
                 "玩家",
-                "车辆",
+                "载具",
                 "物体",
                 "玩家物体"
             };
@@ -54,25 +54,25 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 每次射击都会调用此回调
-- `hittype` 参数指示命中的内容（无、玩家、车辆、物体等）
-- `hitid` 参数包含命中实体的 ID（玩家 ID、车辆 ID 等）
+- `hittype` 参数指示命中的内容（无、玩家、载具、物体等）
+- `hitid` 参数包含命中实体的 ID（玩家 ID、载具 ID 等）
 - 命中坐标显示子弹撞击的位置
 - 返回 `false` 会阻止服务器处理此次射击
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_AimAt](../functions/NPC_AimAt): 使 NPC 瞄准位置
+- [NPC_AimAt](../functions/NPC_AimAt): 让 NPC 瞄准位置
 - [NPC_AimAtPlayer](../functions/NPC_AimAtPlayer): 使 NPC 瞄准玩家
 - [NPC_StopAim](../functions/NPC_StopAim): 停止 NPC 瞄准
 - [NPC_SetWeapon](../functions/NPC_SetWeapon): 设置 NPC 的武器
-- [NPC_GetAmmo](../functions/NPC_GetAmmo): 获取 NPC 的弹药数量
+- [NPC_GetAmmo](../functions/NPC_GetAmmo): 获取 NPC 弹药
 
 ## 相关回调
 
-- [OnNPCGiveDamage](OnNPCGiveDamage): 当 NPC 对玩家造成伤害时调用
-- [OnPlayerWeaponShot](OnPlayerWeaponShot): 当玩家开火时调用
+- [OnNPCGiveDamage](OnNPCGiveDamage): NPC 对玩家造成伤害时调用
+- [OnPlayerWeaponShot](OnPlayerWeaponShot): 当玩家开火时触发

@@ -18,7 +18,7 @@ tags: ["player"]
 ## 返回值
 
 **true** - 玩家可控制  
-**false** - 玩家不可控制（如被冻结状态）
+**false** - 玩家不可控制
 
 ## 示例
 
@@ -37,4 +37,4 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [TogglePlayerControllable](TogglePlayerControllable): 切换玩家控制状态（同时禁用视角移动）
+- [TogglePlayerControllable](TogglePlayerControllable): 切换玩家是否可以控制自己的角色（不可控制时玩家也无法移动视角）

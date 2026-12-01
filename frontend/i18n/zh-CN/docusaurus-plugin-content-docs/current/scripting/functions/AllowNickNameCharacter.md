@@ -13,7 +13,7 @@ tags: ["player", "name"]
 
 | 参数       | 说明                          |
 | ---------- | ----------------------------- |
-| character  | 需要控制的 ASCII 字符         |
+| character  | 需要允许或禁止的字符          |
 | bool:allow | true-允许使用，false-禁止使用 |
 
 ## 返回值
@@ -36,6 +36,6 @@ public OnGameModeInit()
 ## 相关函数
 
 - [IsNickNameCharacterAllowed](IsNickNameCharacterAllowed): 检测指定字符是否允许在昵称中使用
-- [IsValidNickName](IsValidNickName): 验证昵称格式是否合法
+- [IsValidNickName](IsValidNickName): 检查昵称是否有效
 - [SetPlayerName](SetPlayerName): 设置玩家昵称
 - [GetPlayerName](GetPlayerName): 获取玩家昵称

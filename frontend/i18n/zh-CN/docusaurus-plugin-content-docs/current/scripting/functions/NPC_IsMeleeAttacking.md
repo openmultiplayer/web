@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 在近战攻击动画期间返回 true
 - 近战攻击通过 NPC_MeleeAttack 启动
@@ -56,4 +56,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 造成伤害时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

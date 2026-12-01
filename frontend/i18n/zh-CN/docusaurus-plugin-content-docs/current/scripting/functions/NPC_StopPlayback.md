@@ -9,7 +9,7 @@ tags: ["npc", "playback", "recording"]
 
 ## 描述
 
-停止 NPC 当前录制回放的回放。
+停止 NPC 当前正在进行的录制回放。
 
 | 参数  | 说明      |
 | ----- | --------- |
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 将在回放结束时停在当前位置
 - 如果 NPC 没有在回放录制，此函数无效
@@ -50,8 +50,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_StartPlayback](NPC_StartPlayback): 开始 NPC 回放
-- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查是否在回放
+- [NPC_StartPlayback](NPC_StartPlayback): 开始回放录制
+- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查 NPC 是否正在回放录制
 - [NPC_LoadRecord](NPC_LoadRecord): 加载录制文件
 - [NPC_UnloadRecord](NPC_UnloadRecord): 卸载录制
 

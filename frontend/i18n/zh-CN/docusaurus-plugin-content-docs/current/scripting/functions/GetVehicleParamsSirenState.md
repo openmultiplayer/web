@@ -1,7 +1,7 @@
 ---
 title: GetVehicleParamsSirenState
 sidebar_label: GetVehicleParamsSirenState
-description: 获取车辆警报器的开关状态。
+description: 获取载具警报器的开关状态。
 tags: ["vehicle"]
 ---
 
@@ -9,15 +9,15 @@ tags: ["vehicle"]
 
 ## 描述
 
-获取车辆警报器的当前开关状态。
+获取载具警报器的当前开关状态。
 
 | 参数      | 说明                           |
 | --------- | ------------------------------ |
-| vehicleid | 要检测警报器状态的车辆 ID 编号 |
+| vehicleid | 要检测警报器状态的载具 ID 编号 |
 
 ## 返回值
 
-**-1:** 车辆警报器尚未被设置（默认关闭状态）
+**-1:** 载具警报器尚未被设置（默认关闭状态）
 
 **0:** 警报器处于关闭状态
 
@@ -39,11 +39,11 @@ else if (siren == 0)
 }
 else
 {
-    // 该车辆未配置警报器系统
+    // 该载具未配置警报器系统
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -53,8 +53,8 @@ else
 
 ## 相关函数
 
-- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 控制车辆警报器的开关状态
+- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置载具警报器状态
 
 ## 相关回调
 
-- [OnVehicleSirenStateChange](../callbacks/OnVehicleSirenStateChange): 车辆警报器状态变化时触发
+- [OnVehicleSirenStateChange](../callbacks/OnVehicleSirenStateChange): 载具警报器状态变化时触发

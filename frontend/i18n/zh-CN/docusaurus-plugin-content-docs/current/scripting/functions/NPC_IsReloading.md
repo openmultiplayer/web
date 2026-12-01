@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在实际换弹动画期间返回 true
 - 弹夹中弹药耗尽时自动换弹
@@ -52,8 +52,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_EnableReloading](NPC_EnableReloading): 启用/禁用换弹
 - [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
-- [NPC_GetWeaponReloadTime](NPC_GetWeaponReloadTime): 获取换弹时间
+- [NPC_GetWeaponReloadTime](NPC_GetWeaponReloadTime): 获取武器换弹时间
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

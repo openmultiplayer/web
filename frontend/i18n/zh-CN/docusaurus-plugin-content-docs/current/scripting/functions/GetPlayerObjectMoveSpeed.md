@@ -32,6 +32,6 @@ new Float:moveSpeed = GetPlayerObjectMoveSpeed(playerid, playerobjectid);
 
 ## 相关函数
 
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体到新位置并设置速度
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [SetPlayerObjectMoveSpeed](SetPlayerObjectMoveSpeed): 设置玩家物体的移动速度
-- [GetObjectMoveSpeed](GetObjectMoveSpeed): 获取全局物体的移动速度
+- [GetObjectMoveSpeed](GetObjectMoveSpeed): 获取物体的移动速度

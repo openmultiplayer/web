@@ -7,7 +7,7 @@ tags: ["player", "checkpoint"]
 
 ## 描述
 
-检测玩家当前是否处于检查点范围内，此函数常用于房产系统或传送点等交互场景
+检测玩家当前是否处于检查点范围内，例如可用于房产或传送点等场景
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -31,11 +31,11 @@ if (IsPlayerInCheckpoint(playerid))
 ## 相关函数
 
 - [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建检查点
-- [IsPlayerCheckpointActive](IsPlayerCheckpointActive): 检测玩家当前是否显示检查点
-- [DisablePlayerCheckpoint](DisablePlayerCheckpoint): 禁用玩家当前检查点
+- [IsPlayerCheckpointActive](IsPlayerCheckpointActive): 检查玩家当前是否有可见检查点
+- [DisablePlayerCheckpoint](DisablePlayerCheckpoint): 禁用玩家的当前检查点
 - [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): 为玩家创建竞速检查点
-- [DisablePlayerRaceCheckpoint](DisablePlayerRaceCheckpoint): 禁用玩家当前竞速检查点
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否处于竞速检查点
+- [DisablePlayerRaceCheckpoint](DisablePlayerRaceCheckpoint): 禁用玩家的当前竞速检查点
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否在竞速检查点内
 
 ## 相关回调
 

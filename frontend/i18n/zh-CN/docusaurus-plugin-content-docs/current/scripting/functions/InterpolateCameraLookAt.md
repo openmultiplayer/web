@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -54,8 +54,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [InterpolateCameraPos](InterpolateCameraPos): 平滑移动玩家视角位置
-- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置视角注视点
-- [SetPlayerCameraPos](SetPlayerCameraPos): 设置视角位置
+- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角的观察点
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
 
 ## 相关资源
 

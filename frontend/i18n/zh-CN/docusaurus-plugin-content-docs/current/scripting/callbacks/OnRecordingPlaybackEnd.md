@@ -20,7 +20,7 @@ public OnRecordingPlaybackEnd()
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [StartRecordingPlayback](../functions/StartRecordingPlayback): 开始回放录制文件
-- [StopRecordingPlayback](../functions/StopRecordingPlayback): 停止回放录制文件
+- [StartRecordingPlayback](../functions/StartRecordingPlayback): 开始回放.rec 文件
+- [StopRecordingPlayback](../functions/StopRecordingPlayback): 停止回放.rec 文件

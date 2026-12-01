@@ -1,24 +1,24 @@
 ---
 title: LinkVehicleToInterior
 sidebar_label: LinkVehicleToInterior
-description: 将车辆与指定室内空间绑定
+description: 将载具与指定室内空间绑定
 tags: ["vehicle"]
 ---
 
 ## 描述
 
-将指定车辆关联到特定室内空间。该车辆仅对处于相同室内空间的玩家可见（需通过[SetPlayerInterior](SetPlayerInterior)设置玩家室内场景）。
+将指定载具关联到特定室内空间。该载具仅对处于相同室内空间的玩家可见（需通过[SetPlayerInterior](SetPlayerInterior)设置玩家室内场景）。
 
 | 参数       | 说明                                        |
 | ---------- | ------------------------------------------- |
-| vehicleid  | 要关联的车辆 ID                             |
+| vehicleid  | 要关联的载具 ID                             |
 | interiorid | 目标[室内空间 ID](../resources/interiorids) |
 
 ## 返回值
 
 **true** - 操作成功执行
 
-**false** - 操作执行失败（通常表示车辆不存在）
+**false** - 操作执行失败（通常表示载具不存在）
 
 ## 示例代码
 
@@ -32,10 +32,10 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetVehicleInterior](GetVehicleInterior): 获取车辆当前关联的室内空间 ID
-- [SetVehicleVirtualWorld](SetVehicleVirtualWorld): 设置车辆所属的虚拟世界
-- [SetPlayerInterior](SetPlayerInterior): 设置玩家所在室内空间
+- [GetVehicleInterior](GetVehicleInterior): 获取载具当前关联的室内空间 ID
+- [SetVehicleVirtualWorld](SetVehicleVirtualWorld): 设置载具所属的虚拟世界
+- [SetPlayerInterior](SetPlayerInterior): 设置玩家的室内场景
 
 ## 相关资源
 
-- [室内空间 ID 对照表](../resources/interiorids)
+- [室内ID](../resources/interiorids)

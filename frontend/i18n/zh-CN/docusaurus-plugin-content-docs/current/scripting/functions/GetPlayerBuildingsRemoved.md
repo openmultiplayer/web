@@ -35,4 +35,4 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [RemoveBuildingForPlayer](RemoveBuildingForPlayer): 为玩家移除指定范围内的建筑物
+- [RemoveBuildingForPlayer](RemoveBuildingForPlayer): 移除指定范围内、仅对该玩家生效的标准圣安地列斯模型

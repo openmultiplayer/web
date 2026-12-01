@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 所有坐标和停止范围参数都通过引用传递
 - 点的索引从 0 开始
@@ -65,9 +65,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
-- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取点的数量
+- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 - [NPC_IsValidPath](NPC_IsValidPath): 检查路径是否有效
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用

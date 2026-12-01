@@ -1,7 +1,7 @@
 ---
 title: SetVehicleRespawnTick
 sidebar_label: SetVehicleRespawnTick
-description: 设置车辆的重生滴答数。
+description: 设置载具的重生滴答数。
 tags: ["vehicle"]
 ---
 
@@ -15,13 +15,13 @@ tags: ["vehicle"]
 
 ## 描述
 
-设置车辆的重生滴答数。
+设置载具的重生滴答数。
 
 ## 参数
 
 | 参数      | 说明           |
 | --------- | -------------- |
-| vehicleid | 目标车辆 ID    |
+| vehicleid | 目标载具 ID    |
 | ticks     | 要设置的滴答数 |
 
 ## 返回值
@@ -35,7 +35,7 @@ tags: ["vehicle"]
 ```pawn
 public OnGameModeInit()
 {
-    new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 1, 8, 60); // 创建Sultan车辆
+    new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 1, 8, 60); // 创建Sultan载具
 
     SetVehicleRespawnTick(vehicleid, 300); // 设置300滴答后重生
     return 1;
@@ -44,4 +44,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetVehicleRespawnTick](GetVehicleRespawnTick): 获取车辆的重生滴答数
+- [GetVehicleRespawnTick](GetVehicleRespawnTick): 获取载具的重生滴答数

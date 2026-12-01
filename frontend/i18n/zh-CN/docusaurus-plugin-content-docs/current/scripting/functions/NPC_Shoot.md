@@ -16,7 +16,7 @@ tags: ["npc", "weapon", "shooting", "combat"]
 | npcid               | NPC 的 ID                                  |
 | weapon              | 用于射击的武器 ID                          |
 | hitId               | 被射击目标实体的 ID                        |
-| hitType             | 被击中的实体类型（玩家、NPC、车辆等）      |
+| hitType             | 被击中的实体类型（玩家、NPC、载具等）      |
 | endPointX           | 子弹终点的 X 坐标                          |
 | endPointY           | 子弹终点的 Y 坐标                          |
 | endPointZ           | 子弹终点的 Z 坐标                          |
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 在射击前必须使用 `NPC_SetWeapon` 设置武器
 - 使用 `isHit = false` 进行警告射击或压制火力
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
 - [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
 - [NPC_IsShooting](NPC_IsShooting): 检查 NPC 是否正在射击
 - [NPC_AimAt](NPC_AimAt): 让 NPC 瞄准位置
@@ -73,4 +73,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关回调
 
 - [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
-- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对其他实体造成伤害时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

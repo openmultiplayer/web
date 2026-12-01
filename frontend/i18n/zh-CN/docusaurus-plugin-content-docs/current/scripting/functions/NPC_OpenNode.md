@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 节点 ID 范围为 0 到 63
 - 节点必须先打开才能供 NPC 用于导航

@@ -36,9 +36,9 @@ EditPlayerClass(10, TEAM_NONE, 299, -253.8291, 2602.9312, 62.8527, -90.0000, WEA
 
 ## 相关函数
 
-- [AddPlayerClass](AddPlayerClass): 添加职业
-- [AddPlayerClassEx](AddPlayerClassEx): 添加带默认队伍的职业
-- [GetAvailableClasses](GetAvailableClasses): 获取已定义职业数量
+- [AddPlayerClass](AddPlayerClass): 添加职业类别
+- [AddPlayerClassEx](AddPlayerClassEx): 添加带有默认团队的职业
+- [GetAvailableClasses](GetAvailableClasses): 获取已定义的职业数量
 
 ## 相关资源
 

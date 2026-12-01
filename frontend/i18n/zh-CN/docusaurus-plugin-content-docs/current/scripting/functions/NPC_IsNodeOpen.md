@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 节点必须先通过 NPC_OpenNode 打开才能使用
 - 只有打开的节点才能被 NPC 播放

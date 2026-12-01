@@ -1,13 +1,13 @@
 ---
 title: SetPlayerObjectMaterialText
 sidebar_label: SetPlayerObjectMaterialText
-description: 将玩家物体的材质替换为文本。
+description: 用文本替换玩家物体的材质纹理。
 tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述
 
-将玩家物体的材质替换为文本。
+用文本替换玩家物体的材质纹理。
 
 | 参数                                     | 说明                                                               |
 | ---------------------------------------- | ------------------------------------------------------------------ |
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -54,8 +54,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetObjectMaterialText](SetObjectMaterialText): 替换全局物体的材质文本
-- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 替换玩家物体的游戏内材质
+- [SetObjectMaterialText](SetObjectMaterialText): 使用文本替换物体的材质纹理
+- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 用游戏中其他模型的纹理替换玩家物体的材质纹理
 
 ## 高级地图编辑器
 

@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 自动换弹使 NPC 在弹夹空时自动换弹
 - 没有自动换弹的 NPC 在弹夹用完时将停止射击
@@ -51,11 +51,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_EnableReloading](NPC_EnableReloading): 启用/禁用自动换弹
-- [NPC_IsReloading](NPC_IsReloading): 检查是否正在换弹
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹弹药
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置弹夹弹药
+- [NPC_EnableReloading](NPC_EnableReloading): 启用/禁用换弹
+- [NPC_IsReloading](NPC_IsReloading): 检查 NPC 是否正在换弹
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置弹匣中的弹药
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

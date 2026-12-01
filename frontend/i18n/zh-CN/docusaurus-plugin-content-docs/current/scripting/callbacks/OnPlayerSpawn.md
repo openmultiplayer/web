@@ -37,7 +37,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -51,15 +51,15 @@ GivePlayerMoney(playerid, -100);
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerDeath](OnPlayerDeath): 当玩家死亡时触发
-- [OnVehicleSpawn](OnVehicleSpawn): 当车辆重新生成时触发
+- [OnVehicleSpawn](OnVehicleSpawn): 载具重生时触发
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [SpawnPlayer](../functions/SpawnPlayer): 强制玩家生成
-- [AddPlayerClass](../functions/AddPlayerClass): 添加玩家职业
+- [AddPlayerClass](../functions/AddPlayerClass): 添加职业类别
 - [SetSpawnInfo](../functions/SetSpawnInfo): 设置玩家生成信息

@@ -5,11 +5,11 @@ description: open.mp 新增函数与回调说明。
 tags: ["server", "migration"]
 ---
 
-本文档完整收录 open.mp 版本新增的所有函数与回调
+本页面收录了 open.mp 新增的全部函数与回调。
 
-## 玩家相关
+## 玩家
 
-| 参数                                                                                |
+| 名称                                                                                |
 | ----------------------------------------------------------------------------------- |
 | [TogglePlayerWidescreen](../scripting/functions/TogglePlayerWidescreen)             |
 | [IsPlayerWidescreenToggled](../scripting/functions/IsPlayerWidescreenToggled)       |
@@ -56,9 +56,9 @@ tags: ["server", "migration"]
 | [OnScriptLoadPlayer](../scripting/callbacks/OnScriptLoadPlayer)                     |
 | [OnScriptUnloadPlayer](../scripting/callbacks/OnScriptUnloadPlayer)                 |
 
-## 物体相关
+## 物体
 
-| 参数                                                                                          |
+| 名称                                                                                          |
 | --------------------------------------------------------------------------------------------- |
 | [SetObjectNoCameraCollision](../scripting/functions/SetObjectNoCameraCollision)               |
 | [SetPlayerObjectNoCameraCollision](../scripting/functions/SetPlayerObjectNoCameraCollision)   |
@@ -99,9 +99,9 @@ tags: ["server", "migration"]
 | [HideObjectForPlayer](../scripting/functions/HideObjectForPlayer)                             |
 | [ShowObjectForPlayer](../scripting/functions/ShowObjectForPlayer)                             |
 
-## 拾取物相关
+## 拾取物
 
-| 参数                                                                              |
+| 名称                                                                              |
 | --------------------------------------------------------------------------------- |
 | [CreatePlayerPickup](../scripting/functions/CreatePlayerPickup)                   |
 | [DestroyPlayerPickup](../scripting/functions/DestroyPlayerPickup)                 |
@@ -135,9 +135,9 @@ tags: ["server", "migration"]
 | [OnPlayerPickupStreamIn](../scripting/callbacks/OnPlayerPickupStreamIn)           |
 | [OnPlayerPickupStreamOut](../scripting/callbacks/OnPlayerPickupStreamOut)         |
 
-## 车辆相关
+## 载具
 
-| 参数                                                                                |
+| 名称                                                                                |
 | ----------------------------------------------------------------------------------- |
 | [ChangeVehicleColours](../scripting/functions/ChangeVehicleColours)                 |
 | [GetPlayerLastSyncedVehicleID](../scripting/functions/GetPlayerLastSyncedVehicleID) |
@@ -183,7 +183,7 @@ tags: ["server", "migration"]
 
 ## 文本绘图
 
-| 参数                                                                                                    |
+| 名称                                                                                                    |
 | ------------------------------------------------------------------------------------------------------- |
 | [TextDrawColour](../scripting/functions/TextDrawColour)                                                 |
 | [TextDrawBoxColour](../scripting/functions/TextDrawBoxColour)                                           |
@@ -236,10 +236,218 @@ tags: ["server", "migration"]
 | [PlayerTextDrawIsBox](../scripting/functions/PlayerTextDrawIsBox)                                       |
 | [PlayerTextDrawIsProportional](../scripting/functions/PlayerTextDrawIsProportional)                     |
 | [PlayerTextDrawIsSelectable](../scripting/functions/PlayerTextDrawIsSelectable)                         |
+| [PlayerTextDrawSetPos](../scripting/functions/PlayerTextDrawSetPos)                                     |
+| [PlayerTextDrawSetPreviewVehicleColours](../scripting/functions/PlayerTextDrawSetPreviewVehicleColours) |
+| [IsValidPlayerTextDraw](../scripting/functions/IsValidPlayerTextDraw)                                   |
+| [IsPlayerTextDrawVisible](../scripting/functions/IsPlayerTextDrawVisible)                               |
+
+## 游戏文本
+
+| 名称                                                                  |
+| --------------------------------------------------------------------- |
+| [GetGameText](../scripting/functions/GetGameText)                     |
+| [HasGameText](../scripting/functions/HasGameText)                     |
+| [HideGameTextForAll](../scripting/functions/HideGameTextForAll)       |
+| [HideGameTextForPlayer](../scripting/functions/HideGameTextForPlayer) |
+
+## 帮派区域
+
+| 名称                                                                                      |
+| ----------------------------------------------------------------------------------------- |
+| [IsValidGangZone](../scripting/functions/IsValidGangZone)                                 |
+| [IsPlayerInGangZone](../scripting/functions/IsPlayerInGangZone)                           |
+| [IsGangZoneVisibleForPlayer](../scripting/functions/IsGangZoneVisibleForPlayer)           |
+| [GangZoneGetColourForPlayer](../scripting/functions/GangZoneGetColourForPlayer)           |
+| [GangZoneGetFlashColourForPlayer](../scripting/functions/GangZoneGetFlashColourForPlayer) |
+| [IsGangZoneFlashingForPlayer](../scripting/functions/IsGangZoneFlashingForPlayer)         |
+| [GangZoneGetPos](../scripting/functions/GangZoneGetPos)                                   |
+| [UseGangZoneCheck](../scripting/functions/UseGangZoneCheck)                               |
+| [CreatePlayerGangZone](../scripting/functions/CreatePlayerGangZone)                       |
+| [PlayerGangZoneDestroy](../scripting/functions/PlayerGangZoneDestroy)                     |
+| [PlayerGangZoneShow](../scripting/functions/PlayerGangZoneShow)                           |
+| [PlayerGangZoneHide](../scripting/functions/PlayerGangZoneHide)                           |
+| [PlayerGangZoneFlash](../scripting/functions/PlayerGangZoneFlash)                         |
+| [PlayerGangZoneStopFlash](../scripting/functions/PlayerGangZoneStopFlash)                 |
+| [PlayerGangZoneGetColour](../scripting/functions/PlayerGangZoneGetColour)                 |
+| [PlayerGangZoneGetFlashColour](../scripting/functions/PlayerGangZoneGetFlashColour)       |
+| [PlayerGangZoneGetPos](../scripting/functions/PlayerGangZoneGetPos)                       |
+| [IsValidPlayerGangZone](../scripting/functions/IsValidPlayerGangZone)                     |
+| [IsPlayerInPlayerGangZone](../scripting/functions/IsPlayerInPlayerGangZone)               |
+| [IsPlayerGangZoneVisible](../scripting/functions/IsPlayerGangZoneVisible)                 |
+| [IsPlayerGangZoneFlashing](../scripting/functions/IsPlayerGangZoneFlashing)               |
+| [UsePlayerGangZoneCheck](../scripting/functions/UsePlayerGangZoneCheck)                   |
+| [OnPlayerEnterGangZone](../scripting/callbacks/OnPlayerEnterGangZone)                     |
+| [OnPlayerLeaveGangZone](../scripting/callbacks/OnPlayerLeaveGangZone)                     |
+| [OnPlayerEnterPlayerGangZone](../scripting/callbacks/OnPlayerEnterPlayerGangZone)         |
+| [OnPlayerLeavePlayerGangZone](../scripting/callbacks/OnPlayerLeavePlayerGangZone)         |
+| [OnPlayerClickGangZone](../scripting/callbacks/OnPlayerClickGangZone)                     |
+| [OnPlayerClickPlayerGangZone](../scripting/callbacks/OnPlayerClickPlayerGangZone)         |
+
+## 检查点
+
+| 名称                                                                                |
+| ----------------------------------------------------------------------------------- |
+| [IsPlayerCheckpointActive](../scripting/functions/IsPlayerCheckpointActive)         |
+| [GetPlayerCheckpoint](../scripting/functions/GetPlayerCheckpoint)                   |
+| [IsPlayerRaceCheckpointActive](../scripting/functions/IsPlayerRaceCheckpointActive) |
+| [GetPlayerRaceCheckpoint](../scripting/functions/GetPlayerRaceCheckpoint)           |
+
+## 演员
+
+| 名称                                                          |
+| ------------------------------------------------------------- |
+| [SetActorSkin](../scripting/functions/SetActorSkin)           |
+| [GetActorSkin](../scripting/functions/GetActorSkin)           |
+| [GetActorAnimation](../scripting/functions/GetActorAnimation) |
+| [GetActorSpawnInfo](../scripting/functions/GetActorSpawnInfo) |
+| [GetActors](../scripting/functions/GetActors)                 |
+
+## 3D 文本标签
+
+| 名称                                                                                        |
+| ------------------------------------------------------------------------------------------- |
+| [Is3DTextLabelStreamedIn](../scripting/functions/Is3DTextLabelStreamedIn)                   |
+| [Get3DTextLabelText](../scripting/functions/Get3DTextLabelText)                             |
+| [Get3DTextLabelColor](../scripting/functions/Get3DTextLabelColor)                           |
+| [Get3DTextLabelColour](../scripting/functions/Get3DTextLabelColour)                         |
+| [Get3DTextLabelPos](../scripting/functions/Get3DTextLabelPos)                               |
+| [Set3DTextLabelDrawDistance](../scripting/functions/Set3DTextLabelDrawDistance)             |
+| [Get3DTextLabelDrawDistance](../scripting/functions/Get3DTextLabelDrawDistance)             |
+| [Get3DTextLabelLOS](../scripting/functions/Get3DTextLabelLOS)                               |
+| [Set3DTextLabelLOS](../scripting/functions/Set3DTextLabelLOS)                               |
+| [Get3DTextLabelVirtualWorld](../scripting/functions/Get3DTextLabelVirtualWorld)             |
+| [Set3DTextLabelVirtualWorld](../scripting/functions/Set3DTextLabelVirtualWorld)             |
+| [Get3DTextLabelAttachedData](../scripting/functions/Get3DTextLabelAttachedData)             |
+| [IsValid3DTextLabel](../scripting/functions/IsValid3DTextLabel)                             |
+| [IsValidPlayer3DTextLabel](../scripting/functions/IsValidPlayer3DTextLabel)                 |
+| [GetPlayer3DTextLabelText](../scripting/functions/GetPlayer3DTextLabelText)                 |
+| [GetPlayer3DTextLabelColor](../scripting/functions/GetPlayer3DTextLabelColor)               |
+| [GetPlayer3DTextLabelColour](../scripting/functions/GetPlayer3DTextLabelColour)             |
+| [GetPlayer3DTextLabelPos](../scripting/functions/GetPlayer3DTextLabelPos)                   |
+| [SetPlayer3DTextLabelDrawDistance](../scripting/functions/SetPlayer3DTextLabelDrawDistance) |
+| [GetPlayer3DTextLabelDrawDistance](../scripting/functions/GetPlayer3DTextLabelDrawDistance) |
+| [GetPlayer3DTextLabelLOS](../scripting/functions/GetPlayer3DTextLabelLOS)                   |
+| [GetPlayer3DTextLabelVirtualWorld](../scripting/functions/GetPlayer3DTextLabelVirtualWorld) |
+| [SetPlayer3DTextLabelVirtualWorld](../scripting/functions/SetPlayer3DTextLabelVirtualWorld) |
+| [GetPlayer3DTextLabelAttached](../scripting/functions/GetPlayer3DTextLabelAttached)         |
+| [GetPlayer3DTextLabelAttachedData](../scripting/functions/GetPlayer3DTextLabelAttachedData) |
+
+## 职业
+
+| 名称                                                              |
+| ----------------------------------------------------------------- |
+| [GetAvailableClasses](../scripting/functions/GetAvailableClasses) |
+| [EditPlayerClass](../scripting/functions/EditPlayerClass)         |
+| [GetPlayerClass](../scripting/functions/GetPlayerClass)           |
+
+## 菜单
+
+| 名称                                                              |
+| ----------------------------------------------------------------- |
+| [GetMenuItem](../scripting/functions/GetMenuItem)                 |
+| [GetMenuItems](../scripting/functions/GetMenuItems)               |
+| [GetMenuColumns](../scripting/functions/GetMenuColumns)           |
+| [GetMenuColumnHeader](../scripting/functions/GetMenuColumnHeader) |
+| [GetMenuPos](../scripting/functions/GetMenuPos)                   |
+| [GetMenuColumnWidth](../scripting/functions/GetMenuColumnWidth)   |
+| [IsMenuDisabled](../scripting/functions/IsMenuDisabled)           |
+| [IsMenuRowDisabled](../scripting/functions/IsMenuRowDisabled)     |
+
+## 数据库
+
+| 名称                                                                                  |
+| ------------------------------------------------------------------------------------- |
+| [DB_ExecuteQuery](../scripting/functions/DB_ExecuteQuery)                             |
+| [DB_FreeResultSet](../scripting/functions/DB_FreeResultSet)                           |
+| [DB_GetDatabaseConnectionCount](../scripting/functions/DB_GetDatabaseConnectionCount) |
+| [DB_GetDatabaseResultSetCount](../scripting/functions/DB_GetDatabaseResultSetCount)   |
+| [DB_GetFieldCount](../scripting/functions/DB_GetFieldCount)                           |
+| [DB_GetFieldFloat](../scripting/functions/DB_GetFieldFloat)                           |
+| [DB_GetFieldFloatByName](../scripting/functions/DB_GetFieldFloatByName)               |
+| [DB_GetFieldInt](../scripting/functions/DB_GetFieldInt)                               |
+| [DB_GetFieldIntByName](../scripting/functions/DB_GetFieldIntByName)                   |
+| [DB_GetFieldName](../scripting/functions/DB_GetFieldName)                             |
+| [DB_GetFieldString](../scripting/functions/DB_GetFieldString)                         |
+| [DB_GetFieldStringByName](../scripting/functions/DB_GetFieldStringByName)             |
+| [DB_GetLegacyDBResult](../scripting/functions/DB_GetLegacyDBResult)                   |
+| [DB_GetMemHandle](../scripting/functions/DB_GetMemHandle)                             |
+| [DB_GetRowCount](../scripting/functions/DB_GetRowCount)                               |
+| [DB_SelectNextRow](../scripting/functions/DB_SelectNextRow)                           |
+
+## 核心
+
+| 名称                                                                            |
+| ------------------------------------------------------------------------------- |
+| [SetModeRestartTime](../scripting/functions/SetModeRestartTime)                 |
+| [GetModeRestartTime](../scripting/functions/GetModeRestartTime)                 |
+| [IsAdminTeleportAllowed](../scripting/functions/IsAdminTeleportAllowed)         |
+| [AreAllAnimationsEnabled](../scripting/functions/AreAllAnimationsEnabled)       |
+| [EnableAllAnimations](../scripting/functions/EnableAllAnimations)               |
+| [IsValidAnimationLibrary](../scripting/functions/IsValidAnimationLibrary)       |
+| [ArePlayerWeaponsAllowed](../scripting/functions/ArePlayerWeaponsAllowed)       |
+| [AreInteriorWeaponsAllowed](../scripting/functions/AreInteriorWeaponsAllowed)   |
+| [GetWeaponSlot](../scripting/functions/GetWeaponSlot)                           |
+| [GetWeather](../scripting/functions/GetWeather)                                 |
+| [GetWorldTime](../scripting/functions/GetWorldTime)                             |
+| [ToggleChatTextReplacement](../scripting/functions/ToggleChatTextReplacement)   |
+| [ChatTextReplacementToggled](../scripting/functions/ChatTextReplacementToggled) |
+| [AllowNickNameCharacter](../scripting/functions/AllowNickNameCharacter)         |
+| [IsNickNameCharacterAllowed](../scripting/functions/IsNickNameCharacterAllowed) |
+| [IsValidNickName](../scripting/functions/IsValidNickName)                       |
+| [ClearBanList](../scripting/functions/ClearBanList)                             |
+| [IsBanned](../scripting/functions/IsBanned)                                     |
+
+## 服务器规则
+
+| 名称                                                            |
+| --------------------------------------------------------------- |
+| [AddServerRule](../scripting/functions/AddServerRule)           |
+| [RemoveServerRule](../scripting/functions/RemoveServerRule)     |
+| [IsValidServerRule](../scripting/functions/IsValidServerRule)   |
+| [SetServerRule](../scripting/functions/SetServerRule)           |
+| [SetServerRuleFlags](../scripting/functions/SetServerRuleFlags) |
+| [GetServerRuleFlags](../scripting/functions/GetServerRuleFlags) |
+
+## 定时器
+
+| 名称                                                            |
+| --------------------------------------------------------------- |
+| [IsValidTimer](../scripting/functions/IsValidTimer)             |
+| [IsRepeatingTimer](../scripting/functions/IsRepeatingTimer)     |
+| [GetTimerInterval](../scripting/functions/GetTimerInterval)     |
+| [GetTimerRemaining](../scripting/functions/GetTimerRemaining)   |
+| [CountRunningTimers](../scripting/functions/CountRunningTimers) |
+| [GetRunningTimers](../scripting/functions/GetRunningTimers)     |
 
 ## 自定义模型
 
-| 参数                                                            |
+| 名称                                                            |
 | --------------------------------------------------------------- |
 | [IsValidCustomModel](../scripting/functions/IsValidCustomModel) |
 | [GetCustomModelPath](../scripting/functions/GetCustomModelPath) |
+
+## 字符串
+
+| 名称                                        |
+| ------------------------------------------- |
+| [strcopy](../scripting/functions/strcopy)   |
+| [strequal](../scripting/functions/strequal) |
+
+## 浮点数
+
+| 名称                                        |
+| ------------------------------------------- |
+| [strfloat](../scripting/functions/strfloat) |
+
+## 文件
+
+| 名称                                            |
+| ----------------------------------------------- |
+| [ftell](../scripting/functions/ftell)           |
+| [fstat](../scripting/functions/fstat)           |
+| [frename](../scripting/functions/frename)       |
+| [filecrc](../scripting/functions/filecrc)       |
+| [fflush](../scripting/functions/fflush)         |
+| [fcreatedir](../scripting/functions/fcreatedir) |
+| [fcopy](../scripting/functions/fcopy)           |
+| [fattrib](../scripting/functions/fattrib)       |

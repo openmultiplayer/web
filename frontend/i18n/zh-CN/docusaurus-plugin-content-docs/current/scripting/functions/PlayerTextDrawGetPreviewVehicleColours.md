@@ -1,7 +1,7 @@
 ---
 title: PlayerTextDrawGetPreviewVehicleColours
 sidebar_label: PlayerTextDrawGetPreviewVehicleColours
-description: 获取3D预览玩家文本绘图的车辆颜色
+description: 获取3D预览玩家文本绘图的载具颜色
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## 描述
 
-获取 3D 预览玩家文本绘图的车辆颜色
+获取 3D 预览玩家文本绘图的载具颜色
 
 | 参数              | 说明                               |
 | ----------------- | ---------------------------------- |
 | playerid          | 玩家的 ID                          |
-| PlayerText:textid | 要获取车辆颜色的玩家文本绘图的 ID  |
+| PlayerText:textid | 要获取载具颜色的玩家文本绘图的 ID  |
 | &colour1          | 用于存储主颜色的变量，通过引用传递 |
 | &colour2          | 用于存储副颜色的变量，通过引用传递 |
 
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置 3D 玩家文本绘图的预览模型 ID
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置玩家文本绘图 3D 预览的模型 ID
 - [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 玩家文本绘图的预览旋转角度
 - [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
 

@@ -46,9 +46,23 @@ public OnPlayerCommandText(playerid, cmdtext[])
     }
     return 0;
 }
+
+forward ComboStep2(playerid);
+public ComboStep2(playerid)
+{
+    NPC_MeleeAttack(0, 700, true);  // 次要攻击
+    SendClientMessage(playerid, 0xFF8000FF, "连招：第 2 步！");
+}
+
+forward ComboStep3(playerid);
+public ComboStep3(playerid)
+{
+    NPC_MeleeAttack(0, 900, false);  // 终结技
+    SendClientMessage(playerid, 0xFF4000FF, "连招：终结技！");
+}
 ```
 
-## 须知
+## 值得了解
 
 - NPC 必须拥有近战武器或使用拳头进行攻击
 - 持续时间影响攻击动画播放的时间长度

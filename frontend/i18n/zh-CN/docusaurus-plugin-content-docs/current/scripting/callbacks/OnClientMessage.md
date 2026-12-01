@@ -18,7 +18,7 @@ tags: ["npc", "chat"]
 - 使用[SendClientMessageToAll](../functions/SendClientMessageToAll)函数时
 - 向 NPC 发送[SendClientMessage](../functions/SendClientMessage)函数时
 
-此回调不会在玩家发送聊天消息时触发，相关功能请参阅[NPC:OnPlayerText](OnPlayerText)。
+此回调不会在任何人于聊天中发言时触发；如需处理玩家文本的版本，请参阅[NPC:OnPlayerText](OnPlayerText)。
 
 | 参数   | 说明               |
 | ------ | ------------------ |
@@ -43,6 +43,6 @@ public OnClientMessage(color, text[])
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerText](OnPlayerText)：当任意实体（玩家、其他 NPC 或当前 NPC 自身）发送聊天消息时触发
+- [OnPlayerText](OnPlayerText)：当聊天中任何人发言时触发，包括任意玩家、其他 NPC 或该 NPC 本身

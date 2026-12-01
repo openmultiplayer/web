@@ -1,24 +1,24 @@
 ---
 title: AddVehicleComponent
 sidebar_label: AddVehicleComponent
-description: 为车辆添加一个「组件」（通常称为「改装件」）
+description: 为载具添加一个「组件」（通常称为「改装件」）
 tags: ["vehicle"]
 ---
 
 ## 描述
 
-为车辆添加一个「组件」（通常称为「改装件」）。有效改装件 ID 可参考此列表。
+为载具添加一个「组件」（通常称为「改装件」）。有效组件可参考[此列表](../resources/carcomponentid)。
 
 | 参数                                     | 说明                                        |
 | ---------------------------------------- | ------------------------------------------- |
-| vehicleid                                | 需要添加组件的车辆 ID（注意与模型 ID 区分） |
+| vehicleid                                | 需要添加组件的载具 ID（注意与模型 ID 区分） |
 | [component](../resources/carcomponentid) | 要添加的组件 ID                             |
 
 ## 返回值
 
 **true** - 组件添加成功
 
-**false** - 车辆不存在导致添加失败
+**false** - 载具不存在导致添加失败
 
 ## 示例
 
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -55,16 +55,16 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 ## 相关函数
 
-- [RemoveVehicleComponent](RemoveVehicleComponent): 移除车辆组件
-- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取车辆指定插槽的组件
-- [GetVehicleComponentType](GetVehicleComponentType): 通过 ID 检测组件类型
-- [VehicleCanHaveComponent](VehicleCanHaveComponent): 验证组件是否适用于车辆
+- [RemoveVehicleComponent](RemoveVehicleComponent): 移除载具组件
+- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取载具指定槽位的组件
+- [GetVehicleComponentType](GetVehicleComponentType): 通过组件 ID 获取其类型
+- [VehicleCanHaveComponent](VehicleCanHaveComponent): 验证组件是否适配该载具
 
 ## 相关回调
 
-- [OnVehicleMod](../callbacks/OnVehicleMod): 当车辆被改装时触发
-- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当车辆进出改装店时触发
+- [OnVehicleMod](../callbacks/OnVehicleMod): 当载具被改装时触发
+- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当载具进入/离开改装店时触发
 
 ## 相关资源
 
-- [车辆改装件 ID 列表](../resources/carcomponentid)
+- [载具改装件 ID 列表](../resources/carcomponentid)

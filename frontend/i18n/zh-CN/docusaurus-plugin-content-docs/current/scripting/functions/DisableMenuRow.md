@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -56,13 +56,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-此函数会对**所有玩家**生效没有针对单个玩家的行禁用功能。可通过创建多个菜单实现差异化效果（如：包含禁用行的菜单和普通菜单）
+此函数会对**所有玩家**生效没有针对单个玩家的行禁用功能。可通过创建多个菜单实现差异化效果（如：包含禁用行的菜单和普通菜单，或为每个玩家各创建一个菜单）
 
 :::
 
 ## 相关函数
 
-- [CreateMenu](CreateMenu): 创建一个菜单
-- [DestroyMenu](DestroyMenu): 销毁一个菜单
+- [CreateMenu](CreateMenu): 创建菜单
+- [DestroyMenu](DestroyMenu): 销毁菜单
 - [AddMenuItem](AddMenuItem): 为菜单添加项目
-- [IsMenuRowDisabled](IsMenuRowDisabled): 检查指定菜单行是否被禁用
+- [IsMenuRowDisabled](IsMenuRowDisabled): 检查菜单行是否禁用

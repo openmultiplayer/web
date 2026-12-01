@@ -36,7 +36,7 @@ public OnPlayerClickGangZone(playerid, zoneid)
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [GangZoneCreate](../functions/GangZoneCreate)：创建帮派区域（彩色雷达区域）
 - [GangZoneDestroy](../functions/GangZoneDestroy)：销毁帮派区域

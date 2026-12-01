@@ -9,7 +9,7 @@ tags: ["rule"]
 
 :::warning
 
-此函数暂未实现，请勿在生产环境使用
+此函数暂未实现
 
 :::
 
@@ -41,5 +41,5 @@ public OnGameModeInit()
 
 - [AddServerRule](AddServerRule): 添加服务器规则
 - [RemoveServerRule](RemoveServerRule): 移除服务器规则
-- [IsValidServerRule](IsValidServerRule): 验证规则有效性
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性
 - [SetServerRuleFlags](SetServerRuleFlags): 设置服务器规则标志位

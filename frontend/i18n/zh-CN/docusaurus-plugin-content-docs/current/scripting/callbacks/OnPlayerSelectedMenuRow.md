@@ -41,12 +41,10 @@ public OnPlayerSelectedMenuRow(playerid, row)
             case 0: // 第一行被选中
             {
                 print("选项1 被选中");
-                SendClientMessage(playerid, 0xFFFFFFFF, "你选择了选项1");
             }
             case 1: // 第二行被选中
             {
                 print("选项2 被选中");
-                SendClientMessage(playerid, 0xFFFFFFFF, "你选择了选项2");
             }
         }
     }
@@ -54,7 +52,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -64,18 +62,17 @@ public OnPlayerSelectedMenuRow(playerid, row)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerExitedMenu](OnPlayerExitedMenu): 当玩家退出菜单时触发
 - [OnDialogResponse](OnDialogResponse): 当玩家响应对话框时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [CreateMenu](../functions/CreateMenu): 创建菜单
 - [DestroyMenu](../functions/DestroyMenu): 销毁菜单
-- [AddMenuItem](../functions/AddMenuItem): 添加菜单项
-- [ShowMenuForPlayer](../functions/ShowMenuForPlayer): 向玩家显示菜单
+- [AddMenuItem](../functions/AddMenuItem): 为菜单添加项目
+- [ShowMenuForPlayer](../functions/ShowMenuForPlayer): 为玩家显示菜单
 - [HideMenuForPlayer](../functions/HideMenuForPlayer): 隐藏玩家的菜单
-- [GetPlayerMenu](../functions/GetPlayerMenu): 获取玩家当前查看的菜单

@@ -28,4 +28,4 @@ RemoveServerRule("rule");
 ## 相关函数
 
 - [AddServerRule](AddServerRule): 添加服务器规则
-- [IsValidServerRule](IsValidServerRule): 验证服务器规则是否有效
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性

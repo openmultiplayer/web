@@ -15,7 +15,7 @@ tags: ["player", "animation"]
 
 ## 返回值
 
-返回动画库中的索引编号，当没有应用动画时返回 0。
+返回当前播放动画的索引编号，当没有应用动画时返回 0。
 
 ## 示例代码
 
@@ -38,15 +38,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
-
-:::tip
-
-动画索引对应 SA-MP 内置动画库的编号，可通过[GetAnimationName](GetAnimationName)获取具体动画名称
-
-:::
-
 ## 相关函数
 
-- [ApplyAnimation](ApplyAnimation): 为玩家应用指定动画
+- [ApplyAnimation](ApplyAnimation): 为玩家应用动画效果
 - [GetAnimationName](GetAnimationName): 通过索引获取动画库及动画名称

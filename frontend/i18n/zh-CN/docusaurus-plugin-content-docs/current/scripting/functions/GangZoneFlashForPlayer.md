@@ -7,7 +7,7 @@ tags: ["player", "gangzone"]
 
 ## 描述
 
-使指定玩家的帮派区域闪烁显示。
+使帮派区域对指定玩家闪烁显示。
 
 | 参数        | 说明                                                        |
 | ----------- | ----------------------------------------------------------- |
@@ -45,6 +45,6 @@ public OnPlayerSpawn(playerid)
 - [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
 - [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
 - [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
-- [GangZoneFlashForAll](GangZoneFlashForAll): 为所有玩家闪烁帮派区域
-- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止为玩家闪烁帮派区域
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止为所有玩家闪烁帮派区域
+- [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
+- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家闪烁

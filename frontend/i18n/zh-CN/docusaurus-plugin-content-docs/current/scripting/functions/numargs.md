@@ -9,6 +9,10 @@ tags: ["core", "arguments", "args"]
 
 用于获取函数接收的参数数量
 
+## 返回值
+
+传入的参数数量。
+
 ## 示例
 
 ```pawn
@@ -28,5 +32,5 @@ public OnFilterScriptInit()
 
 ## 相关函数
 
-- [getarg](getarg): 从可变参数列表获取指定参数
+- [getarg](getarg): 从可变参数列表中获取参数
 - [setarg](setarg): 设置可变参数的值

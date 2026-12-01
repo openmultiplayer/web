@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 免疫的 NPC 不会受到武器、爆炸或其他伤害来源的伤害
 - 此设置会持续到被更改或 NPC 被销毁
@@ -53,11 +53,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_IsInvulnerable](NPC_IsInvulnerable): 检查 NPC 是否无敌
-- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 生命值
+- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
-- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 护甲
+- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 的护甲
 
 ## 相关回调
 
-- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用（免疫的 NPC 不会调用）
-- [OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用（免疫的 NPC 不会死亡）
+- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用（对无敌的 NPC 不会调用）
+- [OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用（无敌的 NPC 无法死亡）

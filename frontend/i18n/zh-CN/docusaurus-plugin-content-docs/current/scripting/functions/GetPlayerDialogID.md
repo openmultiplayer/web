@@ -31,7 +31,7 @@ if (dialogID != INVALID_DIALOG_ID)
 
 ## 相关函数
 
-- [GetPlayerDialogData](GetPlayerDialogData): 获取当前对话框的完整配置数据
+- [GetPlayerDialogData](GetPlayerDialogData): 获取玩家当前对话框数据
 - [ShowPlayerDialog](ShowPlayerDialog): 向玩家显示同步对话框（同一时间只能存在一个）
 
 ## 相关回调

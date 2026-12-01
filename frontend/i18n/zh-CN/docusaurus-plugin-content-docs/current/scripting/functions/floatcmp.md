@@ -31,9 +31,3 @@ value = floatcmp(1.0, 2.0); // 返回-1，因为第二个值更大
 
 value = floatcmp(2.0, 1.0); // 返回1，因为第一个值更大
 ```
-
-## 相关函数
-
-- [float](float): 将整数转换为浮点数
-- [floatround](floatround): 浮点数四舍五入取整
-- [floatsqroot](floatsqroot): 计算浮点数的平方根

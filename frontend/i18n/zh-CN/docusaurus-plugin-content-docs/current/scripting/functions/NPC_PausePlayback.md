@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在 NPC 正在回放录制时有效
 - 暂停的回放可以通过调用 pause = false 来恢复
@@ -53,9 +53,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_IsPlaybackPaused](NPC_IsPlaybackPaused): 检查是否暂停
-- [NPC_StartPlayback](NPC_StartPlayback): 开始回放
+- [NPC_StartPlayback](NPC_StartPlayback): 开始回放录制
 - [NPC_StopPlayback](NPC_StopPlayback): 停止回放
-- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查是否正在回放
+- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查 NPC 是否正在回放录制
 
 ## 相关回调
 

@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回当前自定义弹夹容量设置
 - 不同武器有不同的默认弹夹容量
@@ -53,8 +53,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_SetWeaponClipSize](NPC_SetWeaponClipSize): 设置武器弹夹容量
 - [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
-- [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 当前弹药
+- [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

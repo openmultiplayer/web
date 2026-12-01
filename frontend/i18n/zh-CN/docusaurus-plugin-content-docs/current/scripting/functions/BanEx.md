@@ -18,7 +18,7 @@ tags: ["player", "administration"]
 
 此函数不返回特定值。
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -41,6 +41,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 
 <br />
+
+以下代码片段展示了在玩家被封禁前向其显示消息的一种方法：
 
 ```pawn
 // 为了在连接关闭前显示消息（如封禁原因）
@@ -74,5 +76,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [Ban](Ban): 永久封禁玩家
+- [Ban](Ban): 封禁指定玩家
 - [Kick](Kick): 踢出服务器

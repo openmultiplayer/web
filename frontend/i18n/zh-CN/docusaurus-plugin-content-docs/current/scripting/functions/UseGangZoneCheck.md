@@ -60,25 +60,25 @@ public OnPlayerLeaveGangZone(playerid, zoneid)
 
 ## 相关回调
 
-以下回调函数与本文档功能相关：
+以下回调可能有用，因为它们以某种方式与此函数相关。
 
 - [OnPlayerEnterGangZone](../callbacks/OnPlayerEnterGangZone): 当玩家进入帮派区域时触发
 - [OnPlayerLeaveGangZone](../callbacks/OnPlayerLeaveGangZone): 当玩家离开帮派区域时触发
 
 ## 相关函数
 
-以下函数与本文档功能相关：
+以下函数可能有用，因为它们以某种方式与此函数相关。
 
 - [GangZoneCreate](GangZoneCreate): 创建帮派区域
 - [GangZoneDestroy](GangZoneDestroy): 销毁帮派区域
 - [GangZoneShowForPlayer](GangZoneShowForPlayer): 为玩家显示帮派区域
-- [GangZoneShowForAll](GangZoneShowForAll): 全体显示帮派区域
-- [GangZoneHideForPlayer](GangZoneHideForPlayer): 对玩家隐藏帮派区域
-- [GangZoneHideForAll](GangZoneHideForAll): 全体隐藏帮派区域
-- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 为玩家闪烁显示区域
-- [GangZoneFlashForAll](GangZoneFlashForAll): 全体闪烁显示区域
-- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止玩家区域闪烁
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止全体区域闪烁
+- [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
+- [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
+- [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
+- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
+- [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
+- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家闪烁
 - [IsValidGangZone](IsValidGangZone): 验证帮派区域有效性
-- [IsPlayerInGangZone](IsPlayerInGangZone): 检测玩家是否在区域内
-- [IsGangZoneVisibleForPlayer](IsGangZoneVisibleForPlayer): 检测区域对玩家可见性
+- [IsPlayerInGangZone](IsPlayerInGangZone): 检查玩家是否在帮派区域内
+- [IsGangZoneVisibleForPlayer](IsGangZoneVisibleForPlayer): 检查帮派区域对玩家是否可见

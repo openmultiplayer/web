@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 使用 `time` 参数设置动画持续时间
 - 锁定参数可防止动画期间在特定轴上移动

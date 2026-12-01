@@ -30,7 +30,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回内存中有效录制的总数
 - 只有成功加载的录制才会被计算
@@ -45,5 +45,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
-- [../callbacks/OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用
+- [OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
+- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用

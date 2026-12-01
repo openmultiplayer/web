@@ -36,6 +36,6 @@ public OnPlayerUpdate(playerid)
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): 设置玩家特殊动作
 - [GetPlayerState](GetPlayerState): 获取玩家当前状态
 
-## 扩展资源
+## 相关资源
 
 - [特殊动作 ID 列表](../resources/specialactions)

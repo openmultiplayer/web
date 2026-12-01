@@ -20,7 +20,7 @@ tags: ["arguments", "args"]
 
 **true** - 参数存在，**false** - 参数不存在。
 
-## 须知
+## 值得了解
 
 独立参数同样计入索引计数。例如：
 
@@ -28,6 +28,6 @@ tags: ["arguments", "args"]
 
 ## 相关函数
 
-- [argcount](argcount): 获取命令行参数数量
+- [argcount](argcount): 获取命令行参数总数
 - [argstr](argstr): 通过参数名获取字符串值
 - [argvalue](argvalue): 获取命令行参数的数值形式

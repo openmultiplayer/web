@@ -1,7 +1,7 @@
 ---
 title: HideVehicle
 sidebar_label: HideVehicle
-description: 将车辆从游戏中隐藏
+description: 将载具从游戏中隐藏
 tags: ["vehicle"]
 ---
 
@@ -15,13 +15,13 @@ tags: ["vehicle"]
 
 ## 描述
 
-将指定车辆从游戏中隐藏。
+将指定载具从游戏中隐藏。
 
 ## 参数
 
 | 参数      | 说明              |
 | --------- | ----------------- |
-| vehicleid | 需要隐藏的车辆 ID |
+| vehicleid | 需要隐藏的载具 ID |
 
 ## 示例
 
@@ -36,5 +36,5 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [ShowVehicle](ShowVehicle): 显示隐藏的车辆
-- [IsVehicleHidden](IsVehicleHidden): 检查车辆是否隐藏
+- [ShowVehicle](ShowVehicle): 显示隐藏的载具
+- [IsVehicleHidden](IsVehicleHidden): 检查载具是否隐藏

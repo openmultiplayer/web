@@ -39,7 +39,7 @@ new parentid = CreatePlayerObject(...);
 AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -51,14 +51,14 @@ AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0
 
 - [AttachObjectToObject](AttachObjectToObject): 将物体附加到其他物体
 - [AttachObjectToPlayer](AttachObjectToPlayer): 将物体附加到玩家
-- [AttachObjectToVehicle](AttachObjectToVehicle): 将物体附加到车辆
+- [AttachObjectToVehicle](AttachObjectToVehicle): 将物体附加到载具
 - [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 将玩家物体附加到玩家
 - [CreatePlayerObject](CreatePlayerObject): 为单个玩家创建物体
 - [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体
 - [IsValidPlayerObject](IsValidPlayerObject): 验证玩家物体有效性
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [StopPlayerObject](StopPlayerObject): 停止玩家物体移动
-- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体坐标
+- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体的位置
 - [SetPlayerObjectRot](SetPlayerObjectRot): 设置玩家物体旋转
-- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体坐标
-- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转
+- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体的位置
+- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转角度

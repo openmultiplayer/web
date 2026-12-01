@@ -17,7 +17,7 @@ tags: ["object", "camera"]
 
 ## 返回值
 
-此函数没有传统意义上的返回值，但会影响后续创建的物体
+注意
 
 :::note
 
@@ -58,7 +58,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -69,4 +69,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [SetObjectNoCameraCol](SetObjectNoCameraCol): 禁用指定物体的视角碰撞
-- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家专属物体的视角碰撞
+- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家物体的视角碰撞

@@ -19,7 +19,7 @@ tags: ["3dtextlabel"]
 ## 返回值
 
 **true** - 3D 文本标签已为玩家流加载  
-**false** - 尚未完成加载或标签不存在
+**false** - 该 3D 文本标签未为该玩家流加载
 
 ## 示例
 
@@ -44,5 +44,5 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [Create3DTextLabel](Create3DTextLabel): 在指定坐标创建 3D 文本标签
+- [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
 - [IsPlayerStreamedIn](IsPlayerStreamedIn): 检查玩家是否已为另一玩家流加载

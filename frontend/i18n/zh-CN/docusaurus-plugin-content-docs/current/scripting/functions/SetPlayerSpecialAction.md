@@ -39,18 +39,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-通过设置特殊动作类型为`SPECIAL_ACTION_NONE`（无动作）来移除喷气背包时，喷射音效会持续到玩家死亡。解决方法是对玩家应用随机动画即可正确移除喷气背包。
+通过设置特殊动作类型为`SPECIAL_ACTION_NONE`（0）来移除喷气背包时，喷射音效会持续到玩家死亡。解决方法是对玩家应用随机动画即可正确移除喷气背包。
 
 :::
 
 ## 相关函数
 
 - [GetPlayerSpecialAction](GetPlayerSpecialAction): 获取玩家当前特殊动作
-- [ApplyAnimation](ApplyAnimation): 应用动画到玩家
+- [ApplyAnimation](ApplyAnimation): 为玩家应用动画效果
 
 ## 相关资源
 

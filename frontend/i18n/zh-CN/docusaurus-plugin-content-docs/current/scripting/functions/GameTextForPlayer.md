@@ -41,23 +41,23 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-- 注意：游戏文本中波浪号(`~`)的数量为奇数可能导致客户端崩溃。颜色代码（如`~r~`）在超过 255 字符后使用会引发崩溃。
-- 字符串末尾的空格会导致失效。例如：`"爆头 "` 会失败，应改为 `"爆头"` 或 `"爆头_"`（使用下划线替代空格）。
+- 注意：游戏文本中波浪号(`~`)的数量为奇数可能导致客户端崩溃。颜色代码（如`~r~`）在超过 255 字符后使用可能导致客户端崩溃。
+- 字符串末尾的空格可能导致失效。例如：`"爆头 "` 会失败，应改为 `"爆头"` 或 `"爆头_"`（使用下划线替代空格）。
 
 :::
 
 ## 相关函数
 
 - [HideGameTextForPlayer](HideGameTextForPlayer): 停止为玩家显示游戏文本样式
-- [GameTextForAll](GameTextForAll): 为所有玩家显示游戏文本
+- [GameTextForAll](GameTextForAll): 向所有玩家显示游戏文本
 - [HideGameTextForAll](HideGameTextForAll): 停止为所有玩家显示游戏文本样式
-- [GetGameText](GetGameText): 获取指定游戏文本样式的信息
+- [GetGameText](GetGameText): 获取指定游戏文本样式的所有信息
 - [HasGameText](HasGameText): 检查玩家当前是否显示指定样式的游戏文本
-- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为指定玩家显示文本绘图
 
 ## 相关资源
 

@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -68,6 +68,6 @@ HideMenuForPlayer(GetPlayerMenu(playerid), playerid);
 ## 相关函数
 
 - [CreateMenu](CreateMenu): 创建菜单
-- [AddMenuItem](AddMenuItem): 为指定菜单添加选项
+- [AddMenuItem](AddMenuItem): 为菜单添加项目
 - [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
 - [ShowMenuForPlayer](ShowMenuForPlayer): 为玩家显示菜单

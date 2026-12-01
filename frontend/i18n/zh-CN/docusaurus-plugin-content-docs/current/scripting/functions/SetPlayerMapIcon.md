@@ -31,13 +31,13 @@ tags: ["player"]
 ```pawn
 public OnPlayerConnect(playerid)
 {
-    // 在拉斯维加斯的24/7商店顶部创建美元图标
-    // 新玩家连接时显示取款位置
+    // 在拉斯云祖华的24/7商店顶部创建美元图标
+    // 这样新玩家就知道该去哪里花掉这些钱
     SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0, MAPICON_LOCAL);
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -48,15 +48,15 @@ public OnPlayerConnect(playerid)
 
 :::warning
 
-- 突破 100 图标限制需使用[streamer 插件](https://github.com/samp-incognito/samp-streamer-plugin)
-- 启用地图图例时，类型 1/2/4/56 图标会导致游戏崩溃
+- 要突破 100 图标限制，可使用[streamer 插件](https://github.com/samp-incognito/samp-streamer-plugin)
+- 在查看地图时若启用了地图图例，类型 1/2/4/56 图标会导致游戏崩溃
 
 :::
 
 ## 相关函数
 
 - [RemovePlayerMapIcon](RemovePlayerMapIcon): 移除指定地图图标
-- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 设置玩家标记
+- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置其他玩家的雷达标记
 
 ## 相关资源
 

@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -47,8 +47,8 @@ SavePlayerPos(playerid)
 ## 相关函数
 
 - [SetPVarInt](SetPVarInt): 设置整型玩家变量
-- [GetPVarInt](GetPVarInt): 获取整型玩家变量值
+- [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
 - [SetPVarString](SetPVarString): 设置字符串型玩家变量
-- [GetPVarString](GetPVarString): 获取字符串型玩家变量值
-- [GetPVarFloat](GetPVarFloat): 获取浮点型玩家变量值
+- [GetPVarString](GetPVarString): 获取玩家变量的字符串值
+- [GetPVarFloat](GetPVarFloat): 获取玩家变量的浮点数值
 - [DeletePVar](DeletePVar): 删除玩家变量

@@ -40,6 +40,6 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [CreateActor](CreateActor): 创建新演员
+- [CreateActor](CreateActor): 创建演员（静态 NPC）
 - [GetActorPoolSize](GetActorPoolSize): 获取服务器最大演员 ID
-- [SetActorHealth](SetActorHealth): 设置演员生命值
+- [SetActorHealth](SetActorHealth): 设置演员的生命值

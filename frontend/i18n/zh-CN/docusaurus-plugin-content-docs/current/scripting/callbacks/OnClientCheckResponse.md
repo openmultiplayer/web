@@ -39,7 +39,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -50,9 +50,9 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 
 ## 相关函数
 
-以下函数可能与当前回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [SendClientCheck](../functions/SendClientCheck)：对客户端执行内存检测
+- [SendClientCheck](../functions/SendClientCheck)：执行客户端内存校验
 
 ## 相关资源
 

@@ -74,7 +74,7 @@ PC 版 **v1.0（美版或欧版）**。其他版本，例如 v2.0 以及通过 S
 
 <FaqItem question="游戏无法启动或经常崩溃，该怎么办？">
 
-大多数问题都能在[常见客户端问题](client/CommonClientIssues)中找到答案，包括“San Andreas 无法找到”、只加载单机模式，以及车辆爆炸时崩溃。如果崩溃提示了具体地址，请到[崩溃地址](client/CrashAddresses)中查询。
+大多数问题都能在[常见客户端问题](client/CommonClientIssues)中找到答案，包括“San Andreas 无法找到”、只加载单机模式，以及载具爆炸时崩溃。如果崩溃提示了具体地址，请到[崩溃地址](client/CrashAddresses)中查询。
 
 </FaqItem>
 
@@ -227,7 +227,7 @@ open.mp 内置了 NPC 支持：用 [NPC_Create](scripting/functions/NPC_Create) 
 
 </FaqItem>
 
-<FaqItem question="车辆、皮肤、武器和物体的 ID 在哪里查？">
+<FaqItem question="载具、皮肤、武器和物体的 ID 在哪里查？">
 
 在脚本资源页里：[载具](scripting/resources/vehicleid)、[皮肤](scripting/resources/skins)、[武器](scripting/resources/weaponids)以及许多其他列表。物体模型请使用 [模型查看器](https://models.open.mp/)。
 

@@ -37,12 +37,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前持有的武器 ID
+- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器的 ID
 - [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家指定槽位的武器及弹药数据（例如 SMG 槽位）
 - [GetPlayerAmmo](GetPlayerAmmo): 获取玩家当前武器的剩余弹药量
 - [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家切换至已持有的指定武器
-- [ResetPlayerWeapons](ResetPlayerWeapons): 清空玩家所有武器
-- [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家持有的指定武器
+- [ResetPlayerWeapons](ResetPlayerWeapons): 移除玩家所有武器
+- [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家身上指定的武器
 
 ## 相关资源
 

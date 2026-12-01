@@ -9,7 +9,7 @@ tags: ["3dtextlabel"]
 
 ## 描述
 
-获取 3D 文本标签的视线检测设置（是否在物体遮挡时隐藏）。
+获取 3D 文本标签的视线检测设置。
 
 | 参数          | 说明                                |
 | ------------- | ----------------------------------- |
@@ -34,4 +34,4 @@ testLOS = Get3DTextLabelLOS(gMyLabel);
 ## 相关函数
 
 - [Set3DTextLabelLOS](Set3DTextLabelLOS): 设置 3D 文本标签的视线检测
-- [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): 获取玩家专属 3D 文本标签的视线检测设置
+- [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): 获取玩家 3D 文本标签的视线检测设置

@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -40,5 +40,5 @@ PAWN 语言区分大小写。使用 GetPlayerRawIP（带大写 IP）将无法生
 
 ## 相关函数
 
-- [GetPlayerIp](GetPlayerIp): 获取玩家的字符串形式 IP 地址
-- [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家的 IP 地址和端口号
+- [GetPlayerIp](GetPlayerIp): 获取玩家 IP 地址
+- [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家 IP 地址与端口号

@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 武器技能影响准确度和射击行为
 - 技能等级范围从 0（差）到 999（杀手级）
@@ -61,11 +61,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetWeaponSkillLevel](NPC_SetWeaponSkillLevel): 设置 NPC 武器技能等级
+- [NPC_SetWeaponSkillLevel](NPC_SetWeaponSkillLevel): 设置 NPC 的武器技能等级
 - [NPC_GetWeaponAccuracy](NPC_GetWeaponAccuracy): 获取武器准确度
-- [NPC_SetWeaponAccuracy](NPC_SetWeaponAccuracy): 设置武器准确度
-- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 武器
+- [NPC_SetWeaponAccuracy](NPC_SetWeaponAccuracy): 设置武器精度
+- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
 
 ## 相关回调
 
-- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): 当 NPC 开火时被调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

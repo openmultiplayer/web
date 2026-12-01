@@ -31,7 +31,7 @@ new Float:value = strfloat(string);
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

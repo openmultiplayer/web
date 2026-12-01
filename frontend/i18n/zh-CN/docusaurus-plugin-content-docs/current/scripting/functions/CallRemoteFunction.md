@@ -46,7 +46,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "这是一个字符串");
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

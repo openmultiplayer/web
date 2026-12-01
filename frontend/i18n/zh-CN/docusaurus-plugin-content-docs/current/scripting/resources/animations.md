@@ -1,6 +1,6 @@
 ---
-title: 动画列表
-sidebar_label: 动画列表
+title: 动画
+sidebar_label: 动画
 description: 所有动画的列表
 tags: ["animation"]
 ---

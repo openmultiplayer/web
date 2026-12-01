@@ -38,4 +38,4 @@ else
 
 ## 相关资源
 
-- [动画资源](../resources/animations)
+- [动画](../resources/animations)

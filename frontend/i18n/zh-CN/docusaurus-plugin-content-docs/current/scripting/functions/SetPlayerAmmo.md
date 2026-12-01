@@ -27,7 +27,7 @@ tags: ["player"]
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // 将霰弹枪弹药设为100发
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -43,6 +43,6 @@ SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // 将霰弹枪弹药设为100发
 
 ## 相关函数
 
-- [GetPlayerAmmo](GetPlayerAmmo): 获取玩家指定武器槽的弹药量
+- [GetPlayerAmmo](GetPlayerAmmo): 获取玩家在指定武器槽中的弹药量
 - [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 - [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家当前手持武器

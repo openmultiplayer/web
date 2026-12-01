@@ -47,7 +47,7 @@ else
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -75,10 +75,10 @@ else
 - [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
-- [fstat](fstat): 获取文件状态信息
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

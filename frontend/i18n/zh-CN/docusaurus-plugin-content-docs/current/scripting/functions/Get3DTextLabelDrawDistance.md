@@ -17,7 +17,7 @@ tags: ["3dtextlabel"]
 
 ## 返回值
 
-以浮点数形式返回 3D 文本标签的可见范围（单位：游戏单位）
+以浮点数形式返回 3D 文本标签的绘制距离
 
 ## 示例
 
@@ -34,4 +34,4 @@ drawDistance = Get3DTextLabelDrawDistance(gMyLabel);
 ## 相关函数
 
 - [Set3DTextLabelDrawDistance](Set3DTextLabelDrawDistance): 设置 3D 文本标签绘制距离
-- [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): 获取玩家专属 3D 文本标签绘制距离
+- [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): 获取玩家 3D 文本标签绘制距离

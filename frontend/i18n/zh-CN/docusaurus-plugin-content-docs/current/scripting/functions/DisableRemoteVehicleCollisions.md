@@ -1,7 +1,7 @@
 ---
 title: DisableRemoteVehicleCollisions
 sidebar_label: DisableRemoteVehicleCollisions
-description: 禁用玩家已占用车辆之间的碰撞。
+description: 禁用玩家已占用载具之间的碰撞。
 tags: ["vehicle"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["vehicle"]
 
 ## 描述
 
-禁用玩家已占用车辆之间的碰撞检测。
+禁用玩家已占用载具之间的碰撞检测。
 
 | 参数         | 说明                           |
 | ------------ | ------------------------------ |
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         new string[64];
 
-        format(string, sizeof(string), "你的车辆碰撞状态已设置为「%s」", (gPlayerVehicleCollision[playerid] == false) ? ("禁用") : ("启用"));
+        format(string, sizeof(string), "你的载具碰撞状态已设置为「%s」", (gPlayerVehicleCollision[playerid] == false) ? ("禁用") : ("启用"));
         SendClientMessage(playerid, 0xFFFFFFFF, string);
 
         gPlayerVehicleCollision[playerid] = !gPlayerVehicleCollision[playerid];

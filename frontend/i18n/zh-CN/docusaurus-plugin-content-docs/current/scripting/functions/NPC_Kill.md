@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若没有杀手，killerid 使用 `INVALID_PLAYER_ID`
 - reason 参数使用武器 ID（WEAPON 枚举）
@@ -52,12 +52,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 生命值
+- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
-- [NPC_Respawn](NPC_Respawn): 重新生成 NPC
+- [NPC_Respawn](NPC_Respawn): 重生 NPC
 
 ## 相关回调
 
-- [OnNPCDeath](../callbacks/OnNPCDeath): 当 NPC 死亡时被调用
-- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): 当 NPC 受到伤害时被调用
+- [OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用
+- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用

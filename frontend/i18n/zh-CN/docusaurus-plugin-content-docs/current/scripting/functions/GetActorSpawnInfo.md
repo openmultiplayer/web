@@ -47,7 +47,7 @@ public OnGameModeInit()
 ## 相关函数
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
-- [GetActorPos](GetActorPos): 获取演员的坐标位置
-- [SetActorPos](SetActorPos): 设置演员的坐标位置
+- [GetActorPos](GetActorPos): 获取演员的位置
+- [SetActorPos](SetActorPos): 设置演员的位置
 - [GetActorSkin](GetActorSkin): 获取演员皮肤 ID
-- [SetActorSkin](SetActorSkin): 设置演员皮肤 ID
+- [SetActorSkin](SetActorSkin): 设置演员的皮肤 ID

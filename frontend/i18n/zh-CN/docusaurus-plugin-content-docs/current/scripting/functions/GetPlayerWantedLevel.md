@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## 返回值
 
-玩家当前的警星等级（0-6 级）
+玩家当前的通缉等级（0-6 级）
 
 ## 示例代码
 
@@ -24,7 +24,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/getmywantedlevel", true) == 0)
      {
-          // 获取当前通缉等级并发送给玩家
+          // 获取当前通缉等级并保存到 wantedLevel 变量，
+          // 然后通过客户端消息将玩家的通缉等级告知玩家。
           new
                wantedLevel = GetPlayerWantedLevel(playerid),
                message[64];

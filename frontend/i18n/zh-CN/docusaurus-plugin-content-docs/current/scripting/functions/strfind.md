@@ -32,10 +32,10 @@ if (strfind("Are you in here?", "you", true) != -1) // 返回4，因为子字符
 ## 相关函数
 
 - [strcmp](strcmp): 比较两个字符串是否相同
-- [strdel](strdel): 删除字符串指定部分
+- [strdel](strdel): 删除字符串的部分或全部
 - [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strmid](strmid): 截取字符串片段
-- [strpack](strpack): 压缩字符串到目标变量
-- [strval](strval): 将字符串转为整数值
+- [strmid](strmid): 提取字符串片段
+- [strpack](strpack): 将字符串打包到目标字符串
+- [strval](strval): 将字符串转换为整数值
 - [strcat](strcat): 连接两个字符串到目标引用

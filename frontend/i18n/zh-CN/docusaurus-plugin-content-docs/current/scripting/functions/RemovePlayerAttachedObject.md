@@ -40,5 +40,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerAttachedObject](SetPlayerAttachedObject): 给玩家附加物体
+- [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
 - [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体

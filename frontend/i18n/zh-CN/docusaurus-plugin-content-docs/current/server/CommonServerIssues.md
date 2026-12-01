@@ -62,7 +62,7 @@ Warning: client exceeded 'messageholelimit' (<type>) <ip>:<port> (<count>) Limit
 Warning: Too many out-of-order messages from player <ip>:<port> (<count>) Limit: x (messageholelimit)
 ```
 
-当乱序消息数量触发 messageholelimit 设置时出现。
+当乱序消息（out of order messages）复用 messageholelimit 设置时出现。
 
 更多信息请参阅[此文档](ControllingServer#rcon-命令)
 
@@ -74,7 +74,7 @@ Windows 服务器长时间运行（约 50 天以上）也可能引发此问题�
 
 ## 缺少`MSVCR___.dll`/`MSVCP___.dll`文件
 
-此问题常见于 Windows 服务器加载使用高版本 Visual C++运行时开发的插件时。解决方案是安装对应版本的 Microsoft Visual C++运行时库。注意 SA-MP 服务器为 32 位程序，因此无论系统架构如何都必须安装 x86 版本。所需版本由文件名中的数字决定（见下表），建议安装所有版本。运行时库不向下兼容（例如安装 2015 版不会包含 2013 及更早版本）。
+此问题常见于 Windows 服务器加载使用高版本 Visual C++运行时开发的插件时。解决方案是安装对应版本的 Microsoft Visual C++运行时库。注意 SA-MP 服务器为 32 位程序，因此无论系统架构如何都必须安装 x86 版本。所需版本由文件名中的数字决定（见下表），建议安装所有版本。这些运行时库不会叠加安装；换句话说，如果只安装 2015 版，就不会同时获得 2013 及更早版本的运行时。
 
 | 版本号 | 运行时库                                      |
 | ------ | --------------------------------------------- |

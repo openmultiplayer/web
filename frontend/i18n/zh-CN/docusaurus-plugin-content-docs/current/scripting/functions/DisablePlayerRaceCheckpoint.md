@@ -30,11 +30,11 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 ## 相关函数
 
 - [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建检查点
-- [DisablePlayerCheckpoint](DisablePlayerCheckpoint): 禁用玩家的常规检查点
-- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检查玩家是否处于检查点范围内
+- [DisablePlayerCheckpoint](DisablePlayerCheckpoint): 禁用玩家的当前检查点
+- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检测玩家是否在检查点内
 - [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): 为玩家创建竞速检查点
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检查玩家是否处于竞速检查点范围内
-- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): 检查玩家当前是否有可见竞速检查点
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否在竞速检查点内
+- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): 检查玩家当前是否显示竞速检查点
 
 ## 相关回调
 

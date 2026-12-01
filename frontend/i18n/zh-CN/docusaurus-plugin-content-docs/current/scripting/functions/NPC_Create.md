@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -66,7 +66,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_Destroy](NPC_Destroy): 销毁 NPC
-- [NPC_Spawn](NPC_Spawn): 生成 NPC
+- [NPC_Spawn](NPC_Spawn): 在游戏世界中生成 NPC
 - [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
 
 ## 相关回调

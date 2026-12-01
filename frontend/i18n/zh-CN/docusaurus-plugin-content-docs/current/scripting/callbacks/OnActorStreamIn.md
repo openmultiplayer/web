@@ -32,12 +32,13 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 <NoteNPCCallbacksZH_CN />
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnActorStreamOut](OnActorStreamOut): 当演员被玩家客户端流卸载时触发
+- [OnPlayerStreamIn](OnPlayerStreamIn): 当玩家被其他客户端流加载时触发

@@ -1,7 +1,7 @@
 ---
-title: 飞机起落架状态
-sidebar_label: 飞机起落架状态
-description: 飞机起落架状态说明
+title: 载具起落架状态
+sidebar_label: 载具起落架状态
+description: 载具起落架状态说明
 tags: ["vehicle", "aircraft", "landing gear"]
 ---
 

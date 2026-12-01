@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -37,15 +37,15 @@ public OnObjectMoved(objectid)
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerObjectMoved](OnPlayerObjectMoved)：当玩家物体停止移动时触发
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [MoveObject](../functions/MoveObject)：移动全局物体
-- [MovePlayerObject](../functions/MovePlayerObject)：移动玩家个人物体
-- [IsObjectMoving](../functions/IsObjectMoving)：检测物体是否在移动中
+- [MoveObject](../functions/MoveObject)：移动物体
+- [MovePlayerObject](../functions/MovePlayerObject)：移动玩家物体
+- [IsObjectMoving](../functions/IsObjectMoving)：检测物体是否移动
 - [StopObject](../functions/StopObject)：停止物体移动

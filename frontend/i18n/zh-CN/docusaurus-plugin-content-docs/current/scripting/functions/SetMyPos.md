@@ -33,4 +33,4 @@ SetMyPos(0.0, 0.0, 3.0); // 将NPC放置在坐标(0.0, 0.0, 3.0)
 
 ## 相关函数
 
-- [GetMyPos](GetMyPos): 获取 NPC 的当前坐标位置
+- [GetMyPos](GetMyPos): 获取 NPC 的当前位置

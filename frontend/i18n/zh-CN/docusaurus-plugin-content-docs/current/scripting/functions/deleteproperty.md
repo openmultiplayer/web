@@ -25,7 +25,7 @@ tags: ["core", "property"]
 deleteproperty(0, "", 123984334);
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

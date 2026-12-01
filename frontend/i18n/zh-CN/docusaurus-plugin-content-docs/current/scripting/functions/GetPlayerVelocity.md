@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         GetPlayerVelocity(playerid, x, y, z);
 
-        format(string, sizeof(string), "你当前的运动速度：X轴 %.2f，Y轴 %.2f，Z轴 %.2f", x, y, z);
+        format(string, sizeof(string), "你当前的运动速度：X轴 %f，Y轴 %f，Z轴 %f", x, y, z);
         SendClientMessage(playerid, 0xFFFFFFFF, string);
         return 1;
     }
@@ -42,6 +42,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerVelocity](SetPlayerVelocity): 设置玩家的运动速度
-- [SetVehicleVelocity](SetVehicleVelocity): 设置车辆的运动速度
-- [GetVehicleVelocity](GetVehicleVelocity): 获取车辆的运动速度
+- [SetPlayerVelocity](SetPlayerVelocity): 设置玩家的三维速度
+- [SetVehicleVelocity](SetVehicleVelocity): 设置载具的运动速度
+- [GetVehicleVelocity](GetVehicleVelocity): 获取载具速度

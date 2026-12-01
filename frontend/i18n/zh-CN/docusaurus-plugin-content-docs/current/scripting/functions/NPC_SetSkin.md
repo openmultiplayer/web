@@ -47,16 +47,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 无效的皮肤 ID 可能会导致视觉故障
 
 ## 相关函数
 
-- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 的当前皮肤
+- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 当前的皮肤/模型 ID
 - [NPC_Spawn](NPC_Spawn): 使用默认皮肤生成 NPC
-- [NPC_Create](NPC_Create): 创建 NPC
+- [NPC_Create](NPC_Create): 创建新 NPC
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 出生时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

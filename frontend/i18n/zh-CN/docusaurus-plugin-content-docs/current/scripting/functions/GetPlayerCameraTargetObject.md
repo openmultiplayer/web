@@ -17,7 +17,7 @@ tags: ["player", "camera"]
 
 ## 返回值
 
-玩家正在注视的物体 ID（若无可视物体则返回 INVALID_OBJECT_ID）
+玩家正在注视的物体 ID（若返回 INVALID_OBJECT_ID（65535），表示玩家未注视任何物体）
 
 ## 示例代码
 
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -63,6 +63,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的车辆 ID
+- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的载具 ID
 - [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家当前注视的玩家 ID
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

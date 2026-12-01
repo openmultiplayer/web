@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -53,11 +53,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetHealth](NPC_GetHealth): 获取 NPC 的生命值
+- [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
 - [NPC_SetHealth](NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_Respawn](NPC_Respawn): 重生 NPC
 
 ## 相关回调
 
-- [../callbacks/OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用
-- [../callbacks/OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用
+- [OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用
+- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用

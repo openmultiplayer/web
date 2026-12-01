@@ -50,8 +50,8 @@ GetPlayerObjectMaterial(playerid, playerobjectid, 0, modelid, textureLibrary, si
 
 ## 相关函数
 
-- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 替换玩家物体的材质纹理
-- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置材质文本
+- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 用游戏中其他模型的纹理替换玩家物体的材质纹理
+- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 使用文本替换玩家物体的材质纹理
 - [IsPlayerObjectMaterialSlotUsed](IsPlayerObjectMaterialSlotUsed): 检查玩家物体材质槽是否被使用
 - [GetPlayerObjectMaterialText](GetPlayerObjectMaterialText): 获取玩家物体的材质文本数据
-- [GetObjectMaterial](GetObjectMaterial): 获取全局物体的材质数据
+- [GetObjectMaterial](GetObjectMaterial): 从物体的材质索引获取材质数据

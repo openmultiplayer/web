@@ -1,13 +1,13 @@
 ---
-title: 纹理文本尺寸
-sidebar_label: 纹理文本尺寸
-description: 纹理文本尺寸参数列表。
+title: 材质文本尺寸
+sidebar_label: 材质文本尺寸
+description: 材质文本尺寸参数列表。
 tags: ["object", "material"]
 ---
 
 :::info
 
-[SetObjectMaterialText](../functions/SetObjectMaterialText) 函数包含两类参数——纹理文本对齐方式和纹理文本尺寸。本页面列出文本尺寸参数。
+[SetObjectMaterialText](../functions/SetObjectMaterialText) 函数包含两类参数——材质文本对齐方式和材质文本尺寸。本页面列出文本尺寸参数。
 
 :::
 

@@ -11,10 +11,10 @@ tags: ["3dtextlabel"]
 
 设置 3D 文本标签的视线检测功能，控制标签是否会被物体遮挡
 
-| 参数          | 说明                                                       |
-| ------------- | ---------------------------------------------------------- |
-| Text3D:textid | 需要设置视线检测的 3D 文本标签 ID                          |
-| bool:enable   | 启用状态（false=禁用/true=启用）控制标签是否可穿透物体显示 |
+| 参数          | 说明                                                         |
+| ------------- | ------------------------------------------------------------ |
+| Text3D:textid | 需要设置视线检测的 3D 文本标签 ID                            |
+| bool:enable   | 启用状态（false=禁用/true=启用）启用后标签无法穿透物体被看到 |
 
 ## 示例代码
 
@@ -29,5 +29,5 @@ Set3DTextLabelLOS(gMyLabel, false);
 
 ## 相关函数
 
-- [Get3DTextLabelLOS](Get3DTextLabelLOS): 获取 3D 文本标签当前视线检测状态
-- [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): 设置玩家专属 3D 文本标签的视线检测
+- [Get3DTextLabelLOS](Get3DTextLabelLOS): 获取 3D 文本标签的视线检测状态
+- [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): 设置玩家 3D 文本标签的视线检测状态

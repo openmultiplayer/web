@@ -38,7 +38,7 @@ drawDistance = GetPlayer3DTextLabelDrawDist(playerid, playerTextId);
 // drawDistance = 40.0
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

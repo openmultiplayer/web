@@ -47,7 +47,7 @@ new
 GetPlayerWeaponData(playerid, WEAPON_SLOT_PISTOL, weaponid, ammo);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -58,7 +58,7 @@ GetPlayerWeaponData(playerid, WEAPON_SLOT_PISTOL, weaponid, ammo);
 ## 相关函数
 
 - [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
-- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家指定武器
+- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 
 ## 相关资源
 

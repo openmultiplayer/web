@@ -1,7 +1,7 @@
 ---
 title: GetVehicleSpawnInfo
 sidebar_label: GetVehicleSpawnInfo
-description: 获取车辆的生成位置与颜色参数。
+description: 获取载具的生成位置与颜色参数。
 tags: ["vehicle"]
 ---
 
@@ -9,19 +9,19 @@ tags: ["vehicle"]
 
 ## 描述
 
-获取车辆的重生坐标位置与涂装颜色配置。
+获取载具的生成位置与颜色。
 
 ## 参数
 
-| 参数          | 说明                                      |
-| ------------- | ----------------------------------------- |
-| vehicleid     | 目标车辆 ID                               |
-| &Float:spawnX | 存储重生点 X 坐标的浮点变量（按引用传递） |
-| &Float:spawnY | 存储重生点 Y 坐标的浮点变量（按引用传递） |
-| &Float:spawnZ | 存储重生点 Z 坐标的浮点变量（按引用传递） |
-| &Float:angle  | 存储重生角度的浮点变量（按引用传递）      |
-| &colour1      | 存储主色调编号的整型变量（按引用传递）    |
-| &colour2      | 存储副色调编号的整型变量（按引用传递）    |
+| 参数          | 说明                                    |
+| ------------- | --------------------------------------- |
+| vehicleid     | 目标载具 ID                             |
+| &Float:spawnX | 存储生成 X 坐标的浮点变量（按引用传递） |
+| &Float:spawnY | 存储生成 Y 坐标的浮点变量（按引用传递） |
+| &Float:spawnZ | 存储生成 Z 坐标的浮点变量（按引用传递） |
+| &Float:angle  | 存储朝向角度的浮点变量（按引用传递）    |
+| &colour1      | 存储颜色 1 数值的变量（按引用传递）     |
+| &colour2      | 存储颜色 2 数值的变量（按引用传递）     |
 
 ## 示例
 
@@ -46,4 +46,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetVehicleSpawnInfo](SetVehicleSpawnInfo): 设置车辆型号、重生坐标、涂装颜色、重生延迟与所属场景
+- [SetVehicleSpawnInfo](SetVehicleSpawnInfo): 调整载具模型、生成位置、颜色、重生延迟与室内空间

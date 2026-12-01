@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -44,18 +44,18 @@ public OnGameModeInit()
 
 - [TextDrawCreate](TextDrawCreate): 创建文本绘图
 - [TextDrawDestroy](TextDrawDestroy): 销毁文本绘图
-- [TextDrawColor](TextDrawColor): 设置文本绘图字体颜色
-- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本绘图背景颜色
-- [TextDrawAlignment](TextDrawAlignment): 设置文本对齐方式
-- [TextDrawFont](TextDrawFont): 设置文本字体样式
-- [TextDrawLetterSize](TextDrawLetterSize): 设置文本字符尺寸
-- [TextDrawTextSize](TextDrawTextSize): 设置文本框尺寸
-- [TextDrawSetOutline](TextDrawSetOutline): 启用文本描边效果
-- [TextDrawSetShadow](TextDrawSetShadow): 启用文本阴影效果
-- [TextDrawSetProportional](TextDrawSetProportional): 启用等比例文本间距
-- [TextDrawUseBox](TextDrawUseBox): 启用文本框显示
-- [TextDrawSetString](TextDrawSetString): 更新文本内容
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 对指定玩家显示文本绘图
+- [TextDrawColor](TextDrawColor): 设置文本绘图中文字的颜色
+- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本绘图的背景颜色
+- [TextDrawAlignment](TextDrawAlignment): 设置文本绘图的对齐方式
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
+- [TextDrawLetterSize](TextDrawLetterSize): 设置文本绘图中文字的字符尺寸
+- [TextDrawTextSize](TextDrawTextSize): 设置文本绘图的方框尺寸
+- [TextDrawSetOutline](TextDrawSetOutline): 设置文本绘图中文字的描边
+- [TextDrawSetShadow](TextDrawSetShadow): 切换文本绘图的阴影
+- [TextDrawSetProportional](TextDrawSetProportional): 按比例缩放文本绘图中的字符间距
+- [TextDrawUseBox](TextDrawUseBox): 切换文本绘图是否使用方框
+- [TextDrawSetString](TextDrawSetString): 设置现有文本绘图的文本内容
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
 - [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
-- [TextDrawShowForAll](TextDrawShowForAll): 对所有玩家显示文本绘图
+- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
 - [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

@@ -36,10 +36,10 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [Create3DTextLabel](Create3DTextLabel): 创建一个 3D 文本标签
+- [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
 - [Delete3DTextLabel](Delete3DTextLabel): 删除 3D 文本标签
-- [Get3DTextLabelAttachedData](Get3DTextLabelAttachedData): 获取已附加的 3D 文本标签数据
-- [Attach3DTextLabelToVehicle](Attach3DTextLabelToVehicle): 将 3D 文本标签附加到车辆
+- [Get3DTextLabelAttachedData](Get3DTextLabelAttachedData): 获取 3D 文本标签的附加数据
+- [Attach3DTextLabelToVehicle](Attach3DTextLabelToVehicle): 将 3D 文本标签附加到载具
 - [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签的文本内容
 - [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
 - [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): 删除玩家的 3D 文本标签

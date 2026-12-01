@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL（全局显示） |
 | 2   | PLAYER_MARKERS_MODE_STREAMED（流加载） |
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -45,10 +45,10 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置标记显示
-- [LimitPlayerMarkerRadius](LimitPlayerMarkerRadius): 限制玩家标记可见范围
-- [ShowNameTags](ShowNameTags): 控制玩家名牌显示
-- [SetPlayerColor](SetPlayerColor): 设置玩家标识颜色
+- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置其他玩家的雷达标记
+- [LimitPlayerMarkerRadius](LimitPlayerMarkerRadius): 限制玩家标记显示半径
+- [ShowNameTags](ShowNameTags): 设置名称标签显示开关
+- [SetPlayerColor](SetPlayerColor): 设置玩家全局颜色
 
 ## 相关资源
 

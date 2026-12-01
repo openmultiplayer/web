@@ -43,14 +43,14 @@ public OnPickupStreamOut(pickupid, playerid)
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerPickUpPickup](OnPlayerPickUpPickup): 当玩家拾取物品时触发
 - [OnPickupStreamIn](OnPickupStreamIn): 当拾取物进入玩家的可视范围时触发
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [CreatePickup](../functions/CreatePickup): 创建拾取物
 - [DestroyPickup](../functions/DestroyPickup): 销毁拾取物

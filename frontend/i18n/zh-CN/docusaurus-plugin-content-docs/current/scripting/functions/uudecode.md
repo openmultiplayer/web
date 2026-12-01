@@ -28,4 +28,4 @@ uudecode(normalString, encodedString); // 将encodedString解码到normalString�
 ## 相关函数
 
 - [uuencode](uuencode): 将字符串编码为 UU 格式
-- [memcpy](memcpy): 内存数据复制函数
+- [memcpy](memcpy): 将字节从一个位置复制到另一个位置

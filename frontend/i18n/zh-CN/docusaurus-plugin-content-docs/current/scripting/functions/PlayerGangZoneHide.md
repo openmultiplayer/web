@@ -49,13 +49,13 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 - [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家帮派区域
 - [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
 - [PlayerGangZoneShow](PlayerGangZoneShow): 显示玩家帮派区域
-- [PlayerGangZoneFlash](PlayerGangZoneFlash): 开始玩家帮派区域闪烁
-- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止玩家帮派区域闪烁
+- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动闪烁效果
+- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁
 - [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域的颜色
-- [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取玩家帮派区域的闪烁颜色
-- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的坐标范围，以 minX、minY、maxX、maxY 四个坐标表示
-- [IsValidPlayerGangZone](IsValidPlayerGangZone): 检测玩家帮派区域是否有效
-- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否位于玩家帮派区域内
-- [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测玩家帮派区域是否可见
-- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测玩家帮派区域是否正在闪烁
-- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 当玩家进入或离开该区域时启用回调
+- [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色值
+- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
+- [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证区域有效性
+- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
+- [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测区域可见性
+- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测区域闪烁状态
+- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用区域进出回调检测

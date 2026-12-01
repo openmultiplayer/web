@@ -30,7 +30,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         {
             "当前武器弹药已耗尽",       // WEAPONSTATE_NO_BULLETS
             "当前武器仅剩最后一发弹药",  // WEAPONSTATE_LAST_BULLET
-            "当前武器弹药充足",         // WEAPONSTATE_MORE_BULLETS
+            "当前武器仍剩多于一发子弹",         // WEAPONSTATE_MORE_BULLETS
             "正在装填当前武器"          // WEAPONSTATE_RELOADING
         };
 
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家指定武器
+- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 
 ## 相关资源
 

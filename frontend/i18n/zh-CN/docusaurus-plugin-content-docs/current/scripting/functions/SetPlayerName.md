@@ -54,19 +54,19 @@ if (strcmp(cmdtext, "/superman", true) == 0)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
 - 仅修改大小写的昵称变更无效（如"John"改为"JOHN"）
 - 在 [OnPlayerConnect](../callbacks/OnPlayerConnect) 回调中使用时，新昵称对连接中的玩家**不**可见
 - 传递空字符串作为新昵称会导致服务器崩溃（open.mp 版本已修复）
-- 通过此函数最多可设置 **24** 字符昵称，但玩家通过 SA-MP 服务器浏览器加入时昵称不得超过 **20** 字符
+- 通过此函数最多可设置 **24** 字符昵称，但玩家通过 SA-MP 服务器浏览器加入时昵称不得超过 **20** 字符、也不能少于 **3** 字符（否则服务器会拒绝进入）；这使得使用 SetPlayerName 时最多可比加入时多 4 个字符。
 
 :::
 
 ## 相关函数
 
-- [GetPlayerName](GetPlayerName): 获取玩家当前昵称
-- [IsValidNickName](IsValidNickName): 验证昵称合法性
-- [AllowNickNameCharacter](AllowNickNameCharacter): 允许特殊字符用于玩家昵称
+- [GetPlayerName](GetPlayerName): 获取玩家昵称
+- [IsValidNickName](IsValidNickName): 检查昵称是否有效
+- [AllowNickNameCharacter](AllowNickNameCharacter): 允许特定字符用于昵称

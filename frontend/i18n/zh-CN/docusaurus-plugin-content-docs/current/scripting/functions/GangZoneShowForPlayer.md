@@ -41,7 +41,7 @@ public OnPlayerSpawn(playerid)
 
 - [GangZoneCreate](GangZoneCreate): 创建帮派区域
 - [GangZoneDestroy](GangZoneDestroy): 销毁帮派区域
-- [GangZoneShowForPlayer](GangZoneShowForPlayer): 为玩家显示帮派区域
+- [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家展示帮派区域
 - [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
 - [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁

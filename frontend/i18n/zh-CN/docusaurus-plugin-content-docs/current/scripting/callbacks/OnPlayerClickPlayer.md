@@ -1,13 +1,13 @@
 ---
 title: OnPlayerClickPlayer
 sidebar_label: OnPlayerClickPlayer
-description: 当玩家在记分牌上双击其他玩家时触发此回调
+description: 当玩家在记分牌上双击某个玩家时触发此回调
 tags: ["player"]
 ---
 
 ## 描述
 
-当玩家在记分牌上双击其他玩家时触发此回调。
+当玩家在记分牌上双击某个玩家时触发此回调。
 
 | 参数                | 说明                                                      |
 | ------------------- | --------------------------------------------------------- |
@@ -34,7 +34,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -45,7 +45,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerClickTextDraw](OnPlayerClickTextDraw)：当玩家点击文本绘图时触发
 

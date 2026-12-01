@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -74,5 +74,5 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [GetNetworkStats](GetNetworkStats): 获取服务器网络状态统计信息
-- [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络状态统计信息
+- [GetNetworkStats](GetNetworkStats): 获取服务器网络统计数据并存入字符串
+- [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络统计数据并存入字符串

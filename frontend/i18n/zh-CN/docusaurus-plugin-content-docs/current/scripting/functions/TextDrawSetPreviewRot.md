@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -51,11 +51,11 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [TextDrawGetPreviewRot](TextDrawGetPreviewRot): 获取 3D 模型预览文本绘图的旋转参数
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置玩家 3D 文本绘图预览的旋转参数
-- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 设置文本绘图的 3D 预览模型
-- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 设置文本绘图预览中车辆的配色方案
-- [TextDrawFont](TextDrawFont): 设置文本绘图的字体样式
+- [TextDrawGetPreviewRot](TextDrawGetPreviewRot): 获取 3D 模型预览文本绘图的旋转角度和缩放比例
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 玩家文本绘图的预览旋转角度
+- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 设置文本绘图 3D 预览的模型
+- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 设置 3D 文本绘图预览中载具的颜色
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
 
 ## 相关回调
 

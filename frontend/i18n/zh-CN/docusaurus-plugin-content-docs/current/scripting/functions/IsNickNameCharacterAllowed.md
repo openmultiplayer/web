@@ -37,4 +37,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [AllowNickNameCharacter](AllowNickNameCharacter): 设置昵称字符使用权限
+- [AllowNickNameCharacter](AllowNickNameCharacter): 允许特定字符用于昵称

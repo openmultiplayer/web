@@ -1,13 +1,13 @@
 ---
 title: TextDrawSetProportional
 sidebar_label: TextDrawSetProportional
-description: 此函数用于将文本间距按比例缩放。
+description: 此函数似乎会将文本间距按比例缩放。
 tags: ["textdraw"]
 ---
 
 ## 描述
 
-此函数用于将文本间距按比例缩放。当使用 TextDrawLetterSize 时特别有用，可确保字符间距均匀分布。
+此函数似乎会将文本间距按比例缩放。当使用 TextDrawLetterSize 时特别有用，可确保字符间距均匀分布。
 
 | 参数              | 说明                                |
 | ----------------- | ----------------------------------- |
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -45,18 +45,18 @@ public OnGameModeInit()
 - [TextDrawCreate](TextDrawCreate): 创建文本绘图
 - [TextDrawDestroy](TextDrawDestroy): 销毁文本绘图
 - [TextDrawIsProportional](TextDrawIsProportional): 检测文本绘图是否启用比例缩放
-- [TextDrawColor](TextDrawColor): 设置文本颜色
-- [TextDrawBoxColor](TextDrawBoxColor): 设置文本框颜色
-- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本背景色
-- [TextDrawAlignment](TextDrawAlignment): 设置文本对齐方式
-- [TextDrawFont](TextDrawFont): 设置文本字体样式
-- [TextDrawLetterSize](TextDrawLetterSize): 设置文本字符尺寸
-- [TextDrawTextSize](TextDrawTextSize): 设置文本框尺寸
-- [TextDrawSetOutline](TextDrawSetOutline): 设置文本描边效果
-- [TextDrawSetShadow](TextDrawSetShadow): 设置文本阴影效果
-- [TextDrawUseBox](TextDrawUseBox): 切换文本框显示状态
-- [TextDrawSetString](TextDrawSetString): 更新文本内容
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为指定玩家显示文本
-- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本
-- [TextDrawShowForAll](TextDrawShowForAll): 全局显示文本
-- [TextDrawHideForAll](TextDrawHideForAll): 全局隐藏文本
+- [TextDrawColor](TextDrawColor): 设置文本绘图中文字的颜色
+- [TextDrawBoxColor](TextDrawBoxColor): 设置文本绘图中方框的颜色
+- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本绘图的背景颜色
+- [TextDrawAlignment](TextDrawAlignment): 设置文本绘图的对齐方式
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
+- [TextDrawLetterSize](TextDrawLetterSize): 设置文本绘图中文字的字符尺寸
+- [TextDrawTextSize](TextDrawTextSize): 设置文本绘图的方框尺寸
+- [TextDrawSetOutline](TextDrawSetOutline): 设置文本绘图中文字的描边
+- [TextDrawSetShadow](TextDrawSetShadow): 切换文本绘图的阴影
+- [TextDrawUseBox](TextDrawUseBox): 切换文本绘图是否使用方框
+- [TextDrawSetString](TextDrawSetString): 设置现有文本绘图的文本内容
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
+- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
+- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

@@ -44,14 +44,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_JOG, NPC_MOVE_SPEED_AUTO, 0.2);
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 正在移动到 (%.2f, %.2f, %.2f)", npcid, x, y, z);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 正在移动到你的位置 (%.2f, %.2f, %.2f)", npcid, x, y, z);
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -69,14 +69,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_MoveToPlayer](NPC_MoveToPlayer): 让 NPC 移动跟随玩家。
-- [NPC_StopMove](NPC_StopMove): 停止 NPC 移动。
-- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动。
-- [NPC_MoveByPath](NPC_MoveByPath): 让 NPC 沿预定义路径移动。
+- [NPC_MoveToPlayer](NPC_MoveToPlayer): 使 NPC 跟随玩家移动
+- [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
+- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动
+- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿预定义路径移动
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用。
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用
 
 ## 相关资源
 

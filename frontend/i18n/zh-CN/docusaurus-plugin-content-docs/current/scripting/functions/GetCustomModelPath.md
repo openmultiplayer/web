@@ -1,7 +1,7 @@
 ---
 title: GetCustomModelPath
 sidebar_label: GetCustomModelPath
-description: 获取自定义模型的DFF/TXD文件路径。
+description: 获取自定义模型路径。
 tags: ["custom model", "custom skin", "simple model"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["custom model", "custom skin", "simple model"]
 
 ## 描述
 
-获取指定自定义模型的资源文件路径信息。
+获取自定义模型路径。
 
 | 参数      | 说明                                        |
 | --------- | ------------------------------------------- |
@@ -37,6 +37,6 @@ printf("[ID %d 自定义模型路径]\n\
 
 ## 相关函数
 
-- [AddSimpleModel](AddSimpleModel): 添加新的简单物体模型
-- [AddSimpleModelTimed](AddSimpleModelTimed): 添加带时间限制的简单物体模型
-- [IsValidCustomModel](IsValidCustomModel): 验证自定义模型 ID 是否有效
+- [AddSimpleModel](AddSimpleModel): 添加一个新的自定义简单物体模型
+- [AddSimpleModelTimed](AddSimpleModelTimed): 添加一个新的自定义简单物体模型
+- [IsValidCustomModel](IsValidCustomModel): 验证自定义模型 ID 有效性

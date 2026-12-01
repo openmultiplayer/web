@@ -33,21 +33,22 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-悬停时高亮显示的是文本内容而非背景框（如果存在背景框）
+- 必须先使用 [TextDrawSetSelectable](TextDrawSetSelectable) 或 [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)，文本绘图才能被选择。
+- 悬停时高亮显示的是文本内容而非方框（如果显示了方框）。
 
 :::
 
 ## 相关函数
 
-- [CancelSelectTextDraw](CancelSelectTextDraw): 取消鼠标文本绘图选择模式
-- [TextDrawSetSelectable](TextDrawSetSelectable): 设置文本绘图是否可通过 SelectTextDraw 选择
-- [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable): 设置玩家专属文本绘图是否可通过 SelectTextDraw 选择
+- [CancelSelectTextDraw](CancelSelectTextDraw): 取消用鼠标选择文本绘图
+- [TextDrawSetSelectable](TextDrawSetSelectable): 设置文本绘图是否可被选择
+- [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable): 切换玩家文本绘图是否可被选择
 
 ## 相关回调
 
-- [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw): 玩家点击文本绘图时触发
-- [OnPlayerClickPlayerTextDraw](../callbacks/OnPlayerClickPlayerTextDraw): 玩家点击专属文本绘图时触发
+- [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw): 当玩家点击文本绘图时触发
+- [OnPlayerClickPlayerTextDraw](../callbacks/OnPlayerClickPlayerTextDraw): 当玩家点击玩家文本绘图时触发

@@ -9,15 +9,15 @@ tags: ["player"]
 
 为指定玩家播放音频流，支持常规音频文件格式（如 MP3）
 
-| 参数           | 说明                                                              |
-| -------------- | ----------------------------------------------------------------- |
-| playerid       | 目标玩家 ID                                                       |
-| const url[]    | 音频流 URL，支持格式：mp3/ogg/vorbis，.pls 播放列表文件可自动解析 |
-| Float:posX     | 音源 X 坐标（默认 0.0，需启用位置参数）                           |
-| Float:posY     | 音源 Y 坐标（默认 0.0，需启用位置参数）                           |
-| Float:posZ     | 音源 Z 坐标（默认 0.0，需启用位置参数）                           |
-| Float:distance | 音频传播距离（需启用位置参数）                                    |
-| bool:usepos    | 是否启用空间音效（默认关闭）                                      |
+| 参数           | 说明                                                                          |
+| -------------- | ----------------------------------------------------------------------------- |
+| playerid       | 目标玩家 ID                                                                   |
+| const url[]    | 音频流 URL，支持格式：mp3/ogg/vorbis，.pls 播放列表文件的链接会播放该播放列表 |
+| Float:posX     | 音源 X 坐标（默认 0.0，仅当 usepos 为 true 时生效）                           |
+| Float:posY     | 音源 Y 坐标（默认 0.0，仅当 usepos 为 true 时生效）                           |
+| Float:posZ     | 音源 Z 坐标（默认 0.0，仅当 usepos 为 true 时生效）                           |
+| Float:distance | 音频传播距离（仅当 usepos 为 true 时生效）                                    |
+| bool:usepos    | 是否使用指定的坐标与距离（默认 false）                                        |
 
 ## 返回值
 
@@ -49,5 +49,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [StopAudioStreamForPlayer](StopAudioStreamForPlayer): 停止音频流播放
+- [StopAudioStreamForPlayer](StopAudioStreamForPlayer): 停止当前音频流
 - [PlayerPlaySound](PlayerPlaySound): 为玩家播放音效

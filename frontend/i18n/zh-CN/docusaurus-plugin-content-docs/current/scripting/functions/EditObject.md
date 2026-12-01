@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -54,8 +54,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [MoveObject](MoveObject): 移动物体
-- [EditPlayerObject](EditPlayerObject): 编辑玩家专属物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
+- [EditPlayerObject](EditPlayerObject): 编辑玩家物体
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
 - [SelectObject](SelectObject): 选择物体
 - [CancelEdit](CancelEdit): 取消编辑操作

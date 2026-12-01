@@ -31,11 +31,11 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-此函数使用英式拼写"护甲值"而非美式"armor"，与 SA-MP 其他函数存在拼写差异
+此函数的函数名是 armour，而非美式拼写 armor；这与 SA-MP 其余部分不一致，请留意。
 
 :::
 

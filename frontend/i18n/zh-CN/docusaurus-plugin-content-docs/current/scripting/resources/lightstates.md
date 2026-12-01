@@ -8,8 +8,8 @@ tags: ["vehicle", "damage"]
 :::note
 
 - 灯光状态被诸如[GetVehicleDamageStatus](../functions/GetVehicleDamageStatus)和[UpdateVehicleDamageStatus](../functions/UpdateVehicleDamageStatus)等原生函数使用。
-- 双轮车辆（因此有 2 个车灯）的灯光状态不可更改。
-- 车辆的两个后车灯无法单独更改。
+- 双轮载具（因此有 2 个车灯）的灯光状态不可更改。
+- 载具的两个后车灯无法单独更改。
 
 :::
 
@@ -40,7 +40,7 @@ tags: ["vehicle", "damage"]
 
 ## 状态对照表
 
-以下是灯光状态的视觉化表示。图示为车辆俯视图，上方数值表示车辆前部，下方数值表示车辆后部。
+以下是灯光状态的视觉化表示。图示为载具俯视图，上方数值表示载具前部，下方数值表示载具后部。
 
 **图例:**
 
@@ -119,9 +119,9 @@ x - 禁用灯光
 
 ---
 
-## 示例
+## 示例用法
 
-禁用车辆后部车灯同时保持前部状态不变：
+禁用载具后部车灯同时保持前部状态不变：
 
 ```pawn
 new
@@ -136,4 +136,4 @@ UpdateVehicleDamageStatus(vehicleid, panels, doors, (lights | VEHICLE_LIGHT_STAT
 
 ## 相关阅读
 
-- [车辆灯光状态](vehicle-light-status)
+- [载具灯光状态](vehicle-light-status)

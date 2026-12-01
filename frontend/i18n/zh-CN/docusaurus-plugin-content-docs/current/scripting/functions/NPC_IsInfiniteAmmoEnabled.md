@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 无限弹药防止 NPC 耗尽弹药
 - 弹药计数可能仍显示为减少，但武器功能保持正常
@@ -52,9 +52,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): 启用/禁用无限弹药
 - [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
-- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 弹药
-- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 武器
+- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 的弹药
+- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

@@ -46,4 +46,4 @@ GetPlayerObjectAttachedOffset(playerid, playerobjectid, offsetX, offsetY, offset
 ## 相关函数
 
 - [GetPlayerObjectAttachedData](GetPlayerObjectAttachedData): 获取玩家物体的附加数据
-- [GetObjectAttachedOffset](GetObjectAttachedOffset): 获取全局物体的附加偏移和旋转
+- [GetObjectAttachedOffset](GetObjectAttachedOffset): 获取物体的附加偏移和旋转参数

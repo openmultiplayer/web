@@ -1,7 +1,7 @@
 ---
 title: IsTextDrawVisibleForPlayer
 sidebar_label: IsTextDrawVisibleForPlayer
-description: 检测玩家的文本绘图是否可见。
+description: 检测文本绘图是否对玩家可见。
 tags: ["textdraw"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["textdraw"]
 
 ## 描述
 
-检测指定玩家的全局文本绘图是否处于显示状态。
+检测文本绘图是否对指定玩家显示。
 
 | 参数        | 说明                |
 | ----------- | ------------------- |
@@ -51,6 +51,6 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [TextDrawCreate](TextDrawCreate): 创建全局文本绘图
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为指定玩家显示文本绘图
-- [TextDrawHideForPlayer](TextDrawHideForPlayer): 为指定玩家隐藏文本绘图
+- [TextDrawCreate](TextDrawCreate): 创建文本绘图
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
+- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图

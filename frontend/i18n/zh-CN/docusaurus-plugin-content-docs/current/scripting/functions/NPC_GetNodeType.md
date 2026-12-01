@@ -40,22 +40,22 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若节点无效或未打开则返回-1
 - 不同的节点类型适用于不同的移动方式
 - 行人节点适用于步行的 NPC
-- 车辆节点适用于驾驶的 NPC
+- 载具节点适用于驾驶的 NPC
 - 请为 NPC 的移动方式选择合适的节点类型
 
 ## 相关函数
 
-- [NPC_OpenNode](NPC_OpenNode): 打开节点以供使用
+- [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
 - [NPC_IsNodeOpen](NPC_IsNodeOpen): 检查节点是否打开
-- [NPC_GetNodeInfo](NPC_GetNodeInfo): 获取详细节点信息
-- [NPC_PlayNode](NPC_PlayNode): 使 NPC 播放节点
+- [NPC_GetNodeInfo](NPC_GetNodeInfo): 获取节点信息
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
-- [../callbacks/OnNPCChangeNode](../callbacks/OnNPCChangeNode): NPC 更换节点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
+- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 尝试切换节点时调用

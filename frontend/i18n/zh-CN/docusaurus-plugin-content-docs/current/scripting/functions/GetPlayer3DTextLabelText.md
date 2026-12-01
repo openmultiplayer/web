@@ -34,6 +34,6 @@ GetPlayer3DTextLabelText(playerid, playerTextId, text, sizeof(text));
 
 ## 相关函数
 
-- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为指定玩家创建 3D 文本标签
-- [UpdatePlayer3DTextLabelText](UpdatePlayer3DTextLabelText): 更新玩家 3D 文本标签的内容和颜色
+- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
+- [UpdatePlayer3DTextLabelText](UpdatePlayer3DTextLabelText): 更新玩家 3D 文本标签的文本和颜色
 - [Get3DTextLabelText](Get3DTextLabelText): 获取 3D 文本标签的文本内容

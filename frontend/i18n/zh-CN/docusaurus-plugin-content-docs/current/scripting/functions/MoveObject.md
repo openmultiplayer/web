@@ -7,7 +7,7 @@ tags: ["object"]
 
 ## 描述
 
-用于将[物体](CreateObject)以指定速度移动到新位置的函数。玩家/车辆将在物体移动时附着其上
+用于将[物体](CreateObject)以指定速度移动到新位置。玩家/载具会站在物体上随其移动（surf）。
 
 | 参数            | 说明                      |
 | --------------- | ------------------------- |
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -64,25 +64,25 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [IsValidObject](IsValidObject): 检查物体是否有效
-- [IsObjectMoving](IsObjectMoving): 检测物体是否在移动
+- [IsValidObject](IsValidObject): 验证物体有效性
+- [IsObjectMoving](IsObjectMoving): 检测物体是否移动
 - [StopObject](StopObject): 停止物体移动
-- [SetObjectPos](SetObjectPos): 设置物体位置
+- [SetObjectPos](SetObjectPos): 设置物体的位置
 - [SetObjectRot](SetObjectRot): 设置物体旋转
-- [GetObjectPos](GetObjectPos): 获取物体坐标
+- [GetObjectPos](GetObjectPos): 获取物体的位置
 - [GetObjectRot](GetObjectRot): 获取物体旋转角度
 - [AttachObjectToPlayer](AttachObjectToPlayer): 将物体附加到玩家
-- [CreatePlayerObject](CreatePlayerObject): 创建玩家专属物体
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体
 - [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体
-- [IsValidPlayerObject](IsValidPlayerObject): 检查玩家物体是否有效
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体
+- [IsValidPlayerObject](IsValidPlayerObject): 验证玩家物体有效性
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [StopPlayerObject](StopPlayerObject): 停止玩家物体移动
-- [IsPlayerObjectMoving](IsPlayerObjectMoving): 检测玩家物体是否移动
-- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体位置
+- [IsPlayerObjectMoving](IsPlayerObjectMoving): 检测玩家物体是否在移动中
+- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体的位置
 - [SetPlayerObjectRot](SetPlayerObjectRot): 设置玩家物体旋转
-- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体坐标
+- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体的位置
 - [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转角度
-- [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 将玩家物体附加到其他玩家
+- [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 将玩家物体附加到玩家
 
 ## 相关回调
 

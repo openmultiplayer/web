@@ -35,5 +35,5 @@ length = GetPlayers(players, sizeof(players));
 
 ## 相关函数
 
-- [GetVehicles](GetVehicles): 获取已创建车辆的 ID 数组
+- [GetVehicles](GetVehicles): 获取已创建载具的 ID 数组
 - [GetActors](GetActors): 获取已创建演员的 ID 数组

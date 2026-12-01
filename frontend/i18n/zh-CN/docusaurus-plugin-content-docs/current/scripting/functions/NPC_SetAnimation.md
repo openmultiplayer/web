@@ -56,17 +56,17 @@ public ClearNPCAnimations(playerid, npcid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 动画 ID 对应 GTA San Andreas 动画索引
 - 使用 `NPC_ApplyAnimation` 通过库名和名称设置动画
 
 ## 相关函数
 
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 通过名称应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 - [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
-- [NPC_ResetAnimation](NPC_ResetAnimation): 重置为默认姿态
+- [NPC_ResetAnimation](NPC_ResetAnimation): 重置为默认站姿
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 出生时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

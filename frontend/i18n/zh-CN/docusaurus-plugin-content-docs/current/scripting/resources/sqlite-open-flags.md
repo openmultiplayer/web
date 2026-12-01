@@ -39,6 +39,7 @@ tags: ["sqlite"]
 
 :::note
 
-关于 VFS 的详细信息请参考：https://www.sqlite.org/c3ref/vfs.html
+- 关于这些标志的详细信息请参考：https://www.sqlite.org/c3ref/open.html
+- 关于 VFS 的详细信息请参考：https://www.sqlite.org/c3ref/vfs.html
 
 :::

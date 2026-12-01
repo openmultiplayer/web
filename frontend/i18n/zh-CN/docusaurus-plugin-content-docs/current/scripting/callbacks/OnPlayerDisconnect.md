@@ -23,11 +23,11 @@ tags: ["player"]
 
 ## 断开原因
 
-| ID  | 原因类型  | 详细说明                            |
-| --- | --------- | ----------------------------------- |
-| 0   | 超时/崩溃 | 玩家连接丢失（游戏崩溃或网络故障）  |
-| 1   | 主动退出  | 玩家通过/quit命令或暂停菜单主动退出 |
-| 2   | 踢出/封禁 | 被服务器踢出或封禁                  |
+| ID  | 原因类型  | 详细说明                                   |
+| --- | --------- | ------------------------------------------ |
+| 0   | 超时/崩溃 | 玩家连接丢失（游戏崩溃或网络故障）         |
+| 1   | 主动退出  | 玩家通过 /quit（/q）命令或暂停菜单主动退出 |
+| 2   | 踢出/封禁 | 被服务器踢出或封禁                         |
 
 ## 示例
 
@@ -54,18 +54,18 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-由于玩家已断开连接，部分函数可能无法正常工作：[GetPlayerIp](../functions/GetPlayerIp) 获取IP、[GetPlayerPos](../functions/GetPlayerPos) 获取坐标。该问题已在open.mp服务端修复
+由于玩家已断开连接，部分函数（如 [GetPlayerIp](../functions/GetPlayerIp)、[GetPlayerPos](../functions/GetPlayerPos)）可能无法正常工作，你无法从中获取明确的信息。该问题已在 open.mp 服务端修复
 
 :::
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerConnect](OnPlayerConnect)：当玩家连接服务器时触发
-- [OnIncomingConnection](OnIncomingConnection)：当玩家尝试连接时触发
-- [OnPlayerFinishedDownloading](OnPlayerFinishedDownloading)：当玩家完成模型下载时触发
+- [OnIncomingConnection](OnIncomingConnection)：当玩家尝试连接服务器时触发
+- [OnPlayerFinishedDownloading](OnPlayerFinishedDownloading)：当玩家完成自定义模型下载时触发

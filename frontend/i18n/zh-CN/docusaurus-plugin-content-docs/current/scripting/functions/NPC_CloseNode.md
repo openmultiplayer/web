@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 关闭节点会阻止新的 NPC 使用它
 - 当前正在使用该节点的 NPC 将继续直到完成
@@ -51,10 +51,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
 - [NPC_IsNodeOpen](NPC_IsNodeOpen): 检查节点是否打开
-- [NPC_PlayNode](NPC_PlayNode): 使 NPC 播放节点
-- [NPC_GetNodeType](NPC_GetNodeType): 获取节点类型信息
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
+- [NPC_GetNodeType](NPC_GetNodeType): 获取节点类型
 
 ## 相关回调
 
-- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): 当 NPC 完成节点时调用
-- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 更改节点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
+- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 尝试切换节点时调用

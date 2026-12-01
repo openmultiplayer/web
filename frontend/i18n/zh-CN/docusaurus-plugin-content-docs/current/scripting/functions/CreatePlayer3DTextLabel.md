@@ -1,7 +1,7 @@
 ---
 title: CreatePlayer3DTextLabel
 sidebar_label: CreatePlayer3DTextLabel
-description: 为指定玩家创建专属的3D文本标签。
+description: 为指定玩家创建 3D 文本标签。
 tags: ["player", "3dtextlabel"]
 ---
 
@@ -19,13 +19,13 @@ tags: ["player", "3dtextlabel"]
 | Float:z            | Z 轴坐标（若绑定实体则为偏移量）                      |
 | Float:drawDistance | 可视距离（单位：游戏单位）                            |
 | attachedplayer     | 绑定玩家实体 ID（不绑定填 INVALID_PLAYER_ID）         |
-| attachedvehicle    | 绑定车辆实体 ID（不绑定填 INVALID_VEHICLE_ID）        |
+| attachedvehicle    | 绑定载具实体 ID（不绑定填 INVALID_VEHICLE_ID）        |
 | bool:testLOS       | 视线检测开关（true=穿透物体不可见，false=可穿透显示） |
-| OPEN_MP_TAGS:...   | 扩展参数（支持任意类型参数）                          |
+| OPEN_MP_TAGS:...   | 不定数量的任意标签参数                                |
 
 ## 返回值
 
-成功返回**私有** 3D 文本标签 ID，达到**玩家**标签上限（MAX_3DTEXT_PLAYER）时返回 INVALID_3DTEXT_ID。
+成功返回**玩家** 3D 文本标签 ID，达到**玩家**标签上限（MAX_3DTEXT_PLAYER）时返回 INVALID_3DTEXT_ID。
 
 ## 应用示例
 
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -62,13 +62,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-空文本可能导致客户端崩溃（open.mp 版本已修复此问题）
+如果 `text[]` 为空，服务器或标签附近的客户端可能崩溃！（open.mp 已修复）
 
 :::
 
-## 关联函数
+## 相关函数
 
-- [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): 删除私有标签
+- [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): 删除玩家 3D 文本标签
 - [IsValidPlayer3DTextLabel](IsValidPlayer3DTextLabel): 验证有效性
 - [UpdatePlayer3DTextLabelText](UpdatePlayer3DTextLabelText): 更新标签文本
 - [GetPlayer3DTextLabelText](GetPlayer3DTextLabelText): 获取当前文本

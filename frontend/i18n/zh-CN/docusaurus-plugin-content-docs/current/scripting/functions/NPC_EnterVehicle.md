@@ -1,7 +1,7 @@
 ---
 title: NPC_EnterVehicle
 sidebar_label: NPC_EnterVehicle
-description: 使 NPC 进入车辆。
+description: 使 NPC 进入载具。
 tags: ["npc", "vehicle"]
 ---
 
@@ -9,12 +9,12 @@ tags: ["npc", "vehicle"]
 
 ## 描述
 
-使 NPC 通过走向车辆并进入其中。
+使 NPC 通过走向载具并进入其中。
 
 | 参数      | 说明                 |
 | --------- | -------------------- |
 | npcid     | NPC 的 ID            |
-| vehicleid | 要进入的车辆 ID      |
+| vehicleid | 要进入的载具 ID      |
 | seatid    | 要进入的座位         |
 | moveType  | 接近时使用的移动类型 |
 
@@ -62,18 +62,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | 后右座           |
 | 4+  | 乘客座（大巴等） |
 
-## 须知
+## 值得了解
 
-- NPC 会尝试使用指定的移动类型到达车辆门，然后进入
+- NPC 会尝试使用指定的移动类型到达载具门，然后进入
 - 如果座位已被占用，NPC 可能无法进入
 
 ## 相关函数
 
-- [NPC_ExitVehicle](NPC_ExitVehicle): 使 NPC 退出车辆
-- [NPC_PutInVehicle](NPC_PutInVehicle): 立即将 NPC 放入车辆
-- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前车辆
-- [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): 检查 NPC 是否正在进入车辆
+- [NPC_ExitVehicle](NPC_ExitVehicle): 使 NPC 退出载具
+- [NPC_PutInVehicle](NPC_PutInVehicle): 立即将 NPC 放入载具
+- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前载具
+- [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): 检查 NPC 是否正在进入载具
 
 ## 相关回调
 
-_此函数不会触发特定的回调。_
+_此函数不会触发任何特定的回调。_

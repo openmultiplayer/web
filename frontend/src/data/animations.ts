@@ -17083,10 +17083,10 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "站立拍摄照片"
     },
     "248": {
-      "description": "车辆维修循环动作"
+      "description": "载具维修循环动作"
     },
     "249": {
-      "description": "结束车辆维修站立"
+      "description": "结束载具维修站立"
     },
     "250": {
       "description": "赛车旗帜掉落动画"
@@ -17863,7 +17863,7 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "受基础踢击命中"
     },
     "508": {
-      "description": "Sweet 进入车辆"
+      "description": "Sweet 进入载具"
     },
     "509": {
       "description": "警察攀爬消防车云梯"
@@ -17887,7 +17887,7 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "Sweet 悬挂打滑"
     },
     "516": {
-      "description": "Sweet 跳上 CJ 车辆"
+      "description": "Sweet 跳上 CJ 载具"
     },
     "517": {
       "description": "Sweet 着陆车顶"
@@ -18157,13 +18157,13 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "商务帮派手势"
     },
     "606": {
-      "description": "推撞车辆"
+      "description": "推撞载具"
     },
     "607": {
-      "description": "踢踹车辆"
+      "description": "踢踹载具"
     },
     "608": {
-      "description": "全身冲撞车辆"
+      "description": "全身冲撞载具"
     },
     "609": {
       "description": "吸烟动作"
@@ -19360,16 +19360,16 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "投弹手动画"
     },
     "1007": {
-      "description": "左侧高位校准车辆动作"
+      "description": "左侧高位校准载具动作"
     },
     "1008": {
-      "description": "右侧高位校准车辆动作"
+      "description": "右侧高位校准载具动作"
     },
     "1009": {
-      "description": "左侧车辆校准动作"
+      "description": "左侧载具校准动作"
     },
     "1010": {
-      "description": "右侧车辆校准动作"
+      "description": "右侧载具校准动作"
     },
     "1011": {
       "description": "左侧关闭车门动作"
@@ -19390,7 +19390,7 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "右侧关闭车门动作"
     },
     "1017": {
-      "description": "右侧爬出翻覆车辆动作"
+      "description": "右侧爬出翻覆载具动作"
     },
     "1018": {
       "description": "左侧车内死亡状态"
@@ -19411,28 +19411,28 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "右侧紧急跳车动作"
     },
     "1024": {
-      "description": "左侧进入车辆动作"
+      "description": "左侧进入载具动作"
     },
     "1025": {
-      "description": "右侧进入车辆动作"
+      "description": "右侧进入载具动作"
     },
     "1026": {
-      "description": "左侧进入车辆动作"
+      "description": "左侧进入载具动作"
     },
     "1027": {
-      "description": "右侧进入车辆动作"
+      "description": "右侧进入载具动作"
     },
     "1028": {
-      "description": "左侧离开车辆动作"
+      "description": "左侧离开载具动作"
     },
     "1029": {
-      "description": "右侧离开车辆动作"
+      "description": "右侧离开载具动作"
     },
     "1030": {
-      "description": "左侧离开车辆动作"
+      "description": "左侧离开载具动作"
     },
     "1031": {
-      "description": "右侧离开车辆动作"
+      "description": "右侧离开载具动作"
     },
     "1032": {
       "description": "车内应召女郎对话动作"
@@ -19444,7 +19444,7 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "右侧劫车动作"
     },
     "1035": {
-      "description": "左侧跳入车辆动作"
+      "description": "左侧跳入载具动作"
     },
     "1036": {
       "description": "左侧车载射击动作"
@@ -19630,46 +19630,46 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "船只右转动作"
     },
     "1097": {
-      "description": "车辆左转动作"
+      "description": "载具左转动作"
     },
     "1098": {
-      "description": "低位车辆左转"
+      "description": "低位载具左转"
     },
     "1099": {
-      "description": "低位车辆右转"
+      "description": "低位载具右转"
     },
     "1100": {
-      "description": "专业级车辆左转"
+      "description": "专业级载具左转"
     },
     "1101": {
-      "description": "专业级车辆左转慢速"
+      "description": "专业级载具左转慢速"
     },
     "1102": {
-      "description": "车辆左转慢速"
+      "description": "载具左转慢速"
     },
     "1103": {
-      "description": "普通级车辆左转"
+      "description": "普通级载具左转"
     },
     "1104": {
-      "description": "普通级车辆左转慢速"
+      "description": "普通级载具左转慢速"
     },
     "1105": {
-      "description": "车辆右转动作"
+      "description": "载具右转动作"
     },
     "1106": {
-      "description": "专业级车辆右转"
+      "description": "专业级载具右转"
     },
     "1107": {
-      "description": "专业级车辆右转慢速"
+      "description": "专业级载具右转慢速"
     },
     "1108": {
-      "description": "车辆右转慢速"
+      "description": "载具右转慢速"
     },
     "1109": {
-      "description": "普通级车辆右转"
+      "description": "普通级载具右转"
     },
     "1110": {
-      "description": "普通级车辆右转慢速"
+      "description": "普通级载具右转慢速"
     },
     "1111": {
       "description": "卡车驾驶状态"
@@ -20233,10 +20233,10 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
       "description": "CJ 查看时间待机"
     },
     "1298": {
-      "description": "交警指挥车辆离开"
+      "description": "交警指挥载具离开"
     },
     "1299": {
-      "description": "交警指挥车辆靠近"
+      "description": "交警指挥载具靠近"
     },
     "1300": {
       "description": "交警指挥左转交通"

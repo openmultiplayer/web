@@ -38,7 +38,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 - **\t** 添加制表符（增加间距）
 - **\n** 创建新行
-- [颜色嵌入](colorslist#颜色嵌入)效果在换行后依然持续
+- [颜色嵌入](colorslist#颜色嵌入)效果在换行或制表符后依然持续
 
 :::
 
@@ -75,7 +75,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 - **\t** 添加制表符（增加间距）
 - **\n** 创建新行
-- [颜色嵌入](colorslist#颜色嵌入)效果在换行后依然持续
+- [颜色嵌入](colorslist#颜色嵌入)效果在换行或制表符后依然持续
 
 :::
 
@@ -131,10 +131,10 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "项 0\n
 
 ```pawn
 // 选择第一项后点击左按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 0' (size: 6)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 0' (size: 3)
 
 // 选择第二项后点击右按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 1' (size: 6)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 1' (size: 3)
 ```
 
 ---
@@ -167,7 +167,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "标题", "在�
 :::note
 
 - **listitem** 固定为 **-1**
-- **inputtext** 返回用户输入的明文
+- **inputtext** 返回用户输入的文本（不含颜色代码）
 
 :::
 
@@ -264,8 +264,8 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "标题"
 
 ```pawn
 // 选择第一项后点击左按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 1 列 1' (size: 15)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 1 列 1' (size: 7)
 
 // 选择第二项后点击右按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 2 列 1' (size: 15)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 2 列 1' (size: 7)
 ```

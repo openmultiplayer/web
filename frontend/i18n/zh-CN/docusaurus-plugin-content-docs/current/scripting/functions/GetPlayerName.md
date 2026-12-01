@@ -38,11 +38,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-通过 [SetPlayerName](SetPlayerName) 设置玩家昵称时，最大长度为 24 个字符（定义为`MAX_PLAYER_NAME`）。客户端实际可使用的昵称长度为 3-20 个字符，超出范围的昵称会被服务器拒绝连接
+通过 [SetPlayerName](SetPlayerName) 设置玩家昵称时，最大长度为 24 个字符（定义为`MAX_PLAYER_NAME`）。客户端实际可使用的昵称长度为 3-20 个字符，超出范围的昵称会被服务器拒绝连接，玩家必须退出游戏才能选择有效的昵称
 
 :::
 
@@ -52,5 +52,5 @@ public OnPlayerConnect(playerid)
 - [IsValidNickName](IsValidNickName): 检查昵称是否有效
 - [GetPlayerIp](GetPlayerIp): 获取玩家 IP 地址
 - [GetPlayerPing](GetPlayerPing): 获取玩家网络延迟
-- [GetPlayerScore](GetPlayerScore): 获取玩家分数
+- [GetPlayerScore](GetPlayerScore): 获取玩家的分数
 - [GetPlayerVersion](GetPlayerVersion): 获取玩家客户端版本

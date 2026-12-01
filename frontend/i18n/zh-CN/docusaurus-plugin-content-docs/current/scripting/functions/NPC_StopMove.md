@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 这会让 NPC 在当前位置停止。
 - 如果 NPC 没有在移动，此函数无效。
@@ -51,11 +51,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_Move](NPC_Move): 让 NPC 移动到位置。
-- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否在移动。
-- [NPC_MoveByPath](NPC_MoveByPath): 让 NPC 沿路径移动。
-- [NPC_SetPos](NPC_SetPos): 立即设置 NPC 位置。
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
+- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动
+- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
+- [NPC_SetPos](NPC_SetPos): 立即设置 NPC 的位置
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用。
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

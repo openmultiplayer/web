@@ -29,4 +29,4 @@ SendClientMessage(playerid, -1, "Z轴瞄准角度 = %f", zAim);
 
 ## 相关函数
 
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角三维坐标
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置

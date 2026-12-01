@@ -26,7 +26,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
     if (playerState == PLAYER_STATE_DRIVER) // 如果击杀者处于驾驶状态
     {
-        // 驾驶车辆时击杀，扣除金钱
+        // 这是驾驶员驾车射击（drive-by）击杀，扣除金钱
         GivePlayerMoney(killerid, -10000);
     }
     return 1;
@@ -35,13 +35,13 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [GetPlayerSpecialAction](GetPlayerSpecialAction): 获取玩家特殊动作状态
+- [GetPlayerSpecialAction](GetPlayerSpecialAction): 获取玩家当前特殊动作
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): 设置玩家特殊动作
 
 ## 相关回调
 
-- [OnPlayerStateChange](../callbacks/OnPlayerStateChange): 玩家状态变更时触发
+- [OnPlayerStateChange](../callbacks/OnPlayerStateChange): 当玩家状态改变时触发
 
-## 扩展资源
+## 相关资源
 
 - [玩家状态列表](../resources/playerstates)

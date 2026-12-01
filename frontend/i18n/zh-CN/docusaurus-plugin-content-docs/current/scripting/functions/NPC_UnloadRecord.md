@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 释放特定录制占用的内存
 - 卸载后录制 ID 变为无效

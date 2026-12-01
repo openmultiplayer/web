@@ -15,7 +15,7 @@ tags: ["player", "object", "playerobject"]
 | -------------- | -------------------------------------- |
 | playerid       | 玩家 ID                                |
 | objectid       | 需要获取附加数据的玩家物体 ID          |
-| &parentVehicle | 存储父级车辆 ID 的变量（通过引用传递） |
+| &parentVehicle | 存储父级载具 ID 的变量（通过引用传递） |
 | &parentObject  | 存储父级物体 ID 的变量（通过引用传递） |
 | &parentPlayer  | 存储父级玩家 ID 的变量（通过引用传递） |
 
@@ -40,4 +40,4 @@ GetPlayerObjectAttachedData(playerid, playerobjectid, parentVehicle, parentObjec
 ## 相关函数
 
 - [GetPlayerObjectAttachedOffset](GetPlayerObjectAttachedOffset): 获取玩家物体的附加偏移和旋转
-- [GetObjectAttachedData](GetObjectAttachedData): 获取全局物体的附加数据
+- [GetObjectAttachedData](GetObjectAttachedData): 获取物体的附加数据

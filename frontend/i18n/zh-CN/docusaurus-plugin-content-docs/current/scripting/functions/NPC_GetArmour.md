@@ -42,16 +42,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 护甲值范围从 0.0 到 100.0
 - NPC 默认护甲值为 0.0，使用 [NPC_SetArmour](NPC_SetArmour) 设置更高的值
 
 ## 相关函数
 
-- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 护甲
+- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 的护甲
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
-- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 生命值
+- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
 
 ## 相关回调

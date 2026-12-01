@@ -14,7 +14,7 @@ tags: ["object"]
 | 参数           | 说明                                 |
 | -------------- | ------------------------------------ |
 | objectid       | 需要获取附加数据的物体 ID            |
-| &parentVehicle | 存储父车辆 ID 的变量，通过引用传递。 |
+| &parentVehicle | 存储父载具 ID 的变量，通过引用传递。 |
 | &parentObject  | 存储父物体 ID 的变量，通过引用传递。 |
 | &parentPlayer  | 存储父玩家 ID 的变量，通过引用传递。 |
 

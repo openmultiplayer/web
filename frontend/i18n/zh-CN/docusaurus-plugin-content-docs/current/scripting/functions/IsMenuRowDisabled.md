@@ -24,4 +24,4 @@ tags: ["menu"]
 ## 相关函数
 
 - [IsValidMenu](IsValidMenu): 验证菜单 ID 有效性
-- [IsMenuDisabled](IsMenuDisabled): 检查菜单是否禁用
+- [IsMenuDisabled](IsMenuDisabled): 检查菜单是否被禁用

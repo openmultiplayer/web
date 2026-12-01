@@ -37,4 +37,4 @@ public OnFilterScriptInit()
 ## 相关函数
 
 - [numargs](numargs): 获取参数数量
-- [setarg](setarg): 设置参数值
+- [setarg](setarg): 设置可变参数的值

@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 使用 SPECIAL_ACTION_NONE 清除当前动作
 - 某些动作可能与移动或其他活动冲突
@@ -53,13 +53,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetSpecialAction](NPC_GetSpecialAction): 获取当前特殊动作
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 应用自定义动画
-- [NPC_ClearAnimations](NPC_ClearAnimations): 清除动画
-- [NPC_ResetAnimation](NPC_ResetAnimation): 重置为默认状态
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
+- [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
+- [NPC_ResetAnimation](NPC_ResetAnimation): 重置动画状态
 
-## Related Resources
+## 相关资源
 
-- [Special Actions](../resources/specialactions)
+- [特殊动作](../resources/specialactions)
 
 ## 相关回调
 

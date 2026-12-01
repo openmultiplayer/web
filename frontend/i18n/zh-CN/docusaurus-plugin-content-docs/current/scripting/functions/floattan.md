@@ -7,7 +7,7 @@ tags: ["math", "floating-point"]
 
 ## 描述
 
-获取指定角度的[正切值](https://en.wikipedia.org/wiki/Trigonometric_functions)。输入角度可使用弧度、角度或梯度单位。
+获取指定角度的[正切值](https://en.wikipedia.org/wiki/Trigonometric_functions)。输入角度可使用弧度、度数或百分度单位。
 
 | 参数           | 说明                                                                          |
 | -------------- | ----------------------------------------------------------------------------- |
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

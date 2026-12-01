@@ -1,7 +1,7 @@
 ---
 title: IsValidPlayerPickup
 sidebar_label: IsValidPlayerPickup
-description: 检测玩家专属拾取物有效性
+description: 检测玩家拾取物有效性
 tags: ["player", "pickup", "playerpickup"]
 ---
 
@@ -9,16 +9,16 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## 描述
 
-检测指定玩家的专属拾取物是否有效。
+检测玩家拾取物是否有效。
 
-| 参数名   | 说明              |
-| -------- | ----------------- |
-| playerid | 要检测的玩家 ID   |
-| pickupid | 玩家专属拾取物 ID |
+| 参数名   | 说明            |
+| -------- | --------------- |
+| playerid | 要检测的玩家 ID |
+| pickupid | 玩家拾取物 ID   |
 
 ## 返回值
 
-当玩家专属拾取物有效时返回 **true**，无效时返回 **false**
+当玩家拾取物有效时返回 **true**，无效时返回 **false**
 
 ## 示例代码
 
@@ -40,14 +40,14 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [CreatePlayerPickup](CreatePlayerPickup): 创建玩家专属拾取物
-- [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家专属拾取物
-- [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检测玩家是否加载该拾取物
-- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家专属拾取物坐标
-- [GetPlayerPickupPos](GetPlayerPickupPos): 获取玩家专属拾取物坐标
-- [SetPlayerPickupModel](SetPlayerPickupModel): 设置玩家专属拾取物模型
-- [GetPlayerPickupModel](GetPlayerPickupModel): 获取玩家专属拾取物模型 ID
-- [SetPlayerPickupType](SetPlayerPickupType): 设置玩家专属拾取物类型
-- [GetPlayerPickupType](GetPlayerPickupType): 获取玩家专属拾取物类型
-- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家专属拾取物虚拟世界
-- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): 获取玩家专属拾取物所在虚拟世界
+- [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
+- [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
+- [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检查玩家拾取物是否已流加载给玩家
+- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家拾取物的位置
+- [GetPlayerPickupPos](GetPlayerPickupPos): 获取玩家拾取物的坐标
+- [SetPlayerPickupModel](SetPlayerPickupModel): 设置玩家拾取物模型
+- [GetPlayerPickupModel](GetPlayerPickupModel): 获取玩家拾取物模型 ID
+- [SetPlayerPickupType](SetPlayerPickupType): 设置玩家拾取物类型
+- [GetPlayerPickupType](GetPlayerPickupType): 获取玩家拾取物类型
+- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家拾取物虚拟世界 ID
+- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): 获取玩家拾取物虚拟世界 ID

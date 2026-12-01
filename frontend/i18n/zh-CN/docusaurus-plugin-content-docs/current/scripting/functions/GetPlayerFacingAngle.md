@@ -41,11 +41,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-当玩家处于车辆内时，此函数返回的角度通常不准确。建议使用[GetVehicleZAngle](GetVehicleZAngle)获取车辆 Z 轴旋转角度
+当玩家处于载具内时，此函数返回的角度通常不准确。建议使用[GetVehicleZAngle](GetVehicleZAngle)获取载具 Z 轴旋转角度
 
 :::
 
@@ -57,6 +57,6 @@ GTA:SA 中的角度方向与现实相反：90 度实际指向*西方*（现实�
 
 ## 相关函数
 
-- [GetVehicleZAngle](GetVehicleZAngle): 获取车辆 Z 轴旋转角度
-- [SetPlayerFacingAngle](SetPlayerFacingAngle): 设置玩家朝向角度
+- [GetVehicleZAngle](GetVehicleZAngle): 获取载具 Z 轴水平旋转角度
+- [SetPlayerFacingAngle](SetPlayerFacingAngle): 设置玩家面朝方向（Z 轴旋转）
 - [GetPlayerRotationQuat](GetPlayerRotationQuat): 获取玩家的四元数旋转参数

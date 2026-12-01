@@ -157,7 +157,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -167,21 +167,21 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 :::tip
 
-使用[switch-case](../language/Statements#switch)语句处理多个对话框比if语句更高效
+使用 [switch-case](../language/Statements#switch) 语句代替 if 块是处理多个对话框的合适方式
 
 :::
 
 :::warning
 
-服务器重启后玩家的对话框不会自动关闭。若玩家在服务器重启后响应对话框，服务端会提示警告："Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID"
+游戏模式重启后玩家的对话框不会自动关闭。若玩家在服务器重启后响应对话框，服务端会提示警告："Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID"
 
 :::
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [ShowPlayerDialog](../functions/ShowPlayerDialog)：向玩家显示对话框
-- [GetPlayerDialogID](../functions/GetPlayerDialogID)：获取玩家当前对话框ID
+- [GetPlayerDialogID](../functions/GetPlayerDialogID)：获取玩家当前显示的对话框 ID
 - [GetPlayerDialogData](../functions/GetPlayerDialogData)：获取玩家当前对话框数据
 - [HidePlayerDialog](../functions/HidePlayerDialog)：隐藏玩家当前对话框

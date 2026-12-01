@@ -40,12 +40,12 @@ public OnPlayerConnect(playerid)
 
 - [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
 - [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
-- [IsValidPlayerPickup](IsValidPlayerPickup): 检查玩家拾取物是否有效
-- [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检查玩家拾取物是否已为玩家流加载
-- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家拾取物的坐标
+- [IsValidPlayerPickup](IsValidPlayerPickup): 验证玩家拾取物是否有效
+- [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检查玩家拾取物是否已流加载给玩家
+- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家拾取物的位置
 - [GetPlayerPickupPos](GetPlayerPickupPos): 获取玩家拾取物的坐标
-- [GetPlayerPickupModel](GetPlayerPickupModel): 获取玩家拾取物的模型 ID
-- [SetPlayerPickupType](SetPlayerPickupType): 设置玩家拾取物的类型
-- [GetPlayerPickupType](GetPlayerPickupType): 获取玩家拾取物的类型
-- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家拾取物的虚拟世界 ID
-- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): 获取玩家拾取物的虚拟世界 ID
+- [GetPlayerPickupModel](GetPlayerPickupModel): 获取玩家拾取物模型 ID
+- [SetPlayerPickupType](SetPlayerPickupType): 设置玩家拾取物类型
+- [GetPlayerPickupType](GetPlayerPickupType): 获取玩家拾取物类型
+- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家拾取物虚拟世界 ID
+- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): 获取玩家拾取物虚拟世界 ID

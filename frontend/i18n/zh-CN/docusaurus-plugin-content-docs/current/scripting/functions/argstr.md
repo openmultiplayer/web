@@ -12,7 +12,7 @@ tags: ["arguments", "args"]
 | 参数                  | 说明                             |
 | --------------------- | -------------------------------- |
 | skip = 0              | 需要跳过的同名参数数量（默认 0） |
-| const argument[] = "" | 参数称（包含`-`或`/`前缀）       |
+| const argument[] = "" | 参数名称（包含 `-` 和 `/`）      |
 | value[] = ""          | 存储参数值的字符串缓冲区         |
 | size = sizeof (value) | 目标缓冲区容量                   |
 | bool:pack = false     | 是否对返回值进行打包             |
@@ -27,4 +27,4 @@ tags: ["arguments", "args"]
 
 - [argcount](argcount): 获取命令行参数总数
 - [argindex](argindex): 通过索引获取参数名称
-- [argvalue](argvalue): 获取参数的数值类型值
+- [argvalue](argvalue): 获取命令行参数的数值形式

@@ -5,7 +5,7 @@ description: 获取NPC的自定义皮肤ID。
 tags: ["npc", "skin", "model"]
 ---
 
-<VersionWarn version='omp v1.5.8.3079' />
+<VersionWarnZH_CN version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -66,10 +66,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetSkin](NPC_SetSkin): 设置 NPC 的皮肤/模型。
-- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 当前的皮肤/模型 ID。
-- [NPC_IsValid](NPC_IsValid): 检查 NPC 是否有效。
+- [NPC_SetSkin](NPC_SetSkin): 设置 NPC 的皮肤/模型
+- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 当前的皮肤/模型 ID
+- [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): 当 NPC 生成时调用。
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

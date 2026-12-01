@@ -34,18 +34,18 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-- 不适用于游戏手柄/控制器，且存在有效距离限制。
-- 狙击步枪（Sniper Rifle）无法锁定目标，因此不会返回任何演员。
+- 不适用于游戏手柄/控制器，且在超过一定距离后失效。
+- 狙击步枪无法锁定目标，因此不会返回任何演员。
 
 :::
 
 ## 相关函数
 
-- [GetPlayerCameraTargetActor](GetPlayerCameraTargetActor): 获取玩家视角目标演员（若存在）
+- [GetPlayerCameraTargetActor](GetPlayerCameraTargetActor): 获取玩家当前注视的演员 ID
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量
 
 ## 相关回调

@@ -34,14 +34,14 @@ public OnPlayerLeavePlayerGangZone(playerid, zoneid)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerEnterPlayerGangZone](OnPlayerEnterPlayerGangZone): 当玩家进入玩家帮派区域时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [CreatePlayerGangZone](../functions/CreatePlayerGangZone): 创建玩家帮派区域
 - [PlayerGangZoneDestroy](../functions/PlayerGangZoneDestroy): 销毁玩家帮派区域
-- [UsePlayerGangZoneCheck](../functions/UsePlayerGangZoneCheck): 启用玩家退出该区域时的回调检测
+- [UsePlayerGangZoneCheck](../functions/UsePlayerGangZoneCheck): 启用区域进出回调检测

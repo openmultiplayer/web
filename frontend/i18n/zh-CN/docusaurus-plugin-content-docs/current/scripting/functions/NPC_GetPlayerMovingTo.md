@@ -5,7 +5,7 @@ description: 获取NPC当前正移向的玩家ID
 tags: ["npc", "player", "movement"]
 ---
 
-<VersionWarn version='omp v1.5.8.3079' />
+<VersionWarnZH_CN version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若 NPC 使用 [NPC_MoveToPlayer](NPC_MoveToPlayer) 向玩家移动，则返回玩家 ID
 - 若 NPC 未向任何玩家移动，则返回 `INVALID_PLAYER_ID`
@@ -64,4 +64,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时被调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

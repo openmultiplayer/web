@@ -1,18 +1,18 @@
 ---
 title: OnVehicleStreamOut
 sidebar_label: OnVehicleStreamOut
-description: 当车辆从玩家客户端流卸载时触发此回调函数（车辆距离过远超出可视范围）。
+description: 当载具从玩家客户端流卸载时触发此回调函数（载具距离过远超出可视范围）。
 tags: ["vehicle"]
 ---
 
 ## 描述
 
-当车辆从玩家客户端流卸载时触发此回调函数（车辆距离过远超出可视范围）。
+当载具从玩家客户端流卸载时触发此回调函数（载具距离过远超出可视范围）。
 
 | 参数        | 说明                     |
 | ----------- | ------------------------ |
-| vehicleid   | 被流卸载的车辆ID         |
-| forplayerid | 停止流加载该车辆的玩家ID |
+| vehicleid   | 被流卸载的载具ID         |
+| forplayerid | 停止流加载该载具的玩家ID |
 
 ## 返回值
 
@@ -24,18 +24,18 @@ tags: ["vehicle"]
 public OnVehicleStreamOut(vehicleid, forplayerid)
 {
     new string[48];
-    format(string, sizeof(string), "你的客户端已停止流加载车辆 %d", vehicleid);
+    format(string, sizeof(string), "你的客户端已停止流加载载具 %d", vehicleid);
     SendClientMessage(forplayerid, 0xFFFFFFFF, string);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 <NoteNPCCallbacksZH_CN />
 
 ## 相关回调
 
-- [OnVehicleStreamIn](OnVehicleStreamIn): 当车辆被玩家客户端流加载时触发
+- [OnVehicleStreamIn](OnVehicleStreamIn): 当载具被玩家客户端流加载时触发
 - [OnPlayerStreamIn](OnPlayerStreamIn): 当玩家被其他客户端流加载时触发
 - [OnPlayerStreamOut](OnPlayerStreamOut): 当玩家被其他客户端流卸载时触发

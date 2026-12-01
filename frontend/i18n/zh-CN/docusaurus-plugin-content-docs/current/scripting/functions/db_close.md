@@ -65,7 +65,7 @@ public OnGameModeExit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -89,10 +89,10 @@ public OnGameModeExit()
 - [db_get_field_assoc_int](db_get_field_assoc_int): 通过字段名称获取整型数据
 - [db_get_field_float](db_get_field_float): 通过字段索引获取浮点数据
 - [db_get_field_assoc_float](db_get_field_assoc_float): 通过字段名称获取浮点数据
-- [db_get_mem_handle](db_get_mem_handle): 获取数据库连接内存句柄
-- [db_get_result_mem_handle](db_get_result_mem_handle): 获取查询结果内存句柄
-- [db_debug_openfiles](db_debug_openfiles): 调试用-获取已打开数据库连接数
-- [db_debug_openresults](db_debug_openresults): 调试用-获取已打开查询结果数
+- [db_get_mem_handle](db_get_mem_handle): 获取通过 db_open 打开的 SQLite 数据库的内存句柄
+- [db_get_result_mem_handle](db_get_result_mem_handle): 获取通过 db_query 执行的 SQLite 查询结果的内存句柄
+- [db_debug_openfiles](db_debug_openfiles): 获取已打开的数据库连接数量（用于调试）
+- [db_debug_openresults](db_debug_openresults): 获取已打开的结果集数量
 
 ## 现代 SQLite 函数
 
@@ -101,7 +101,7 @@ public OnGameModeExit()
 - [DB_ExecuteQuery](DB_ExecuteQuery): 执行 SQL 查询语句
 - [DB_FreeResultSet](DB_FreeResultSet): 释放查询结果集内存
 - [DB_GetRowCount](DB_GetRowCount): 获取结果集行数
-- [DB_SelectNextRow](DB_SelectNextRow): 选择下一行数据
+- [DB_SelectNextRow](DB_SelectNextRow): 跳转至下一行数据
 - [DB_GetFieldCount](DB_GetFieldCount): 获取结果集字段数量
 - [DB_GetFieldName](DB_GetFieldName): 通过索引获取字段名称
 - [DB_GetFieldString](DB_GetFieldString): 通过字段索引获取字符串数据
@@ -112,5 +112,5 @@ public OnGameModeExit()
 - [DB_GetFieldFloatByName](DB_GetFieldFloatByName): 通过字段名称获取浮点数据
 - [DB_GetMemHandle](DB_GetMemHandle): 获取通过 DB_Open 打开的 SQLite 数据库的内存句柄
 - [DB_GetLegacyDBResult](DB_GetLegacyDBResult): 获取通过 DB_ExecuteQuery 执行的 SQLite 查询结果的内存句柄
-- [DB_GetDatabaseConnectionCount](DB_GetDatabaseConnectionCount): 调试用-获取数据库连接数
-- [DB_GetDatabaseResultSetCount](DB_GetDatabaseResultSetCount): 调试用-获取结果集数量
+- [DB_GetDatabaseConnectionCount](DB_GetDatabaseConnectionCount): 调试用-获取已打开的数据库连接数
+- [DB_GetDatabaseResultSetCount](DB_GetDatabaseResultSetCount): 获取已打开的数据库结果集数量

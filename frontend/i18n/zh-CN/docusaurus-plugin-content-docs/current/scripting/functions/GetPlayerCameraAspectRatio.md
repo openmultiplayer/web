@@ -7,7 +7,7 @@ tags: ["player", "camera"]
 
 ## 描述
 
-获取玩家当前视角的[宽高比](https://en.wikipedia.org/wiki/Aspect_ratio_(image))参数。
+获取玩家当前视角的[宽高比](<https://en.wikipedia.org/wiki/Aspect_ratio_(image)>)参数。
 
 | 参数     | 说明                        |
 | -------- | --------------------------- |
@@ -29,7 +29,7 @@ format(string, sizeof(string), "当前宽高比: %f", GetPlayerCameraAspectRatio
 SendClientMessage(playerid, -1, string);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -40,5 +40,5 @@ SendClientMessage(playerid, -1, string);
 ## 相关函数
 
 - [GetPlayerCameraZoom](GetPlayerCameraZoom): 获取玩家视角缩放级别
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取视角三维坐标
-- [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取视角前向向量
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置
+- [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

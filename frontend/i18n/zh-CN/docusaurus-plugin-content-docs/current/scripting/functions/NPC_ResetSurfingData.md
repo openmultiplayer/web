@@ -41,20 +41,20 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 此函数清除 NPC 的所有冲浪相关数据，包括冲浪物体/车辆和偏移
+- 此函数清除 NPC 的所有冲浪相关数据，包括冲浪物体/载具和偏移
 - 调用此函数后，NPC 将不再附着在任何表面上
 - NPC 的位置不会改变，只是重置其冲浪状态
 
 ## 相关函数
 
-- [NPC_SetSurfingObject](NPC_SetSurfingObject): 设置 NPC 冲浪的物体
-- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): 设置 NPC 冲浪的车辆
-- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): 设置 NPC 冲浪的玩家物体
+- [NPC_SetSurfingObject](NPC_SetSurfingObject): 设置 NPC 正在冲浪的物体
+- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): 设置 NPC 正在冲浪的载具
+- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): 设置 NPC 正在冲浪的玩家物体
 - [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): 设置 NPC 的冲浪偏移
-- [NPC_GetSurfingObject](NPC_GetSurfingObject): 获取 NPC 冲浪的物体
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 冲浪的车辆
+- [NPC_GetSurfingObject](NPC_GetSurfingObject): 获取 NPC 正在冲浪的物体
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 正在冲浪的载具
 
 ## 相关回调
 

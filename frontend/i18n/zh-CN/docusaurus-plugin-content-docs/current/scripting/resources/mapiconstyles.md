@@ -17,3 +17,9 @@ tags: ["map icon"]
 | 1    | MAPICON_GLOBAL            | 否           | 在范围内时显示于雷达边缘 |
 | 2    | MAPICON_LOCAL_CHECKPOINT  | 是           | 仅限近距离               |
 | 3    | MAPICON_GLOBAL_CHECKPOINT | 是           | 在范围内时显示于雷达边缘 |
+
+:::note
+
+使用检查点样式时，图标位置还会在游戏世界中显示类似检查点的标记，因此使用时请务必提供正确的 Z 坐标（不能只给 X 和 Y）。
+
+:::

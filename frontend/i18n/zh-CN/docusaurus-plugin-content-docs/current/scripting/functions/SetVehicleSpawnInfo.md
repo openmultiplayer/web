@@ -1,7 +1,7 @@
 ---
 title: SetVehicleSpawnInfo
 sidebar_label: SetVehicleSpawnInfo
-description: 设置车辆重生参数（模型、坐标、颜色、重生延迟及所属室内空间）。
+description: 设置载具模型、生成位置、颜色、重生延迟与室内空间。
 tags: ["vehicle"]
 ---
 
@@ -9,29 +9,29 @@ tags: ["vehicle"]
 
 ## 描述
 
-配置车辆重生相关参数，包括模型、生成坐标、颜色配置、重生延迟时间及所属室内空间。
+调整载具模型、生成位置、颜色、重生延迟与室内空间。
 
 ## 参数
 
 | 参数              | 说明                                          |
 | ----------------- | --------------------------------------------- |
-| vehicleid         | 要配置的车辆 ID                               |
-| modelid           | 要设置的[车辆模型 ID](../resources/vehicleid) |
-| Float:spawnX      | 重生 X 坐标                                   |
-| Float:spawnY      | 重生 Y 坐标                                   |
-| Float:spawnZ      | 重生 Z 坐标                                   |
-| Float:angle       | 重生朝向角度                                  |
-| colour1           | 主[车辆颜色](../resources/vehiclecolorid)     |
-| colour2           | 副[车辆颜色](../resources/vehiclecolorid)     |
-| respawnDelay = -2 | 重生延迟时间（秒），-2 表示保持原设置         |
-| interior = -2     | 所属室内空间 ID，-2 表示保持原设置            |
+| vehicleid         | 要配置的载具 ID                               |
+| modelid           | 要设置的[载具模型 ID](../resources/vehicleid) |
+| Float:spawnX      | 生成 X 坐标                                   |
+| Float:spawnY      | 生成 Y 坐标                                   |
+| Float:spawnZ      | 生成 Z 坐标                                   |
+| Float:angle       | 朝向角度                                      |
+| colour1           | 主[载具颜色](../resources/vehiclecolorid)     |
+| colour2           | 副[载具颜色](../resources/vehiclecolorid)     |
+| respawnDelay = -2 | 要设置的载具重生延迟                          |
+| interior = -2     | 要设置的室内空间 ID                           |
 
 ## 示例
 
 ```pawn
 public OnGameModeInit()
 {
-    // 创建初始车辆
+    // 创建初始载具
     new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 6, 0, 100);
 
     // 重新配置重生参数
@@ -42,4 +42,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetVehicleSpawnInfo](GetVehicleSpawnInfo): 获取车辆重生参数配置
+- [GetVehicleSpawnInfo](GetVehicleSpawnInfo): 获取载具生成位置与颜色

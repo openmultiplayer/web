@@ -35,17 +35,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 在玩家的流加载范围内时已流加载
 
 ## 相关函数
 
 - [NPC_IsStreamedIn](NPC_IsStreamedIn): 检查是否对特定玩家流加载
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
-- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 虚拟世界
-- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 室内
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
+- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 的虚拟世界
+- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内
 
 ## 相关回调
 
-- [../callbacks/OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

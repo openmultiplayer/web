@@ -17,7 +17,7 @@ tags: ["npc", "recording", "playback"]
 
 ## 返回值
 
-如果 NPC 正在回放回放则返回`true`，否则返回`false`。
+如果 NPC 正在回放录制则返回`true`，否则返回`false`。
 
 ## 示例
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 正在进行回放录制时返回 true
 
@@ -55,5 +55,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
-- [../callbacks/OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用
+- [OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
+- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用

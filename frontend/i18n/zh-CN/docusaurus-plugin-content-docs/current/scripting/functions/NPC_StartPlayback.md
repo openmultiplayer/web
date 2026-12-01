@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 录制文件必须存在于 `npcmodes\recordings` 目录中
 - 如果 autoUnload 为 true，回放结束时录制文件将被卸载

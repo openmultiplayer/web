@@ -38,15 +38,15 @@ else
 
 ## 相关函数
 
-下列函数可能对此函数有参考价值，因存在关联性：
+以下函数可能有用，因为它们以某种方式与此函数相关。
 
-- [AddVehicleComponent](AddVehicleComponent): 为车辆添加改装组件
+- [AddVehicleComponent](AddVehicleComponent): 为载具添加改装组件
 
 ## 相关回调
 
-下列回调可能与此函数相关，建议配合使用：
+以下回调可能有用，因为它们以某种方式与此函数相关。
 
-- [OnVehicleMod](../callbacks/OnVehicleMod): 当车辆被改装时触发
+- [OnVehicleMod](../callbacks/OnVehicleMod): 当载具被改装时触发
 - [OnVehicleRespray](../callbacks/OnVehicleRespray): 当玩家离开改装店时触发（即使未更改颜色）
-- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): 当玩家预览车辆涂装时触发
-- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当玩家进出改装店时触发
+- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): 玩家在改装店内预览载具涂装时触发
+- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当玩家进入或离开改装店时触发

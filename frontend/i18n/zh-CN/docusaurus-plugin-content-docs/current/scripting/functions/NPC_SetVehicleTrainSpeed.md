@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new Float:speed = floatstr(cmdtext[15]);
 
         NPC_SetVehicleTrainSpeed(npcid, speed);
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 火车车速设置为 to %.2f", npcid, speed);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 火车车速设置为 %.2f", npcid, speed);
 
         return 1;
     }
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅适用于火车（模型 537、538）
 - 使用 NPC_GetVehicleTrainSpeed 检查当前速度
@@ -54,9 +54,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetVehicleTrainSpeed](NPC_GetVehicleTrainSpeed): 获取火车速度
-- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的车辆
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [GetVehicleModel](GetVehicleModel): 获取车辆模型
+- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的载具
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [GetVehicleModel](GetVehicleModel): 获取载具的模型 ID
 
 ## 相关回调
 

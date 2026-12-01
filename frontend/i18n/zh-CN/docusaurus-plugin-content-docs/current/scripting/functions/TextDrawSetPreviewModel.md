@@ -1,7 +1,7 @@
 ---
 title: TextDrawSetPreviewModel
 sidebar_label: TextDrawSetPreviewModel
-description: 设置文本绘图的模型预览。
+description: 为文本绘图的模型预览设置模型。
 tags: ["textdraw"]
 ---
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -58,9 +58,9 @@ public OnGameModeInit()
 
 - [TextDrawGetPreviewModel](TextDrawGetPreviewModel): 获取 3D 预览文本绘图的模型 ID
 - [TextDrawSetPreviewRot](TextDrawSetPreviewRot): 设置 3D 文本绘图预览的旋转角度
-- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 设置 3D 文本绘图预览中车辆的颜色
-- [TextDrawFont](TextDrawFont): 设置文本绘图的字体类型
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置玩家专属 3D 文本绘图的预览模型 ID
+- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 设置 3D 文本绘图预览中载具的颜色
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): 设置玩家文本绘图 3D 预览的模型 ID
 
 ## 相关回调
 

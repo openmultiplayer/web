@@ -38,11 +38,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 唯一可以在车辆内拾取的类型是 **14**（特殊拾取物如贿赂物品除外）
+- 唯一可以在载具内拾取的类型是 **14**（特殊拾取物如贿赂物品除外）
 - 拾取物对所有玩家可见，并且所有玩家都可以拾取
 - 如果在拾取时使用 DestroyPlayerPickup，由于网络延迟可能导致多个玩家同时拾取。可通过变量机制规避此问题
 - 某些拾取类型自带「自动响应」机制，例如使用 M4 模型会自动给予玩家该武器和弹药
@@ -69,22 +69,22 @@ public OnPlayerConnect(playerid)
 - [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
 - [IsValidPlayerPickup](IsValidPlayerPickup): 验证玩家拾取物是否有效
 - [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检查玩家拾取物是否已流加载给玩家
-- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家拾取物坐标
-- [GetPlayerPickupPos](GetPlayerPickupPos): 获取玩家拾取物坐标
+- [SetPlayerPickupPos](SetPlayerPickupPos): 设置玩家拾取物的位置
+- [GetPlayerPickupPos](GetPlayerPickupPos): 获取玩家拾取物的坐标
 - [SetPlayerPickupModel](SetPlayerPickupModel): 设置玩家拾取物模型
 - [GetPlayerPickupModel](GetPlayerPickupModel): 获取玩家拾取物模型 ID
 - [SetPlayerPickupType](SetPlayerPickupType): 设置玩家拾取物类型
 - [GetPlayerPickupType](GetPlayerPickupType): 获取玩家拾取物类型
-- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家拾取物虚拟世界
+- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): 设置玩家拾取物虚拟世界 ID
 - [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): 获取玩家拾取物虚拟世界 ID
 
 ## 相关回调
 
-以下回调函数可能与此函数相关：
+以下回调可能有用，因为它们以某种方式与此函数相关。
 
-- [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup): 当玩家拾取玩家拾取物时触发
-- [OnPlayerPickupStreamIn](../callbacks/OnPlayerPickupStreamIn): 当玩家拾取物进入玩家可视范围时触发
-- [OnPlayerPickupStreamOut](../callbacks/OnPlayerPickupStreamOut): 当玩家拾取物离开玩家可视范围时触发
+- [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup): 当玩家拾取仅对其可见的拾取物时触发
+- [OnPlayerPickupStreamIn](../callbacks/OnPlayerPickupStreamIn): 当玩家拾取物进入玩家的可视范围时触发
+- [OnPlayerPickupStreamOut](../callbacks/OnPlayerPickupStreamOut): 当玩家拾取物离开玩家的可视范围时触发
 
 ## 相关资源
 

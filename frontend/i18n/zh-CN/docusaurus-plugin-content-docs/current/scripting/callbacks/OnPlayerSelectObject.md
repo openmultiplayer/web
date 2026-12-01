@@ -50,9 +50,9 @@ public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Flo
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [BeginObjectSelecting](../functions/BeginObjectSelecting): 开始物体选择流程
+- [BeginObjectSelecting](../functions/BeginObjectSelecting): 选择物体
 
 ## 相关资源
 

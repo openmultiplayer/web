@@ -44,4 +44,4 @@ GetObjectMovingTargetRot(objectid, rotationX, rotationY, rotationZ);
 ## 相关函数
 
 - [GetObjectMovingTargetPos](GetObjectMovingTargetPos): 获取物体的移动目标位置
-- [GetPlayerObjectMovingTargetRot](GetPlayerObjectMovingTargetRot): 获取玩家物体的移动目标旋转参数
+- [GetPlayerObjectMovingTargetRot](GetPlayerObjectMovingTargetRot): 获取玩家物体的移动目标旋转

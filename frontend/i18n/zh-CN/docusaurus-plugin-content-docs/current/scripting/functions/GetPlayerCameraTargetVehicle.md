@@ -1,7 +1,7 @@
 ---
 title: GetPlayerCameraTargetVehicle
 sidebar_label: GetPlayerCameraTargetVehicle
-description: 获取玩家当前正在注视的车辆ID
+description: 获取玩家当前正在注视的载具ID
 tags: ["player", "vehicle", "camera"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["player", "vehicle", "camera"]
 
 ## 描述
 
-获取玩家当前正在注视的车辆 ID
+获取玩家当前正在注视的载具 ID
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -17,7 +17,7 @@ tags: ["player", "vehicle", "camera"]
 
 ## 返回值
 
-玩家正在注视的车辆 ID（若无则返回 INVALID_VEHICLE_ID）
+玩家正在注视的载具 ID（若无则返回 INVALID_VEHICLE_ID）
 
 ## 示例代码
 
@@ -26,7 +26,7 @@ new globalVehicleID;
 
 public OnGameModeInit()
 {
-    // 创建全局测试车辆（警用巡逻车）
+    // 创建全局测试载具（警用巡逻车）
     globalVehicleID = CreateVehicle(596, 0.0, 0.0, 3.0, 0.0, 0.0, 0.0, -1, -1, -1);
     return 1;
 }
@@ -44,14 +44,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         new vehicleid = GetPlayerCameraTargetVehicle(playerid);
 
-        // 检测是否注视预设车辆
+        // 检测是否注视预设载具
         if (vehicleid == globalVehicleID)
         {
-            SendClientMessage(playerid, -1, "你正在注视你的车辆！");
+            SendClientMessage(playerid, -1, "你正在注视你的载具！");
         }
         else
         {
-            SendClientMessage(playerid, -1, "未检测到目标车辆");
+            SendClientMessage(playerid, -1, "你注视的不是你的载具");
         }
         return 1;
     }
@@ -59,11 +59,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-此函数每次只能返回一个车辆 ID（通常为距离玩家最近的车辆），即使玩家视角范围内存在多个车辆
+此函数每次只能返回一个载具 ID（通常为距离玩家最近的载具），即使玩家视角范围内存在多个载具
 
 :::
 
@@ -75,7 +75,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家注视的玩家 ID
-- [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家注视的物体 ID
-- [EnablePlayerCameraTarget](EnablePlayerCameraTarget): 启用玩家视角目标检测功能
+- [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家当前注视的玩家 ID
+- [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家当前注视的物体 ID
+- [EnablePlayerCameraTarget](EnablePlayerCameraTarget): 切换玩家视角目标功能开关
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

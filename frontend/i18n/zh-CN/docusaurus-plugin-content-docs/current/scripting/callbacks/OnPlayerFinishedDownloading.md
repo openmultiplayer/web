@@ -11,10 +11,10 @@ tags: ["player"]
 
 当玩家完成自定义模型下载时触发此回调函数。关于如何添加自定义模型的详细信息，请参考[发布帖](https://sampforum.blast.hk/showthread.php?tid=644105)和[教程](https://sampforum.blast.hk/showthread.php?tid=644123)。
 
-| 参数         | 说明                         |
-| ------------ | ---------------------------- |
-| playerid     | 完成自定义模型下载的玩家ID   |
-| virtualworld | 玩家完成下载的所属虚拟世界ID |
+| 参数         | 说明                                   |
+| ------------ | -------------------------------------- |
+| playerid     | 完成自定义模型下载的玩家ID             |
+| virtualworld | 玩家为其完成自定义模型下载的虚拟世界ID |
 
 ## 返回值
 
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -40,7 +40,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerConnect](OnPlayerConnect): 当玩家连接服务器时触发
 - [OnPlayerDisconnect](OnPlayerDisconnect): 当玩家断开连接时触发

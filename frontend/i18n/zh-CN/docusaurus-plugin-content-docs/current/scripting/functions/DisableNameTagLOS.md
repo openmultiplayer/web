@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -43,5 +43,5 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [ShowNameTags](ShowNameTags): 全局控制名牌显示状态
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 按玩家控制名牌可见性
+- [ShowNameTags](ShowNameTags): 设置名称标签显示开关
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): 显示/隐藏指定玩家的名称标签

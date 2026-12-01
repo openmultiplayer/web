@@ -59,7 +59,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -71,6 +71,5 @@ public OnPlayerConnect(playerid)
 :::warning
 
 - 超过 144 字符的信息不会被发送，可使用截断或分多行显示解决
-- SA-MP 官方客户端最大支持 144 字节（包括格式说明符转换后的字符）
 
 :::

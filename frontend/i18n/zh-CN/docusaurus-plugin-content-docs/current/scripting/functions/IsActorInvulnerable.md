@@ -46,4 +46,4 @@ public OnGameModeInit()
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
 - [SetActorInvulnerable](SetActorInvulnerable): 设置演员无敌状态
-- [SetActorHealth](SetActorHealth): 设置演员生命值
+- [SetActorHealth](SetActorHealth): 设置演员的生命值

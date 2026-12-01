@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,4 +65,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCDestroy](../callbacks/OnNPCDestroy): NPC 销毁时调用
+- [OnNPCDestroy](../callbacks/OnNPCDestroy): 当 NPC 被销毁时调用

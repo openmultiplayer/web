@@ -27,16 +27,7 @@ new Float:value = floatstr(string);
 SetPlayerPos(playerid, 0.0, 0.0, value); // 使用转换后的浮点数值设置玩家Z坐标
 ```
 
-## 注意事项
-
-:::warning
-
-如果字符串包含非数字字符（除数字、小数点和正负号外），转换结果可能不可预测
-
-:::
-
 ## 相关函数
 
 - [floatround](floatround): 将浮点数转换为整数（四舍五入）
 - [float](float): 将整数转换为浮点数
-- [strval](strval): 将字符串转换为整数值

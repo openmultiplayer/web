@@ -21,6 +21,23 @@ tags: ["timer"]
 
 返回已启动定时器的 ID。定时器 ID 从 1 开始且永不重复。
 
+## 格式说明符
+
+| 格式符 | 含义                                                     |
+| ------ | -------------------------------------------------------- |
+| `i`    | 整数。                                                   |
+| `d`    | 整数。                                                   |
+| `a`    | 数组。下一个参数必须是表示数组长度的整数（`i` 或 `d`）。 |
+| `s`    | 字符串。                                                 |
+| `f`    | 浮点数。                                                 |
+| `b`    | 布尔值（true/false）。                                   |
+
+:::note
+
+数组（`a`）和字符串（`s`）格式符在 SA-MP 中不可用；只有 open.mp 支持向定时器传递数组和字符串。
+
+:::
+
 ## 示例
 
 ```pawn
@@ -57,7 +74,7 @@ public EndAntiSpawnKill(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -68,7 +85,7 @@ SA-MP 中定时器精度存在约 25%偏差，可通过[此修复](https://sampf
 :::tip
 
 - 定时器 ID 变量建议用完后重置为 0，避免误操作终止新定时器。`-1`并非无效 ID，实际无效 ID 为 0
-- 目标函数必须声明为 public 并通过 forward 预声明
+- 目标函数必须声明为 [public](../language/reference/Functions#-public-functions-function-main)，也就是说必须通过 [forward](../language/reference/Functions#-forward-declarations) 预声明。
 
 :::
 
@@ -82,10 +99,10 @@ SA-MP 中定时器精度存在约 25%偏差，可通过[此修复](https://sampf
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [KillTimer](KillTimer): 终止定时器
-- [IsValidTimer](IsValidTimer): 校验定时器有效性
+- [IsValidTimer](IsValidTimer): 验证定时器有效性
 - [IsRepeatingTimer](IsRepeatingTimer): 检测定时器是否循环
-- [GetTimerInterval](GetTimerInterval): 获取定时器间隔
+- [GetTimerInterval](GetTimerInterval): 获取定时器间隔时间
 - [GetTimerRemaining](GetTimerRemaining): 获取定时器剩余时间
-- [CountRunningTimers](CountRunningTimers): 统计运行中定时器
-- [CallLocalFunction](CallLocalFunction): 调用脚本内函数
+- [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量
+- [CallLocalFunction](CallLocalFunction): 调用当前脚本中的函数
 - [CallRemoteFunction](CallRemoteFunction): 跨脚本调用函数

@@ -1,12 +1,12 @@
 ---
-title: 改装插槽
-sidebar_label: 改装插槽
+title: 组件插槽
+sidebar_label: 组件插槽
 tags: ["vehicle", "component"]
 ---
 
 :::info
 
-以下车辆改装类型适用于[GetVehicleComponentInSlot](../functions/GetVehicleComponentInSlot)函数。
+以下载具改装类型适用于[GetVehicleComponentInSlot](../functions/GetVehicleComponentInSlot)函数。
 
 :::
 

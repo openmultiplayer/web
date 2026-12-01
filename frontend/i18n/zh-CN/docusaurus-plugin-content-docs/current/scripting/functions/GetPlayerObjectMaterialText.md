@@ -66,4 +66,4 @@ GetPlayerObjectMaterialText(playerid, playerobjectid, 0, text, sizeof(text), mat
 - [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置材质文本
 - [IsPlayerObjectMaterialSlotUsed](IsPlayerObjectMaterialSlotUsed): 检查玩家物体材质槽是否被使用
 - [GetPlayerObjectMaterial](GetPlayerObjectMaterial): 获取玩家物体的材质数据
-- [GetObjectMaterialText](GetObjectMaterialText): 获取全局物体的材质文本数据
+- [GetObjectMaterialText](GetObjectMaterialText): 从物体的材质索引获取文本材质数据

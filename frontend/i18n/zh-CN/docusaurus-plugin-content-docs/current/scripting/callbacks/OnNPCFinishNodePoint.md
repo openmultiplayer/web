@@ -37,7 +37,7 @@ public OnNPCFinishNodePoint(npcid, nodeid, pointid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 每次 NPC 到达节点内的路径点时都会调用此回调
@@ -45,15 +45,15 @@ public OnNPCFinishNodePoint(npcid, nodeid, pointid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_PlayNode](../functions/NPC_PlayNode): 开始 NPC 基于节点的导航
-- [NPC_PausePlayingNode](../functions/NPC_PausePlayingNode): 暂停 NPC 节点导航
+- [NPC_PlayNode](../functions/NPC_PlayNode): 让 NPC 播放节点
+- [NPC_PausePlayingNode](../functions/NPC_PausePlayingNode): 暂停节点播放
 - [NPC_ResumePlayingNode](../functions/NPC_ResumePlayingNode): 恢复暂停的节点导航
 - [NPC_StopPlayingNode](../functions/NPC_StopPlayingNode): 停止 NPC 节点导航
 
 ## 相关回调
 
-- [OnNPCFinishNode](OnNPCFinishNode): 当 NPC 完成导航完整节点时调用
+- [OnNPCFinishNode](OnNPCFinishNode): NPC 完成节点时调用
 - [OnNPCChangeNode](OnNPCChangeNode): 当 NPC 尝试切换节点时调用
-- [OnNPCFinishMove](OnNPCFinishMove): 当 NPC 完成任何类型的移动时调用
+- [OnNPCFinishMove](OnNPCFinishMove): NPC 完成移动时调用

@@ -37,7 +37,7 @@ public OnNPCRespawn(npcid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 使用 `NPC_Respawn` 重生后调用此回调
 - NPC 的生命值和护甲在重生期间会自动恢复
@@ -45,15 +45,15 @@ public OnNPCRespawn(npcid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [NPC_Respawn](../functions/NPC_Respawn): 重生 NPC
-- [NPC_Spawn](../functions/NPC_Spawn): 首次生成 NPC
+- [NPC_Spawn](../functions/NPC_Spawn): 生成 NPC
 - [NPC_SetHealth](../functions/NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_SetPos](../functions/NPC_SetPos): 设置 NPC 的位置
 
 ## 相关回调
 
-- [OnNPCSpawn](OnNPCSpawn): 当 NPC 首次生成时调用
-- [OnNPCDeath](OnNPCDeath): 当 NPC 死亡时调用
+- [OnNPCSpawn](OnNPCSpawn): NPC 生成时调用
+- [OnNPCDeath](OnNPCDeath): NPC 死亡时调用
 - [OnPlayerSpawn](OnPlayerSpawn): 当玩家生成时调用

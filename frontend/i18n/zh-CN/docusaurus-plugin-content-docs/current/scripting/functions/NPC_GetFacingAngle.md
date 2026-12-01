@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -57,11 +57,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetFacingAngle](NPC_SetFacingAngle): 设置 NPC 朝向角度。
-- [NPC_GetRot](NPC_GetRot): 获取完整 3D 旋转。
-- [NPC_SetRot](NPC_SetRot): 设置完整 3D 旋转。
-- [NPC_GetPos](NPC_GetPos): 获取 NPC 位置。
+- [NPC_SetFacingAngle](NPC_SetFacingAngle): 设置 NPC 的朝向角度
+- [NPC_GetRot](NPC_GetRot): 获取 NPC 旋转
+- [NPC_SetRot](NPC_SetRot): 设置 NPC 的旋转
+- [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
 
 ## 相关回调
 
-- [../callbacks/OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用。
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

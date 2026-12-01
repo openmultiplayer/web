@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## 须知
+## 值得了解
 
 - 路径点按顺序添加以形成路径路线
 - `stopRange` 参数定义 NPC 需要距离点多近才能移动到下一个点
@@ -59,13 +59,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_CreatePath](NPC_CreatePath): 创建新路径
-- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径中移除路径点
-- [NPC_GetPathPoint](NPC_GetPathPoint): 获取特定点的详细信息
+- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
+- [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径中特定点的信息
 - [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
-- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的路径点数量
+- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 
 ## 相关回调
 
 - [OnNPCFinishMovePathPoint](../callbacks/OnNPCFinishMovePathPoint): NPC 到达每个路径点时调用
-- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成沿路径移动时调用
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成任何移动时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -63,4 +63,4 @@ public OnPlayerSpawn(playerid)
 
 - [HideObjectForPlayer](HideObjectForPlayer): 对玩家隐藏物体
 - [ShowObjectForPlayer](ShowObjectForPlayer): 对玩家显示物体
-- [CreateObject](CreateObject): 创建新物体
+- [CreateObject](CreateObject): 创建物体

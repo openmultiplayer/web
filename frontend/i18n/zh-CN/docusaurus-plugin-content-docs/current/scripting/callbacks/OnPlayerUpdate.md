@@ -57,6 +57,8 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 }
 ```
 
+在这个示例中，你很可能还需要在 [OnPlayerConnect](OnPlayerConnect) 中重置 `gPlayerCurrentWeapon[playerid]`。
+
 **示例 2**
 
 ```pawn
@@ -70,11 +72,11 @@ public OnPlayerUpdate(playerid)
         // 检测生命值变化，可用于反作弊检测
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
-            /* 生命值异常增加，可能作弊 */
+            /* 生命值增加了！作弊？请在此编写你自己的脚本，查明玩家是如何增加生命值的！ */
         }
         else
         {
-            /* 正常生命值减少 */
+            /* 生命值减少了！ */
         }
 
         SetPVarFloat(playerid, "faPlayerHealth", fHealth);
@@ -82,31 +84,13 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 <NoteNPCCallbacksZH_CN />
 
 :::warning
 
-- 此回调函数平均每秒触发30次/玩家，请谨慎使用。
+- 此回调函数平均每秒触发 30 次/玩家；只有清楚它适合什么用途（更重要的是清楚它不适合什么用途）时才应使用。
 - 触发频率会根据玩家行为变化：驾驶或射击时更新频率远高于静止状态。
 
 :::
-
-## 相关回调
-
-以下回调可能与此回调存在关联：
-
-- [OnPlayerWeaponShot](OnPlayerWeaponShot): 当玩家开火时触发
-
-## 相关函数
-
-以下函数可能与此回调存在关联：
-
-- [GetPlayerWeapon](../functions/GetPlayerWeapon): 获取玩家当前武器
-- [GetPlayerHealth](../functions/GetPlayerHealth): 获取玩家生命值
-- [SetPlayerHealth](../functions/SetPlayerHealth): 设置玩家生命值
-
-## 相关资源
-
-- [武器ID列表](../resources/weaponids)

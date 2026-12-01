@@ -42,15 +42,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在 NPC 的节点导航之前被暂停时有效
 - NPC 将从暂停的位置继续
 
 ## 相关函数
 
-- [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停节点导航
-- [NPC_PlayNode](NPC_PlayNode): 开始播放节点
+- [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停节点播放
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
 - [NPC_IsPlayingNodePaused](NPC_IsPlayingNodePaused): 检查是否暂停
 - [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 

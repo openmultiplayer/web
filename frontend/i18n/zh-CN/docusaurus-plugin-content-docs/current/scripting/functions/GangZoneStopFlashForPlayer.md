@@ -1,13 +1,13 @@
 ---
 title: GangZoneStopFlashForPlayer
 sidebar_label: GangZoneStopFlashForPlayer
-description: 停止指定玩家的帮派区域闪烁效果。
+description: 停止帮派区域对指定玩家的闪烁效果。
 tags: ["player", "gangzone"]
 ---
 
 ## 描述
 
-停止对指定玩家的帮派区域闪烁效果。
+停止帮派区域对指定玩家的闪烁效果。
 
 | 参数     | 说明                    |
 | -------- | ----------------------- |
@@ -52,4 +52,4 @@ public OnPlayerEnterVehicle(playerid, vehicleid)
 - [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
 - [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止所有玩家的帮派区域闪烁
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家闪烁

@@ -21,6 +21,6 @@ tags: ["core", "pubvar", "public variable"]
 
 ## 相关函数
 
-- [getpubvar](getpubvar): 获取公共变量值
-- [setpubvar](setpubvar): 设置公共变量值
+- [getpubvar](getpubvar): 获取当前脚本中的特定公共变量
+- [setpubvar](setpubvar): 设置当前脚本中的指定公共变量
 - [numpubvars](numpubvars): 统计脚本中公共变量数量

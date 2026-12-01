@@ -44,5 +44,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
-- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对玩家隐藏文本绘图
+- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
 - [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在 NPC 正在播放节点时有效
 - 暂停的节点导航可以通过 NPC_ResumePlayingNode 恢复
@@ -50,10 +50,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复节点播放
+- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复暂停的节点导航
 - [NPC_IsPlayingNodePaused](NPC_IsPlayingNodePaused): 检查是否暂停
-- [NPC_PlayNode](NPC_PlayNode): 开始播放节点
-- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止播放节点
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
+- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止 NPC 节点导航
 
 ## 相关回调
 

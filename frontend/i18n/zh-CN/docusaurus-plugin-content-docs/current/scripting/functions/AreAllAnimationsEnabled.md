@@ -34,4 +34,4 @@ if (AreAllAnimationsEnabled())
 
 ## 相关资源
 
-- [动画资源列表](../resources/animations)
+- [动画](../resources/animations)

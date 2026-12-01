@@ -11,11 +11,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 调整玩家文本绘图的背景颜色。
 
-| 参数              | 说明                                             |
-| ----------------- | ------------------------------------------------ |
-| playerid          | 要设置背景颜色的玩家文本绘图所属玩家的 ID        |
-| PlayerText:textid | 要设置背景颜色的玩家文本绘图的 ID                |
-| backgroundColour  | 需要设置的背景颜色数值（使用十六进制 ARGB 格式） |
+| 参数              | 说明                                      |
+| ----------------- | ----------------------------------------- |
+| playerid          | 要设置背景颜色的玩家文本绘图所属玩家的 ID |
+| PlayerText:textid | 要设置背景颜色的玩家文本绘图的 ID         |
+| backgroundColour  | 需要设置的背景颜色值                      |
 
 ## 返回值
 
@@ -35,12 +35,12 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
 - 当使用[PlayerTextDrawSetOutline](PlayerTextDrawSetOutline)且尺寸参数>0 时，轮廓颜色将与 PlayerTextDrawBackgroundColour 设置的颜色一致
-- 修改颜色值会影响 [PlayerTextDrawColour](PlayerTextDrawColour) 函数设置的颜色效果
+- 修改颜色值似乎会改变 [PlayerTextDrawColour](PlayerTextDrawColour) 中使用的颜色
 
 :::
 
@@ -51,13 +51,13 @@ public OnPlayerConnect(playerid)
 - [PlayerTextDrawColour](PlayerTextDrawColour): 设置玩家文本绘图的文字颜色
 - [PlayerTextDrawBoxColour](PlayerTextDrawBoxColour): 设置玩家文本绘图方框颜色
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置玩家文本绘图对齐方式
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体样式
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
 - [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置玩家文本绘图的字符尺寸
 - [PlayerTextDrawTextSize](PlayerTextDrawTextSize): 设置玩家文本绘图方框尺寸（或 PlayerTextDrawSetSelectable 的可点击区域）
-- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换玩家文本绘图的轮廓显示
-- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置玩家文本绘图的阴影效果
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 按比例缩放玩家文本绘图的文字间距
+- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换玩家文本绘图轮廓显示
+- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置玩家文本绘图的阴影
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 按比例缩放玩家文本绘图的字符间距
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换玩家文本绘图的方框显示
-- [PlayerTextDrawSetString](PlayerTextDrawSetString): 设置玩家文本绘图的显示内容
+- [PlayerTextDrawSetString](PlayerTextDrawSetString): 设置玩家文本绘图的文本内容
 - [PlayerTextDrawShow](PlayerTextDrawShow): 显示玩家文本绘图
 - [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏玩家文本绘图

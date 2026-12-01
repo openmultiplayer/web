@@ -1,23 +1,23 @@
 ---
 title: UpdateVehicleDamageStatus
 sidebar_label: UpdateVehicleDamageStatus
-description: 设置车辆的各类视觉损坏状态，包括爆胎、车灯破损和车身面板损伤。
+description: 设置载具的各类视觉损坏状态，包括爆胎、车灯破损和车身面板损伤。
 tags: ["vehicle"]
 ---
 
 :::tip
 
-关于处理车辆损坏值的实用函数，请参阅[损坏状态](../resources/damagestatus)。
+关于处理载具损坏值的实用函数，请参阅[损坏状态](../resources/damagestatus)。
 
 :::
 
 ## 描述
 
-设置车辆的各类视觉损坏状态，包括爆胎、车灯破损和车身面板损伤。
+设置载具的各类视觉损坏状态，包括爆胎、车灯破损和车身面板损伤。
 
 | 参数                        | 说明                                                 |
 | --------------------------- | ---------------------------------------------------- |
-| vehicleid                   | 需要设置损坏状态的车辆 ID                            |
+| vehicleid                   | 需要设置损坏状态的载具 ID                            |
 | VEHICLE_PANEL_STATUS:panels | 包含[面板损坏状态](../resources/panelstates)的位集合 |
 | VEHICLE_DOOR_STATUS:doors   | 包含[车门损坏状态](../resources/doorstates)的位集合  |
 | VEHICLE_LIGHT_STATUS:lights | 包含[车灯损坏状态](../resources/lightstates)的位集合 |
@@ -48,19 +48,23 @@ UpdateVehicleDamageStatus(vehicleid, panels, doors, lights, tires);
 
 ## 相关函数
 
-- [SetVehicleHealth](SetVehicleHealth): 设置车辆耐久值
-- [GetVehicleHealth](GetVehicleHealth): 获取车辆耐久值
-- [RepairVehicle](RepairVehicle): 完全修复车辆
-- [GetVehicleDamageStatus](GetVehicleDamageStatus): 获取车辆各部件损坏状态
+- [SetVehicleHealth](SetVehicleHealth): 设置载具耐久度
+- [GetVehicleHealth](GetVehicleHealth): 获取载具耐久度
+- [RepairVehicle](RepairVehicle): 完全修复载具
+- [GetVehicleDamageStatus](GetVehicleDamageStatus): 获取载具各部件损坏状态
 
 ## 相关回调
 
-- [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate): 车辆损坏状态变化时触发
+- [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate): 当载具损坏状态变化时触发
 
 ## 相关资源
 
 - [损坏状态](../resources/damagestatus)
-- [车辆面板状态](../resources/vehicle-panel-status)
-- [车辆车门状态](../resources/vehicle-door-status)
-- [车辆车灯状态](../resources/vehicle-light-status)
-- [车辆轮胎状态](../resources/vehicle-tire-status)
+- [载具面板状态](../resources/vehicle-panel-status)
+- [载具车门状态](../resources/vehicle-door-status)
+- [载具车灯状态](../resources/vehicle-light-status)
+- [载具轮胎状态](../resources/vehicle-tire-status)
+- [面板状态](../resources/panelstates)
+- [车门状态](../resources/doorstates)
+- [灯光状态](../resources/lightstates)
+- [轮胎状态](../resources/tirestates)

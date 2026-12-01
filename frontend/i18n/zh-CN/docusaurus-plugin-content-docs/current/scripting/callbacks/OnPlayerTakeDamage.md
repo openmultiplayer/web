@@ -43,7 +43,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
         GetWeaponName(weaponid, weaponName, sizeof (weaponName));
 
-        format(infoString, sizeof(infoString), "%s 对 %s 造成了 %.0f 点伤害，武器：%s，部位：%d", attackerName, amount, victimName, weaponName, bodypart);
+        format(infoString, sizeof(infoString), "%s 造成了 %.0f 点伤害，目标 %s，武器：%s，部位：%d", attackerName, amount, victimName, weaponName, bodypart);
         SendClientMessageToAll(-1, infoString);
     }
     return 1;
@@ -64,14 +64,14 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
 - 火焰类武器（如燃烧瓶，ID18）的`weaponid`将始终返回37（火焰喷射器）
 - 爆炸类武器（如RPG，手雷）的`weaponid`将始终返回51
 - 只有`playerid`参数对应的玩家会触发此回调
-- 伤害值始终显示武器最大伤害值，即使实际剩余生命值不足。例如：玩家有100点生命值时，使用伤害值46.2的沙漠之鹰需要3枪致死，所有3次伤害都会显示46.2点
+- 伤害值始终显示武器最大伤害值，即使实际剩余生命值不足。例如：玩家有100点生命值时，使用伤害值46.2的沙漠之鹰需要3枪致死，所有3次伤害都会显示46.2点，尽管最后一枪命中时玩家仅剩7.6点生命值
 
 :::
 
@@ -84,7 +84,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerGiveDamage](OnPlayerGiveDamage): 当玩家造成伤害时触发
 - [OnPlayerWeaponShot](OnPlayerWeaponShot): 当玩家开火时触发

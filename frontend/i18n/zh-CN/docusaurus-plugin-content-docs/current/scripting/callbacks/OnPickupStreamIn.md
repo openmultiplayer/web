@@ -14,7 +14,7 @@ tags: ["player"]
 | 参数     | 说明                                                            |
 | -------- | --------------------------------------------------------------- |
 | pickupid | 拾取物ID（由[CreatePickup](../functions/CreatePickup)函数返回） |
-| playerid | 触发流加载的玩家ID                                              |
+| playerid | 拾取物进入其可视范围的玩家 ID                                   |
 
 ## 返回值
 
@@ -43,14 +43,14 @@ public OnPickupStreamIn(pickupid, playerid)
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerPickUpPickup](OnPlayerPickUpPickup)：当玩家拾取物品时触发
 - [OnPickupStreamOut](OnPickupStreamOut)：当拾取物离开玩家可视范围时触发
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [CreatePickup](../functions/CreatePickup)：创建拾取物
 - [DestroyPickup](../functions/DestroyPickup)：销毁拾取物

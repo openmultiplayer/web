@@ -24,7 +24,7 @@ tags: ["worldtime"]
 SetWorldTime(12);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -43,4 +43,4 @@ SetWorldTime(12);
 - [GetWorldTime](GetWorldTime): 获取当前世界时间
 - [SetPlayerTime](SetPlayerTime): 设置玩家时间
 - [SetWeather](SetWeather): 设置全局天气
-- [SetGravity](SetGravity): 设置全局重力
+- [SetGravity](SetGravity): 设置全局重力值

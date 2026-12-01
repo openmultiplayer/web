@@ -39,5 +39,5 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [ResetPlayerMoney](ResetPlayerMoney): 重置玩家资金至\$0
-- [GetPlayerMoney](GetPlayerMoney): 获取玩家当前资金总额
+- [ResetPlayerMoney](ResetPlayerMoney): 重置玩家金钱至\$0
+- [GetPlayerMoney](GetPlayerMoney): 获取玩家当前金钱数额

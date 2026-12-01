@@ -21,7 +21,7 @@ tags: ["timer"]
 printf("运行中的定时器数量: %d", CountRunningTimers());
 ```
 
-## 关联函数
+## 相关函数
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器

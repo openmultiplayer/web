@@ -1,7 +1,7 @@
 ---
 title: GetPlayerLastSyncedVehicleID
 sidebar_label: GetPlayerLastSyncedVehicleID
-description: 获取玩家最后同步的车辆ID
+description: 获取玩家最后同步的载具ID
 tags: ["player", "vehicle"]
 ---
 
@@ -15,7 +15,7 @@ tags: ["player", "vehicle"]
 
 ## 描述
 
-获取玩家最后同步的车辆 ID
+获取玩家最后同步的载具 ID
 
 ## 参数
 
@@ -25,7 +25,7 @@ tags: ["player", "vehicle"]
 
 ## 返回值
 
-返回最后同步的车辆 ID
+返回最后同步的载具 ID
 
 ## 示例代码
 

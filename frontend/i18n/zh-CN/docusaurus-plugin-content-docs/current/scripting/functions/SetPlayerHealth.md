@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -58,6 +58,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerHealth](GetPlayerHealth): 获取玩家当前生命值
+- [GetPlayerHealth](GetPlayerHealth): 获取玩家生命值
 - [GetPlayerArmour](GetPlayerArmour): 获取玩家护甲值
 - [SetPlayerArmour](SetPlayerArmour): 设置玩家护甲值

@@ -33,22 +33,22 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
 **已知问题：**
 
-- 若玩家处于车辆中执行生成，会导致玩家手持瓶子异常（该问题已在 open.mp 修复）
+- 若玩家在载具中被生成，玩家会被杀死，随后重生时手持瓶子（该问题已在 open.mp 修复）。
 
 :::
 
 ## 相关函数
 
 - [IsPlayerSpawned](IsPlayerSpawned): 检测玩家是否处于生成状态
-- [SetSpawnInfo](SetSpawnInfo): 配置玩家生成参数
-- [AddPlayerClass](AddPlayerClass): 添加角色职业模板
+- [SetSpawnInfo](SetSpawnInfo): 设置玩家生成信息
+- [AddPlayerClass](AddPlayerClass): 添加职业类别
 
 ## 相关回调
 
-- [OnPlayerSpawn](../callbacks/OnPlayerSpawn): 玩家生成完成时触发
+- [OnPlayerSpawn](../callbacks/OnPlayerSpawn): 当玩家生成时调用

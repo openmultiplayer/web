@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", hours, minutes, seconds);
 printf("自1970年1月1日午夜起的秒数: %d", timestamp);
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

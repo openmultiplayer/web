@@ -15,7 +15,7 @@ tags: ["pickup"]
 | ------------------ | -------------------------------------- |
 | pickupid           | 要设置的拾取物 ID                      |
 | model              | 要设置的[模型](../resources/pickupids) |
-| bool:update = true | 是否立即全局更新拾取物（true/false）   |
+| bool:update = true | 是否为所有玩家更新拾取物（true/false） |
 
 ## 返回值
 
@@ -41,15 +41,15 @@ public OnGameModeInit()
 - [AddStaticPickup](AddStaticPickup): 添加静态拾取物
 - [DestroyPickup](DestroyPickup): 销毁拾取物
 - [IsValidPickup](IsValidPickup): 验证拾取物有效性
-- [IsPickupStreamedIn](IsPickupStreamedIn): 检测玩家是否加载了拾取物
-- [IsPickupHiddenForPlayer](IsPickupHiddenForPlayer): 检测拾取物是否对玩家隐藏
-- [SetPickupPos](SetPickupPos): 设置拾取物坐标
-- [GetPickupPos](GetPickupPos): 获取拾取物坐标
+- [IsPickupStreamedIn](IsPickupStreamedIn): 检测拾取物是否已为指定玩家流加载
+- [IsPickupHiddenForPlayer](IsPickupHiddenForPlayer): 检测拾取物是否对指定玩家隐藏
+- [SetPickupPos](SetPickupPos): 设置拾取物的位置
+- [GetPickupPos](GetPickupPos): 获取拾取物的坐标
 - [GetPickupModel](GetPickupModel): 获取拾取物模型 ID
 - [SetPickupType](SetPickupType): 设置拾取物类型
 - [GetPickupType](GetPickupType): 获取拾取物类型
-- [SetPickupVirtualWorld](SetPickupVirtualWorld): 设置拾取物虚拟世界 ID
+- [SetPickupVirtualWorld](SetPickupVirtualWorld): 设置拾取物的虚拟世界 ID
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): 获取拾取物虚拟世界 ID
-- [ShowPickupForPlayer](ShowPickupForPlayer): 对玩家显示拾取物
-- [HidePickupForPlayer](HidePickupForPlayer): 对玩家隐藏拾取物
-- [SetPickupForPlayer](SetPickupForPlayer): 为玩家单独配置拾取物属性
+- [ShowPickupForPlayer](ShowPickupForPlayer): 为指定玩家显示拾取物
+- [HidePickupForPlayer](HidePickupForPlayer): 为指定玩家隐藏拾取物
+- [SetPickupForPlayer](SetPickupForPlayer): 为指定玩家调整拾取物的模型、类型和位置

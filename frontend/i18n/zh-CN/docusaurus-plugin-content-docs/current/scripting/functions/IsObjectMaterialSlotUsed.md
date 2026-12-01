@@ -46,8 +46,8 @@ new type = IsObjectMaterialSlotUsed(objectid, 0); // 返回2
 
 ## 相关函数
 
-- [SetObjectMaterial](SetObjectMaterial): 为物体设置游戏内建材质
-- [SetObjectMaterialText](SetObjectMaterialText): 为物体设置文本材质
-- [GetObjectMaterial](GetObjectMaterial): 获取物体材质数据
-- [GetObjectMaterialText](GetObjectMaterialText): 获取物体文本材质数据
-- [IsPlayerObjectMaterialSlotUsed](IsPlayerObjectMaterialSlotUsed): 检查玩家物体材质槽位使用状态
+- [SetObjectMaterial](SetObjectMaterial): 将物体的纹理替换为游戏中其他模型的纹理
+- [SetObjectMaterialText](SetObjectMaterialText): 使用文本替换物体的材质纹理
+- [GetObjectMaterial](GetObjectMaterial): 从物体的材质索引获取材质数据
+- [GetObjectMaterialText](GetObjectMaterialText): 从物体的材质索引获取文本材质数据
+- [IsPlayerObjectMaterialSlotUsed](IsPlayerObjectMaterialSlotUsed): 检查玩家物体材质槽是否被使用

@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSirenState
 sidebar_label: GetPlayerSirenState
-description: 获取玩家车辆的警报器状态
+description: 获取玩家载具的警报器状态
 tags: ["player", "vehicle"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["player", "vehicle"]
 
 ## 描述
 
-获取玩家当前所处车辆的警报器开关状态
+获取玩家当前所处载具的警报器开关状态
 
 ## 参数
 
@@ -19,7 +19,7 @@ tags: ["player", "vehicle"]
 
 ## 返回值
 
-返回警报器状态布尔值（true=开启，false=关闭）
+返回载具警报器状态
 
 ## 示例代码
 
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new bool:sirenState = GetPlayerSirenState(playerid);
 
-        SendClientMessage(playerid, 0xFFFF00FF, "车辆警报器状态：%s", sirenState ? "开启" : "关闭");
+        SendClientMessage(playerid, 0xFFFF00FF, "载具警报器状态：%s", sirenState ? "开启" : "关闭");
         return 1;
     }
     return 0;
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置车辆警报器开关状态
-- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换车辆警报器状态
-- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测车辆警报器是否启用
-- [GetVehicleSirenState](GetVehicleSirenState): 获取车辆警报器状态（通过车辆 ID）
+- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置载具警报器状态
+- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换载具警报器状态
+- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测载具警报器是否启用
+- [GetVehicleSirenState](GetVehicleSirenState): 获取载具的警报器状态

@@ -38,4 +38,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetPlayer3DTextLabelPos](GetPlayer3DTextLabelPos): 获取玩家专属 3D 文本标签的位置坐标
+- [GetPlayer3DTextLabelPos](GetPlayer3DTextLabelPos): 获取玩家 3D 文本标签的位置坐标

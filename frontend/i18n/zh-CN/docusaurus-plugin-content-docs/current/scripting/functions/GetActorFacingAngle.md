@@ -34,4 +34,4 @@ GetActorFacingAngle(actorid, facingAngle);
 ## 相关函数
 
 - [SetActorFacingAngle](SetActorFacingAngle): 设置演员的朝向角度
-- [GetActorPos](GetActorPos): 获取演员的坐标位置
+- [GetActorPos](GetActorPos): 获取演员的位置

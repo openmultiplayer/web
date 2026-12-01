@@ -44,6 +44,6 @@ public OnGameModeInit()
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器
-- [KillTimer](KillTimer): 终止定时器运行
+- [KillTimer](KillTimer): 终止定时器
 - [IsValidTimer](IsValidTimer): 验证定时器有效性
 - [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量

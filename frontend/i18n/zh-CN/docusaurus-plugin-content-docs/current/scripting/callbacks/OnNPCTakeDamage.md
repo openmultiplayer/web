@@ -21,7 +21,11 @@ tags: ["npc", "damage"]
 
 ## 返回值
 
-返回 `false` 阻止伤害生效，或返回 `true` 允许伤害。
+**1** - 此回调不会在其他滤镜脚本中被调用。
+
+**0** - 允许在其他滤镜脚本中调用此回调。
+
+此回调始终在滤镜脚本中最先被调用，因此在滤镜脚本中返回 1 会阻止其他滤镜脚本处理此回调。
 
 ## 示例
 
@@ -43,7 +47,7 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
             }
             else
             {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d 受到玩家 %d 造成的 %.1f 点伤害（武器：%d，身体部位：%d）",
+                SendClientMessage(playerid, 0xFF8800FF, "NPC %d 受到了 %.1f 点伤害，来源玩家 %d（武器：%d，身体部位：%d）",
                     npcid, amount, issuerid, _:weaponid, bodypart);
             }
         }
@@ -52,24 +56,24 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调在伤害实际应用到 NPC 之前调用
-- 返回 `false` 将阻止伤害生效
+- 返回 `false` 并不会阻止伤害生效
 - 如果伤害不是由玩家造成的，`issuerid` 参数将为 `INVALID_PLAYER_ID`
 - 身体部位使用与 `OnPlayerTakeDamage` 相同的常量
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_GetHealth](../functions/NPC_GetHealth): 获取 NPC 的当前生命值
+- [NPC_GetHealth](../functions/NPC_GetHealth): 获取 NPC 生命值
 - [NPC_SetHealth](../functions/NPC_SetHealth): 设置 NPC 的生命值
-- [NPC_GetArmour](../functions/NPC_GetArmour): 获取 NPC 的护甲
+- [NPC_GetArmour](../functions/NPC_GetArmour): 获取 NPC 护甲
 - [NPC_SetArmour](../functions/NPC_SetArmour): 设置 NPC 的护甲
 
 ## 相关回调
 
-- [OnNPCGiveDamage](OnNPCGiveDamage): 当 NPC 对玩家造成伤害时调用
-- [OnNPCDeath](OnNPCDeath): 当 NPC 死亡时调用
-- [OnPlayerTakeDamage](OnPlayerTakeDamage): 当玩家受到伤害时调用
+- [OnNPCGiveDamage](OnNPCGiveDamage): NPC 对玩家造成伤害时调用
+- [OnNPCDeath](OnNPCDeath): NPC 死亡时调用
+- [OnPlayerTakeDamage](OnPlayerTakeDamage): 当玩家受到伤害时触发

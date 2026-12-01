@@ -50,7 +50,7 @@ public OnPlayerDeath(playerid, reason)
 
 ## 相关函数
 
-- [TextDrawHideForAll](TextDrawHideForAll): 全局隐藏文本绘图
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 对玩家显示文本绘图
-- [TextDrawShowForAll](TextDrawShowForAll): 全局显示文本绘图
-- [IsTextDrawVisibleForPlayer](IsTextDrawVisibleForPlayer): 检测文本绘图是否对玩家可见
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
+- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
+- [IsTextDrawVisibleForPlayer](IsTextDrawVisibleForPlayer): 检测文本绘图对玩家是否可见

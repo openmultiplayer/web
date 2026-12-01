@@ -37,7 +37,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -47,4 +47,4 @@ public OnPlayerObjectMoved(playerid, objectid)
 
 ## 相关函数
 
-- [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用物体与视角之间的碰撞
+- [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用相机与指定物体之间的碰撞

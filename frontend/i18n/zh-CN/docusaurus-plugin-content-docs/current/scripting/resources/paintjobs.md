@@ -1,20 +1,20 @@
 ---
-title: 车辆涂装
-sidebar_label: 车辆涂装
-description: 可应用于特定车辆的预设涂装方案。
+title: 载具涂装
+sidebar_label: 载具涂装
+description: 可应用于特定载具的预设涂装方案。
 tags: ["vehicle", "paintjob"]
 ---
 
 :::info
 
-本页面收录了所有可通过[ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob)函数使用的车辆涂装方案。  
-每个涂装条目均包含对应的车辆 ID、名称及兼容性信息。
+本页面收录了所有可通过[ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob)函数使用的载具涂装方案。  
+每个涂装条目均包含对应的载具 ID、名称及兼容性信息。
 
 :::
 
 ## 涂装数据表
 
-| 预览图                                                                              | 涂装 ID | 模型 ID | 车辆名称  | 颜色方案             | 单人模式是否可用 |
+| 预览图                                                                              | 涂装 ID | 模型 ID | 载具名称  | 颜色方案             | 单人模式是否可用 |
 | ----------------------------------------------------------------------------------- | ------- | ------- | --------- | -------------------- | ---------------- |
 | ![](https://assets.open.mp/assets/images/paintjobs/VehiclePaintjob_Camper_0.png)    | 0       | 483     | Camper    | 默认（无自定义颜色） | 否               |
 | ![](https://assets.open.mp/assets/images/paintjobs/VehiclePaintjob_Remington_0.png) | 0       | 534     | Remington | 默认（无自定义颜色） | 是               |
@@ -55,6 +55,6 @@ tags: ["vehicle", "paintjob"]
 
 ## 相关函数
 
-- [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): 更换车辆涂装
-- [ChangeVehicleColor](../functions/ChangeVehicleColor): 设置车辆颜色
-- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): 当车辆涂装被修改时触发
+- [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): 修改载具涂装样式
+- [ChangeVehicleColor](../functions/ChangeVehicleColor): 设置载具颜色
+- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): 载具涂装被更改时触发

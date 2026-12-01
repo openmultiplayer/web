@@ -72,4 +72,4 @@ public OnPlayerRequestClass(playerid, classid)
 
 ## 相关函数
 
-- [SetSpawnInfo](SetSpawnInfo): 用于修改指定玩家的重生信息
+- [SetSpawnInfo](SetSpawnInfo): 设置玩家生成信息

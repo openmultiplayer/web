@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_Create](NPC_Create): 创建新 NPC
 - [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
 - [NPC_Destroy](NPC_Destroy): 销毁 NPC
 
 ## 相关回调

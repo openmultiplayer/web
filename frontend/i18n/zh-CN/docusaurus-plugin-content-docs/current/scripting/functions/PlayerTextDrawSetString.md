@@ -28,7 +28,7 @@ new pVehicleHealthTimer[MAX_PLAYERS];
 
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
-    if (newstate == PLAYER_STATE_DRIVER) // 以驾驶员身份进入车辆
+    if (newstate == PLAYER_STATE_DRIVER) // 以驾驶员身份进入载具
     {
         pVehicleHealthTD[playerid] = CreatePlayerTextDraw(playerid, 320.0, 240.0, " ");
         PlayerTextDrawShow(playerid, pVehicleHealthTD[playerid]);
@@ -54,20 +54,20 @@ public UpdateVehicleHealthTextDraw(playerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    format(string, sizeof(string), "车辆耐久: %.0f", health);
-    PlayerTextDrawSetString(playerid, pVehicleHealthTD[playerid], string); // <<< 更新显示车辆耐久度
+    format(string, sizeof(string), "载具耐久: %.0f", health);
+    PlayerTextDrawSetString(playerid, pVehicleHealthTD[playerid], string); // <<< 更新显示载具耐久度
 
     // 专业建议：open.mp中可直接使用以下简化写法
-    PlayerTextDrawSetString(playerid, pVehicleHealthTD[playerid], "车辆耐久: %.0f", health);
+    PlayerTextDrawSetString(playerid, pVehicleHealthTD[playerid], "载具耐久: %.0f", health);
     return 1;
 }
 
 /*
-注意：本示例仅用于演示目的，实际游戏中使用需进行额外验证和错误处理
+注意：本示例仅用于演示目的，不保证在游戏内实际可用；它仅用于展示 PlayerTextDrawSetString 函数的用法。
 */
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -85,17 +85,17 @@ public UpdateVehicleHealthTextDraw(playerid)
 
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): 创建玩家文本绘图
 - [PlayerTextDrawDestroy](PlayerTextDrawDestroy): 销毁玩家文本绘图
-- [PlayerTextDrawGetString](PlayerTextDrawGetString): 获取文本内容
-- [PlayerTextDrawColor](PlayerTextDrawColor): 设置文本颜色
-- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置方框颜色
-- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置背景颜色
-- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置对齐方式
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置字体类型
-- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置字符尺寸
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): 设置文本区域尺寸
-- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换轮廓显示
-- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置阴影效果
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 启用比例缩放
-- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换方框显示
-- [PlayerTextDrawShow](PlayerTextDrawShow): 显示文本绘图
-- [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏文本绘图
+- [PlayerTextDrawGetString](PlayerTextDrawGetString): 获取玩家文本绘图的文本内容
+- [PlayerTextDrawColor](PlayerTextDrawColor): 设置玩家文本绘图的文本颜色
+- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置玩家文本绘图方框颜色
+- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置玩家文本绘图背景颜色
+- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置玩家文本绘图对齐方式
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
+- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置玩家文本绘图的字符尺寸
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): 设置玩家文本绘图方框尺寸（或 PlayerTextDrawSetSelectable 的可点击区域）
+- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换玩家文本绘图轮廓显示
+- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置玩家文本绘图的阴影
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 按比例缩放玩家文本绘图的字符间距
+- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换玩家文本绘图的方框显示
+- [PlayerTextDrawShow](PlayerTextDrawShow): 显示玩家文本绘图
+- [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏玩家文本绘图

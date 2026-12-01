@@ -44,5 +44,5 @@ new objectType = GetObjectType(playerid, playerobjectid);
 
 ## 相关函数
 
-- [CreateObject](CreateObject): 创建全局物体
-- [CreatePlayerObject](CreatePlayerObject): 创建玩家专属物体
+- [CreateObject](CreateObject): 创建物体
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体

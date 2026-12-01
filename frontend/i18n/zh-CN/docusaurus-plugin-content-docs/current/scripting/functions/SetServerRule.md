@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,4 +44,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [RemoveServerRule](RemoveServerRule): 移除服务器规则
-- [IsValidServerRule](IsValidServerRule): 检查服务器规则有效性
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性

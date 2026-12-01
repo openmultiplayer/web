@@ -1,21 +1,21 @@
 ---
 title: GetVehicleModel
 sidebar_label: GetVehicleModel
-description: 获取车辆的模型ID。
+description: 获取载具的模型ID。
 tags: ["vehicle"]
 ---
 
 ## 描述
 
-获取指定车辆的[模型 ID](../resources/vehicleid)。
+获取指定载具的[模型 ID](../resources/vehicleid)。
 
 | 参数      | 说明                  |
 | --------- | --------------------- |
-| vehicleid | 需要查询的目标车辆 ID |
+| vehicleid | 需要查询的目标载具 ID |
 
 ## 返回值
 
-返回车辆的[模型 ID](../resources/vehicleid)，若车辆不存在则返回 **0**
+返回载具的[模型 ID](../resources/vehicleid)，若载具不存在则返回 **0**
 
 ## 示例代码
 
@@ -32,11 +32,11 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## 相关函数
 
-- [GetPlayerVehicleID](GetPlayerVehicleID): 获取玩家所在车辆的 ID
-- [GetVehiclePos](GetVehiclePos): 获取车辆的坐标位置
-- [GetVehicleZAngle](GetVehicleZAngle): 获取车辆当前的水平旋转角度
-- [GetPlayerVehicleSeat](GetPlayerVehicleSeat): 检测玩家所在的车辆座位
+- [GetPlayerVehicleID](GetPlayerVehicleID): 获取玩家当前所在载具 ID
+- [GetVehiclePos](GetVehiclePos): 获取载具的位置
+- [GetVehicleZAngle](GetVehicleZAngle): 获取载具 Z 轴水平旋转角度
+- [GetPlayerVehicleSeat](GetPlayerVehicleSeat): 获取玩家所在载具座位
 
 ## 相关资源
 
-- [车辆模型 ID 对照表](../resources/vehicleid)
+- [载具模型 ID 对照表](../resources/vehicleid)

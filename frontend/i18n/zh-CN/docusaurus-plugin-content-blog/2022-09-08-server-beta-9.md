@@ -33,7 +33,7 @@ authors: potassium
 - 修复了拖车同步。
 - 修复了 `GetVehicleLastDriver`。
 - 修复了 `GetPlayerRotationQuat`。
-- 修复了车辆组件的崩溃问题。
+- 修复了载具组件的崩溃问题。
 
 ## SA:MP DL
 

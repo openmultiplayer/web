@@ -34,9 +34,9 @@ printf("版本号: %d", GetSVarInt("Version"));
 
 ## 相关函数
 
-- [GetSVarInt](GetSVarInt): 获取整型服务器变量值
-- [SetSVarString](SetSVarString): 设置字符串类型服务器变量
-- [GetSVarString](GetSVarString): 获取字符串类型服务器变量值
+- [GetSVarInt](GetSVarInt): 获取整型服务器变量
+- [SetSVarString](SetSVarString): 设置字符串型服务器变量
+- [GetSVarString](GetSVarString): 获取字符串型服务器变量
 - [SetSVarFloat](SetSVarFloat): 设置浮点型服务器变量
-- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量值
+- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量
 - [DeleteSVar](DeleteSVar): 删除服务器变量

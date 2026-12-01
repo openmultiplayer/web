@@ -30,7 +30,7 @@ GivePlayerWeapon(playerid, WEAPON_SAWEDOFF, 64); // 给予玩家短管霰弹枪�
 ## 相关函数
 
 - [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家当前手持武器
-- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前持有的武器
+- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
 - [ResetPlayerWeapons](ResetPlayerWeapons): 移除玩家所有武器
 - [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家指定武器
 

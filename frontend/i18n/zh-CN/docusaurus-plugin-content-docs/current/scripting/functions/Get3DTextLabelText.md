@@ -28,7 +28,7 @@ public OnGameModeInit()
 
     new text[16];
     Get3DTextLabelText(gMyLabel, text, sizeof(text));
-    // `文本`将显示为 '你好 世界!'
+    // `text` 的内容为 '你好 世界!'
     return 1;
 }
 ```
@@ -36,5 +36,5 @@ public OnGameModeInit()
 ## 相关函数
 
 - [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
-- [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签内容及颜色
-- [GetPlayer3DTextLabelText](GetPlayer3DTextLabelText): 获取玩家专属 3D 文本标签文字
+- [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签的文本内容与颜色
+- [GetPlayer3DTextLabelText](GetPlayer3DTextLabelText): 获取玩家 3D 文本标签的文本内容

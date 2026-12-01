@@ -47,7 +47,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,20 +65,20 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 必须在使用killerid前检查有效性：
 
 - INVALID_PLAYER_ID定义为65535
-- 若数组大小为MAX_PLAYERS（默认500），访问索引65535将导致数组越界错误
-- 可能引发OnPlayerDeath脚本崩溃（不会影响整个服务端）
+- 若数组大小仅为 MAX_PLAYERS（例如 500），访问索引 65535 将导致数组越界错误
+- 可能引发OnPlayerDeath脚本崩溃（不会影响整个脚本）
 
 :::
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerSpawn](OnPlayerSpawn)：当玩家重生时触发
+- [OnPlayerSpawn](OnPlayerSpawn)：当玩家生成时调用
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [SendDeathMessage](../functions/SendDeathMessage)：向击杀列表添加记录
 - [SetPlayerHealth](../functions/SetPlayerHealth)：设置玩家生命值

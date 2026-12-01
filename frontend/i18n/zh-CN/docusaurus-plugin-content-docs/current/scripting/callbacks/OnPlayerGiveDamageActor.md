@@ -15,7 +15,7 @@ tags: ["player", "actor"]
 | --------------- | -------------------------------------------- |
 | playerid        | 造成伤害的玩家ID                             |
 | damaged_actorid | 受到伤害的演员ID                             |
-| Float:amount    | 损失的生命值/护甲值（单位：浮点数）          |
+| Float:amount    | 损失的生命值/护甲值                          |
 | WEAPON:weaponid | 造成伤害的[武器类型](../resources/weaponids) |
 | bodypart        | 被击中的[身体部位](../resources/bodyparts)   |
 
@@ -39,13 +39,13 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
     GetPlayerName(playerid, attackerName, sizeof (attackerName));
     GetWeaponName(weaponid, weaponName, sizeof (weaponName));
 
-    format(string, sizeof(string), "%s 对演员ID %d 造成了 %.0f 点伤害，武器：%s", attackerName, damaged_actorid, amount, weaponName);
+    format(string, sizeof(string), "%s 造成了 %.0f 点伤害，目标演员 ID %d，武器：%s", attackerName, amount, damaged_actorid, weaponName);
     SendClientMessageToAll(0xFFFFFFFF, string);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -55,21 +55,21 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnActorStreamOut](OnActorStreamOut): 当演员被玩家客户端流卸载时触发
 - [OnActorStreamIn](OnActorStreamIn): 当演员被玩家客户端流加载时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [CreateActor](../functions/CreateActor): 创建演员（静态NPC）
+- [CreateActor](../functions/CreateActor): 创建演员（静态 NPC）
 - [SetActorInvulnerable](../functions/SetActorInvulnerable): 设置演员无敌状态
-- [SetActorHealth](../functions/SetActorHealth): 设置演员生命值
-- [GetActorHealth](../functions/GetActorHealth): 获取演员生命值
-- [IsActorInvulnerable](../functions/IsActorInvulnerable): 检测演员是否无敌
-- [IsValidActor](../functions/IsValidActor): 验证演员ID有效性
+- [SetActorHealth](../functions/SetActorHealth): 设置演员的生命值
+- [GetActorHealth](../functions/GetActorHealth): 获取演员的生命值
+- [IsActorInvulnerable](../functions/IsActorInvulnerable): 检测演员是否处于无敌状态
+- [IsValidActor](../functions/IsValidActor): 验证演员 ID 是否有效
 
 ## 相关资源
 

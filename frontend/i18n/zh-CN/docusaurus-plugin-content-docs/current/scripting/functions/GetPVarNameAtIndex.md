@@ -26,4 +26,3 @@ tags: ["player variable", "pvar"]
 - [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
 - [GetPVarFloat](GetPVarFloat): 获取玩家变量的浮点数值
 - [GetPVarString](GetPVarString): 获取玩家变量的字符串值
-- [GetPVarsUpperIndex](GetPVarsUpperIndex): 获取玩家变量的最大索引值

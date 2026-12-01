@@ -29,11 +29,11 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
-可通过 [config.json](../../server/config.json) 配置文件全局控制动画资源加载：
+可通过 [config.json](../../server/config.json) 配置文件全局启用或禁用缺失动画：
 
 ```json
 "use_all_animations": false,
@@ -43,10 +43,10 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [AreAllAnimationsEnabled](AreAllAnimationsEnabled): 检测是否启用了所有动画资源
-- [ApplyAnimation](ApplyAnimation): 对玩家应用动画
+- [AreAllAnimationsEnabled](AreAllAnimationsEnabled): 检测是否已启用某些版本中缺失的动画
+- [ApplyAnimation](ApplyAnimation): 为玩家应用动画效果
 - [ClearAnimations](ClearAnimations): 清除玩家当前动画
 
 ## 相关资源
 
-- [动画列表](../resources/animations)
+- [动画](../resources/animations)

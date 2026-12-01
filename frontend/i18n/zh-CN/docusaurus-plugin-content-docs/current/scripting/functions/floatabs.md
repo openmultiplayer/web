@@ -26,9 +26,3 @@ value = floatabs(47.0); // 返回47.0
 
 value = floatabs(-47.0); // 同样返回47.0
 ```
-
-## 相关函数
-
-- [float](float): 将整数转换为浮点数
-- [floatround](floatround): 对浮点数进行四舍五入取整
-- [floatsqroot](floatsqroot): 计算浮点数的平方根

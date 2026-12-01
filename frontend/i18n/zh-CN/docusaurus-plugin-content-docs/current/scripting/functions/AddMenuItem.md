@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -56,7 +56,7 @@ public OnGameModeInit()
 - [CreateMenu](CreateMenu): 创建菜单
 - [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
 - [DestroyMenu](DestroyMenu): 销毁菜单
-- [IsMenuRowDisabled](IsMenuRowDisabled): 检测菜单行是否禁用
+- [IsMenuRowDisabled](IsMenuRowDisabled): 检查菜单行是否禁用
 
 ## 相关回调
 

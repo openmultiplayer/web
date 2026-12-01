@@ -38,4 +38,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
-- [GetActorSkin](GetActorSkin): 获取演员的皮肤
+- [GetActorSkin](GetActorSkin): 获取演员皮肤 ID

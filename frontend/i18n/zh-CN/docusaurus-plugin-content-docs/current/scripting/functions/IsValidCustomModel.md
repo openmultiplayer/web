@@ -23,6 +23,6 @@ tags: ["custom model", "custom skin", "simple model"]
 
 ## 相关函数
 
-- [AddSimpleModel](AddSimpleModel): 添加新的自定义简单物体模型
-- [AddSimpleModelTimed](AddSimpleModelTimed): 添加带时限的自定义简单物体模型
-- [GetCustomModelPath](GetCustomModelPath): 获取自定义模型文件路径
+- [AddSimpleModel](AddSimpleModel): 添加一个新的自定义简单物体模型
+- [AddSimpleModelTimed](AddSimpleModelTimed): 添加一个新的自定义简单物体模型
+- [GetCustomModelPath](GetCustomModelPath): 获取自定义模型路径

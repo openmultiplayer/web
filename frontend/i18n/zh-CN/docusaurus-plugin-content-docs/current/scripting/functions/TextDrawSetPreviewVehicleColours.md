@@ -1,7 +1,7 @@
 ---
 title: TextDrawSetPreviewVehicleColours
 sidebar_label: TextDrawSetPreviewVehicleColours
-description: 当3D预览文本绘图使用车辆模型时，设置该车辆的两个颜色值。
+description: 当3D预览文本绘图使用载具模型时，设置该载具的两个颜色值。
 tags: ["textdraw"]
 ---
 
@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 ## 描述
 
-当 3D 预览文本绘图使用车辆模型时，设置该车辆的两个颜色值。
+当 3D 预览文本绘图使用载具模型时，设置该载具的两个颜色值。
 
 | 参数        | 说明                                      |
 | ----------- | ----------------------------------------- |
-| Text:textid | 已设置为显示 3D 车辆模型预览的文本绘图 ID |
+| Text:textid | 已设置为显示 3D 载具模型预览的文本绘图 ID |
 | colour1     | 要设置的主颜色 ID                         |
 | colour2     | 要设置的副颜色 ID                         |
 
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -51,9 +51,9 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 设置文本绘图的 3D 预览模型
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): 设置 3D 文本绘图预览的旋转参数
-- [TextDrawFont](TextDrawFont): 设置文本绘图的字体样式
+- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 设置文本绘图 3D 预览的模型
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): 设置 3D 模型预览文本绘图的旋转与缩放
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
 
 ## 相关回调
 

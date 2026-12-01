@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [HideGameTextForPlayer](HideGameTextForPlayer): 隐藏单个玩家的游戏文本
-- [GameTextForPlayer](GameTextForPlayer): 为玩家显示游戏文本
-- [GameTextForAll](GameTextForAll): 为所有玩家显示游戏文本
-- [TextDrawHideForAll](TextDrawHideForAll): 隐藏全服文本绘图元素
+- [HideGameTextForPlayer](HideGameTextForPlayer): 停止为玩家显示游戏文本样式
+- [GameTextForPlayer](GameTextForPlayer): 向玩家显示游戏文本
+- [GameTextForAll](GameTextForAll): 向所有玩家显示游戏文本
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

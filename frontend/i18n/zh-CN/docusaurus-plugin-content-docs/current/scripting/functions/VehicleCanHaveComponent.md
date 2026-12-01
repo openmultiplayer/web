@@ -1,7 +1,7 @@
 ---
 title: VehicleCanHaveComponent
 sidebar_label: VehicleCanHaveComponent
-description: 检测指定组件是否可合法安装在特定车辆模型上
+description: 检测指定组件是否可合法安装在特定载具模型上
 tags: ["vehicle"]
 ---
 
@@ -9,11 +9,11 @@ tags: ["vehicle"]
 
 ## 描述
 
-检测指定车辆组件是否可合法安装在特定车辆模型上。
+检测指定载具组件是否可合法安装在特定载具模型上。
 
 | 参数                                     | 说明            |
 | ---------------------------------------- | --------------- |
-| [modelid](../resources/vehicleid)        | 车辆模型 ID     |
+| [modelid](../resources/vehicleid)        | 载具模型 ID     |
 | [component](../resources/carcomponentid) | 待检测的组件 ID |
 
 ## 返回值
@@ -39,11 +39,11 @@ else
 
 ## 相关函数
 
-- [AddVehicleComponent](AddVehicleComponent): 为车辆添加组件
-- [RemoveVehicleComponent](RemoveVehicleComponent): 移除车辆组件
-- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取指定插槽组件
-- [GetVehicleComponentType](GetVehicleComponentType): 通过组件 ID 获取类型
+- [AddVehicleComponent](AddVehicleComponent): 为载具添加改装组件
+- [RemoveVehicleComponent](RemoveVehicleComponent): 移除载具组件
+- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取载具指定槽位的组件
+- [GetVehicleComponentType](GetVehicleComponentType): 通过组件 ID 获取其类型
 
 ## 相关资源
 
-- [车辆组件 ID 对照表](../resources/carcomponentid)
+- [载具组件 ID 对照表](../resources/carcomponentid)

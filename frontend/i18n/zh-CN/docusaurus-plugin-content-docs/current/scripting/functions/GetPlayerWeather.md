@@ -31,8 +31,8 @@ printf("玩家天气ID：%d", GetPlayerWeather(playerid));
 ## 相关函数
 
 - [SetPlayerWeather](SetPlayerWeather): 设置玩家独立天气
-- [SetWeather](SetWeather): 设置全局服务器天气
+- [SetWeather](SetWeather): 设置全局天气
 
 ## 相关资源
 
-- [天气 ID 列表](../resources/weatherid)
+- [天气ID](../resources/weatherid)

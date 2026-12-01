@@ -5,8 +5,6 @@ description: 检查指定物体是否处于移动状态
 tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
-
 ## 描述
 
 检测指定物体是否正在移动。
@@ -41,7 +39,7 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [StopObject](StopObject): 停止物体移动
 
 ## 相关回调

@@ -23,6 +23,14 @@ tags: ["vehicle"]
 new reactorAngle = GetVehicleHydraReactorAngle(vehicleid);
 ```
 
+## 值得了解
+
+:::note
+
+如果角度没有变化，默认值为 5000；完全抬起时为 0。其他情况下似乎会返回随机值。
+
+:::
+
 ## 相关函数
 
 - [GetPlayerHydraReactorAngle](GetPlayerHydraReactorAngle): 获取玩家九头蛇战机推进器角度

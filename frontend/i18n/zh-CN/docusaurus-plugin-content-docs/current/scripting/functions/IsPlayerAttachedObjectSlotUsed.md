@@ -52,4 +52,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
-- [GetPlayerAttachedObject](GetPlayerAttachedObject): 获取玩家附加物体数据
+- [GetPlayerAttachedObject](GetPlayerAttachedObject): 按索引获取玩家附加物体数据

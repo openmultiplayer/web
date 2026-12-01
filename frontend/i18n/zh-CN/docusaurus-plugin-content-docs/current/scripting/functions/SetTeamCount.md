@@ -7,7 +7,7 @@ tags: ["player", "team"]
 
 ## 描述
 
-此函数用于设置游戏模式中使用的队伍数量。虽然无实际效果，但可用于优化内部队伍管理机制。应仅在 OnGameModeInit 回调函数中使用。**重要提示**：可传入任意数值（如 20 亿），此函数不会产生任何实际影响。
+此函数用于设置游戏模式中使用的队伍数量。它没有明显的用途，但可用于标明队伍数量，以便进行更有效的内部处理。应仅在 OnGameModeInit 回调函数中使用。**重要提示**：可传入任意数值（如 20 亿），此函数不会产生任何实际影响。
 
 | 参数  | 说明                 |
 | ----- | -------------------- |
@@ -30,5 +30,5 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetPlayerTeam](GetPlayerTeam): 检查玩家所在队伍
-- [SetPlayerTeam](SetPlayerTeam): 设置玩家所属队伍
+- [GetPlayerTeam](GetPlayerTeam): 获取玩家当前所属队伍
+- [SetPlayerTeam](SetPlayerTeam): 设置玩家队伍

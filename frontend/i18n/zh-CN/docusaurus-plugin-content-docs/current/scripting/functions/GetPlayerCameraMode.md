@@ -35,11 +35,11 @@ public OnPlayerText(playerid, text[])
 
 ## 相关函数
 
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角位置
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量
-- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角位置
-- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角焦点
-- [SetCameraBehindPlayer](SetCameraBehindPlayer): 重置玩家视角至背后
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
+- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角的观察点
+- [SetCameraBehindPlayer](SetCameraBehindPlayer): 将视角重置至玩家身后视角
 
 ## 相关资源
 

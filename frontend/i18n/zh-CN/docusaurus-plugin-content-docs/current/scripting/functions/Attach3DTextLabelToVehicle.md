@@ -1,21 +1,21 @@
 ---
 title: Attach3DTextLabelToVehicle
 sidebar_label: Attach3DTextLabelToVehicle
-description: 将3D文本标签附加到指定车辆上。
+description: 将3D文本标签附加到指定载具上。
 tags: ["vehicle", "3dtextlabel"]
 ---
 
 ## 描述
 
-将 3D 文本标签附加到指定车辆上。
+将 3D 文本标签附加到指定载具上。
 
 | 参数          | 说明                                                    |
 | ------------- | ------------------------------------------------------- |
 | Text3D:textid | 要附加的 3D 文本标签 ID                                 |
-| parentid      | 要附加的车辆 ID                                         |
-| Float:offsetX | 车辆坐标的 X 轴偏移量（原点为车辆坐标 `0.0, 0.0, 0.0`） |
-| Float:offsetY | 车辆坐标的 Y 轴偏移量（原点为车辆坐标 `0.0, 0.0, 0.0`） |
-| Float:offsetZ | 车辆坐标的 Z 轴偏移量（原点为车辆坐标 `0.0, 0.0, 0.0`） |
+| parentid      | 要附加的载具 ID                                         |
+| Float:offsetX | 载具坐标的 X 轴偏移量（原点为载具坐标 `0.0, 0.0, 0.0`） |
+| Float:offsetY | 载具坐标的 Y 轴偏移量（原点为载具坐标 `0.0, 0.0, 0.0`） |
+| Float:offsetZ | 载具坐标的 Z 轴偏移量（原点为载具坐标 `0.0, 0.0, 0.0`） |
 
 ## 返回值
 
@@ -45,10 +45,10 @@ public OnGameModeExit()
 
 ## 相关函数
 
-- [Create3DTextLabel](Create3DTextLabel): 创建一个 3D 文本标签
+- [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
 - [Delete3DTextLabel](Delete3DTextLabel): 删除 3D 文本标签
-- [Get3DTextLabelAttachedData](Get3DTextLabelAttachedData): 获取已附加的 3D 文本标签数据
-- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 将 3D 文本标签附加到玩家
+- [Get3DTextLabelAttachedData](Get3DTextLabelAttachedData): 获取 3D 文本标签的附加数据
+- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 将 3D 文本标签附加到玩家身上
 - [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签的文本内容
 - [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
 - [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): 删除玩家的 3D 文本标签

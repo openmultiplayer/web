@@ -60,13 +60,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家帮派区域
 - [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
 - [PlayerGangZoneShow](PlayerGangZoneShow): 显示玩家帮派区域
-- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏玩家帮派区域
-- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动玩家帮派区域闪烁
-- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止玩家帮派区域闪烁
-- [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取玩家帮派区域闪烁颜色
-- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域颜色
-- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域坐标（以 minX, minY, maxX, maxY 表示）
-- [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证玩家帮派区域有效性
-- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在帮派区域内
-- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测玩家帮派区域是否在闪烁
-- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用玩家进出区域时的回调
+- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏帮派区域
+- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动闪烁效果
+- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁
+- [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色值
+- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域的颜色
+- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
+- [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证区域有效性
+- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
+- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测区域闪烁状态
+- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用区域进出回调检测

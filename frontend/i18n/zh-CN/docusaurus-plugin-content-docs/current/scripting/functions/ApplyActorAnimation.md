@@ -9,12 +9,12 @@ tags: ["actor", "animation"]
 
 ## 描述
 
-为游戏中的 NPC 演员应用指定的动画效果。
+为游戏世界中的演员应用指定的动画效果。
 
 | 参数                     | 说明                                                                                                   |
 | ------------------------ | ------------------------------------------------------------------------------------------------------ |
 | actorid                  | 要应用动画的演员 ID                                                                                    |
-| const animationLibrary[] | [动画资源库](../resources/animations)名称                                                              |
+| const animationLibrary[] | [动画资源库](../resources/animations)                                                                  |
 | const animationName[]    | [动画](../resources/animations)名称（需在指定资源库中存在）                                            |
 | float:delta              | 动画播放速度（建议使用 4.1）                                                                           |
 | bool:loop                | 是否循环播放：**true** 循环播放，**false** 单次播放                                                    |
@@ -25,7 +25,7 @@ tags: ["actor", "animation"]
 
 ## 返回值
 
-**true** - 动画应用成功
+**true** - 函数执行成功
 
 **false** - 执行失败（演员不存在）
 
@@ -51,11 +51,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-必须通过 ApplyAnimation 为玩家预加载动画资源库，否则演员动画将在下次执行时生效
+必须通过 ApplyAnimation 为该演员将要对其播放动画的玩家（而不是演员本身）预加载动画资源库，否则演员动画要等到再次执行该函数时才会生效
 
 :::
 

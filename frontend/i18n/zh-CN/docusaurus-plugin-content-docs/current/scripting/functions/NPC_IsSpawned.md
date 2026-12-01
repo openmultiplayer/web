@@ -42,18 +42,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 这与 [NPC_IsValid](NPC_IsValid) 不同，后者检查 NPC 是否存在
 
 ## 相关函数
 
-- [NPC_Spawn](NPC_Spawn): 生成 NPC
-- [NPC_Respawn](NPC_Respawn): 重新生成 NPC
-- [NPC_IsValid](NPC_IsValid): 检查 NPC 是否有效
+- [NPC_Spawn](NPC_Spawn): 在游戏世界中生成 NPC
+- [NPC_Respawn](NPC_Respawn): 重生 NPC
+- [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): 当 NPC 生成时被调用
-- [OnNPCRespawn](../callbacks/OnNPCRespawn): 当 NPC 重新生成时被调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用
+- [OnNPCRespawn](../callbacks/OnNPCRespawn): 当 NPC 重生时调用

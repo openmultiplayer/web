@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 启用时，NPC 会在弹匣空了时自动换弹
 - 禁用时，NPC 不会换弹，最终会耗尽弹匣中的弹药
@@ -56,4 +56,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): NPC 武器状态改变时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

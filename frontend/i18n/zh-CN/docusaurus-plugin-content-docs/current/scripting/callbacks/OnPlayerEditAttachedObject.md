@@ -89,26 +89,17 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## 须知
+## 值得了解
 
-:::tip
+:::warning
 
-使用[SetPlayerAttachedObject](../functions/SetPlayerAttachedObject)可还原附加物体的原始参数
+如果响应为 `0`（已取消），应丢弃此次编辑。必须在调用 [EditAttachedObject](../functions/EditAttachedObject) **之前**将偏移量等数据保存到数组中。
 
 :::
 
-## 相关回调
-
-以下回调可能与当前回调存在关联：
-
-- [OnPlayerEditObject](OnPlayerEditObject)：当玩家结束普通物体编辑时触发
-- [OnPlayerSelectObject](OnPlayerSelectObject)：当玩家通过[SelectObject](../functions/SelectObject)选择物体后触发
-
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [EditAttachedObject](../functions/EditAttachedObject)：进入附加物体编辑模式
-- [SetPlayerAttachedObject](../functions/SetPlayerAttachedObject)：为玩家附加物体
-- [RemovePlayerAttachedObject](../functions/RemovePlayerAttachedObject)：移除玩家的附加物体
-- [CancelEdit](../functions/CancelEdit)：取消物体编辑
+- [EditAttachedObject](../functions/EditAttachedObject): 编辑附加物体
+- [SetPlayerAttachedObject](../functions/SetPlayerAttachedObject): 为玩家附加物体

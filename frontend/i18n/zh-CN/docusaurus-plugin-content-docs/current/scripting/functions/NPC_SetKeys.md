@@ -49,14 +49,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         while (cmdtext[idx] != ' ' && cmdtext[idx] != '\0') idx++;
         while (cmdtext[idx] == ' ') idx++;
 
-        // 如果存在，向上解析
+        // 如果存在，解析 updown
         if (cmdtext[idx] != '\0')
         {
             updown = strval(cmdtext[idx]);
             while (cmdtext[idx] != ' ' && cmdtext[idx] != '\0') idx++;
             while (cmdtext[idx] == ' ') idx++;
 
-            // 如果存在，向右解析
+            // 如果存在，解析 leftright
             if (cmdtext[idx] != '\0')
             {
                 leftright = strval(cmdtext[idx]);
@@ -72,17 +72,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 按键影响 NPC 在车辆内和步行时的行为
+- 按键影响 NPC 在载具内和步行时的行为
 - 使用 NPC_GetKeys 检查当前按键状态
 - 按键状态会持续到被更改或 NPC 状态重置
 
 ## 相关函数
 
 - [NPC_GetKeys](NPC_GetKeys): 获取 NPC 的按键状态
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [NPC_Move](NPC_Move): 让 NPC 移动到位置
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 - [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
 
 ## 相关资源

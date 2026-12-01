@@ -30,5 +30,5 @@ tags: ["gangzone"]
 - [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
 - [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
-- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家的闪烁
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家的闪烁
+- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家闪烁

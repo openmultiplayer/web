@@ -9,9 +9,9 @@ tags: ["chat"]
 
 设置全局聊天信息的可见范围。只有在该距离范围内的玩家才能看到彼此的聊天信息，同时该距离也影响小地图上玩家图标的可见范围。
 
-| 参数             | 说明                               |
-| ---------------- | ---------------------------------- |
-| Float:chatRadius | 聊天信息的可见范围半径（单位：米） |
+| 参数             | 说明                   |
+| ---------------- | ---------------------- |
+| Float:chatRadius | 聊天信息的可见范围半径 |
 
 ## 返回值
 
@@ -30,9 +30,9 @@ public OnGameModeInit()
 ## 相关函数
 
 - [SetNameTagDrawDistance](SetNameTagDrawDistance): 设置玩家名牌的可见距离
-- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 定向发送玩家聊天信息
-- [SendPlayerMessageToAll](SendPlayerMessageToAll): 全局发送玩家聊天信息
+- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 向指定玩家发送玩家消息
+- [SendPlayerMessageToAll](SendPlayerMessageToAll): 模拟玩家发送全服消息
 
 ## 相关回调
 
-- [OnPlayerText](../callbacks/OnPlayerText): 玩家发送聊天信息时触发
+- [OnPlayerText](../callbacks/OnPlayerText): 当玩家发送聊天消息时触发

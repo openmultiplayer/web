@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -54,9 +54,9 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [PlayerTextDrawGetPreviewModel](PlayerTextDrawGetPreviewModel): 获取 3D 预览玩家文本绘图的模型 ID
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 预览模型的旋转角度
-- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): 设置 3D 预览车辆的配色
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体类型
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 玩家文本绘图的预览旋转角度
+- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): 设置玩家文本绘图 3D 预览的载具配色
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
 
 ## 相关回调
 

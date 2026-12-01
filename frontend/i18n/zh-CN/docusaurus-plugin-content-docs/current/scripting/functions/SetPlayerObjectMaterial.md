@@ -1,13 +1,13 @@
 ---
 title: SetPlayerObjectMaterial
 sidebar_label: SetPlayerObjectMaterial
-description: 替换玩家专属物体的纹理为游戏内其他模型的纹理
+description: 替换玩家物体的纹理为游戏内其他模型的纹理
 tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述
 
-将玩家专属物体的纹理替换为游戏内其他模型的纹理
+将玩家物体的纹理替换为游戏内其他模型的纹理
 
 | 参数                   | 说明                                                                               |
 | ---------------------- | ---------------------------------------------------------------------------------- |
@@ -37,14 +37,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         GetPlayerPos(playerid, x, y, z);
         myObject = CreatePlayerObject(playerid, 19371, x, y, z + 0.5, 0.0, 0.0, 0.0, 300.0);
         SetPlayerObjectMaterial(playerid, myObject, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
-        // 将玩家专属物体的纹理替换为模型19341的纹理
+        // 将玩家物体的纹理替换为模型19341的纹理
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetObjectMaterial](SetObjectMaterial): 替换全局物体的纹理
+- [SetObjectMaterial](SetObjectMaterial): 将物体的纹理替换为游戏中其他模型的纹理
 
 ## 高级地图编辑器
 

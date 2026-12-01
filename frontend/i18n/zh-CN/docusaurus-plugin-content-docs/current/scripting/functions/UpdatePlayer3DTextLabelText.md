@@ -9,19 +9,19 @@ tags: ["player", "3dtextlabel"]
 
 更新指定玩家 3D 文本标签的文本内容及颜色。
 
-| 参数                | 说明                                         |
-| ------------------- | -------------------------------------------- |
-| playerid            | 创建该 3D 文本标签的玩家 ID                  |
-| PlayerText3D:textid | 需要更新的 3D 文本标签 ID                    |
-| colour              | 3D 文本标签的新颜色值（十六进制格式）        |
-| const text[]        | 3D 文本标签的新文本内容                      |
-| OPEN_MP_TAGS:...    | 用于格式化文本的可变参数（类似 printf 语法） |
+| 参数                | 说明                                  |
+| ------------------- | ------------------------------------- |
+| playerid            | 创建该 3D 文本标签的玩家 ID           |
+| PlayerText3D:textid | 需要更新的 3D 文本标签 ID             |
+| colour              | 3D 文本标签的新颜色值（十六进制格式） |
+| const text[]        | 3D 文本标签的新文本内容               |
+| OPEN_MP_TAGS:...    | 不定数量的任意标签参数                |
 
 ## 返回值
 
 此函数不返回特定值。
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -31,8 +31,8 @@ tags: ["player", "3dtextlabel"]
 
 ## 相关函数
 
-- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为指定玩家创建 3D 文本标签
+- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
 - [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): 删除玩家的 3D 文本标签
 - [GetPlayer3DTextLabelText](GetPlayer3DTextLabelText): 获取玩家 3D 文本标签的文本内容
 - [GetPlayer3DTextLabelColour](GetPlayer3DTextLabelColour): 获取玩家 3D 文本标签的颜色值
-- [Update3DTextLabelText](Update3DTextLabelText): 更新全局 3D 文本标签的显示内容
+- [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签的文本内容

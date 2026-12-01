@@ -32,4 +32,4 @@ new colour = Get3DTextLabelColour(gMyLabel);
 
 ## 相关函数
 
-- [GetPlayer3DTextLabelColour](GetPlayer3DTextLabelColour): 获取玩家专属 3D 文本标签颜色
+- [GetPlayer3DTextLabelColour](GetPlayer3DTextLabelColour): 获取玩家 3D 文本标签的颜色值

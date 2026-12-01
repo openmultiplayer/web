@@ -12,7 +12,7 @@ tags: ["player"]
 | 参数      | 说明                                                                                              |
 | --------- | ------------------------------------------------------------------------------------------------- |
 | playerid  | 接收犯罪报告的玩家 ID                                                                             |
-| suspectid | 被通缉的嫌疑玩家 ID                                                                               |
+| suspectid | 将在犯罪报告中描述的嫌疑玩家 ID                                                                   |
 | crime     | [犯罪类型 ID](../resources/crimelist)，将转换为 10-code 警用代码（例如传入 16 将播放"10-16"代码） |
 
 ## 返回值
@@ -43,4 +43,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关资源
 
-- [犯罪类型 ID 对照表](../resources/crimelist)
+- [犯罪清单](../resources/crimelist)

@@ -25,13 +25,13 @@ public OnGameModeInit()
     new queryEnabled = GetConsoleVarAsBool("enable_query");
     if (!queryEnabled)
     {
-        print("警告：查询功能已禁用，服务器将不会显示在服务器列表中。");
+        print("警告：查询功能已禁用，服务器将在服务器浏览器中显示为离线。");
     }
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

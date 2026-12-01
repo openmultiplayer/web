@@ -5,7 +5,7 @@ description: 基础脚本用于扩展玩家颜色库
 tags: ["tutorial", "player", "color"]
 ---
 
-本教程需配合「[GetPlayerColor](../scripting/functions/GetPlayerColor)」使用，适用于在玩家连接时调用「[SetPlayerColor](../scripting/functions/SetPlayerColor)」的脚本。
+本教程需配合「[GetPlayerColor](../scripting/functions/GetPlayerColor)」使用，适用于在玩家连接时未调用「[SetPlayerColor](../scripting/functions/SetPlayerColor)」的脚本。
 
 ```pawn
 new PlayerColors[] = {

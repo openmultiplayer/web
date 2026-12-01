@@ -25,7 +25,7 @@ tags: ["player", "menu"]
 new Menu:currentMenu = GetPlayerMenu(playerid); // 将玩家当前菜单存入'currentMenu'变量
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -37,11 +37,11 @@ new Menu:currentMenu = GetPlayerMenu(playerid); // 将玩家当前菜单存入'c
 
 - [ShowMenuForPlayer](ShowMenuForPlayer): 为玩家显示菜单
 - [HideMenuForPlayer](HideMenuForPlayer): 隐藏玩家的菜单
-- [CreateMenu](CreateMenu): 创建新菜单
+- [CreateMenu](CreateMenu): 创建菜单
 - [DestroyMenu](DestroyMenu): 销毁菜单
-- [AddMenuItem](AddMenuItem): 添加菜单项
+- [AddMenuItem](AddMenuItem): 为菜单添加项目
 
 ## 相关回调
 
-- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 当玩家选择菜单项时触发
+- [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): 当玩家选择菜单行时触发
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): 当玩家退出菜单时触发

@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -49,12 +49,12 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [CreatePickup](CreatePickup): 创建可追踪的拾取物
+- [CreatePickup](CreatePickup): 创建拾取物
 - [DestroyPickup](DestroyPickup): 销毁拾取物
 
 ## 相关回调
 
-- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取拾取物时调用
+- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取物品时触发
 
 ## 相关资源
 

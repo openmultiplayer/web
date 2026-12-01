@@ -9,7 +9,7 @@ tags: ["chat"]
 
 ## 描述
 
-检测当前聊天文本过滤功能是否处于激活状态
+检测当前聊天输入过滤功能是否处于激活状态
 
 ## 返回值
 
@@ -25,4 +25,4 @@ printf("聊天输入过滤器状态：%s", ChatTextReplacementToggled() ? "启�
 
 ## 相关函数
 
-- [ToggleChatTextReplacement](ToggleChatTextReplacement): 切换聊天文本过滤功能开关
+- [ToggleChatTextReplacement](ToggleChatTextReplacement): 切换聊天过滤器状态

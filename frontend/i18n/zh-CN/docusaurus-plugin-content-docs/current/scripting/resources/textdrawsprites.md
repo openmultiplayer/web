@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 :::info
 
-以下列表示可应用于（玩家）文本绘（使用[字体](../functions/TextDrawFont)ID 4）并向玩家展示的精灵图。要使用某个精灵图，必须将文本绘的[text](../functions/TextDrawCreate)属性设置为特定格式：`library:texture`。无需添加`.txd`扩展名。当前仅支持`SA Dir/models/txd/`和`SA Dir/SAMP/`目录下的库。
+以下列表示可应用于（玩家）文本绘图（使用[字体](../functions/TextDrawFont)ID 4）并向玩家展示的精灵图。要使用某个精灵图，必须将文本绘图的[text](../functions/TextDrawCreate)属性设置为特定格式：`library:texture`。无需添加`.txd`扩展名。当前仅支持`SA Dir/models/txd/`和`SA Dir/SAMP/`目录下的库。
 
 :::
 

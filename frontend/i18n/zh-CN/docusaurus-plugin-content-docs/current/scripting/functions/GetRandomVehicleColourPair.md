@@ -1,7 +1,7 @@
 ---
 title: GetRandomVehicleColourPair
 sidebar_label: GetRandomVehicleColourPair
-description: 获取指定车辆模型的有效随机颜色索引组合
+description: 获取指定载具模型的有效随机颜色索引组合
 tags: ["vehicle"]
 ---
 
@@ -9,13 +9,13 @@ tags: ["vehicle"]
 
 ## 描述
 
-获取指定车辆模型的有效随机颜色索引组合
+获取指定载具模型的有效随机颜色索引组合
 
 ## 参数说明
 
 | 参数         | 说明                                         |
 | ------------ | -------------------------------------------- |
-| modelid      | [车辆模型 ID](../resources/vehicleid)        |
+| modelid      | [载具模型 ID](../resources/vehicleid)        |
 | &colour1     | 存储主颜色索引的变量（引用传递）             |
 | &colour2     | 存储副颜色索引的变量（引用传递）             |
 | &colour3 = 0 | 存储第三颜色索引的变量（可选参数，引用传递） |
@@ -35,4 +35,4 @@ GetRandomVehicleColourPair(560, colour1, colour2);
 ## 相关函数
 
 - [VehicleColourIndexToColour](VehicleColourIndexToColour): 将颜色索引转换为 HEX 颜色值（RGBA 格式）
-- [GetVehicleColours](GetVehicleColours): 获取车辆当前颜色配置
+- [GetVehicleColours](GetVehicleColours): 获取载具颜色配置

@@ -24,7 +24,7 @@ new serverPort = GetConsoleVarAsInt("network.port");
 printf("服务器端口号: %i", serverPort);  // 输出整型端口数值
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

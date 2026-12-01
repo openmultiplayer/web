@@ -1,7 +1,7 @@
 ---
 title: IsPlayerCheckpointActive
 sidebar_label: IsPlayerCheckpointActive
-description: 检查玩家当前是否显示检查点
+description: 检查玩家当前是否有可见检查点
 tags: ["player", "checkpoint"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["player", "checkpoint"]
 
 ## 描述
 
-检测玩家当前是否显示常规检查点。
+检查玩家当前是否有可见检查点。
 
 | 参数     | 说明              |
 | -------- | ----------------- |
@@ -34,6 +34,6 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建常规检查点
-- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检查玩家是否处于检查点范围内
+- [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建检查点
+- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检测玩家是否在检查点内
 - [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): 检查玩家当前是否显示竞速检查点

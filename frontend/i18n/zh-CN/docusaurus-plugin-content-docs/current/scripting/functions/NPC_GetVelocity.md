@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -56,10 +56,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetVelocity](NPC_SetVelocity): 设置 NPC 速度
+- [NPC_SetVelocity](NPC_SetVelocity): 设置 NPC 的速度
 - [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
 - [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时被调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

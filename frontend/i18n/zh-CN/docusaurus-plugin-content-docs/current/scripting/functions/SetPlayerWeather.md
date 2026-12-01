@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -45,8 +45,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [GetPlayerWeather](GetPlayerWeather): 获取玩家的天气
 - [SetWeather](SetWeather): 设置全局天气
-- [SetGravity](SetGravity): 设置全局重力
+- [SetGravity](SetGravity): 设置全局重力值
 
 ## 相关资源
 
-- [天气 ID 列表](../resources/weatherid)
+- [天气ID](../resources/weatherid)

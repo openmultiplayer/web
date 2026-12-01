@@ -50,14 +50,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new linkid = strval(cmdtext[idx]);
 
         NPC_ChangeNode(npcid, nodeid, linkid);
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 通过链接 %d 更改为节点 %d", npcid, nodeid, linkid);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 更改为节点 %d，通过链接 %d", npcid, nodeid, linkid);
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 必须当前正在播放节点才能更改
 - 目标节点必须先使用 `NPC_OpenNode` 打开
@@ -66,12 +66,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_PlayNode](NPC_PlayNode): 开始播放节点
-- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止播放当前节点
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
+- [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止 NPC 节点导航
 - [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
-- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查 NPC 是否正在播放节点
+- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 
 ## 相关回调
 
-- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 更改节点时调用
-- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): 当 NPC 完成节点时调用
+- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 尝试切换节点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用

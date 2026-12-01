@@ -9,7 +9,7 @@ tags: ["player"]
 
 ## 描述
 
-获取玩家“冲浪”时的坐标偏移量参数。
+获取玩家“冲浪”时的坐标偏移量。
 
 | 参数           | 说明                                      |
 | -------------- | ----------------------------------------- |
@@ -42,4 +42,4 @@ if (surfingVehicleId != INVALID_VEHICLE_ID)
 ## 相关函数
 
 - [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): 获取玩家正在“冲浪”的物体 ID
-- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的车辆 ID
+- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的载具 ID

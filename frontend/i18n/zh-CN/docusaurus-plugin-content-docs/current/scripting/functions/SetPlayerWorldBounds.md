@@ -43,7 +43,7 @@ public OnPlayerSpawn(playerid)
                (南)
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

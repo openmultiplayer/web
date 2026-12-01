@@ -33,14 +33,14 @@ public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerStateChange](OnPlayerStateChange): 当玩家状态改变时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [SetPlayerInterior](../functions/SetPlayerInterior): 设置玩家室内区域
-- [GetPlayerInterior](../functions/GetPlayerInterior): 获取玩家当前室内区域
-- [LinkVehicleToInterior](../functions/LinkVehicleToInterior): 设置车辆关联的室内区域
+- [SetPlayerInterior](../functions/SetPlayerInterior): 设置玩家的室内场景
+- [GetPlayerInterior](../functions/GetPlayerInterior): 获取玩家当前室内场景
+- [LinkVehicleToInterior](../functions/LinkVehicleToInterior): 将载具链接到指定室内空间

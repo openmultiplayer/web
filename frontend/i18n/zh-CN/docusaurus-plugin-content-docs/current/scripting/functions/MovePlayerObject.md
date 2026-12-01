@@ -1,13 +1,13 @@
 ---
 title: MovePlayerObject
 sidebar_label: MovePlayerObject
-description: 以指定速度移动玩家专属物体
+description: 以指定速度移动玩家物体
 tags: ["player"]
 ---
 
 ## 描述
 
-用于移动[玩家专属物体](CreatePlayerObject)并支持旋转的函数。玩家/车辆将在物体移动时附着其上
+以指定速度移动[玩家物体](CreatePlayerObject)，也支持旋转。玩家/载具会站在移动中的物体上随其移动（surf）。
 
 | 参数            | 说明                      |
 | --------------- | ------------------------- |
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -49,24 +49,24 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [CreatePlayerObject](CreatePlayerObject): 创建玩家专属物体
-- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家专属物体
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体
+- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体
 - [IsValidPlayerObject](IsValidPlayerObject): 验证玩家物体有效性
 - [StopPlayerObject](StopPlayerObject): 停止玩家物体移动
 - [IsObjectMoving](IsObjectMoving): 检测物体是否移动
-- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体位置
+- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体的位置
 - [SetPlayerObjectRot](SetPlayerObjectRot): 设置玩家物体旋转
-- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体坐标
+- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体的位置
 - [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转角度
-- [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 附加物体到其他玩家
-- [CreateObject](CreateObject): 创建全局物体
-- [DestroyObject](DestroyObject): 销毁全局物体
-- [IsValidObject](IsValidObject): 验证全局物体有效性
-- [MoveObject](MoveObject): 移动全局物体
-- [StopObject](StopObject): 停止全局物体移动
-- [IsPlayerObjectMoving](IsPlayerObjectMoving): 检测玩家物体移动状态
-- [SetObjectPos](SetObjectPos): 设置全局物体位置
-- [SetObjectRot](SetObjectRot): 设置全局物体旋转
-- [GetObjectPos](GetObjectPos): 获取全局物体坐标
-- [GetObjectRot](GetObjectRot): 获取全局物体旋转角度
-- [AttachObjectToPlayer](AttachObjectToPlayer): 附加全局物体到玩家
+- [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 将玩家物体附加到玩家
+- [CreateObject](CreateObject): 创建物体
+- [DestroyObject](DestroyObject): 销毁物体
+- [IsValidObject](IsValidObject): 验证物体有效性
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
+- [StopObject](StopObject): 停止物体移动
+- [IsPlayerObjectMoving](IsPlayerObjectMoving): 检测玩家物体是否在移动中
+- [SetObjectPos](SetObjectPos): 设置物体的位置
+- [SetObjectRot](SetObjectRot): 设置物体旋转
+- [GetObjectPos](GetObjectPos): 获取物体的位置
+- [GetObjectRot](GetObjectRot): 获取物体旋转角度
+- [AttachObjectToPlayer](AttachObjectToPlayer): 将物体附加到玩家

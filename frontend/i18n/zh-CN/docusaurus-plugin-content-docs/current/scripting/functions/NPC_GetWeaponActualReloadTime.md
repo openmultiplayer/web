@@ -37,14 +37,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new weapon = NPC_GetWeapon(npcid);
         new reloadtime = NPC_GetWeaponActualReloadTime(npcid, WEAPON:weapon);
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 武器实际装弹时间: %d 毫秒", npcid, reloadtime);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 武器实际换弹时间: %d 毫秒", npcid, reloadtime);
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回武器的原始游戏换弹时间
 - 这与使用`NPC_SetWeaponReloadTime`设置的自定义换弹时间不同
@@ -57,4 +57,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

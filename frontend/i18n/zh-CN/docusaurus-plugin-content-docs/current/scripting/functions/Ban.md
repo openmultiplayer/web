@@ -13,7 +13,7 @@ tags: ["player", "administration"]
 
 使用[BanEx](BanEx)可以指定封禁原因。
 
-可通过 [RCON](../../server/RemoteConsole) 命令`banip`和`unbanip`管理 IP 封禁（需配合[SendRconCommand](SendRconCommand)使用）。
+可通过 [RCON](../../server/RemoteConsole) 命令`banip`和`unbanip`管理 IP 封禁（见[SendRconCommand](SendRconCommand)）。
 
 | 参数     | 说明            |
 | -------- | --------------- |
@@ -23,7 +23,7 @@ tags: ["player", "administration"]
 
 此函数不返回特定值。
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -65,5 +65,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [BanEx](BanEx): 封禁玩家并指定原因
 - [Kick](Kick): 踢出服务器
-- [BlockIpAddress](BlockIpAddress): 临时封禁 IP 地址
-- [UnBlockIpAddress](UnBlockIpAddress): 解除 IP 封禁
+- [BlockIpAddress](BlockIpAddress): 阻止指定IP地址在指定时间内连接服务器
+- [UnBlockIpAddress](UnBlockIpAddress): 解除先前被阻止的 IP 地址

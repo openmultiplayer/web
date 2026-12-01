@@ -84,7 +84,7 @@ public CheckPathProgress(playerid)
 
 ```
 
-## 须知
+## 值得了解
 
 - 如果 NPC 没有沿路径移动，返回-1
 - 这表示 NPC 当前正移动到的点
@@ -94,7 +94,7 @@ public CheckPathProgress(playerid)
 - [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
 - [NPC_CreatePath](NPC_CreatePath): 创建新路径
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
-- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的总点数
+- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 
 ## 相关回调
 

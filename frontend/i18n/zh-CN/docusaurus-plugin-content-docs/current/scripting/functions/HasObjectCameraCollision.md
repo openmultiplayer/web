@@ -37,4 +37,4 @@ else
 ## 相关函数
 
 - [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用玩家视角与指定物体的碰撞检测
-- [HasPlayerObjectCameraCollision](HasPlayerObjectCameraCollision): 检查玩家私有物体是否启用了视角碰撞功能
+- [HasPlayerObjectCameraCollision](HasPlayerObjectCameraCollision): 检查玩家物体是否启用了视角碰撞功能

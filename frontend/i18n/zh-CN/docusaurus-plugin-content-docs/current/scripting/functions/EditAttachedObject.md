@@ -40,7 +40,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
+
+:::note
+
+编辑模式下有 7 个可点击按钮。三个标有 X/Y/Z 的单个图标可以拖动，用于编辑位置/旋转/缩放。同一排的四个按钮用于选择编辑模式并保存：移动、旋转、缩放和保存。点击「保存」会调用 [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject)。
+
+:::
 
 :::tip
 
@@ -50,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-玩家可缩放物体至极大或负值尺寸，应通过 [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject) 回调设置缩放值限制或中止非法操作
+玩家可缩放物体至极大或负值尺寸，应通过 [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject) 回调设置限制，以便中止编辑或截断缩放值
 
 :::
 
@@ -58,9 +64,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
-- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查指定槽位是否已被占用
-- [EditObject](EditObject): 编辑全局物体
-- [EditPlayerObject](EditPlayerObject): 编辑玩家专属物体
+- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体
+- [EditObject](EditObject): 编辑物体
+- [EditPlayerObject](EditPlayerObject): 编辑玩家物体
 - [SelectObject](SelectObject): 选择物体
 - [CancelEdit](CancelEdit): 取消编辑操作
 

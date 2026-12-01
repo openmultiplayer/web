@@ -20,11 +20,11 @@ tags: ["class"]
 | &Float:spawnY   | 存储出生点 Y 坐标的浮点变量（通过引用传递） |
 | &Float:spawnZ   | 存储出生点 Z 坐标的浮点变量（通过引用传递） |
 | &Float:angle    | 存储出生朝向角度的浮点变量（通过引用传递）  |
-| &WEAPON:weapon1 | 存储第一主武器的变量（通过引用传递）        |
+| &WEAPON:weapon1 | 存储第一把武器的变量（通过引用传递）        |
 | &ammo1          | 存储第一武器弹药的变量（通过引用传递）      |
-| &WEAPON:weapon2 | 存储第二主武器的变量（通过引用传递）        |
+| &WEAPON:weapon2 | 存储第二把武器的变量（通过引用传递）        |
 | &ammo2          | 存储第二武器弹药的变量（通过引用传递）      |
-| &WEAPON:weapon3 | 存储第三主武器的变量（通过引用传递）        |
+| &WEAPON:weapon3 | 存储第三把武器的变量（通过引用传递）        |
 | &ammo3          | 存储第三武器弹药的变量（通过引用传递）      |
 
 ## 示例代码
@@ -65,6 +65,6 @@ printf("[职业ID %d 配置详情]\n\
 
 ## 相关函数
 
-- [AddPlayerClass](AddPlayerClass): 添加基础职业配置
-- [AddPlayerClassEx](AddPlayerClassEx): 添加带默认队伍的扩展职业配置
-- [GetAvailableClasses](GetAvailableClasses): 获取已定义的职业总数
+- [AddPlayerClass](AddPlayerClass): 添加职业类别
+- [AddPlayerClassEx](AddPlayerClassEx): 添加带有默认团队的职业
+- [GetAvailableClasses](GetAvailableClasses): 获取已定义的职业数量

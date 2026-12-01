@@ -1,6 +1,6 @@
 ---
-title: 室内场景列表
-sidebar_label: 室内场景
+title: 室内ID
+sidebar_label: 室内ID
 description: SA-MP 中大部分可用的室内场景及其 ID。
 tags: ["interior"]
 ---
