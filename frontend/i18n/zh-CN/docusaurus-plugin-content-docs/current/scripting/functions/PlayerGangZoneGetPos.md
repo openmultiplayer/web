@@ -5,7 +5,7 @@ description: 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标�
 tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

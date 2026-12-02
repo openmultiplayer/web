@@ -5,7 +5,7 @@ description: 检查NPC是否正在向指定玩家移动
 tags: ["npc", "player", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

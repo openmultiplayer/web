@@ -5,7 +5,7 @@ description: 创建一个仅对单个玩家可见的拾取物。
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

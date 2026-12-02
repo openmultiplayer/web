@@ -5,7 +5,7 @@ description: 清除 NPC 的所有动画。
 tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

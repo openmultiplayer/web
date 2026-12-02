@@ -5,7 +5,7 @@ description: 旋转NPC，使其朝向特定的世界坐标位置。
 tags: ["npc", "angle", "position"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

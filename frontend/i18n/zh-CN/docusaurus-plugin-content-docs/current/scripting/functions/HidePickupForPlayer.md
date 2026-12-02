@@ -5,7 +5,7 @@ description: 对指定玩家隐藏拾取物
 tags: ["player", "pickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

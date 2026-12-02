@@ -5,7 +5,7 @@ description: 获取指定列标题中的文本内容。
 tags: ["menu"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取3D预览文本绘图的载具颜色。
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

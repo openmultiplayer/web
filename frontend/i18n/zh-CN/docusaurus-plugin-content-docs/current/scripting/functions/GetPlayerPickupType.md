@@ -5,7 +5,7 @@ description: 获取玩家拾取物的类型
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

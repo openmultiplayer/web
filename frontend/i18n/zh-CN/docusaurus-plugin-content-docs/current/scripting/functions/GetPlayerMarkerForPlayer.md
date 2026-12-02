@@ -5,7 +5,7 @@ description: 获取指定玩家在另一玩家视角下的名牌和雷达标记�
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

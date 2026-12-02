@@ -5,7 +5,7 @@ description: 检测载具是否隐藏
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 :::warning
 

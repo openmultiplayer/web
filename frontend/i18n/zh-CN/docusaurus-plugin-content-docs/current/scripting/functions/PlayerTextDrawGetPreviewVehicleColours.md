@@ -5,7 +5,7 @@ description: 获取3D预览玩家文本绘图的载具颜色
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

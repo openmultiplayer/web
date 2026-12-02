@@ -5,7 +5,7 @@ description: 获取 NPC 的当前动画数据。
 tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

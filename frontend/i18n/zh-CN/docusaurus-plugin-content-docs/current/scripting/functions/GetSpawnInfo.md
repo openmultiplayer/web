@@ -5,7 +5,7 @@ description: 获取玩家的当前重生数据，即下一次重生的位置信�
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

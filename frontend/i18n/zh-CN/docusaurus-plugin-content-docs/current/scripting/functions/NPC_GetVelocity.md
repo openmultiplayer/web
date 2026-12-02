@@ -5,7 +5,7 @@ description: 获取NPC的速度
 tags: ["npc", "velocity", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取 NPC 路径中点的数量。
 tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 为特定玩家更改文本绘图中的文字内容
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

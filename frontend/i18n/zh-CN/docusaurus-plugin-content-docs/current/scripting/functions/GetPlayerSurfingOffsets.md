@@ -5,7 +5,7 @@ description: 获取玩家“冲浪”时的坐标偏移量。
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

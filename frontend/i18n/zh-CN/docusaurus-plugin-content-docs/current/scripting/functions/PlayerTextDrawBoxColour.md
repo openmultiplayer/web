@@ -5,7 +5,7 @@ description: 设置玩家文本绘图方框的颜色（需启用PlayerTextDrawUs
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

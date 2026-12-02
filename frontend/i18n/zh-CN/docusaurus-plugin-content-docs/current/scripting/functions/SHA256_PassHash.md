@@ -5,7 +5,7 @@ description: 使用SHA-256算法对密码进行哈希处理。
 tags: ["encryption"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R1' />
+<VersionWarn version='SA-MP 0.3.7 R1' />
 
 :::warning
 

@@ -5,7 +5,7 @@ description: 获取所有 NPC ID 并存储在数组中。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

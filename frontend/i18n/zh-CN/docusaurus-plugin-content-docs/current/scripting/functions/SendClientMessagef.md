@@ -5,7 +5,7 @@ description: 向指定玩家发送格式化的彩色聊天信息
 tags: ["player", "chat"]
 ---
 
-<VersionWarnZH_CN version='open.mp beta build 6' />
+<VersionWarn version='open.mp beta build 6' />
 
 :::warning
 

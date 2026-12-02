@@ -5,7 +5,7 @@ description: 返回载具的欧拉角旋转。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

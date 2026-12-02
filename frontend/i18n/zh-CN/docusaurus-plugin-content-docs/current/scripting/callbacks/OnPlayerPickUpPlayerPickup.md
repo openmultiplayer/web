@@ -5,7 +5,7 @@ description: 当玩家拾取通过CreatePlayerPickup创建的玩家拾取物时�
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## 描述
 

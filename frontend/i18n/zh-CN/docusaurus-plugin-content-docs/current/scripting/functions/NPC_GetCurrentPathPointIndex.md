@@ -5,7 +5,7 @@ description: 获取 NPC 当前正在移动的路径点索引。
 tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

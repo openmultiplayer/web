@@ -5,7 +5,7 @@ description: 将 NPC 更新到当前播放节点中的特定点。
 tags: ["npc", "node"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

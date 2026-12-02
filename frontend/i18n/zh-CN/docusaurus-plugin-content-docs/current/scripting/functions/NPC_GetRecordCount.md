@@ -5,7 +5,7 @@ description: 获取已加载的 NPC 录制文件数量。
 tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

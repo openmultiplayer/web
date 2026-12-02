@@ -5,7 +5,7 @@ description: 将玩家物体附加到其他玩家物体上。
 tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

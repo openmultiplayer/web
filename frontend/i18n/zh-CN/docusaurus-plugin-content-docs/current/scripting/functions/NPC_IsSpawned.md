@@ -5,7 +5,7 @@ description: 检查NPC是否已在游戏世界中生成
 tags: ["npc", "spawn"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

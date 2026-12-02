@@ -5,7 +5,7 @@ description: 设置文本绘图的背景颜色（轮廓/阴影颜色，非文本
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

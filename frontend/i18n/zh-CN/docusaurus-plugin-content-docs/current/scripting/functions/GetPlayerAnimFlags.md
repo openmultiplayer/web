@@ -5,7 +5,7 @@ description: 获取玩家动画标志位
 tags: ["player", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

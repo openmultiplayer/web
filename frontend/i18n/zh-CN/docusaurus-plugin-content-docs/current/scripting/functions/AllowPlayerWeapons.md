@@ -5,7 +5,7 @@ description: 启用/禁用玩家的武器使用权限
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

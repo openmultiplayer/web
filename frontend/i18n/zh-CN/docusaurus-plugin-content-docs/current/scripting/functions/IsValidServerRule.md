@@ -5,7 +5,7 @@ description: 检测服务器规则有效性
 tags: ["rule"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

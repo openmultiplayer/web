@@ -5,7 +5,7 @@ description: 获取 NPC 的武器状态。
 tags: ["npc", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 销毁通过CreateActor创建的演员。
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

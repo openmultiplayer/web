@@ -5,7 +5,7 @@ description: 检查 NPC 节点是否打开。
 tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

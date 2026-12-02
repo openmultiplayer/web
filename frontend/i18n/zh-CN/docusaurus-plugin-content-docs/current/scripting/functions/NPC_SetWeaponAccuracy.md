@@ -5,7 +5,7 @@ description: 设置 NPC 特定武器的精准度。
 tags: ["npc", "weapon", "accuracy"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

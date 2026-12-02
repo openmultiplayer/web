@@ -5,7 +5,7 @@ description: 当3D预览文本绘图使用载具模型时，设置该载具的�
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

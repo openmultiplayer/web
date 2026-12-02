@@ -5,7 +5,7 @@ description: 获取武器的槽位编号。
 tags: ["weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

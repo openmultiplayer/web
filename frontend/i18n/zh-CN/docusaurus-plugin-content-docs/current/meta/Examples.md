@@ -97,26 +97,26 @@ SetPlayerSkin(playerid, 0);
 
 只在某个版本之后才提供的函数和回调，页面开头会有一张版本横幅。请填写它被加入的版本。
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ```md
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 ```
 
 如果是回调，需要注明，横幅会显示“回调”而不是“函数”：
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ```md
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 ```
 
 NPC 回调有专门的提示：
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ```md
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 ```
 
 ## 代码

@@ -5,7 +5,7 @@ description: 将载具颜色索引转换为HEX格式颜色值（RGBA）。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

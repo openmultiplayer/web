@@ -5,7 +5,7 @@ description: 编辑一个职业数据。
 tags: ["class"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

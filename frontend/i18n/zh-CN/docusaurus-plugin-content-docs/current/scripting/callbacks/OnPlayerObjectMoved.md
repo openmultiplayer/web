@@ -30,7 +30,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 
 ## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 

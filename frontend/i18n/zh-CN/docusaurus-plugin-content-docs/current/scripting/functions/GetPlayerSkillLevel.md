@@ -5,7 +5,7 @@ description: 获取玩家特定武器类型的技能等级
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

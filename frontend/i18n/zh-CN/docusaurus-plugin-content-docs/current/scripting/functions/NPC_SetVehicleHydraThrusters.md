@@ -5,7 +5,7 @@ description: 设置 NPC 驾驶的九头蛇战机推进器方向。
 tags: ["npc", "vehicle", "hydra", "aircraft"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

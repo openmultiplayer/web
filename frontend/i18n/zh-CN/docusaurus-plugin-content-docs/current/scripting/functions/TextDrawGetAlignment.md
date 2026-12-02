@@ -5,7 +5,7 @@ description: 获取文本绘图的文本对齐方式。
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

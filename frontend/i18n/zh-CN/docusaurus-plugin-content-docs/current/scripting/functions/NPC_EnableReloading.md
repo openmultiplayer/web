@@ -5,7 +5,7 @@ description: 启用或禁用 NPC 的自动重新装弹。
 tags: ["npc", "weapon", "reload"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

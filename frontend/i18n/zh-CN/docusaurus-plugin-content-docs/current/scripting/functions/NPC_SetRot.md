@@ -5,7 +5,7 @@ description: 设置 NPC 在所有轴上的旋转。
 tags: ["npc", "rotation", "angle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

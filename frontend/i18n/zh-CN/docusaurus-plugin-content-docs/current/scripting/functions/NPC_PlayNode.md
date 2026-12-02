@@ -5,7 +5,7 @@ description: 让 NPC 通过预定义的导航节点进行导航。
 tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

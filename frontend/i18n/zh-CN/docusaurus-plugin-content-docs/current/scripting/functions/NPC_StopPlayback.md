@@ -5,7 +5,7 @@ description: 停止 NPC 的录制回放。
 tags: ["npc", "playback", "recording"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

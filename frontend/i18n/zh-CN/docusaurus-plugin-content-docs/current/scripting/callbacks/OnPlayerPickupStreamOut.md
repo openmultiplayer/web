@@ -5,7 +5,7 @@ description: 当玩家拾取物离开玩家的可视范围时触发此回调函�
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## 描述
 

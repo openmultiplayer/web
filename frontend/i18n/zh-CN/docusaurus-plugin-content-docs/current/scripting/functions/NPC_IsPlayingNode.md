@@ -5,7 +5,7 @@ description: 检查 NPC 当前是否正在播放节点。
 tags: ["npc", "node"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

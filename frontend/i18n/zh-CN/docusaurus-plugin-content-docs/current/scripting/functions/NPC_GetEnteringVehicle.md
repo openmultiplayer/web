@@ -5,7 +5,7 @@ description: 获取 NPC 当前正在进入的载具。
 tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

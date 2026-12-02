@@ -5,7 +5,7 @@ description: 获取 NPC 的九头蛇战机推进器方向。
 tags: ["npc", "vehicle", "hydra"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

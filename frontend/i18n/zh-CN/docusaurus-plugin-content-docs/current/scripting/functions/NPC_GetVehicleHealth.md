@@ -5,7 +5,7 @@ description: 获取 NPC 载具的耐久度。
 tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

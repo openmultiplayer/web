@@ -5,7 +5,7 @@ description: 获取NPC当前正在移动前往的目标位置。
 tags: ["npc", "position", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

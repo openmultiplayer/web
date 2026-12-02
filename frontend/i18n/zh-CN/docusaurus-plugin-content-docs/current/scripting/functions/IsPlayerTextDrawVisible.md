@@ -5,7 +5,7 @@ description: 检测玩家文本绘图是否对指定玩家可见。
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

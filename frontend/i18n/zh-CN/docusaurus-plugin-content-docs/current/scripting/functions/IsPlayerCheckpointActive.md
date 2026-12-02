@@ -5,7 +5,7 @@ description: 检查玩家当前是否有可见检查点
 tags: ["player", "checkpoint"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 隐藏所有玩家的指定样式游戏文本。
 tags: ["player", "gametext"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

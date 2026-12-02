@@ -5,7 +5,7 @@ description: 检测玩家拾取物有效性
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

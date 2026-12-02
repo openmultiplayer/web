@@ -5,7 +5,7 @@ description: 检查 NPC 是否正在进行近战攻击。
 tags: ["npc", "melee", "fighting"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 通过动画 ID 为 NPC 设置动画。
 tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

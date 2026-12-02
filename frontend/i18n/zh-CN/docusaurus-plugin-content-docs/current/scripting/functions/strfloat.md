@@ -5,7 +5,7 @@ description: 将字符串转换为浮点数。
 tags: ["string", "floating-point"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

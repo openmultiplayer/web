@@ -5,7 +5,7 @@ description: 设置 NPC 载具的耐久度。
 tags: ["npc", "vehicle", "health"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

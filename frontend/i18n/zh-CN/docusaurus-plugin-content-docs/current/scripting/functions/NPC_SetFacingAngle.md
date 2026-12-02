@@ -5,7 +5,7 @@ description: 设置 NPC 的朝向角度。
 tags: ["npc", "angle", "rotation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

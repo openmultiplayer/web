@@ -37,7 +37,7 @@ public OnPlayerText(playerid, text[])
 
 ## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::tip
 

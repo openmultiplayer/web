@@ -5,7 +5,7 @@ description: 检查 NPC 是否死亡。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

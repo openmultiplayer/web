@@ -5,7 +5,7 @@ description: 检查聊天输入过滤功能是否启用
 tags: ["chat"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

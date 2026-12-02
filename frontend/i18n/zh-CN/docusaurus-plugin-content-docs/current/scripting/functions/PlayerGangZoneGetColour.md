@@ -5,7 +5,7 @@ description: 获取玩家帮派区域的颜色值
 tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

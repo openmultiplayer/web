@@ -5,7 +5,7 @@ description: 获取服务器上已创建的演员ID数组。
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

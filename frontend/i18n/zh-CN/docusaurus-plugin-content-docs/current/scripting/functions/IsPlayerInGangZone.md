@@ -5,7 +5,7 @@ description: 检测玩家是否处于帮派区域内
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

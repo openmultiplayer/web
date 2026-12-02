@@ -5,7 +5,7 @@ description: 使用特定武器/原因杀死NPC
 tags: ["npc", "death", "kill"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

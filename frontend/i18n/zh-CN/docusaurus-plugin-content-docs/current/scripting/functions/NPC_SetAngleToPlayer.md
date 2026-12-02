@@ -5,7 +5,7 @@ description: 使一个NPC朝向特定的玩家旋转。
 tags: ["npc", "angle", "player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

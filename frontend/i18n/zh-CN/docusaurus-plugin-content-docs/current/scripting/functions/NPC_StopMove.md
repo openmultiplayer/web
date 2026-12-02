@@ -5,7 +5,7 @@ description: 停止 NPC 的移动。
 tags: ["npc", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

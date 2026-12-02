@@ -5,7 +5,7 @@ description: 启用或禁用 NPC 的无限弹药。
 tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

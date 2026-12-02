@@ -5,7 +5,7 @@ description: 设置NPC的武器状态
 tags: ["npc", "weapon", "state"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

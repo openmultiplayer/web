@@ -86,7 +86,7 @@ public OnPlayerUpdate(playerid)
 
 ## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::warning
 

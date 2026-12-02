@@ -5,7 +5,7 @@ description: 设置 NPC 的特殊动作状态，如坐下、吸烟、饮酒等�
 tags: ["npc", "action", "special"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取玩家的原始IPv4地址（整数形式）
 tags: ["player", "ip address"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

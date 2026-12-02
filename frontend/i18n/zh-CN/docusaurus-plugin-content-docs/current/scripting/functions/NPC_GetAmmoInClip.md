@@ -5,7 +5,7 @@ description: 获取 NPC 武器当前弹夹中的弹药数量。
 tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

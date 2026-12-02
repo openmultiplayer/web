@@ -5,7 +5,7 @@ description: 打开 NPC 节点供使用。
 tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

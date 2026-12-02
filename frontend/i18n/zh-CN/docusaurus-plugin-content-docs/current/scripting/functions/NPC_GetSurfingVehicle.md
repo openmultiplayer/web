@@ -5,7 +5,7 @@ description: 获取 NPC 正在冲浪的载具。
 tags: ["npc", "surfing", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

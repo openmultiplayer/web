@@ -5,7 +5,7 @@ description: 检测玩家当前是否显示指定样式的游戏文本。
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

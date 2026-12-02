@@ -5,7 +5,7 @@ description: 返回文件的32位CRC值。
 tags: ["file management"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

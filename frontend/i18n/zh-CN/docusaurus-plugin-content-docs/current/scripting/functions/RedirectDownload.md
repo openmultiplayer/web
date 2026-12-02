@@ -5,7 +5,7 @@ description: 将玩家自定义的AddCharModel或AddSimpleModel模型下载请�
 tags: ["custom model", "custom skin", "simple model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 

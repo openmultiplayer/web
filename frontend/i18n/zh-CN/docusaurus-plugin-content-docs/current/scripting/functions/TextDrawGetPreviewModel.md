@@ -5,7 +5,7 @@ description: 获取 3D 预览文本绘图的预览模型
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

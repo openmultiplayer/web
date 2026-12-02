@@ -5,7 +5,7 @@ description: 设置载具模型、生成位置、颜色、重生延迟与室内�
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

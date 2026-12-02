@@ -5,7 +5,7 @@ description: 获取玩家正在“冲浪”的玩家物体ID。
 tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

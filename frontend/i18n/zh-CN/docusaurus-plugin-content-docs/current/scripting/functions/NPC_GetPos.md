@@ -5,7 +5,7 @@ description: 获取 NPC 的位置。
 tags: ["npc", "position"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

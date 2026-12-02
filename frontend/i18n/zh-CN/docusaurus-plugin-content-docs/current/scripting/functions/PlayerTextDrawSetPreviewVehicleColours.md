@@ -5,7 +5,7 @@ description: 设置玩家文本绘图3D预览中载具的配色
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 检测自定义模型ID是否有效。
 tags: ["custom model", "custom skin", "simple model"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

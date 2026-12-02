@@ -5,7 +5,7 @@ description: 检查 NPC 是否正在瞄准特定玩家。
 tags: ["npc", "weapon", "aiming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

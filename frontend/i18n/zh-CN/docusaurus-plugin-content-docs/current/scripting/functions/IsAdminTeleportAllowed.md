@@ -5,7 +5,7 @@ description: 检查是否允许远程控制台管理员通过右键点击地图�
 tags: ["rcon", "administration"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -35,7 +35,7 @@ public OnPlayerRequestSpawn(playerid)
 
 ## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::tip
 

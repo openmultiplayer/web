@@ -5,7 +5,7 @@ description: 设置 NPC 武器的射击间隔。
 tags: ["npc", "weapon", "shooting", "time"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

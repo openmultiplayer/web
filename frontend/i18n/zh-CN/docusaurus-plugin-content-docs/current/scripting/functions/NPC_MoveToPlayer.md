@@ -5,7 +5,7 @@ description: 让 NPC 移向并跟随玩家。
 tags: ["npc", "movement", "player", "follow"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

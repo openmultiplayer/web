@@ -5,7 +5,7 @@ description: 允许开关载具的车窗。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 设置 NPC 火车的速度。
 tags: ["npc", "vehicle", "train", "speed"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

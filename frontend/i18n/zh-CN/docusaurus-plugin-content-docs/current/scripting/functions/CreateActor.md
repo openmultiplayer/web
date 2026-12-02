@@ -5,7 +5,7 @@ description: 在游戏世界中创建静态演员实体。
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

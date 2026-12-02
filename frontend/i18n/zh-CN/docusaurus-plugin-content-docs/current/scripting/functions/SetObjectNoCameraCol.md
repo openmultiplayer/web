@@ -5,7 +5,7 @@ description: 禁用玩家视角与指定物体的碰撞检测。
 tags: ["camera"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

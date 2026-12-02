@@ -5,7 +5,7 @@ description: 获取指定玩家正在瞄准的演员ID
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 将 NPC 从其当前载具中移出。
 tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

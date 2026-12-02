@@ -5,7 +5,7 @@ description: 将 NPC 的当前动画重置为默认状态。
 tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

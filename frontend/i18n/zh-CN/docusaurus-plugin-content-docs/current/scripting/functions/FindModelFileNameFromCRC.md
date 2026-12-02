@@ -5,7 +5,7 @@ description: 查找现有的自定义皮肤或简单物体模型文件。
 tags: ["custom model", "custom skin", "simple model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 

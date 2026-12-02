@@ -5,7 +5,7 @@ description: 检查 NPC 的回放是否暂停。
 tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

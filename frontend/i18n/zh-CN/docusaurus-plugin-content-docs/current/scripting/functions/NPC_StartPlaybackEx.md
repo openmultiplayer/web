@@ -5,7 +5,7 @@ description: 使用预加载的录制 ID 为 NPC 开始回放，支持扩展选�
 tags: ["npc", "playback", "recording"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

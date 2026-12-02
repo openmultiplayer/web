@@ -5,7 +5,7 @@ description: 将 NPC 放入载具的指定座位。
 tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 控制载具警报器的开启与关闭状态。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

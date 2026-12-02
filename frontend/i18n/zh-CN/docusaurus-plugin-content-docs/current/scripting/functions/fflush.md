@@ -5,7 +5,7 @@ description: 将文件刷入磁盘（确保所有写入完成）。
 tags: ["file management"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取 NPC 节点中当前点的位置。
 tags: ["npc", "node", "navigation", "position"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

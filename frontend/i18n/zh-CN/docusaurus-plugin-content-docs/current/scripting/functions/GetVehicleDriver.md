@@ -5,7 +5,7 @@ description: 获取驾驶指定载具的玩家ID
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

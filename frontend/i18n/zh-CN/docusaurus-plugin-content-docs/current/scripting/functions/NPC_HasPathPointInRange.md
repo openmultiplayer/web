@@ -5,7 +5,7 @@ description: 检查路径中是否有任何点在给定坐标的指定范围内�
 tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

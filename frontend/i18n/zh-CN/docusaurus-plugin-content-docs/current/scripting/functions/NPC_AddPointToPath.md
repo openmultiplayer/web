@@ -5,7 +5,7 @@ description: 向 NPC 路径添加路径点。
 tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

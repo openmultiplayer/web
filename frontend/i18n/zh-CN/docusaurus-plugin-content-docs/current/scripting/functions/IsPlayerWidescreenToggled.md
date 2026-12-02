@@ -5,7 +5,7 @@ description: 检测玩家宽屏模式开启状态。
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

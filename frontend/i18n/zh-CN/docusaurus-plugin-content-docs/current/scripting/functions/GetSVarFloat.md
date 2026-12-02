@@ -5,7 +5,7 @@ description: 获取浮点型服务器变量的值。
 tags: ["server variable", "svar"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R2' />
+<VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## 描述
 

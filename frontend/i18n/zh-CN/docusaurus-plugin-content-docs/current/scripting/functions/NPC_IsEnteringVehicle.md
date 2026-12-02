@@ -5,7 +5,7 @@ description: 检查 NPC 是否正在进入载具。
 tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

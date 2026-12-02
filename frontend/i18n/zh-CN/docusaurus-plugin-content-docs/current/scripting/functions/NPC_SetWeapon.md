@@ -5,7 +5,7 @@ description: 设置 NPC 的当前武器。
 tags: ["npc", "weapon", "combat"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

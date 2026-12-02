@@ -5,7 +5,7 @@ description: 设置新创建物体的默认视角碰撞状态
 tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

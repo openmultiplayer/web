@@ -5,7 +5,7 @@ description: 重置 NPC 的所有冲浪数据。
 tags: ["npc", "surfing"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

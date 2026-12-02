@@ -5,7 +5,7 @@ description: 当玩家完成自定义模型下载时触发此回调函数。
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.DL R1' />
+<VersionWarn name='callback' version='SA-MP 0.3.DL R1' />
 
 ## 描述
 

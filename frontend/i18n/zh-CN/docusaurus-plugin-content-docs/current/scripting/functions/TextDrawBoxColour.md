@@ -5,7 +5,7 @@ description: 调整文本绘图的方框颜色（仅在 TextDrawUseBox 的 'enab
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

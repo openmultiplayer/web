@@ -5,7 +5,7 @@ description: 获取物体的类型（全局物体或玩家物体）
 tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

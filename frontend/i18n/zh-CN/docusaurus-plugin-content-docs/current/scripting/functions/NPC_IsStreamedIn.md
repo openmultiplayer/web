@@ -5,7 +5,7 @@ description: 检查 NPC 是否对特定玩家流加载。
 tags: ["npc", "streaming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

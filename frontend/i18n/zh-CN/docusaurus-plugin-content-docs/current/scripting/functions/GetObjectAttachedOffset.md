@@ -5,7 +5,7 @@ description: 获取物体的附加偏移和旋转参数
 tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

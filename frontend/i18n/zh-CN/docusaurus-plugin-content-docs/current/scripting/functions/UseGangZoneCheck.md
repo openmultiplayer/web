@@ -5,7 +5,7 @@ description: 启用当玩家进入/离开该区域时的回调触发
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

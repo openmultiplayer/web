@@ -5,7 +5,7 @@ description: 获取物体的模型ID（通过CreateObject创建）
 tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

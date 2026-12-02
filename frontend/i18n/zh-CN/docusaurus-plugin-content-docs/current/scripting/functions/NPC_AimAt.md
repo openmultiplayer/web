@@ -5,7 +5,7 @@ description: 使 NPC 瞄准特定位置。
 tags: ["npc", "weapon", "aiming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

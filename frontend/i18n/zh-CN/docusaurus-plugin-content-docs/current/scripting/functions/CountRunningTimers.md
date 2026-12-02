@@ -5,7 +5,7 @@ description: 获取当前运行的定时器数量。
 tags: ["timer"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 让 NPC 开火射击。
 tags: ["npc", "weapon", "shooting", "combat"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 为特定玩家显示一个拾取物。
 tags: ["player", "pickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取最近驾驶员的载具当前起落架状态。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

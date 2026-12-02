@@ -5,7 +5,7 @@ description: 获取玩家物体的模型ID
 tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

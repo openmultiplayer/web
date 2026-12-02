@@ -5,7 +5,7 @@ description: 获取玩家当前竞速检查点的位置信息
 tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

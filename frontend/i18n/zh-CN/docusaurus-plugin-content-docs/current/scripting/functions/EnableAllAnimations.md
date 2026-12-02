@@ -5,7 +5,7 @@ description: 允许使用某些版本中缺失的动画。
 tags: ["animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

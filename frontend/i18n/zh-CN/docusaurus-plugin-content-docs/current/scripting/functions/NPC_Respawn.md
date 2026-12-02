@@ -5,7 +5,7 @@ description: 让 NPC 重生到其出生位置，重置其状态。
 tags: ["npc", "spawn", "respawn"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

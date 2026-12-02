@@ -5,7 +5,7 @@ description: 当载具警报器状态发生变更时触发此回调函数。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## 描述
 

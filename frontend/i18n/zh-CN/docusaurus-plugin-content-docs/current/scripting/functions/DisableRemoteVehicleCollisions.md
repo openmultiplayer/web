@@ -5,7 +5,7 @@ description: 禁用玩家已占用载具之间的碰撞。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

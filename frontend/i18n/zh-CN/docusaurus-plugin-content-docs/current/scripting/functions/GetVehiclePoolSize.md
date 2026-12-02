@@ -5,7 +5,7 @@ description: 获取服务器当前使用的最大载具ID。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取自定义模型路径。
 tags: ["custom model", "custom skin", "simple model"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

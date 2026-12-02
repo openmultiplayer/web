@@ -5,7 +5,7 @@ description: 获取玩家最后同步的载具ID
 tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 :::warning
 

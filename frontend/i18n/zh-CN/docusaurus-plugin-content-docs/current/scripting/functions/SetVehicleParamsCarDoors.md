@@ -5,7 +5,7 @@ description: 控制载具车门的开关状态。
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取玩家的Z轴瞄准角度
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 当玩家在暂停菜单地图上右键点击帮派区域时触发�
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## 描述
 

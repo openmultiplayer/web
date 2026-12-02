@@ -5,7 +5,7 @@ description: 获取NPC当前正移向的玩家ID
 tags: ["npc", "player", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

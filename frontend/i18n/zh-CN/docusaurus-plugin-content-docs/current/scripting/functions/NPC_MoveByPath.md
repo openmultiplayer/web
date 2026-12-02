@@ -5,7 +5,7 @@ description: 使 NPC 沿预定义路径移动
 tags: ["npc", "movement", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

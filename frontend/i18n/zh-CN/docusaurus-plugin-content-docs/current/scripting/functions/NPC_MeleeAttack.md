@@ -5,7 +5,7 @@ description: 让 NPC 执行近战攻击。
 tags: ["npc", "combat", "melee"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

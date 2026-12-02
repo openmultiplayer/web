@@ -5,7 +5,7 @@ description: 检查路径 ID 是否有效且存在。
 tags: ["npc", "path", "validation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

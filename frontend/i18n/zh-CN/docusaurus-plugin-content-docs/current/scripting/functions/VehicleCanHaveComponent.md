@@ -5,7 +5,7 @@ description: 检测指定组件是否可合法安装在特定载具模型上
 tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

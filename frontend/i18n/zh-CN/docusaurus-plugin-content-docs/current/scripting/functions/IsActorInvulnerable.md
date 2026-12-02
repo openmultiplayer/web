@@ -5,7 +5,7 @@ description: 检查演员是否处于无敌状态
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

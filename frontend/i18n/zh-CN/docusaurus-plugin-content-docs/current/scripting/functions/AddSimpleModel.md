@@ -5,7 +5,7 @@ description: 添加可供下载的新自定义简单物体模型
 tags: ["custom model", "simple model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 

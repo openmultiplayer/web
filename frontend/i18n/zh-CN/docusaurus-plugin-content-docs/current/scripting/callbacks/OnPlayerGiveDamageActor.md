@@ -5,7 +5,7 @@ description: 当玩家对演员造成伤害时触发此回调函数。
 tags: ["player", "actor"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## 描述
 

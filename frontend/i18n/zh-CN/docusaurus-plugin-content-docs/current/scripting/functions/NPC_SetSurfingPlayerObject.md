@@ -5,7 +5,7 @@ description: 设置 NPC 正在冲浪的玩家物体。
 tags: ["npc", "surfing"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

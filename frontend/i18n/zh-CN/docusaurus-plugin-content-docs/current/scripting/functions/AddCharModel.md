@@ -5,7 +5,7 @@ description: 添加可供下载的新自定义角色模型
 tags: ["custom skin", "char model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 

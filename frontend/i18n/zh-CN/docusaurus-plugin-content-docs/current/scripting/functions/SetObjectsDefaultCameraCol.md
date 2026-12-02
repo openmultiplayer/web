@@ -5,7 +5,7 @@ description: 设置新创建物体的默认视角碰撞状态
 tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

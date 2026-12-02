@@ -5,7 +5,7 @@ description: 获取3D模型预览文本绘图的旋转参数与缩放值
 tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 获取 NPC 驾驶的火车的速度。
 tags: ["npc", "vehicle", "train"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

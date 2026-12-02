@@ -5,7 +5,7 @@ description: 检测帮派区域是否有效。
 tags: ["gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

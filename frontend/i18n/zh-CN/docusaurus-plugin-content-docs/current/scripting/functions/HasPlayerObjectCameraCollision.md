@@ -5,7 +5,7 @@ description: 检查玩家物体是否启用了视角碰撞功能。
 tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

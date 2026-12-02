@@ -5,7 +5,7 @@ description: 当演员被玩家客户端流卸载时触发此回调。
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnActorStreamOut(actorid, forplayerid)
 
 ## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 

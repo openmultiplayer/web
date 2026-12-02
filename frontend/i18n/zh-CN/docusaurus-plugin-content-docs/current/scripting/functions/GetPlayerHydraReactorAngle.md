@@ -5,7 +5,7 @@ description: 获取玩家驾驶的九头蛇推进器角度
 tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

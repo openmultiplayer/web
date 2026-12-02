@@ -10,9 +10,6 @@ import NoteNPCCallbacksPT_BR from "./translations/pt-BR/npc-callbacks-note";
 import VersionWarnES from "./translations/es/version-warning";
 import NoteNPCCallbacksES from "./translations/es/npc-callbacks-note";
 
-import VersionWarnZH_CN from "./translations/zh-CN/version-warning";
-import NoteNPCCallbacksZH_CN from "./translations/zh-CN/npc-callbacks-note";
-
 import VersionWarnTR from "./translations/tr/version-warning";
 import NoteNPCCallbacksTR from "./translations/tr/npc-callbacks-note";
 
@@ -34,8 +31,6 @@ const templates = {
   NoteNPCCallbacksPT: NoteNPCCallbacksPT_BR,
   VersionWarnES,
   NoteNPCCallbacksES,
-  VersionWarnZH_CN,
-  NoteNPCCallbacksZH_CN,
   VersionWarnTR,
   NoteNPCCallbacksTR,
   VersionWarnBS,

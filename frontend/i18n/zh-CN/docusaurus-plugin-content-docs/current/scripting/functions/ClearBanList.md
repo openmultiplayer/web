@@ -5,7 +5,7 @@ description: 清空服务器封禁列表
 tags: ["administration", "ban"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 检测定时器是否设置为循环执行。
 tags: ["timer"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

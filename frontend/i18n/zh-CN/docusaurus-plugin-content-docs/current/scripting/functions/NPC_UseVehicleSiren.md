@@ -5,7 +5,7 @@ description: 让 NPC 使用或停止使用载具警报器。
 tags: ["npc", "vehicle", "siren"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

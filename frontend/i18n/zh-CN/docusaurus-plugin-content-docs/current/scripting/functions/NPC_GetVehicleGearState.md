@@ -5,7 +5,7 @@ description: 获取 NPC 飞机的起落架状态。
 tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

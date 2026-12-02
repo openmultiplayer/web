@@ -5,7 +5,7 @@ description: 设置NPC的武器技能等级
 tags: ["npc", "weapon", "skill"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

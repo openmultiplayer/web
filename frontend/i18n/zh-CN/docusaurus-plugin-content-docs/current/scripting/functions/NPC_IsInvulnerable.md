@@ -5,7 +5,7 @@ description: 检查 NPC 是否对伤害免疫。
 tags: ["npc", "invulnerable", "damage", "protection"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

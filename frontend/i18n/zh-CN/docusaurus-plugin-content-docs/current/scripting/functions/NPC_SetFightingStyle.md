@@ -5,7 +5,7 @@ description: 设置 NPC 的战斗风格，用于近身战斗。
 tags: ["npc", "combat", "fighting", "melee"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

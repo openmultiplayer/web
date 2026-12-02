@@ -5,7 +5,7 @@ description: 检查菜单行是否被禁用
 tags: ["menu"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

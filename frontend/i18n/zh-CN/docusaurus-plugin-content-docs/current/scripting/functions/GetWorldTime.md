@@ -5,7 +5,7 @@ description: 获取当前世界时间。
 tags: ["worldtime"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

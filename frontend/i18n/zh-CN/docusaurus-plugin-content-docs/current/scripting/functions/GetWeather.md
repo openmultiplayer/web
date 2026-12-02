@@ -5,7 +5,7 @@ description: 获取当前全局天气。
 tags: ["world", "weather"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

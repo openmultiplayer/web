@@ -5,7 +5,7 @@ description: 加载 NPC 录制文件用于回放。
 tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

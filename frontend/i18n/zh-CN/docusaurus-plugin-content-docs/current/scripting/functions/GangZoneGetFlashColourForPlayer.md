@@ -5,7 +5,7 @@ description: 获取玩家帮派区域的闪烁颜色
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

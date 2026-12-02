@@ -5,7 +5,7 @@ description: 获取NPC的皮肤/模型ID
 tags: ["npc", "skin", "model"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

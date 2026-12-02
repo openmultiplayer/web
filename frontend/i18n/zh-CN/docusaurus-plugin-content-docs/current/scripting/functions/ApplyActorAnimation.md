@@ -5,7 +5,7 @@ description: 为演员应用指定的动画效果
 tags: ["actor", "animation"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

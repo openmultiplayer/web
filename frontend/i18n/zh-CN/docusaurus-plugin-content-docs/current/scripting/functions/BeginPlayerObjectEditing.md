@@ -5,7 +5,7 @@ description: 允许玩家通过图形用户界面（GUI）使用鼠标编辑玩�
 tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 当拾取物进入玩家的可视范围时触发此回调
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## 描述
 

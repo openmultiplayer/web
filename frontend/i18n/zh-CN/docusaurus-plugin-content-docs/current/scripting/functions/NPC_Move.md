@@ -5,7 +5,7 @@ description: 让 NPC 移动到指定位置。
 tags: ["npc", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 当玩家退出玩家帮派区域时触发此回调函数
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 隐藏玩家当前可见的任何对话框
 tags: ["player", "dialog"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

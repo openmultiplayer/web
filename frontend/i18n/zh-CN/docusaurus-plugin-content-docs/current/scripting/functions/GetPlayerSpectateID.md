@@ -5,7 +5,7 @@ description: 获取玩家正在观战的目标ID（玩家或载具）
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -5,7 +5,7 @@ description: 当 NPC 完成沿预定路径移动时调用此回调。
 tags: ["npc", "movement", "path"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 

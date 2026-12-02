@@ -5,7 +5,7 @@ description: 获取 NPC 武器的弹夹容量设置。
 tags: ["npc", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

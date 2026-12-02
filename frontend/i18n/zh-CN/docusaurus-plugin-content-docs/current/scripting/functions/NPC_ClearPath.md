@@ -5,7 +5,7 @@ description: 清除 NPC 路径中的所有路径点。
 tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 

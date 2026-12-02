@@ -5,7 +5,7 @@ description: 切换玩家物体的视角碰撞状态。
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

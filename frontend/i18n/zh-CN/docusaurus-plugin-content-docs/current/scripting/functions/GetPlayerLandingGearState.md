@@ -5,7 +5,7 @@ description: 获取玩家当前载具的起落架状态
 tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

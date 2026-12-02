@@ -5,7 +5,7 @@ description: 以四元数形式获取玩家三维旋转参数
 tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

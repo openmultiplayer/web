@@ -5,7 +5,7 @@ description: 获取演员当前正在播放的动画信息。
 tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

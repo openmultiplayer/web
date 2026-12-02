@@ -5,7 +5,7 @@ description: 检查字符是否允许在昵称中使用
 tags: ["player", "name"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

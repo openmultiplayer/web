@@ -5,7 +5,7 @@ description: 当 NPC 在基于节点的导航过程中到达特定点时调用�
 tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 

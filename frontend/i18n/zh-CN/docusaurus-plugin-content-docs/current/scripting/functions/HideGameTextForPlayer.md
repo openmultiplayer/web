@@ -5,7 +5,7 @@ description: 停止向玩家显示游戏文本样式。
 tags: ["player", "gametext"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

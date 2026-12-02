@@ -5,7 +5,7 @@ description: 获取当前显示给玩家的对话框数据
 tags: ["player", "dialog"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

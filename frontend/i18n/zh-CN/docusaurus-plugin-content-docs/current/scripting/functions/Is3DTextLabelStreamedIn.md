@@ -5,7 +5,7 @@ description: 检查3D文本标签是否已为玩家流加载
 tags: ["3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

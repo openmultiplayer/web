@@ -5,7 +5,7 @@ description: 获取指定列中的行数。
 tags: ["menu"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
