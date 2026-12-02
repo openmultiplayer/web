@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 :::note
 
 - Ako je omogućen [TogglePlayerClock](TogglePlayerClock), vrijeme će se polako mijenjati s vremenom, umjesto da se promijeni trenutno.
-- U igri postoje samo važeći 21 vremenski ID (0 - 20), ali igra nema bilo kakav oblik provjere dometa.
+- U igri postoje samo važeći 23 vremenski ID (0 - 22), ali igra nema bilo kakav oblik provjere dometa.
 
 :::
 
