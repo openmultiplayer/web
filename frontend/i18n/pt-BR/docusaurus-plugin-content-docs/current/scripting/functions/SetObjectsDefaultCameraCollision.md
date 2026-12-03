@@ -18,9 +18,9 @@ Permite que as colisões de câmeras com objetos recém-criados sejam desabilita
 
 ## Retornos
 
-Nota
+**true** – A função foi executada com sucesso.
 
-Esta função afeta apenas a colisão de câmeras de objetos criados AFTER seu uso - ela não alterna as colisões de câmeras de objetos existentes.
+**false** - Falha na execução da função.
 
 ## Exemplos
 

@@ -21,9 +21,9 @@ Allows camera collisions with newly created objects to be disabled by default.
 
 ## ส่งคืน
 
-Note
+**1**: The function was executed successfully.
 
-This function only affects the camera collision of objects created AFTER its use - it does not toggle existing objects' camera collisions.
+**0**: The function failed to execute.
 
 ## ตัวอย่าง
 

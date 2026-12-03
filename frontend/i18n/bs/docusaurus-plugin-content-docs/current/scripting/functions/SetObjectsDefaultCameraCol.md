@@ -21,9 +21,9 @@ Omogućuje da se sudaranje kamere s novostvorenim objektima onemogući prema zad
 
 ## Returns
 
-Note
+**1**: Funkcija uspješno izvršena.
 
-Ova funkcija utječe samo na sudare kamera objekata stvorenih NAKON njegove upotrebe - ne uključuje sudare kamera postojećih objekata.
+**0**: Funkcija neuspješno izvršena.
 
 ## Primjeri
 
