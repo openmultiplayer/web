@@ -36,7 +36,7 @@ print(value);
 
 :::tip
 
-پیشنهاد می‌شه از PVars/SVars یا پلاگین GVar به جای این native ها استفاده کنی چون خیلی کندن.
+پیشنهاد می‌شه از PVars/SVars یا [پلاگین GVar](https://github.com/samp-incognito/samp-gvar-plugin) به جای این native ها استفاده کنی چون خیلی کندن.
 
 :::
 

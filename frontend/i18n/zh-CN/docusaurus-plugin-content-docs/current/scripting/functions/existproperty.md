@@ -32,7 +32,7 @@ if (existproperty(0, "", 123984334))
 
 :::tip
 
-由于性能较低，建议使用 PVars/SVars 或 GVar 插件替代此原生函数
+由于性能较低，建议使用 [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) 或 [GVar 插件](https://github.com/samp-incognito/samp-gvar-plugin)替代此原生函数
 
 :::
 
