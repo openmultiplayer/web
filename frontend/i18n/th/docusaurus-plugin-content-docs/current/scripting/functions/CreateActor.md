@@ -15,13 +15,13 @@ tags: ["actor"]
 
 Create a static 'actor' in the world. These 'actors' are like NPCs, however they have limited functionality. They do not take up server player slots.
 
-| Name     | Description                                        |
-| -------- | -------------------------------------------------- |
-| modelid  | The model ID (skin ID) the actor should have.      |
-| x        | The X coordinate to create the actor at.           |
-| y        | The Y coordinate to create the actor at.           |
-| z        | The Z coordinate to create the actor at.           |
-| Rotation | The facing angle (rotation) for the actor to have. |
+| Name           | Description                                        |
+| -------------- | -------------------------------------------------- |
+| modelid        | The model ID (skin ID) the actor should have.      |
+| Float:x        | The X coordinate to create the actor at.           |
+| Float:y        | The Y coordinate to create the actor at.           |
+| Float:z        | The Z coordinate to create the actor at.           |
+| Float:Rotation | The facing angle (rotation) for the actor to have. |
 
 ## ส่งคืน
 

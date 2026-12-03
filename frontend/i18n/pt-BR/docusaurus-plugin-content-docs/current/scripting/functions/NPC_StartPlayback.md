@@ -16,13 +16,13 @@ Inicia a reprodução de um arquivo de gravação para um NPC por nome de arquiv
 | ------------ | --------------------------------------------- |
 | npcid | O ID do NPC |
 | recordName[] | O nome do arquivo da gravação a ser reproduzida |
-| autoUnload | Se deve descarregar a gravação quando terminar |
-| startX | Iniciando coordenada X |
-| startY | Coordenada Y inicial |
-| startZ | Coordenada Z inicial |
-| rotX | Iniciando rotação X |
-| rotY | Iniciando rotação Y |
-| rotZ | Iniciando rotação Z |
+| bool:autoUnload | Se deve descarregar a gravação quando terminar |
+| Float:startX | Iniciando coordenada X |
+| Float:startY | Coordenada Y inicial |
+| Float:startZ | Coordenada Z inicial |
+| Float:rotX | Iniciando rotação X |
+| Float:rotY | Iniciando rotação Y |
+| Float:rotZ | Iniciando rotação Z |
 
 ## Retornos
 

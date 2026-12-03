@@ -15,7 +15,7 @@ Define o nível de armadura de um NPC.
 | Nome | Descrição |
 | ------ | ----------------------------- |
 | npcid | O ID do NPC |
-| armour | A quantidade de armadura (0.0-100.0) |
+| Float:armour | A quantidade de armadura (0.0-100.0) |
 
 ## Retornos
 

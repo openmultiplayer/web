@@ -13,9 +13,9 @@ Przyczepia tekst 3D do konkretnego pojazdu.
 | ------------- | ----------------------------------------------------------------- |
 | Text3D:textid | Tekst 3D, który chcesz przyczepić.                                |
 | vehicleid     | Pojazd, do którego chcesz przyczepić tekst 3D.                    |
-| OffsetX       | Offset X od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
-| OffsetY       | Offset Y od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
-| OffsetZ       | Offset Z od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
+| Float:OffsetX | Offset X od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
+| Float:OffsetY | Offset Y od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
+| Float:OffsetZ | Offset Z od koordynatów pojazdu gracza (pojazd to 0.0, 0.0, 0.0). |
 
 ## Zwracane wartości
 

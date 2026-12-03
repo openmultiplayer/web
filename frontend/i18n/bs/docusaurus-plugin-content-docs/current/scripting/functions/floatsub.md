@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 Oduzima jedan float od drugog. Imajte na umu da ova funkcija nema stvarnu upotrebu, jer se umesto nje može jednostavno koristiti standardni operator (-).
 
-| Ime   | Deskripcija                               |
-| ----- | ----------------------------------------- |
-| oper1 | Prvi Float.                               |
-| oper2 | Drugi Float (oduzima se od prvog floata.) |
+| Ime         | Deskripcija                               |
+| ----------- | ----------------------------------------- |
+| Float:oper1 | Prvi Float.                               |
+| Float:oper2 | Drugi Float (oduzima se od prvog floata.) |
 
 ## Returns
 

@@ -21,7 +21,7 @@ Returna/vraća najmanji od a i b. Ako su oba ekvivalentna, vraća se a.
 ## Primjeri
 
 ```pawn
-//S obzirom da je b veće rezultat će biti 5.
+//S obzirom da je b veće rezultat će biti 10.
 
 public OnGameModeInit()
 {

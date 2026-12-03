@@ -16,11 +16,11 @@ Define uma animação para um NPC usando a animação ID.
 | ----------- | ------------------------------------------------- |
 | npcid | O ID do NPC |
 | animationid | A animação ID a ser definida |
-| delta | Velocidade de animação (normalmente 4.1) |
-| loop | Se a animação deve repetir |
-| lockX | Bloquear movimento no eixo X durante a animação |
-| lockY | Bloquear movimento no eixo Y durante a animação |
-| freeze | Congelar o NPC após a animação |
+| Float:delta | Velocidade de animação (normalmente 4.1) |
+| bool:loop | Se a animação deve repetir |
+| bool:lockX | Bloquear movimento no eixo X durante a animação |
+| bool:lockY | Bloquear movimento no eixo Y durante a animação |
+| bool:freeze | Congelar o NPC após a animação |
 | time | Duração da animação em milissegundos (0 = infinito) |
 
 ## Retornos

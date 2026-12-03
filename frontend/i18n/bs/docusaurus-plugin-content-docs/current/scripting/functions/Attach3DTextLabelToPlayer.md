@@ -13,9 +13,9 @@ Prikvači 3D tekst label za igrača.
 | ------------- | ----------------------------------------------------------------------------------------------------------- |
 | Text3D:textid | ID 3D tekst labela kojeg želite prikvačiti. Returnovan(uzvraćen) od [Create3DTextLabel](Create3DTextLabel). |
 | playerid      | ID igrača za kojeg želite prikvačiti label.                                                                 |
-| OffsetX       | X kordinata igrača.                                                                                         |
-| OffsetY       | Y kordinata igrača.                                                                                         |
-| OffsetZ       | Z kordinata igrača.                                                                                         |
+| Float:OffsetX | X kordinata igrača.                                                                                         |
+| Float:OffsetY | Y kordinata igrača.                                                                                         |
+| Float:OffsetZ | Z kordinata igrača.                                                                                         |
 
 ## Returns
 

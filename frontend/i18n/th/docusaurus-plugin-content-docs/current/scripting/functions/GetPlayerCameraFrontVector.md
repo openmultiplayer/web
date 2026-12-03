@@ -12,9 +12,9 @@ This function will return the current direction of player's aiming in 3-D space,
 | Name     | Description                                                        |
 | -------- | ------------------------------------------------------------------ |
 | playerid | The ID of the player you want to obtain the camera front vector of |
-| Float:x  | A float to store the X coordinate, passed by reference.            |
-| Float:y  | A float to store the Y coordinate, passed by reference.            |
-| Float:z  | A float to store the Z coordinate, passed by reference.            |
+| &Float:x | A float to store the X coordinate, passed by reference.            |
+| &Float:y | A float to store the Y coordinate, passed by reference.            |
+| &Float:z | A float to store the Z coordinate, passed by reference.            |
 
 ## ส่งคืน
 

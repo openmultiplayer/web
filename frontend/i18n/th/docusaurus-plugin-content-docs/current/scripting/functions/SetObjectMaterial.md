@@ -14,7 +14,7 @@ Replace the texture of an object with the texture from another model in the game
 | objectid      | The ID of the object to change the texture of                                                                                               |
 | materialindex | The material index on the object to change (0 to 15)                                                                                        |
 | modelid       | The modelid on which the replacement texture is located. Use 0 for alpha. Use -1 to change the material color without altering the texture. |
-| txdname       | The name of the txd file which contains the replacement texture (use "none" if not required)                                                |
+| txdname       | The name of the [txd file](https://models.open.mp/?cat=textures) which contains the replacement texture (use "none" if not required)        |
 | texturename   | The name of the [texture](https://models.open.mp/?cat=textures) to use as the replacement (use "none" if not required)                      |
 | materialcolor | The object color to set, as an integer or hex in **ARGB** color format. Using **0** keeps the existing material color.                      |
 

@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- The NPC must be created with [NPC_Create](NPC_Create) before spawning.
+The NPC must be created with [NPC_Create](NPC_Create) before spawning.
 
 :::
 

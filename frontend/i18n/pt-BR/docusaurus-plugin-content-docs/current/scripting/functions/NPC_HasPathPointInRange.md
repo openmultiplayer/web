@@ -15,10 +15,10 @@ Verifica se um caminho tem algum ponto dentro do intervalo especificado a partir
 | Nome | Descrição |
 | ------ | ------------------------------------------ |
 | pathId | O ID do caminho a ser verificado |
-| x | A coordenada X da posição central |
-| y | A coordenada Y da posição central |
-| z | A coordenada Z da posição central |
-| radius | O raio para verificar pontos de caminho dentro de |
+| Float:x | A coordenada X da posição central |
+| Float:y | A coordenada Y da posição central |
+| Float:z | A coordenada Z da posição central |
+| Float:radius | O raio para verificar pontos de caminho dentro de |
 
 ## Retornos
 

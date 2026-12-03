@@ -33,7 +33,7 @@ public OnPlayerUpdate(playerid)
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Memperbarui variabel senjata
     }
-    return 1; // Kirim pembaruan ini ke pemain lain.
+    return 1; // Kirim pembaruan ini ke pemain lain
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -60,8 +60,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Darah pemain telah berubah sejak pembaruan terakhir -> server, jadi jelas itu yang diperbarui.
-        // Mari kita lakukan pemeriksaan lanjutan untuk melihat apakah dia kehilangan atau memperoleh Darah, cheat anti-health? ;)
+        // Darah pemain telah berubah sejak pembaruan terakhir -> server, jadi jelas itu yang diperbarui
+        // Mari kita lakukan pemeriksaan lanjutan untuk melihat apakah dia kehilangan atau memperoleh Darah
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

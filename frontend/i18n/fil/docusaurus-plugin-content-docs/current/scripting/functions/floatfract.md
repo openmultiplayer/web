@@ -9,9 +9,9 @@ tags: ["math", "floating-point"]
 
 Kunin ang fractional na bahagi ng float. Nangangahulugan ito ng halaga ng mga numero pagkatapos ng decimal point.
 
-| Name  | Description                                        |
-| ----- | -------------------------------------------------- |
-| value | Ang float para makuha ang fractional na bahagi ng. |
+| Name        | Description                                        |
+| ----------- | -------------------------------------------------- |
+| Float:value | Ang float para makuha ang fractional na bahagi ng. |
 
 ## Returns
 

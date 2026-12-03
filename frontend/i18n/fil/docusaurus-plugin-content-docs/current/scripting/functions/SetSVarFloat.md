@@ -11,10 +11,10 @@ tags: ["server variable", "svar"]
 
 Magtakda ng server variable na float.
 
-| Name        | Description                      |
-| ----------- | -------------------------------- |
-| varname[]   | Ang pangalan ng server variable. |
-| float_value | Ang float na itatakda.           |
+| Name              | Description                      |
+| ----------------- | -------------------------------- |
+| varname[]         | Ang pangalan ng server variable. |
+| Float:float_value | Ang float na itatakda.           |
 
 ## Returns
 

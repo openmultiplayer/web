@@ -11,11 +11,11 @@ tags: ["npc", "weapon", "accuracy"]
 
 Sets the accuracy of a specific weapon for an NPC.
 
-| Name     | Description                       |
-| -------- | --------------------------------- |
-| npcid    | The ID of the NPC                 |
-| weaponid | The weapon ID to set accuracy for |
-| accuracy | The accuracy value (0.0 to 1.0)   |
+| Name           | Description                       |
+| -------------- | --------------------------------- |
+| npcid          | The ID of the NPC                 |
+| weaponid       | The weapon ID to set accuracy for |
+| Float:accuracy | The accuracy value (0.0 to 1.0)   |
 
 ## Returns
 

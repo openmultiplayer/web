@@ -9,11 +9,11 @@ tags: ["player variable", "pvar"]
 
 Postavi float vrijednost player (igračeve) varijable.
 
-| Ime         | Deskripcija                                          |
-| ----------- | ---------------------------------------------------- |
-| playerid    | ID igrača čija će player varijabla biti postavljena. |
-| varname     | Ime player varijable.                                |
-| float_value | Float za pohraniti u player varijablu.               |
+| Ime               | Deskripcija                                          |
+| ----------------- | ---------------------------------------------------- |
+| playerid          | ID igrača čija će player varijabla biti postavljena. |
+| varname           | Ime player varijable.                                |
+| Float:float_value | Float za pohraniti u player varijablu.               |
 
 ## Returns
 

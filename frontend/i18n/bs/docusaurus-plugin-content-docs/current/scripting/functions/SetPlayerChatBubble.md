@@ -9,13 +9,13 @@ tags: ["player"]
 
 Kreira chat balončić iznad igračevog nametag-a.
 
-| Ime          | Deskripcija                                                |
-| ------------ | ---------------------------------------------------------- |
-| playerid     | Igrač koji će imati chat balončić.                         |
-| text[]       | Tekst za prikazati.                                        |
-| color        | Boja teksta.                                               |
-| drawdistance | Distanca sa koje će igrači moći vidjeti chat balončić.     |
-| expiretime   | Vrijeme u milisekundama za koje će balončić biti prikazan. |
+| Ime                | Deskripcija                                                |
+| ------------------ | ---------------------------------------------------------- |
+| playerid           | Igrač koji će imati chat balončić.                         |
+| text[]             | Tekst za prikazati.                                        |
+| color              | Boja teksta.                                               |
+| Float:drawdistance | Distanca sa koje će igrači moći vidjeti chat balončić.     |
+| expiretime         | Vrijeme u milisekundama za koje će balončić biti prikazan. |
 
 ## Returns
 

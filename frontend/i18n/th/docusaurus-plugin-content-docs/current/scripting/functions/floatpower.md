@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 Raises the given value to the power of the exponent.
 
-| Name     | Description                                                               |
-| -------- | ------------------------------------------------------------------------- |
-| value    | The value to raise to a power, as a floating-point number.                |
-| exponent | The exponent is also a floating-point number. It may be zero or negative. |
+| Name           | Description                                                               |
+| -------------- | ------------------------------------------------------------------------- |
+| Float:value    | The value to raise to a power, as a floating-point number.                |
+| Float:exponent | The exponent is also a floating-point number. It may be zero or negative. |
 
 ## ส่งคืน
 

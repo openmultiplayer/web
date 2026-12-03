@@ -13,9 +13,9 @@ Oyuncuya [3D Text Label](Create3DTextLabel) bağlama fonksiyonu.
 | ------------- | ------------------------------------------------------------------------------- |
 | Text3D:textid | [Create3DTextLabel](Create3DTextLabel) ile oluşturulmuş label ID'si.            |
 | playerid      | Label'ın bağlanacağı oyuncunun ID'si.                                           |
-| OffsetX       | Oyuncunun X-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
-| OffsetY       | Oyuncunun Y-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
-| OffsetZ       | Oyuncunun Z-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
+| Float:OffsetX | Oyuncunun X-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
+| Float:OffsetY | Oyuncunun Y-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
+| Float:OffsetZ | Oyuncunun Z-ofset koordinatı. (oyuncunun ortasından başlar, '0.0, 0.0, 0.0'dır) |
 
 ## Çalışınca Vereceği Sonuçlar
 

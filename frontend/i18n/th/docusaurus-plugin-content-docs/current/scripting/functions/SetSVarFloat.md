@@ -15,10 +15,10 @@ This function was added in SA-MP 0.3.7 R2 and will not work in earlier versions!
 
 Set a float server variable.
 
-| Name        | Description                      |
-| ----------- | -------------------------------- |
-| varname[]   | The name of the server variable. |
-| float_value | The float to be set.             |
+| Name              | Description                      |
+| ----------------- | -------------------------------- |
+| varname[]         | The name of the server variable. |
+| Float:float_value | The float to be set.             |
 
 ## ส่งคืน
 

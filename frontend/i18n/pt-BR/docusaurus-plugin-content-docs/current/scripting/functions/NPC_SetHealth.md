@@ -15,7 +15,7 @@ Define o valor de integridade de um NPC.
 | Nome | Descrição |
 | ------ | ----------------------- |
 | npcid | O ID do NPC |
-| health | O valor de integridade a ser definido |
+| Float:health | O valor de integridade a ser definido |
 
 ## Retornos
 

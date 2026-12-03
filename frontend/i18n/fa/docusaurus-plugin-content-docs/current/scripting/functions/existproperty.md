@@ -32,7 +32,7 @@ if (existproperty(0, "", 123984334))
 
 :::tip
 
-توصیه می‌شود به جای این native ها از PVars/SVars یا پلاگین GVar استفاده کنید زیرا بسیار کند هستند.
+توصیه می‌شود به جای این native ها از PVars/SVars یا [پلاگین GVar](https://github.com/samp-incognito/samp-gvar-plugin) استفاده کنید زیرا بسیار کند هستند.
 
 :::
 

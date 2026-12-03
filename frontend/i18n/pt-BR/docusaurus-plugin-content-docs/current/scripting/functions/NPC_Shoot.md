@@ -18,13 +18,13 @@ Faz um NPC disparar um tiro de arma.
 | weapon | A arma ID para usar para atirar |
 | hitId | O ID da entidade alvo sendo baleada |
 | hitType | O tipo de entidade atingida (jogador, NPC, veículo, etc.) |
-| endPointX | Coordenada X do ponto final do marcador |
-| endPointY | Coordenada Y do ponto final do marcador |
-| endPointZ | Coordenada Z do ponto final do marcador |
-| offsetX | Deslocamento X do ponto de acerto |
-| offsetY | Deslocamento Y do ponto de acerto |
-| offsetZ | Deslocamento Z do ponto de acerto |
-| isHit | Se o tiro realmente atinge o alvo |
+| Float:endPointX | Coordenada X do ponto final do marcador |
+| Float:endPointY | Coordenada Y do ponto final do marcador |
+| Float:endPointZ | Coordenada Z do ponto final do marcador |
+| Float:offsetX | Deslocamento X do ponto de acerto |
+| Float:offsetY | Deslocamento Y do ponto de acerto |
+| Float:offsetZ | Deslocamento Z do ponto de acerto |
+| bool:isHit | Se o tiro realmente atinge o alvo |
 | checkInBetweenFlags | Sinalizadores de verificação de entidade (padrão: NPC_ENTITY_CHECK_ALL) |
 
 ## Retornos

@@ -9,13 +9,13 @@ tags: ["player"]
 
 Creates a chat bubble above a player's name tag.
 
-| Name         | Description                                                      |
-| ------------ | ---------------------------------------------------------------- |
-| playerid     | The player which should have the chat bubble.                    |
-| text[]       | The text to display.                                             |
-| color        | The text color                                                   |
-| drawdistance | The distance from where players are able to see the chat bubble. |
-| expiretime   | The time in miliseconds the bubble should be displayed for.      |
+| Name               | Description                                                      |
+| ------------------ | ---------------------------------------------------------------- |
+| playerid           | The player which should have the chat bubble.                    |
+| text[]             | The text to display.                                             |
+| color              | The text color                                                   |
+| Float:drawdistance | The distance from where players are able to see the chat bubble. |
+| expiretime         | The time in miliseconds the bubble should be displayed for.      |
 
 ## ส่งคืน
 

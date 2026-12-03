@@ -15,11 +15,11 @@ Sets an animation for an NPC using animation ID.
 | ----------- | ------------------------------------------------- |
 | npcid       | The ID of the NPC                                 |
 | animationid | The animation ID to set                           |
-| delta       | Animation speed (typically 4.1)                   |
-| loop        | Whether the animation should loop                 |
-| lockX       | Lock movement on X axis during animation          |
-| lockY       | Lock movement on Y axis during animation          |
-| freeze      | Freeze the NPC after animation                    |
+| Float:delta | Animation speed (typically 4.1)                   |
+| bool:loop   | Whether the animation should loop                 |
+| bool:lockX  | Lock movement on X axis during animation          |
+| bool:lockY  | Lock movement on Y axis during animation          |
+| bool:freeze | Freeze the NPC after animation                    |
 | time        | Animation duration in milliseconds (0 = infinite) |
 
 ## Returns

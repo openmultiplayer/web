@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Met à jour la variable arme du joueur
     }
-    return 1; // Envoi de la mise à jour à tous les joueurs.
+    return 1; // Envoi de la mise à jour à tous les joueurs
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -58,8 +58,8 @@ public OnPlayerUpdate(playerid)
 
 	if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
 	{
-	    // La vie du joueur a changé depuis la dernière mise à jour, c'est donc bien la mise à jour qui a été envoyée.
-	    // Vérifions s'il a perdu ou gagné de la vie (anti-cheat vie ? ;))
+	    // La vie du joueur a changé depuis la dernière mise à jour, c'est donc bien la mise à jour qui a été envoyée
+	    // Vérifions s'il a perdu ou gagné de la vie
 
 	    if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
 	    {

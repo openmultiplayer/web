@@ -60,8 +60,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Zdravlje igrača se promijenilo od zadnjeg ažuriranja -> servera, pa je očito da je to stvar ažurirano.
-        // Dalje provjeravamo je li izgubio ili stekao zdravlje, anti-health cheat? ;)
+        // Zdravlje igrača se promijenilo od zadnjeg ažuriranja -> servera, pa je očito da je to stvar ažurirano
+        // Dalje provjeravamo je li izgubio ili stekao zdravlje
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

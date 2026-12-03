@@ -163,7 +163,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note نکته
 
-- شبیه **DIALOG_STYLE_INPUT**.
+شبیه **DIALOG_STYLE_INPUT**.
 
 :::
 
@@ -217,7 +217,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 :::note نکته
 
-- شبیه **DIALOG_STYLE_LIST**.
+شبیه **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -247,7 +247,7 @@ Pistol\t$1000\t50",
 
 :::note نکته
 
-- **inputtext** متن _اولین ستون_ از **listitem** انتخاب شده، بدون رنگ ها.
+**inputtext** متن _اولین ستون_ از **listitem** انتخاب شده، بدون رنگ ها.
 
 :::
 
@@ -273,7 +273,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note نکته
 
-- شبیه **DIALOG_STYLE_LIST**.
+شبیه **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -304,7 +304,7 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 :::note نکته
 
-- **inputtext** متن _اولین ستون_ از **listitem** انتخاب شده، بدون رنگ ها.
+**inputtext** متن _اولین ستون_ از **listitem** انتخاب شده، بدون رنگ ها.
 
 :::
 

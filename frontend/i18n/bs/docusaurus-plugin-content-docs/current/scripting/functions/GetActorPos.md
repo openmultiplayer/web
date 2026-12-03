@@ -11,12 +11,12 @@ tags: ["actor"]
 
 Dobij poziciju actora.
 
-| Ime     | Deskripcija                                                                         |
-| ------- | ----------------------------------------------------------------------------------- |
-| actorid | ID actora koji će dobiti poziciju. Returnan od funkcije [CreateActor](CreateActor). |
-| X       | Float varijabla proslijeđena referencom u kojoj se pohranjuje X koordinata actora.  |
-| Y       | Float varijabla proslijeđena referencom u kojoj se pohranjuje Y koordinata actora.  |
-| Z       | Float varijabla proslijeđena referencom u kojoj se pohranjuje Z koordinata actora.  |
+| Ime      | Deskripcija                                                                         |
+| -------- | ----------------------------------------------------------------------------------- |
+| actorid  | ID actora koji će dobiti poziciju. Returnan od funkcije [CreateActor](CreateActor). |
+| &Float:X | Float varijabla proslijeđena referencom u kojoj se pohranjuje X koordinata actora.  |
+| &Float:Y | Float varijabla proslijeđena referencom u kojoj se pohranjuje Y koordinata actora.  |
+| &Float:Z | Float varijabla proslijeđena referencom u kojoj se pohranjuje Z koordinata actora.  |
 
 ## Returns
 

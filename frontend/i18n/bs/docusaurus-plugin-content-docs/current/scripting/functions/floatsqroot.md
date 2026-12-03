@@ -9,9 +9,9 @@ tags: ["math", "floating-point"]
 
 Izračunava [kvadratni korijen](https://en.wikipedia.org/wiki/Square_root) zadate vrijednosti.
 
-| Ime   | Deskripcija                                      |
-| ----- | ------------------------------------------------ |
-| value | Vrijednost za izračunavanje kvadratnog korijena. |
+| Ime         | Deskripcija                                      |
+| ----------- | ------------------------------------------------ |
+| Float:value | Vrijednost za izračunavanje kvadratnog korijena. |
 
 ## Returns
 

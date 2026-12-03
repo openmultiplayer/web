@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- NPC 在生成前必须通过 [NPC_Create](NPC_Create) 创建。
+NPC 在生成前必须通过 [NPC_Create](NPC_Create) 创建。
 
 :::
 

@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 Daje zadanu vrijednost u potenciju eksponenta.
 
-| Ime      | Deskripcija                                                                 |
-| -------- | --------------------------------------------------------------------------- |
-| value    | Vrijednost koju treba povisiti u stepen kao broj s pomičnom zarezom.        |
-| exponent | Eksponent je također broj s pomičnom zarezom. Može biti nula ili negativna. |
+| Ime            | Deskripcija                                                                 |
+| -------------- | --------------------------------------------------------------------------- |
+| Float:value    | Vrijednost koju treba povisiti u stepen kao broj s pomičnom zarezom.        |
+| Float:exponent | Eksponent je također broj s pomičnom zarezom. Može biti nula ili negativna. |
 
 ## Returns
 

@@ -11,10 +11,10 @@ tags: ["npc", "armour", "health"]
 
 Sets an NPC's armour level.
 
-| Name   | Description                   |
-| ------ | ----------------------------- |
-| npcid  | The ID of the NPC             |
-| armour | The armour amount (0.0-100.0) |
+| Name         | Description                   |
+| ------------ | ----------------------------- |
+| npcid        | The ID of the NPC             |
+| Float:armour | The armour amount (0.0-100.0) |
 
 ## Returns
 

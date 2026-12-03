@@ -11,10 +11,10 @@ tags: ["npc", "health"]
 
 Sets the health value of an NPC.
 
-| Name   | Description             |
-| ------ | ----------------------- |
-| npcid  | The ID of the NPC       |
-| health | The health value to set |
+| Name         | Description             |
+| ------------ | ----------------------- |
+| npcid        | The ID of the NPC       |
+| Float:health | The health value to set |
 
 ## Returns
 
