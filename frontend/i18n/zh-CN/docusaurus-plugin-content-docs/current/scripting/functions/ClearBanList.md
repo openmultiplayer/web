@@ -2,10 +2,10 @@
 title: ClearBanList
 sidebar_label: ClearBanList
 description: 清空服务器封禁列表
-tags: []
+tags: ["administration", "ban"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -47,9 +47,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [BlockIpAddress](BlockIpAddress): 临时封锁 IP 地址
-- [UnBlockIpAddress](UnBlockIpAddress): 解除 IP 封锁
+- [BlockIpAddress](BlockIpAddress): 阻止指定IP地址在指定时间内连接服务器
+- [UnBlockIpAddress](UnBlockIpAddress): 解除先前被阻止的 IP 地址
 - [Ban](Ban): 封禁指定玩家
-- [BanEx](BanEx): 自定义理由封禁玩家
-- [Kick](Kick): 踢出玩家
-- [IsBanned](IsBanned): 检测 IP 是否被封禁
+- [BanEx](BanEx): 封禁玩家并指定原因
+- [Kick](Kick): 踢出服务器
+- [IsBanned](IsBanned): 检测指定 IP 是否被封禁

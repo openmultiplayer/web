@@ -2,7 +2,7 @@
 title: SetPlayerFacingAngle
 sidebar_label: SetPlayerFacingAngle
 description: 设置玩家的朝向角度（Z轴旋转）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -34,7 +34,7 @@ SetPlayerFacingAngle(playerid, 0.0); // 玩家面向北方
         南方 (180)
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -46,4 +46,4 @@ GTA:SA 中的角度方向与现实世界相反：现实中的 90 度对应*东�
 
 - [GetPlayerFacingAngle](GetPlayerFacingAngle): 获取玩家当前朝向角度
 - [GetPlayerRotationQuat](GetPlayerRotationQuat): 获取玩家的四元数旋转参数
-- [SetPlayerPos](SetPlayerPos): 设置玩家坐标
+- [SetPlayerPos](SetPlayerPos): 设置玩家的位置

@@ -2,10 +2,10 @@
 title: NPC_Respawn
 sidebar_label: NPC_Respawn
 description: 让 NPC 重生到其出生位置，重置其状态。
-tags: ["npc", "出生", "重生"]
+tags: ["npc", "spawn", "respawn"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -61,12 +61,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_Spawn](NPC_Spawn): NPC 的初始出生。
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置。
-- [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值。
+- [NPC_Spawn](NPC_Spawn): NPC 的初始生成
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
+- [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡。
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 出生时调用。
-- [OnNPCRespawn](../callbacks/OnNPCRespawn): NPC 重生时调用。
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用
+- [OnNPCRespawn](../callbacks/OnNPCRespawn): 当 NPC 重生时调用

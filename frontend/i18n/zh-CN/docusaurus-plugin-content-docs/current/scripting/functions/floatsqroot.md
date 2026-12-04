@@ -2,7 +2,7 @@
 title: floatsqroot
 sidebar_label: floatsqroot
 description: 计算指定浮点数的平方根。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -23,7 +23,7 @@ tags: ["数学", "浮点数"]
 new Float:sqroot = floatsqroot(25.0); // 返回5.0，因为5x5=25
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -35,4 +35,3 @@ new Float:sqroot = floatsqroot(25.0); // 返回5.0，因为5x5=25
 
 - [floatpower](floatpower): 对指定数值进行幂运算
 - [floatlog](floatlog): 计算浮点数的对数
-- [floatabs](floatabs): 获取浮点数的绝对值

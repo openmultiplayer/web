@@ -2,7 +2,7 @@
 title: NPC 常量
 sidebar_label: NPC 常量
 description: NPC 函数和回调中使用的常量。
-tags: ["npc", "常量"]
+tags: ["npc", "constants"]
 ---
 
 本页面列出了 open.mp 中所有 NPC 函数特有的常量。
@@ -34,7 +34,7 @@ tags: ["npc", "常量"]
 | 1   | NPC_MOVE_TYPE_WALK    | NPC 步行前往目标                       |
 | 2   | NPC_MOVE_TYPE_JOG     | NPC 慢跑前往目标（大多数函数的默认值） |
 | 3   | NPC_MOVE_TYPE_SPRINT  | NPC 冲刺前往目标                       |
-| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（车辆移动）           |
+| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（载具移动）           |
 | 5   | NPC_MOVE_TYPE_AUTO    | 自动移动类型                           |
 
 ## 移动速度
@@ -58,7 +58,7 @@ tags: ["npc", "常量"]
 | 1   | NPC_ENTITY_CHECK_PLAYER       | 检查与玩家的碰撞             |
 | 2   | NPC_ENTITY_CHECK_NPC          | 检查与其他 NPC 的碰撞        |
 | 4   | NPC_ENTITY_CHECK_ACTOR        | 检查与演员的碰撞             |
-| 8   | NPC_ENTITY_CHECK_VEHICLE      | 检查与车辆的碰撞             |
+| 8   | NPC_ENTITY_CHECK_VEHICLE      | 检查与载具的碰撞             |
 | 16  | NPC_ENTITY_CHECK_OBJECT       | 检查与物体的碰撞             |
 | 32  | NPC_ENTITY_CHECK_POBJECT_ORIG | 检查与玩家物体的碰撞（原始） |
 | 64  | NPC_ENTITY_CHECK_POBJECT_TARG | 检查与玩家物体的碰撞（目标） |
@@ -123,7 +123,7 @@ NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_ALL)
 // 仅检查与玩家的碰撞
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_PLAYER);
 
-// 检查与玩家和车辆的碰撞
+// 检查与玩家和载具的碰撞
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6,
          NPC_ENTITY_CHECK_PLAYER | NPC_ENTITY_CHECK_VEHICLE);
 
@@ -193,4 +193,4 @@ for (new i = 0; i < NPC_MAX_NODES; i++)
 
 - [武器常量](constants#武器常量) - 用于 NPC 的武器 ID
 - [玩家状态](playerstates) - 可能适用于 NPC 的玩家状态常量
-- [车辆 ID](vehicleid) - NPC 车辆函数中使用的车辆模型 ID
+- [载具 ID](vehicleid) - NPC 载具函数中使用的载具模型 ID

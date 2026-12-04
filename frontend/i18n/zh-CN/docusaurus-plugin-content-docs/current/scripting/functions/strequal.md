@@ -2,10 +2,10 @@
 title: strequal
 sidebar_label: strequal
 description: 比较两个字符串是否相同。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -39,7 +39,7 @@ else
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

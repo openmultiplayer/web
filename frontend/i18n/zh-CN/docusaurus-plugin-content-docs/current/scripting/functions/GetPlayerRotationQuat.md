@@ -2,10 +2,10 @@
 title: GetPlayerRotationQuat
 sidebar_label: GetPlayerRotationQuat
 description: 以四元数形式获取玩家三维旋转参数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -39,7 +39,7 @@ new
 GetPlayerRotationQuat(playerid, w, x, y, z);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -50,5 +50,5 @@ GetPlayerRotationQuat(playerid, w, x, y, z);
 ## 相关函数
 
 - [SetPlayerFacingAngle](SetPlayerFacingAngle): 设置玩家面朝方向（Z 轴旋转）
-- [GetPlayerFacingAngle](GetPlayerFacingAngle): 获取玩家面朝方向
-- [GetVehicleRotationQuat](GetVehicleRotationQuat): 获取车辆四元数旋转参数
+- [GetPlayerFacingAngle](GetPlayerFacingAngle): 获取玩家当前朝向角度
+- [GetVehicleRotationQuat](GetVehicleRotationQuat): 获取载具的四元数旋转参数

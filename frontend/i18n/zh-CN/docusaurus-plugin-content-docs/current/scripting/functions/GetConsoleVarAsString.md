@@ -2,18 +2,18 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: 获取控制台变量的字符串类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述
 
 获取控制台变量的字符串类型值。
 
-| 参数         | 说明                             |
-| ------------ | -------------------------------- |
-| const cvar[] | 要获取的字符串类型控制台变量名称 |
-| buffer[]     | 存储值的数组变量（引用传递）     |
-| len          | 存储字符串的缓冲区长度           |
+| 参数                  | 说明                             |
+| --------------------- | -------------------------------- |
+| const cvar[]          | 要获取的字符串类型控制台变量名称 |
+| buffer[]              | 存储值的数组变量（引用传递）     |
+| len = sizeof (buffer) | 应存储的字符串长度               |
 
 ## 返回值
 
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

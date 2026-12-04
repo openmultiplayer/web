@@ -1,20 +1,20 @@
 ---
 title: OnPlayerClickPlayerGangZone
 sidebar_label: OnPlayerClickPlayerGangZone
-description: 当玩家在暂停菜单地图上右键点击个人帮派区域时触发此回调
-tags: ["玩家", "帮派区域"]
+description: 当玩家在暂停菜单地图上右键点击玩家帮派区域时触发此回调
+tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-当玩家在暂停菜单地图上右键点击个人帮派区域时触发此回调。
+当玩家在暂停菜单地图上右键点击玩家帮派区域时触发此回调。
 
 | 参数     | 说明                   |
 | -------- | ---------------------- |
 | playerid | 触发点击操作的玩家ID   |
-| zoneid   | 被点击的个人帮派区域ID |
+| zoneid   | 被点击的玩家帮派区域ID |
 
 ## 返回值
 
@@ -28,7 +28,7 @@ tags: ["玩家", "帮派区域"]
 public OnPlayerClickPlayerGangZone(playerid, zoneid)
 {
     new string[128];
-    format(string, sizeof(string), "你点击了个人帮派区域 %i", zoneid);
+    format(string, sizeof(string), "你点击了玩家帮派区域 %i", zoneid);
     SendClientMessage(playerid, 0xFFFFFFFF, string);
     return 1;
 }
@@ -36,7 +36,7 @@ public OnPlayerClickPlayerGangZone(playerid, zoneid)
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [CreatePlayerGangZone](../functions/CreatePlayerGangZone)：创建个人帮派区域
-- [PlayerGangZoneDestroy](../functions/PlayerGangZoneDestroy)：销毁个人帮派区域
+- [CreatePlayerGangZone](../functions/CreatePlayerGangZone)：创建玩家帮派区域
+- [PlayerGangZoneDestroy](../functions/PlayerGangZoneDestroy)：销毁玩家帮派区域

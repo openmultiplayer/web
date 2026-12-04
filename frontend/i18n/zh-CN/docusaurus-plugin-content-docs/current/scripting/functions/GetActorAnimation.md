@@ -2,10 +2,10 @@
 title: GetActorAnimation
 sidebar_label: GetActorAnimation
 description: 获取演员当前正在播放的动画信息。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -18,7 +18,7 @@ tags: ["演员"]
 | librarySize        | 动画库名称数组的长度                        |
 | animationName[]    | 用于存储动画名称的数组（引用传递）          |
 | nameSize           | 动画名称数组的长度                          |
-| &Float:delta       | 浮点变量，用于存储动画增量（引用传递）      |
+| &Float:delta       | 浮点变量，用于存储动画播放速度（引用传递）  |
 | &bool:loop         | 布尔变量，用于存储循环状态（引用传递）      |
 | &bool:lockX        | 布尔变量，用于存储 X 轴锁定状态（引用传递） |
 | &bool:lockY        | 布尔变量，用于存储 Y 轴锁定状态（引用传递） |
@@ -56,5 +56,5 @@ public OnGameModeInit()
 ## 相关函数
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
-- [ApplyActorAnimation](ApplyActorAnimation): 对演员应用动画
-- [ClearActorAnimations](ClearActorAnimations): 清除演员的所有动画
+- [ApplyActorAnimation](ApplyActorAnimation): 为演员应用动画
+- [ClearActorAnimations](ClearActorAnimations): 清除演员当前应用的动画

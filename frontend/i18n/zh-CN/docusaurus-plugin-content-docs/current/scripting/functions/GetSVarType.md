@@ -2,7 +2,7 @@
 title: GetSVarType
 sidebar_label: GetSVarType
 description: 获取服务器变量的类型（整型/浮点型/字符串型）
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
 ## 描述
@@ -16,6 +16,8 @@ tags: ["服务器变量"]
 ## 返回值
 
 返回服务器变量的[类型](../resources/svartypes)
+
+若指定名称的服务器变量不存在，则返回 `SERVER_VARTYPE_NONE`（0）。
 
 ## 示例
 

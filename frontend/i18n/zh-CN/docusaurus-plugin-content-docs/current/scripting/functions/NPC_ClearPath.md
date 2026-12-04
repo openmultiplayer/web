@@ -2,10 +2,10 @@
 title: NPC_ClearPath
 sidebar_label: NPC_ClearPath
 description: 清除 NPC 路径中的所有路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此函数会从指定路径中移除所有路径点
 - 路径本身保持有效状态，可以重复使用
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_CreatePath](NPC_CreatePath): 创建新路径
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
-- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 移除特定点
+- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
 - [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 
 ## 相关回调

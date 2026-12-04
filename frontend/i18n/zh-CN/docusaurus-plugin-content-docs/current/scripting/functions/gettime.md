@@ -2,7 +2,7 @@
 title: gettime
 sidebar_label: gettime
 description: 获取服务器当前时间，并将小时、分钟和秒存储到指定变量中。
-tags: ["时间"]
+tags: ["time"]
 ---
 
 ## 描述
@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", hours, minutes, seconds);
 printf("自1970年1月1日午夜起的秒数: %d", timestamp);
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

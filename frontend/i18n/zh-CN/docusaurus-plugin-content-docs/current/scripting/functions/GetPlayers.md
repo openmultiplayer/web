@@ -2,10 +2,10 @@
 title: GetPlayers
 sidebar_label: GetPlayers
 description: 获取当前在线玩家的ID数组
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -35,5 +35,5 @@ length = GetPlayers(players, sizeof(players));
 
 ## 相关函数
 
-- [GetVehicles](GetVehicles): 获取已创建车辆的 ID 数组
+- [GetVehicles](GetVehicles): 获取已创建载具的 ID 数组
 - [GetActors](GetActors): 获取已创建演员的 ID 数组

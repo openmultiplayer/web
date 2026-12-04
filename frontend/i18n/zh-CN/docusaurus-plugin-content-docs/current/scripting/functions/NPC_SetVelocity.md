@@ -2,10 +2,10 @@
 title: NPC_SetVelocity
 sidebar_label: NPC_SetVelocity
 description: 设置NPC的速度
-tags: ["npc", "速度", "移动"]
+tags: ["npc", "velocity", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -68,7 +68,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 速度值决定了移动的速度和方向
 - 正 Z 值使 NPC 向上移动，负值使 NPC 向下移动
@@ -77,9 +77,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetVelocity](NPC_GetVelocity): 获取 NPC 速度
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
 - [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时被调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

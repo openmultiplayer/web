@@ -2,10 +2,10 @@
 title: NPC_HasPathPointInRange
 sidebar_label: NPC_HasPathPointInRange
 description: 检查路径中是否有任何点在给定坐标的指定范围内。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -43,14 +43,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         GetPlayerPos(playerid, x, y, z);
         new bool:hasPoint = NPC_HasPathPointInRange(pathid, x, y, z, 50.0);
 
-        SendClientMessage(playerid, 0x00FF00FF, "路径 %d 是否有点在你附近 (%.2f, %.2f, %.2f): %s", pathid, x, y, z, hasPoint ? "是" : "否");
+        SendClientMessage(playerid, 0x00FF00FF, "路径 %d 在你附近存在路径点 (%.2f, %.2f, %.2f): %s", pathid, x, y, z, hasPoint ? "是" : "否");
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此函数用于在开始路径移动前检查 NPC 路径是否与特定区域或位置相交
 - 函数检查给定位置与每个路径点之间的 3D 距离
@@ -58,10 +58,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_CreatePath](NPC_CreatePath): 创建 NPC 移动的新路径
+- [NPC_CreatePath](NPC_CreatePath): 创建新路径
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径中特定点的信息
-- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 跟随预定义路径
+- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
 
 ## 相关回调
 

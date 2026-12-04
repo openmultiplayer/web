@@ -2,10 +2,10 @@
 title: SetActorSkin
 sidebar_label: SetActorSkin
 description: 设置演员的皮肤。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -38,4 +38,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
-- [GetActorSkin](GetActorSkin): 获取演员的皮肤
+- [GetActorSkin](GetActorSkin): 获取演员皮肤 ID

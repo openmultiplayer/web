@@ -2,7 +2,7 @@
 title: ispacked
 sidebar_label: ispacked
 description: 检查字符串是否已打包
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -32,5 +32,5 @@ if (ispacked(string))
 
 ## 相关函数
 
-- [strpack](strpack): 打包字符串
+- [strpack](strpack): 将字符串打包到目标字符串
 - [strunpack](strunpack): 解包字符串

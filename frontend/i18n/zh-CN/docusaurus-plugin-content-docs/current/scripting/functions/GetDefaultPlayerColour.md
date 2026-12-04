@@ -2,10 +2,10 @@
 title: GetDefaultPlayerColour
 sidebar_label: GetDefaultPlayerColour
 description: 获取玩家ID的默认颜色。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -27,4 +27,4 @@ new colour = GetDefaultPlayerColour(playerid);  // 获取玩家的默认颜色
 
 ## 相关函数
 
-- [GetPlayerColor](GetPlayerColor): 获取玩家当前使用的颜色
+- [GetPlayerColor](GetPlayerColor): 获取玩家当前颜色

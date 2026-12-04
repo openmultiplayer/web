@@ -2,10 +2,10 @@
 title: NPC_ApplyAnimation
 sidebar_label: NPC_ApplyAnimation
 description: 对 NPC 应用特定动画。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 使用 `time` 参数设置动画持续时间
 - 锁定参数可防止动画期间在特定轴上移动

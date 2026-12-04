@@ -2,14 +2,14 @@
 title: GetPlayerCameraTargetPlayerObject
 sidebar_label: GetPlayerCameraTargetPlayerObject
 description: 获取玩家当前正在注视的玩家物体ID
-tags: ["玩家", "视角", "物体", "玩家物体"]
+tags: ["player", "camera", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取玩家当前正在注视的玩家创建物体（player-object）的 ID
+获取玩家当前正在注视的玩家物体的 ID
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -17,7 +17,7 @@ tags: ["玩家", "视角", "物体", "玩家物体"]
 
 ## 返回值
 
-玩家正在注视的玩家物体 ID（若无可视物体则返回 INVALID_OBJECT_ID）
+玩家正在注视的玩家物体 ID（若返回 INVALID_OBJECT_ID（65535），表示玩家未注视任何物体）
 
 ## 示例代码
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家注视的全局物体 ID
-- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家注视的车辆 ID
-- [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家注视的玩家 ID
+- [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家当前注视的物体 ID
+- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的载具 ID
+- [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家当前注视的玩家 ID
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

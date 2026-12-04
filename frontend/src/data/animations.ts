@@ -16336,3 +16336,5443 @@ export const getAnimation = (
 export const getVideoPath = (library: string, name: string): string => {
   return `http://assets.open.mp/assets/anims/${library}/${name}.webm`;
 };
+
+export type AnimationTranslation = { description?: string; notes?: string };
+
+export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTranslation>> = {
+  "zh-CN": {
+    "1": {
+      "description": "双手推门动作"
+    },
+    "2": {
+      "description": "地面坐姿起始动作"
+    },
+    "3": {
+      "description": "地面坐姿循环"
+    },
+    "4": {
+      "description": "从地面站立动作"
+    },
+    "5": {
+      "description": "接取饮料动作"
+    },
+    "6": {
+      "description": "等待饮料循环动作"
+    },
+    "7": {
+      "description": "点单饮料动作"
+    },
+    "8": {
+      "description": "男性酒保待机动作"
+    },
+    "9": {
+      "description": "从底层货架取瓶动作"
+    },
+    "10": {
+      "description": "递送酒瓶动作"
+    },
+    "11": {
+      "description": "向玻璃杯倾倒液体动作"
+    },
+    "12": {
+      "description": "女性酒保前倾起始动作"
+    },
+    "13": {
+      "description": "女性酒保待机循环"
+    },
+    "14": {
+      "description": "酒保接单动作"
+    },
+    "15": {
+      "description": "女性饮酒循环"
+    },
+    "16": {
+      "description": "男性饮酒循环"
+    },
+    "17": {
+      "description": "第一次挥棒击打"
+    },
+    "18": {
+      "description": "第二次挥棒击打"
+    },
+    "19": {
+      "description": "第三次挥棒击打"
+    },
+    "20": {
+      "description": "对倒地目标的挥棒击打"
+    },
+    "21": {
+      "description": "棒球格挡动作"
+    },
+    "22": {
+      "description": "被球棒击中反应 1"
+    },
+    "23": {
+      "description": "被球棒击中反应 2"
+    },
+    "24": {
+      "description": "被球棒击中反应 3"
+    },
+    "25": {
+      "description": "持棒待机姿势"
+    },
+    "26": {
+      "description": "持棒奔跑攻击"
+    },
+    "27": {
+      "description": "持棒部件动画"
+    },
+    "28": {
+      "description": "[缺失动画]"
+    },
+    "29": {
+      "description": "[缺失动画]"
+    },
+    "30": {
+      "description": "[缺失动画]"
+    },
+    "31": {
+      "description": "女友挥手动画"
+    },
+    "32": {
+      "description": "窗口恐慌动作"
+    },
+    "33": {
+      "description": "窗口恐慌动作"
+    },
+    "34": {
+      "description": "窗口恐慌动作"
+    },
+    "35": {
+      "description": "窗口恐慌动作"
+    },
+    "36": {
+      "description": "窗口恐慌循环"
+    },
+    "37": {
+      "description": "女友亲吻动画"
+    },
+    "38": {
+      "description": "男性倚靠抽烟循环"
+    },
+    "39": {
+      "description": "玩家亲吻动画"
+    },
+    "40": {
+      "description": "洗漱动作"
+    },
+    "41": {
+      "description": "女性日光浴动作"
+    },
+    "42": {
+      "description": "男性日光浴循环"
+    },
+    "43": {
+      "description": "男性海滩坐姿"
+    },
+    "44": {
+      "description": "女性海滩坐姿"
+    },
+    "45": {
+      "description": "替代男性海滩坐姿"
+    },
+    "46": {
+      "description": "健身庆祝动作"
+    },
+    "47": {
+      "description": "卧推下放动作"
+    },
+    "48": {
+      "description": "结束卧推动作"
+    },
+    "49": {
+      "description": "开始卧推动作"
+    },
+    "50": {
+      "description": "卧推上举动作 A 型"
+    },
+    "51": {
+      "description": "卧推上举动作 B 型"
+    },
+    "52": {
+      "description": "流畅卧推上举"
+    },
+    "53": {
+      "description": "左侧进入注射动作"
+    },
+    "54": {
+      "description": "右侧进入注射动作"
+    },
+    "55": {
+      "description": "左侧退出注射动作"
+    },
+    "56": {
+      "description": "右侧退出注射动作"
+    },
+    "57": {
+      "description": "Sanchez 摩托后仰"
+    },
+    "58": {
+      "description": "Sanchez 前侧扫射"
+    },
+    "59": {
+      "description": "Sanchez 左侧扫射"
+    },
+    "60": {
+      "description": "Sanchez 右侧扫射"
+    },
+    "61": {
+      "description": "Sanchez 前倾动作"
+    },
+    "62": {
+      "description": "高速跳离 Sanchez"
+    },
+    "63": {
+      "description": "左侧下车动作"
+    },
+    "64": {
+      "description": "右侧下车动作"
+    },
+    "65": {
+      "description": "Sanchez 碰撞反应"
+    },
+    "66": {
+      "description": "左侧跃上 Sanchez"
+    },
+    "67": {
+      "description": "右侧跃上 Sanchez"
+    },
+    "68": {
+      "description": "前踢动作"
+    },
+    "69": {
+      "description": "Sanchez 左倾"
+    },
+    "70": {
+      "description": "乘客受惊反应"
+    },
+    "71": {
+      "description": "倒车操作"
+    },
+    "72": {
+      "description": "骑行基本状态"
+    },
+    "73": {
+      "description": "Sanchez 右倾"
+    },
+    "74": {
+      "description": "从后方上车"
+    },
+    "75": {
+      "description": "静止骑行状态"
+    },
+    "76": {
+      "description": "Freeway 摩托后仰"
+    },
+    "77": {
+      "description": "Freeway 前侧扫射"
+    },
+    "78": {
+      "description": "Freeway 左侧扫射"
+    },
+    "79": {
+      "description": "Freeway 右侧扫射"
+    },
+    "80": {
+      "description": "Freeway 前倾"
+    },
+    "81": {
+      "description": "高速脱离 Freeway"
+    },
+    "82": {
+      "description": "左侧下车动作"
+    },
+    "83": {
+      "description": "右侧下车动作"
+    },
+    "84": {
+      "description": "Freeway 碰撞反应"
+    },
+    "85": {
+      "description": "左侧跃上 Freeway"
+    },
+    "86": {
+      "description": "右侧跃上 Freeway"
+    },
+    "87": {
+      "description": "前踢上车动作"
+    },
+    "88": {
+      "description": "Freeway 左倾"
+    },
+    "89": {
+      "description": "乘客受惊反应"
+    },
+    "90": {
+      "description": "倒车操作"
+    },
+    "91": {
+      "description": "骑行基本状态"
+    },
+    "92": {
+      "description": "Freeway 右倾"
+    },
+    "93": {
+      "description": "静止骑行状态"
+    },
+    "94": {
+      "description": "站立平衡起始"
+    },
+    "95": {
+      "description": "平衡结束返回座位"
+    },
+    "96": {
+      "description": "跳跃下车动作"
+    },
+    "97": {
+      "description": "准备跳跃起始"
+    },
+    "98": {
+      "description": "取消跳跃动作"
+    },
+    "99": {
+      "description": "与卡车司机搏斗"
+    },
+    "100": {
+      "description": "卡车司机挣扎动作"
+    },
+    "101": {
+      "description": "卡车司机被抛出"
+    },
+    "102": {
+      "description": "劫车者抢夺卡车"
+    },
+    "103": {
+      "description": "PCJ 摩托后仰"
+    },
+    "104": {
+      "description": "PCJ 前侧扫射"
+    },
+    "105": {
+      "description": "PCJ 左侧扫射"
+    },
+    "106": {
+      "description": "PCJ 右侧扫射"
+    },
+    "107": {
+      "description": "PCJ 前倾动作"
+    },
+    "108": {
+      "description": "高速脱离 PCJ"
+    },
+    "109": {
+      "description": "左侧下车动作"
+    },
+    "110": {
+      "description": "右侧下车动作"
+    },
+    "111": {
+      "description": "PCJ 碰撞反应"
+    },
+    "112": {
+      "description": "左侧跃上 PCJ"
+    },
+    "113": {
+      "description": "右侧跃上 PCJ"
+    },
+    "114": {
+      "description": "前侧上车动作"
+    },
+    "115": {
+      "description": "PCJ 左倾"
+    },
+    "116": {
+      "description": "乘客动画"
+    },
+    "117": {
+      "description": "倒车操作"
+    },
+    "118": {
+      "description": "骑行基本状态"
+    },
+    "119": {
+      "description": "PCJ 右倾"
+    },
+    "120": {
+      "description": "骑行中左侧抢夺动作"
+    },
+    "121": {
+      "description": "骑行中右侧抢夺动作"
+    },
+    "122": {
+      "description": "静止骑行状态"
+    },
+    "123": {
+      "description": "Faggio 后仰动作"
+    },
+    "124": {
+      "description": "Faggio 前侧扫射"
+    },
+    "125": {
+      "description": "Faggio 左侧扫射"
+    },
+    "126": {
+      "description": "Faggio 右侧扫射"
+    },
+    "127": {
+      "description": "Faggio 前倾动作"
+    },
+    "128": {
+      "description": "高速脱离 Faggio"
+    },
+    "129": {
+      "description": "左侧下车动作"
+    },
+    "130": {
+      "description": "右侧下车动作"
+    },
+    "131": {
+      "description": "Faggio 碰撞反应"
+    },
+    "132": {
+      "description": "左侧跃上 Faggio"
+    },
+    "133": {
+      "description": "右侧跃上 Faggio"
+    },
+    "134": {
+      "description": "前踢上车动作"
+    },
+    "135": {
+      "description": "Faggio 左倾"
+    },
+    "136": {
+      "description": "乘客动画"
+    },
+    "137": {
+      "description": "倒车操作"
+    },
+    "138": {
+      "description": "骑行基本状态"
+    },
+    "139": {
+      "description": "Faggio 右倾"
+    },
+    "140": {
+      "description": "静止骑行状态"
+    },
+    "141": {
+      "description": "后座乘客向后扫射"
+    },
+    "142": {
+      "description": "后座乘客向前扫射"
+    },
+    "143": {
+      "description": "后座乘客左侧扫射"
+    },
+    "144": {
+      "description": "后座乘客右侧扫射"
+    },
+    "145": {
+      "description": "BMX 后仰"
+    },
+    "146": {
+      "description": "BMX 兔跳动作"
+    },
+    "147": {
+      "description": "BMX 前侧扫射"
+    },
+    "148": {
+      "description": "BMX 左侧扫射"
+    },
+    "149": {
+      "description": "BMX 右侧扫射"
+    },
+    "150": {
+      "description": "BMX 前倾动作"
+    },
+    "151": {
+      "description": "高速脱离 BMX"
+    },
+    "152": {
+      "description": "左侧下车动作"
+    },
+    "153": {
+      "description": "右侧下车动作"
+    },
+    "154": {
+      "description": "左侧跃上 BMX"
+    },
+    "155": {
+      "description": "右侧跃上 BMX"
+    },
+    "156": {
+      "description": "BMX 左倾"
+    },
+    "157": {
+      "description": "踩踏动作"
+    },
+    "158": {
+      "description": "倒车操作"
+    },
+    "159": {
+      "description": "骑行基本状态"
+    },
+    "160": {
+      "description": "BMX 右倾"
+    },
+    "161": {
+      "description": "冲刺动作"
+    },
+    "162": {
+      "description": "静止骑行状态"
+    },
+    "163": {
+      "description": "安装炸弹动作"
+    },
+    "164": {
+      "description": "安装后待机状态"
+    },
+    "165": {
+      "description": "蹲姿安装起始"
+    },
+    "166": {
+      "description": "蹲姿安装结束"
+    },
+    "167": {
+      "description": "安装起始动作"
+    },
+    "168": {
+      "description": "安装循环动作"
+    },
+    "169": {
+      "description": "髋部放置箱子动作"
+    },
+    "170": {
+      "description": "髋部举起箱子动作"
+    },
+    "171": {
+      "description": "肩部放下箱子动作"
+    },
+    "172": {
+      "description": "肩部举起箱子动作"
+    },
+    "173": {
+      "description": "髋部负重行走"
+    },
+    "174": {
+      "description": "负重行走起始"
+    },
+    "175": {
+      "description": "肩部负重行走"
+    },
+    "176": {
+      "description": "肩部负重行走起始"
+    },
+    "177": {
+      "description": "负重行走结束"
+    },
+    "178": {
+      "description": "接箱动作"
+    },
+    "179": {
+      "description": "防守跳跃封盖"
+    },
+    "180": {
+      "description": "防守姿势循环"
+    },
+    "181": {
+      "description": "防守左移步"
+    },
+    "182": {
+      "description": "防守右移步"
+    },
+    "183": {
+      "description": "灌篮完整动作"
+    },
+    "184": {
+      "description": "灌篮滑行动画"
+    },
+    "185": {
+      "description": "缺失动画"
+    },
+    "186": {
+      "description": "灌篮起跳动作"
+    },
+    "187": {
+      "description": "缺失动画"
+    },
+    "188": {
+      "description": "灌篮落地动作"
+    },
+    "189": {
+      "description": "缺失动画"
+    },
+    "190": {
+      "description": "花式运球待机"
+    },
+    "191": {
+      "description": "交替花式运球"
+    },
+    "192": {
+      "description": "缺失动画"
+    },
+    "193": {
+      "description": "基础待机循环"
+    },
+    "194": {
+      "description": "缺失动画"
+    },
+    "195": {
+      "description": "缺失动画"
+    },
+    "196": {
+      "description": "跳跃取消动作"
+    },
+    "197": {
+      "description": "缺失动画"
+    },
+    "198": {
+      "description": "跳跃投篮落地"
+    },
+    "199": {
+      "description": "跳投完整动作"
+    },
+    "200": {
+      "description": "缺失动画"
+    },
+    "201": {
+      "description": "缺失动画"
+    },
+    "202": {
+      "description": "拾取篮球动作"
+    },
+    "203": {
+      "description": "缺失动画"
+    },
+    "204": {
+      "description": "投篮未中反应"
+    },
+    "205": {
+      "description": "得分庆祝动作"
+    },
+    "206": {
+      "description": "带球跑动"
+    },
+    "207": {
+      "description": "缺失动画"
+    },
+    "208": {
+      "description": "左侧急停动作"
+    },
+    "209": {
+      "description": "缺失动画"
+    },
+    "210": {
+      "description": "右侧急停动作"
+    },
+    "211": {
+      "description": "缺失动画"
+    },
+    "212": {
+      "description": "带球行走"
+    },
+    "213": {
+      "description": "左侧行走停止"
+    },
+    "214": {
+      "description": "缺失动画"
+    },
+    "215": {
+      "description": "右侧行走停止"
+    },
+    "216": {
+      "description": "缺失动画"
+    },
+    "217": {
+      "description": "缺失动画"
+    },
+    "218": {
+      "description": "开始带球行走"
+    },
+    "219": {
+      "description": "缺失动画"
+    },
+    "220": {
+      "description": "霰弹枪蹲姿射击"
+    },
+    "221": {
+      "description": "霰弹枪蹲姿换弹"
+    },
+    "222": {
+      "description": "霰弹枪站立射击"
+    },
+    "223": {
+      "description": "低熟练度霰弹枪射击"
+    },
+    "224": {
+      "description": "霰弹枪换弹动作"
+    },
+    "225": {
+      "description": "关闭巴士车门"
+    },
+    "226": {
+      "description": "左侧进入巴士"
+    },
+    "227": {
+      "description": "右侧进入巴士"
+    },
+    "228": {
+      "description": "左侧离开巴士"
+    },
+    "229": {
+      "description": "右侧离开巴士"
+    },
+    "230": {
+      "description": "被强行拉出巴士"
+    },
+    "231": {
+      "description": "打开巴士车门"
+    },
+    "232": {
+      "description": "右侧车门开启"
+    },
+    "233": {
+      "description": "从左侧拖拽司机"
+    },
+    "234": {
+      "description": "蹲姿摄影机手势：前行"
+    },
+    "235": {
+      "description": "蹲姿摄影机待机循环"
+    },
+    "236": {
+      "description": "蹲姿摄影机手势：停留"
+    },
+    "237": {
+      "description": "蹲姿转站立摄影机"
+    },
+    "238": {
+      "description": "站立摄影机手势：前行"
+    },
+    "239": {
+      "description": "站立摄影机待机循环"
+    },
+    "240": {
+      "description": "站立摄影机环视动作"
+    },
+    "241": {
+      "description": "站立转蹲姿摄影机"
+    },
+    "242": {
+      "description": "蹲姿准备拍照"
+    },
+    "243": {
+      "description": "蹲姿拍照后动作"
+    },
+    "244": {
+      "description": "蹲姿拍摄照片"
+    },
+    "245": {
+      "description": "站立准备拍照"
+    },
+    "246": {
+      "description": "站立拍照后动作"
+    },
+    "247": {
+      "description": "站立拍摄照片"
+    },
+    "248": {
+      "description": "载具维修循环动作"
+    },
+    "249": {
+      "description": "结束载具维修站立"
+    },
+    "250": {
+      "description": "赛车旗帜掉落动画"
+    },
+    "251": {
+      "description": "车内放松坐姿"
+    },
+    "252": {
+      "description": "轻拍车窗动作"
+    },
+    "253": {
+      "description": "被绑车头颠簸反应"
+    },
+    "254": {
+      "description": "高压力被绑车头状态"
+    },
+    "255": {
+      "description": "低压力被绑车头状态"
+    },
+    "256": {
+      "description": "中压力被绑车头状态"
+    },
+    "257": {
+      "description": "被绑车头左转"
+    },
+    "258": {
+      "description": "被绑车头右转"
+    },
+    "259": {
+      "description": "搬运起始动作"
+    },
+    "260": {
+      "description": "举起物品动作"
+    },
+    "261": {
+      "description": "中位高度举物"
+    },
+    "262": {
+      "description": "高位举物"
+    },
+    "263": {
+      "description": "放置物品动作"
+    },
+    "264": {
+      "description": "中位放置物品"
+    },
+    "265": {
+      "description": "高位放置物品"
+    },
+    "266": {
+      "description": "车内接听电话起始"
+    },
+    "267": {
+      "description": "车内通话循环状态 A"
+    },
+    "268": {
+      "description": "车内通话状态切换 A→B"
+    },
+    "269": {
+      "description": "车内通话循环状态 B"
+    },
+    "270": {
+      "description": "车内通话状态切换 B→A"
+    },
+    "271": {
+      "description": "车内挂断电话动作"
+    },
+    "272": {
+      "description": "车内对话场景 1（后左座）"
+    },
+    "273": {
+      "description": "车内对话场景 1（后右座）"
+    },
+    "274": {
+      "description": "车内对话场景 1（前左座）"
+    },
+    "275": {
+      "description": "车内对话场景 1（前右座）"
+    },
+    "276": {
+      "description": "车内对话场景 2（前左座）"
+    },
+    "277": {
+      "description": "车内对话场景 3（后右座）"
+    },
+    "278": {
+      "description": "车内对话场景 3（前左座）"
+    },
+    "279": {
+      "description": "车内对话场景 3（前右座）"
+    },
+    "280": {
+      "description": "车内对话场景 4（后左座）"
+    },
+    "281": {
+      "description": "车内对话场景 4（后右座）"
+    },
+    "282": {
+      "description": "车内对话场景 4（前左座）"
+    },
+    "283": {
+      "description": "车内对话场景 4（前右座）"
+    },
+    "284": {
+      "description": "男性车内对话起始"
+    },
+    "285": {
+      "description": "男性车内对话循环"
+    },
+    "286": {
+      "description": "男性车内对话结束"
+    },
+    "287": {
+      "description": "入座牌桌动作"
+    },
+    "288": {
+      "description": "牌桌游戏循环"
+    },
+    "289": {
+      "description": "输牌反应"
+    },
+    "290": {
+      "description": "离开牌桌动作"
+    },
+    "291": {
+      "description": "抽牌动作 1"
+    },
+    "292": {
+      "description": "抽牌动作 2"
+    },
+    "293": {
+      "description": "加注手势"
+    },
+    "294": {
+      "description": "赢牌庆祝动作"
+    },
+    "295": {
+      "description": "发单张牌动作"
+    },
+    "296": {
+      "description": "男性基础胜利动作"
+    },
+    "297": {
+      "description": "男性花式胜利动作"
+    },
+    "298": {
+      "description": "轮盘下注动作"
+    },
+    "299": {
+      "description": "加入轮盘游戏"
+    },
+    "300": {
+      "description": "轮盘等待循环"
+    },
+    "301": {
+      "description": "轮盘赌输局动画"
+    },
+    "302": {
+      "description": "离开轮盘赌桌"
+    },
+    "303": {
+      "description": "轮盘赌赢局庆祝"
+    },
+    "304": {
+      "description": "老虎机下注动作 1"
+    },
+    "305": {
+      "description": "老虎机下注动作 2"
+    },
+    "306": {
+      "description": "开始使用老虎机"
+    },
+    "307": {
+      "description": "老虎机输局结束动画"
+    },
+    "308": {
+      "description": "玩家操作老虎机"
+    },
+    "309": {
+      "description": "等待老虎机停止"
+    },
+    "310": {
+      "description": "老虎机赢局结束动画"
+    },
+    "311": {
+      "description": "命运之轮旋转动画"
+    },
+    "312": {
+      "description": "电锯挥砍动作 1"
+    },
+    "313": {
+      "description": "电锯挥砍动作 2"
+    },
+    "314": {
+      "description": "电锯挥砍动作 3"
+    },
+    "315": {
+      "description": "地面电锯攻击动作"
+    },
+    "316": {
+      "description": "被电锯击中反应 1"
+    },
+    "317": {
+      "description": "被电锯击中反应 2"
+    },
+    "318": {
+      "description": "被电锯击中反应 3"
+    },
+    "319": {
+      "description": "电锯持握部件动画"
+    },
+    "320": {
+      "description": "持电锯待机姿势"
+    },
+    "321": {
+      "description": "VC 电锯挥砍动画"
+    },
+    "322": {
+      "description": "VC 电锯地面挥砍动画"
+    },
+    "323": {
+      "description": "直升机摩托后仰"
+    },
+    "324": {
+      "description": "直升机摩托兔跳"
+    },
+    "325": {
+      "description": "直升机摩托前侧扫射"
+    },
+    "326": {
+      "description": "直升机摩托左侧扫射"
+    },
+    "327": {
+      "description": "直升机摩托右侧扫射"
+    },
+    "328": {
+      "description": "直升机摩托前倾"
+    },
+    "329": {
+      "description": "高速脱离直升机摩托"
+    },
+    "330": {
+      "description": "左侧离开直升机摩托"
+    },
+    "331": {
+      "description": "右侧离开直升机摩托"
+    },
+    "332": {
+      "description": "左侧跃上直升机摩托"
+    },
+    "333": {
+      "description": "右侧跃上直升机摩托"
+    },
+    "334": {
+      "description": "直升机摩托左倾"
+    },
+    "335": {
+      "description": "直升机摩托踩踏动作"
+    },
+    "336": {
+      "description": "直升机摩托倒车操作"
+    },
+    "337": {
+      "description": "直升机摩托骑行状态"
+    },
+    "338": {
+      "description": "直升机摩托右倾"
+    },
+    "339": {
+      "description": "直升机摩托冲刺"
+    },
+    "340": {
+      "description": "直升机摩托静止状态"
+    },
+    "341": {
+      "description": "试衣间购买姿势"
+    },
+    "342": {
+      "description": "进入衣橱动作"
+    },
+    "343": {
+      "description": "离开衣橱动作"
+    },
+    "344": {
+      "description": "帽子展示姿势"
+    },
+    "345": {
+      "description": "换装姿势起始动作"
+    },
+    "346": {
+      "description": "换装姿势起始动作（物件）"
+    },
+    "347": {
+      "description": "裤子展示姿势"
+    },
+    "348": {
+      "description": "换装展示循环动作"
+    },
+    "349": {
+      "description": "结束换装姿势"
+    },
+    "350": {
+      "description": "结束换装姿势（物件）"
+    },
+    "351": {
+      "description": "鞋子展示姿势"
+    },
+    "352": {
+      "description": "上衣展示姿势"
+    },
+    "353": {
+      "description": "手表展示姿势"
+    },
+    "354": {
+      "description": "左侧进入长途巴士"
+    },
+    "355": {
+      "description": "右侧进入长途巴士"
+    },
+    "356": {
+      "description": "打开长途巴士左侧车门"
+    },
+    "357": {
+      "description": "打开长途巴士右侧车门"
+    },
+    "358": {
+      "description": "左侧离开长途巴士"
+    },
+    "359": {
+      "description": "右侧离开长途巴士"
+    },
+    "360": {
+      "description": "双枪蹲姿射击"
+    },
+    "361": {
+      "description": "Colt45 蹲姿射击"
+    },
+    "362": {
+      "description": "Colt45 蹲姿换弹"
+    },
+    "363": {
+      "description": "Colt45 站立射击"
+    },
+    "364": {
+      "description": "双手持 Colt45 射击"
+    },
+    "365": {
+      "description": "Colt45 换弹动作"
+    },
+    "366": {
+      "description": "短管霰弹枪换弹"
+    },
+    "367": {
+      "description": "警察检查轮胎起始"
+    },
+    "368": {
+      "description": "警察维修轮胎循环"
+    },
+    "369": {
+      "description": "警察点头确认动作"
+    },
+    "370": {
+      "description": "警察结束检查站立"
+    },
+    "371": {
+      "description": "警察摇头否定动作"
+    },
+    "372": {
+      "description": "警察抱臂待机起始"
+    },
+    "373": {
+      "description": "警察抱臂待机循环"
+    },
+    "374": {
+      "description": "警察抱臂点头动作"
+    },
+    "375": {
+      "description": "警察结束抱臂动作"
+    },
+    "376": {
+      "description": "警察抱臂摇头动作"
+    },
+    "377": {
+      "description": "警察抱臂思考动作"
+    },
+    "378": {
+      "description": "警察抱臂看表动作"
+    },
+    "379": {
+      "description": "警用摩托后侧扫射"
+    },
+    "380": {
+      "description": "警用摩托前侧扫射"
+    },
+    "381": {
+      "description": "警用摩托左侧扫射"
+    },
+    "382": {
+      "description": "警用摩托右侧扫射"
+    },
+    "383": {
+      "description": "瘾君子持棒待机 1"
+    },
+    "384": {
+      "description": "瘾君子持棒待机 2"
+    },
+    "385": {
+      "description": "瘾君子死亡动画 1"
+    },
+    "386": {
+      "description": "瘾君子死亡动画 2"
+    },
+    "387": {
+      "description": "瘾君子死亡动画 3"
+    },
+    "388": {
+      "description": "瘾君子死亡动画 4"
+    },
+    "389": {
+      "description": "瘾君子待机动作 1"
+    },
+    "390": {
+      "description": "瘾君子待机动作 2"
+    },
+    "391": {
+      "description": "瘾君子待机动作 3"
+    },
+    "392": {
+      "description": "瘾君子待机动作 4"
+    },
+    "393": {
+      "description": "游戏机操作循环"
+    },
+    "394": {
+      "description": "游戏机开关操作"
+    },
+    "395": {
+      "description": "玩家游戏机操作循环"
+    },
+    "396": {
+      "description": "玩家游戏失败动画"
+    },
+    "397": {
+      "description": "玩家游戏胜利动画"
+    },
+    "398": {
+      "description": "大坝跳水循环动作"
+    },
+    "399": {
+      "description": "大坝跳水着陆动作"
+    },
+    "400": {
+      "description": "大坝跳水起跳动作"
+    },
+    "401": {
+      "description": "终点线跳跃翻滚"
+    },
+    "402": {
+      "description": "栏杆跳水动作"
+    },
+    "403": {
+      "description": "鼓掌舞蹈"
+    },
+    "404": {
+      "description": "变式鼓掌舞蹈"
+    },
+    "405": {
+      "description": "基础舞蹈循环"
+    },
+    "406": {
+      "description": "下蹲舞姿"
+    },
+    "407": {
+      "description": "左侧舞姿"
+    },
+    "408": {
+      "description": "主舞姿循环"
+    },
+    "409": {
+      "description": "右侧舞姿"
+    },
+    "410": {
+      "description": "上扬舞姿"
+    },
+    "411": {
+      "description": "男性舞蹈 A 型"
+    },
+    "412": {
+      "description": "男性舞蹈 B 型"
+    },
+    "413": {
+      "description": "男性舞蹈 C 型"
+    },
+    "414": {
+      "description": "男性舞蹈 D 型"
+    },
+    "415": {
+      "description": "男性舞蹈 E 型"
+    },
+    "416": {
+      "description": "毒贩交易手势"
+    },
+    "417": {
+      "description": "毒贩待机姿势"
+    },
+    "418": {
+      "description": "毒贩警戒待机"
+    },
+    "419": {
+      "description": "毒贩观望待机"
+    },
+    "420": {
+      "description": "毒贩踱步待机"
+    },
+    "421": {
+      "description": "购买毒品交互动作"
+    },
+    "422": {
+      "description": "商店付款动作"
+    },
+    "423": {
+      "description": "情玩具挥击 1"
+    },
+    "424": {
+      "description": "情玩具挥击 2"
+    },
+    "425": {
+      "description": "情玩具挥击 3"
+    },
+    "426": {
+      "description": "情玩具格挡"
+    },
+    "427": {
+      "description": "地面情玩具攻击"
+    },
+    "428": {
+      "description": "被情玩具击中反应 1"
+    },
+    "429": {
+      "description": "被情玩具击中反应 2"
+    },
+    "430": {
+      "description": "被情玩具击中反应 3"
+    },
+    "431": {
+      "description": "持情玩具待机"
+    },
+    "432": {
+      "description": "战术翻滚动作 1"
+    },
+    "433": {
+      "description": "战术翻滚动作 2"
+    },
+    "434": {
+      "description": "受压制准备闪避"
+    },
+    "435": {
+      "description": "受压侧跳翻滚"
+    },
+    "436": {
+      "description": "左侧校准推土机"
+    },
+    "437": {
+      "description": "右侧校准推土机"
+    },
+    "438": {
+      "description": "左侧进入推土机"
+    },
+    "439": {
+      "description": "右侧进入推土机"
+    },
+    "440": {
+      "description": "左侧离开推土机"
+    },
+    "441": {
+      "description": "右侧离开推土机"
+    },
+    "442": {
+      "description": "左侧被劫推土机"
+    },
+    "443": {
+      "description": "右侧被劫推土机"
+    },
+    "444": {
+      "description": "左侧拖出推土机驾驶员"
+    },
+    "445": {
+      "description": "右侧拖出推土机驾驶员"
+    },
+    "446": {
+      "description": "帮派左侧驾车扫射"
+    },
+    "447": {
+      "description": "帮派左侧倒车扫射"
+    },
+    "448": {
+      "description": "帮派左侧前进扫射"
+    },
+    "449": {
+      "description": "帮派右侧驾车扫射"
+    },
+    "450": {
+      "description": "帮派右侧倒车扫射"
+    },
+    "451": {
+      "description": "帮派右侧前进扫射"
+    },
+    "452": {
+      "description": "帮派天窗左侧扫射"
+    },
+    "453": {
+      "description": "帮派天窗右侧扫射"
+    },
+    "454": {
+      "description": "肥胖 CJ 待机"
+    },
+    "455": {
+      "description": "肥胖持械待机"
+    },
+    "456": {
+      "description": "肥胖持电锯待机"
+    },
+    "457": {
+      "description": "肥胖持火箭筒待机"
+    },
+    "458": {
+      "description": "肥胖奔跑动作"
+    },
+    "459": {
+      "description": "肥胖持械奔跑"
+    },
+    "460": {
+      "description": "肥胖持电锯奔跑"
+    },
+    "461": {
+      "description": "肥胖持火箭筒奔跑"
+    },
+    "462": {
+      "description": "肥胖冲刺动作"
+    },
+    "463": {
+      "description": "肥胖行走动作"
+    },
+    "464": {
+      "description": "肥胖起步动作"
+    },
+    "465": {
+      "description": "肥胖持电锯起步"
+    },
+    "466": {
+      "description": "肥胖持械起步"
+    },
+    "467": {
+      "description": "肥胖持火箭筒起步"
+    },
+    "468": {
+      "description": "肥胖持械行走"
+    },
+    "469": {
+      "description": "肥胖持电锯行走"
+    },
+    "470": {
+      "description": "肥胖持火箭筒行走"
+    },
+    "471": {
+      "description": "肥胖疲倦待机"
+    },
+    "472": {
+      "description": "拳击连招 1"
+    },
+    "473": {
+      "description": "拳击连招 2"
+    },
+    "474": {
+      "description": "拳击终结技"
+    },
+    "475": {
+      "description": "拳击格挡"
+    },
+    "476": {
+      "description": "拳击地面攻击"
+    },
+    "477": {
+      "description": "拳击待机姿势"
+    },
+    "478": {
+      "description": "拳击冲锋攻击"
+    },
+    "479": {
+      "description": "受拳击命中 1"
+    },
+    "480": {
+      "description": "受拳击命中 2"
+    },
+    "481": {
+      "description": "受拳击命中 3"
+    },
+    "482": {
+      "description": "功夫踢击 1"
+    },
+    "483": {
+      "description": "功夫踢击 2"
+    },
+    "484": {
+      "description": "功夫终结技"
+    },
+    "485": {
+      "description": "功夫格挡"
+    },
+    "486": {
+      "description": "功夫防守架势"
+    },
+    "487": {
+      "description": "功夫地面攻击"
+    },
+    "488": {
+      "description": "功夫待机姿势"
+    },
+    "489": {
+      "description": "功夫移动攻击"
+    },
+    "490": {
+      "description": "功夫对练动作"
+    },
+    "491": {
+      "description": "受功夫命中 1"
+    },
+    "492": {
+      "description": "受功夫命中 2"
+    },
+    "493": {
+      "description": "受功夫命中 3"
+    },
+    "494": {
+      "description": "泰拳踢击"
+    },
+    "495": {
+      "description": "泰拳连招"
+    },
+    "496": {
+      "description": "泰拳终结技"
+    },
+    "497": {
+      "description": "泰拳格挡"
+    },
+    "498": {
+      "description": "泰拳地面攻击"
+    },
+    "499": {
+      "description": "泰拳待机姿势"
+    },
+    "500": {
+      "description": "泰拳冲锋攻击"
+    },
+    "501": {
+      "description": "受泰拳命中 1"
+    },
+    "502": {
+      "description": "受泰拳命中 2"
+    },
+    "503": {
+      "description": "受泰拳命中 3"
+    },
+    "504": {
+      "description": "CJ 默认拳击动作"
+    },
+    "505": {
+      "description": "CJ 默认踢击动作"
+    },
+    "506": {
+      "description": "受基础攻击命中"
+    },
+    "507": {
+      "description": "受基础踢击命中"
+    },
+    "508": {
+      "description": "Sweet 进入载具"
+    },
+    "509": {
+      "description": "警察攀爬消防车云梯"
+    },
+    "510": {
+      "description": "警察站立云梯状态"
+    },
+    "511": {
+      "description": "警察踩踏 Sweet 的手指"
+    },
+    "512": {
+      "description": "Sweet 左摆悬挂"
+    },
+    "513": {
+      "description": "Sweet 悬挂循环"
+    },
+    "514": {
+      "description": "Sweet 右摆悬挂"
+    },
+    "515": {
+      "description": "Sweet 悬挂打滑"
+    },
+    "516": {
+      "description": "Sweet 跳上 CJ 载具"
+    },
+    "517": {
+      "description": "Sweet 着陆车顶"
+    },
+    "518": {
+      "description": "Sweet 坠落死亡"
+    },
+    "519": {
+      "description": "Sweet 抬腿悬挂"
+    },
+    "520": {
+      "description": "Sweet 左摆抬腿"
+    },
+    "521": {
+      "description": "Sweet 抬腿循环"
+    },
+    "522": {
+      "description": "Sweet 右摆抬腿"
+    },
+    "523": {
+      "description": "Sweet 松手坠落"
+    },
+    "524": {
+      "description": "警察离开消防车"
+    },
+    "525": {
+      "description": "警察坠落云梯"
+    },
+    "526": {
+      "description": "警察悬挂循环"
+    },
+    "527": {
+      "description": "警察中弹坠落"
+    },
+    "528": {
+      "description": "警察尸体摆动"
+    },
+    "529": {
+      "description": "第二名警察离开消防车"
+    },
+    "530": {
+      "description": "驾驶员换位"
+    },
+    "531": {
+      "description": "乘客换位"
+    },
+    "532": {
+      "description": "火焰喷射器射击"
+    },
+    "533": {
+      "description": "花束攻击"
+    },
+    "534": {
+      "description": "男性花束攻击"
+    },
+    "535": {
+      "description": "被花束击中"
+    },
+    "536": {
+      "description": "吃汉堡"
+    },
+    "537": {
+      "description": "吃鸡肉"
+    },
+    "538": {
+      "description": "吃披萨"
+    },
+    "539": {
+      "description": "呕吐动作"
+    },
+    "540": {
+      "description": "呕吐动作"
+    },
+    "541": {
+      "description": "坐姿后部受击"
+    },
+    "542": {
+      "description": "坐姿前部受击"
+    },
+    "543": {
+      "description": "坐姿左侧受击"
+    },
+    "544": {
+      "description": "坐姿右侧受击"
+    },
+    "545": {
+      "description": "坐姿后向死亡"
+    },
+    "546": {
+      "description": "坐姿前向死亡"
+    },
+    "547": {
+      "description": "坐姿左侧死亡"
+    },
+    "548": {
+      "description": "坐姿右侧死亡"
+    },
+    "549": {
+      "description": "坐姿进食 1"
+    },
+    "550": {
+      "description": "坐姿进食 2"
+    },
+    "551": {
+      "description": "坐姿进食 3"
+    },
+    "552": {
+      "description": "入座动作"
+    },
+    "553": {
+      "description": "左侧入座"
+    },
+    "554": {
+      "description": "右侧入座"
+    },
+    "555": {
+      "description": "坐姿环视"
+    },
+    "556": {
+      "description": "坐姿循环"
+    },
+    "557": {
+      "description": "180 度起身"
+    },
+    "558": {
+      "description": "左侧 180 度起身"
+    },
+    "559": {
+      "description": "右侧 180 度起身"
+    },
+    "560": {
+      "description": "店员致谢"
+    },
+    "561": {
+      "description": "放入托盘"
+    },
+    "562": {
+      "description": "托举托盘"
+    },
+    "563": {
+      "description": "托举准备"
+    },
+    "564": {
+      "description": "托举循环"
+    },
+    "565": {
+      "description": "放下托盘"
+    },
+    "566": {
+      "description": "取出托盘"
+    },
+    "567": {
+      "description": "托盘待机"
+    },
+    "568": {
+      "description": "归还托盘"
+    },
+    "569": {
+      "description": "坐姿哑铃训练"
+    },
+    "570": {
+      "description": "站姿哑铃上举 A"
+    },
+    "571": {
+      "description": "站姿哑铃上举 B"
+    },
+    "572": {
+      "description": "肌肉展示"
+    },
+    "573": {
+      "description": "哑铃下放"
+    },
+    "574": {
+      "description": "哑铃持握"
+    },
+    "575": {
+      "description": "取用哑铃"
+    },
+    "576": {
+      "description": "放置哑铃"
+    },
+    "577": {
+      "description": "流畅上举"
+    },
+    "578": {
+      "description": "毒品交易"
+    },
+    "579": {
+      "description": "毒贩待机"
+    },
+    "580": {
+      "description": "帮派饮酒"
+    },
+    "581": {
+      "description": "女性帮派饮酒"
+    },
+    "582": {
+      "description": "购买毒品"
+    },
+    "583": {
+      "description": "帮派手势 A"
+    },
+    "584": {
+      "description": "帮派手势 B"
+    },
+    "585": {
+      "description": "帮派手势 C"
+    },
+    "586": {
+      "description": "帮派手势 C2"
+    },
+    "587": {
+      "description": "帮派手势 D"
+    },
+    "588": {
+      "description": "帮派手势 E"
+    },
+    "589": {
+      "description": "帮派手势 F"
+    },
+    "590": {
+      "description": "帮派手势 F 变体"
+    },
+    "591": {
+      "description": "拒绝入伙"
+    },
+    "592": {
+      "description": "同意入伙"
+    },
+    "593": {
+      "description": "倚靠待机"
+    },
+    "594": {
+      "description": "开始倚靠"
+    },
+    "595": {
+      "description": "结束倚靠"
+    },
+    "596": {
+      "description": "帮派对话 A"
+    },
+    "597": {
+      "description": "帮派对话 B"
+    },
+    "598": {
+      "description": "帮派对话 C"
+    },
+    "599": {
+      "description": "帮派对话 D"
+    },
+    "600": {
+      "description": "帮派对话 E"
+    },
+    "601": {
+      "description": "帮派对话 F"
+    },
+    "602": {
+      "description": "帮派对话 G"
+    },
+    "603": {
+      "description": "帮派对话 H"
+    },
+    "604": {
+      "description": "帮派手势 01"
+    },
+    "605": {
+      "description": "商务帮派手势"
+    },
+    "606": {
+      "description": "推撞载具"
+    },
+    "607": {
+      "description": "踢踹载具"
+    },
+    "608": {
+      "description": "全身冲撞载具"
+    },
+    "609": {
+      "description": "吸烟动作"
+    },
+    "610": {
+      "description": "女性吸烟动作"
+    },
+    "611": {
+      "description": "帮派手势"
+    },
+    "612": {
+      "description": "高位帮派手势"
+    },
+    "613": {
+      "description": "帮派手势"
+    },
+    "614": {
+      "description": "高位帮派手势"
+    },
+    "615": {
+      "description": "帮派手势"
+    },
+    "616": {
+      "description": "高位帮派手势"
+    },
+    "617": {
+      "description": "帮派手势"
+    },
+    "618": {
+      "description": "高位帮派手势"
+    },
+    "619": {
+      "description": "帮派手势"
+    },
+    "620": {
+      "description": "高位帮派手势"
+    },
+    "621": {
+      "description": "帮派手势"
+    },
+    "622": {
+      "description": "帮派手势"
+    },
+    "623": {
+      "description": "帮派手势"
+    },
+    "624": {
+      "description": "帮派手势"
+    },
+    "625": {
+      "description": "帮派手势"
+    },
+    "626": {
+      "description": "帮派手势"
+    },
+    "627": {
+      "description": "帮派手势"
+    },
+    "628": {
+      "description": "帮派手势"
+    },
+    "629": {
+      "description": "帮派手势"
+    },
+    "630": {
+      "description": "帮派手势"
+    },
+    "631": {
+      "description": "CJ 在车内的动画"
+    },
+    "632": {
+      "description": "Big Smoke 在车内的动画"
+    },
+    "633": {
+      "description": "Sweet 在车内的动画"
+    },
+    "634": {
+      "description": "CJ 在车内的动画"
+    },
+    "635": {
+      "description": "Ryder 在车内的动画"
+    },
+    "636": {
+      "description": "Big Smoke 在车内的动画"
+    },
+    "637": {
+      "description": "Sweet 在车内的动画"
+    },
+    "638": {
+      "description": "佩戴/摘除夜视镜"
+    },
+    "639": {
+      "description": "收起喷漆罐"
+    },
+    "640": {
+      "description": "涂鸦喷涂"
+    },
+    "641": {
+      "description": "女性哀悼者循环动作"
+    },
+    "642": {
+      "description": "男性哀悼者循环动作"
+    },
+    "643": {
+      "description": "墓地牧师循环动作"
+    },
+    "644": {
+      "description": "投掷起始动作"
+    },
+    "645": {
+      "description": "手雷/燃烧瓶高举投掷"
+    },
+    "646": {
+      "description": "手雷/燃烧瓶抛掷"
+    },
+    "647": {
+      "description": "拳击动作"
+    },
+    "648": {
+      "description": "完成动感单车训练后的庆祝动作"
+    },
+    "649": {
+      "description": "快速蹬踏动感单车"
+    },
+    "650": {
+      "description": "超快速蹬踏动感单车"
+    },
+    "651": {
+      "description": "下动感单车动作"
+    },
+    "652": {
+      "description": "上动感单车动作"
+    },
+    "653": {
+      "description": "动感单车蹬踏动作"
+    },
+    "654": {
+      "description": "慢速蹬踏动感单车"
+    },
+    "655": {
+      "description": "静止在动感单车上"
+    },
+    "656": {
+      "description": "跑步机跌落动作"
+    },
+    "657": {
+      "description": "拳击动作"
+    },
+    "658": {
+      "description": "完成跑步机训练后的庆祝动作"
+    },
+    "659": {
+      "description": "跑步机跌落动作"
+    },
+    "660": {
+      "description": "下跑步机动作"
+    },
+    "661": {
+      "description": "上跑步机动作"
+    },
+    "662": {
+      "description": "跑步机慢跑动作"
+    },
+    "663": {
+      "description": "跑步机冲刺动作"
+    },
+    "664": {
+      "description": "跑步机疲劳状态"
+    },
+    "665": {
+      "description": "跑步机行走动作"
+    },
+    "666": {
+      "description": "跑步机跌落动作"
+    },
+    "667": {
+      "description": "快速蹬踏动感单车"
+    },
+    "668": {
+      "description": "中速蹬踏动感单车"
+    },
+    "669": {
+      "description": "慢速蹬踏动感单车"
+    },
+    "670": {
+      "description": "静止在动感单车上"
+    },
+    "671": {
+      "description": "理发师修须动作"
+    },
+    "672": {
+      "description": "购买发型动画"
+    },
+    "673": {
+      "description": "理发师剪发动作"
+    },
+    "674": {
+      "description": "理发师开始剪发动画"
+    },
+    "675": {
+      "description": "理发师展示发型动作"
+    },
+    "676": {
+      "description": "欣赏发型"
+    },
+    "677": {
+      "description": "欣赏发型"
+    },
+    "678": {
+      "description": "理发师起始动画"
+    },
+    "679": {
+      "description": "理发师循环动画"
+    },
+    "680": {
+      "description": "理发师结束动画"
+    },
+    "681": {
+      "description": "入座理发椅"
+    },
+    "682": {
+      "description": "理发椅循环坐姿"
+    },
+    "683": {
+      "description": "离开理发椅"
+    },
+    "684": {
+      "description": "毒气窒息动画"
+    },
+    "685": {
+      "description": "左侧掩体隐蔽"
+    },
+    "686": {
+      "description": "左侧掩体隐蔽"
+    },
+    "687": {
+      "description": "右侧掩体隐蔽"
+    },
+    "688": {
+      "description": "右侧掩体隐蔽"
+    },
+    "689": {
+      "description": "左侧掩体持枪露出"
+    },
+    "690": {
+      "description": "右侧掩体持枪露出"
+    },
+    "691": {
+      "description": "返回左侧掩体"
+    },
+    "692": {
+      "description": "返回右侧掩体"
+    },
+    "693": {
+      "description": "刷卡动作"
+    },
+    "694": {
+      "description": "左侧上床动作"
+    },
+    "695": {
+      "description": "右侧上床动作"
+    },
+    "696": {
+      "description": "左侧床上睡眠循环"
+    },
+    "697": {
+      "description": "右侧床上睡眠循环"
+    },
+    "698": {
+      "description": "左侧下床动作"
+    },
+    "699": {
+      "description": "右侧下床动作"
+    },
+    "700": {
+      "description": "入座沙发"
+    },
+    "701": {
+      "description": "沙发坐姿循环"
+    },
+    "702": {
+      "description": "从沙发起身动作"
+    },
+    "703": {
+      "description": "洗手台洗手动作"
+    },
+    "704": {
+      "description": "坐姿前向受击动作"
+    },
+    "705": {
+      "description": "起身 180 度转体动作"
+    },
+    "706": {
+      "description": "坐姿无聊状态循环"
+    },
+    "707": {
+      "description": "坐姿猛击键盘动作"
+    },
+    "708": {
+      "description": "坐姿饮水动作"
+    },
+    "709": {
+      "description": "坐姿待机循环"
+    },
+    "710": {
+      "description": "入座动作"
+    },
+    "711": {
+      "description": "坐姿阅读动作"
+    },
+    "712": {
+      "description": "坐姿键盘输入循环"
+    },
+    "713": {
+      "description": "坐姿查看手表动作"
+    },
+    "714": {
+      "description": "开启收银机动作"
+    },
+    "715": {
+      "description": "收银机启动起始动画"
+    },
+    "716": {
+      "description": "收银台查看物品动作"
+    },
+    "717": {
+      "description": "收银台查看物品动作"
+    },
+    "718": {
+      "description": "收银台操作循环"
+    },
+    "719": {
+      "description": "收银操作结束动画"
+    },
+    "720": {
+      "description": "取钱放置柜台动作"
+    },
+    "721": {
+      "description": "货架取物动作"
+    },
+    "722": {
+      "description": "女孩坐姿动画"
+    },
+    "723": {
+      "description": "女孩坐姿动画"
+    },
+    "724": {
+      "description": "CJ 在\"正经买卖\"任务中的动画"
+    },
+    "725": {
+      "description": "Big Smoke 在\"正经买卖\"任务中的动画"
+    },
+    "726": {
+      "description": "左侧进入卡丁车动作"
+    },
+    "727": {
+      "description": "右侧进入卡丁车动作"
+    },
+    "728": {
+      "description": "左侧离开卡丁车动作"
+    },
+    "729": {
+      "description": "右侧离开卡丁车动作"
+    },
+    "730": {
+      "description": "女友挥手动作"
+    },
+    "731": {
+      "description": "女友挥手动作"
+    },
+    "732": {
+      "description": "车内争吵动作"
+    },
+    "733": {
+      "description": "车内争吵动作"
+    },
+    "734": {
+      "description": "车内发现目标动作"
+    },
+    "735": {
+      "description": "街头争吵动作"
+    },
+    "736": {
+      "description": "街头争吵动作"
+    },
+    "737": {
+      "description": "接收礼物动作"
+    },
+    "738": {
+      "description": "赠送礼物动作"
+    },
+    "739": {
+      "description": "女友亲吻动画"
+    },
+    "740": {
+      "description": "女友亲吻动画"
+    },
+    "741": {
+      "description": "女友亲吻动画"
+    },
+    "742": {
+      "description": "玩家亲吻动画"
+    },
+    "743": {
+      "description": "玩家亲吻动画"
+    },
+    "744": {
+      "description": "玩家亲吻动画"
+    },
+    "745": {
+      "description": "背后割喉受击动作"
+    },
+    "746": {
+      "description": "潜杀死亡动画"
+    },
+    "747": {
+      "description": "玩家背后割喉动作"
+    },
+    "748": {
+      "description": "背后持刀击杀动作"
+    },
+    "749": {
+      "description": "匕首挥砍动作"
+    },
+    "750": {
+      "description": "匕首挥砍动作"
+    },
+    "751": {
+      "description": "匕首挥砍动作"
+    },
+    "752": {
+      "description": "匕首挥砍动作"
+    },
+    "753": {
+      "description": "匕首格挡动作"
+    },
+    "754": {
+      "description": "匕首处决倒地目标动作"
+    },
+    "755": {
+      "description": "匕首受击动作"
+    },
+    "756": {
+      "description": "匕首受击动作"
+    },
+    "757": {
+      "description": "匕首受击动作"
+    },
+    "758": {
+      "description": "匕首待机动作"
+    },
+    "759": {
+      "description": "匕首分离动画"
+    },
+    "760": {
+      "description": "匕首待机动作"
+    },
+    "761": {
+      "description": "膝上舞表演"
+    },
+    "762": {
+      "description": "膝上舞表演"
+    },
+    "763": {
+      "description": "膝上舞表演"
+    },
+    "764": {
+      "description": "膝上舞表演"
+    },
+    "765": {
+      "description": "膝上舞表演"
+    },
+    "766": {
+      "description": "膝上舞表演"
+    },
+    "767": {
+      "description": "女性倚靠抽烟循环"
+    },
+    "768": {
+      "description": "车顶座椅弹跳动作"
+    },
+    "769": {
+      "description": "车顶座椅撩发动作"
+    },
+    "770": {
+      "description": "车内催促手势"
+    },
+    "771": {
+      "description": "车内坐姿循环"
+    },
+    "772": {
+      "description": "低底盘车入座动作"
+    },
+    "773": {
+      "description": "低底盘车座椅弹跳动作"
+    },
+    "774": {
+      "description": "低底盘车坐姿循环"
+    },
+    "775": {
+      "description": "起身至车顶座椅动作"
+    },
+    "776": {
+      "description": "返回车内座椅动作"
+    },
+    "777": {
+      "description": "车顶座椅弹跳动作"
+    },
+    "778": {
+      "description": "车顶座椅坐姿循环"
+    },
+    "779": {
+      "description": "车顶座椅欢呼动作"
+    },
+    "780": {
+      "description": "车顶座椅弹跳动作"
+    },
+    "781": {
+      "description": "车顶座椅坐姿循环"
+    },
+    "782": {
+      "description": "低底盘车挡风玻璃倚靠动作"
+    },
+    "783": {
+      "description": "返回车顶座椅动作"
+    },
+    "784": {
+      "description": "挡风玻璃倚靠弹跳动作"
+    },
+    "785": {
+      "description": "挡风玻璃倚靠循环"
+    },
+    "786": {
+      "description": "挡风玻璃欢呼动作"
+    },
+    "787": {
+      "description": "挡风玻璃弹跳动作"
+    },
+    "788": {
+      "description": "挡风玻璃倚靠循环"
+    },
+    "789": {
+      "description": "单手持握挡风玻璃动作"
+    },
+    "790": {
+      "description": "单手挡风玻璃弹跳动作"
+    },
+    "791": {
+      "description": "单手挡风玻璃持握循环"
+    },
+    "792": {
+      "description": "男性倚靠抽烟循环"
+    },
+    "793": {
+      "description": "男性站立抽烟循环"
+    },
+    "794": {
+      "description": "低底盘车帮派对话"
+    },
+    "795": {
+      "description": "低底盘车帮派对话"
+    },
+    "796": {
+      "description": "低底盘车帮派对话"
+    },
+    "797": {
+      "description": "低底盘车帮派对话"
+    },
+    "798": {
+      "description": "低底盘车帮派对话"
+    },
+    "799": {
+      "description": "低底盘车帮派对话"
+    },
+    "800": {
+      "description": "低底盘车帮派对话"
+    },
+    "801": {
+      "description": "低底盘车说唱动作"
+    },
+    "802": {
+      "description": "低底盘车说唱动作"
+    },
+    "803": {
+      "description": "低底盘车说唱动作"
+    },
+    "804": {
+      "description": "车内放松坐姿"
+    },
+    "805": {
+      "description": "车窗敲击手势"
+    },
+    "806": {
+      "description": "警员悬挂挡风玻璃动作"
+    },
+    "807": {
+      "description": "警员翻滚悬挂动作"
+    },
+    "808": {
+      "description": "空白动画"
+    },
+    "809": {
+      "description": "空白动画"
+    },
+    "810": {
+      "description": "空白动画"
+    },
+    "811": {
+      "description": "空白动画"
+    },
+    "812": {
+      "description": "空白动画"
+    },
+    "813": {
+      "description": "空白动画"
+    },
+    "814": {
+      "description": "空白动画"
+    },
+    "815": {
+      "description": "悬挂眩晕状态循环"
+    },
+    "816": {
+      "description": "悬挂状态转向动作"
+    },
+    "817": {
+      "description": "翻滚悬挂保险杠动作"
+    },
+    "818": {
+      "description": "摩托车左侧跳车动作"
+    },
+    "819": {
+      "description": "摩托车右侧跳车动作"
+    },
+    "820": {
+      "description": "左侧车顶着陆动作"
+    },
+    "821": {
+      "description": "左侧车顶死亡动画"
+    },
+    "822": {
+      "description": "右侧车顶死亡动画"
+    },
+    "823": {
+      "description": "右侧车顶着陆动作"
+    },
+    "824": {
+      "description": "左侧翻滚跌落动画"
+    },
+    "825": {
+      "description": "右侧翻滚跌落动画"
+    },
+    "826": {
+      "description": "车顶挥拳攻击动作"
+    },
+    "827": {
+      "description": "车顶挥拳攻击动作"
+    },
+    "828": {
+      "description": "车顶中枪跌落动画"
+    },
+    "829": {
+      "description": "悬挂状态翻滚死亡动画"
+    },
+    "830": {
+      "description": "车尾悬挂循环"
+    },
+    "831": {
+      "description": "CJ 解脱动画"
+    },
+    "832": {
+      "description": "Ryder 解脱动画"
+    },
+    "833": {
+      "description": "Big Smoke 解脱动画"
+    },
+    "834": {
+      "description": "Sweet 解脱动画"
+    },
+    "835": {
+      "description": "CJ 结局动画"
+    },
+    "836": {
+      "description": "Ryder 结局动画"
+    },
+    "837": {
+      "description": "Big Smoke 结局动画"
+    },
+    "838": {
+      "description": "Sweet 结局动画"
+    },
+    "839": {
+      "description": "医护心肺复苏动作"
+    },
+    "840": {
+      "description": "掌掴动作"
+    },
+    "841": {
+      "description": "小轮车庆祝动作"
+    },
+    "842": {
+      "description": "小轮车召唤手势"
+    },
+    "843": {
+      "description": "小轮车待机状态"
+    },
+    "844": {
+      "description": "小轮车待机状态"
+    },
+    "845": {
+      "description": "小轮车左侧交谈起始"
+    },
+    "846": {
+      "description": "小轮车左侧交谈循环"
+    },
+    "847": {
+      "description": "小轮车左侧交谈结束"
+    },
+    "848": {
+      "description": "小轮车右侧交谈起始"
+    },
+    "849": {
+      "description": "小轮车右侧交谈循环"
+    },
+    "850": {
+      "description": "小轮车右侧交谈结束"
+    },
+    "851": {
+      "description": "窗户敲击动作"
+    },
+    "852": {
+      "description": "隔窗交谈动作"
+    },
+    "853": {
+      "description": "手提箱拾取动作"
+    },
+    "854": {
+      "description": "空白动画"
+    },
+    "855": {
+      "description": "左侧抓取动作"
+    },
+    "856": {
+      "description": "右侧抓取动作"
+    },
+    "857": {
+      "description": "右侧打车手势"
+    },
+    "858": {
+      "description": "左侧打车手势"
+    },
+    "859": {
+      "description": "待机闲聊动作"
+    },
+    "860": {
+      "description": "武士刀投掷挑衅动作"
+    },
+    "861": {
+      "description": "空白动画"
+    },
+    "862": {
+      "description": "武士刀备战动作"
+    },
+    "863": {
+      "description": "空白动画"
+    },
+    "864": {
+      "description": "步枪传递动作"
+    },
+    "865": {
+      "description": "步枪接收动作"
+    },
+    "866": {
+      "description": "箱子拾取动作"
+    },
+    "867": {
+      "description": "空白动画"
+    },
+    "868": {
+      "description": "CJ 飞机离舱动画"
+    },
+    "869": {
+      "description": "飞机劫持动作"
+    },
+    "870": {
+      "description": "起爆器引爆动作"
+    },
+    "871": {
+      "description": "玩家倚靠循环"
+    },
+    "872": {
+      "description": "扶额无奈动作"
+    },
+    "873": {
+      "description": "Ryder 飞扑动作"
+    },
+    "874": {
+      "description": "胯部抓痒动作"
+    },
+    "875": {
+      "description": "坐姿回头动作"
+    },
+    "876": {
+      "description": "坐姿交谈动作"
+    },
+    "877": {
+      "description": "坐姿交谈动作"
+    },
+    "878": {
+      "description": "坐姿查看手表"
+    },
+    "879": {
+      "description": "空白动画"
+    },
+    "880": {
+      "description": "空白动画"
+    },
+    "881": {
+      "description": "山地自行车后仰"
+    },
+    "882": {
+      "description": "山地自行车跳跃动作"
+    },
+    "883": {
+      "description": "山地车前向飞车"
+    },
+    "884": {
+      "description": "山地车左侧飞车"
+    },
+    "885": {
+      "description": "山地车右侧飞车"
+    },
+    "886": {
+      "description": "山地车前倾动作"
+    },
+    "887": {
+      "description": "山地车高速跌落动作"
+    },
+    "888": {
+      "description": "山地车左侧下车"
+    },
+    "889": {
+      "description": "山地车右侧下车"
+    },
+    "890": {
+      "description": "山地车左侧上车"
+    },
+    "891": {
+      "description": "山地车右侧上车"
+    },
+    "892": {
+      "description": "山地车左侧倾斜"
+    },
+    "893": {
+      "description": "山地车蹬踏动作"
+    },
+    "894": {
+      "description": "山地车倒推行进"
+    },
+    "895": {
+      "description": "山地车骑行状态"
+    },
+    "896": {
+      "description": "山地车右侧倾斜"
+    },
+    "897": {
+      "description": "山地车冲刺动作"
+    },
+    "898": {
+      "description": "山地车静止骑行"
+    },
+    "899": {
+      "description": "肌肉男持械行走起始"
+    },
+    "900": {
+      "description": "肌肉男电锯行走起始"
+    },
+    "901": {
+      "description": "肌肉男 CJ 火箭冲刺"
+    },
+    "902": {
+      "description": "肌肉男 CJ 火箭行走起始"
+    },
+    "903": {
+      "description": "肌肉男 CJ 电锯奔跑"
+    },
+    "904": {
+      "description": "肌肉男 CJ 待机姿势"
+    },
+    "905": {
+      "description": "肌肉男 CJ 持械待机"
+    },
+    "906": {
+      "description": "肌肉男 CJ 电锯待机"
+    },
+    "907": {
+      "description": "肌肉男 CJ 火箭筒待机"
+    },
+    "908": {
+      "description": "肌肉男 CJ 奔跑"
+    },
+    "909": {
+      "description": "肌肉男 CJ 持械奔跑"
+    },
+    "910": {
+      "description": "肌肉男 CJ 冲刺"
+    },
+    "911": {
+      "description": "肌肉男 CJ 行走"
+    },
+    "912": {
+      "description": "肌肉男 CJ 行走起始"
+    },
+    "913": {
+      "description": "肌肉男 CJ 持械行走"
+    },
+    "914": {
+      "description": "肌肉男 CJ 电锯行走"
+    },
+    "915": {
+      "description": "肌肉男 CJ 火箭筒行走"
+    },
+    "916": {
+      "description": "内华达飞机登入动画"
+    },
+    "917": {
+      "description": "内华达飞机离舱动画"
+    },
+    "918": {
+      "description": "环顾四周起始动画"
+    },
+    "919": {
+      "description": "环顾四周循环动作"
+    },
+    "920": {
+      "description": "环顾四周结束动画"
+    },
+    "921": {
+      "description": "抬头仰望起始动画"
+    },
+    "922": {
+      "description": "抬头仰望循环动作"
+    },
+    "923": {
+      "description": "抬头仰望结束动画"
+    },
+    "924": {
+      "description": "抬头指认动作"
+    },
+    "925": {
+      "description": "蜷缩恐惧状态"
+    },
+    "926": {
+      "description": "恐慌躲藏动作"
+    },
+    "927": {
+      "description": "恐慌状态起始"
+    },
+    "928": {
+      "description": "恐慌状态循环"
+    },
+    "929": {
+      "description": "恐慌状态结束"
+    },
+    "930": {
+      "description": "恐慌指向前方动作"
+    },
+    "931": {
+      "description": "恐慌尖叫动作"
+    },
+    "932": {
+      "description": "上指起始动作"
+    },
+    "933": {
+      "description": "上指循环动作"
+    },
+    "934": {
+      "description": "上指结束动作"
+    },
+    "935": {
+      "description": "仰头呼喊动作"
+    },
+    "936": {
+      "description": "前指起始动作"
+    },
+    "937": {
+      "description": "前指循环动作"
+    },
+    "938": {
+      "description": "前指结束动作"
+    },
+    "939": {
+      "description": "欢呼动作"
+    },
+    "940": {
+      "description": "欢呼动作"
+    },
+    "941": {
+      "description": "呼喊起始动作"
+    },
+    "942": {
+      "description": "呼喊循环动作"
+    },
+    "943": {
+      "description": "呼喊结束动作"
+    },
+    "944": {
+      "description": "挥手起始动作"
+    },
+    "945": {
+      "description": "挥手循环动作"
+    },
+    "946": {
+      "description": "挥手结束动作"
+    },
+    "947": {
+      "description": "赌桌书写起始动作"
+    },
+    "948": {
+      "description": "赌桌书写思考动作"
+    },
+    "949": {
+      "description": "赌桌书写循环动作"
+    },
+    "950": {
+      "description": "赌桌书写结束动作"
+    },
+    "951": {
+      "description": "赌桌书写沉思动作"
+    },
+    "952": {
+      "description": "赛马观战助威动作"
+    },
+    "953": {
+      "description": "赛马观战起始动作"
+    },
+    "954": {
+      "description": "赛马观战循环动作"
+    },
+    "955": {
+      "description": "赛马赌输反应动作"
+    },
+    "956": {
+      "description": "赛马观战结束动作"
+    },
+    "957": {
+      "description": "赛马赌赢庆祝动作"
+    },
+    "958": {
+      "description": "高空跳伞动作"
+    },
+    "959": {
+      "description": "跳伞加速动作"
+    },
+    "960": {
+      "description": "跳伞坠落死亡动画"
+    },
+    "961": {
+      "description": "跳伞左向滑翔"
+    },
+    "962": {
+      "description": "跳伞右向滑翔"
+    },
+    "963": {
+      "description": "降落伞屈膝减速"
+    },
+    "964": {
+      "description": "角色异常状态"
+    },
+    "965": {
+      "description": "降落伞直腿滑翔"
+    },
+    "966": {
+      "description": "角色异常状态"
+    },
+    "967": {
+      "description": "降落伞着陆动作"
+    },
+    "968": {
+      "description": "角色异常状态"
+    },
+    "969": {
+      "description": "水上降落伞着陆"
+    },
+    "970": {
+      "description": "角色异常状态"
+    },
+    "971": {
+      "description": "降落伞开启动画"
+    },
+    "972": {
+      "description": "角色异常状态"
+    },
+    "973": {
+      "description": "角色异常状态"
+    },
+    "974": {
+      "description": "角色异常状态"
+    },
+    "975": {
+      "description": "角色异常状态"
+    },
+    "976": {
+      "description": "降落伞左向操控"
+    },
+    "977": {
+      "description": "角色异常状态"
+    },
+    "978": {
+      "description": "降落伞右向操控"
+    },
+    "979": {
+      "description": "角色异常状态"
+    },
+    "980": {
+      "description": "太极起势动作"
+    },
+    "981": {
+      "description": "太极循环动作"
+    },
+    "982": {
+      "description": "太极收势动作"
+    },
+    "983": {
+      "description": "小便起始动画"
+    },
+    "984": {
+      "description": "小便循环动作"
+    },
+    "985": {
+      "description": "小便结束动画"
+    },
+    "986": {
+      "description": "Paul 与 Maccer 争吵"
+    },
+    "987": {
+      "description": "Paul 与 Maccer 争吵"
+    },
+    "988": {
+      "description": "Paul 与 Maccer 争吵"
+    },
+    "989": {
+      "description": "Paul 与 Maccer 争吵"
+    },
+    "990": {
+      "description": "Paul 与 Maccer 循环动作"
+    },
+    "991": {
+      "description": "Paul 与 Maccer 循环动作"
+    },
+    "992": {
+      "description": "自慰起始动作"
+    },
+    "993": {
+      "description": "自慰循环动作"
+    },
+    "994": {
+      "description": "自慰结束动作"
+    },
+    "995": {
+      "description": "绳索垂降动作"
+    },
+    "996": {
+      "description": "持枪逮捕动作"
+    },
+    "997": {
+      "description": "ATM 机使用动画"
+    },
+    "998": {
+      "description": "自行车左肘动作"
+    },
+    "999": {
+      "description": "自行车右肘动作"
+    },
+    "1000": {
+      "description": "自行车右侧跌落动作"
+    },
+    "1001": {
+      "description": "自行车跌落动作"
+    },
+    "1002": {
+      "description": "左侧扶起自行车动作"
+    },
+    "1003": {
+      "description": "右侧扶起自行车动作"
+    },
+    "1004": {
+      "description": "左侧拉起自行车动作"
+    },
+    "1005": {
+      "description": "右侧拉起自行车动作"
+    },
+    "1006": {
+      "description": "投弹手动画"
+    },
+    "1007": {
+      "description": "左侧高位校准载具动作"
+    },
+    "1008": {
+      "description": "右侧高位校准载具动作"
+    },
+    "1009": {
+      "description": "左侧载具校准动作"
+    },
+    "1010": {
+      "description": "右侧载具校准动作"
+    },
+    "1011": {
+      "description": "左侧关闭车门动作"
+    },
+    "1012": {
+      "description": "右侧关闭车门动作"
+    },
+    "1013": {
+      "description": "左侧关闭车门动作"
+    },
+    "1014": {
+      "description": "右侧关闭车门动作"
+    },
+    "1015": {
+      "description": "左侧关闭车门动作"
+    },
+    "1016": {
+      "description": "右侧关闭车门动作"
+    },
+    "1017": {
+      "description": "右侧爬出翻覆载具动作"
+    },
+    "1018": {
+      "description": "左侧车内死亡状态"
+    },
+    "1019": {
+      "description": "右侧车内死亡状态"
+    },
+    "1020": {
+      "description": "左侧车门上锁动作"
+    },
+    "1021": {
+      "description": "右侧车门上锁动作"
+    },
+    "1022": {
+      "description": "左侧紧急跳车动作"
+    },
+    "1023": {
+      "description": "右侧紧急跳车动作"
+    },
+    "1024": {
+      "description": "左侧进入载具动作"
+    },
+    "1025": {
+      "description": "右侧进入载具动作"
+    },
+    "1026": {
+      "description": "左侧进入载具动作"
+    },
+    "1027": {
+      "description": "右侧进入载具动作"
+    },
+    "1028": {
+      "description": "左侧离开载具动作"
+    },
+    "1029": {
+      "description": "右侧离开载具动作"
+    },
+    "1030": {
+      "description": "左侧离开载具动作"
+    },
+    "1031": {
+      "description": "右侧离开载具动作"
+    },
+    "1032": {
+      "description": "车内应召女郎对话动作"
+    },
+    "1033": {
+      "description": "左侧劫车动作"
+    },
+    "1034": {
+      "description": "右侧劫车动作"
+    },
+    "1035": {
+      "description": "左侧跳入载具动作"
+    },
+    "1036": {
+      "description": "左侧车载射击动作"
+    },
+    "1037": {
+      "description": "专业左侧车载射击"
+    },
+    "1038": {
+      "description": "普通左侧车载射击"
+    },
+    "1039": {
+      "description": "左侧被劫车动作"
+    },
+    "1040": {
+      "description": "右侧被劫车动作"
+    },
+    "1041": {
+      "description": "右侧座位调整动作"
+    },
+    "1042": {
+      "description": "左侧车内坐姿"
+    },
+    "1043": {
+      "description": "左侧开启车门动作"
+    },
+    "1044": {
+      "description": "右侧开启车门动作"
+    },
+    "1045": {
+      "description": "左侧拖出乘客动作"
+    },
+    "1046": {
+      "description": "右侧拖出司机动作"
+    },
+    "1047": {
+      "description": "左侧拖出乘客动作"
+    },
+    "1048": {
+      "description": "右侧拖出乘客动作"
+    },
+    "1049": {
+      "description": "快速劫车动作"
+    },
+    "1050": {
+      "description": "滚动关闭车门动作"
+    },
+    "1051": {
+      "description": "低位滚动关闭车门"
+    },
+    "1052": {
+      "description": "左侧翻滚出车动作"
+    },
+    "1053": {
+      "description": "右侧翻滚出车动作"
+    },
+    "1054": {
+      "description": "右侧座位调整动作"
+    },
+    "1055": {
+      "description": "车内坐姿"
+    },
+    "1056": {
+      "description": "车内坐姿"
+    },
+    "1057": {
+      "description": "低位车内坐姿"
+    },
+    "1058": {
+      "description": "专业车内坐姿"
+    },
+    "1059": {
+      "description": "普通车内坐姿"
+    },
+    "1060": {
+      "description": "车内调频动作"
+    },
+    "1061": {
+      "description": "攀爬待机姿势"
+    },
+    "1062": {
+      "description": "跳跃攀附动作"
+    },
+    "1063": {
+      "description": "攀附坠落动作"
+    },
+    "1064": {
+      "description": "翻越障碍动作"
+    },
+    "1065": {
+      "description": "攀爬牵引动作"
+    },
+    "1066": {
+      "description": "攀爬后站立动作"
+    },
+    "1067": {
+      "description": "攀爬结束站立"
+    },
+    "1068": {
+      "description": "畏缩防御姿势"
+    },
+    "1069": {
+      "description": "左侧蹲姿翻滚"
+    },
+    "1070": {
+      "description": "右侧蹲姿翻滚"
+    },
+    "1071": {
+      "description": "左臂后方受击反应"
+    },
+    "1072": {
+      "description": "左臂前方受击反应"
+    },
+    "1073": {
+      "description": "左臂侧向受击反应"
+    },
+    "1074": {
+      "description": "右臂后方受击反应"
+    },
+    "1075": {
+      "description": "右臂前方受击反应"
+    },
+    "1076": {
+      "description": "右臂侧向受击反应"
+    },
+    "1077": {
+      "description": "左腿后方受击反应"
+    },
+    "1078": {
+      "description": "左腿前方受击反应"
+    },
+    "1079": {
+      "description": "左腿侧向受击反应"
+    },
+    "1080": {
+      "description": "右腿后方受击反应"
+    },
+    "1081": {
+      "description": "右腿前方受击反应"
+    },
+    "1082": {
+      "description": "右腿侧向受击反应"
+    },
+    "1083": {
+      "description": "腹部后方受击反应"
+    },
+    "1084": {
+      "description": "腹部前方受击反应"
+    },
+    "1085": {
+      "description": "腹部左侧受击反应"
+    },
+    "1086": {
+      "description": "腹部右侧受击反应"
+    },
+    "1087": {
+      "description": "左侧车门异常动画"
+    },
+    "1088": {
+      "description": "右侧车门异常动画"
+    },
+    "1089": {
+      "description": "左侧车载射击（左）"
+    },
+    "1090": {
+      "description": "左侧车载射击（右）"
+    },
+    "1091": {
+      "description": "左侧车载射击"
+    },
+    "1092": {
+      "description": "右侧车载射击"
+    },
+    "1093": {
+      "description": "船只驾驶状态"
+    },
+    "1094": {
+      "description": "船只倒船动作"
+    },
+    "1095": {
+      "description": "船只左转动作"
+    },
+    "1096": {
+      "description": "船只右转动作"
+    },
+    "1097": {
+      "description": "载具左转动作"
+    },
+    "1098": {
+      "description": "低位载具左转"
+    },
+    "1099": {
+      "description": "低位载具右转"
+    },
+    "1100": {
+      "description": "专业级载具左转"
+    },
+    "1101": {
+      "description": "专业级载具左转慢速"
+    },
+    "1102": {
+      "description": "载具左转慢速"
+    },
+    "1103": {
+      "description": "普通级载具左转"
+    },
+    "1104": {
+      "description": "普通级载具左转慢速"
+    },
+    "1105": {
+      "description": "载具右转动作"
+    },
+    "1106": {
+      "description": "专业级载具右转"
+    },
+    "1107": {
+      "description": "专业级载具右转慢速"
+    },
+    "1108": {
+      "description": "载具右转慢速"
+    },
+    "1109": {
+      "description": "普通级载具右转"
+    },
+    "1110": {
+      "description": "普通级载具右转慢速"
+    },
+    "1111": {
+      "description": "卡车驾驶状态"
+    },
+    "1112": {
+      "description": "卡车倒车动作"
+    },
+    "1113": {
+      "description": "卡车左转动作"
+    },
+    "1114": {
+      "description": "卡车右转动作"
+    },
+    "1115": {
+      "description": "溺水挣扎动画"
+    },
+    "1116": {
+      "description": "蹲姿防御状态"
+    },
+    "1117": {
+      "description": "对话结束动作"
+    },
+    "1118": {
+      "description": "对话结束动作"
+    },
+    "1119": {
+      "description": "挥手告别动作"
+    },
+    "1120": {
+      "description": "紧急侧扑闪避动作"
+    },
+    "1121": {
+      "description": "紧急后撤步动作"
+    },
+    "1122": {
+      "description": "愤怒表情动画"
+    },
+    "1123": {
+      "description": "咀嚼口香糖动作"
+    },
+    "1124": {
+      "description": "惊讶表情动画"
+    },
+    "1125": {
+      "description": "惊讶表情动画"
+    },
+    "1126": {
+      "description": "对话表情动画"
+    },
+    "1127": {
+      "description": "好奇表情动画"
+    },
+    "1128": {
+      "description": "仰面跌落动作"
+    },
+    "1129": {
+      "description": "低空跌落缓冲动作"
+    },
+    "1130": {
+      "description": "自由跌落动画"
+    },
+    "1131": {
+      "description": "俯身跌落动作"
+    },
+    "1132": {
+      "description": "滑翔跌落动作"
+    },
+    "1133": {
+      "description": "软着陆缓冲动作"
+    },
+    "1134": {
+      "description": "高空跳伞动作"
+    },
+    "1135": {
+      "description": "战斗待机姿势"
+    },
+    "1136": {
+      "description": "直拳攻击动作"
+    },
+    "1137": {
+      "description": "勾拳攻击动作"
+    },
+    "1138": {
+      "description": "摆拳攻击动作"
+    },
+    "1139": {
+      "description": "格挡防御动作"
+    },
+    "1140": {
+      "description": "倒地踢击动作"
+    },
+    "1141": {
+      "description": "冲刺攻击动作"
+    },
+    "1142": {
+      "description": "战斗待机姿势"
+    },
+    "1143": {
+      "description": "战斗后撤步动作"
+    },
+    "1144": {
+      "description": "战斗前进步动作"
+    },
+    "1145": {
+      "description": "战斗后退移动"
+    },
+    "1146": {
+      "description": "战斗前进移动"
+    },
+    "1147": {
+      "description": "战斗左移动作"
+    },
+    "1148": {
+      "description": "战斗右移动作"
+    },
+    "1149": {
+      "description": "逃跑环顾动作"
+    },
+    "1150": {
+      "description": "仰卧受击反应"
+    },
+    "1151": {
+      "description": "俯卧受击反应"
+    },
+    "1152": {
+      "description": "竖中指侮辱动作"
+    },
+    "1153": {
+      "description": "帮派持枪待机"
+    },
+    "1154": {
+      "description": "催泪瓦斯呛咳动作"
+    },
+    "1155": {
+      "description": "起身动作"
+    },
+    "1156": {
+      "description": "前向起身动作"
+    },
+    "1157": {
+      "description": "咀嚼口香糖循环"
+    },
+    "1158": {
+      "description": "持枪蹲姿后移"
+    },
+    "1159": {
+      "description": "持枪蹲姿前移"
+    },
+    "1160": {
+      "description": "持枪后撤步动作"
+    },
+    "1161": {
+      "description": "持枪前进动作"
+    },
+    "1162": {
+      "description": "持枪左移动作"
+    },
+    "1163": {
+      "description": "持枪右移动作"
+    },
+    "1164": {
+      "description": "持步枪待机姿势"
+    },
+    "1165": {
+      "description": "枪托砸击动作"
+    },
+    "1166": {
+      "description": "蹲姿枪托砸击"
+    },
+    "1167": {
+      "description": "持步枪站立待机"
+    },
+    "1168": {
+      "description": "双手护头后退动作"
+    },
+    "1169": {
+      "description": "举手投降动作"
+    },
+    "1170": {
+      "description": "受击反应动作（轻）"
+    },
+    "1171": {
+      "description": "受击反应动作（中）"
+    },
+    "1172": {
+      "description": "受击反应动作（重）"
+    },
+    "1173": {
+      "description": "背部受击反应"
+    },
+    "1174": {
+      "description": "后方受击反应"
+    },
+    "1175": {
+      "description": "正面受击反应"
+    },
+    "1176": {
+      "description": "枪托受击反应"
+    },
+    "1177": {
+      "description": "左侧受击反应"
+    },
+    "1178": {
+      "description": "右侧受击反应"
+    },
+    "1179": {
+      "description": "行走中受击反应"
+    },
+    "1180": {
+      "description": "撞击墙面动作"
+    },
+    "1181": {
+      "description": "肥胖角色待机姿势"
+    },
+    "1182": {
+      "description": "老年角色待机姿势"
+    },
+    "1183": {
+      "description": "持械待机姿势"
+    },
+    "1184": {
+      "description": "交谈手势循环"
+    },
+    "1185": {
+      "description": "持电锯待机姿势"
+    },
+    "1186": {
+      "description": "帮派成员待机姿势"
+    },
+    "1187": {
+      "description": "观察物品待机姿势"
+    },
+    "1188": {
+      "description": "持火箭筒待机姿势"
+    },
+    "1189": {
+      "description": "标准站立待机姿势"
+    },
+    "1190": {
+      "description": "出租车招手动作"
+    },
+    "1191": {
+      "description": "疲惫喘息待机"
+    },
+    "1192": {
+      "description": "喷气背包待机状态"
+    },
+    "1193": {
+      "description": "女性慢跑动作"
+    },
+    "1194": {
+      "description": "男性慢跑动作"
+    },
+    "1195": {
+      "description": "跳跃滑翔动作"
+    },
+    "1196": {
+      "description": "跳跃着陆动作"
+    },
+    "1197": {
+      "description": "左腿起跳动作"
+    },
+    "1198": {
+      "description": "右腿起跳动作"
+    },
+    "1199": {
+      "description": "卡丁车驾驶状态"
+    },
+    "1200": {
+      "description": "卡丁车左侧倾斜驾驶"
+    },
+    "1201": {
+      "description": "卡丁车驾驶状态"
+    },
+    "1202": {
+      "description": "卡丁车右侧倾斜驾驶"
+    },
+    "1203": {
+      "description": "爆炸中左侧死亡动画"
+    },
+    "1204": {
+      "description": "爆炸中右侧死亡动画"
+    },
+    "1205": {
+      "description": "捂脸死亡动作"
+    },
+    "1206": {
+      "description": "前倾倒地死亡"
+    },
+    "1207": {
+      "description": "捂腹死亡动作"
+    },
+    "1208": {
+      "description": "后滑倒地死亡"
+    },
+    "1209": {
+      "description": "前滑倒地死亡"
+    },
+    "1210": {
+      "description": "左旋倒地死亡"
+    },
+    "1211": {
+      "description": "右旋倒地死亡"
+    },
+    "1212": {
+      "description": "车内吸烟动作"
+    },
+    "1213": {
+      "description": "接听电话起始动作"
+    },
+    "1214": {
+      "description": "挂断电话动作"
+    },
+    "1215": {
+      "description": "通话交谈动作"
+    },
+    "1216": {
+      "description": "玩家潜行站立姿势"
+    },
+    "1217": {
+      "description": "潜行移动起始动作"
+    },
+    "1218": {
+      "description": "过马路左右观察动作"
+    },
+    "1219": {
+      "description": "女性过马路观察动作"
+    },
+    "1220": {
+      "description": "帮派成员过马路观察"
+    },
+    "1221": {
+      "description": "老人过马路观察动作"
+    },
+    "1222": {
+      "description": "单手持械奔跑"
+    },
+    "1223": {
+      "description": "持突击步枪奔跑"
+    },
+    "1224": {
+      "description": "市民慢跑动作"
+    },
+    "1225": {
+      "description": "持电锯奔跑动作"
+    },
+    "1226": {
+      "description": "肥胖角色奔跑"
+    },
+    "1227": {
+      "description": "老年肥胖奔跑"
+    },
+    "1228": {
+      "description": "帮派成员奔跑"
+    },
+    "1229": {
+      "description": "左侧位移奔跑"
+    },
+    "1230": {
+      "description": "老年男性奔跑"
+    },
+    "1231": {
+      "description": "玩家标准奔跑"
+    },
+    "1232": {
+      "description": "右侧位移奔跑"
+    },
+    "1233": {
+      "description": "持火箭筒奔跑"
+    },
+    "1234": {
+      "description": "奔跑急停动作"
+    },
+    "1235": {
+      "description": "奔跑停止动作"
+    },
+    "1236": {
+      "description": "前伸手臂奔跑姿势"
+    },
+    "1237": {
+      "description": "就座动作"
+    },
+    "1238": {
+      "description": "坐姿待机"
+    },
+    "1239": {
+      "description": "离座起身动作"
+    },
+    "1240": {
+      "description": "左侧受击反应"
+    },
+    "1241": {
+      "description": "正面部分受击"
+    },
+    "1242": {
+      "description": "背部部分受击"
+    },
+    "1243": {
+      "description": "右侧受击反应"
+    },
+    "1244": {
+      "description": "推搡动作"
+    },
+    "1245": {
+      "description": "车内吸烟动作"
+    },
+    "1246": {
+      "description": "市民冲刺动作"
+    },
+    "1247": {
+      "description": "NPC 恐慌冲刺"
+    },
+    "1248": {
+      "description": "前伸手臂冲刺姿势"
+    },
+    "1249": {
+      "description": "特警战术奔跑"
+    },
+    "1250": {
+      "description": "踩水待机动作"
+    },
+    "1251": {
+      "description": "左侧车窗敲击动作"
+    },
+    "1252": {
+      "description": "右侧车窗敲击动作"
+    },
+    "1253": {
+      "description": "180 度转身动作"
+    },
+    "1254": {
+      "description": "左转动作"
+    },
+    "1255": {
+      "description": "右转动作"
+    },
+    "1256": {
+      "description": "持械慢行"
+    },
+    "1257": {
+      "description": "市民慢走动作"
+    },
+    "1258": {
+      "description": "持电锯慢行"
+    },
+    "1259": {
+      "description": "局部开门动作"
+    },
+    "1260": {
+      "description": "醉酒步态"
+    },
+    "1261": {
+      "description": "肥胖角色行走"
+    },
+    "1262": {
+      "description": "老年肥胖行走"
+    },
+    "1263": {
+      "description": "帮派成员行走"
+    },
+    "1264": {
+      "description": "帮派成员行走"
+    },
+    "1265": {
+      "description": "老年角色行走"
+    },
+    "1266": {
+      "description": "玩家标准行走"
+    },
+    "1267": {
+      "description": "持火箭筒行走"
+    },
+    "1268": {
+      "description": "蹒跚行走姿势"
+    },
+    "1269": {
+      "description": "行走起始动作"
+    },
+    "1270": {
+      "description": "持械行走起始"
+    },
+    "1271": {
+      "description": "持电锯行走起始"
+    },
+    "1272": {
+      "description": "持火箭筒行走起始"
+    },
+    "1273": {
+      "description": "前伸手臂行走姿势"
+    },
+    "1274": {
+      "description": "持械蹲姿移动"
+    },
+    "1275": {
+      "description": "女性待机姿势"
+    },
+    "1276": {
+      "description": "女性奔跑动画"
+    },
+    "1277": {
+      "description": "忙碌女性奔跑"
+    },
+    "1278": {
+      "description": "老年肥胖女性奔跑"
+    },
+    "1279": {
+      "description": "女性惊慌奔跑"
+    },
+    "1280": {
+      "description": "性感女性奔跑"
+    },
+    "1281": {
+      "description": "忙碌女性行走"
+    },
+    "1282": {
+      "description": "老年肥胖女性行走"
+    },
+    "1283": {
+      "description": "普通女性步态"
+    },
+    "1284": {
+      "description": "老年女性行走"
+    },
+    "1285": {
+      "description": "性工作者步态"
+    },
+    "1286": {
+      "description": "性感女性步态"
+    },
+    "1287": {
+      "description": "女性购物步态"
+    },
+    "1288": {
+      "description": "抓痒待机动作"
+    },
+    "1289": {
+      "description": "玩家倒车射击"
+    },
+    "1290": {
+      "description": "玩家前进射击"
+    },
+    "1291": {
+      "description": "玩家左侧射击"
+    },
+    "1292": {
+      "description": "玩家右侧射击"
+    },
+    "1293": {
+      "description": "CJ 换挡待机动画"
+    },
+    "1294": {
+      "description": "CJ 耸肩待机动画"
+    },
+    "1295": {
+      "description": "CJ 伸展待机动画"
+    },
+    "1296": {
+      "description": "CJ 腿部拉伸待机"
+    },
+    "1297": {
+      "description": "CJ 查看时间待机"
+    },
+    "1298": {
+      "description": "交警指挥载具离开"
+    },
+    "1299": {
+      "description": "交警指挥载具靠近"
+    },
+    "1300": {
+      "description": "交警指挥左转交通"
+    },
+    "1301": {
+      "description": "交警指挥停车"
+    },
+    "1302": {
+      "description": "警员左侧下车瞄准动作"
+    },
+    "1303": {
+      "description": "持枪前进巡逻动作"
+    },
+    "1304": {
+      "description": "被警员抛掷至车顶"
+    },
+    "1305": {
+      "description": "破门踢击动作"
+    },
+    "1306": {
+      "description": "警员逮捕动作"
+    },
+    "1307": {
+      "description": "警员搜查后备箱"
+    },
+    "1308": {
+      "description": "台球杆擦巧粉动作"
+    },
+    "1309": {
+      "description": "持杆待机姿势"
+    },
+    "1310": {
+      "description": "长杆击球动作"
+    },
+    "1311": {
+      "description": "空白动画"
+    },
+    "1312": {
+      "description": "长杆击球起始动作"
+    },
+    "1313": {
+      "description": "空白动画"
+    },
+    "1314": {
+      "description": "中杆击球动作"
+    },
+    "1315": {
+      "description": "空白动画"
+    },
+    "1316": {
+      "description": "中杆击球起始动作"
+    },
+    "1317": {
+      "description": "空白动画"
+    },
+    "1318": {
+      "description": "放置白球动作"
+    },
+    "1319": {
+      "description": "短杆击球动作"
+    },
+    "1320": {
+      "description": "空白动画"
+    },
+    "1321": {
+      "description": "短杆击球起始动作"
+    },
+    "1322": {
+      "description": "空白动画"
+    },
+    "1323": {
+      "description": "持杆行走动作"
+    },
+    "1324": {
+      "description": "持杆行走起始动作"
+    },
+    "1325": {
+      "description": "超长杆击球动作"
+    },
+    "1326": {
+      "description": "空白动画"
+    },
+    "1327": {
+      "description": "超长杆击球起始动作"
+    },
+    "1328": {
+      "description": "空白动画"
+    },
+    "1329": {
+      "description": "十字路口擦窗起始动作"
+    },
+    "1330": {
+      "description": "十字路口持续擦窗动作"
+    },
+    "1331": {
+      "description": "沙漠之鹰蹲姿射击"
+    },
+    "1332": {
+      "description": "沙漠之鹰蹲姿换弹"
+    },
+    "1333": {
+      "description": "沙漠之鹰站立射击"
+    },
+    "1334": {
+      "description": "沙漠之鹰低精度射击"
+    },
+    "1335": {
+      "description": "沙漠之鹰换弹动作"
+    },
+    "1336": {
+      "description": "四轮摩托车后仰驾驶"
+    },
+    "1337": {
+      "description": "四轮摩托车前向飞车射击"
+    },
+    "1338": {
+      "description": "四轮摩托车左侧飞车射击"
+    },
+    "1339": {
+      "description": "四轮摩托车右侧飞车射击"
+    },
+    "1340": {
+      "description": "四轮摩托车前倾驾驶"
+    },
+    "1341": {
+      "description": "四轮摩托车高速跌落动作"
+    },
+    "1342": {
+      "description": "左侧离开四轮摩托车"
+    },
+    "1343": {
+      "description": "右侧离开四轮摩托车"
+    },
+    "1344": {
+      "description": "左侧登上四轮摩托车"
+    },
+    "1345": {
+      "description": "右侧登上四轮摩托车"
+    },
+    "1346": {
+      "description": "四轮摩托车受击状态"
+    },
+    "1347": {
+      "description": "前向登上四轮摩托车"
+    },
+    "1348": {
+      "description": "四轮摩托车左倾驾驶"
+    },
+    "1349": {
+      "description": "四轮摩托车乘客坐姿"
+    },
+    "1350": {
+      "description": "四轮摩托车倒车驾驶"
+    },
+    "1351": {
+      "description": "四轮摩托车驾驶状态"
+    },
+    "1352": {
+      "description": "四轮摩托车右倾驾驶"
+    },
+    "1353": {
+      "description": "四轮摩托车乘客后向射击"
+    },
+    "1354": {
+      "description": "四轮摩托车乘客前向射击"
+    },
+    "1355": {
+      "description": "四轮摩托车乘客左侧射击"
+    },
+    "1356": {
+      "description": "四轮摩托车乘客右侧射击"
+    },
+    "1357": {
+      "description": "说唱大笑动作"
+    },
+    "1358": {
+      "description": "说唱 A 段起始"
+    },
+    "1359": {
+      "description": "说唱 A 段循环"
+    },
+    "1360": {
+      "description": "说唱 A 段结束"
+    },
+    "1361": {
+      "description": "说唱 B 段起始"
+    },
+    "1362": {
+      "description": "说唱 B 段循环"
+    },
+    "1363": {
+      "description": "说唱 B 段结束"
+    },
+    "1364": {
+      "description": "说唱 C 段循环"
+    },
+    "1365": {
+      "description": "步枪蹲姿射击"
+    },
+    "1366": {
+      "description": "步枪蹲姿换弹"
+    },
+    "1367": {
+      "description": "步枪站立射击"
+    },
+    "1368": {
+      "description": "步枪低精度射击"
+    },
+    "1369": {
+      "description": "步枪换弹动作"
+    },
+    "1370": {
+      "description": "暴动愤怒状态"
+    },
+    "1371": {
+      "description": "暴动愤怒状态 B 型"
+    },
+    "1372": {
+      "description": "暴动挑衅动作"
+    },
+    "1373": {
+      "description": "暴动口号呼喊"
+    },
+    "1374": {
+      "description": "暴动竖中指动作"
+    },
+    "1375": {
+      "description": "暴动挥拳动作"
+    },
+    "1376": {
+      "description": "暴动高声呼喊"
+    },
+    "1377": {
+      "description": "保险柜开启结束动作"
+    },
+    "1378": {
+      "description": "保险柜开启动作"
+    },
+    "1379": {
+      "description": "保险柜开启动作"
+    },
+    "1380": {
+      "description": "保险柜抢劫动作"
+    },
+    "1381": {
+      "description": "缓慢放下双手动作"
+    },
+    "1382": {
+      "description": "火箭筒待机姿势"
+    },
+    "1383": {
+      "description": "火箭筒发射动作"
+    },
+    "1384": {
+      "description": "持火箭筒奔跑"
+    },
+    "1385": {
+      "description": "持火箭筒行走"
+    },
+    "1386": {
+      "description": "持火箭筒行走起始"
+    },
+    "1387": {
+      "description": "左侧进入飞机动作"
+    },
+    "1388": {
+      "description": "关闭飞机舱门动作"
+    },
+    "1389": {
+      "description": "进入飞机动作"
+    },
+    "1390": {
+      "description": "离开飞机动作"
+    },
+    "1391": {
+      "description": "开启飞机舱门动作"
+    },
+    "1392": {
+      "description": "召唤手势 01"
+    },
+    "1393": {
+      "description": "卡车倒车指示手势"
+    },
+    "1394": {
+      "description": "卡车倒车指示手势"
+    },
+    "1395": {
+      "description": "Ryder 死亡动画第一部分"
+    },
+    "1396": {
+      "description": "Ryder 死亡动画第二部分"
+    },
+    "1397": {
+      "description": "左侧持箱动作"
+    },
+    "1398": {
+      "description": "右侧持箱动作"
+    },
+    "1399": {
+      "description": "货车左侧跌落动作"
+    },
+    "1400": {
+      "description": "货车右侧跌落动作"
+    },
+    "1401": {
+      "description": "货车左侧倚靠动作"
+    },
+    "1402": {
+      "description": "货车右侧倚靠动作"
+    },
+    "1403": {
+      "description": "转身拾取货箱动作"
+    },
+    "1404": {
+      "description": "180 度转身拾取货箱"
+    },
+    "1405": {
+      "description": "货车侧立待机姿势"
+    },
+    "1406": {
+      "description": "持箱货车侧立姿势"
+    },
+    "1407": {
+      "description": "投掷货箱动作"
+    },
+    "1408": {
+      "description": "DJ 搓盘动作（左手低位）"
+    },
+    "1409": {
+      "description": "DJ 搓盘动作（左手上扬）"
+    },
+    "1410": {
+      "description": "DJ 搓盘动作（右手扶头）"
+    },
+    "1411": {
+      "description": "DJ 搓盘动作（右手上扬）"
+    },
+    "1412": {
+      "description": "长搓盘动作（左侧）"
+    },
+    "1413": {
+      "description": "长搓盘动作（右侧）"
+    },
+    "1414": {
+      "description": "中速搓盘（左侧）"
+    },
+    "1415": {
+      "description": "中速搓盘（右侧）"
+    },
+    "1416": {
+      "description": "快速搓盘（左侧）"
+    },
+    "1417": {
+      "description": "快速搓盘（右侧）"
+    },
+    "1418": {
+      "description": "左右交叉搓盘动作"
+    },
+    "1419": {
+      "description": "右左交叉搓盘动作"
+    },
+    "1420": {
+      "description": "调整姿势进入 Shamal 飞机"
+    },
+    "1421": {
+      "description": "从左侧进入 Shamal 飞机"
+    },
+    "1422": {
+      "description": "从左侧离开 Shamal 飞机"
+    },
+    "1423": {
+      "description": "打开 Shamal 舱门"
+    },
+    "1424": {
+      "description": "抢劫待机动画"
+    },
+    "1425": {
+      "description": "抢劫循环动作"
+    },
+    "1426": {
+      "description": "持枪威胁循环动作"
+    },
+    "1427": {
+      "description": "戴上面罩的隐蔽动作"
+    },
+    "1428": {
+      "description": "开始持枪威胁动画"
+    },
+    "1429": {
+      "description": "柜台躲避动画"
+    },
+    "1430": {
+      "description": "躲避时瞄准动作"
+    },
+    "1431": {
+      "description": "躲避时射击动作"
+    },
+    "1432": {
+      "description": "持枪瞄准姿势"
+    },
+    "1433": {
+      "description": "持枪下蹲姿势"
+    },
+    "1434": {
+      "description": "持枪射击动作"
+    },
+    "1435": {
+      "description": "从柜台抢夺枪支动作"
+    },
+    "1436": {
+      "description": "持枪威胁姿势"
+    },
+    "1437": {
+      "description": "举手投降动作"
+    },
+    "1438": {
+      "description": "抬脚准备跳跃动作"
+    },
+    "1439": {
+      "description": "跳上柜台并持枪瞄准动作"
+    },
+    "1440": {
+      "description": "持枪跳跃柜台动作"
+    },
+    "1441": {
+      "description": "店员递交现金动作"
+    },
+    "1442": {
+      "description": "店员举手投降动作"
+    },
+    "1443": {
+      "description": "对持枪威胁的反应动作"
+    },
+    "1444": {
+      "description": "结束商店服务动画"
+    },
+    "1445": {
+      "description": "商店服务待机动画"
+    },
+    "1446": {
+      "description": "收银机点钞循环动作"
+    },
+    "1447": {
+      "description": "开始服务动画"
+    },
+    "1448": {
+      "description": "倚靠抽烟动作"
+    },
+    "1449": {
+      "description": "霰弹枪蹲姿射击"
+    },
+    "1450": {
+      "description": "霰弹枪站立射击"
+    },
+    "1451": {
+      "description": "低熟练度霰弹枪射击"
+    },
+    "1452": {
+      "description": "消音手枪蹲姿换弹"
+    },
+    "1453": {
+      "description": "消音手枪蹲姿射击"
+    },
+    "1454": {
+      "description": "消音手枪站立射击"
+    },
+    "1455": {
+      "description": "消音手枪站立换弹"
+    },
+    "1456": {
+      "description": "轮滑待机姿势"
+    },
+    "1457": {
+      "description": "轮滑滑行动作"
+    },
+    "1458": {
+      "description": "轮滑冲刺动作"
+    },
+    "1459": {
+      "description": "女性倚靠抽烟循环动作"
+    },
+    "1460": {
+      "description": "男性倚靠抽烟循环动作"
+    },
+    "1461": {
+      "description": "男性站立抽烟循环动作"
+    },
+    "1462": {
+      "description": "吸烟吞吐动作"
+    },
+    "1463": {
+      "description": "开始抽烟动作"
+    },
+    "1464": {
+      "description": "抽烟循环动作"
+    },
+    "1465": {
+      "description": "结束抽烟动作"
+    },
+    "1466": {
+      "description": "轻弹烟灰动作"
+    },
+    "1467": {
+      "description": "狙击步枪瞄准姿势"
+    },
+    "1468": {
+      "description": "使用喷漆罐喷涂动作"
+    },
+    "1469": {
+      "description": "取出喷漆罐完整动作"
+    },
+    "1470": {
+      "description": "玩家为舞女撒钱动作"
+    },
+    "1471": {
+      "description": "大额撒钱动作"
+    },
+    "1472": {
+      "description": "对舞女欢呼动作"
+    },
+    "1473": {
+      "description": "观看脱衣舞循环动作"
+    },
+    "1474": {
+      "description": "脱衣舞 A 型动作"
+    },
+    "1475": {
+      "description": "脱衣舞 B 型动作"
+    },
+    "1476": {
+      "description": "脱衣舞 C 型动作"
+    },
+    "1477": {
+      "description": "脱衣舞 D 型动作"
+    },
+    "1478": {
+      "description": "脱衣舞 E 型动作"
+    },
+    "1479": {
+      "description": "脱衣舞 F 型动作"
+    },
+    "1480": {
+      "description": "脱衣舞 G 型动作"
+    },
+    "1481": {
+      "description": "脱衣舞 A 转 B 型过渡动作"
+    },
+    "1482": {
+      "description": "脱衣舞 B 转 A 型过渡动作"
+    },
+    "1483": {
+      "description": "脱衣舞 B 转 C 型过渡动作"
+    },
+    "1484": {
+      "description": "脱衣舞 C1 型动作"
+    },
+    "1485": {
+      "description": "脱衣舞 C2 型动作"
+    },
+    "1486": {
+      "description": "脱衣舞 C 转 B 型过渡动作"
+    },
+    "1487": {
+      "description": "脱衣舞 A 型循环动作"
+    },
+    "1488": {
+      "description": "脱衣舞 B 型循环动作"
+    },
+    "1489": {
+      "description": "脱衣舞 C 型循环动作"
+    },
+    "1490": {
+      "description": "躺下进行日光浴"
+    },
+    "1491": {
+      "description": "日光浴后起身动作"
+    },
+    "1492": {
+      "description": "男性开始日光浴动作"
+    },
+    "1493": {
+      "description": "男性结束日光浴动作"
+    },
+    "1494": {
+      "description": "男性公园坐姿待机 A 型"
+    },
+    "1495": {
+      "description": "男性公园坐姿待机 B 型"
+    },
+    "1496": {
+      "description": "男性公园坐姿待机 C 型"
+    },
+    "1497": {
+      "description": "开始公园坐姿动画"
+    },
+    "1498": {
+      "description": "结束公园坐姿动画"
+    },
+    "1499": {
+      "description": "女性公园坐姿待机 A 型"
+    },
+    "1500": {
+      "description": "女性公园坐姿待机 B 型"
+    },
+    "1501": {
+      "description": "女性公园坐姿待机 C 型"
+    },
+    "1502": {
+      "description": "开始女性公园坐姿动画"
+    },
+    "1503": {
+      "description": "结束女性公园坐姿动画"
+    },
+    "1504": {
+      "description": "从躺姿转换为坐姿"
+    },
+    "1505": {
+      "description": "从坐姿转换为站姿"
+    },
+    "1506": {
+      "description": "开始坐姿等待动画"
+    },
+    "1507": {
+      "description": "结束坐姿等待动画"
+    },
+    "1508": {
+      "description": "受伤靠墙动画"
+    },
+    "1509": {
+      "description": "跳跃矮墙并 180 度转身"
+    },
+    "1510": {
+      "description": "从栏杆跌落动画"
+    },
+    "1511": {
+      "description": "地面爬行濒死状态"
+    },
+    "1512": {
+      "description": "特警破门动作 01 型"
+    },
+    "1513": {
+      "description": "特警破门动作 02 型"
+    },
+    "1514": {
+      "description": "特警破门动作 03 型"
+    },
+    "1515": {
+      "description": "特警推进指令动作"
+    },
+    "1516": {
+      "description": "特警后方警戒指令"
+    },
+    "1517": {
+      "description": "特警待命指令动作"
+    },
+    "1518": {
+      "description": "通风管跳下动作（头朝下）"
+    },
+    "1519": {
+      "description": "通风管跳下动作（脚朝下）"
+    },
+    "1520": {
+      "description": "通风管中弹死亡动画"
+    },
+    "1521": {
+      "description": "从通风管探头观察动作"
+    },
+    "1522": {
+      "description": "通风管持续观察动作"
+    },
+    "1523": {
+      "description": "左侧掩体探头观察"
+    },
+    "1524": {
+      "description": "从左侧掩体撤回动作"
+    },
+    "1525": {
+      "description": "右侧掩体探头观察"
+    },
+    "1526": {
+      "description": "从右侧掩体撤回动作"
+    },
+    "1527": {
+      "description": "进入左侧掩体射击位置"
+    },
+    "1528": {
+      "description": "进入右侧掩体射击位置"
+    },
+    "1529": {
+      "description": "离开左侧掩体射击位置"
+    },
+    "1530": {
+      "description": "离开右侧掩体射击位置"
+    },
+    "1531": {
+      "description": "妓女被拍打臀部动作"
+    },
+    "1532": {
+      "description": "跑向伤员并单膝跪地动作"
+    },
+    "1533": {
+      "description": "腹部中枪痛苦姿势"
+    },
+    "1534": {
+      "description": "被他人搭肩动作"
+    },
+    "1535": {
+      "description": "拍打妓女臀部动作"
+    },
+    "1536": {
+      "description": "搭肩他人动作"
+    },
+    "1537": {
+      "description": "受伤状态循环动画"
+    },
+    "1538": {
+      "description": "蛙泳动作"
+    },
+    "1539": {
+      "description": "自由泳动作"
+    },
+    "1540": {
+      "description": "潜水下潜动作"
+    },
+    "1541": {
+      "description": "水下滑行动作"
+    },
+    "1542": {
+      "description": "跃出水面动作"
+    },
+    "1543": {
+      "description": "踩水待机动作"
+    },
+    "1544": {
+      "description": "深潜游泳动作"
+    },
+    "1545": {
+      "description": "剑术挥砍 1 型"
+    },
+    "1546": {
+      "description": "剑术挥砍 2 型"
+    },
+    "1547": {
+      "description": "剑术挥砍 3 型"
+    },
+    "1548": {
+      "description": "剑术挥砍 4 型"
+    },
+    "1549": {
+      "description": "剑术格挡动作"
+    },
+    "1550": {
+      "description": "受剑击反应 1 型"
+    },
+    "1551": {
+      "description": "受剑击反应 2 型"
+    },
+    "1552": {
+      "description": "受剑击反应 3 型"
+    },
+    "1553": {
+      "description": "剑术待机姿势"
+    },
+    "1554": {
+      "description": "冲刺剑击动作"
+    },
+    "1555": {
+      "description": "调整姿势准备进入坦克左侧"
+    },
+    "1556": {
+      "description": "关闭坦克左侧舱门"
+    },
+    "1557": {
+      "description": "尝试打开锁定的坦克舱门"
+    },
+    "1558": {
+      "description": "从左侧进入坦克动作"
+    },
+    "1559": {
+      "description": "从左侧离开坦克动作"
+    },
+    "1560": {
+      "description": "打开坦克左侧舱门"
+    },
+    "1561": {
+      "description": "左臂纹身展示动作（存在 BUG）"
+    },
+    "1562": {
+      "description": "下拉左袖展示纹身"
+    },
+    "1563": {
+      "description": "检查左前臂纹身"
+    },
+    "1564": {
+      "description": "左臂纹身隐藏动作（存在 BUG）"
+    },
+    "1565": {
+      "description": "卷起左袖隐藏纹身"
+    },
+    "1566": {
+      "description": "停止检查左臂纹身"
+    },
+    "1567": {
+      "description": "左臂纹身姿势（存在 BUG）"
+    },
+    "1568": {
+      "description": "左肩外露展示姿势"
+    },
+    "1569": {
+      "description": "左臂伸展展示姿势"
+    },
+    "1570": {
+      "description": "右臂纹身展示动作（存在 BUG）"
+    },
+    "1571": {
+      "description": "下拉右袖展示纹身"
+    },
+    "1572": {
+      "description": "检查右前臂纹身"
+    },
+    "1573": {
+      "description": "右臂纹身隐藏动作（存在 BUG）"
+    },
+    "1574": {
+      "description": "卷起右袖隐藏纹身"
+    },
+    "1575": {
+      "description": "停止检查右臂纹身"
+    },
+    "1576": {
+      "description": "右臂纹身姿势（存在 BUG）"
+    },
+    "1577": {
+      "description": "右肩外露展示姿势"
+    },
+    "1578": {
+      "description": "右臂伸展展示姿势"
+    },
+    "1579": {
+      "description": "背部纹身展示动作（存在 BUG）"
+    },
+    "1580": {
+      "description": "背部纹身展示准备"
+    },
+    "1581": {
+      "description": "背部纹身展示结束"
+    },
+    "1582": {
+      "description": "背部纹身隐藏动作（存在 BUG）"
+    },
+    "1583": {
+      "description": "欣赏背部纹身动作"
+    },
+    "1584": {
+      "description": "结束欣赏背部纹身"
+    },
+    "1585": {
+      "description": "背部纹身姿势（存在 BUG）"
+    },
+    "1586": {
+      "description": "背部展示姿势准备"
+    },
+    "1587": {
+      "description": "背部展示姿势结束"
+    },
+    "1588": {
+      "description": "坐姿调整准备展示"
+    },
+    "1589": {
+      "description": "坐姿循环展示"
+    },
+    "1590": {
+      "description": "结束坐姿循环展示"
+    },
+    "1591": {
+      "description": "腹部纹身展示动作（存在 BUG）"
+    },
+    "1592": {
+      "description": "腹部纹身展示准备"
+    },
+    "1593": {
+      "description": "腹部纹身隐藏动作（存在 BUG）"
+    },
+    "1594": {
+      "description": "结束腹部纹身展示"
+    },
+    "1595": {
+      "description": "腹部纹身姿势（存在 BUG）"
+    },
+    "1596": {
+      "description": "胸部纹身实施动作"
+    },
+    "1597": {
+      "description": "胸部纹身展示动作（存在 BUG）"
+    },
+    "1598": {
+      "description": "开始胸部纹身展示"
+    },
+    "1599": {
+      "description": "开始胸部纹身实施"
+    },
+    "1600": {
+      "description": "胸部纹身隐藏动作（存在 BUG）"
+    },
+    "1601": {
+      "description": "欣赏胸部纹身动作"
+    },
+    "1602": {
+      "description": "结束胸部纹身展示"
+    },
+    "1603": {
+      "description": "胸部纹身姿势（存在 BUG）"
+    },
+    "1604": {
+      "description": "胸部纹身展示姿势"
+    },
+    "1605": {
+      "description": "身体部位纹身实施"
+    },
+    "1606": {
+      "description": "物品掉落动作（存在 BUG）"
+    },
+    "1607": {
+      "description": "闲置循环动作（存在 BUG）"
+    },
+    "1608": {
+      "description": "椅子上坐姿循环"
+    },
+    "1609": {
+      "description": "就座动作（存在 BUG）"
+    },
+    "1610": {
+      "description": "行走后入座椅子动作"
+    },
+    "1611": {
+      "description": "纹身师接待客户动作"
+    },
+    "1612": {
+      "description": "就座循环（存在 BUG）"
+    },
+    "1613": {
+      "description": "浏览纹身图样循环"
+    },
+    "1614": {
+      "description": "等待纹身订单循环"
+    },
+    "1615": {
+      "description": "离座动作（存在 BUG）"
+    },
+    "1616": {
+      "description": "离座行走动作"
+    },
+    "1617": {
+      "description": "纹身师送别客户动作"
+    },
+    "1618": {
+      "description": "Tec9 蹲姿射击"
+    },
+    "1619": {
+      "description": "Tec9 蹲姿换弹"
+    },
+    "1620": {
+      "description": "Tec9 站立射击"
+    },
+    "1621": {
+      "description": "Tec9 站立换弹"
+    },
+    "1622": {
+      "description": "攀爬火车动作"
+    },
+    "1623": {
+      "description": "悬挂在火车外"
+    },
+    "1624": {
+      "description": "被钢梁撞击死亡动画"
+    },
+    "1625": {
+      "description": "火车上踉跄动作"
+    },
+    "1626": {
+      "description": "左侧攀爬卡车准备动作"
+    },
+    "1627": {
+      "description": "右侧攀爬卡车准备动作"
+    },
+    "1628": {
+      "description": "关闭卡车左侧车门"
+    },
+    "1629": {
+      "description": "关闭卡车右侧车门"
+    },
+    "1630": {
+      "description": "关闭右侧车门"
+    },
+    "1631": {
+      "description": "关闭左侧车门"
+    },
+    "1632": {
+      "description": "从左侧进入卡车"
+    },
+    "1633": {
+      "description": "从右侧进入卡车"
+    },
+    "1634": {
+      "description": "从左侧离开卡车"
+    },
+    "1635": {
+      "description": "从右侧离开卡车"
+    },
+    "1636": {
+      "description": "卡车左侧被劫持动作"
+    },
+    "1637": {
+      "description": "卡车右侧被劫持动作"
+    },
+    "1638": {
+      "description": "打开卡车左侧车门"
+    },
+    "1639": {
+      "description": "打开卡车右侧车门"
+    },
+    "1640": {
+      "description": "将卡车司机从左侧拖出"
+    },
+    "1641": {
+      "description": "将卡车乘客从右侧拖出"
+    },
+    "1642": {
+      "description": "卡车内调整位置"
+    },
+    "1643": {
+      "description": "Uzi 蹲姿射击"
+    },
+    "1644": {
+      "description": "Uzi 蹲姿换弹"
+    },
+    "1645": {
+      "description": "Uzi 站立射击"
+    },
+    "1646": {
+      "description": "低熟练度 Uzi 射击"
+    },
+    "1647": {
+      "description": "Uzi 站立换弹"
+    },
+    "1648": {
+      "description": "关闭厢型车左后门"
+    },
+    "1649": {
+      "description": "关闭厢型车右后门"
+    },
+    "1650": {
+      "description": "进入厢型车左后座"
+    },
+    "1651": {
+      "description": "进入厢型车右后座"
+    },
+    "1652": {
+      "description": "离开厢型车左后座"
+    },
+    "1653": {
+      "description": "离开厢型车右后座"
+    },
+    "1654": {
+      "description": "打开厢型车左后门"
+    },
+    "1655": {
+      "description": "打开厢型车右后门"
+    },
+    "1656": {
+      "description": "从贩卖机二次饮用"
+    },
+    "1657": {
+      "description": "从贩卖机饮用"
+    },
+    "1658": {
+      "description": "从贩卖机进食动作"
+    },
+    "1659": {
+      "description": "从贩卖机进食"
+    },
+    "1660": {
+      "description": "使用贩卖机"
+    },
+    "1661": {
+      "description": "贩卖机使用后续动作"
+    },
+    "1662": {
+      "description": "从左侧进入旋涡车"
+    },
+    "1663": {
+      "description": "从右侧进入旋涡车"
+    },
+    "1664": {
+      "description": "从左侧离开旋涡车"
+    },
+    "1665": {
+      "description": "从右侧离开旋涡车"
+    },
+    "1666": {
+      "description": "旅行者摩托后仰动作"
+    },
+    "1667": {
+      "description": "旅行者前向行驶"
+    },
+    "1668": {
+      "description": "旅行者左侧行驶"
+    },
+    "1669": {
+      "description": "旅行者右侧行驶"
+    },
+    "1670": {
+      "description": "旅行者前倾动作"
+    },
+    "1671": {
+      "description": "高速脱离旅行者摩托"
+    },
+    "1672": {
+      "description": "从左侧离开旅行者摩托"
+    },
+    "1673": {
+      "description": "从右侧离开旅行者摩托"
+    },
+    "1674": {
+      "description": "旅行者摩托受击反应"
+    },
+    "1675": {
+      "description": "从左侧登上旅行者摩托"
+    },
+    "1676": {
+      "description": "从右侧登上旅行者摩托"
+    },
+    "1677": {
+      "description": "前踢动作上摩托"
+    },
+    "1678": {
+      "description": "旅行者左倾动作"
+    },
+    "1679": {
+      "description": "旅行者乘客动画"
+    },
+    "1680": {
+      "description": "旅行者倒车动作"
+    },
+    "1681": {
+      "description": "旅行者骑行基础动画"
+    },
+    "1682": {
+      "description": "旅行者右倾动作"
+    },
+    "1683": {
+      "description": "旅行者静止骑行"
+    },
+    "1684": {
+      "description": "店主单手举起手枪"
+    },
+    "1685": {
+      "description": "店主将手枪放回柜台"
+    },
+    "1686": {
+      "description": "店主收回手枪动作"
+    },
+    "1687": {
+      "description": "店主快速收枪动作"
+    },
+    "1688": {
+      "description": "店主双手举起防弹衣"
+    },
+    "1689": {
+      "description": "店主将防弹衣放回柜台"
+    },
+    "1690": {
+      "description": "店主收回防弹衣动作"
+    },
+    "1691": {
+      "description": "店主快速收起防弹衣"
+    },
+    "1692": {
+      "description": "店主举起突击步枪"
+    },
+    "1693": {
+      "description": "店主将突击步枪放回柜台"
+    },
+    "1694": {
+      "description": "店主收回突击步枪动作"
+    },
+    "1695": {
+      "description": "店主快速放回突击步枪"
+    },
+    "1696": {
+      "description": "店主取起武器动作"
+    },
+    "1697": {
+      "description": "店主将武器放置柜台"
+    },
+    "1698": {
+      "description": "店主开始展示姿势"
+    },
+    "1699": {
+      "description": "店主结束展示姿势"
+    },
+    "1700": {
+      "description": "店主倚靠柜台姿势"
+    },
+    "1701": {
+      "description": "过场动画死亡角色"
+    },
+    "1702": {
+      "description": "玩家过场动画第一部分"
+    },
+    "1703": {
+      "description": "玩家过场动画第二部分"
+    },
+    "1704": {
+      "description": "吴子过场动画第一部分"
+    },
+    "1705": {
+      "description": "吴子过场动画第二部分"
+    },
+    "1706": {
+      "description": "吴子起步待机动作"
+    },
+    "1707": {
+      "description": "吴子跟随动画"
+    },
+    "1708": {
+      "description": "吴子向玩家致意动作"
+    },
+    "1709": {
+      "description": "吴子自我致意动作"
+    },
+    "1710": {
+      "description": "吴子投掷手雷动作"
+    },
+    "1711": {
+      "description": "吴子站立待机循环"
+    },
+    "1712": {
+      "description": "吴子行走动作"
+    },
+    "1713": {
+      "description": "优秀的 Funky 总统舞 G1 型"
+    },
+    "1714": {
+      "description": "优秀的 Funky 总统舞 G2 型"
+    },
+    "1715": {
+      "description": "优秀的 Funky 总统舞 G3 型"
+    },
+    "1716": {
+      "description": "优秀的 Funky 总统舞 G4 型"
+    },
+    "1717": {
+      "description": "优秀的 Funky 总统舞 G5 型"
+    },
+    "1718": {
+      "description": "优秀的 Funky 总统舞 G6 型"
+    },
+    "1719": {
+      "description": "优秀的 Funky 总统舞 G7 型"
+    },
+    "1720": {
+      "description": "优秀的 Funky 总统舞 G8 型"
+    },
+    "1721": {
+      "description": "优秀的 Funky 总统舞 G9 型"
+    },
+    "1722": {
+      "description": "优秀的 Funky 总统舞 G10 型"
+    },
+    "1723": {
+      "description": "优秀的 Funky 总统舞 G11 型"
+    },
+    "1724": {
+      "description": "优秀的 Funky 总统舞 G12 型"
+    },
+    "1725": {
+      "description": "优秀的 Funky 总统舞 G13 型"
+    },
+    "1726": {
+      "description": "优秀的 Funky 总统舞 G14 型"
+    },
+    "1727": {
+      "description": "优秀的 Funky 总统舞 G15 型"
+    },
+    "1728": {
+      "description": "优秀的 Funky 总统舞 G16 型"
+    },
+    "1729": {
+      "description": "糟糕的 Funky 总统舞 B1 型"
+    },
+    "1730": {
+      "description": "糟糕的 Funky 总统舞 B2 型"
+    },
+    "1731": {
+      "description": "糟糕的 Funky 总统舞 B3 型"
+    },
+    "1732": {
+      "description": "糟糕的 Funky 总统舞 B4 型"
+    },
+    "1733": {
+      "description": "糟糕的 Funky 总统舞 B5 型"
+    },
+    "1734": {
+      "description": "糟糕的 Funky 总统舞 B6 型"
+    },
+    "1735": {
+      "description": "糟糕的 Funky 总统舞 B7 型"
+    },
+    "1736": {
+      "description": "糟糕的 Funky 总统舞 B8 型"
+    },
+    "1737": {
+      "description": "糟糕的 Funky 总统舞 B9 型"
+    },
+    "1738": {
+      "description": "糟糕的 Funky 总统舞 B10 型"
+    },
+    "1739": {
+      "description": "糟糕的 Funky 总统舞 B11 型"
+    },
+    "1740": {
+      "description": "糟糕的 Funky 总统舞 B12 型"
+    },
+    "1741": {
+      "description": "糟糕的 Funky 总统舞 B13 型"
+    },
+    "1742": {
+      "description": "糟糕的 Funky 总统舞 B14 型"
+    },
+    "1743": {
+      "description": "糟糕的 Funky 总统舞 B15 型"
+    },
+    "1744": {
+      "description": "糟糕的 Funky 总统舞 B16 型"
+    },
+    "1745": {
+      "description": "舞蹈循环动作"
+    },
+    "1746": {
+      "description": "标准 G 式舞步 1"
+    },
+    "1747": {
+      "description": "标准 G 式舞步 2"
+    },
+    "1748": {
+      "description": "标准 G 式舞步 3"
+    },
+    "1749": {
+      "description": "标准 G 式舞步 4"
+    },
+    "1750": {
+      "description": "标准 G 式舞步 5"
+    },
+    "1751": {
+      "description": "标准 G 式舞步 6"
+    },
+    "1752": {
+      "description": "标准 G 式舞步 7"
+    },
+    "1753": {
+      "description": "标准 G 式舞步 8"
+    },
+    "1754": {
+      "description": "标准 G 式舞步 9"
+    },
+    "1755": {
+      "description": "标准 G 式舞步 10"
+    },
+    "1756": {
+      "description": "标准 G 式舞步 11"
+    },
+    "1757": {
+      "description": "标准 G 式舞步 12"
+    },
+    "1758": {
+      "description": "标准 G 式舞步 13"
+    },
+    "1759": {
+      "description": "标准 G 式舞步 14"
+    },
+    "1760": {
+      "description": "标准 G 式舞步 15"
+    },
+    "1761": {
+      "description": "标准 G 式舞步 16"
+    },
+    "1762": {
+      "description": "不良 G 式舞步 1"
+    },
+    "1763": {
+      "description": "不良 G 式舞步 2"
+    },
+    "1764": {
+      "description": "不良 G 式舞步 3"
+    },
+    "1765": {
+      "description": "不良 G 式舞步 4"
+    },
+    "1766": {
+      "description": "不良 G 式舞步 5"
+    },
+    "1767": {
+      "description": "不良 G 式舞步 6"
+    },
+    "1768": {
+      "description": "不良 G 式舞步 7"
+    },
+    "1769": {
+      "description": "不良 G 式舞步 8"
+    },
+    "1770": {
+      "description": "不良 G 式舞步 9"
+    },
+    "1771": {
+      "description": "不良 G 式舞步 10"
+    },
+    "1772": {
+      "description": "不良 G 式舞步 11"
+    },
+    "1773": {
+      "description": "不良 G 式舞步 12"
+    },
+    "1774": {
+      "description": "不良 G 式舞步 13"
+    },
+    "1775": {
+      "description": "不良 G 式舞步 14"
+    },
+    "1776": {
+      "description": "不良 G 式舞步 15"
+    },
+    "1777": {
+      "description": "不良 G 式舞步 16"
+    },
+    "1778": {
+      "description": "基础舞蹈循环"
+    },
+    "1779": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1780": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1781": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1782": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1783": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1784": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1785": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1786": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1787": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1788": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1789": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1790": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1791": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1792": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1793": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1794": {
+      "description": "标准版\"好莱坞摇摆舞\""
+    },
+    "1795": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1796": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1797": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1798": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1799": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1800": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1801": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1802": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1803": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1804": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1805": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1806": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1807": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1808": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1809": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1810": {
+      "description": "低质版\"好莱坞摇摆舞\""
+    },
+    "1811": {
+      "description": "舞蹈循环动作"
+    }
+  }
+};

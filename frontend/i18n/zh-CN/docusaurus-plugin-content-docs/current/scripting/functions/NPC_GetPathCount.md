@@ -2,10 +2,10 @@
 title: NPC_GetPathCount
 sidebar_label: NPC_GetPathCount
 description: 获取服务器上 NPC 路径的总数。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此函数计算所有路径，无论它们是否包含路径点
 - 空路径（无路径点）仍会被计算
@@ -45,4 +45,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用

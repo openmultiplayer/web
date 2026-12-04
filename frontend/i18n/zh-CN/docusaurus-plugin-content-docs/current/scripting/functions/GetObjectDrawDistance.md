@@ -2,10 +2,10 @@
 title: GetObjectDrawDistance
 sidebar_label: GetObjectDrawDistance
 description: 获取物体的绘制距离
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

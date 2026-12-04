@@ -2,7 +2,7 @@
 title: GetPlayerSpecialAction
 sidebar_label: GetPlayerSpecialAction
 description: 获取玩家当前的特殊动作状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -36,6 +36,6 @@ public OnPlayerUpdate(playerid)
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): 设置玩家特殊动作
 - [GetPlayerState](GetPlayerState): 获取玩家当前状态
 
-## 扩展资源
+## 相关资源
 
 - [特殊动作 ID 列表](../resources/specialactions)

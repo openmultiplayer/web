@@ -87,14 +87,6 @@ public OnGameModeExit()
 }
 ```
 
-## 注意事项
-
-:::warning
-
-使用非法的结果集句柄将导致服务器崩溃！请始终通过[db_query](db_query)获取有效的查询结果
-
-:::
-
 ## 相关函数
 
 - [db_open](db_open): 建立 SQLite 数据库连接
@@ -110,7 +102,7 @@ public OnGameModeExit()
 - [db_get_field_assoc_int](db_get_field_assoc_int): 通过字段名称获取整型数据
 - [db_get_field_float](db_get_field_float): 通过字段索引获取浮点数据
 - [db_get_field_assoc_float](db_get_field_assoc_float): 通过字段名称获取浮点数据
-- [db_get_mem_handle](db_get_mem_handle): 获取数据库内存句柄
-- [db_get_result_mem_handle](db_get_result_mem_handle): 获取查询结果内存句柄
-- [db_debug_openfiles](db_debug_openfiles): 调试数据库连接数
-- [db_debug_openresults](db_debug_openresults): 调试查询结果数
+- [db_get_mem_handle](db_get_mem_handle): 获取通过 db_open 打开的 SQLite 数据库的内存句柄
+- [db_get_result_mem_handle](db_get_result_mem_handle): 获取通过 db_query 执行的 SQLite 查询结果的内存句柄
+- [db_debug_openfiles](db_debug_openfiles): 获取已打开的数据库连接数量（用于调试）
+- [db_debug_openresults](db_debug_openresults): 获取已打开的结果集数量

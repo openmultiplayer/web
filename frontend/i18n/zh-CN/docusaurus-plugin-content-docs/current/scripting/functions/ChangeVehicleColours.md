@@ -1,19 +1,19 @@
 ---
 title: ChangeVehicleColours
 sidebar_label: ChangeVehicleColours
-description: 修改车辆的主色和副色
-tags: ["车辆"]
+description: 修改载具的主色和副色
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-修改指定车辆的主色和副色
+修改指定载具的主色和副色
 
 | 参数      | 说明          |
 | --------- | ------------- |
-| vehicleid | 目标车辆 ID   |
+| vehicleid | 目标载具 ID   |
 | colour1   | 新的主颜色 ID |
 | colour2   | 新的副颜色 ID |
 
@@ -21,7 +21,7 @@ tags: ["车辆"]
 
 **true** - 函数执行成功，颜色已修改
 
-**false** - 函数执行失败（车辆不存在）
+**false** - 函数执行失败（载具不存在）
 
 ## 示例代码
 
@@ -70,24 +70,24 @@ new VehicleColoursTableRGBA[256] =
 };
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-部分车辆仅支持修改主色，少数特殊车辆（如水泥车、快艇）支持四色但 SA-MP 只能修改其中两种
+部分载具只有主色，有些则完全无法更改颜色，少数特殊载具（如水泥车 cement、快艇 squallo）支持四色但 SA-MP 只能修改其中两种
 
 :::
 
 ## 相关函数
 
-- [GetVehicleColours](GetVehicleColours): 获取车辆颜色配置
-- [ChangeVehiclePaintjob](ChangeVehiclePaintjob): 修改车辆涂装样式
+- [GetVehicleColours](GetVehicleColours): 获取载具颜色配置
+- [ChangeVehiclePaintjob](ChangeVehiclePaintjob): 修改载具涂装样式
 
 ## 相关回调
 
-- [OnVehicleRespray](../callbacks/OnVehicleRespray): 当车辆重新涂装时触发
+- [OnVehicleRespray](../callbacks/OnVehicleRespray): 当载具重新涂装时触发
 
-## 扩展资源
+## 相关资源
 
-- [车辆颜色 ID 对照表](../resources/vehiclecolorid)
-- [原版车辆颜色配置](../resources/original-car-colors)
+- [载具颜色 ID 对照表](../resources/vehiclecolorid)
+- [原版载具颜色配置](../resources/original-car-colors)

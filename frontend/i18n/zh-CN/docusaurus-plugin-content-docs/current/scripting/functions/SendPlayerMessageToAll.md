@@ -1,13 +1,13 @@
 ---
 title: SendPlayerMessageToAll
 sidebar_label: SendPlayerMessageToAll
-description: 以玩家名义向服务器全体玩家发送仿冒消息
-tags: ["玩家"]
+description: 以玩家名义向服务器其他所有玩家发送消息
+tags: ["player"]
 ---
 
 ## 描述
 
-在服务器中以指定玩家身份向所有其他玩家发送仿冒消息。消息将以发送者的名称（使用其颜色）开头，后接白色文本内容。
+在服务器中以指定玩家身份向所有其他玩家发送消息。消息将以发送者的名称（使用其颜色）开头，后接白色文本内容。
 
 | 参数             | 说明                                        |
 | ---------------- | ------------------------------------------- |
@@ -35,19 +35,19 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-请勿在未格式化字符串的情况下直接使用格式说明符，否则将导致游戏崩溃
+请勿在未对发送的字符串进行格式化的情况下就在消息中使用格式说明符，否则将导致服务器崩溃
 
 :::
 
 ## 相关函数
 
-- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 向指定玩家发送仿冒消息
-- [SendClientMessageToAll](SendClientMessageToAll): 向全体玩家发送系统消息
+- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 向指定玩家发送玩家消息
+- [SendClientMessageToAll](SendClientMessageToAll): 向所有玩家发送消息
 
 ## 相关回调
 
-- [OnPlayerText](../callbacks/OnPlayerText): 当玩家通过聊天框发送消息时触发
+- [OnPlayerText](../callbacks/OnPlayerText): 当玩家发送聊天消息时触发

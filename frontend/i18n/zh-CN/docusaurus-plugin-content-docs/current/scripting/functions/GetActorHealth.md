@@ -2,10 +2,10 @@
 title: GetActorHealth
 sidebar_label: GetActorHealth
 description: 获取演员的生命值。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -22,7 +22,11 @@ tags: ["演员"]
 
 **false** - 函数执行失败（演员未创建）
 
-**注意**：演员的生命值存储在指定变量中，而非通过返回值获取。
+:::note
+
+演员的生命值存储在指定变量中，而非通过返回值获取。
+
+:::
 
 ## 示例代码
 

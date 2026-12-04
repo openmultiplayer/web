@@ -2,10 +2,10 @@
 title: NPC_SetVirtualWorld
 sidebar_label: NPC_SetVirtualWorld
 description: 设置 NPC 的虚拟世界。
-tags: ["npc", "虚拟世界", "维度"]
+tags: ["npc", "virtual world", "dimension"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new vw = strval(cmdtext[16]);
         if (vw < 0)
-            return SendClientMessage(playerid, 0xFF0000FF, "虚拟世界必须为非负整数。");
+            return SendClientMessage(playerid, 0xFF0000FF, "虚拟世界必须为正数。");
 
         NPC_SetVirtualWorld(npcid, vw);
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d 虚拟世界设置为 %d", npcid, vw);
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetVirtualWorld](NPC_GetVirtualWorld): 获取 NPC 的虚拟世界。
-- [SetPlayerVirtualWorld](SetPlayerVirtualWorld): 设置玩家的虚拟世界。
-- [GetPlayerVirtualWorld](GetPlayerVirtualWorld): 获取玩家的虚拟世界。
-- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内。
+- [NPC_GetVirtualWorld](NPC_GetVirtualWorld): 获取 NPC 虚拟世界
+- [SetPlayerVirtualWorld](SetPlayerVirtualWorld): 设置玩家的虚拟世界
+- [GetPlayerVirtualWorld](GetPlayerVirtualWorld): 获取玩家当前所在的虚拟世界
+- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内

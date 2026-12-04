@@ -2,7 +2,7 @@
 title: OnPlayerStreamOut
 sidebar_label: OnPlayerStreamOut
 description: 当某个玩家的客户端流卸载其他玩家时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -30,9 +30,9 @@ public OnPlayerStreamOut(playerid, forplayerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::warning
 
@@ -42,8 +42,8 @@ public OnPlayerStreamOut(playerid, forplayerid)
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerStreamIn](OnPlayerStreamIn): 当玩家被其他客户端流加载时触发
-- [OnActorStreamIn](OnActorStreamIn): 当演员被玩家客户端流加载时触发
-- [OnVehicleStreamIn](OnVehicleStreamIn): 当车辆被玩家客户端流加载时触发
+- [OnActorStreamOut](OnActorStreamOut): 当演员被玩家客户端流卸载时触发
+- [OnVehicleStreamOut](OnVehicleStreamOut): 当载具从玩家客户端流卸载时触发

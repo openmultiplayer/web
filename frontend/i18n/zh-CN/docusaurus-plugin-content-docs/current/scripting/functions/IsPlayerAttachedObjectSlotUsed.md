@@ -2,7 +2,7 @@
 title: IsPlayerAttachedObjectSlotUsed
 sidebar_label: IsPlayerAttachedObjectSlotUsed
 description: 检查玩家是否在指定索引槽位附加了物体
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述
@@ -52,4 +52,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
-- [GetPlayerAttachedObject](GetPlayerAttachedObject): 获取玩家附加物体数据
+- [GetPlayerAttachedObject](GetPlayerAttachedObject): 按索引获取玩家附加物体数据

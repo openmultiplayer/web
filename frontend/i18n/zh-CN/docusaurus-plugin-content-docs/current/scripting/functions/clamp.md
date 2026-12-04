@@ -2,7 +2,7 @@
 title: clamp
 sidebar_label: clamp
 description: 将数值强制限制在指定范围内
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述

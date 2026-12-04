@@ -2,7 +2,7 @@
 title: CreateExplosionForPlayer
 sidebar_label: CreateExplosionForPlayer
 description: 为指定玩家创建仅其可见的爆炸效果。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 返回值
 
-始终返回 **1**（即使玩家不存在/参数无效时仍返回成功状态）。
+始终返回 **true**，即使函数执行失败（玩家不存在、半径无效或爆炸类型无效）。
 
 ## 应用示例
 
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -46,10 +46,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::
 
-## 关联函数
+## 相关函数
 
 - [CreateExplosion](CreateExplosion): 创建全局可见的爆炸效果
 
 ## 扩展阅读
 
-- [爆炸类型列表](../resources/explosionlist): 所有可用爆炸效果类型对照表
+- [爆炸列表](../resources/explosionlist): 所有可用爆炸效果类型对照表

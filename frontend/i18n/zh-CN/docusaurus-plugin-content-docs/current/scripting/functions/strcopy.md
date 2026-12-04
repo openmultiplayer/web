@@ -2,10 +2,10 @@
 title: strcopy
 sidebar_label: strcopy
 description: 将源字符串复制到目标字符串中。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -2,7 +2,7 @@
 title: SetGameModeText
 sidebar_label: SetGameModeText
 description: 设置游戏模式名称，该名称会显示在服务器浏览器中。
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 ## 描述
@@ -39,7 +39,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## 相关函数
-
-- [SetGameModeText](SetGameModeText): 设置服务器浏览器显示的游戏模式名称

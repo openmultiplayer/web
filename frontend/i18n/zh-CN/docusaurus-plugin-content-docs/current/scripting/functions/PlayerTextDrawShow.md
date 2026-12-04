@@ -1,13 +1,13 @@
 ---
 title: PlayerTextDrawShow
 sidebar_label: PlayerTextDrawShow
-description: 向指定玩家显示其专属的玩家文本绘图
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+description: 向为其创建该文本绘图的玩家显示该文本绘图
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述
 
-向创建该文本绘图的指定玩家显示其专属的玩家文本绘图
+向为其创建该文本绘图的玩家显示该文本绘图
 
 | 参数              | 说明                      |
 | ----------------- | ------------------------- |
@@ -32,7 +32,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -48,15 +48,15 @@ public OnPlayerConnect(playerid)
 - [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏玩家文本绘图
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): 创建玩家文本绘图
 - [PlayerTextDrawDestroy](PlayerTextDrawDestroy): 销毁玩家文本绘图
-- [PlayerTextDrawColor](PlayerTextDrawColor): 设置文本颜色
-- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置方框颜色
-- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置背景颜色
-- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置对齐方式
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置字体类型
-- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置字符尺寸
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): 设置文本区域尺寸
-- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换轮廓显示
-- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置阴影效果
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 启用比例缩放
-- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换方框显示
-- [PlayerTextDrawSetString](PlayerTextDrawSetString): 修改文本内容
+- [PlayerTextDrawColor](PlayerTextDrawColor): 设置玩家文本绘图的文本颜色
+- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置玩家文本绘图方框颜色
+- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置玩家文本绘图背景颜色
+- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置玩家文本绘图对齐方式
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
+- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置玩家文本绘图的字符尺寸
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): 设置玩家文本绘图方框尺寸（或 PlayerTextDrawSetSelectable 的可点击区域）
+- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换玩家文本绘图轮廓显示
+- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置玩家文本绘图的阴影
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 按比例缩放玩家文本绘图的字符间距
+- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换玩家文本绘图的方框显示
+- [PlayerTextDrawSetString](PlayerTextDrawSetString): 设置玩家文本绘图的文本内容

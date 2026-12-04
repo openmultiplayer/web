@@ -2,10 +2,10 @@
 title: TextDrawGetPreviewRot
 sidebar_label: TextDrawGetPreviewRot
 description: 获取3D模型预览文本绘图的旋转参数与缩放值
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -47,10 +47,10 @@ public OnGameModeInit()
 ## 相关函数
 
 - [TextDrawSetPreviewRot](TextDrawSetPreviewRot): 设置 3D 模型预览文本绘图的旋转与缩放
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置玩家专属 3D 文本绘图的预览旋转
-- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 定义文本绘图显示的 3D 预览模型
-- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 调整 3D 预览中车辆的配色方案
-- [TextDrawFont](TextDrawFont): 更改文本绘图的字体样式
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): 设置 3D 玩家文本绘图的预览旋转角度
+- [TextDrawSetPreviewModel](TextDrawSetPreviewModel): 设置文本绘图 3D 预览的模型
+- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): 设置 3D 文本绘图预览中载具的颜色
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
 
 ## 相关回调
 

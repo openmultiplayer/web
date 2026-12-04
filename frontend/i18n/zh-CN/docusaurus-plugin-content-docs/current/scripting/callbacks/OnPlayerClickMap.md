@@ -2,7 +2,7 @@
 title: OnPlayerClickMap
 sidebar_label: OnPlayerClickMap
 description: 当玩家在暂停菜单地图上右键点击放置目标/路径点时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -33,7 +33,7 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,8 +44,8 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [GetPlayerPos](../functions/GetPlayerPos)：获取玩家当前位置
-- [SetPlayerPos](../functions/SetPlayerPos)：设置玩家位置
-- [SetPlayerPosFindZ](../functions/SetPlayerPosFindZ)：设置玩家位置并自动获取地面高度
+- [GetPlayerPos](../functions/GetPlayerPos)：获取玩家的位置
+- [SetPlayerPos](../functions/SetPlayerPos)：设置玩家的位置
+- [SetPlayerPosFindZ](../functions/SetPlayerPosFindZ)：设置玩家位置并寻找地面高度

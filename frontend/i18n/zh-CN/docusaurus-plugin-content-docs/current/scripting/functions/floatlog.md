@@ -2,7 +2,7 @@
 title: floatlog
 sidebar_label: floatlog
 description: 计算浮点数的对数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -31,5 +31,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [floatsqroot](floatsqroot): 计算浮点数的平方根
-- [floatpower](floatpower): 计算浮点数的幂运算
-- [floatabs](floatabs): 获取浮点数的绝对值
+- [floatpower](floatpower): 对指定数值进行幂运算

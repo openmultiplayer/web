@@ -2,7 +2,7 @@
 title: OnPlayerLeaveCheckpoint
 sidebar_label: OnPlayerLeaveCheckpoint
 description: 当玩家离开通过SetPlayerCheckpoint设置的检查点时触发此回调函数。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述
@@ -27,13 +27,13 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerEnterCheckpoint](OnPlayerEnterCheckpoint): 当玩家进入检查点时触发
 - [OnPlayerEnterRaceCheckpoint](OnPlayerEnterRaceCheckpoint): 当玩家进入竞速检查点时触发
@@ -41,7 +41,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [SetPlayerCheckpoint](../functions/SetPlayerCheckpoint): 为玩家创建检查点
 - [DisablePlayerCheckpoint](../functions/DisablePlayerCheckpoint): 禁用玩家的当前检查点

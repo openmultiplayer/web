@@ -2,7 +2,7 @@
 title: PlayerTextDrawSetSelectable
 sidebar_label: PlayerTextDrawSetSelectable
 description: 设置玩家文本绘图的可选状态
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述
@@ -11,7 +11,7 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 | 参数              | 说明                                                   |
 | ----------------- | ------------------------------------------------------ |
-| playerid          | 要设置可选状态的玩家 ID                                |
+| playerid          | 要设置其玩家文本绘图可选状态的玩家 ID                  |
 | PlayerText:textid | 要设置可选状态的玩家文本绘图的 ID                      |
 | bool:selectable   | 设置为 true 可被选择，false 不可被选择。默认值为 false |
 
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -51,19 +51,15 @@ public OnPlayerConnect(playerid)
 
 :::warning
 
-必须遵循以下调用顺序：
-
-1. 先调用 PlayerTextDrawSetSelectable 设置可选状态
-2. 再调用 SelectTextDraw 启用选择模式
-3. 最后显示文本绘图
+[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable) 和 [SelectTextDraw](SelectTextDraw) 必须在向玩家显示文本绘图之前调用。
 
 :::
 
 ## 相关函数
 
 - [PlayerTextDrawIsSelectable](PlayerTextDrawIsSelectable): 检查玩家文本绘图是否可被选择
-- [SelectTextDraw](SelectTextDraw): 启用鼠标选择文本绘图模式
-- [CancelSelectTextDraw](CancelSelectTextDraw): 取消文本绘图选择模式
+- [SelectTextDraw](SelectTextDraw): 启用鼠标，使玩家可以选择文本绘图
+- [CancelSelectTextDraw](CancelSelectTextDraw): 取消用鼠标选择文本绘图
 
 ## 相关回调
 

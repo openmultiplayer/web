@@ -2,10 +2,10 @@
 title: NPC_GetInterior
 sidebar_label: NPC_GetInterior
 description: 获取 NPC 的室内场景ID。
-tags: ["npc", "室内场景"]
+tags: ["npc", "interior"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,17 +42,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 室内场景 0 是主世界（室外）
 
 ## 相关函数
 
-- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 室内场景
+- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内
 - [NPC_GetVirtualWorld](NPC_GetVirtualWorld): 获取 NPC 虚拟世界
-- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 虚拟世界
+- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 的虚拟世界
 - [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): 当 NPC 生成时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

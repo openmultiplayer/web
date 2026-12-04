@@ -2,7 +2,7 @@
 title: floatpower
 sidebar_label: floatpower
 description: 对给定数值进行幂运算。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -29,4 +29,3 @@ printf("2的8次方结果是 %.1f", floatpower(2.0, 8.0));
 
 - [floatsqroot](floatsqroot): 计算浮点数的平方根
 - [floatlog](floatlog): 计算浮点数的对数
-- [floatmul](floatmul): 执行浮点数乘法运算

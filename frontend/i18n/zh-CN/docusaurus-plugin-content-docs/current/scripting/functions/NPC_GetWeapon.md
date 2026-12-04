@@ -2,10 +2,10 @@
 title: NPC_GetWeapon
 sidebar_label: NPC_GetWeapon
 description: 获取 NPC 当前持有的武器。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,17 +42,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若 NPC 没有武器则返回 0（拳头）
 - 武器 ID 与玩家武器 ID 相同
 
 ## 相关函数
 
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
 - [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
-- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 弹药
+- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 的弹药
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

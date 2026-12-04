@@ -2,23 +2,23 @@
 title: GetGameText
 sidebar_label: GetGameText
 description: 获取指定玩家游戏文本样式的所有相关信息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
 获取指定玩家游戏文本样式的所有相关信息。
 
-| 参数       | 说明                                                |
-| ---------- | --------------------------------------------------- |
-| playerid   | 要读取其游戏文本的玩家 ID                           |
-| style      | 要查询的[游戏文本样式](../resources/gametextstyles) |
-| message[]  | 存储文本内容的数组变量（引用传递）                  |
-| len        | 输出数组的容量大小                                  |
-| &time      | 游戏文本最初显示的持续时间（单位：毫秒）            |
-| &remaining | 当前剩余的显示时间（单位：毫秒）                    |
+| 参数                   | 说明                                                |
+| ---------------------- | --------------------------------------------------- |
+| playerid               | 要读取其游戏文本的玩家 ID                           |
+| style                  | 要查询的[游戏文本样式](../resources/gametextstyles) |
+| message[]              | 存储文本内容的数组变量（引用传递）                  |
+| len = sizeof (message) | 输出数组的容量大小                                  |
+| &time                  | 游戏文本最初显示的持续时间（单位：毫秒）            |
+| &remaining             | 当前剩余的显示时间（单位：毫秒）                    |
 
 ## 返回值
 
@@ -48,7 +48,7 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [GameTextForPlayer](GameTextForPlayer): 向玩家显示游戏文本
-- [HideGameTextForPlayer](HideGameTextForPlayer): 隐藏玩家的指定样式游戏文本
+- [HideGameTextForPlayer](HideGameTextForPlayer): 停止为玩家显示游戏文本样式
 - [GameTextForAll](GameTextForAll): 向所有玩家显示游戏文本
-- [HideGameTextForAll](HideGameTextForAll): 全局隐藏指定样式游戏文本
-- [HasGameText](HasGameText): 检测玩家是否正在显示指定样式的游戏文本
+- [HideGameTextForAll](HideGameTextForAll): 停止为所有玩家显示游戏文本样式
+- [HasGameText](HasGameText): 检查玩家当前是否显示指定样式的游戏文本

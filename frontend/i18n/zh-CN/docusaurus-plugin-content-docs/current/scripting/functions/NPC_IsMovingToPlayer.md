@@ -2,7 +2,7 @@
 title: NPC_IsMovingToPlayer
 sidebar_label: NPC_IsMovingToPlayer
 description: 检查NPC是否正在向指定玩家移动
-tags: ["npc", "玩家", "移动"]
+tags: ["npc", "player", "movement"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此函数检查 NPC 是否被命令使用 [NPC_MoveToPlayer](NPC_MoveToPlayer) 向指定玩家移动
 - 若 NPC 未移动或正在向不同目标移动，则返回 false
@@ -57,4 +57,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时被调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

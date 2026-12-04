@@ -2,10 +2,10 @@
 title: HidePlayerDialog
 sidebar_label: HidePlayerDialog
 description: 隐藏玩家当前可见的任何对话框
-tags: ["玩家", "对话框"]
+tags: ["player", "dialog"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -44,6 +44,6 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [ShowPlayerDialog](ShowPlayerDialog): 向玩家显示同步对话框（同一时间只能显示一个）
-- [GetPlayerDialogData](GetPlayerDialogData): 获取玩家当前对话框的数据
-- [GetPlayerDialogID](GetPlayerDialogID): 获取玩家当前对话框的 ID
+- [ShowPlayerDialog](ShowPlayerDialog): 向玩家显示同步对话框（同一时间只能存在一个）
+- [GetPlayerDialogData](GetPlayerDialogData): 获取玩家当前对话框数据
+- [GetPlayerDialogID](GetPlayerDialogID): 获取玩家当前显示的对话框 ID

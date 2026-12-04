@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: 此函数与AddPlayerClass功能相同，新增团队参数
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述
@@ -20,9 +20,9 @@ tags: ["玩家", "职业"]
 | WEAPON:weapon1 | 玩家初始携带的第一把[武器](../resources/weaponids) |
 | ammo1          | 主武器的弹药数量                                   |
 | WEAPON:weapon2 | 玩家初始携带的第二把[武器](../resources/weaponids) |
-| ammo2          | 副武器的弹药数量                                   |
+| ammo2          | 第二把武器的弹药数量                               |
 | WEAPON:weapon3 | 玩家初始携带的第三把[武器](../resources/weaponids) |
-| ammo3          | 特殊武器的弹药数量                                 |
+| ammo3          | 第三把武器的弹药数量                               |
 
 ## 返回值
 
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -54,11 +54,11 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [AddPlayerClass](AddPlayerClass): 添加基础职业
+- [AddPlayerClass](AddPlayerClass): 添加职业类别
 - [GetAvailableClasses](GetAvailableClasses): 获取已定义的职业数量
 - [EditPlayerClass](EditPlayerClass): 修改职业配置数据
-- [SetSpawnInfo](SetSpawnInfo): 设置玩家重生参数
-- [SetPlayerTeam](SetPlayerTeam): 设置玩家团队
+- [SetSpawnInfo](SetSpawnInfo): 设置玩家生成信息
+- [SetPlayerTeam](SetPlayerTeam): 设置玩家队伍
 - [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤
 
 ## 相关资源

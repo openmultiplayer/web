@@ -2,19 +2,19 @@
 title: SetPlayerObjectNoCameraCol
 sidebar_label: SetPlayerObjectNoCameraCol
 description: 切换玩家物体的视角碰撞状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-启用或禁用玩家专属物体的视角碰撞检测功能
+启用或禁用玩家物体的视角碰撞检测功能
 
-| 参数名   | 说明                |
-| -------- | ------------------- |
-| playerid | 物体所属的玩家 ID   |
-| objectid | 要设置的目标物体 ID |
+| 参数名   | 说明              |
+| -------- | ----------------- |
+| playerid | 物体所属的玩家 ID |
+| objectid | 要切换的物体 ID   |
 
 ## 返回值
 
@@ -37,7 +37,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -47,4 +47,4 @@ public OnPlayerObjectMoved(playerid, objectid)
 
 ## 相关函数
 
-- [SetObjectNoCameraCol](SetObjectNoCameraCol): 设置全局物体无视角碰撞
+- [SetObjectNoCameraCol](SetObjectNoCameraCol): 禁用指定物体的视角碰撞

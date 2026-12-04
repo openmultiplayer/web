@@ -2,7 +2,7 @@
 title: OnPlayerText
 sidebar_label: OnPlayerText
 description: 当玩家发送聊天消息时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -16,7 +16,9 @@ tags: ["玩家"]
 
 ## 返回值
 
-此回调始终在滤镜脚本中优先触发，返回0将阻止其他脚本处理此消息。
+在此回调中返回 **0** 会阻止该文本发送给所有玩家。
+
+此回调始终在滤镜脚本中优先触发，因此在滤镜脚本中返回 0 会阻止其他脚本继续处理该消息。
 
 ## 示例
 
@@ -33,26 +35,26 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::tip
 
-默认情况下，此回调会发送包含玩家昵称、ID和消息内容的系统格式消息。返回0可禁用此默认行为（如示例代码所示）。
+默认情况下，此回调会发送包含玩家昵称、ID和消息内容的消息。返回0可禁用此默认行为（如示例代码所示）。
 
 :::
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerCommandText](OnPlayerCommandText): 当玩家输入指令时触发
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [SendPlayerMessageToPlayer](../functions/SendPlayerMessageToPlayer): 向指定玩家发送玩家消息
-- [SendPlayerMessageToAll](../functions/SendPlayerMessageToAll): 向全体玩家发送玩家消息
-- [ToggleChatTextReplacement](../functions/ToggleChatTextReplacement): 切换聊天过滤器状态
+- [SendPlayerMessageToAll](../functions/SendPlayerMessageToAll): 模拟玩家发送全服消息
+- [ToggleChatTextReplacement](../functions/ToggleChatTextReplacement): 切换聊天输入过滤器

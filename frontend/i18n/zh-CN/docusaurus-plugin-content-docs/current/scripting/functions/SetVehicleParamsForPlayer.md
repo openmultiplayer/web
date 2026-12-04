@@ -1,58 +1,58 @@
 ---
 title: SetVehicleParamsForPlayer
 sidebar_label: SetVehicleParamsForPlayer
-description: 为特定玩家设置车辆的参数。
-tags: ["玩家", "车辆"]
+description: 为特定玩家设置载具的参数。
+tags: ["player", "vehicle"]
 ---
 
 ## 描述
 
-为指定玩家设置车辆的专属参数。
+为指定玩家设置载具参数。
 
-| 参数             | 说明                                              |
-| ---------------- | ------------------------------------------------- |
-| vehicle          | 目标车辆的 ID                                     |
-| playerid         | 需要设置参数的玩家 ID                             |
-| bool:objective   | 目标箭头显示（true=显示黄色浮动箭头，false=隐藏） |
-| bool:doorslocked | 车门锁定状态（true=上锁，false=解锁）             |
+| 参数        | 说明                                                                                          |
+| ----------- | --------------------------------------------------------------------------------------------- |
+| vehicle     | 目标载具的 ID                                                                                 |
+| playerid    | 需要设置参数的玩家 ID                                                                         |
+| objective   | **VEHICLE_PARAMS_OFF** 隐藏目标箭头，**VEHICLE_PARAMS_ON** 显示（载具上方上下浮动的黄色箭头） |
+| doorslocked | **VEHICLE_PARAMS_OFF** 解锁车门，**VEHICLE_PARAMS_ON** 上锁                                   |
 
 ## 返回值
 
 **true** - 函数执行成功
 
-**false** - 函数执行失败（玩家或车辆不存在）
+**false** - 函数执行失败（玩家或载具不存在）
 
 ## 示例代码
 
 ```pawn
-// 初始化时设置玩家专属车辆
-SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, true, false);
+// 初始化时为玩家设置载具参数
+SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, VEHICLE_PARAMS_ON, VEHICLE_PARAMS_OFF);
 
-// 需要重置车辆时获取当前参数
+// 需要重置载具时获取当前参数
 new
-    bool:iEngine, bool:iLights, bool:iAlarm,
-    bool:iDoors, bool:iBonnet, bool:iBoot,
-    bool:iObjective;
+    iEngine, iLights, iAlarm,
+    iDoors, iBonnet, iBoot,
+    iObjective;
 
 GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, iObjective);
-SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, false);
+SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, VEHICLE_PARAMS_OFF);
 ```
 
 ```pawn
-// 锁定自己车辆（排除自己）
+// 锁定自己载具（排除自己）
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/lock", true))
     {
         if (!IsPlayerInAnyVehicle(playerid))
         {
-            return SendClientMessage(playerid, 0xFFFFFFAA, "请进入车辆后使用此命令");
+            return SendClientMessage(playerid, 0xFFFFFFAA, "请进入载具后使用此命令");
         }
 
         for (new i = 0; i < MAX_PLAYERS; i++)
         {
             if (i == playerid) continue;
-            SetVehicleParamsForPlayer(GetPlayerVehicleID(playerid), i, false, true);
+            SetVehicleParamsForPlayer(GetPlayerVehicleID(playerid), i, VEHICLE_PARAMS_OFF, VEHICLE_PARAMS_ON);
         }
         return 1;
     }
@@ -62,17 +62,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```pawn
 // 0.3a+版本流加载处理示例
-new bool:iVehicleObjective[MAX_VEHICLES][2];
+new iVehicleObjective[MAX_VEHICLES][2];
 
 public OnGameModeInit()
 {
-    new temp = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); // 创建车辆ID 1
-    iVehicleObjective[temp][0] = true;  // 默认显示箭头
-    iVehicleObjective[temp][1] = false; // 默认解锁车门
+    new temp = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); // 创建载具ID 1
+    iVehicleObjective[temp][0] = VEHICLE_PARAMS_ON; // 标记
+    iVehicleObjective[temp][1] = VEHICLE_PARAMS_OFF; // 车门锁定
     return 1;
 }
 
-stock SetVehicleParamsForPlayerEx(vehicleid, playerid, bool:objective, bool:doorslocked)
+stock SetVehicleParamsForPlayerEx(vehicleid, playerid, objective, doorslocked)
 {
     SetVehicleParamsForPlayer(vehicleid, playerid, objective, doorslocked);
     iVehicleObjective[vehicleid][0] = objective;
@@ -81,18 +81,18 @@ stock SetVehicleParamsForPlayerEx(vehicleid, playerid, bool:objective, bool:door
 
 public OnVehicleStreamIn(vehicleid, forplayerid)
 {
-    // 车辆流加载时重新应用参数
+    // 载具流加载时重新应用参数
     SetVehicleParamsForPlayer(vehicleid, forplayerid, iVehicleObjective[vehicleid][0], iVehicleObjective[vehicleid][1]);
 }
 ```
 
 ```pawn
-// 标记特定车辆示例
+// 标记特定载具示例
 new myMarkedCar;
 
 public OnGameModeInit()
 {
-    myMarkedCar = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); // 创建标记车辆
+    myMarkedCar = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); // 创建标记载具
     return 1;
 }
 
@@ -101,17 +101,17 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
     if (vehicleid == myMarkedCar)
     {
         // 流加载时显示目标箭头
-        SetVehicleParamsForPlayer(myMarkedCar, forplayerid, true, false);
+        SetVehicleParamsForPlayer(myMarkedCar, forplayerid, VEHICLE_PARAMS_ON, VEHICLE_PARAMS_OFF);
     }
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-需要[重置车辆](SetVehicleToRespawn)（Respawn）才能完全移除目标箭头
+需要[重置载具](SetVehicleToRespawn)才能移除「目标」箭头。可以改用 [GetVehicleParamsEx](GetVehicleParamsEx)/[SetVehicleParamsEx](SetVehicleParamsEx) 在一定程度上绕过，因为这两个函数不要求载具重生（见上方第一个示例）。但要注意，目标会在全局范围内被禁用，因此只有当只有一个玩家以该载具为目标时才有用。
 
 :::
 
@@ -123,4 +123,4 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 
 ## 相关函数
 
-- [SetVehicleParamsEx](SetVehicleParamsEx): 设置全局车辆参数（对所有玩家生效）
+- [SetVehicleParamsEx](SetVehicleParamsEx): 为所有玩家设置载具的扩展参数

@@ -2,10 +2,10 @@
 title: NPC_SetFightingStyle
 sidebar_label: NPC_SetFightingStyle
 description: 设置 NPC 的战斗风格，用于近身战斗。
-tags: ["npc", "战斗", "战斗风格", "近战攻击"]
+tags: ["npc", "combat", "fighting", "melee"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 战斗风格影响近身攻击动画和伤害
 - 使用 NPC_GetFightingStyle 检查当前风格
@@ -57,9 +57,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetFightingStyle](NPC_GetFightingStyle): 获取战斗风格
-- [NPC_MeleeAttack](NPC_MeleeAttack): 让 NPC 攻击
+- [NPC_MeleeAttack](NPC_MeleeAttack): 开始近战攻击
 - [NPC_IsMeleeAttacking](NPC_IsMeleeAttacking): 检查是否正在攻击
-- [NPC_StopMeleeAttack](NPC_StopMeleeAttack): 停止攻击
+- [NPC_StopMeleeAttack](NPC_StopMeleeAttack): 停止近战攻击
 
 ## 相关资源
 
@@ -67,4 +67,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对他人造成伤害时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

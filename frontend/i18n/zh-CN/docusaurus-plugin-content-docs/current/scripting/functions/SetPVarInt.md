@@ -2,18 +2,18 @@
 title: SetPVarInt
 sidebar_label: SetPVarInt
 description: 设置整数型玩家变量。
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述
 
 设置一个整数类型的玩家变量。
 
-| 参数         | 说明                       |
-| ------------ | -------------------------- |
-| playerid     | 需要设置变量的玩家 ID      |
-| const pvar[] | 变量名称（需用双引号包裹） |
-| value        | 要存储的整数值             |
+| 参数         | 说明                  |
+| ------------ | --------------------- |
+| playerid     | 需要设置变量的玩家 ID |
+| const pvar[] | 玩家变量名称          |
+| value        | 要存储的整数值        |
 
 ## 返回值
 
@@ -31,7 +31,7 @@ SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 printf("当前金钱: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -41,9 +41,9 @@ printf("当前金钱: %d", GetPVarInt(playerid, "Money"));
 
 ## 相关函数
 
-- [GetPVarInt](GetPVarInt): 获取已存储的整数值
+- [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
 - [SetPVarString](SetPVarString): 设置字符串型玩家变量
-- [GetPVarString](GetPVarString): 获取已存储的字符串值
+- [GetPVarString](GetPVarString): 获取玩家变量的字符串值
 - [SetPVarFloat](SetPVarFloat): 设置浮点型玩家变量
-- [GetPVarFloat](GetPVarFloat): 获取已存储的浮点数值
+- [GetPVarFloat](GetPVarFloat): 获取玩家变量的浮点数值
 - [DeletePVar](DeletePVar): 删除玩家变量

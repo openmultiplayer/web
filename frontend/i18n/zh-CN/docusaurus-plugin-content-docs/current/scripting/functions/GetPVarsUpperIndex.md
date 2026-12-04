@@ -2,7 +2,7 @@
 title: GetPVarsUpperIndex
 sidebar_label: GetPVarsUpperIndex
 description: 获取玩家变量的最大索引值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述

@@ -2,14 +2,14 @@
 title: GetPlayerHydraReactorAngle
 sidebar_label: GetPlayerHydraReactorAngle
 description: 获取玩家驾驶的九头蛇推进器角度
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取玩家当前驾驶的九头蛇战机（Hydra）推进器角度
+获取玩家所在九头蛇战机（Hydra）推进器角度
 
 ## 参数
 
@@ -17,16 +17,20 @@ tags: ["玩家", "车辆"]
 | -------- | ----------------- |
 | playerid | 需要获取的玩家 ID |
 
-## 返回值
-
-九头蛇战机推进器角度值（整数类型）
-
 ## 示例代码
 
 ```pawn
 new reactorAngle = GetPlayerHydraReactorAngle(playerid);
 ```
 
+## 值得了解
+
+:::note
+
+若角度未发生变化，默认值为 5000；完全升起时为 0。其他情况下似乎会返回随机值。
+
+:::
+
 ## 相关函数
 
-- [GetVehicleHydraReactorAngle](GetVehicleHydraReactorAngle): 直接通过车辆 ID 获取九头蛇推进器角度
+- [GetVehicleHydraReactorAngle](GetVehicleHydraReactorAngle): 直接通过载具 ID 获取九头蛇推进器角度

@@ -2,10 +2,10 @@
 title: AreInteriorWeaponsAllowed
 sidebar_label: AreInteriorWeaponsAllowed
 description: 检测是否允许在室内场景使用武器
-tags: []
+tags: ["weapon", "interior"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -28,4 +28,4 @@ if (AreInteriorWeaponsAllowed())
 
 ## 相关函数
 
-- [AllowInteriorWeapons](AllowInteriorWeapons): 控制室内武器使用权限开关
+- [AllowInteriorWeapons](AllowInteriorWeapons): 决定是否允许在室内使用武器

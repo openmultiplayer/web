@@ -5,7 +5,7 @@ description: 检查 NPC ID 是否有效。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -56,7 +56,7 @@ NPC 被销毁后会变为无效。
 
 ## 相关函数
 
-- [NPC_Create](NPC_Create): 创建新 NPC。
-- [NPC_Destroy](NPC_Destroy): 销毁 NPC。
+- [NPC_Create](NPC_Create): 创建新 NPC
+- [NPC_Destroy](NPC_Destroy): 销毁 NPC
 - [NPC_GetAll](NPC_GetAll): 获取所有有效的 NPC ID。
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡。

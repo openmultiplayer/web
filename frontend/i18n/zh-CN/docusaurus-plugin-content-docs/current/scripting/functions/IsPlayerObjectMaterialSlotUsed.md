@@ -2,10 +2,10 @@
 title: IsPlayerObjectMaterialSlotUsed
 sidebar_label: IsPlayerObjectMaterialSlotUsed
 description: 检测玩家物体材质槽位是否被使用
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -51,8 +51,8 @@ new type = IsPlayerObjectMaterialSlotUsed(playerid, playerobjectid, 0);
 
 ## 相关函数
 
-- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 为玩家物体设置游戏内建材质
-- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置文本材质
-- [GetPlayerObjectMaterial](GetPlayerObjectMaterial): 获取玩家物体材质数据
-- [GetPlayerObjectMaterialText](GetPlayerObjectMaterialText): 获取玩家物体文本材质数据
-- [IsObjectMaterialSlotUsed](IsObjectMaterialSlotUsed): 检测物体材质槽位使用状态
+- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 替换玩家物体的材质纹理
+- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置材质文本
+- [GetPlayerObjectMaterial](GetPlayerObjectMaterial): 获取玩家物体的材质数据
+- [GetPlayerObjectMaterialText](GetPlayerObjectMaterialText): 获取玩家物体的材质文本数据
+- [IsObjectMaterialSlotUsed](IsObjectMaterialSlotUsed): 检查物体材质槽位是否被使用

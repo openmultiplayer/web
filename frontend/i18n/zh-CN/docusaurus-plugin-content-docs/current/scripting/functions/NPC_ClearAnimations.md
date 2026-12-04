@@ -2,10 +2,10 @@
 title: NPC_ClearAnimations
 sidebar_label: NPC_ClearAnimations
 description: 清除 NPC 的所有动画。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -50,14 +50,14 @@ public ClearNPCAnimations(playerid, npcid)
 
 ```
 
-## 须知
+## 值得了解
 
 - 此函数会停止所有当前播放的动画，包括循环动画
 - NPC 将恢复到默认的闲置姿态
 
 ## 相关函数
 
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 为 NPC 应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 - [NPC_SetAnimation](NPC_SetAnimation): 通过 ID 设置动画
 - [NPC_ResetAnimation](NPC_ResetAnimation): 重置动画状态
 - [NPC_GetAnimation](NPC_GetAnimation): 获取当前动画数据

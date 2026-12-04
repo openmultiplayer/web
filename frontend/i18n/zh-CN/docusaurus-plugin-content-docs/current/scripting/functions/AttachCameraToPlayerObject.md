@@ -1,18 +1,18 @@
 ---
 title: AttachCameraToPlayerObject
 sidebar_label: AttachCameraToPlayerObject
-description: 将玩家的视角附加到玩家创建的物体上。
-tags: ["玩家", "视角"]
+description: 将玩家的视角附加到玩家物体上。
+tags: ["player", "camera"]
 ---
 
 ## 描述
 
-将玩家的视角附加到玩家创建的物体上。玩家在视角附加期间仍可自由操控视角，可与 [MovePlayerObject](MovePlayerObject) 及 [AttachPlayerObjectToVehicle](AttachPlayerObjectToVehicle) 配合使用。
+将玩家的视角附加到玩家物体上。玩家在视角附加期间仍可自由操控视角，可与 [MovePlayerObject](MovePlayerObject) 及 [AttachPlayerObjectToVehicle](AttachPlayerObjectToVehicle) 配合使用。
 
-| 参数           | 说明                          |
-| -------------- | ----------------------------- |
-| playerid       | 需要附加视角的玩家 ID         |
-| playerobjectid | 要附加视角的玩家创建的物体 ID |
+| 参数           | 说明                    |
+| -------------- | ----------------------- |
+| playerid       | 需要附加视角的玩家 ID   |
+| playerobjectid | 要附加视角的玩家物体 ID |
 
 ## 返回值
 
@@ -34,16 +34,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-在附加玩家视角之前，必须先[创建](CreatePlayerObject)对应的玩家创建的物体。
+在附加玩家视角之前，必须先[创建](CreatePlayerObject)对应的玩家物体。
 
 :::
 
 ## 相关函数
 
 - [AttachCameraToObject](AttachCameraToObject): 将玩家视角附加到全局物体上
-- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角位置
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
 - [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角的观察点

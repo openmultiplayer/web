@@ -2,10 +2,10 @@
 title: NPC_SetPos
 sidebar_label: NPC_SetPos
 description: 瞬间设置 NPC 的位置，无需移动动画。
-tags: ["npc", "位置"]
+tags: ["npc", "position"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,11 +65,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetPos](NPC_GetPos): 获取 NPC 位置。
-- [NPC_Move](NPC_Move): 带动画移动 NPC 到位置。
-- [NPC_SetRot](NPC_SetRot): 设置 NPC 旋转。
-- [NPC_SetFacingAngle](NPC_SetFacingAngle): 设置 NPC 面向方向。
+- [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
+- [NPC_Move](NPC_Move): 以动画方式将 NPC 移动到指定位置
+- [NPC_SetRot](NPC_SetRot): 设置 NPC 的旋转
+- [NPC_SetFacingAngle](NPC_SetFacingAngle): 设置 NPC 的朝向角度
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 出生时调用。
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

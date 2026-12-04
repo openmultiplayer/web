@@ -2,7 +2,7 @@
 title: CancelSelectTextDraw
 sidebar_label: CancelSelectTextDraw
 description: 取消玩家通过鼠标选择文本绘图的功能
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SelectTextDraw](SelectTextDraw): 启用鼠标选择文本绘图功能
+- [SelectTextDraw](SelectTextDraw): 启用鼠标，使玩家可以选择文本绘图
 - [TextDrawSetSelectable](TextDrawSetSelectable): 设置文本绘图是否可被选择
 
 ## 相关回调

@@ -2,10 +2,10 @@
 title: SetObjectsDefaultCameraCol
 sidebar_label: SetObjectsDefaultCameraCol
 description: 设置新创建物体的默认视角碰撞状态
-tags: ["物体", "视角"]
+tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -54,7 +54,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -71,4 +71,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [SetObjectNoCameraCol](SetObjectNoCameraCol): 禁用指定物体的视角碰撞
-- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家专属物体的视角碰撞
+- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家物体的视角碰撞

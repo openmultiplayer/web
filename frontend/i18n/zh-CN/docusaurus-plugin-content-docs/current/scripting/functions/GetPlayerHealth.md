@@ -2,7 +2,7 @@
 title: GetPlayerHealth
 sidebar_label: GetPlayerHealth
 description: 获取玩家当前生命值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -43,11 +43,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-- 服务端可设置极大生命值，但客户端最大显示值为 255（超过部分会循环计算：256→0，257→1）。
+- 服务端可设置极大生命值，但客户端上报的数值最高只有 255（超过部分会循环回绕：256→0，257→1）。
 - 生命值获取时会取整，如设置 50.15 将返回 50.0
 
 :::
@@ -55,5 +55,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [SetPlayerHealth](SetPlayerHealth): 设置玩家生命值
-- [GetVehicleHealth](GetVehicleHealth): 获取车辆耐久值
+- [GetVehicleHealth](GetVehicleHealth): 获取载具耐久度
 - [GetPlayerArmour](GetPlayerArmour): 获取玩家护甲值

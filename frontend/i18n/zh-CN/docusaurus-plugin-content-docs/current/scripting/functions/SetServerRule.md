@@ -2,10 +2,10 @@
 title: SetServerRule
 sidebar_label: SetServerRule
 description: 添加服务器规则。
-tags: ["规则"]
+tags: ["rule"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,4 +44,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [RemoveServerRule](RemoveServerRule): 移除服务器规则
-- [IsValidServerRule](IsValidServerRule): 检查服务器规则有效性
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性

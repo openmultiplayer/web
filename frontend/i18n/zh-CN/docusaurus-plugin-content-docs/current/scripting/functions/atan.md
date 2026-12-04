@@ -2,12 +2,12 @@
 title: atan
 sidebar_label: atan
 description: 计算单值反正切角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述
 
-计算指定[正切值](https://en.wikipedia.org/wiki/Trigonometric_functions)的单值反正切角度（以度为单位）。在三角函数中，反正切是正切的逆运算。注意由于符号歧义，此函数无法单独确定角度所在象限。建议需要精确判断时使用[atan2](atan2)函数。
+计算指定[正切值](https://en.wikipedia.org/wiki/Trigonometric_functions)的单值反正切角度（以度为单位）。在三角函数中，反正切是正切的逆运算。注意由于符号歧义，此函数无法单独确定角度所在象限。若想改用接收 y/x 比值的函数，请参见[atan2](atan2)。
 
 | 参数        | 说明                   |
 | ----------- | ---------------------- |
@@ -39,4 +39,4 @@ public OnGameModeInit()
 - [floattan](floattan): 获取指定角度的正切值
 - [asin](asin): 计算反正弦角度值
 - [acos](acos): 计算反余弦角度值
-- [atan2](atan2): 计算精确象限的多值反正切
+- [atan2](atan2): 计算多值反正切角度值

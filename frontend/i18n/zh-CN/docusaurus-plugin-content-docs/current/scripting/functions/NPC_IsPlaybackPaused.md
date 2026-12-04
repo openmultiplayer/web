@@ -2,10 +2,10 @@
 title: NPC_IsPlaybackPaused
 sidebar_label: NPC_IsPlaybackPaused
 description: 检查 NPC 的回放是否暂停。
-tags: ["npc", "录制", "回放"]
+tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 只有当 NPC 正在播放录制且已暂停时才返回 true
 - 未播放录制的 NPC 将始终返回 false
@@ -50,11 +50,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_PausePlayback](NPC_PausePlayback): 暂停/恢复回放
-- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查是否正在播放
-- [NPC_StartPlayback](NPC_StartPlayback): 开始回放
+- [NPC_IsPlayingPlayback](NPC_IsPlayingPlayback): 检查 NPC 是否正在回放录制
+- [NPC_StartPlayback](NPC_StartPlayback): 开始回放录制
 - [NPC_StopPlayback](NPC_StopPlayback): 停止回放
 
 ## 相关回调
 
-- [../callbacks/OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
-- [../callbacks/OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用
+- [OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
+- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用

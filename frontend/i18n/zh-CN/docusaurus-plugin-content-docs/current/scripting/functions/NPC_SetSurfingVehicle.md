@@ -1,20 +1,20 @@
 ---
 title: NPC_SetSurfingVehicle
 sidebar_label: NPC_SetSurfingVehicle
-description: 设置 NPC 正在冲浪的车辆。
-tags: ["npc", "冲浪", "车辆"]
+description: 设置 NPC 正在冲浪的载具。
+tags: ["npc", "surfing", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
-设置 NPC 正在冲浪的车辆。
+设置 NPC 正在冲浪的载具。
 
 | 参数      | 说明      |
 | --------- | --------- |
 | npcid     | NPC 的 ID |
-| vehicleid | 车辆 ID   |
+| vehicleid | 载具 ID   |
 
 ## 返回值
 
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new vehicleid = strval(cmdtext[19]);
 
         NPC_SetSurfingVehicle(npcid, vehicleid);
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 冲浪的车辆设置为 %d", npcid, vehicleid);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 冲浪的载具设置为 %d", npcid, vehicleid);
 
         return 1;
     }
@@ -45,16 +45,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 此函数允许 NPC 在车辆上"冲浪"，意味着它们会随着车辆移动，同时保持相对于车辆的位置
-- NPC 会跟随车辆的移动、旋转和位置变化
-- 使用 `NPC_SetSurfingOffsets` 将 NPC 定位到车辆的特定位置（车顶、引擎盖等）
-- 车辆必须存在才能正常冲浪
+- 此函数允许 NPC 在载具上"冲浪"，意味着它们会随着载具移动，同时保持相对于载具的位置
+- NPC 会跟随载具的移动、旋转和位置变化
+- 使用 `NPC_SetSurfingOffsets` 将 NPC 定位到载具的特定位置（车顶、引擎盖等）
+- 载具必须存在才能正常冲浪
 
 ## 相关函数
 
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 正在冲浪的车辆
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 正在冲浪的载具
 - [NPC_SetSurfingObject](NPC_SetSurfingObject): 设置 NPC 正在冲浪的物体
 - [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): 设置 NPC 正在冲浪的玩家物体
 - [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): 设置 NPC 的冲浪偏移

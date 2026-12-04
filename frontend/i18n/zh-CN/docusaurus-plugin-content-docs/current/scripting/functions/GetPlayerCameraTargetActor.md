@@ -2,10 +2,10 @@
 title: GetPlayerCameraTargetActor
 sidebar_label: GetPlayerCameraTargetActor
 description: 允许你获取玩家当前正在注视的演员（若有）的ID。
-tags: ["玩家", "视角", "演员"]
+tags: ["player", "camera", "actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -17,9 +17,11 @@ tags: ["玩家", "视角", "演员"]
 
 ## 返回值
 
-玩家正在注视的演员 ID（若无可视演员则返回 INVALID_ACTOR_ID）
+玩家正在注视的演员 ID
 
 ## 示例代码
+
+演员被瞄准时会播放「举手」动画：
 
 ```pawn
 new bool:ActorHandsup[MAX_ACTORS];
@@ -58,7 +60,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -76,6 +78,6 @@ public OnPlayerUpdate(playerid)
 
 - [GetPlayerTargetActor](GetPlayerTargetActor): 获取指定玩家正在瞄准的演员 ID
 - [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家当前注视的玩家 ID
-- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的车辆 ID
+- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的载具 ID
 - [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家当前注视的物体 ID
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

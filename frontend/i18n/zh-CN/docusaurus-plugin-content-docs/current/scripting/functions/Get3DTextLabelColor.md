@@ -2,7 +2,7 @@
 title: Get3DTextLabelColor
 sidebar_label: Get3DTextLabelColor
 description: 获取3D文本标签颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 :::warning
@@ -21,7 +21,7 @@ tags: ["3D文本标签"]
 
 ## 返回值
 
-返回 3D 文本标签的 RGBA 颜色值。
+返回 3D 文本标签的颜色。
 
 ## 示例
 

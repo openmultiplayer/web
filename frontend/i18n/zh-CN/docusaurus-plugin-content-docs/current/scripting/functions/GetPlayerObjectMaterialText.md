@@ -2,10 +2,10 @@
 title: GetPlayerObjectMaterialText
 sidebar_label: GetPlayerObjectMaterialText
 description: 获取玩家物体指定索引的材质文本数据
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -66,4 +66,4 @@ GetPlayerObjectMaterialText(playerid, playerobjectid, 0, text, sizeof(text), mat
 - [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置材质文本
 - [IsPlayerObjectMaterialSlotUsed](IsPlayerObjectMaterialSlotUsed): 检查玩家物体材质槽是否被使用
 - [GetPlayerObjectMaterial](GetPlayerObjectMaterial): 获取玩家物体的材质数据
-- [GetObjectMaterialText](GetObjectMaterialText): 获取全局物体的材质文本数据
+- [GetObjectMaterialText](GetObjectMaterialText): 从物体的材质索引获取文本材质数据

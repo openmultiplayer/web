@@ -2,7 +2,7 @@
 title: DisableInteriorEnterExits
 sidebar_label: DisableInteriorEnterExits
 description: 禁用游戏内所有室内出入口（门前的黄色箭头）。
-tags: ["室内场景"]
+tags: ["interior"]
 ---
 
 ## 描述
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

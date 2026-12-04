@@ -2,10 +2,10 @@
 title: AddSimpleModelTimed
 sidebar_label: AddSimpleModelTimed
 description: 添加具有时间限制的自定义简单物体模型
-tags: ["自定义模型", "简单模型"]
+tags: ["custom model", "simple model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 
@@ -38,7 +38,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

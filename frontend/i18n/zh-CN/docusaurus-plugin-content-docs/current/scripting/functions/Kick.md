@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: 将玩家踢出服务器，玩家需要退出游戏并重新连接才能继续游玩。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述
@@ -17,7 +17,7 @@ tags: ["玩家", "管理"]
 
 此函数总是返回 **1**，即使执行失败（指定玩家不存在）。
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -58,5 +58,5 @@ public DelayedKick(playerid)
 
 ## 相关函数
 
-- [Ban](Ban): 永久封禁玩家
-- [BanEx](BanEx): 自定义封禁原因封禁玩家
+- [Ban](Ban): 封禁指定玩家
+- [BanEx](BanEx): 封禁玩家并指定原因

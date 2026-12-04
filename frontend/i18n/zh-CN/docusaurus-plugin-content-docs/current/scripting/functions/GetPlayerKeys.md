@@ -2,25 +2,27 @@
 title: GetPlayerKeys
 sidebar_label: GetPlayerKeys
 description: 检测玩家当前按下的按键状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-检测玩家当前操作的按键状态（行走/驾驶控制）
+检测玩家当前按下的按键状态
 
-| 参数       | 说明                                                                                                                                                    |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| playerid   | 需要检测的玩家 ID                                                                                                                                       |
-| &KEY:keys  | 存储按键[位掩码](https://en.wikipedia.org/wiki/Mask_(computing))的变量（通过引用传递），用于检测特定功能键状态，详见[按键位掩码说明](../resources/keys) |
-| &updown    | 存储上下方向键状态（KEY_UP/KEY_DOWN）                                                                                                                   |
-| &leftright | 存储左右方向键状态（KEY_LEFT/KEY_RIGHT）                                                                                                                |
+| 参数       | 说明                                                                                                                                            |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid   | 需要检测的玩家 ID                                                                                                                               |
+| &KEY:keys  | 存储按键[位掩码](<https://en.wikipedia.org/wiki/Mask_(computing)>)的变量（通过引用传递），用于检测特定功能键状态，详见[按键](../resources/keys) |
+| &updown    | 存储上下方向键状态（KEY_UP/KEY_DOWN）                                                                                                           |
+| &leftright | 存储左右方向键状态（KEY_LEFT/KEY_RIGHT）                                                                                                        |
 
 ## 返回值
 
 按键状态数据将存储在指定的变量中
 
 ## 示例代码
+
+下面的示例演示如何使用 [OnPlayerUpdate](../callbacks/OnPlayerUpdate) 定期检查上下左右方向键的值：
 
 ```pawn
 public OnPlayerUpdate(playerid)
@@ -51,12 +53,12 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-1. 仅能检测功能映射，而非物理按键。例如无法直接检测**空格键**，但可检测 **SPRINT** 功能（默认映射为空格）
-2. 自 0.3.7 版本起，车辆中的 A/D 键无法检测，但可通过 keys 参数检测 W/S 键
+1. 仅能检测按键的功能，而非实际按键。例如无法检测玩家是否按下**空格键**，但可以检测是否按下 **SPRINT** 功能（该功能可绑定到任意按键，默认绑定为空格）。
+2. 自 0.3.7 版本起，载具中的 A/D 键无法检测，但可通过 keys 参数检测 W/S 键
 
 :::
 
@@ -66,4 +68,4 @@ public OnPlayerUpdate(playerid)
 
 ## 相关资源
 
-- [按键位掩码对照表](../resources/keys)
+- [按键](../resources/keys)

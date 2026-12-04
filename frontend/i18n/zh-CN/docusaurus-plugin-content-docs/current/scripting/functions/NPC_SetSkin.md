@@ -2,10 +2,10 @@
 title: NPC_SetSkin
 sidebar_label: NPC_SetSkin
 description: 设置 NPC 的皮肤模型，改变其外观。
-tags: ["npc", "皮肤", "模型"]
+tags: ["npc", "skin", "model"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -47,16 +47,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 无效的皮肤 ID 可能会导致视觉故障
 
 ## 相关函数
 
-- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 的当前皮肤
+- [NPC_GetSkin](NPC_GetSkin): 获取 NPC 当前的皮肤/模型 ID
 - [NPC_Spawn](NPC_Spawn): 使用默认皮肤生成 NPC
-- [NPC_Create](NPC_Create): 创建 NPC
+- [NPC_Create](NPC_Create): 创建新 NPC
 
 ## 相关回调
 
-- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 出生时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

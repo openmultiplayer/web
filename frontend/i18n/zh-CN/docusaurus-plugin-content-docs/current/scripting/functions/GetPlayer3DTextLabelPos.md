@@ -2,10 +2,10 @@
 title: GetPlayer3DTextLabelPos
 sidebar_label: GetPlayer3DTextLabelPos
 description: 获取玩家3D文本标签的位置
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

@@ -2,7 +2,7 @@
 title: SetCameraBehindPlayer
 sidebar_label: SetCameraBehindPlayer
 description: 将玩家的视角重置到其身后（在使用类似SetPlayerCameraPos的函数后使用）。
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述
@@ -27,5 +27,5 @@ SetCameraBehindPlayer(playerid);
 
 ## 相关函数
 
-- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家的视角位置
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
 - [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角的观察点

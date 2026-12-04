@@ -1,13 +1,13 @@
 ---
 title: SetObjectMaterial
 sidebar_label: SetObjectMaterial
-description: 用游戏中其他模型的纹理替换物体的材质。
-tags: ["物体"]
+description: 将物体的纹理替换为游戏中其他模型的纹理。
+tags: ["object"]
 ---
 
 ## 描述
 
-使用游戏中其他模型的纹理替换指定物体的材质。
+将指定物体的纹理替换为游戏中其他模型的纹理。
 
 | 参数                   | 说明                                                                                      |
 | ---------------------- | ----------------------------------------------------------------------------------------- |
@@ -38,14 +38,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
         GetPlayerPos(playerid, x, y, z);
         myObject = CreateObject(19371, x, y, z + 0.5, 0.0, 0.0, 0.0, 300.0);
         SetObjectMaterial(myObject, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
-        // 用物体19341的纹理替换当前物体的材质
+        // 将当前物体的纹理替换为模型 19341 的纹理
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -61,8 +61,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 设置玩家专属物体的材质
-- [SetObjectMaterialText](SetObjectMaterialText): 设置物体的材质文本
+- [SetPlayerObjectMaterial](SetPlayerObjectMaterial): 替换玩家物体的材质纹理
+- [SetObjectMaterialText](SetObjectMaterialText): 使用文本替换物体的材质纹理
 
 ## 高级地图编辑器
 

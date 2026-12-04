@@ -2,10 +2,10 @@
 title: ClearPlayerWorldBounds
 sidebar_label: ClearPlayerWorldBounds
 description: 重置玩家的世界边界至默认状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,15 +37,15 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
-系统默认边界值为 20000.0000, -20000.0000, 20000.0000, -20000.0000。建议使用此函数进行重置以确保代码可读性
+玩家的世界边界也可以通过将其设置为 20000.0000, -20000.0000, 20000.0000, -20000.0000 来重置，这些是默认值。不过为清晰起见，我们建议使用 ClearPlayerWorldBounds 重置玩家的世界边界。
 
 :::
 
 ## 相关函数
 
-- [SetPlayerWorldBounds](SetPlayerWorldBounds): 设置玩家活动范围边界（越界会被自动推回）
-- [GetPlayerWorldBounds](GetPlayerWorldBounds): 获取玩家当前世界边界配置
+- [SetPlayerWorldBounds](SetPlayerWorldBounds): 设置玩家的世界边界（越界时会被推回）
+- [GetPlayerWorldBounds](GetPlayerWorldBounds): 获取玩家的世界边界

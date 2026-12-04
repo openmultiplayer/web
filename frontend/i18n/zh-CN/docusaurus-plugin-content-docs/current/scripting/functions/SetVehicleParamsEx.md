@@ -1,30 +1,30 @@
 ---
 title: SetVehicleParamsEx
 sidebar_label: SetVehicleParamsEx
-description: 为所有玩家设置车辆的参数。
-tags: ["车辆"]
+description: 为所有玩家设置载具的参数。
+tags: ["vehicle"]
 ---
 
 ## 描述
 
-设置车辆的全局参数，对所有玩家生效。
+设置载具的全局参数，对所有玩家生效。
 
-| 参数           | 说明                           |
-| -------------- | ------------------------------ |
-| vehicleid      | 目标车辆的 ID                  |
-| bool:engine    | 引擎状态（0=关闭，1=启动）     |
-| bool:lights    | 车灯状态（0=关闭，1=开启）     |
-| bool:alarm     | 警报状态（1=触发警报声）       |
-| bool:doors     | 车门锁状态（0=解锁，1=上锁）   |
-| bool:bonnet    | 引擎盖状态（0=关闭，1=开启）   |
-| bool:boot      | 行李箱状态（0=关闭，1=开启）   |
-| bool:objective | 目标箭头显示（0=隐藏，1=显示） |
+| 参数           | 说明                                       |
+| -------------- | ------------------------------------------ |
+| vehicleid      | 目标载具的 ID                              |
+| bool:engine    | 引擎状态（0=关闭，1=启动）                 |
+| bool:lights    | 车灯状态（0=关闭，1=开启）                 |
+| bool:alarm     | 警报状态（0=关闭，1=开启；开启后警报响起） |
+| bool:doors     | 车门锁状态（0=解锁，1=上锁）               |
+| bool:bonnet    | 引擎盖状态（0=关闭，1=开启）               |
+| bool:boot      | 行李箱状态（0=关闭，1=开启）               |
+| bool:objective | 目标箭头显示（0=隐藏，1=显示）             |
 
 ## 返回值
 
 **true** - 函数执行成功
 
-**false** - 函数执行失败（通常表示车辆不存在）
+**false** - 函数执行失败（通常表示载具不存在）
 
 ## 示例代码
 
@@ -33,7 +33,7 @@ tags: ["车辆"]
 new
     bool:engine, bool:lights, bool:alarm, bool:doors, bool:bonnet, bool:boot, bool:objective;
 
-// 创建车辆时的设置
+// 创建载具时的设置
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // 仅修改引擎状态
 ```
@@ -78,17 +78,17 @@ public DisableVehicleAlarm(vehicleid)
 - `VEHICLE_PARAMS_OFF` (0) 关闭
 - `VEHICLE_PARAMS_ON` (1) 开启
 
-## 须知
+## 值得了解
 
 :::note
 
-- 警报触发后不会自动停止，需手动调用此函数关闭
-- 启用[ManualVehicleEngineAndLights](ManualVehicleEngineAndLights)后，车灯在白天也会保持开启状态
+- 警报结束后不会自动复位，需要自行调用此函数重置。
+- 启用 [ManualVehicleEngineAndLights](ManualVehicleEngineAndLights) 后，车灯在白天也能正常工作（白天同样可开关）。
 
 :::
 
 ## 相关函数
 
-- [GetVehicleParamsEx](GetVehicleParamsEx): 获取车辆参数状态
-- [SetVehicleParamsForPlayer](SetVehicleParamsForPlayer): 设置玩家专属车辆参数
-- [UpdateVehicleDamageStatus](UpdateVehicleDamageStatus): 更新车辆损坏状态
+- [GetVehicleParamsEx](GetVehicleParamsEx): 获取载具参数状态
+- [SetVehicleParamsForPlayer](SetVehicleParamsForPlayer): 为指定玩家设置载具参数
+- [UpdateVehicleDamageStatus](UpdateVehicleDamageStatus): 更新载具损坏状态

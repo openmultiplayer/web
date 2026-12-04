@@ -2,10 +2,10 @@
 title: SetActorInvulnerable
 sidebar_label: SetActorInvulnerable
 description: 切换演员的无敌状态。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -47,5 +47,5 @@ public OnGameModeInit()
 ## 相关函数
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
-- [IsActorInvulnerable](IsActorInvulnerable): 检查演员是否无敌
+- [IsActorInvulnerable](IsActorInvulnerable): 检测演员是否处于无敌状态
 - [SetActorHealth](SetActorHealth): 设置演员的生命值

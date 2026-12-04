@@ -2,7 +2,7 @@
 title: GetPlayerScore
 sidebar_label: GetPlayerScore
 description: 获取玩家通过SetPlayerScore设置的分数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

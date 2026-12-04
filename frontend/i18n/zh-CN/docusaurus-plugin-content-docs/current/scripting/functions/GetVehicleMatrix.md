@@ -1,21 +1,21 @@
 ---
 title: GetVehicleMatrix
 sidebar_label: GetVehicleMatrix
-description: 获取车辆的实际旋转矩阵。
-tags: ["车辆"]
+description: 获取载具的实际旋转矩阵。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取指定车辆的实际旋转矩阵。
+获取指定载具的实际旋转矩阵。
 
 ## 参数
 
 | 参数          | 说明                                           |
 | ------------- | ---------------------------------------------- |
-| vehicleid     | 目标车辆的 ID。                                |
+| vehicleid     | 目标载具的 ID。                                |
 | &Float:rightX | 用于存储 rightX 坐标的浮点变量（通过引用传递） |
 | &Float:rightY | 用于存储 rightY 坐标的浮点变量（通过引用传递） |
 | &Float:rightZ | 用于存储 rightZ 坐标的浮点变量（通过引用传递） |
@@ -30,9 +30,9 @@ tags: ["车辆"]
 
 **true** - 函数执行成功。
 
-**false** - 函数执行失败。这意味着指定的车辆不存在。
+**false** - 函数执行失败。这意味着指定的载具不存在。
 
-车辆的旋转存储在指定的变量中。
+载具的旋转存储在指定的变量中。
 
 ## 示例代码
 
@@ -53,4 +53,4 @@ GetVehicleMatrix(vehicleid, rightX, rightY, rightZ, upX, upY, upZ, atX, atY, atZ
 
 ## 相关函数
 
-- [GetVehicleRotationQuat](GetVehicleRotationQuat): 以四元数形式返回车辆在所有轴上的旋转参数
+- [GetVehicleRotationQuat](GetVehicleRotationQuat): 获取载具的四元数旋转参数

@@ -2,7 +2,7 @@
 title: GetPlayerArmour
 sidebar_label: GetPlayerArmour
 description: 获取玩家当前护甲值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new Float:armour;
         GetPlayerArmour(playerid, armour);
 
-        format(string, sizeof(string), "系统: 你的护甲值为 %.2f", armour);
+        format(string, sizeof(string), "系统: 你的护甲百分比为 %.2f", armour);
         SendClientMessage(playerid, 0xFFFFFFAA, string);
         return 1;
     }
@@ -41,11 +41,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-- 尽管服务端可以设置接近无限的护甲值，但客户端最多只能显示 255。超过的值会循环计算：256 变为 0，257 变为 1，依此类推。
+- 尽管服务端可以设置接近无限的护甲值，但客户端最多只会报告 255 以内的数值。超过的值会循环计算：256 变为 0，257 变为 1，依此类推。
 - 获取的护甲值会被取整：设置 50.15 将得到 50.0
 
 :::
@@ -54,4 +54,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SetPlayerArmour](SetPlayerArmour): 设置玩家护甲值
 - [GetPlayerHealth](GetPlayerHealth): 获取玩家生命值
-- [GetVehicleHealth](GetVehicleHealth): 获取车辆耐久值
+- [GetVehicleHealth](GetVehicleHealth): 获取载具耐久度

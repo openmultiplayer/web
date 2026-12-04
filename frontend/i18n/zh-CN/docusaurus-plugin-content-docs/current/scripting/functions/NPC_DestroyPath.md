@@ -2,10 +2,10 @@
 title: NPC_DestroyPath
 sidebar_label: NPC_DestroyPath
 description: 销毁特定的 NPC 路径。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -41,8 +41,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
         {
             SendClientMessage(playerid, 0x00FF00FF, "已销毁路径 %d（移除了 %d 个点）。", PlayerPatrolPath[playerid], count);
 
-            // 重置全局变量，因为它现在无效了
-            PlayerPatrolPath[playerid] = -1;
+            // 重置该玩家的路径变量，因为它现在无效了
+            PlayerPatrolPath[playerid] = INVALID_PATH_ID;
+            StopPlayerPatrolTimer(playerid);
         }
         else
         {
@@ -55,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 路径 ID 在销毁后变为无效
 - 当前正在沿此路径移动的 NPC 将停止移动，因为路径中的所有点都被移除了

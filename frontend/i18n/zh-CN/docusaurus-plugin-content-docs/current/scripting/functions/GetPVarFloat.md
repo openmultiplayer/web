@@ -2,7 +2,7 @@
 title: GetPVarFloat
 sidebar_label: GetPVarFloat
 description: 获取玩家变量的浮点数值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述
@@ -37,7 +37,7 @@ LoadPlayerPos(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -47,9 +47,9 @@ LoadPlayerPos(playerid)
 
 ## 相关函数
 
-- [SetPVarInt](SetPVarInt): 设置玩家变量的整数值
+- [SetPVarInt](SetPVarInt): 设置整型玩家变量
 - [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
-- [SetPVarString](SetPVarString): 设置玩家变量的字符串值
+- [SetPVarString](SetPVarString): 设置字符串型玩家变量
 - [GetPVarString](GetPVarString): 获取玩家变量的字符串值
-- [SetPVarFloat](SetPVarFloat): 设置玩家变量的浮点数值
-- [DeletePVar](DeletePVar): 删除指定玩家变量
+- [SetPVarFloat](SetPVarFloat): 设置浮点型玩家变量
+- [DeletePVar](DeletePVar): 删除玩家变量

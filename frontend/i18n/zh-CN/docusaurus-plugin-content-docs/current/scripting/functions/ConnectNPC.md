@@ -2,7 +2,7 @@
 title: ConnectNPC
 sidebar_label: ConnectNPC
 description: 连接一个NPC到服务器
-tags: ["NPC"]
+tags: ["npc"]
 ---
 
 :::warning
@@ -13,7 +13,7 @@ tags: ["NPC"]
 
 ## 描述
 
-在服务器中创建一个 NPC 角色
+将 NPC 连接到服务器。
 
 | 参数           | 说明                                                             |
 | -------------- | ---------------------------------------------------------------- |
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

@@ -2,7 +2,7 @@
 title: StartRecordingPlayback
 sidebar_label: StartRecordingPlayback
 description: 加载并运行存储在npcmodes/recordings目录下的.rec文件。
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning

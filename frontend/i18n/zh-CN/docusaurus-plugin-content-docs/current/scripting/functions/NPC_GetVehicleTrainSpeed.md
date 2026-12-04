@@ -2,10 +2,10 @@
 title: NPC_GetVehicleTrainSpeed
 sidebar_label: NPC_GetVehicleTrainSpeed
 description: 获取 NPC 驾驶的火车的速度。
-tags: ["npc", "车辆", "火车"]
+tags: ["npc", "vehicle", "train"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "无效的NPC。");
 
         if (NPC_GetVehicle(npcid) == INVALID_VEHICLE_ID)
-            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没在任何车辆中。", npcid);
+            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没在任何载具中。", npcid);
 
         new Float:speed = NPC_GetVehicleTrainSpeed(npcid);
 
@@ -45,16 +45,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 仅在 NPC 驾驶火车车辆时有效
+- 仅在 NPC 驾驶火车载具时有效
 - 若 NPC 不在火车中或不是驾驶员则返回 0.0
 
 ## 相关函数
 
 - [NPC_SetVehicleTrainSpeed](NPC_SetVehicleTrainSpeed): 设置火车速度
-- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的车辆
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
+- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的载具
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
 
 ## 相关回调
 

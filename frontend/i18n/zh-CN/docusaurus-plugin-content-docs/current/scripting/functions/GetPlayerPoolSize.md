@@ -2,14 +2,14 @@
 title: GetPlayerPoolSize
 sidebar_label: GetPlayerPoolSize
 description: 获取服务器当前使用的最大玩家ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-获取服务器当前正在使用的最高玩家 ID。注意在 SA-MP 中此函数存在缺陷，即使没有玩家在线也会返回`0`。open.mp 已修正此问题，返回`-1`，但建议改用`MAX_PLAYERS`或`foreach`替代此函数。
+获取服务器当前正在使用的最高玩家 ID。注意在 SA-MP 中此函数存在缺陷，即使没有玩家在线也会返回`0`。open.mp 已修正此问题，返回`-1`，但同时也弃用了该函数，建议改用 `MAX_PLAYERS` 或 `foreach`。
 
 ## 示例代码
 
@@ -26,5 +26,5 @@ FreezeAll()
 
 ## 相关函数
 
-- [GetVehiclePoolSize](GetVehiclePoolSize): 获取服务器当前使用的最大车辆 ID
+- [GetVehiclePoolSize](GetVehiclePoolSize): 获取服务器当前使用的最大载具 ID
 - [GetMaxPlayers](GetMaxPlayers): 获取服务器最大玩家容量

@@ -2,10 +2,10 @@
 title: NPC_IsMoving
 sidebar_label: NPC_IsMoving
 description: 检查 NPC 当前是否正在移动。
-tags: ["npc", "移动"]
+tags: ["npc", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,18 +42,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 正在步行、跑步或驾车前往目的地时返回 true
 - 当 NPC 到达目的地或被停止时返回 false
 
 ## 相关函数
 
-- [NPC_Move](NPC_Move): 让 NPC 移动到位置
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 - [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
-- [NPC_MoveToPlayer](NPC_MoveToPlayer): 让 NPC 跟随玩家
-- [NPC_MoveByPath](NPC_MoveByPath): 让 NPC 跟随路径
+- [NPC_MoveToPlayer](NPC_MoveToPlayer): 使 NPC 跟随玩家
+- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

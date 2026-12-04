@@ -2,10 +2,10 @@
 title: NPC_AimAtPlayer
 sidebar_label: NPC_AimAtPlayer
 description: 使 NPC 瞄准玩家。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 在瞄准时会持续追踪玩家的移动
 - 如果目标玩家断开连接或变为无效状态，NPC 将停止瞄准/射击
@@ -70,9 +70,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_AimAt](NPC_AimAt): 使 NPC 瞄准位置
+- [NPC_AimAt](NPC_AimAt): 让 NPC 瞄准位置
 - [NPC_StopAim](NPC_StopAim): 停止 NPC 瞄准
-- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否正在瞄准玩家
+- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否瞄准特定玩家
 - [NPC_SetWeaponAccuracy](NPC_SetWeaponAccuracy): 设置武器精度
 
 ## 相关回调

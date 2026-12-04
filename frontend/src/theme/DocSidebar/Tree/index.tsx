@@ -14,11 +14,11 @@ import useIsomorphicLayoutEffect from '@docusaurus/useIsomorphicLayoutEffect';
 import {translate} from '@docusaurus/Translate';
 import {ThemeClassNames, useThemeConfig} from '@docusaurus/theme-common';
 import {Tree, type NodeApi, type TreeApi} from 'react-arborist';
+import {FiSearch, FiX} from 'react-icons/fi';
 import type {PropSidebarItem} from '@docusaurus/plugin-content-docs';
 
 import BackToTopButton from '../../../components/BackToTopButton';
 import {SidebarContext, type SidebarContextValue} from './context';
-import {ClearIcon, SearchIcon} from './icons';
 import {
   DEFAULT_SIDEBAR_WIDTH,
   INDENT,
@@ -431,7 +431,7 @@ export default function DocsSidebarTree({
       )}>
       <div className={styles.filterBar} role="search">
         <div className={styles.filterField}>
-          <SearchIcon className={styles.filterIcon} />
+          <FiSearch className={styles.filterIcon} aria-hidden="true" />
           <input
             ref={inputRef}
             type="search"
@@ -464,7 +464,7 @@ export default function DocsSidebarTree({
               aria-label={clearFilterLabel}
               title={clearFilterLabel}
               onClick={clearFilter}>
-              <ClearIcon />
+              <FiX aria-hidden="true" />
             </button>
           )}
         </div>
@@ -523,7 +523,7 @@ export default function DocsSidebarTree({
               className={styles.emptyState}
               role="status"
               aria-live="polite">
-              <SearchIcon className={styles.emptyIcon} />
+              <FiSearch className={styles.emptyIcon} aria-hidden="true" />
               <span className={styles.emptyTitle}>{noResultsTitle}</span>
               <span className={styles.emptyQuery}>
                 &ldquo;{deferredFilter}&rdquo;

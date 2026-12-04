@@ -2,10 +2,10 @@
 title: GetPlayerBuildingsRemoved
 sidebar_label: GetPlayerBuildingsRemoved
 description: 获取玩家已移除的建筑数量
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -35,4 +35,4 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [RemoveBuildingForPlayer](RemoveBuildingForPlayer): 为玩家移除指定范围内的建筑物
+- [RemoveBuildingForPlayer](RemoveBuildingForPlayer): 移除指定范围内、仅对该玩家生效的标准圣安地列斯模型

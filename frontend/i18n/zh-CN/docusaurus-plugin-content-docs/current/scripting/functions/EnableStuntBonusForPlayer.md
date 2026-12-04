@@ -2,12 +2,12 @@
 title: EnableStuntBonusForPlayer
 sidebar_label: EnableStuntBonusForPlayer
 description: 切换玩家的特技奖励功能。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-切换指定玩家的车辆特技奖励（默认启用）。
+切换指定玩家的载具特技奖励（默认启用）。
 
 | 参数        | 说明                    |
 | ----------- | ----------------------- |

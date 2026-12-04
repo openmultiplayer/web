@@ -2,7 +2,7 @@
 title: ResetPlayerWeapons
 sidebar_label: ResetPlayerWeapons
 description: 移除玩家所有武器。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

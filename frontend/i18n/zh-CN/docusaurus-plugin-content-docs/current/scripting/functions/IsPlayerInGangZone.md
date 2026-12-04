@@ -2,10 +2,10 @@
 title: IsPlayerInGangZone
 sidebar_label: IsPlayerInGangZone
 description: 检测玩家是否处于帮派区域内
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["玩家", "帮派区域"]
 
 **false** - 玩家未处于帮派区域内
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -35,9 +35,9 @@ tags: ["玩家", "帮派区域"]
 
 - [GangZoneDestroy](GangZoneDestroy): 销毁帮派区域
 - [GangZoneShowForPlayer](GangZoneShowForPlayer): 为玩家显示帮派区域
-- [GangZoneShowForAll](GangZoneShowForAll): 为全体玩家显示帮派区域
+- [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
 - [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
-- [GangZoneHideForAll](GangZoneHideForAll): 为全体玩家隐藏帮派区域
+- [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
 - [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
 - [GangZoneFlashForAll](GangZoneFlashForAll): 使帮派区域对所有玩家闪烁
 - [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁

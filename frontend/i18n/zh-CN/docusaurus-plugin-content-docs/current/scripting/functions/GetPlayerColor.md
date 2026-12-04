@@ -2,7 +2,7 @@
 title: GetPlayerColor
 sidebar_label: GetPlayerColor
 description: 获取玩家昵称颜色及雷达标记颜色
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家"]
 ## 示例代码
 
 ```pawn
-SendClientMessage(playerid, GetPlayerColor(playerid), "本条消息将使用你的专属颜色 :)");
+SendClientMessage(playerid, GetPlayerColor(playerid), "本条消息将使用你的颜色 :)");
 
 new output[144];
 format(output, sizeof(output), "可通过{%06x}格式代码嵌入玩家颜色！", GetPlayerColor(playerid) >>> 8);
@@ -28,7 +28,7 @@ SendClientMessage(playerid, -1, output);
 // 消息将以白色显示，其中'嵌入颜色'部分使用玩家颜色
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -39,4 +39,4 @@ SendClientMessage(playerid, -1, output);
 ## 相关函数
 
 - [SetPlayerColor](SetPlayerColor): 设置玩家颜色
-- [ChangeVehicleColor](ChangeVehicleColor): 修改车辆颜色
+- [ChangeVehicleColor](ChangeVehicleColor): 设置载具颜色

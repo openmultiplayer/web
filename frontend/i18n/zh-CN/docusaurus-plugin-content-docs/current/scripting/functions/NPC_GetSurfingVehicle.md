@@ -1,15 +1,15 @@
 ---
 title: NPC_GetSurfingVehicle
 sidebar_label: NPC_GetSurfingVehicle
-description: 获取 NPC 正在冲浪的车辆。
-tags: ["npc", "冲浪", "车辆"]
+description: 获取 NPC 正在冲浪的载具。
+tags: ["npc", "surfing", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
-获取 NPC 正在冲浪的车辆。
+获取 NPC 正在冲浪的载具。
 
 | 参数  | 说明      |
 | ----- | --------- |
@@ -17,7 +17,7 @@ tags: ["npc", "冲浪", "车辆"]
 
 ## 返回值
 
-返回车辆 ID，若未在车辆上冲浪则返回 `INVALID_VEHICLE_ID`。
+返回载具 ID，若未在载具上冲浪则返回 `INVALID_VEHICLE_ID`。
 
 ## 示例
 
@@ -36,23 +36,23 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new vehicleid = NPC_GetSurfingVehicle(npcid);
 
         if (vehicleid == INVALID_VEHICLE_ID)
-            SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何车辆上冲浪。", npcid);
+            SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何载具上冲浪。", npcid);
         else
-            SendClientMessage(playerid, 0x00FF00FF, "NPC %d 正在车辆上冲浪: %d", npcid, vehicleid);
+            SendClientMessage(playerid, 0x00FF00FF, "NPC %d 正在载具上冲浪: %d", npcid, vehicleid);
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
-- 若 NPC 未在任何车辆上冲浪则返回 `INVALID_VEHICLE_ID`
-- 冲浪允许 NPC 在保持相对位置的同时随车辆移动
+- 若 NPC 未在任何载具上冲浪则返回 `INVALID_VEHICLE_ID`
+- 冲浪允许 NPC 在保持相对位置的同时随载具移动
 
 ## 相关函数
 
-- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): 设置 NPC 正在冲浪的车辆
+- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): 设置 NPC 正在冲浪的载具
 - [NPC_GetSurfingObject](NPC_GetSurfingObject): 获取 NPC 正在冲浪的物体
 - [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): 获取 NPC 正在冲浪的玩家物体
 - [NPC_GetSurfingOffsets](NPC_GetSurfingOffsets): 获取 NPC 的冲浪偏移

@@ -2,10 +2,10 @@
 title: NPC_ResetAnimation
 sidebar_label: NPC_ResetAnimation
 description: 将 NPC 的当前动画重置为默认状态。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -39,17 +39,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 停止所有当前动画并让 NPC 返回空闲状态
 - 等同于调用 NPC_ClearAnimations
 
 ## 相关函数
 
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 为 NPC 应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 - [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
-- [NPC_SetAnimation](NPC_SetAnimation): 设置特定动画
-- [NPC_GetAnimation](NPC_GetAnimation): 获取当前动画
+- [NPC_SetAnimation](NPC_SetAnimation): 通过 ID 设置动画
+- [NPC_GetAnimation](NPC_GetAnimation): 获取当前动画数据
 
 ## 相关回调
 

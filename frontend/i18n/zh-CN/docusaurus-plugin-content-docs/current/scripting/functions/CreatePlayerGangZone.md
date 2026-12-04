@@ -1,11 +1,11 @@
 ---
 title: CreatePlayerGangZone
 sidebar_label: CreatePlayerGangZone
-description: 创建玩家专属帮派区域
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+description: 创建玩家帮派区域
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -49,11 +49,11 @@ public OnPlayerConnect(playerid)
              MinY
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-- 单个玩家最大支持 1024 个帮派区域
+- 最多支持创建 1024 个帮派区域
 - 参数顺序错误会导致区域显示异常
 
 :::
@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 
 :::
 
-## 关联函数
+## 相关函数
 
 - [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
 - [PlayerGangZoneShow](PlayerGangZoneShow): 显示指定颜色的帮派区域
@@ -73,7 +73,7 @@ public OnPlayerConnect(playerid)
 - [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止区域闪烁
 - [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取区域颜色值
 - [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色
-- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取区域坐标范围
+- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
 - [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证区域有效性
 - [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
 - [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测区域可见性

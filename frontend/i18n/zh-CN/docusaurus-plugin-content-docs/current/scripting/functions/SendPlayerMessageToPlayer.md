@@ -2,12 +2,12 @@
 title: SendPlayerMessageToPlayer
 sidebar_label: SendPlayerMessageToPlayer
 description: 以玩家名义向指定玩家发送私聊消息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-此函数允许以某玩家的名义向指定玩家发送私聊消息。消息会显示在接收者的聊天框，格式为「发送者名称（原色）: 白色消息内容」。
+此函数允许以某玩家的名义向指定玩家发送私聊消息。消息会显示在接收者的聊天框，格式为「发送者名称（使用其自身颜色）: 白色消息内容」。
 
 | 参数             | 说明                                  |
 | ---------------- | ------------------------------------- |
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -49,8 +49,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [SendPlayerMessageToAll](SendPlayerMessageToAll): 模拟玩家发送全服消息
-- [SendClientMessage](SendClientMessage): 向指定玩家发送系统消息
-- [SendClientMessageToAll](SendClientMessageToAll): 向全服发送系统消息
+- [SendClientMessage](SendClientMessage): 向指定玩家发送消息
+- [SendClientMessageToAll](SendClientMessageToAll): 向所有玩家发送消息
 
 ## 相关回调
 

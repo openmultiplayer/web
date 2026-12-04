@@ -1,7 +1,8 @@
 ---
 title: 颜色列表
 sidebar_label: 颜色列表
-description: 颜色在SA-MP中无处不在——车辆、玩家昵称与地图标记、文本绘图、游戏文本、聊天信息、3D文本和对话框（通过颜色嵌入）！
+description: 颜色在SA-MP中无处不在——载具、玩家昵称与地图标记、文本绘图、游戏文本、聊天信息、3D文本和对话框（通过颜色嵌入）！
+tags: ["color"]
 ---
 
 ## 聊天文本与玩家颜色
@@ -24,7 +25,7 @@ _RR_ 表示红色分量，_GG_ 表示绿色分量，_BB_ 表示蓝色分量。_A
 
 ### 颜色运算
 
-由于颜色本质是数值，可进行数学运算（尽管并非所有运算都有实际意义）。例如动态调整玩家地图标记的可见度：
+由于颜色本质是数值，可进行数学运算（尽管并非所有运算都有实际意义）。例如，无论玩家当前颜色是什么，都能在保持其现有颜色不变的同时调整玩家雷达标记的可见度（见上文）：
 
 ```pawn
 SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
@@ -43,7 +44,7 @@ SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 
 ### Pawn 中的字符串转颜色值
 
-使用以下函数将"RRGGBBAA"格式字符串转换为颜色数值：
+由于颜色本质是数值，有时需要将输入的 "RRGGBBAA" 字符串转换为其数值。这可以使用 sscanf 或以下函数完成：
 
 ```pawn
 stock HexToInt(string[])
@@ -180,7 +181,7 @@ SendClientMessage(playerid, 0xffffffff, msg);
 ~h~    亮色
 ```
 
-通过叠加颜色标签可轻松创建渐变效果（注意以下颜色与基础标签颜色存在差异）：
+通过组合颜色标签可轻松得到不同颜色（注意以下颜色与上面的标签颜色不完全相同）。
 
 ```pawn
 ~y~                纯黄
@@ -219,3 +220,9 @@ SendClientMessage(playerid, 0xffffffff, msg);
 
 效果：  
 ![高亮颜色示例](https://assets.open.mp/assets/images/colorList/Blueandred2.png)
+
+---
+
+## 载具颜色 ID
+
+完整的[载具颜色 ID](vehiclecolorid)列表单独成页。单人模式中每款车的原版颜色见[原版载具颜色](original-car-colors)页面。

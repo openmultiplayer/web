@@ -2,7 +2,7 @@
 title: listenport
 sidebar_label: listenport
 description: 设置监听的端口号
-tags: ["数据报"]
+tags: ["datagram"]
 ---
 
 :::warning
@@ -23,7 +23,7 @@ tags: ["数据报"]
 
 此函数总是返回 **0**
 
-## 须知
+## 值得了解
 
 :::warning
 

@@ -2,10 +2,10 @@
 title: NPC_GetVehicleHydraThrusters
 sidebar_label: NPC_GetVehicleHydraThrusters
 description: 获取 NPC 的九头蛇战机推进器方向。
-tags: ["npc", "车辆", "九头蛇战机"]
+tags: ["npc", "vehicle", "hydra"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "无效的NPC。");
 
         if (NPC_GetVehicle(npcid) == INVALID_VEHICLE_ID)
-            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何车辆中。", npcid);
+            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何载具中。", npcid);
 
         new thrusters = NPC_GetVehicleHydraThrusters(npcid);
 
@@ -49,19 +49,19 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅适用于 九头蛇战机（模型 520）
-- 若 NPC 不在 九头蛇战机 中或不在车辆中则返回-1
+- 若 NPC 不在 九头蛇战机 中或不在载具中则返回-1
 - 方向 0 = 前进飞行模式（喷气机模式）
 - 方向 1 = 垂直飞行模式（悬停模式）
 
 ## 相关函数
 
 - [NPC_SetVehicleHydraThrusters](NPC_SetVehicleHydraThrusters): 设置推进器方向
-- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前车辆
-- [NPC_GetVehicleHealth](NPC_GetVehicleHealth): 获取车辆生命值
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
+- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前载具
+- [NPC_GetVehicleHealth](NPC_GetVehicleHealth): 获取载具耐久度
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
 
 ## 相关回调
 

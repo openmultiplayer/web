@@ -2,6 +2,7 @@
 title: 自动售货机
 sidebar_label: 自动售货机
 description: 所有自动售货机位置列表，玩家使用时需保持2单位距离内。
+tags: ["world"]
 ---
 
 :::info
@@ -14,7 +15,7 @@ description: 所有自动售货机位置列表，玩家使用时需保持2单位
 | ------- | -------------- | --------------------- |
 | 1209    | VENDMACH       | 红色苏打水自动售货机  |
 | 1302    | VENDMACHFD     | 与 1209 号模型相同    |
-| 1977    | VENDIN3        | 未在实际场景中使用    |
+| 1977    | VENDIN3        | 可能未在任何地方使用  |
 | 1775    | CJ_SPRUNK1     | Sprunk 品牌饮料售货机 |
 | 1776    | CJ_CANDYVENDOR | 糖果售货机            |
 | 956     | CJ_EXT_CANDY   | 与 1776 号模型相同    |

@@ -2,14 +2,14 @@
 title: GetModeRestartTime
 sidebar_label: GetModeRestartTime
 description: 获取主脚本加载之间的延迟时间（单位：秒）。
-tags: ["核心", "配置"]
+tags: ["gamemode", "server"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取主脚本（游戏模式/滤镜脚本）加载之间的重启延迟时间。
+获取主脚本加载之间的延迟时间。
 
 ## 返回值
 

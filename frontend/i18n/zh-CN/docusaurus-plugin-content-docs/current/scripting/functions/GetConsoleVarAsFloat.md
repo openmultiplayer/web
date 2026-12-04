@@ -2,7 +2,7 @@
 title: GetConsoleVarAsFloat
 sidebar_label: GetConsoleVarAsFloat
 description: 获取控制台变量的浮点类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ new Float:radius = GetConsoleVarAsFloat("game.nametag_draw_radius");
 printf("玩家名牌绘制半径: %.2f", radius);  // 输出浮点数值保留两位小数
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

@@ -2,10 +2,10 @@
 title: NPC_GetPlayerAimingAt
 sidebar_label: NPC_GetPlayerAimingAt
 description: 获取NPC当前瞄准的玩家ID
-tags: ["npc", "玩家", "瞄准", "武器"]
+tags: ["npc", "player", "aiming", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若 NPC 使用 [NPC_AimAtPlayer](NPC_AimAtPlayer) 瞄准玩家，则返回玩家 ID
 - 若 NPC 未瞄准任何玩家，则返回 `INVALID_PLAYER_ID`
@@ -59,9 +59,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_AimAtPlayer](NPC_AimAtPlayer): 使 NPC 瞄准玩家
 - [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否瞄准特定玩家
 - [NPC_IsAiming](NPC_IsAiming): 检查 NPC 是否正在瞄准
-- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): 获取 NPC 正在移动向的玩家
+- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): 获取 NPC 正移向的玩家 ID
 
 ## 相关回调
 
-- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): 当 NPC 开火时被调用
-- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): 当 NPC 对玩家造成伤害时被调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

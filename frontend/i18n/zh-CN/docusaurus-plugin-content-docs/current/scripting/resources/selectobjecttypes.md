@@ -1,6 +1,7 @@
 ---
 title: 选择物体类型
 sidebar_label: 选择物体类型
+tags: ["object"]
 ---
 
 :::info
@@ -12,4 +13,4 @@ sidebar_label: 选择物体类型
 | 数值 | 宏定义                      | 说明                 |
 | ---- | --------------------------- | -------------------- |
 | 1    | SELECT_OBJECT_GLOBAL_OBJECT | 全局物体（地图物体） |
-| 2    | SELECT_OBJECT_PLAYER_OBJECT | 玩家私有物体         |
+| 2    | SELECT_OBJECT_PLAYER_OBJECT | 玩家物体             |

@@ -2,7 +2,7 @@
 title: GetPlayerCameraZoom
 sidebar_label: GetPlayerCameraZoom
 description: 获取指定玩家的游戏视角缩放级别
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述
@@ -26,16 +26,16 @@ format(string, sizeof(string), "你的视角缩放级别: %f", GetPlayerCameraZo
 SendClientMessage(playerid, -1, string);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-此函数获取的是游戏内置视角系统（包含狙击镜缩放）的缩放级别，与武器模型自带的缩放效果无关
+此函数获取的是游戏内置相机（包含狙击镜缩放）的缩放级别，而非摄像机武器（Camera 武器）的缩放级别
 
 :::
 
 ## 相关函数
 
 - [GetPlayerCameraAspectRatio](GetPlayerCameraAspectRatio): 获取玩家视角宽高比
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角位置坐标
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: 控制是否允许在室内场景使用武器
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## 描述
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -49,7 +49,7 @@ public OnGameModeInit()
 ## 相关函数
 
 - [AreInteriorWeaponsAllowed](AreInteriorWeaponsAllowed): 检测是否允许在室内使用武器
-- [SetPlayerInterior](SetPlayerInterior): 设置玩家所在室内场景
+- [SetPlayerInterior](SetPlayerInterior): 设置玩家的室内场景
 - [GetPlayerInterior](GetPlayerInterior): 获取玩家当前室内场景
 
 ## 相关回调

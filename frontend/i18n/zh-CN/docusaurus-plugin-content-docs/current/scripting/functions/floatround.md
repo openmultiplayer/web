@@ -1,8 +1,8 @@
 ---
 title: floatround
 sidebar_label: floatround
-description: 将浮点数四舍五入为整数值。
-tags: ["数学", "浮点数"]
+description: 将浮点数舍入为整数值。
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -16,13 +16,13 @@ tags: ["数学", "浮点数"]
 
 ## 返回值
 
-四舍五入后的整数值
+舍入后的整数值
 
 ## 示例
 
 ```pawn
 new value = floatround(3.3, floatround_ceil);  // 使用向上取整模式
-printf("3.3四舍五入为 %d", value); // 输出：3.3四舍五入为 4
+printf("3.3向上取整为 %d", value); // 输出：3.3向上取整为 4
 ```
 
 <br />

@@ -2,10 +2,10 @@
 title: IsPlayerInDriveByMode
 sidebar_label: IsPlayerInDriveByMode
 description: 检测玩家是否处于驾驶扫射模式
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

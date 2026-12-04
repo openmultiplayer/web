@@ -2,10 +2,10 @@
 title: NPC_IsAnyStreamedIn
 sidebar_label: NPC_IsAnyStreamedIn
 description: 检查 NPC 是否对任何玩家已流加载。
-tags: ["npc", "流加载"]
+tags: ["npc", "streaming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -35,17 +35,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 在玩家的流加载范围内时已流加载
 
 ## 相关函数
 
 - [NPC_IsStreamedIn](NPC_IsStreamedIn): 检查是否对特定玩家流加载
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
-- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 虚拟世界
-- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 室内
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
+- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 的虚拟世界
+- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内
 
 ## 相关回调
 
-- [../callbacks/OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

@@ -2,7 +2,7 @@
 title: SendChat
 sidebar_label: SendChat
 description: 允许NPC发送聊天消息，类似于SendPlayerMessageToAll，但专用于NPC脚本。
-tags: []
+tags: ["npc", "chat"]
 ---
 
 :::warning

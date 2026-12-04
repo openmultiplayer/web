@@ -1,21 +1,21 @@
 ---
 title: GetVehicleSirenState
 sidebar_label: GetVehicleSirenState
-description: 获取车辆的警报器开关状态。
-tags: ["车辆"]
+description: 获取载具的警报器开关状态。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取车辆当前警报器的启用状态。
+获取载具当前警报器的启用状态。
 
 ## 参数
 
 | 参数      | 说明               |
 | --------- | ------------------ |
-| vehicleid | 目标车辆的 ID 编号 |
+| vehicleid | 目标载具的 ID 编号 |
 
 ## 返回值
 
@@ -35,7 +35,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## 相关函数
 
-- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置车辆警报器的开关状态
-- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换车辆警报器的启用状态
-- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测车辆警报器是否处于开启状态
-- [GetPlayerSirenState](GetPlayerSirenState): 获取玩家当前车辆的警报器状态
+- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置载具警报器状态
+- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换载具警报器状态
+- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测载具警报器是否启用
+- [GetPlayerSirenState](GetPlayerSirenState): 获取玩家载具警报器状态

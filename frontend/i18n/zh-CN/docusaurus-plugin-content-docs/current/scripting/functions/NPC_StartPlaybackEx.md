@@ -2,10 +2,10 @@
 title: NPC_StartPlaybackEx
 sidebar_label: NPC_StartPlaybackEx
 description: 使用预加载的录制 ID 为 NPC 开始回放，支持扩展选项。
-tags: ["npc", "回放", "录制"]
+tags: ["npc", "playback", "recording"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 录制必须使用 `NPC_LoadRecord` 预加载
 - 自动卸载可在回放完成后节省内存
@@ -66,7 +66,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_LoadRecord](NPC_LoadRecord): 加载录制文件
-- [NPC_StartPlayback](NPC_StartPlayback): 通过文件名开始回放
+- [NPC_StartPlayback](NPC_StartPlayback): 按文件名开始回放
 - [NPC_StopPlayback](NPC_StopPlayback): 停止回放
 - [NPC_IsValidRecord](NPC_IsValidRecord): 检查录制是否有效
 

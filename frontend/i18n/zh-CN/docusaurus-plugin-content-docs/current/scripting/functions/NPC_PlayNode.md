@@ -2,10 +2,10 @@
 title: NPC_PlayNode
 sidebar_label: NPC_PlayNode
 description: 让 NPC 通过预定义的导航节点进行导航。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 节点是来自游戏节点文件的预定义导航点（ID 0-63）
 - 节点在使用前必须通过 `NPC_OpenNode` 打开
@@ -64,14 +64,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_StopPlayingNode](NPC_StopPlayingNode): 停止 NPC 节点导航
-- [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停 NPC 节点导航
+- [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停节点播放
 - [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复暂停的节点导航
-- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查 NPC 是否正在导航节点
+- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 - [NPC_ChangeNode](NPC_ChangeNode): 在导航期间切换到不同节点
 - [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
 
 ## 相关回调
 
-- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成导航节点时调用
-- [OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): NPC 到达节点内的点时调用
-- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): NPC 从一个节点切换到另一个节点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
+- [OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): 当 NPC 到达节点中的特定点时调用
+- [OnNPCChangeNode](../callbacks/OnNPCChangeNode): 当 NPC 从一个节点切换到另一个节点时调用

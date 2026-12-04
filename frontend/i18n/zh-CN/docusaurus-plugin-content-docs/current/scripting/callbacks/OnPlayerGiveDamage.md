@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamage
 sidebar_label: OnPlayerGiveDamage
 description: 当玩家对另一名玩家造成伤害时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -13,7 +13,7 @@ tags: ["玩家"]
 | --------------- | -------------------------------------------- |
 | playerid        | 造成伤害的玩家ID                             |
 | damagedid       | 受到伤害的玩家ID                             |
-| Float:amount    | 损失的生命值/护甲值总和（单位：浮点数）      |
+| Float:amount    | 损失的生命值/护甲值总和（生命与护甲合计）    |
 | WEAPON:weaponid | 造成伤害的[武器类型](../resources/weaponids) |
 | bodypart        | 被击中的[身体部位](../resources/bodyparts)   |
 
@@ -36,13 +36,13 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
     GetPlayerName(damagedid, victim, sizeof (victim));
 
     GetWeaponName(weaponid, weaponname, sizeof (weaponname));
-    format(string, sizeof(string), "%s 对 %s 造成了 %.0f 点伤害，武器：%s，部位：%d", attacker, amount, victim, weaponname, bodypart);
+    format(string, sizeof(string), "%s 造成了 %.0f 点伤害，目标 %s，武器：%s，部位：%d", attacker, amount, victim, weaponname, bodypart);
     SendClientMessageToAll(0xFFFFFFFF, string);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,7 +65,7 @@ public OnPlayerGiveDamage(playerid, damagedid, Float:amount, WEAPON:weaponid, bo
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerTakeDamage](OnPlayerTakeDamage): 当玩家受到伤害时触发
 - [OnPlayerWeaponShot](OnPlayerWeaponShot): 当玩家开火时触发

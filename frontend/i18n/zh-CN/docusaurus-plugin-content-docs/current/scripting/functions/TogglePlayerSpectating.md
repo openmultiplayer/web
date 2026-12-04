@@ -2,12 +2,14 @@
 title: TogglePlayerSpectating
 sidebar_label: TogglePlayerSpectating
 description: 切换玩家观察者模式状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-切换玩家是否处于观察者模式。在该模式下可观察其他玩家或车辆，使用后需配合[PlayerSpectatePlayer](PlayerSpectatePlayer)或[PlayerSpectateVehicle](PlayerSpectateVehicle)实现观察功能。
+切换玩家是否处于观察者模式。在该模式下可观察其他玩家或载具，使用后需配合[PlayerSpectatePlayer](PlayerSpectatePlayer)或[PlayerSpectateVehicle](PlayerSpectateVehicle)实现观察功能。
+
+## 参数
 
 | 参数        | 说明                            |
 | ----------- | ------------------------------- |
@@ -31,7 +33,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -53,5 +55,5 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [PlayerSpectatePlayer](PlayerSpectatePlayer): 观察指定玩家
-- [PlayerSpectateVehicle](PlayerSpectateVehicle): 观察指定车辆
+- [PlayerSpectatePlayer](PlayerSpectatePlayer): 观战指定玩家
+- [PlayerSpectateVehicle](PlayerSpectateVehicle): 观战指定载具

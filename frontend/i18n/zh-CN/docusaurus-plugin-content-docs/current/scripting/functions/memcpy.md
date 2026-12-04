@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: 将字节从一个位置复制到另一个位置
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -38,10 +38,10 @@ print(destination);
 
 - [strcmp](strcmp): 比较两个字符串是否相同
 - [strfind](strfind): 在字符串中搜索子串
-- [strdel](strdel): 删除字符串的部分或全部内容
-- [strins](strins): 将字符串插入到另一个字符串中
+- [strdel](strdel): 删除字符串的部分或全部
+- [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strmid](strmid): 从字符串中提取指定字符
+- [strmid](strmid): 提取字符串片段
 - [strpack](strpack): 将字符串打包到目标缓冲区
-- [strval](strval): 转换字符串为数值
-- [strcat](strcat): 拼接两个字符串
+- [strval](strval): 将字符串转换为整数值
+- [strcat](strcat): 连接两个字符串到目标引用

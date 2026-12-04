@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: 你可以使用此函数将玩家视角附加到物体上。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

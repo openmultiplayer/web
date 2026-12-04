@@ -7,13 +7,13 @@ tags: ["http"]
 
 ## 描述
 
-发送异步 HTTP 请求。
+发送线程化（后台线程）的 HTTP 请求。
 
 | 参数               | 说明                                                           |
 | ------------------ | -------------------------------------------------------------- |
 | index              | 用于区分相同回调请求的标识符（通常使用玩家 ID）                |
 | HTTP_METHOD:method | 请求[类型](../resources/http-request-methods)（GET/POST/HEAD） |
-| const url[]        | 目标 URL（无需包含'http://'前缀）                              |
+| const url[]        | 目标 URL（不要包含'http://'前缀）                              |
 | const data[]       | 需要随请求发送的 POST 数据                                     |
 | const callback[]   | 处理该请求响应的回调函数名称                                   |
 
@@ -58,6 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 public MyHttpResponse(index, response_code, data[])
 {
+    // 在此回调中，"index" 通常称为 "playerid"（如果你还没意识到的话）
     new buffer[128];
 
     if (response_code == 200) // 请求成功
@@ -73,11 +74,11 @@ public MyHttpResponse(index, response_code, data[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-除了上述错误代码，此函数也支持标准 HTTP 状态码，例如 404（页面未找到）、500（服务器错误）和 403（禁止访问）
+除了上述错误代码，还会返回常见的标准 HTTP 状态码，例如 404（页面未找到）、500（服务器错误）和 403（禁止访问）
 
 :::
 

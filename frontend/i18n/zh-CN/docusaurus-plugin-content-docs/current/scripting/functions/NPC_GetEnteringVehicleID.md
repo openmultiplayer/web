@@ -1,15 +1,15 @@
 ---
 title: NPC_GetEnteringVehicleID
 sidebar_label: NPC_GetEnteringVehicleID
-description: 获取 NPC 当前正在进入的车辆ID。
-tags: ["npc", "车辆"]
+description: 获取 NPC 当前正在进入的载具ID。
+tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
-获取 NPC 当前正在进入的车辆 ID。
+获取 NPC 当前正在进入的载具 ID。
 
 | 参数  | 说明      |
 | ----- | --------- |
@@ -17,7 +17,7 @@ tags: ["npc", "车辆"]
 
 ## 返回值
 
-返回 NPC 正在进入的车辆 ID，若未进入任何车辆则返回 INVALID_VEHICLE_ID。
+返回 NPC 正在进入的载具 ID，若未进入任何载具则返回 INVALID_VEHICLE_ID。
 
 ## 示例
 
@@ -38,11 +38,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
         {
             PlayerEnterVehicleMonitor[playerid] = SetTimerEx("CheckNPCEnteringVehicle", 200, true, "i", playerid);
             PlayerWasEnteringVehicle[playerid] = false;
-            SendClientMessage(playerid, 0x00FF00FF, "开始监控 NPC %d 的车辆进入状态。", npcid);
+            SendClientMessage(playerid, 0x00FF00FF, "开始监控 NPC %d 的载具进入状态。", npcid);
         }
         else
         {
-            SendClientMessage(playerid, 0xFFFF00FF, "已在监控 NPC %d 的车辆进入状态。", npcid);
+            SendClientMessage(playerid, 0xFFFF00FF, "已在监控 NPC %d 的载具进入状态。", npcid);
         }
         return 1;
     }
@@ -74,7 +74,7 @@ public CheckNPCEnteringVehicle(playerid)
 
         if (vehicleid != INVALID_VEHICLE_ID && vehicleid != 0)
         {
-            SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 正在进入车辆 %d（座位 %d）", npcid, vehicleid, seatid);
+            SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 正在进入载具 %d（座位 %d）", npcid, vehicleid, seatid);
         }
     }
 
@@ -82,18 +82,18 @@ public CheckNPCEnteringVehicle(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此函数与 NPC_GetEnteringVehicle 类似
-- 若 NPC 未在进入车辆的过程中，则返回 `INVALID_VEHICLE_ID`
-- 一旦 NPC 成功进入车辆，该值变为 0
+- 若 NPC 未在进入载具的过程中，则返回 `INVALID_VEHICLE_ID`
+- 一旦 NPC 成功进入载具，该值变为 0
 
 ## 相关函数
 
-- [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle): 获取正在进入的车辆
-- [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): 获取正在进入的车辆座位
-- [NPC_EnterVehicle](NPC_EnterVehicle): 使 NPC 进入车辆
-- [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): 检查是否正在进入车辆
+- [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle): 获取正在进入的载具
+- [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): 获取正在进入的载具座位
+- [NPC_EnterVehicle](NPC_EnterVehicle): 使 NPC 进入载具
+- [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): 检查 NPC 是否正在进入载具
 
 ## 相关回调
 

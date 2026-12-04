@@ -2,10 +2,10 @@
 title: NPC_StopPlayingNode
 sidebar_label: NPC_StopPlayingNode
 description: 停止 NPC 的节点播放。
-tags: ["npc", "节点"]
+tags: ["npc", "node"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 将在节点中的当前位置停止
 - 如果 NPC 没有在播放节点，此函数返回`false`
@@ -52,9 +52,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
-- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查 NPC 是否在播放节点
+- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 - [NPC_PausePlayingNode](NPC_PausePlayingNode): 暂停节点播放
-- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复节点播放
+- [NPC_ResumePlayingNode](NPC_ResumePlayingNode): 恢复暂停的节点导航
 
 ## 相关回调
 

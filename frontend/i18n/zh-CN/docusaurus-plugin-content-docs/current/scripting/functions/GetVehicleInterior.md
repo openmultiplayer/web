@@ -1,25 +1,25 @@
 ---
 title: GetVehicleInterior
 sidebar_label: GetVehicleInterior
-description: 获取车辆的室内空间ID。
-tags: ["车辆"]
+description: 获取载具的室内空间ID。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取指定车辆的室内空间 ID。
+获取指定载具的室内空间 ID。
 
 ## 参数
 
 | 参数      | 说明            |
 | --------- | --------------- |
-| vehicleid | 目标车辆的 ID。 |
+| vehicleid | 目标载具的 ID。 |
 
 ## 返回值
 
-返回车辆的室内空间 ID。
+返回载具的室内空间 ID。
 
 ## 示例代码
 
@@ -37,4 +37,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [LinkVehicleToInterior](LinkVehicleToInterior): 将车辆链接到指定室内空间。
+- [LinkVehicleToInterior](LinkVehicleToInterior): 将载具链接到指定室内空间

@@ -2,10 +2,10 @@
 title: GetActorSkin
 sidebar_label: GetActorSkin
 description: 获取演员当前使用的皮肤ID。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

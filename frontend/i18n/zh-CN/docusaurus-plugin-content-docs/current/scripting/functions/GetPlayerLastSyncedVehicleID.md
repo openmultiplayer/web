@@ -1,11 +1,11 @@
 ---
 title: GetPlayerLastSyncedVehicleID
 sidebar_label: GetPlayerLastSyncedVehicleID
-description: 获取玩家最后同步的车辆ID
-tags: ["玩家", "车辆"]
+description: 获取玩家最后同步的载具ID
+tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 :::warning
 
@@ -15,7 +15,7 @@ tags: ["玩家", "车辆"]
 
 ## 描述
 
-获取玩家最后同步的车辆 ID
+获取玩家最后同步的载具 ID
 
 ## 参数
 
@@ -25,7 +25,7 @@ tags: ["玩家", "车辆"]
 
 ## 返回值
 
-返回最后同步的车辆 ID
+返回最后同步的载具 ID
 
 ## 示例代码
 

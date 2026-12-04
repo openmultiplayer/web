@@ -2,10 +2,10 @@
 title: HasObjectCameraCollision
 sidebar_label: HasObjectCameraCollision
 description: 检查物体是否启用了视角碰撞功能。
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,4 +37,4 @@ else
 ## 相关函数
 
 - [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用玩家视角与指定物体的碰撞检测
-- [HasPlayerObjectCameraCollision](HasPlayerObjectCameraCollision): 检查玩家私有物体是否启用了视角碰撞功能
+- [HasPlayerObjectCameraCollision](HasPlayerObjectCameraCollision): 检查玩家物体是否启用了视角碰撞功能

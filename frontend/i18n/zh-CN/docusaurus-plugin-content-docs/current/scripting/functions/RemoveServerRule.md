@@ -2,10 +2,10 @@
 title: RemoveServerRule
 sidebar_label: RemoveServerRule
 description: 移除服务器规则
-tags: ["规则"]
+tags: ["rule"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -28,4 +28,4 @@ RemoveServerRule("rule");
 ## 相关函数
 
 - [AddServerRule](AddServerRule): 添加服务器规则
-- [IsValidServerRule](IsValidServerRule): 验证服务器规则是否有效
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性

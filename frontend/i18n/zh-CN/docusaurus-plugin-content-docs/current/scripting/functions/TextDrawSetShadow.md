@@ -2,7 +2,7 @@
 title: TextDrawSetShadow
 sidebar_label: TextDrawSetShadow
 description: 设置文本绘图中文本阴影的大小。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -51,19 +51,19 @@ public OnGameModeInit()
 
 - [TextDrawCreate](TextDrawCreate): 创建文本绘图
 - [TextDrawDestroy](TextDrawDestroy): 销毁文本绘图
-- [TextDrawGetShadow](TextDrawGetShadow): 获取文本绘图的阴影尺寸
-- [TextDrawColor](TextDrawColor): 设置文本绘图的字体颜色
-- [TextDrawBoxColor](TextDrawBoxColor): 设置文本绘图的边框颜色
-- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本绘图的背景色
+- [TextDrawGetShadow](TextDrawGetShadow): 获取文本绘图文字的阴影尺寸
+- [TextDrawColor](TextDrawColor): 设置文本绘图中文字的颜色
+- [TextDrawBoxColor](TextDrawBoxColor): 设置文本绘图中方框的颜色
+- [TextDrawBackgroundColor](TextDrawBackgroundColor): 设置文本绘图的背景颜色
 - [TextDrawAlignment](TextDrawAlignment): 设置文本绘图的对齐方式
-- [TextDrawFont](TextDrawFont): 设置文本绘图的字体样式
-- [TextDrawLetterSize](TextDrawLetterSize): 设置文本绘图的字符尺寸
-- [TextDrawTextSize](TextDrawTextSize): 设置文本绘图的文本框尺寸
-- [TextDrawSetOutline](TextDrawSetOutline): 控制文本绘图的轮廓显示
-- [TextDrawSetProportional](TextDrawSetProportional): 启用文本绘图的等比间距
-- [TextDrawUseBox](TextDrawUseBox): 切换文本绘图的边框显示状态
-- [TextDrawSetString](TextDrawSetString): 更新文本绘图的显示内容
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为指定玩家显示文本绘图
+- [TextDrawFont](TextDrawFont): 设置文本绘图的字体
+- [TextDrawLetterSize](TextDrawLetterSize): 设置文本绘图中文字的字符尺寸
+- [TextDrawTextSize](TextDrawTextSize): 设置文本绘图的方框尺寸
+- [TextDrawSetOutline](TextDrawSetOutline): 设置文本绘图中文字的描边
+- [TextDrawSetProportional](TextDrawSetProportional): 按比例缩放文本绘图中的字符间距
+- [TextDrawUseBox](TextDrawUseBox): 切换文本绘图是否使用方框
+- [TextDrawSetString](TextDrawSetString): 设置现有文本绘图的文本内容
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
 - [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
-- [TextDrawShowForAll](TextDrawShowForAll): 向全体玩家显示文本绘图
-- [TextDrawHideForAll](TextDrawHideForAll): 隐藏全体玩家的文本绘图
+- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

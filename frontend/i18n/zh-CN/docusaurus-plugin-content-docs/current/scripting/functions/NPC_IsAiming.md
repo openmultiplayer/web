@@ -2,10 +2,10 @@
 title: NPC_IsAiming
 sidebar_label: NPC_IsAiming
 description: 检查 NPC 是否正在瞄准。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 正在进行瞄准目标时返回 true
 - 使用此函数检查 NPC 是否处于战斗模式
@@ -52,10 +52,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_AimAt](NPC_AimAt): 让 NPC 瞄准位置
-- [NPC_AimAtPlayer](NPC_AimAtPlayer): 让 NPC 瞄准玩家
+- [NPC_AimAtPlayer](NPC_AimAtPlayer): 使 NPC 瞄准玩家
 - [NPC_StopAim](NPC_StopAim): 停止 NPC 瞄准
-- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查是否瞄准特定玩家
+- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否瞄准特定玩家
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

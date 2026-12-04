@@ -2,7 +2,7 @@
 title: GangZoneFlashForAll
 sidebar_label: GangZoneFlashForAll
 description: 为所有玩家闪烁显示帮派区域。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述
@@ -44,6 +44,6 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 - [GangZoneShowForAll](GangZoneShowForAll): 为所有玩家显示帮派区域
 - [GangZoneHideForPlayer](GangZoneHideForPlayer): 为玩家隐藏帮派区域
 - [GangZoneHideForAll](GangZoneHideForAll): 为所有玩家隐藏帮派区域
-- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 为单个玩家闪烁帮派区域
-- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止为玩家闪烁帮派区域
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止为所有玩家闪烁帮派区域
+- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): 使帮派区域对玩家闪烁
+- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): 停止帮派区域对玩家闪烁
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): 停止帮派区域对所有玩家闪烁

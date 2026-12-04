@@ -2,10 +2,10 @@
 title: NPC_IsValidRecord
 sidebar_label: NPC_IsValidRecord
 description: 检查录制文件是否有效且已加载。
-tags: ["npc", "录制", "验证"]
+tags: ["npc", "recording", "validation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 录制必须先通过 NPC_LoadRecord 加载才能变为有效
 - 无效录制不能用于回放

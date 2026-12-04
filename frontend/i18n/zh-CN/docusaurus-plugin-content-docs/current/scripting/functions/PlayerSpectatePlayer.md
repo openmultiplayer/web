@@ -2,12 +2,12 @@
 title: PlayerSpectatePlayer
 sidebar_label: PlayerSpectatePlayer
 description: 使玩家观战其他玩家
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-此函数用于使指定玩家进入观战模式并观察另一玩家
+此函数用于使指定玩家观战（观看）另一名玩家
 
 | 参数               | 说明                                                           |
 | ------------------ | -------------------------------------------------------------- |
@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 **true** - 函数执行成功
 
-**false** - 执行失败（目标玩家不存在或参数无效）
+**false** - 执行失败（指定的玩家中有任一不存在）
 
 ## 示例
 
@@ -32,7 +32,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -43,10 +43,10 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [PlayerSpectateVehicle](PlayerSpectateVehicle): 观战车辆
+- [PlayerSpectateVehicle](PlayerSpectateVehicle): 观战指定载具
 - [TogglePlayerSpectating](TogglePlayerSpectating): 切换观战状态
 - [GetPlayerSpectateID](GetPlayerSpectateID): 获取当前观战目标 ID
-- [GetPlayerSpectateType](GetPlayerSpectateType): 获取观战类型
+- [GetPlayerSpectateType](GetPlayerSpectateType): 获取玩家观战类型
 
 ## 相关资源
 

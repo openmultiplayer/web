@@ -1,13 +1,13 @@
 ---
 title: SendDeathMessageToPlayer
 sidebar_label: SendDeathMessageToPlayer
-description: 向指定玩家屏幕右侧的击杀信息栏添加死亡记录
-tags: ["玩家"]
+description: 向指定玩家屏幕右侧的击杀信息栏添加死亡记录。玩家屏幕右侧会显示最近 5 条击杀记录，按 **F9** 可隐藏/显示该列表。
+tags: ["player"]
 ---
 
 ## 描述
 
-向指定玩家屏幕右侧的击杀信息栏添加死亡记录
+向指定玩家屏幕右侧的击杀信息栏添加死亡记录。玩家屏幕右侧会显示最近 5 条击杀记录，按 **F9** 可隐藏/显示该列表。
 
 | 参数名   | 说明                                                                                                                      |
 | -------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 **true** - 函数执行成功
 
-**false** - 函数执行失败（通常由无效玩家 ID 导致）
+**false** - 函数执行失败
 
 ## 示例代码
 
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [SendDeathMessage](SendDeathMessage): 向全体玩家广播死亡信息
+- [SendDeathMessage](SendDeathMessage): 向击杀列表添加记录
 
 ## 相关回调
 

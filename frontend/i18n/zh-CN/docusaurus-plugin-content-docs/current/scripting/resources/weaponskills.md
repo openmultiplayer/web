@@ -2,6 +2,7 @@
 title: 武器技能
 sidebar_label: 武器技能
 description: 用于SetPlayerSkillLevel的武器技能数值。
+tags: ["weapon", "skill"]
 ---
 
 ## 描述

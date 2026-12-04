@@ -2,7 +2,7 @@
 title: GetVehicleComponentType
 sidebar_label: GetVehicleComponentType
 description: 根据组件ID获取其类型
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述
@@ -15,7 +15,7 @@ tags: ["车辆"]
 
 ## 返回值
 
-返回指定组件的槽位 ID，若组件无效则返回 **-1**
+返回指定组件的[槽位 ID](../resources/componentslots)，若组件无效则返回 **-1**
 
 ## 示例
 
@@ -30,7 +30,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
         new
             string[64];
 
-        format(string, sizeof(string), "你在 %i 号槽位改装了车辆", componentType);
+        format(string, sizeof(string), "你在 %i 号槽位改装了载具", componentType);
         SendClientMessage(playerid, 0xFFFFFFFF, string);
     }
     else
@@ -43,11 +43,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 
 ## 相关函数
 
-- [AddVehicleComponent](AddVehicleComponent): 为车辆添加改装组件
-- [RemoveVehicleComponent](RemoveVehicleComponent): 移除车辆改装组件
-- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取车辆指定槽位的组件
+- [AddVehicleComponent](AddVehicleComponent): 为载具添加改装组件
+- [RemoveVehicleComponent](RemoveVehicleComponent): 移除载具组件
+- [GetVehicleComponentInSlot](GetVehicleComponentInSlot): 获取载具指定槽位的组件
 
 ## 相关回调
 
-- [OnVehicleMod](../callbacks/OnVehicleMod): 当车辆被改装时触发
-- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当车辆进出改装店时触发
+- [OnVehicleMod](../callbacks/OnVehicleMod): 当载具被改装时触发
+- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当载具进入/离开改装店时触发

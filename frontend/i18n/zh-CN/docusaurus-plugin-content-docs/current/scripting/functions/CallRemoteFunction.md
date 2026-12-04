@@ -2,7 +2,7 @@
 title: CallRemoteFunction
 sidebar_label: CallRemoteFunction
 description: 调用任意已加载脚本中的公共函数。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -46,7 +46,7 @@ public CallMe(number, const string[])
 CallRemoteFunction("CallMe", "is", 69, "这是一个字符串");
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

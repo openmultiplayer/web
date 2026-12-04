@@ -2,12 +2,16 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: 获取当前服务器的全局重力值。
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## 描述
 
 获取当前服务器的全局[重力](SetGravity)值。
+
+## 返回值
+
+当前设置的重力值（浮点数）。
 
 ## 示例代码
 
@@ -39,7 +43,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

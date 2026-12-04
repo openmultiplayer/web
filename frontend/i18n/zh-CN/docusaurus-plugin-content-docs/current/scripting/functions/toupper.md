@@ -2,7 +2,7 @@
 title: toupper
 sidebar_label: toupper
 description: 将单个字符转换为大写形式。
-tags: ["字符串处理"]
+tags: ["string"]
 ---
 
 ## 描述

@@ -1,11 +1,12 @@
 ---
-title: 车辆颜色ID
-sidebar_label: 车辆颜色ID
+title: 载具颜色ID
+sidebar_label: 载具颜色ID
+tags: ["vehicle", "color"]
 ---
 
 :::danger
 
-自 SA-MP 0.3x 版本起，以下信息已过时。128-255 号颜色 ID 已被新颜色替代，请查看第二张图片获取 0.3x 版本最新颜色数据。
+自 SA-MP 0.3x 版本起，以下信息已过时。128-255 号载具颜色 ID 已被有意替换为新颜色，请查看第二张图片获取 0.3x 版本最新颜色数据。
 
 :::
 

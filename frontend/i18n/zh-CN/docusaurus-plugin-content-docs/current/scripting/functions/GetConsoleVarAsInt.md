@@ -2,7 +2,7 @@
 title: GetConsoleVarAsInt
 sidebar_label: GetConsoleVarAsInt
 description: 获取控制台变量的整数类型值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ new serverPort = GetConsoleVarAsInt("network.port");
 printf("服务器端口号: %i", serverPort);  // 输出整型端口数值
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

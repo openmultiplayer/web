@@ -2,10 +2,10 @@
 title: IsNickNameCharacterAllowed
 sidebar_label: IsNickNameCharacterAllowed
 description: 检查字符是否允许在昵称中使用
-tags: []
+tags: ["player", "name"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,4 +37,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [AllowNickNameCharacter](AllowNickNameCharacter): 设置昵称字符使用权限
+- [AllowNickNameCharacter](AllowNickNameCharacter): 允许特定字符用于昵称

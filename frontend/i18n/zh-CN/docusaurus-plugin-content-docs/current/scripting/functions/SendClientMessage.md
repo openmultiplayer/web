@@ -2,7 +2,7 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: 此函数用于向指定玩家发送带有特定颜色的聊天消息。
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## 描述
@@ -48,7 +48,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -60,12 +60,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 :::warning
 
 - 超过 144 个字符的消息将不会被发送，建议使用截断或多行显示
-- 避免在消息中直接使用百分号%，如需使用请转义为%%
+- 避免在消息文本中直接使用百分号（或格式说明符），如需使用请正确转义为 %%。否则会导致崩溃
 
 :::
 
 ## 相关函数
 
 - [SendClientMessageToAll](SendClientMessageToAll): 向所有玩家发送消息
-- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 模拟玩家发送私聊消息
-- [SendPlayerMessageToAll](SendPlayerMessageToAll): 模拟玩家发送全局消息
+- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 向指定玩家发送玩家消息
+- [SendPlayerMessageToAll](SendPlayerMessageToAll): 模拟玩家发送全服消息

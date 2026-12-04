@@ -1,13 +1,13 @@
 ---
 title: GetPlayerCameraUpVector
 sidebar_label: GetPlayerCameraUpVector
-description: 此函数用于获取玩家视角垂直方向向量，即指向屏幕顶部中间的坐标向量
-tags: ["玩家", "视角"]
+description: 此函数返回指向玩家视角上方的向量，即指向屏幕顶部中央的向量
+tags: ["player", "camera"]
 ---
 
 ## 描述
 
-此函数返回玩家视角垂直方向向量，该向量指向屏幕顶部中心点的三维坐标方向
+此函数返回指向玩家视角上方的向量，即指向屏幕顶部中央的向量
 
 | 参数名   | 说明                                          |
 | -------- | --------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["玩家", "视角"]
 
 三维向量数据将存储在指定的变量中
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -30,5 +30,5 @@ tags: ["玩家", "视角"]
 
 ## 相关函数
 
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角位置坐标
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

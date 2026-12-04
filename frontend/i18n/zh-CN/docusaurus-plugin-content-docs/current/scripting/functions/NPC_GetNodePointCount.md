@@ -2,10 +2,10 @@
 title: NPC_GetNodePointCount
 sidebar_label: NPC_GetNodePointCount
 description: 获取 NPC 节点中点的数量。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -40,19 +40,19 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 若节点无效或未打开则返回 0
 - 点的数量表示节点内的导航路径点
 
 ## 相关函数
 
-- [NPC_OpenNode](NPC_OpenNode): 打开节点以供使用
+- [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
 - [NPC_SetNodePoint](NPC_SetNodePoint): 设置当前节点点
 - [NPC_GetNodePointPosition](NPC_GetNodePointPosition): 获取点的位置
 - [NPC_IsNodeOpen](NPC_IsNodeOpen): 检查节点是否打开
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): NPC 完成节点点时调用
-- [../callbacks/OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用
+- [OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): 当 NPC 完成节点中的某个点时调用
+- [OnNPCFinishNode](../callbacks/OnNPCFinishNode): NPC 完成节点时调用

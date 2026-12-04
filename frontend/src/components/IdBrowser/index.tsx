@@ -1,4 +1,5 @@
 import Translate, { translate } from "@docusaurus/Translate";
+import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import clsx from "clsx";
 import React, { useMemo, useState, type ReactNode } from "react";
 import {
@@ -10,11 +11,26 @@ import {
   FiX,
 } from "react-icons/fi";
 
-import { animations as ANIMATIONS } from "@site/src/data/animations";
-import { INTERIORS } from "@site/src/data/interiors";
-import { MAP_ICONS } from "@site/src/data/mapIcons";
-import { PICKUPS } from "@site/src/data/pickups";
-import { WEAPONS } from "@site/src/data/weapons";
+import {
+  animations as ANIMATIONS,
+  ANIMATION_TRANSLATIONS,
+} from "@site/src/data/animations";
+import {
+  INTERIOR_CATEGORY_TRANSLATIONS,
+  INTERIOR_TRANSLATIONS,
+  INTERIORS,
+} from "@site/src/data/interiors";
+import { MAP_ICONS, MAP_ICON_TRANSLATIONS } from "@site/src/data/mapIcons";
+import {
+  PICKUP_GROUP_TRANSLATIONS,
+  PICKUP_TRANSLATIONS,
+  PICKUPS,
+} from "@site/src/data/pickups";
+import {
+  WEAPON_SLOT_TRANSLATIONS,
+  WEAPON_TRANSLATIONS,
+  WEAPONS,
+} from "@site/src/data/weapons";
 
 // One searchable, filterable browser for the ID lists in docs/scripting/resources
 // (weapons, interiors, map icons, pickups, sounds, SA-MP objects), in the look of the
@@ -497,67 +513,79 @@ const slotName = (slot?: number) =>
   slot === undefined ? "Death reasons" : (SLOT_NAMES[slot] ?? `Slot ${slot}`);
 
 export const WeaponBrowser = (): React.ReactElement => {
-  const entries: Entry[] = WEAPONS.map((w, i) => ({
-    key: `${w.id ?? "x"}-${i}`,
-    id: w.id,
-    name: w.name,
-    image: w.icon ?? w.death,
-    category: slotName(w.slot),
-    facts: [
-      w.slot !== undefined && (
-        <Translate
-          id="idBrowser.weapons.slot"
-          values={{ slot: w.slot }}
-          description="Weapon slot number. {slot} is a number."
-        >
-          {"Slot {slot}"}
-        </Translate>
-      ),
-      w.model !== undefined && (
-        <Translate
-          id="idBrowser.weapons.model"
-          values={{ model: w.model }}
-          description="Weapon object model. {model} is a number."
-        >
-          {"Model {model}"}
-        </Translate>
-      ),
-      w.clip && (
-        <Translate
-          id="idBrowser.weapons.clip"
-          values={{ clip: w.clip }}
-          description="Weapon clip size. {clip} is a number or text."
-        >
-          {"Clip {clip}"}
-        </Translate>
-      ),
-      w.death && w.icon && (
-        <img
-          className="omp-idb-death"
-          src={w.death}
-          alt={translate({
-            id: "idBrowser.weapons.deathIcon",
-            message: "Kill feed icon",
-            description: "Alt text of a weapon's kill feed icon",
-          })}
-          title={translate({
-            id: "idBrowser.weapons.deathIcon",
-            message: "Kill feed icon",
-            description: "Alt text of a weapon's kill feed icon",
-          })}
-        />
-      ),
-    ].filter(Boolean) as ReactNode[],
-    code: w.constant,
-    notes: w.notes,
-    href: w.model !== undefined ? objectViewer(w.model) : undefined,
-    search: [w.name, w.constant, w.notes].filter(Boolean).join(" "),
-  }));
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  const translations = WEAPON_TRANSLATIONS[currentLocale] ?? {};
+  const slotTranslations = WEAPON_SLOT_TRANSLATIONS[currentLocale] ?? {};
+  const slotLabel = (name: string) => slotTranslations[name] ?? name;
+  const entries: Entry[] = WEAPONS.map((w, i) => {
+    const translated = translations[w.id ?? w.name];
+    const name = translated?.name ?? w.name;
+    const notes = translated?.notes ?? w.notes;
+    const clip = translated?.clip ?? w.clip;
+    return {
+      key: `${w.id ?? "x"}-${i}`,
+      id: w.id,
+      name,
+      image: w.icon ?? w.death,
+      category: slotLabel(slotName(w.slot)),
+      facts: [
+        w.slot !== undefined && (
+          <Translate
+            id="idBrowser.weapons.slot"
+            values={{ slot: w.slot }}
+            description="Weapon slot number. {slot} is a number."
+          >
+            {"Slot {slot}"}
+          </Translate>
+        ),
+        w.model !== undefined && (
+          <Translate
+            id="idBrowser.weapons.model"
+            values={{ model: w.model }}
+            description="Weapon object model. {model} is a number."
+          >
+            {"Model {model}"}
+          </Translate>
+        ),
+        clip && (
+          <Translate
+            id="idBrowser.weapons.clip"
+            values={{ clip }}
+            description="Weapon clip size. {clip} is a number or text."
+          >
+            {"Clip {clip}"}
+          </Translate>
+        ),
+        w.death && w.icon && (
+          <img
+            className="omp-idb-death"
+            src={w.death}
+            alt={translate({
+              id: "idBrowser.weapons.deathIcon",
+              message: "Kill feed icon",
+              description: "Alt text of a weapon's kill feed icon",
+            })}
+            title={translate({
+              id: "idBrowser.weapons.deathIcon",
+              message: "Kill feed icon",
+              description: "Alt text of a weapon's kill feed icon",
+            })}
+          />
+        ),
+      ].filter(Boolean) as ReactNode[],
+      code: w.constant,
+      notes,
+      href: w.model !== undefined ? objectViewer(w.model) : undefined,
+      search: [name, w.name, w.constant, notes, w.notes].filter(Boolean).join(" "),
+    };
+  });
   return (
     <IdBrowser
       entries={entries}
       layout="icon"
-      categories={[...SLOT_NAMES, "Death reasons"]}
+      categories={[...SLOT_NAMES.map(slotLabel), slotLabel("Death reasons")]}
       placeholder={translate({
         id: "idBrowser.weapons.search",
         message: "Search by name, ID or WEAPON_ constant",
@@ -586,21 +614,32 @@ export const WeaponBrowser = (): React.ReactElement => {
 const position = (n: number) => n.toFixed(4);
 
 export const InteriorBrowser = (): React.ReactElement => {
-  const entries: Entry[] = INTERIORS.map((it, i) => ({
-    key: `${it.name}-${i}`,
-    id: it.interior,
-    name: it.name,
-    image: it.image,
-    category: it.category,
-    facts: [`${position(it.x)}, ${position(it.y)}, ${position(it.z)}`],
-    code: `SetPlayerInterior(playerid, ${it.interior});\nSetPlayerPos(playerid, ${position(it.x)}, ${position(it.y)}, ${position(it.z)});`,
-    search: `${it.name} ${it.category}`,
-  }));
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  const translations = INTERIOR_TRANSLATIONS[currentLocale] ?? {};
+  const categoryTranslations = INTERIOR_CATEGORY_TRANSLATIONS[currentLocale] ?? {};
+  const categoryLabel = (category: string) =>
+    categoryTranslations[category] ?? category;
+  const entries: Entry[] = INTERIORS.map((it, i) => {
+    const name = translations[it.name]?.name ?? it.name;
+    const category = categoryLabel(it.category);
+    return {
+      key: `${it.name}-${i}`,
+      id: it.interior,
+      name,
+      image: it.image,
+      category,
+      facts: [`${position(it.x)}, ${position(it.y)}, ${position(it.z)}`],
+      code: `SetPlayerInterior(playerid, ${it.interior});\nSetPlayerPos(playerid, ${position(it.x)}, ${position(it.y)}, ${position(it.z)});`,
+      search: `${name} ${it.name} ${category} ${it.category}`,
+    };
+  });
   return (
     <IdBrowser
       entries={entries}
       layout="photo"
-      categories={unique(INTERIORS.map((it) => it.category))}
+      categories={unique(INTERIORS.map((it) => categoryLabel(it.category)))}
       placeholder={translate({
         id: "idBrowser.interiors.search",
         message: "Search by name or interior ID",
@@ -627,22 +666,31 @@ export const InteriorBrowser = (): React.ReactElement => {
 // ---- Map icons -----------------------------------------------------------------------
 
 export const MapIconBrowser = (): React.ReactElement => {
-  const entries: Entry[] = MAP_ICONS.map((icon) => ({
-    key: String(icon.id),
-    id: icon.id,
-    name: icon.name,
-    image: icon.icon,
-    notes: icon.notes,
-    warning: icon.crashesWithLegend && (
-      <Translate
-        id="idBrowser.mapIcons.crash"
-        description="Warning on map icons that crash the game when the map legend is shown"
-      >
-        Crashes the game when the map is viewed with legends on
-      </Translate>
-    ),
-    search: `${icon.name} ${icon.notes ?? ""}`,
-  }));
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  const translations = MAP_ICON_TRANSLATIONS[currentLocale] ?? {};
+  const entries: Entry[] = MAP_ICONS.map((icon) => {
+    const translated = translations[String(icon.id)];
+    const name = translated?.name ?? icon.name;
+    const notes = translated?.notes ?? icon.notes;
+    return {
+      key: String(icon.id),
+      id: icon.id,
+      name,
+      image: icon.icon,
+      notes,
+      warning: icon.crashesWithLegend && (
+        <Translate
+          id="idBrowser.mapIcons.crash"
+          description="Warning on map icons that crash the game when the map legend is shown"
+        >
+          Crashes the game when the map is viewed with legends on
+        </Translate>
+      ),
+      search: [name, icon.name, notes, icon.notes].filter(Boolean).join(" "),
+    };
+  });
   return (
     <IdBrowser
       entries={entries}
@@ -673,20 +721,29 @@ export const MapIconBrowser = (): React.ReactElement => {
 // ---- Pickups -------------------------------------------------------------------------
 
 export const PickupBrowser = (): React.ReactElement => {
-  const entries: Entry[] = PICKUPS.map((p, i) => ({
-    key: `${p.id}-${i}`,
-    id: p.id,
-    name: p.name,
-    image: p.icon,
-    category: p.group,
-    href: objectViewer(p.id),
-    search: p.name,
-  }));
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  const translations = PICKUP_TRANSLATIONS[currentLocale] ?? {};
+  const groupTranslations = PICKUP_GROUP_TRANSLATIONS[currentLocale] ?? {};
+  const groupLabel = (group: string) => groupTranslations[group] ?? group;
+  const entries: Entry[] = PICKUPS.map((p, i) => {
+    const name = translations[String(p.id)]?.name ?? p.name;
+    return {
+      key: `${p.id}-${i}`,
+      id: p.id,
+      name,
+      image: p.icon,
+      category: groupLabel(p.group),
+      href: objectViewer(p.id),
+      search: `${name} ${p.name}`,
+    };
+  });
   return (
     <IdBrowser
       entries={entries}
       layout="icon"
-      categories={unique(PICKUPS.map((p) => p.group))}
+      categories={unique(PICKUPS.map((p) => groupLabel(p.group)))}
       placeholder={translate({
         id: "idBrowser.pickups.search",
         message: "Search by name or model ID",
@@ -713,25 +770,36 @@ export const PickupBrowser = (): React.ReactElement => {
 // ---- Animations ----------------------------------------------------------------------
 
 export const AnimationBrowser = (): React.ReactElement => {
-  const entries: Entry[] = ANIMATIONS.map((a) => ({
-    key: String(a.index),
-    id: a.index,
-    name: a.name,
-    category: a.library,
-    facts: a.description ? [a.description] : undefined,
-    aside: a.duration ? `${a.duration.toFixed(2)} s` : undefined,
-    code: `ApplyAnimation(playerid, "${a.library}", "${a.name}", 4.1, false, false, false, false, 0);`,
-    notes: a.notes || undefined,
-    href: `/animations?library=${encodeURIComponent(a.library)}&animation=${encodeURIComponent(a.name)}`,
-    hrefTitle: translate({
-      id: "idBrowser.animations.preview",
-      message: "Watch a preview",
-      description:
-        "Tooltip on an animation's name, which opens its video preview",
-    }),
-    internal: true,
-    search: `${a.library} ${a.name} ${a.description} ${a.notes}`,
-  }));
+  const {
+    i18n: { currentLocale },
+  } = useDocusaurusContext();
+  const translations = ANIMATION_TRANSLATIONS[currentLocale] ?? {};
+  const entries: Entry[] = ANIMATIONS.map((a) => {
+    const translated = translations[String(a.index)];
+    const description = translated?.description ?? a.description;
+    const notes = translated?.notes ?? a.notes;
+    return {
+      key: String(a.index),
+      id: a.index,
+      name: a.name,
+      category: a.library,
+      facts: description ? [description] : undefined,
+      aside: a.duration ? `${a.duration.toFixed(2)} s` : undefined,
+      code: `ApplyAnimation(playerid, "${a.library}", "${a.name}", 4.1, false, false, false, false, 0);`,
+      notes: notes || undefined,
+      href: `/animations?library=${encodeURIComponent(a.library)}&animation=${encodeURIComponent(a.name)}`,
+      hrefTitle: translate({
+        id: "idBrowser.animations.preview",
+        message: "Watch a preview",
+        description:
+          "Tooltip on an animation's name, which opens its video preview",
+      }),
+      internal: true,
+      search: [a.library, a.name, description, a.description, notes, a.notes]
+        .filter(Boolean)
+        .join(" "),
+    };
+  });
   return (
     <IdBrowser
       entries={entries}

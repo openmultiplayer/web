@@ -2,10 +2,10 @@
 title: NPC_GetVehicleGearState
 sidebar_label: NPC_GetVehicleGearState
 description: 获取 NPC 飞机的起落架状态。
-tags: ["npc", "车辆", "飞机", "起落架"]
+tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "无效的NPC。");
 
         if (NPC_GetVehicle(npcid) == INVALID_VEHICLE_ID)
-            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何车辆中。", npcid);
+            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没有在任何载具中。", npcid);
 
         new LANDING_GEAR_STATE:gearState = NPC_GetVehicleGearState(npcid);
 
@@ -49,23 +49,23 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在 NPC 驾驶飞机时有效
 - 返回由 NPC_SetVehicleGearState 设置的当前起落架状态
-- 使用与[车辆起落架状态](../resources/landinggearstate)相同的常量：LANDING_GEAR_STATE_DOWN 和 LANDING_GEAR_STATE_UP
+- 使用与[载具起落架状态](../resources/landinggearstate)相同的常量：LANDING_GEAR_STATE_DOWN 和 LANDING_GEAR_STATE_UP
 - 这是 GetPlayerLandingGearState 的 NPC 等效函数
 
 ## 相关函数
 
-- [NPC_SetVehicleGearState](NPC_SetVehicleGearState): 设置飞机起落架状态
+- [NPC_SetVehicleGearState](NPC_SetVehicleGearState): 设置载具起落架状态
 - [GetPlayerLandingGearState](GetPlayerLandingGearState): 获取玩家起落架状态
-- [GetVehicleLandingGearState](GetVehicleLandingGearState): 获取车辆起落架状态
-- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前车辆
+- [GetVehicleLandingGearState](GetVehicleLandingGearState): 获取载具起落架状态
+- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前载具
 
 ## 相关资源
 
-- [车辆起落架状态](../resources/landinggearstate)
+- [载具起落架状态](../resources/landinggearstate)
 
 ## 相关回调
 

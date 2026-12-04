@@ -1,6 +1,7 @@
 ---
 title: 拾取物指南
 sidebar_label: 拾取物指南
+tags: ["tutorial", "pickup"]
 ---
 
 本简短教程将讲解如何在游戏中使用拾取物系统。
@@ -30,7 +31,7 @@ new gMyPickup;
 
 以在格罗夫街创建金钱拾取物为例：
 
-首先需要选择显示模型，你可通过[此外部站点](https://dev.prineside.com/en/gtasa_samp_model_id)查看完整模型列表。本教程选用编号 1274 的美元符号模型。
+首先需要选择显示模型，你可通过[此外部站点](https://dev.prineside.com/en/gtasa_samp_model_id)查看其中列出的部分模型。本教程选用编号 1274 的美元符号模型。
 
 接下来确定[拾取类型](../scripting/resources/pickuptypes)，该参数决定拾取物行为特性。为实现"拾取后暂时消失，数分钟后重生"的效果，我们选择类型 2。
 
@@ -54,7 +55,7 @@ gMyPickup = CreatePickup(1274, 2, 2491.7900, -1668.1653, 13.3438, -1);
 - `playerid`：执行拾取操作的玩家 ID
 - `pickupid`：被拾取物品的 ID
 
-部分拾取类型（如武器类型）已内置自动处理逻辑，无需在此回调中编写额外代码。具体行为请参考[拾取物类型文档](../scripting/resources/pickuptypes)。
+部分拾取类型已内置自动处理逻辑，无需在此回调中编写额外代码。具体行为请参考[拾取物类型文档](../scripting/resources/pickuptypes)。
 
 实现金钱奖励功能的步骤：
 
@@ -86,4 +87,4 @@ public OnPlayerPickUpPickup(playerid, pickupid)
 ## 进阶应用
 
 - 使用[流加载插件](https://github.com/samp-incognito/samp-streamer-plugin)的[CreateDynamicPickup](<https://github.com/samp-incognito/samp-streamer-plugin/wiki/Natives-(Pickups)>)创建无限拾取物
-- 通过[CreatePlayerPickup](../scripting/functions/CreatePlayerPickup)实现玩家专属拾取物
+- 通过[CreatePlayerPickup](../scripting/functions/CreatePlayerPickup)实现玩家拾取物

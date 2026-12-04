@@ -2,7 +2,7 @@
 title: DeletePlayer3DTextLabel
 sidebar_label: DeletePlayer3DTextLabel
 description: 销毁通过CreatePlayer3DTextLabel创建的3D文本标签。
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 ## 描述
@@ -49,10 +49,10 @@ public OnPlayerDisconnect(playerid, reason)
 
 ## 相关函数
 
-- [创建 3D 文本标签](Create3DTextLabel): 创建 3D 文本标签
-- [将 3D 文本标签附加到玩家](Attach3DTextLabelToPlayer): 将 3D 文本标签附加到玩家身上
-- [将 3D 文本标签附加到车辆](Attach3DTextLabelToVehicle): 将 3D 文本标签附加到车辆上
-- [更新 3D 文本标签内容](Update3DTextLabelText): 修改 3D 文本标签的文本内容
-- [为玩家创建 3D 文本标签](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
-- [更新玩家 3D 文本标签内容](UpdatePlayer3DTextLabelText): 修改玩家的 3D 文本标签内容
-- [验证玩家 3D 文本标签有效性](IsValidPlayer3DTextLabel): 检查玩家的 3D 文本标签是否有效
+- [Create3DTextLabel](Create3DTextLabel): 创建 3D 文本标签
+- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 将 3D 文本标签附加到玩家身上
+- [Attach3DTextLabelToVehicle](Attach3DTextLabelToVehicle): 将 3D 文本标签附加到载具
+- [Update3DTextLabelText](Update3DTextLabelText): 更新 3D 文本标签的文本内容
+- [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): 为单个玩家创建 3D 文本标签
+- [UpdatePlayer3DTextLabelText](UpdatePlayer3DTextLabelText): 更新玩家的 3D 文本标签文本
+- [IsValidPlayer3DTextLabel](IsValidPlayer3DTextLabel): 检查玩家的 3D 文本标签是否有效

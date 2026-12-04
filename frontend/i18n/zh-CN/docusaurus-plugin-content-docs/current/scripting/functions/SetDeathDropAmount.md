@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: 设置玩家死亡时掉落的金额。
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 :::warning
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -48,4 +48,4 @@ public OnGameModeInit()
 
 ## 相关回调
 
-- [OnPlayerDeath](../callbacks/OnPlayerDeath): 当玩家死亡时调用
+- [OnPlayerDeath](../callbacks/OnPlayerDeath): 当玩家死亡时触发

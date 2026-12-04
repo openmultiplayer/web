@@ -2,7 +2,7 @@
 title: ShowPlayerNameTagForPlayer
 sidebar_label: ShowPlayerNameTagForPlayer
 description: 此函数允许你切换玩家头顶显示的玩家名称标签、生命条和护甲条的绘制。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -40,11 +40,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-需先通过[ShowNameTags](ShowNameTags)启用全局名称标签显示，此函数才能生效。建议在玩家流加载时（[OnPlayerStreamIn](../callbacks/OnPlayerStreamIn)回调）预先设置 ShowPlayerNameTagForPlayer(forplayerid, playerid, 0)。
+需先通过[ShowNameTags](ShowNameTags)启用全局名称标签显示，此函数才能生效。需要在玩家流加载时（[OnPlayerStreamIn](../callbacks/OnPlayerStreamIn)回调）预先设置 ShowPlayerNameTagForPlayer(forplayerid, playerid, 0)。
 
 :::
 
@@ -52,4 +52,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [ShowNameTags](ShowNameTags): 设置名称标签显示开关
 - [DisableNameTagLOS](DisableNameTagLOS): 禁用名称标签的视线检测
-- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 设置玩家地图标记
+- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置其他玩家的雷达标记

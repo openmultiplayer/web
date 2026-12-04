@@ -2,7 +2,7 @@
 title: SetPlayerScore
 sidebar_label: SetPlayerScore
 description: 设置玩家的分数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

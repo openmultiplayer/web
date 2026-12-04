@@ -2,7 +2,7 @@
 title: argindex
 sidebar_label: argindex
 description: 获取在--之后指定索引位置的参数名称
-tags: ["参数", "命令行参数"]
+tags: ["arguments", "args"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["参数", "命令行参数"]
 
 **true** - 参数存在，**false** - 参数不存在。
 
-## 须知
+## 值得了解
 
 独立参数同样计入索引计数。例如：
 
@@ -28,6 +28,6 @@ tags: ["参数", "命令行参数"]
 
 ## 相关函数
 
-- [argcount](argcount): 获取命令行参数数量
+- [argcount](argcount): 获取命令行参数总数
 - [argstr](argstr): 通过参数名获取字符串值
 - [argvalue](argvalue): 获取命令行参数的数值形式

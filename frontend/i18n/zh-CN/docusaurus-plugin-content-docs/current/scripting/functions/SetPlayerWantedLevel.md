@@ -2,7 +2,7 @@
 title: SetPlayerWantedLevel
 sidebar_label: SetPlayerWantedLevel
 description: 设置玩家的通缉等级（HUD下方显示6颗棕色通缉星）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

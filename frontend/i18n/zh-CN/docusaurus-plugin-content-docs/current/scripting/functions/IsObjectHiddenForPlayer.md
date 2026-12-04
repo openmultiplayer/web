@@ -2,10 +2,10 @@
 title: IsObjectHiddenForPlayer
 sidebar_label: IsObjectHiddenForPlayer
 description: 检查物体是否对指定玩家隐藏
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -51,7 +51,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -63,4 +63,4 @@ public OnPlayerSpawn(playerid)
 
 - [HideObjectForPlayer](HideObjectForPlayer): 对玩家隐藏物体
 - [ShowObjectForPlayer](ShowObjectForPlayer): 对玩家显示物体
-- [CreateObject](CreateObject): 创建新物体
+- [CreateObject](CreateObject): 创建物体

@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: 当游戏模式启动时触发此回调
-tags: []
+tags: ["gamemode"]
 ---
 
 ## 描述
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -35,7 +35,7 @@ public OnGameModeInit()
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnGameModeExit](OnGameModeExit)：当游戏模式结束时触发
 - [OnFilterScriptInit](OnFilterScriptInit)：当滤镜脚本加载时触发

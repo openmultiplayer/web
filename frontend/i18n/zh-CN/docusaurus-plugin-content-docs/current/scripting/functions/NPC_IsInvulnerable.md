@@ -2,10 +2,10 @@
 title: NPC_IsInvulnerable
 sidebar_label: NPC_IsInvulnerable
 description: 检查 NPC 是否对伤害免疫。
-tags: ["npc", "无敌", "伤害", "保护"]
+tags: ["npc", "invulnerable", "damage", "protection"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,19 +42,19 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回由`NPC_SetInvulnerable`设置的免疫状态
-- NPC 在创建时默认是脆弱的
+- NPC 在创建时默认可受伤（不处于无敌状态）
 
 ## 相关函数
 
-- [NPC_SetInvulnerable](NPC_SetInvulnerable): 设置 NPC 免疫性
+- [NPC_SetInvulnerable](NPC_SetInvulnerable): 设置 NPC 的免疫性
 - [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
 
 ## 相关回调
 
-- [../callbacks/OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用（免疫 NPC 不会调用）
-- [../callbacks/OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用（免疫 NPC 不会死亡）
+- [OnNPCTakeDamage](../callbacks/OnNPCTakeDamage): NPC 受到伤害时调用（对无敌的 NPC 不会调用）
+- [OnNPCDeath](../callbacks/OnNPCDeath): NPC 死亡时调用（无敌的 NPC 无法死亡）

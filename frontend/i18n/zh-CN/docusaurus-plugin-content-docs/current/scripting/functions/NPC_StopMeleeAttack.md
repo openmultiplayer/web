@@ -2,10 +2,10 @@
 title: NPC_StopMeleeAttack
 sidebar_label: NPC_StopMeleeAttack
 description: 停止 NPC 的近战攻击。
-tags: ["npc", "近战攻击", "战斗风格"]
+tags: ["npc", "melee", "fighting"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 这会立即停止任何正在进行的近战攻击动画
 - NPC 将回到正常姿态
@@ -51,10 +51,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_MeleeAttack](NPC_MeleeAttack): 开始近战攻击
-- [NPC_IsMeleeAttacking](NPC_IsMeleeAttacking): 检查 NPC 是否在攻击
+- [NPC_IsMeleeAttacking](NPC_IsMeleeAttacking): 检查是否正在攻击
 - [NPC_SetFightingStyle](NPC_SetFightingStyle): 设置战斗风格
 - [NPC_GetFightingStyle](NPC_GetFightingStyle): 获取战斗风格
 
 ## 相关回调
 
-- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对他人造成伤害时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

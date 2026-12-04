@@ -1,15 +1,15 @@
 ---
 title: NPC_GetVehicleSeat
 sidebar_label: NPC_GetVehicleSeat
-description: 获取 NPC 在车辆中的座位ID。
-tags: ["npc", "车辆"]
+description: 获取 NPC 在载具中的座位ID。
+tags: ["npc", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
-获取 NPC 在车辆中的座位 ID。
+获取 NPC 在载具中的座位 ID。
 
 | 参数  | 说明      |
 | ----- | --------- |
@@ -17,7 +17,7 @@ tags: ["npc", "车辆"]
 
 ## 返回值
 
-返回座位 ID，若不在车辆中则返回-1。
+返回座位 ID，若不在载具中则返回-1。
 
 ## 示例
 
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "无效的NPC。");
 
         if (NPC_GetVehicle(npcid) == INVALID_VEHICLE_ID)
-            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没在任何车辆中。", npcid);
+            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 没在任何载具中。", npcid);
 
         new seatid = NPC_GetVehicleSeat(npcid);
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 在车辆中的座位: %d", npcid, seatid);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 在载具中的座位: %d", npcid, seatid);
         return 1;
     }
     return 0;
@@ -55,17 +55,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | 后右乘客           |
 | 4+  | 乘客座位（大巴等） |
 
-## 须知
+## 值得了解
 
-- 若 NPC 未在任何车辆中则返回-1
+- 若 NPC 未在任何载具中则返回-1
 - 座位 0 始终为驾驶员座位
-- 最大座位 ID 取决于车辆模型
+- 最大座位 ID 取决于载具模型
 
 ## 相关函数
 
-- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的车辆 ID
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [NPC_RemoveFromVehicle](NPC_RemoveFromVehicle): 将 NPC 从车辆中移出
+- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的载具 ID
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [NPC_RemoveFromVehicle](NPC_RemoveFromVehicle): 将 NPC 从载具中移出
 
 ## 相关回调
 

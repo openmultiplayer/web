@@ -2,14 +2,14 @@
 title: GetServerRuleFlags
 sidebar_label: GetServerRuleFlags
 description: 获取服务器规则的标志位
-tags: ["规则"]
+tags: ["rule"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 :::warning
 
-此函数暂未实现，请勿在生产环境使用
+此函数暂未实现
 
 :::
 
@@ -41,5 +41,5 @@ public OnGameModeInit()
 
 - [AddServerRule](AddServerRule): 添加服务器规则
 - [RemoveServerRule](RemoveServerRule): 移除服务器规则
-- [IsValidServerRule](IsValidServerRule): 验证规则有效性
+- [IsValidServerRule](IsValidServerRule): 验证服务器规则有效性
 - [SetServerRuleFlags](SetServerRuleFlags): 设置服务器规则标志位

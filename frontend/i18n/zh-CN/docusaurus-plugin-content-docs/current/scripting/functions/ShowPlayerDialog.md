@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: 向玩家显示同步对话框（同一时间只能显示一个）。
-tags: ["玩家", "对话框"]
+tags: ["player", "dialog"]
 ---
 
 ## 描述
@@ -18,7 +18,7 @@ tags: ["玩家", "对话框"]
 | const body[]       | 对话框主体文本。使用\n 换行，\t 进行制表                                                    |
 | const button1[]    | 左侧按钮文本                                                                                |
 | const button2[]    | 右侧按钮文本。留空（""）可隐藏此按钮                                                        |
-| OPEN_MP_TAGS:...   | 任意数量的可变参数                                                                          |
+| OPEN_MP_TAGS:...   | 任意标签、任意数量的参数                                                                    |
 
 ## 返回值
 
@@ -65,7 +65,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "购买武器",
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "购买武器", "武器\t价格\t弹药\n沙鹰\t$5000\t100\n短管霰弹枪\t$5000\t100\n手枪\t$1000\t50", "选择", "取消");
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -79,8 +79,8 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "购买
 
 - [GetPlayerDialogID](GetPlayerDialogID): 获取玩家当前显示的对话框 ID
 - [GetPlayerDialogData](GetPlayerDialogData): 获取玩家当前对话框数据
-- [HidePlayerDialog](HidePlayerDialog): 隐藏玩家当前显示的对话框
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为玩家显示文本绘图
+- [HidePlayerDialog](HidePlayerDialog): 隐藏玩家当前对话框
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
 
 ## 相关回调
 

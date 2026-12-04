@@ -2,10 +2,10 @@
 title: IsBanned
 sidebar_label: IsBanned
 description: 检查指定IP地址是否被封禁
-tags: ["IP地址"]
+tags: ["ip address"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -29,7 +29,7 @@ if (IsBanned("255.255.255.255"))
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -39,9 +39,9 @@ if (IsBanned("255.255.255.255"))
 
 ## 相关函数
 
-- [BlockIpAddress](BlockIpAddress): 禁止指定 IP 地址在设定时间内连接服务器
-- [UnBlockIpAddress](UnBlockIpAddress): 解除已封禁的 IP 地址
+- [BlockIpAddress](BlockIpAddress): 阻止指定IP地址在指定时间内连接服务器
+- [UnBlockIpAddress](UnBlockIpAddress): 解除先前被阻止的 IP 地址
 - [Ban](Ban): 封禁指定玩家
-- [BanEx](BanEx): 使用自定义原因封禁玩家
-- [Kick](Kick): 踢出指定玩家
+- [BanEx](BanEx): 封禁玩家并指定原因
+- [Kick](Kick): 踢出服务器
 - [ClearBanList](ClearBanList): 清空封禁列表

@@ -2,10 +2,10 @@
 title: GetPlayer3DTextLabelDrawDistance
 sidebar_label: GetPlayer3DTextLabelDrawDistance
 description: 获取玩家3D文本标签的绘制距离
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

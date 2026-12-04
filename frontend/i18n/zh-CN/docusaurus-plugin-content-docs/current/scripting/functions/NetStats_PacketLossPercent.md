@@ -2,7 +2,7 @@
 title: NetStats_PacketLossPercent
 sidebar_label: NetStats_PacketLossPercent
 description: 获取玩家网络丢包百分比
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述
@@ -32,11 +32,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-当前此函数的返回值可能存在偏差，实际结果与客户端显示数据存在差异。建议使用以下更精确的替代方案：
+当前此函数的返回值可能存在偏差，实际结果与客户端显示数据存在差异，因此不应将其用于丢包自动踢人判定。建议使用以下更精确的替代方案：
 
 ```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
@@ -79,10 +79,10 @@ stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 - [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络统计数据并存入字符串
 - [GetNetworkStats](GetNetworkStats): 获取服务器网络统计数据并存入字符串
 - [NetStats_GetConnectedTime](NetStats_GetConnectedTime): 获取玩家持续连接时间
-- [NetStats_MessagesReceived](NetStats_MessagesReceived): 获取服务器接收的消息总数
-- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器接收的字节总数
-- [NetStats_MessagesSent](NetStats_MessagesSent): 获取服务器发送的消息总数
-- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送的字节总数
-- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取每秒接收的消息数量
+- [NetStats_MessagesReceived](NetStats_MessagesReceived): 获取服务器从玩家接收的网络消息数量
+- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器从玩家接收的数据量（以字节为单位）
+- [NetStats_MessagesSent](NetStats_MessagesSent): 获取服务器发送给玩家的网络消息数量
+- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送给玩家的数据量（以字节为单位）
+- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取服务器每秒从玩家接收的消息数量
 - [NetStats_ConnectionStatus](NetStats_ConnectionStatus): 获取玩家连接状态
 - [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家 IP 地址与端口号

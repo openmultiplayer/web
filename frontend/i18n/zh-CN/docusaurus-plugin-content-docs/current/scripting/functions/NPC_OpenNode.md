@@ -2,10 +2,10 @@
 title: NPC_OpenNode
 sidebar_label: NPC_OpenNode
 description: 打开 NPC 节点供使用。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 节点 ID 范围为 0 到 63
 - 节点必须先打开才能供 NPC 用于导航

@@ -2,10 +2,10 @@
 title: NPC_SetHealth
 sidebar_label: NPC_SetHealth
 description: 设置 NPC 的生命值。
-tags: ["npc", "生命值"]
+tags: ["npc", "health"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 生命值通常范围从 0.0 到 100.0，但可以设置更高
 - 将生命值设置为 0.0 会杀死 NPC
@@ -56,10 +56,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
-- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 护甲
+- [NPC_SetArmour](NPC_SetArmour): 设置 NPC 的护甲
 - [NPC_GetArmour](NPC_GetArmour): 获取 NPC 护甲
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
-- [NPC_SetInvulnerable](NPC_SetInvulnerable): 使 NPC 无敌
+- [NPC_SetInvulnerable](NPC_SetInvulnerable): 设置 NPC 的免疫性
 
 ## 相关回调
 

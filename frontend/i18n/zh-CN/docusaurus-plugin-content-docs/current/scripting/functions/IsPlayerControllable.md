@@ -2,10 +2,10 @@
 title: IsPlayerControllable
 sidebar_label: IsPlayerControllable
 description: 检查玩家是否可被控制
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -18,7 +18,7 @@ tags: ["玩家"]
 ## 返回值
 
 **true** - 玩家可控制  
-**false** - 玩家不可控制（如被冻结状态）
+**false** - 玩家不可控制
 
 ## 示例
 
@@ -37,4 +37,4 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [TogglePlayerControllable](TogglePlayerControllable): 切换玩家控制状态（同时禁用视角移动）
+- [TogglePlayerControllable](TogglePlayerControllable): 切换玩家是否可以控制自己的角色（不可控制时玩家也无法移动视角）

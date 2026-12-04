@@ -2,10 +2,10 @@
 title: SetObjectMoveSpeed
 sidebar_label: SetObjectMoveSpeed
 description: 设置物体的移动速度。
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,6 +34,6 @@ SetObjectMoveSpeed(objectid, 1.5);
 
 ## 相关函数
 
-- [MoveObject](MoveObject): 将物体以指定速度移动到新位置
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [GetObjectMoveSpeed](GetObjectMoveSpeed): 获取物体的移动速度
-- [SetPlayerObjectMoveSpeed](SetPlayerObjectMoveSpeed): 设置玩家专属物体的移动速度
+- [SetPlayerObjectMoveSpeed](SetPlayerObjectMoveSpeed): 设置玩家物体的移动速度

@@ -2,10 +2,10 @@
 title: GetPlayerZAim
 sidebar_label: GetPlayerZAim
 description: 获取玩家的Z轴瞄准角度
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -29,4 +29,4 @@ SendClientMessage(playerid, -1, "Z轴瞄准角度 = %f", zAim);
 
 ## 相关函数
 
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角三维坐标
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置

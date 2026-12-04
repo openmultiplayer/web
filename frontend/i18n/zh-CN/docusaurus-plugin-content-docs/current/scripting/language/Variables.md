@@ -2,6 +2,7 @@
 title: "基础：变量"
 sidebar_label: "基础：变量"
 description: Pawn语言变量入门指南
+tags: ["pawn", "language"]
 ---
 
 ## 变量
