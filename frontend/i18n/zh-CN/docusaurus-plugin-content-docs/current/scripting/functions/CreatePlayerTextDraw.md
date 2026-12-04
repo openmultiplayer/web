@@ -56,9 +56,7 @@ public OnPlayerConnect(playerid)
 
 :::warning
 
-已知限制：
-
-- 键盘按键映射代码（如 `~k~~VEHICLE_ENTER_EXIT~`）在超过 255 个字符后将失效
+**已知限制**：键盘按键映射代码（如 `~k~~VEHICLE_ENTER_EXIT~`）在超过 255 个字符后将失效
 
 :::
 

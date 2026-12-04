@@ -9,9 +9,9 @@ tags: ["player", "camera"]
 
 将玩家的视角附加到玩家物体上。玩家在视角附加期间仍可自由操控视角，可与 [MovePlayerObject](MovePlayerObject) 及 [AttachPlayerObjectToVehicle](AttachPlayerObjectToVehicle) 配合使用。
 
-| 参数           | 说明                          |
-| -------------- | ----------------------------- |
-| playerid       | 需要附加视角的玩家 ID         |
+| 参数           | 说明                    |
+| -------------- | ----------------------- |
+| playerid       | 需要附加视角的玩家 ID   |
 | playerobjectid | 要附加视角的玩家物体 ID |
 
 ## 返回值

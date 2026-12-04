@@ -17,17 +17,17 @@ With that being said there are excellent sites and forums dedicated to teaching 
 
 These sites have excellent tutorials to learn from:
 
-cprogramming.com
+[cprogramming.com](https://www.cprogramming.com/)
 
-cplusplus.com
+[cplusplus.com](https://cplusplus.com/)
 
-learncpp.com
+[learncpp.com](https://www.learncpp.com/)
 
 If you get stuck on a C/++ issue you can use one of these forums to ask for assistance:
 
-dreamincode.net
+[dreamincode.net](https://web.archive.org/web/20220105235917/https://www.dreamincode.net/) (archived)
 
-stackoverflow.com
+[stackoverflow.com](https://stackoverflow.com/)
 
 ## FAQ
 

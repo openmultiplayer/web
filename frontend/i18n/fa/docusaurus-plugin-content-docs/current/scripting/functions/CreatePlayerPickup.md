@@ -57,9 +57,7 @@ public OnPlayerConnect(playerid)
 
 :::warning
 
-**باگ‌های شناخته شده:**
-
-- پیکاپ‌هایی که X یا Y آن‌ها کمتر از 4096.0- یا بیشتر از 4096.0 باشد، نمایش داده نمی‌شوند و [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup) را هم فعال نمی‌کنند.
+**باگ‌های شناخته شده:** پیکاپ‌هایی که X یا Y آن‌ها کمتر از 4096.0- یا بیشتر از 4096.0 باشد، نمایش داده نمی‌شوند و [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup) را هم فعال نمی‌کنند.
 
 :::
 

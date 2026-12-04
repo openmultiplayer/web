@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- 所有坐标参数都通过引用传递且会被修改。
+所有坐标参数都通过引用传递且会被修改。
 
 :::
 

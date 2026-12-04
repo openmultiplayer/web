@@ -29,7 +29,7 @@ deleteproperty(0, "", 123984334);
 
 :::tip
 
-It is recommended to use the PVars/SVars or GVar plugin instead of these natives for being very slow.
+It is recommended to use the [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) or [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) instead of these natives for being very slow.
 
 :::
 

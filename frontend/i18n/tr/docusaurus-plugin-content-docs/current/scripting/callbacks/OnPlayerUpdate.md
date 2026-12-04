@@ -26,14 +26,14 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 ```pawn
 public OnPlayerUpdate(playerid)
 {
-    new iCurWeap = GetPlayerWeapon(playerid); // Oyuncunun eline aldığı silahı kontrol etmek için değişken oluşturuyoruz.
+    new iCurWeap = GetPlayerWeapon(playerid); // Oyuncunun eline aldığı silahı kontrol etmek için değişken oluşturuyoruz
     if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Son güncellemeden bu yana silah değiştirdiyse...
     {
-        // OnPlayerChangeWeapon adlı fonksiyonu çağıralım.
+        // OnPlayerChangeWeapon adlı fonksiyonu çağıralım
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
-        SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);// Silah değişkenini güncelleyelim.
+        SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);// Silah değişkenini güncelleyelim
     }
-    return 1; // Bu güncellemeyi diğer oyunculara gönderin.
+    return 1; // Bu güncellemeyi diğer oyunculara gönderin
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -60,16 +60,16 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Can kazanıp kazanmadığını kontrol edelim, anti-sağlık hilesi? ;)
+        // Can kazanıp kazanmadığını kontrol edelim
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
             // Oyuncu can kazanmış! D-d-dostum bu adam bir Hile mi?
-            // Bu manyak herife kendi senaryolarını yazıp, istediğin şeyleri yapabilirsin.
+            // Bu manyak herife kendi senaryolarını yazıp, istediğin şeyleri yapabilirsin
         }
         else
         {
-            // Oyuncu can kazanmamış.
+            // Oyuncu can kazanmamış
         }
 
         SetPVarFloat(playerid, "faPlayerHealth", fHealth);

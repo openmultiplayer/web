@@ -15,16 +15,16 @@ Ova funkcija je dodana u SA-MP 0.3a i ne radi u nižim verzijama!
 
 Kreira 3D Text Label na određenoj lokaciji u svijetu.
 
-| Ime          | Deskripcija                                                                |
-| ------------ | -------------------------------------------------------------------------- |
-| text[]       | Početni tekstualni niz.                                                    |
-| color        | Boja texta, kao cjelobrojni ili hexadcimalni u **RGBA** formatu            |
-| x            | X-Kordinata                                                                |
-| y            | Y-Kordinata                                                                |
-| z            | Z-Kordinata                                                                |
-| DrawDistance | Udaljenost od mjesta na kojem možete vidjeti 3D text Label                 |
-| VirtualWorld | Virtualni svijet u kojem je moguće vidjeti 3d Text                         |
-| testLOS      | 0/1 Testirajte vidokrug tako da se ovaj tekst ne može vidjeti kroz objekte |
+| Ime                | Deskripcija                                                                |
+| ------------------ | -------------------------------------------------------------------------- |
+| text[]             | Početni tekstualni niz.                                                    |
+| color              | Boja texta, kao cjelobrojni ili hexadcimalni u **RGBA** formatu            |
+| Float:x            | X-Kordinata                                                                |
+| Float:y            | Y-Kordinata                                                                |
+| Float:z            | Z-Kordinata                                                                |
+| Float:DrawDistance | Udaljenost od mjesta na kojem možete vidjeti 3D text Label                 |
+| VirtualWorld       | Virtualni svijet u kojem je moguće vidjeti 3d Text                         |
+| bool:testLOS       | 0/1 Testirajte vidokrug tako da se ovaj tekst ne može vidjeti kroz objekte |
 
 ## Returns
 

@@ -50,7 +50,7 @@ setproperty(.value = 123984334, .string = ":)");
 
 :::tip
 
-توصیه می‌شه به جای این native ها از PVars/SVars یا پلاگین GVar استفاده کنی چون خیلی کند هستن.
+توصیه می‌شه به جای این native ها از PVars/SVars یا [پلاگین GVar](https://github.com/samp-incognito/samp-gvar-plugin) استفاده کنی چون خیلی کند هستن.
 
 :::
 

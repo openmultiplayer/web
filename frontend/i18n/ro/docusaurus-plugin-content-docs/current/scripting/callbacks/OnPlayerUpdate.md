@@ -33,7 +33,7 @@ public OnPlayerUpdate(playerid)
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Actualizează variabila armă
     }
-    return 1; // Trimite această actualizare altor jucători.
+    return 1; // Trimite această actualizare altor jucători
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -60,8 +60,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Sănătatea jucătorului s-a schimbat de la ultima actualizare -> server, așa că, evident, acesta este lucrul actualizat.
-        // Să facem verificări suplimentare să vedem dacă și-a pierdut sau a câștigat sănătatea, trișare anti-sănătate? ;)
+        // Sănătatea jucătorului s-a schimbat de la ultima actualizare -> server, așa că, evident, acesta este lucrul actualizat
+        // Să facem verificări suplimentare să vedem dacă și-a pierdut sau a câștigat sănătatea
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

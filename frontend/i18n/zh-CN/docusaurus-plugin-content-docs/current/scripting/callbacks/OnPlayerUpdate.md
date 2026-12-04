@@ -69,7 +69,7 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // 检测生命值变化，可用于反作弊检测
+        // 检测生命值变化
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
             /* 生命值增加了！作弊？请在此编写你自己的脚本，查明玩家是如何增加生命值的！ */

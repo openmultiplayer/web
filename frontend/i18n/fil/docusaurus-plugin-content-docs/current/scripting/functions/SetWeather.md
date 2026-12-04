@@ -32,7 +32,7 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 :::note
 
 - Kung pinagana ang TogglePlayerClock, dahan-dahang magbabago ang panahon sa paglipas ng panahon, sa halip na agad na magbago.
-- Mayroon lamang valid na 21 weather ID sa laro (0 - 20), gayunpaman ang laro ay walang anumang anyo ng range check.
+- Mayroon lamang valid na 23 weather ID sa laro (0 - 22), gayunpaman ang laro ay walang anumang anyo ng range check.
 
 :::
 

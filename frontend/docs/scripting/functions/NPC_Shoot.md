@@ -17,13 +17,13 @@ Makes an NPC fire a weapon shot.
 | weapon              | The weapon ID to use for shooting                         |
 | hitId               | The ID of the target entity being shot                    |
 | hitType             | The type of entity being hit (player, NPC, vehicle, etc.) |
-| endPointX           | X coordinate of the bullet end point                      |
-| endPointY           | Y coordinate of the bullet end point                      |
-| endPointZ           | Z coordinate of the bullet end point                      |
-| offsetX             | X offset from the hit point                               |
-| offsetY             | Y offset from the hit point                               |
-| offsetZ             | Z offset from the hit point                               |
-| isHit               | Whether the shot actually hits the target                 |
+| Float:endPointX     | X coordinate of the bullet end point                      |
+| Float:endPointY     | Y coordinate of the bullet end point                      |
+| Float:endPointZ     | Z coordinate of the bullet end point                      |
+| Float:offsetX       | X offset from the hit point                               |
+| Float:offsetY       | Y offset from the hit point                               |
+| Float:offsetZ       | Z offset from the hit point                               |
+| bool:isHit          | Whether the shot actually hits the target                 |
 | checkInBetweenFlags | Entity check flags (default: NPC_ENTITY_CHECK_ALL)        |
 
 ## Returns

@@ -29,7 +29,7 @@ deleteproperty(0, "", 123984334);
 
 :::tip
 
-Preporučljivo je da koristite PVars/SVars ili GVar plugin umjesto ovih native-a zbog njihove brzine (spori su).
+Preporučljivo je da koristite PVars/SVars ili [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) umjesto ovih native-a zbog njihove brzine (spori su).
 
 :::
 

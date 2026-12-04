@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 :::note
 
 - Se [TogglePlayerClock](TogglePlayerClock) estiver ativado, o clima mudará lentamente com o tempo, em vez de mudar instantaneamente.
-- Existem apenas 21 climas IDs válidos no jogo (0 - 20), porém o jogo não possui nenhuma forma de verificação de alcance.
+- Existem apenas 23 climas IDs válidos no jogo (0 - 22), porém o jogo não possui nenhuma forma de verificação de alcance.
 
 :::
 

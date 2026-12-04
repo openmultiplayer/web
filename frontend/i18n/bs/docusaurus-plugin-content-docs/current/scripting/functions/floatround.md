@@ -11,7 +11,7 @@ Zaokružite broj s pomičnom zarezom na cijelu vrijednost.
 
 | Ime                                  | Deskripcija                       |
 | ------------------------------------ | --------------------------------- |
-| value                                | Vrijednost koju treba zaokružiti. |
+| Float:value                          | Vrijednost koju treba zaokružiti. |
 | [mode](../resources/floatroundmodes) | Režim plutanja koji se koristi.   |
 
 ## Returns

@@ -1034,16 +1034,14 @@ Você não pode, no entanto, mudar isso para (`-`), mas qualquer outra coisa é 
 
 Esta parte aqui não tem absolutamente nada a ver com sequências de escape, mas é usada na formatação de textdraws e gametext, é melhor colocá-la aqui do que em qualquer outro lugar;
 
-| Código | Descrição                                                                                                                          |
-| ------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `~u~`  | Seta para cima (cinza)                                                                                                             |
-| `~d~`  | Seta para baixo (cinza)                                                                                                            |
-| `~<~`  | Seta para esquerda (cinza)                                                                                                         |
-| `~>~`  | Seta para a direita (cinza)                                                                                                        |
-| `]`    | Exibe um símbolo `*` (somente nos estilos de texto 3, 4 e 5)                                                                       |
-| `~k~`  | mapeamento de teclas do teclado (por exemplo, `~k~~VEHICLE_TURRETLEFT~` e `~k~~PED_FIREWEAPON~`). Procure aqui uma lista de chaves |
-
-mapeamento de teclas do teclado (por exemplo, `~k~~VEHICLE_TURRETLEFT~` e `~k~~PED_FIREWEAPON~`). Procure aqui uma lista de chaves
+| Código | Descrição                                                                                                                                                    |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `~u~`  | Seta para cima (cinza)                                                                                                                                       |
+| `~d~`  | Seta para baixo (cinza)                                                                                                                                      |
+| `~<~`  | Seta para esquerda (cinza)                                                                                                                                   |
+| `~>~`  | Seta para a direita (cinza)                                                                                                                                  |
+| `]`    | Exibe um símbolo `*` (somente nos estilos de texto 3, 4 e 5)                                                                                                 |
+| `~k~`  | mapeamento de teclas do teclado (por exemplo, `~k~~VEHICLE_TURRETLEFT~` e `~k~~PED_FIREWEAPON~`). Consulte a [lista de teclas](../scripting/resources/keys). |
 
 ### Especificador de formato
 

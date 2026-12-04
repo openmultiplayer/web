@@ -17,17 +17,17 @@ tags: ["tutorial", "plugin"]
 
 这些网站有很棒的教程供学习：
 
-cprogramming.com
+[cprogramming.com](https://www.cprogramming.com/)
 
-cplusplus.com
+[cplusplus.com](https://cplusplus.com/)
 
-learncpp.com
+[learncpp.com](https://www.learncpp.com/)
 
 如果你在 C/++问题上遇到困难, 你可以在以下论坛寻求帮助：
 
-dreamincode.net
+[dreamincode.net](https://web.archive.org/web/20220105235917/https://www.dreamincode.net/)（存档）
 
-stackoverflow.com
+[stackoverflow.com](https://stackoverflow.com/)
 
 ## 常见问题
 

@@ -59,8 +59,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // La salud del jugador cambió desde la última actualización con el servidor, así que obviamente eso es lo actualizado.
-        // Hagamos mas comprobaciones para ver si aumentó o disminuyó de salud, anti-health cheat? ;)
+        // La salud del jugador cambió desde la última actualización con el servidor, así que obviamente eso es lo actualizado
+        // Hagamos mas comprobaciones para ver si aumentó o disminuyó de salud
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

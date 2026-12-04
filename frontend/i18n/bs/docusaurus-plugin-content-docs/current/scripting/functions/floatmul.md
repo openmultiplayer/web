@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 Množi dva floata jedni s drugima.
 
-| Ime   | Deskripcija                         |
-| ----- | ----------------------------------- |
-| oper1 | Prvi Float.                         |
-| oper2 | Drugi Float, s kojim se prvi množi. |
+| Ime         | Deskripcija                         |
+| ----------- | ----------------------------------- |
+| Float:oper1 | Prvi Float.                         |
+| Float:oper2 | Drugi Float, s kojim se prvi množi. |
 
 ## Returns
 

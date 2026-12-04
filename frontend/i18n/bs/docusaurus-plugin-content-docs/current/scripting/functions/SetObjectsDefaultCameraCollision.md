@@ -17,9 +17,9 @@ Omogućuje da se sudari kamere s novostvorenim objektima onemoguće prema zadani
 
 ## Returnovi
 
-Zabilješka
+**1**: Funkcija uspješno izvršena.
 
-Ova funkcija utječe samo na kolizije kamere objekata stvorenih NAKON njezine upotrebe - ne mijenja kolizije kamera postojećih objekata.
+**0**: Funkcija neuspješno izvršena.
 
 ## Primjeri
 

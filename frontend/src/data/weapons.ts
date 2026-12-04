@@ -457,7 +457,7 @@ export const WEAPONS: Weapon[] = [
     slot: 12,
     model: 364,
     notes:
-      "Given automatically when players throw a satchel charge (see ID 39) (omit from anti-cheat checks). It also detonates bombs thrown by other players",
+      "Given automatically when players throw a satchel charge (see ID 39). It also detonates bombs thrown by other players",
   },
   {
     id: 41,
@@ -495,7 +495,7 @@ export const WEAPONS: Weapon[] = [
     clip: "36",
     interchangeable: "No",
     notes:
-      "Saves photos to player's gallery if enabled via pause menu (My Documents\\GTA San Andreas User Files\\Gallery)",
+      "Saves photos to player's gallery if enabled via pause menu (`My Documents\GTA San Andreas User Files\Gallery`)",
   },
   {
     id: 44,
@@ -783,7 +783,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "40": {
       "name": "起爆器",
-      "notes": "玩家投掷遥控炸弹时自动获得（反作弊检查应忽略）。也可引爆其他玩家投掷的炸弹"
+      "notes": "玩家投掷遥控炸弹时自动获得。也可引爆其他玩家投掷的炸弹"
     },
     "41": {
       "name": "喷漆罐",
@@ -797,7 +797,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "43": {
       "name": "相机",
-      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：我的文档\\GTA San Andreas User Files\\Gallery）",
+      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：`我的文档\\GTA San Andreas User Files\\Gallery`）",
       "clip": "36"
     },
     "44": {

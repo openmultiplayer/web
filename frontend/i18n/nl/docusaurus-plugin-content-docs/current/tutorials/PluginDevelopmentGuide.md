@@ -62,7 +62,7 @@ Voorbeeld-exports skeleton zie originele guide; hieronder beknopte highlights.
 
 ## Invoke (natives uit plugin aanroepen)
 
-Het “Invoke”-mechanisme kan SA-MP-natives aanroepen vanuit je plugin. Je houdt een lijst AMX-instances bij, vraagt adressen op en roept `callNative` met juiste specifiers (`i`, `f`, `s`, `v`, `p`). Zie bron van Invoke voor complete setup.
+Het “Invoke”-mechanisme kan SA-MP-natives aanroepen vanuit je plugin. Je houdt een lijst AMX-instances bij, vraagt adressen op en roept `callNative` met juiste specifiers (`i`, `f`, `s`, `v`, `p`). Zie [bron van Invoke](https://github.com/Dystans/SA-MP_Invoke_2.0) voor complete setup.
 
 ## Notities
 

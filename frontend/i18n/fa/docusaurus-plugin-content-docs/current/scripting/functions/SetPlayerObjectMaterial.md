@@ -15,7 +15,7 @@ texture یک player-object رو با texture از مدل دیگه‌ای توی 
 | objectid               | آیدی object ای که قراره texture اش جایگزین بشه                                                                                            |
 | materialIndex          | اندکس material روی object که قراره تغییر کنه (0 تا 15)                                                                                    |
 | modelid                | آیدی مدلی که texture جایگزین روش قرار داره. از 0 برای alpha استفاده کن. از -1 برای تغییر رنگ material بدون تغییر texture موجود استفاده کن |
-| const textureLibrary[] | اسم فایل txd که شامل texture جایگزین هست (از "none" استفاده کن اگه نیاز نیست)                                                             |
+| const textureLibrary[] | اسم [فایل txd](https://models.open.mp/?cat=textures) که شامل texture جایگزین هست (از "none" استفاده کن اگه نیاز نیست)                     |
 | const textureName[]    | اسم [بافتی](https://models.open.mp/?cat=textures) که قراره به عنوان جایگزین استفاده بشه (از "none" استفاده کن اگه نیاز نیست)              |
 | materialColour         | رنگ object که قراره تنظیم بشه، به عنوان عدد صحیح یا hex با **فرمت ARGB**. استفاده از **0** رنگ material موجود رو نگه می‌داره               |
 

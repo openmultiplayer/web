@@ -15,7 +15,7 @@ Define a velocidade do veículo ferroviário de um NPC.
 | Nome | Descrição |
 | ----- | ---------------------- |
 | npcid | O ID do NPC |
-| speed | A velocidade do trem a ser definida |
+| Float:speed | A velocidade do trem a ser definida |
 
 ## Retornos
 

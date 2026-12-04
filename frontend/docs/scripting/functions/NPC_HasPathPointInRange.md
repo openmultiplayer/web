@@ -11,13 +11,13 @@ tags: ["npc", "path"]
 
 Checks if a path has any point within the specified range from given coordinates.
 
-| Name   | Description                                |
-| ------ | ------------------------------------------ |
-| pathId | The ID of the path to check                |
-| x      | The X coordinate of the center position    |
-| y      | The Y coordinate of the center position    |
-| z      | The Z coordinate of the center position    |
-| radius | The radius to check for path points within |
+| Name         | Description                                |
+| ------------ | ------------------------------------------ |
+| pathId       | The ID of the path to check                |
+| Float:x      | The X coordinate of the center position    |
+| Float:y      | The Y coordinate of the center position    |
+| Float:z      | The Z coordinate of the center position    |
+| Float:radius | The radius to check for path points within |
 
 ## Returns
 

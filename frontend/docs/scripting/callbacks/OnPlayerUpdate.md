@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Update the weapon variable
     }
-    return 1; // Send this update to other players.
+    return 1; // Send this update to other players
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -69,8 +69,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Player health has changed since the last update -> server, so obviously thats the thing updated.
-        // Lets do further checks see if he's lost or gained health, anti-health cheat? ;)
+        // Player health has changed since the last update -> server, so obviously thats the thing updated
+        // Lets do further checks see if he's lost or gained health
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {

@@ -15,9 +15,9 @@ Obtém a posição do ponto atual em um nó NPC.
 | Nome | Descrição |
 | ------ | ---------------------------------- |
 | nodeid | O ID do nó |
-| &x | Variável para armazenar a coordenada X |
-| &y | Variável para armazenar a coordenada Y |
-| &z | Variável para armazenar a coordenada Z |
+| &Float:x | Variável para armazenar a coordenada X |
+| &Float:y | Variável para armazenar a coordenada Y |
+| &Float:z | Variável para armazenar a coordenada Z |
 
 ## Retornos
 

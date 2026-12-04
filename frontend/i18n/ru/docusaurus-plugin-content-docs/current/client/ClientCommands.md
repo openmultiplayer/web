@@ -1,6 +1,6 @@
 ---
-title: "Клиентские комманды"
-sidebar_label: "Клиентские комманды"
+title: "Клиентские команды"
+sidebar_label: "Клиентские команды"
 description: Список всех клиентских команд.
 tags: ["client", "commands"]
 ---

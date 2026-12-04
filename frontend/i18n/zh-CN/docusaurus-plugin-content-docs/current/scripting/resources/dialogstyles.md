@@ -143,7 +143,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_INPUT**
+功能类似 **DIALOG_STYLE_INPUT**
 
 :::
 
@@ -185,7 +185,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_LIST**
+功能类似 **DIALOG_STYLE_LIST**
 
 :::
 
@@ -230,7 +230,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_LIST**
+功能类似 **DIALOG_STYLE_LIST**
 
 :::
 

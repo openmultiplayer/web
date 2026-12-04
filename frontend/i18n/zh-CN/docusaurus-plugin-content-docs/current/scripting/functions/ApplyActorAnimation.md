@@ -16,7 +16,7 @@ tags: ["actor", "animation"]
 | actorid                  | 要应用动画的演员 ID                                                                                    |
 | const animationLibrary[] | [动画资源库](../resources/animations)                                                                  |
 | const animationName[]    | [动画](../resources/animations)名称（需在指定资源库中存在）                                            |
-| float:delta              | 动画播放速度（建议使用 4.1）                                                                           |
+| Float:delta              | 动画播放速度（建议使用 4.1）                                                                           |
 | bool:loop                | 是否循环播放：**true** 循环播放，**false** 单次播放                                                    |
 | bool:lockX               | X 轴位置锁定：**false** 在动画结束后恢复原始 X 坐标（适用于移动类动画），**true** 保持动画结束时的位置 |
 | bool:lockY               | Y 轴位置锁定（参数设置应与 lockX 保持一致）                                                            |

@@ -13,9 +13,9 @@ Anexa uma Text Label 3D a um veículo específico.
 | ------------- | ---------------------------------------------------------------------------- |
 | Text3D:textid | O ID da 3D text label a ser anexada.                                         |
 | vehicleid     | O ID do veículo ao qual deseja anexar a 3D text label.                       |
-| OffsetX       | O deslocamento (offset) da coordenada X do veículo (O veículo é 0.0,0.0,0.0) |
-| OffsetY       | O deslocamento (offset) da coordenada Y do veículo (O veículo é 0.0,0.0,0.0) |
-| OffsetZ       | O deslocamento (offset) da coordenada Z do veículo (O veículo é 0.0,0.0,0.0) |
+| Float:OffsetX | O deslocamento (offset) da coordenada X do veículo (O veículo é 0.0,0.0,0.0) |
+| Float:OffsetY | O deslocamento (offset) da coordenada Y do veículo (O veículo é 0.0,0.0,0.0) |
+| Float:OffsetZ | O deslocamento (offset) da coordenada Z do veículo (O veículo é 0.0,0.0,0.0) |
 
 ## Retorno
 

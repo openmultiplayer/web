@@ -11,14 +11,14 @@ tags: ["npc", "path"]
 
 Gets the coordinates and stop range of a specific point in an NPC path.
 
-| Name        | Description                              |
-| ----------- | ---------------------------------------- |
-| pathid      | The ID of the path                       |
-| point_index | The index of the point (starting from 0) |
-| &x          | Variable to store the X coordinate       |
-| &y          | Variable to store the Y coordinate       |
-| &z          | Variable to store the Z coordinate       |
-| &stopRange  | Variable to store the stop range         |
+| Name             | Description                              |
+| ---------------- | ---------------------------------------- |
+| pathid           | The ID of the path                       |
+| point_index      | The index of the point (starting from 0) |
+| &Float:x         | Variable to store the X coordinate       |
+| &Float:y         | Variable to store the Y coordinate       |
+| &Float:z         | Variable to store the Z coordinate       |
+| &Float:stopRange | Variable to store the stop range         |
 
 ## Returns
 

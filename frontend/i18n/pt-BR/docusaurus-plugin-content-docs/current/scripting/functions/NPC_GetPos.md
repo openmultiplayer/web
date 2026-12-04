@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- Todos os parâmetros de coordenadas são passados por referência e serão modificados.
+Todos os parâmetros de coordenadas são passados por referência e serão modificados.
 
 :::
 

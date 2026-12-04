@@ -15,9 +15,9 @@ Bu fonksiyon, oyuncu ateş ettiğinde çağrılır. Bu fonksiyon ateşli silahla
 | weaponid  | Ateşlenen silahın [silah ID'leri](../resources/weaponids) ID'si.                            |
 | hittype   | Oyuncunun vuruş türü. [türler](../resources/bullethittypes). (oyuncu, obje veya araç gibi). |
 | hitid     | Vurulan oyuncunun, objenin veya aracın ID'si.                                               |
-| fX        | Ateşlenen merminin gittiği X koordinatı.                                                    |
-| fY        | Ateşlenen merminin gittiği Y koordinatı.                                                    |
-| fZ        | Ateşlenen merminin gittiği Z koordinatı.                                                    |
+| Float:fX  | Ateşlenen merminin gittiği X koordinatı.                                                    |
+| Float:fY  | Ateşlenen merminin gittiği Y koordinatı.                                                    |
+| Float:fZ  | Ateşlenen merminin gittiği Z koordinatı.                                                    |
 
 ## Çalışınca Vereceği Sonuçlar
 

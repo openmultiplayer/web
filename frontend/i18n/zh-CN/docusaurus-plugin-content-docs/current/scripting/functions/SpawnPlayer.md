@@ -37,9 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-**已知问题：**
-
-- 若玩家在载具中被生成，玩家会被杀死，随后重生时手持瓶子（该问题已在 open.mp 修复）。
+**已知问题**：若玩家处于载具中执行生成，会导致玩家手持瓶子异常（该问题已在 open.mp 修复）
 
 :::
 

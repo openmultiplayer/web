@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- 所有速度参数都通过引用传递，将被修改
+所有速度参数都通过引用传递，将被修改
 
 :::
 

@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Ажурирај променљиву за оружје
     }
-    return 1; // Пошаљите ово ажурирање другим играчима.
+    return 1; // Пошаљите ово ажурирање другим играчима
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -67,8 +67,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Здравље играча је промењено од последњег ажурирања -> серверу, тако да је очигледно то оно што је ажурирано.
-        // Направимо даље провере да видимо да ли је изгубио или добио здравље, анти-чеат на здравље? ;
+        // Здравље играча је промењено од последњег ажурирања -> серверу, тако да је очигледно то оно што је ажурирано
+        // Направимо даље провере да видимо да ли је изгубио или добио здравље
 
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))

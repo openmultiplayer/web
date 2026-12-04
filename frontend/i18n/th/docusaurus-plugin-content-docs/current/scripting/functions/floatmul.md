@@ -9,10 +9,10 @@ tags: ["math", "floating-point"]
 
 Multiplies two floats with each other.
 
-| Name  | Description                                       |
-| ----- | ------------------------------------------------- |
-| oper1 | First Float.                                      |
-| oper2 | Second Float, the first one gets multiplied with. |
+| Name        | Description                                       |
+| ----------- | ------------------------------------------------- |
+| Float:oper1 | First Float.                                      |
+| Float:oper2 | Second Float, the first one gets multiplied with. |
 
 ## ส่งคืน
 

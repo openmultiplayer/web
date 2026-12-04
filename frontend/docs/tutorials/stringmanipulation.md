@@ -1128,16 +1128,14 @@ You can’t, however, change this to (`-`), but anything else is an acceptable p
 
 This portion here has absolutely nothing to do with escape sequences, but it is used in formatting textdraws and gametext, it’s better to put it here than anywhere else;
 
-| Code  | Description                                                                                                   |
-| ----- | ------------------------------------------------------------------------------------------------------------- |
-| `~u~` | Up arrow (gray)                                                                                               |
-| `~d~` | Down arrow (gray)                                                                                             |
-| `~<~` | Left arrow (gray)                                                                                             |
-| `~>~` | Right arrow (gray)                                                                                            |
-| `]`   | Displays a `*` symbol (only in text style 3, 4, and 5)                                                        |
-| `~k~` | keyboard key mapping (e.g. `~k~~VEHICLE_TURRETLEFT~` and `~k~~PED_FIREWEAPON~`). Look here for a list of keys |
-
-keyboard key mapping (e.g. `~k~~VEHICLE_TURRETLEFT~` and `~k~~PED_FIREWEAPON~`). Look here for a list of keys
+| Code  | Description                                                                                                                                  |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `~u~` | Up arrow (gray)                                                                                                                              |
+| `~d~` | Down arrow (gray)                                                                                                                            |
+| `~<~` | Left arrow (gray)                                                                                                                            |
+| `~>~` | Right arrow (gray)                                                                                                                           |
+| `]`   | Displays a `*` symbol (only in text style 3, 4, and 5)                                                                                       |
+| `~k~` | keyboard key mapping (e.g. `~k~~VEHICLE_TURRETLEFT~` and `~k~~PED_FIREWEAPON~`). [Look here](../scripting/resources/keys) for a list of keys |
 
 ### Format specifier
 

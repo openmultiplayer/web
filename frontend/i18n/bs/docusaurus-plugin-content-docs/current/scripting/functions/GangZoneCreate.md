@@ -9,12 +9,12 @@ tags: ["gangzone"]
 
 Kreiraj gangzonu (radarsko područje u boji).
 
-| Ime  | Deskripcija                              |
-| ---- | ---------------------------------------- |
-| minx | X kordinata za zapadnu stranu gangzone.  |
-| miny | Y kordinata za južnu stranu gangzone.    |
-| maxx | X kordinata za istočnu stranu gangzone.  |
-| maxy | Y kordinata za sjevernu stranu gangzone. |
+| Ime        | Deskripcija                              |
+| ---------- | ---------------------------------------- |
+| Float:minx | X kordinata za zapadnu stranu gangzone.  |
+| Float:miny | Y kordinata za južnu stranu gangzone.    |
+| Float:maxx | X kordinata za istočnu stranu gangzone.  |
+| Float:maxy | Y kordinata za sjevernu stranu gangzone. |
 
 ## Returns
 

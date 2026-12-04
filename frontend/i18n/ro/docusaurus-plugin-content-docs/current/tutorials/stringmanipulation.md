@@ -1127,16 +1127,14 @@ Cu toate acestea, nu poți schimba acest lucru în (`-`), dar orice altceva este
 
 Această porțiune de aici nu are absolut nimic de-a face cu secvențele de evadare, dar este utilizată la formatarea textelor și a gametextului, este mai bine să o puneți aici decât oriunde altundeva;
 
-| Cod   | Descriere                                                                                                                     |
-| ----- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `~u~` | Săgeată sus (gri)                                                                                                             |
-| `~d~` | Săgeată în jos (gri)                                                                                                          |
-| `~<~` | Săgeată la stânga (gri)                                                                                                       |
-| `~>~` | Săgeată dreapta (gri)                                                                                                         |
-| `]`   | Afișează simbolul `*` (numai în stilul text 3, 4 și 5)                                                                        |
-| `~k~` | maparea tastelor tastaturii (de ex. `~ k ~~ VEHICLE_TURRETLEFT ~` și `~ k ~~ PED_FIREWEAPON ~`). Căutați aici o listă de chei |
-
-maparea tastelor tastaturii (de ex. `~ k ~~ VEHICLE_TURRETLEFT ~` și `~ k ~~ PED_FIREWEAPON ~`). Căutați aici o listă de chei
+| Cod   | Descriere                                                                                                                                                  |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `~u~` | Săgeată sus (gri)                                                                                                                                          |
+| `~d~` | Săgeată în jos (gri)                                                                                                                                       |
+| `~<~` | Săgeată la stânga (gri)                                                                                                                                    |
+| `~>~` | Săgeată dreapta (gri)                                                                                                                                      |
+| `]`   | Afișează simbolul `*` (numai în stilul text 3, 4 și 5)                                                                                                     |
+| `~k~` | maparea tastelor tastaturii (de ex. `~ k ~~ VEHICLE_TURRETLEFT ~` și `~ k ~~ PED_FIREWEAPON ~`). Consultați [lista tastelor](../scripting/resources/keys). |
 
 ### Specificator format
 

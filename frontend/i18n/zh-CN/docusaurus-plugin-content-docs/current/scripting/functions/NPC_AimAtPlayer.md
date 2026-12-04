@@ -15,15 +15,15 @@ tags: ["npc", "weapon", "aiming"]
 | ------------------- | ---------------------------- |
 | npcid               | NPC 的 ID                    |
 | playerid            | 要瞄准的玩家 ID              |
-| shoot               | 瞄准时是否开火               |
+| bool:shoot          | 瞄准时是否开火               |
 | shootDelay          | 射击间隔（毫秒）             |
-| updateAngle         | 是否更新 NPC 的朝向角度      |
-| offsetX             | 相对目标位置的 X 偏移量      |
-| offsetY             | 相对目标位置的 Y 偏移量      |
-| offsetZ             | 相对目标位置的 Z 偏移量      |
-| offsetFromX         | 相对 NPC 射击位置的 X 偏移量 |
-| offsetFromY         | 相对 NPC 射击位置的 Y 偏移量 |
-| offsetFromZ         | 相对 NPC 射击位置的 Z 偏移量 |
+| bool:updateAngle    | 是否更新 NPC 的朝向角度      |
+| Float:offsetX       | 相对目标位置的 X 偏移量      |
+| Float:offsetY       | 相对目标位置的 Y 偏移量      |
+| Float:offsetZ       | 相对目标位置的 Z 偏移量      |
+| Float:offsetFromX   | 相对 NPC 射击位置的 X 偏移量 |
+| Float:offsetFromY   | 相对 NPC 射击位置的 Y 偏移量 |
+| Float:offsetFromZ   | 相对 NPC 射击位置的 Z 偏移量 |
 | checkInBetweenFlags | 用于碰撞检测的实体检查标志   |
 
 ## 返回值
