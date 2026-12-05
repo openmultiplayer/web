@@ -1,7 +1,8 @@
 import Translate from "@docusaurus/Translate";
 import clsx from "clsx";
-import React, { useEffect, useRef, useState, type CSSProperties } from "react";
+import React, { type CSSProperties } from "react";
 
+import { useFitWidth } from "../ui/useFitWidth";
 import styles from "./styles.module.css";
 
 // The mobile launcher's main screen (src/containers/MainBody in the mobile-launcher
@@ -122,31 +123,12 @@ const TABS = [
   { type: "recent", label: <Translate id="launcherSim.tab.recent" description="Launcher preview tab">Recently Joined</Translate> },
 ] as const;
 
-// Scales the 390px-wide screen to the phone. Browsers with tan(atan2()) do it in CSS.
-const useFit = () => {
-  const frame = useRef<HTMLDivElement>(null);
-  const [fit, setFit] = useState<{ scale: number; height: number } | null>(null);
-  useEffect(() => {
-    const element = frame.current;
-    if (!element || CSS.supports("width", "calc(1px * tan(atan2(1px, 1px)))")) return undefined;
-    const observer = new ResizeObserver(() => {
-      const scale = element.clientWidth / 390;
-      setFit({ scale, height: element.clientHeight / scale });
-    });
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
-  return {
-    frame,
-    style: fit === null ? undefined : ({ "--mobile-scale": fit.scale, "--mobile-height": `${fit.height}px` } as CSSProperties),
-  };
-};
-
+// Scales the 390px-wide screen to the phone.
 const MobileLauncherSim = (): React.ReactElement => {
-  const { frame, style } = useFit();
+  const { ref, style } = useFitWidth<HTMLDivElement>();
 
   return (
-    <div ref={frame} className={styles.fit} style={style}>
+    <div ref={ref} className={styles.fit} style={style}>
       <div className={styles.screen}>
         {/* Android's status bar: the clock on the left, signal, Wi-Fi and battery on the right */}
         <div className={styles.statusBar}>

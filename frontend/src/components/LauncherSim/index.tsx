@@ -2,6 +2,7 @@ import Translate, { translate } from "@docusaurus/Translate";
 import clsx from "clsx";
 import React, { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 
+import { useFitWidth } from "../ui/useFitWidth";
 import styles from "./styles.module.css";
 
 // A static picture of the open.mp launcher window, drawn in HTML (openmultiplayer/
@@ -379,14 +380,20 @@ export const LauncherPiece = ({
   width?: number;
   view: number;
   children: ReactNode;
-}) => (
-  <div
-    className={clsx(styles.launcher, styles.piece)}
-    style={{ "--piece-width": `${width}px`, "--piece-view": `${view}px` } as CSSProperties}
-  >
-    <div className={styles.body}>{children}</div>
-  </div>
-);
+}) => {
+  const { ref, style } = useFitWidth<HTMLDivElement>();
+
+  return (
+    <div ref={ref} className={styles.fitBox} style={style}>
+      <div
+        className={clsx(styles.launcher, styles.piece)}
+        style={{ "--piece-width": `${width}px`, "--piece-view": `${view}px` } as CSSProperties}
+      >
+        <div className={styles.body}>{children}</div>
+      </div>
+    </div>
+  );
+};
 
 const LauncherSim = (): React.ReactElement => {
   const selected = SAMPLE_SERVERS[0];
