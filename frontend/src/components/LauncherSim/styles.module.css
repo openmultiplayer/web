@@ -595,6 +595,11 @@
   vector-effect: non-scaling-stroke;
 }
 
+.fitBox {
+  width: 100%;
+  height: 100%;
+}
+
 /* A part of the launcher on its own: same sizes as the window, scaled as one picture */
 .piece {
   width: var(--piece-width);
@@ -604,7 +609,7 @@
   background: none;
   direction: ltr;
   --zoom-view: var(--piece-view);
-  transform: scale(tan(atan2(100cqw, var(--zoom-view))));
+  transform: scale(tan(atan2(var(--fit-width, 100cqw), var(--zoom-view))));
   transform-origin: 0 0;
 }
 

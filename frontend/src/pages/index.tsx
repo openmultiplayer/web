@@ -26,6 +26,7 @@ import JoinPrompt from "../components/LauncherSim/JoinPrompt";
 import MobileLauncherSim from "../components/MobileLauncherSim";
 import PhoneFrame, { SHOW_PHONE } from "../components/PhoneFrame";
 import { Carousel } from "../components/ui/Carousel";
+import { useFitWidth } from "../components/ui/useFitWidth";
 import { useScrollReveal } from "../components/ui/useScrollReveal";
 import { API_ADDRESS } from "../constants";
 import { CoreServerData } from "../types";
@@ -185,26 +186,12 @@ const Socials = () => (
 );
 
 // The launcher is drawn at its real 1000x700 and scaled as one picture to fit its frame,
-// so it looks the same at every size. CSS does the scaling; this is only for browsers
-// that can't divide lengths in calc-style functions.
+// so it looks the same at every size.
 const FittedLauncher = () => {
-  const frame = useRef<HTMLDivElement>(null);
-  const [scale, setScale] = useState<number | null>(null);
-
-  useEffect(() => {
-    const element = frame.current;
-    if (!element || CSS.supports("width", "calc(1px * tan(atan2(1px, 1px)))")) return undefined;
-    const observer = new ResizeObserver(() => setScale(element.clientWidth / 1000));
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
+  const { ref, style } = useFitWidth<HTMLDivElement>();
 
   return (
-    <div
-      ref={frame}
-      className={styles.launcherCrop}
-      style={scale === null ? undefined : ({ "--launcher-scale": scale } as CSSProperties)}
-    >
+    <div ref={ref} className={styles.launcherCrop} style={style}>
       <LauncherSim />
     </div>
   );

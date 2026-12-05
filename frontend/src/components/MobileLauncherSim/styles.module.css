@@ -23,7 +23,7 @@
   display: flex;
   width: 390px;
   /* As tall as the phone's screen, at this width */
-  height: var(--mobile-height, calc(100cqh / tan(atan2(100cqw, 390px))));
+  height: calc(100cqh / tan(atan2(var(--fit-width, 100cqw), 390px)));
   flex-direction: column;
   padding: 0 16px;
   background: var(--background);
@@ -32,7 +32,7 @@
   font-size: 15px;
   line-height: 1.25;
   text-align: left;
-  transform: scale(var(--mobile-scale, tan(atan2(100cqw, 390px))));
+  transform: scale(tan(atan2(var(--fit-width, 100cqw), 390px)));
   transform-origin: 0 0;
   pointer-events: none;
   user-select: none;

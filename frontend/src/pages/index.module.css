@@ -160,7 +160,7 @@
 
 .launcherCrop > div {
   width: 1000px;
-  transform: scale(var(--launcher-scale, tan(atan2(100cqw, 1000px))));
+  transform: scale(tan(atan2(var(--fit-width, 100cqw), 1000px)));
   transform-origin: top left;
 }
 
