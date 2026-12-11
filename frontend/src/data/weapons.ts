@@ -860,7 +860,265 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "name": "滑板",
       "notes": "已从游戏移除"
     }
-  }
+  },
+  "pt-BR": {
+    "4": {
+      "notes": "Pode dessincronizar jogadores quando sua garganta é cortada (eles parecem mortos para outros jogadores). Além disso, a morte por faca pode não ser sincronizada para jogadores mortos em AFK"
+    },
+    "8": {
+      "notes": "Não é possível decapitar jogadores (como no modo single player)"
+    },
+    "16": {
+      "notes": "Não produz fogo. Sincronizado apenas para jogadores que fizeram streaming quando uma granada foi lançada"
+    },
+    "17": {
+      "notes": "O efeito de tosse está desativado em SA-MP. Sincronizado apenas para jogadores que foram transmitidos quando uma granada de gás lacrimogêneo foi lançada"
+    },
+    "18": {
+      "notes": "Produz fogo. Sincronizado apenas para jogadores que foram transmitidos quando um coquetel molotov foi lançado"
+    },
+    "22": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)",
+      "clip": "17 (34 para arma dupla)"
+    },
+    "23": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "24": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "25": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "26": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)",
+      "clip": "2 (4 para arma dupla)"
+    },
+    "27": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "28": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)",
+      "clip": "50 (100 para arma dupla)"
+    },
+    "29": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "30": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "31": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "32": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)",
+      "clip": "50 (100 para arma dupla)"
+    },
+    "33": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel), mas não terá nenhum efeito"
+    },
+    "34": {
+      "notes": "A habilidade pode ser definida com [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel), mas não terá nenhum efeito"
+    },
+    "35": {
+      "notes": "Sincronizado apenas para jogadores que foram transmitidos quando o projétil foi lançado"
+    },
+    "36": {
+      "notes": "O bloqueio não está sincronizado. Sincronizado apenas para jogadores que foram transmitidos quando o projétil foi lançado"
+    },
+    "37": {
+      "notes": "Isso é usado para causar danos por fogo, mesmo quando o fogo é criado pela explosão de um foguete ou molotov. O fogo produzido não sincroniza entre os jogadores",
+      "clip": "500 (mostra no jogo como 50)"
+    },
+    "39": {
+      "notes": "Sincronizado apenas para jogadores que foram transmitidos quando as mochilas foram lançadas"
+    },
+    "40": {
+      "notes": "Dado automaticamente quando os jogadores lançam uma carga satchel (consulte ID 39). Também detona bombas lançadas por outros jogadores"
+    },
+    "41": {
+      "notes": "Jogadores que são pulverizados estrangulam"
+    },
+    "42": {
+      "notes": "Jogadores que são pulverizados estrangulam"
+    },
+    "43": {
+      "notes": "Salva fotos na galeria do jogador se habilitado através do menu de pausa (`Meus Documentos\\GTA San Andreas User Files\\Gallery`)"
+    },
+    "44": {
+      "notes": "Efeitos visuais são exibidos para todos os jogadores (corrigido no open.mp)"
+    },
+    "45": {
+      "notes": "Efeitos visuais são exibidos para todos os jogadores (corrigido no open.mp)"
+    },
+    "46": {
+      "notes": "Os jogadores morrerão se forem teletransportados enquanto mergulham de pára-quedas (pode ser corrigido usando [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Pára-quedas são dados ao saltar da aeronave (omitir das verificações anti-cheat)"
+    },
+    "Cellphone": {
+      "notes": "Corte do jogo."
+    },
+    "Jetpack": {
+      "notes": "Não funciona como arma. Consulte [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+    },
+    "Skateboard": {
+      "notes": "Corte do jogo."
+    },
+    "47": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
+    },
+    "49": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
+    },
+    "50": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
+    },
+    "51": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc. Às vezes, isso pode ser usado em danos indiretos através da explosão de um foguete ou granada"
+    },
+    "53": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
+    },
+    "54": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
+    },
+    "200": {
+      "notes": "Utilizável apenas em [SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "201": {
+      "notes": "Utilizável apenas em [SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "255": {
+      "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc. Usado quando um jogador obtém 0 HP por SetPlayerHealth, explodindo em um veículo etc."
+    }
+  },
+  "id": {
+    "4": {
+      "notes": "Menyebabkan de-sync pemain ketika tenggorokannya dipoting (pemain terlihat mati dari pemain lain)"
+    },
+    "8": {
+      "notes": "Tidak bisa memenggal pemain (seperti di single-player)"
+    },
+    "16": {
+      "notes": "Tidak menghasilkan api"
+    },
+    "17": {
+      "notes": "Efek batuk dimatikan di SA-MP"
+    },
+    "18": {
+      "notes": "Menghasilkan api"
+    },
+    "22": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "23": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "24": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "25": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "26": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "27": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "28": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "29": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "30": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "31": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "32": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "33": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "34": {
+      "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
+    },
+    "36": {
+      "notes": "Penguncian tidak tersingkron dengan baik."
+    },
+    "39": {
+      "notes": "Hanya singkron untuk player yang sudah di-_stream_ ketika satchel dilempar"
+    },
+    "40": {
+      "notes": "Diberikan secara otomatis ketika pemain melempar sebuah satchel charge"
+    },
+    "41": {
+      "notes": "Pemain akan tersedak karena disemprot"
+    },
+    "42": {
+      "notes": "Pemain akan tersedak karena disemprot"
+    },
+    "43": {
+      "notes": "Menyimpan foto ke galeri player jika sudah aktif melalui menu pause (`My Documents\\GTA San Andreas User Files\\Gallery`)"
+    },
+    "44": {
+      "notes": "Efek visual muncul ke semua player (sudah diperbaiki di open.mp)"
+    },
+    "45": {
+      "notes": "Efek visual muncul ke semua player (sudah diperbaiki di open.mp)"
+    },
+    "46": {
+      "notes": "Pemain akan mati jika dipindah ketika dengan terjun dengan parasut; Parasut diberikan ketika lompat keluar dari pesawat."
+    },
+    "Cellphone": {
+      "notes": "Dihiangkan dari _game_."
+    },
+    "Jetpack": {
+      "notes": "Tidak bekerja sebagai senjata. Lihat [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+    },
+    "Skateboard": {
+      "notes": "Dihiangkan dari _game_."
+    },
+    "47": {
+      "name": "Pistol Palsu",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "49": {
+      "name": "Kendaraan",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "50": {
+      "name": "Baling-baling Helikopter",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "51": {
+      "name": "Ledakan",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "53": {
+      "name": "Tenggelam",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "54": {
+      "name": "Terlindas",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    },
+    "200": {
+      "name": "Terhubung",
+      "notes": "Hanya bisa digunakan dengan [SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "201": {
+      "name": "Terputus",
+      "notes": "Hanya bisa digunakan dengan [SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "255": {
+      "name": "Bunuh Diri",
+      "notes": "Hanya sebuah ikon mati, tidak bisa digunakan di [GivePlayerWeapon](../functions/GivePlayerWeapon), dll."
+    }
+  },
 };
 
 export const WEAPON_SLOT_TRANSLATIONS: Record<string, Record<string, string>> = {

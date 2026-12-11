@@ -1541,5 +1541,109 @@
   "skins.additionalHint": {
     "message": "Adicionada no SA-MP 0.3.7 RC3; clientes mais antigos não a têm",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.copied": {
+    "message": "Copiado",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "Copiar ID",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "Copiar código",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "Nada encontrado. Tente outras palavras ou mostre todas as categorias.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "Slot {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "Modelo {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "Pente {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "Ícone de morte",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "Busque por nome, ID ou constante WEAPON_",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "Buscar armas",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} de {total} armas e razões de morte",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "Busque por nome ou ID do interior",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "Buscar interiores",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} de {total} interiores",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "Trava o jogo quando o mapa é visto com as legendas ativadas",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "Busque por nome ou ID",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "Buscar ícones do mapa",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} de {total} ícones do mapa",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "Busque por nome ou ID do modelo",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "Buscar pickups",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} de {total} modelos de pickup",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "Ver uma prévia",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "Todas as bibliotecas",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "Busque por biblioteca, nome, descrição ou índice",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "Buscar animações",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} de {total} animações",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

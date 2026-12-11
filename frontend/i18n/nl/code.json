@@ -1446,5 +1446,109 @@
   "skins.additionalHint": {
     "message": "Toegevoegd in SA-MP 0.3.7 RC3; oudere clients hebben hem niet",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.copied": {
+    "message": "Gekopieerd",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "ID kopiëren",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "Code kopiëren",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "Niets gevonden. Probeer andere woorden of toon alle categorieën.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "Slot {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "Model {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "Magazijn {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "Kill-feed-icoon",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "Zoek op naam, ID of WEAPON_-constante",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "Wapens zoeken",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} van {total} wapens en doodsoorzaken",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "Zoek op naam of interior-ID",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "Interiors zoeken",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} van {total} interiors",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "Laat het spel crashen als de kaart met legenda wordt bekeken",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "Zoek op naam of ID",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "Map-iconen zoeken",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} van {total} map-iconen",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "Zoek op naam of model-ID",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "Pickups zoeken",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} van {total} pickupmodellen",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "Voorbeeld bekijken",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "Alle bibliotheken",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "Zoek op bibliotheek, naam, beschrijving of index",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "Animaties zoeken",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} van {total} animaties",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

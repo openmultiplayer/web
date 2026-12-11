@@ -13,7 +13,7 @@ Esta callback é chamada quando o jogador entra ou sai de um shop mod.
 | ---------- | ----------------------------------------------------------------------------------------------------------- |
 | playerid   | O ID do jogador que entrou/saiu do modshop                                                                  |
 | enterexit  | **1** se o jogador entrou ou **0** se ele saiu                                                              |
-| interiorid | O [ID do interior](../resources/interiorids#lojas-de-mods) do modshop que o jogador entrou (ou 0 caso saia) |
+| interiorid | O [ID do interior](../resources/interiorids) do modshop que o jogador entrou (ou 0 caso saia) |
 
 ## Retornos
 

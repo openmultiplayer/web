@@ -730,12 +730,576 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
     "19832": {
       "name": "武装国度盒子"
     }
-  }
+  },
+  "pt-BR": {
+    "954": {
+      "name": "Ferradura de cavalo"
+    },
+    "1210": {
+      "name": "Pasta"
+    },
+    "1212": {
+      "name": "Dinheiro"
+    },
+    "1213": {
+      "name": "Mina terrestre"
+    },
+    "1239": {
+      "name": "Informação"
+    },
+    "1240": {
+      "name": "Coração"
+    },
+    "1241": {
+      "name": "Comprimido"
+    },
+    "1242": {
+      "name": "Armadura corporal"
+    },
+    "1247": {
+      "name": "Estrela"
+    },
+    "1248": {
+      "name": "Logotipo GTA III"
+    },
+    "1252": {
+      "name": "Explosão de barril"
+    },
+    "1254": {
+      "name": "Crânio"
+    },
+    "1272": {
+      "name": "Casa (azul)"
+    },
+    "1273": {
+      "name": "Casa (verde)"
+    },
+    "1274": {
+      "name": "Dólar"
+    },
+    "1275": {
+      "name": "Camisa"
+    },
+    "1277": {
+      "name": "Salvar disco"
+    },
+    "1279": {
+      "name": "Pacote Craig"
+    },
+    "1310": {
+      "name": "Pára-quedas"
+    },
+    "1313": {
+      "name": "Caveira dupla (matar o frenesi)"
+    },
+    "1314": {
+      "name": "Dois jogadores"
+    },
+    "1318": {
+      "name": "Seta"
+    },
+    "1550": {
+      "name": "Saco de dinheiro"
+    },
+    "1575": {
+      "name": "Pacote de medicamentos (branco)"
+    },
+    "1576": {
+      "name": "Pacote de medicamentos (laranja)"
+    },
+    "1577": {
+      "name": "Pacote de medicamentos (amarelo)"
+    },
+    "1578": {
+      "name": "Pacote de medicamentos (verde)"
+    },
+    "1579": {
+      "name": "Pacote de medicamentos (azul)"
+    },
+    "1580": {
+      "name": "Pacote de medicamentos (vermelho)"
+    },
+    "1581": {
+      "name": "Cartão-chave"
+    },
+    "1582": {
+      "name": "Caixa de pizza"
+    },
+    "1636": {
+      "name": "Bomba RC"
+    },
+    "1650": {
+      "name": "Lata de gasolina"
+    },
+    "1654": {
+      "name": "Dinamite"
+    },
+    "2057": {
+      "name": "Latas de chama"
+    },
+    "2060": {
+      "name": "Saco de areia"
+    },
+    "2061": {
+      "name": "Conchas"
+    },
+    "2690": {
+      "name": "Extintor de incêndio"
+    },
+    "2710": {
+      "name": "Relógio de mão"
+    },
+    "11736": {
+      "name": "Bolsa médica"
+    },
+    "11738": {
+      "name": "Caso médico"
+    },
+    "19130": {
+      "name": "Seta (tipo 1)"
+    },
+    "19131": {
+      "name": "Flecha (tipo 2)"
+    },
+    "19132": {
+      "name": "Flecha (tipo 3)"
+    },
+    "19133": {
+      "name": "Flecha (tipo 4)"
+    },
+    "19134": {
+      "name": "Flecha (tipo 5)"
+    },
+    "19135": {
+      "name": "Marcador exterior (animado)"
+    },
+    "19197": {
+      "name": "Marcador exterior (amarelo, grande)"
+    },
+    "19198": {
+      "name": "Marcador exterior (amarelo, pequeno)"
+    },
+    "19320": {
+      "name": "Abóbora"
+    },
+    "19522": {
+      "name": "Casa (vermelha)"
+    },
+    "19523": {
+      "name": "Casa (laranja)"
+    },
+    "19524": {
+      "name": "Casa (amarela)"
+    },
+    "19602": {
+      "name": "Mina terrestre (tipo 2)"
+    },
+    "19605": {
+      "name": "Marcador exterior (vermelho)"
+    },
+    "19606": {
+      "name": "Marcador exterior (verde)"
+    },
+    "19607": {
+      "name": "Marcador exterior (azul)"
+    },
+    "19832": {
+      "name": "Caixa de munição"
+    },
+    "321": {
+      "name": "Vibrador normal"
+    },
+    "322": {
+      "name": "Vibrador Branco"
+    },
+    "323": {
+      "name": "Vibrador"
+    },
+    "324": {
+      "name": "Outro vibrador"
+    },
+    "325": {
+      "name": "Flores"
+    },
+    "326": {
+      "name": "Cana"
+    },
+    "330": {
+      "name": "Telefone de CJ"
+    },
+    "331": {
+      "name": "Soqueiras de latão"
+    },
+    "333": {
+      "name": "Clube de Golfe"
+    },
+    "334": {
+      "name": "Bastão noturno"
+    },
+    "335": {
+      "name": "Faca de Combate"
+    },
+    "336": {
+      "name": "Taco de beisebol"
+    },
+    "337": {
+      "name": "Pá"
+    },
+    "338": {
+      "name": "Taco de sinuca"
+    },
+    "341": {
+      "name": "Motosserra"
+    },
+    "342": {
+      "name": "Granada de Fragmentação"
+    },
+    "343": {
+      "name": "Granada de gás lacrimogêneo"
+    },
+    "344": {
+      "name": "Coquetel Molotov"
+    },
+    "346": {
+      "name": "Pistola Colt 45"
+    },
+    "347": {
+      "name": "Pistola Colt 45 Silenciada"
+    },
+    "348": {
+      "name": "Águia do Deserto"
+    },
+    "349": {
+      "name": "Espingarda normal"
+    },
+    "350": {
+      "name": "Espingarda Serrada"
+    },
+    "351": {
+      "name": "Espingarda SPAZ-12"
+    },
+    "352": {
+      "name": "Mac-10 (ou Micro-UZI)"
+    },
+    "354": {
+      "name": "Hidra Flare"
+    },
+    "355": {
+      "name": "Fuzil de assalto AK47"
+    },
+    "356": {
+      "name": "Fuzil de assalto M4"
+    },
+    "357": {
+      "name": "Rifle do país"
+    },
+    "358": {
+      "name": "Rifle de atirador"
+    },
+    "359": {
+      "name": "Lançador de foguetes"
+    },
+    "360": {
+      "name": "Lançador de foguetes em busca de calor"
+    },
+    "361": {
+      "name": "Lança-chamas"
+    },
+    "362": {
+      "name": "Metralhadora"
+    },
+    "363": {
+      "name": "Encargos de mochila"
+    },
+    "364": {
+      "name": "Detonador"
+    },
+    "365": {
+      "name": "Lata de tinta spray"
+    },
+    "366": {
+      "name": "Extintor de Incêndio"
+    },
+    "367": {
+      "name": "Câmera"
+    },
+    "368": {
+      "name": "Óculos de visão noturna"
+    },
+    "369": {
+      "name": "Óculos infravermelhos"
+    },
+    "370": {
+      "name": "Mochila a jato"
+    },
+    "371": {
+      "name": "Pára-quedas"
+    }
+  },
+  "id": {
+    "954": {
+      "name": "Tapal kuda"
+    },
+    "1210": {
+      "name": "Koper"
+    },
+    "1212": {
+      "name": "Uang"
+    },
+    "1213": {
+      "name": "Ranjau darat"
+    },
+    "1239": {
+      "name": "Informasi"
+    },
+    "1240": {
+      "name": "Hati"
+    },
+    "1241": {
+      "name": "Pil (Obat)"
+    },
+    "1242": {
+      "name": "Rompi Pelindung Badan"
+    },
+    "1247": {
+      "name": "Bintang"
+    },
+    "1248": {
+      "name": "Logo GTA III"
+    },
+    "1252": {
+      "name": "Tong ledak"
+    },
+    "1254": {
+      "name": "Tengkorak"
+    },
+    "1272": {
+      "name": "Rumah (biru)"
+    },
+    "1273": {
+      "name": "Rumah (hijau)"
+    },
+    "1275": {
+      "name": "Baju"
+    },
+    "1277": {
+      "name": "Disket penyimpanan"
+    },
+    "1310": {
+      "name": "Parasut"
+    },
+    "1313": {
+      "name": "Tengkorak ganda (rampage)"
+    },
+    "1314": {
+      "name": "Dua-pemain"
+    },
+    "1318": {
+      "name": "Panah"
+    },
+    "1550": {
+      "name": "Tas uang"
+    },
+    "1575": {
+      "name": "Paket obat (putih)"
+    },
+    "1576": {
+      "name": "Paket obat (jingga)"
+    },
+    "1577": {
+      "name": "Paket obat (kuning)"
+    },
+    "1578": {
+      "name": "Paket obat (hijau)"
+    },
+    "1579": {
+      "name": "Paket obat (biru)"
+    },
+    "1580": {
+      "name": "Paket obat (merah)"
+    },
+    "1581": {
+      "name": "Kartu akses"
+    },
+    "1582": {
+      "name": "Kotak pizza"
+    },
+    "1636": {
+      "name": "Bom Remote Control (RC)"
+    },
+    "1650": {
+      "name": "Kaleng bensin"
+    },
+    "1654": {
+      "name": "Dinamit"
+    },
+    "2057": {
+      "name": "Kaleng api"
+    },
+    "2060": {
+      "name": "Karung pasir"
+    },
+    "2061": {
+      "name": "Cangkang kerang"
+    },
+    "2690": {
+      "name": "Pemadam api"
+    },
+    "2710": {
+      "name": "Jam tangan"
+    },
+    "11736": {
+      "name": "Tas medis"
+    },
+    "11738": {
+      "name": "Koper medis"
+    },
+    "19130": {
+      "name": "Panah (tipe 1)"
+    },
+    "19131": {
+      "name": "Panah (tipe 2)"
+    },
+    "19132": {
+      "name": "Panah (tipe 3)"
+    },
+    "19133": {
+      "name": "Panah (tipe 4)"
+    },
+    "19134": {
+      "name": "Panah (tipe 5)"
+    },
+    "19135": {
+      "name": "Penanda eksterior (bergerak)"
+    },
+    "19197": {
+      "name": "Penanda eksterior (kuning, besar)"
+    },
+    "19198": {
+      "name": "Penanda eksterior (kuning, kecil)"
+    },
+    "19320": {
+      "name": "Labu"
+    },
+    "19522": {
+      "name": "Rumah (merah)"
+    },
+    "19523": {
+      "name": "Rumah (jingga)"
+    },
+    "19524": {
+      "name": "Rumah (kuning)"
+    },
+    "19602": {
+      "name": "Ranjau darat (tipe 2)"
+    },
+    "19605": {
+      "name": "Penanda eksterior (merah)"
+    },
+    "19606": {
+      "name": "Penanda eksterior (hijau)"
+    },
+    "19607": {
+      "name": "Penanda eksterior (biru)"
+    },
+    "19832": {
+      "name": "Kotak Ammunation"
+    },
+    "321": {
+      "name": "Dildo Reguler"
+    },
+    "322": {
+      "name": "Dildo Putih"
+    },
+    "324": {
+      "name": "Vibrator Lainnya"
+    },
+    "325": {
+      "name": "Bunga"
+    },
+    "326": {
+      "name": "Tongkat"
+    },
+    "330": {
+      "name": "Teleponnya CJ"
+    },
+    "333": {
+      "name": "Tongkat Golf"
+    },
+    "335": {
+      "name": "Pisau"
+    },
+    "336": {
+      "name": "Tongkat Baseball"
+    },
+    "337": {
+      "name": "Sekop"
+    },
+    "338": {
+      "name": "Tongkat Billiard"
+    },
+    "341": {
+      "name": "Gergaji Mesin"
+    },
+    "342": {
+      "name": "Granat Ledak"
+    },
+    "343": {
+      "name": "Granat Gas Air Mata"
+    },
+    "346": {
+      "name": "Pistol Colt 45"
+    },
+    "347": {
+      "name": "Pistol Colt 45 (silenced)"
+    },
+    "349": {
+      "name": "Shotgun Reguler"
+    },
+    "352": {
+      "name": "Mac-10 (atau Micro-UZI)"
+    },
+    "354": {
+      "name": "Suar Hydra"
+    },
+    "363": {
+      "name": "Granat Tempel (Satchel Charges)"
+    },
+    "364": {
+      "name": "Peledak"
+    },
+    "365": {
+      "name": "Kaleng Semprot Cat"
+    },
+    "366": {
+      "name": "Pemadam Api"
+    },
+    "367": {
+      "name": "Kamera"
+    },
+    "368": {
+      "name": "Kacamata Night Vision"
+    },
+    "369": {
+      "name": "Kacamata Infra-red"
+    },
+    "371": {
+      "name": "Parasut"
+    }
+  },
 };
 
 export const PICKUP_GROUP_TRANSLATIONS: Record<string, Record<string, string>> = {
   "zh-CN": {
     "Pickup model IDs": "拾取物模型 ID",
     "Weapon pickups": "武器拾取物"
-  }
+  },
+  "pt-BR": {
+    "Pickup model IDs": "Modelo de captação IDs",
+    "Weapon pickups": "Captadores de armas"
+  },
+  "id": {
+    "Pickup model IDs": "ID model pickup",
+    "Weapon pickups": "Pickup senjata"
+  },
 };
