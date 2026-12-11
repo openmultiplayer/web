@@ -2,7 +2,7 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: 获取服务器变量的字符串值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -36,7 +36,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

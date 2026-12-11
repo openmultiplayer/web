@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: 将物体附加到其他物体上。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述
@@ -36,7 +36,7 @@ new gAttachToId = CreateObject(...);
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -49,23 +49,23 @@ AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true)
 ## 相关函数
 
 - [AttachObjectToPlayer](AttachObjectToPlayer): 将物体附加到玩家
-- [AttachObjectToVehicle](AttachObjectToVehicle): 将物体附加到车辆
+- [AttachObjectToVehicle](AttachObjectToVehicle): 将物体附加到载具
 - [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): 将玩家物体附加到玩家
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
 - [IsValidObject](IsValidObject): 验证物体有效性
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [StopObject](StopObject): 停止物体移动
-- [SetObjectPos](SetObjectPos): 设置物体坐标
+- [SetObjectPos](SetObjectPos): 设置物体的位置
 - [SetObjectRot](SetObjectRot): 设置物体旋转
-- [GetObjectPos](GetObjectPos): 获取物体坐标
-- [GetObjectRot](GetObjectRot): 获取物体旋转
-- [CreatePlayerObject](CreatePlayerObject): 为单个玩家创建物体
+- [GetObjectPos](GetObjectPos): 获取物体的位置
+- [GetObjectRot](GetObjectRot): 获取物体旋转角度
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体
 - [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体
 - [IsValidPlayerObject](IsValidPlayerObject): 验证玩家物体有效性
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [StopPlayerObject](StopPlayerObject): 停止玩家物体移动
-- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体坐标
+- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体的位置
 - [SetPlayerObjectRot](SetPlayerObjectRot): 设置玩家物体旋转
-- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体坐标
-- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转
+- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体的位置
+- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转角度

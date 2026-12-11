@@ -2,7 +2,7 @@
 title: float
 sidebar_label: float
 description: 将整数转换为浮点数。
-tags: ["浮点数"]
+tags: ["floating-point"]
 ---
 
 ## 描述

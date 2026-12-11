@@ -2,10 +2,10 @@
 title: GetPlayer3DTextLabelColour
 sidebar_label: GetPlayer3DTextLabelColour
 description: 获取玩家3D文本标签的颜色
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -18,7 +18,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 返回值
 
-返回玩家 3D 文本标签的颜色值（ARGB 格式）。
+返回玩家 3D 文本标签的颜色值。
 
 ## 示例代码
 

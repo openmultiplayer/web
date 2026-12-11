@@ -2,7 +2,7 @@
 title: GameModeExit
 sidebar_label: GameModeExit
 description: 结束当前游戏模式。
-tags: []
+tags: ["gamemode"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ if (OneTeamHasWon)
 
 ## 相关函数
 
-- [SetModeRestartTime](SetModeRestartTime): 设置加载主脚本之间的延迟时间（以秒为单位）。
+- [SetModeRestartTime](SetModeRestartTime): 设置主脚本加载之间的延迟时间（单位：秒）
 
 ## 相关回调
 

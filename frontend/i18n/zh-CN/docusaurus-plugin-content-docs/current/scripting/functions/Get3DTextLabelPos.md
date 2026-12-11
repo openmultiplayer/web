@@ -2,10 +2,10 @@
 title: Get3DTextLabelPos
 sidebar_label: Get3DTextLabelPos
 description: 获取3D文本标签的位置坐标
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -38,4 +38,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetPlayer3DTextLabelPos](GetPlayer3DTextLabelPos): 获取玩家专属 3D 文本标签的位置坐标
+- [GetPlayer3DTextLabelPos](GetPlayer3DTextLabelPos): 获取玩家 3D 文本标签的位置坐标

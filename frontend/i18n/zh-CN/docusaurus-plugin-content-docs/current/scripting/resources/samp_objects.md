@@ -2,6 +2,7 @@
 title: SA-MP物体
 sidebar_label: SA-MP物体
 description: 本页面包含由SA-MP添加的自定义物体列表。
+tags: ["object"]
 ---
 
 :::info
@@ -202,7 +203,7 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 
 ### **凯莉谷仓修复版**
 
-此谷仓与 ID 14871 物体相同，但修复了碰撞体积问题。可通过"kylies_barn"滤镜脚本查看示例，该脚本位于服务端包的"filterscripts"目录。
+此谷仓与 ID 14871 物体相同，但修复了碰撞体积问题。可通过"kylies_barn"滤镜脚本查看示例，该脚本位于 Windows 版 0.3.7 服务端包的"filterscripts"目录。
 
 ```
 19881	KylieBarnFixed1
@@ -283,7 +284,7 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 
 ### **动画物体**
 
-以下为 ANIM 物体（含动画），最初发布于 SA-MP 0.3c 并在 0.3.7 版本更新：
+以下为 ANIM 物体（含动画），分别添加于 SA-MP 0.3c 和 0.3.7 版本：
 
 ```
 19901	AnimTube
@@ -528,7 +529,7 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 
 ### **警用遮阳板频闪灯**
 
-设计用于车辆遮阳板内部（如便衣警车），采用 UV 动画技术实现昼夜可见的闪烁效果。
+设计用于载具遮阳板内部（如便衣警车），采用 UV 动画技术实现昼夜可见的闪烁效果。
 
 ```
 19797	PoliceVisorStrobe1
@@ -536,7 +537,7 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 
 ### **LS 公寓停车场**
 
-该停车场物体需配合 LS 公寓楼替换模块（ID:19595）使用。示例脚本"ls_apartments1"位于服务端包的"filterscripts"目录。
+该停车场物体需配合 LS 公寓楼替换模块（ID:19595）使用。示例脚本"ls_apartments1"位于 Windows 版 0.3.7 服务端包的"filterscripts"目录。
 
 ```
 19798	LSACarPark1
@@ -660,9 +661,9 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19847	LegHam1
 ```
 
-### **货运波比平台**
+### **CargoBob 平台**
 
-该平台可通过 AttachObjectToVehicle 函数附加至货运波比直升机侧部，用于载人运输。
+该平台可通过 AttachObjectToVehicle 函数附加至 CargoBob 直升机侧部，用于载人运输。
 
 ```
 19848	CargoBobPlatform1
@@ -720,14 +721,36 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 
 ## **0.3.7 RC1 版本新增物体（265 个物体）**
 
+### **房产图标**
+
 ```
 19522	property_red
 19523	property_orange
 19524	property_yellow
+```
+
+### **婚礼蛋糕**
+
+```
 19525	WeddingCake1
+```
+
+### **修复版 ATM**
+
+```
 19526	ATMFixed
+```
+
+### **万圣节物品**
+
+```
 19527	Cauldron1
 19528	WitchesHat1
+```
+
+### **模块化岛屿（草地/沙地/混凝土与道路）**
+
+```
 19529	Plane125x125Grass1
 19530	Plane125x125Sand1
 19531	Plane125x125Conc1
@@ -752,6 +775,11 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19550	Plane125x125Grass2
 19551	Plane125x125Sand2
 19552	Plane125x125Conc2
+```
+
+### **从皮肤模型提取**
+
+```
 19553	StrawHat1
 19554	Beanie1
 19555	BoxingGloveL
@@ -759,6 +787,11 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19557	SexyMask1
 19558	PizzaHat1
 19559	HikerBackpack1
+```
+
+### **从超市物品提取**
+
+```
 19560	MeatTray1
 19561	CerealBox1
 19562	CerealBox2
@@ -773,39 +806,139 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19571	PizzaBox1
 19572	PisshBox1
 19573	BriquettesBag1
+```
+
+### **水果**
+
+```
 19574	Orange1
 19575	Apple1
 19576	Apple2
 19577	Tomato1
 19578	Banana1
+```
+
+### **一条面包**
+
+```
 19579	BreadLoaf1
+```
+
+### **提取的意大利辣香肠披萨**
+
+```
 19580	Pizza1
+```
+
+### **从 Marco's Bistro 厨房提取**
+
+```
 19581	MarcosFryingPan1
 19582	MarcosSteak1
 19583	MarcosKnife1
 19584	MarcosSaucepan1
 19585	MarcosPan1
 19586	MarcosSpatula1
+```
+
+### **从塑料托盘堆提取并编辑**
+
+```
 19587	PlasticTray1
+```
+
+### **木质人行桥**
+
+```
 19588	FootBridge1
+```
+
+### **提取并编辑的垃圾斗**
+
+```
 19589	RubbishSkipEmpty1
+```
+
+### **从 Woozie 公寓提取**
+
+```
 19590	WooziesSword1
 19591	WooziesHandFan1
+```
+
+### **从篮子堆提取并编辑**
+
+```
 19592	ShopBasket1
+```
+
+### **SF ZomboTech 大楼与实验室**
+
+这些物体可用于替换 SF 的 ZomboTech 大楼。名为 "sf_zombotech" 的滤镜脚本可以移除现有的 GTASA 地图物体、替换大楼、在地下新增实验室建筑并添加电梯……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+```
 19593	ZomboTechBuilding1
 19594	ZomboTechLab1
+```
+
+### **LS 公寓**
+
+该物体可用于替换 LS 的一片公寓楼。名为 "ls_apartments1" 的滤镜脚本可以移除现有的 GTASA 地图物体、替换大楼、添加地下停车场和电梯……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+```
 19595	LSAppartments1
+```
+
+### **LS 海滨**
+
+这些物体用于替换 LS 海滩边的一片公寓楼。公寓楼现在拥有多层室内和地下停车场。名为 "ls_beachside" 的滤镜脚本可以添加电梯……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+另外，物体 ID 19596 已移至模型 ID 6391，用于替换现有的 GTASA 建筑。室内地板物体（19597）和地下停车场物体（19800）也会根据 SAMP.IPL 文件中定义的行默认创建。这意味着你无需创建这些物体（建筑外观、室内地板和地下停车场），因为所有 0.3.7 客户端都会默认创建它们。不过，你仍需要像滤镜脚本演示的那样移除夜间灯光物体，以移除建筑内部某些会导致摄像机问题的遮挡盒。
+
+```
 19597	LSBeachSideInsides
+```
+
+### **SF 建筑 1**
+
+这些物体可用于替换 SF 医院附近的一栋建筑。名为 "sf_building1" 的滤镜脚本可以移除现有的 GTASA 地图物体并替换大楼……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+```
 19598	SFBuilding1Outside
 19599	SFBuilding1Inside
 19600	SFBuilding1Land
+```
+
+### **扫雪车**
+
+```
 19601	SnowPlow1
+```
+
+### **改良版地雷**
+
+```
 19602	Landmine1
+```
+
+### **水面平面**
+
+```
 19603	WaterPlane1
 19604	WaterPlane2
+```
+
+### **不同颜色的出入口标记**
+
+```
 19605	EnExMarker4-2
 19606	EnExMarker4-3
 19607	EnExMarker4-4
+```
+
+### **舞台与音乐设备**
+
+```
 19608	WoodenStage1
 19609	DrumKit1
 19610	Microphone1
@@ -816,9 +949,28 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19615	GuitarAmp4
 19616	GuitarAmp5
 19617	GoldRecord1
+```
+
+### **带独立门的保险柜**
+
+可以使用 MoveObject 函数让保险柜门开关。"safe_animated" 滤镜脚本演示了如何实现……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+```
 19618	Safe1
 19619	SafeDoor1
+```
+
+### **新款警灯条模型**
+
+该物体使用 UV 动画，因此白天和夜晚都可见。
+
+```
 19620	LightBar1
+```
+
+### **从过场动画 IMG 提取并编辑**
+
+```
 19621	OilCan1
 19622	Broom1
 19623	Camera1
@@ -826,20 +978,79 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19625	Ciggy1
 19626	Spade1
 19627	Wrench1
+```
+
+### **模块化道路倾斜弯道**
+
+这些倾斜道路弯道物体设计用于配合 SA-MP 0.3c 版本新增的模块化道路物体（ID 18788 至 18807）。
+
+```
 19628	MRoadBend90Banked1
 19629	MRoadBend90Banked2
+```
+
+### **3D 鱼（鳊鱼）**
+
+该鱼物体可与鱼竿物体（ID 18632）和钓鱼动作姿态配合使用。"samp_anims" 滤镜脚本演示了如何使用自定义动作姿态……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+```
 19630	Fish1
+```
+
+### **大锤**
+
+```
 19631	SledgeHammer1
+```
+
+### **燃烧的木柴**
+
+```
 19632	FireWood1
+```
+
+### **360 度坡道**
+
+```
 19633	Ramp360Degree1
 19634	Ramp360Degree2
 19635	Ramp360Degree3
+```
+
+### **水果箱**
+
+```
 19636	RedApplesCrate1
 19637	GreenApplesCrate1
 19638	OrangesCrate1
 19639	EmptyCrate1
+```
+
+### **空货架**
+
+这个空货架可以摆放你喜欢的超市物品（ID 19560 至 19573）。三个水果箱（ID 19636 至 19639）可以并排放在最下层货架上。
+
+```
 19640	EmptyShopShelf1
+```
+
+### **木栅栏段**
+
+```
 19641	FenceSection1
+```
+
+### **半管状物体**
+
+MatTubes TXD 文件包含不同颜色的纹理（RedDirt1、GreenDirt1、BlueDirt1、YellowDirt1 和 PurpleDirt1），可通过 SetObjectMaterial 或 SetPlayerObjectMaterial 函数为下方管道重新着色。这样重新着色可以保留明暗效果（顶点颜色和顶点光照）。
+
+管道有三种尺寸……普通（100%）、中型（50%）和小型（25%）。
+
+名为 "stunt_island" 的滤镜脚本展示了示例配置……该脚本可在 Windows 0.3.7 服务端包的 "filterscripts" 目录中找到。
+
+本节中的管道为普通尺寸。
+
+```
 19642	TubeSeg10m1
 19643	TubeSeg10m2a
 19644	TubeSeg10m2b
@@ -888,8 +1099,22 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19687	TubeHalf25m1
 19688	TubeHalf45Bend3
 19689	TubeHalf45Bend4
+```
+
+### **连接普通与中型管道**
+
+本节中的管道用于连接上方普通管道和下方中型管道。
+
+```
 19690	TubeHalfNtoMJoin1a
 19691	TubeHalfNtoMJoin1b
+```
+
+### **中型管道**
+
+本节中的管道为中型尺寸。
+
+```
 19692	MTubeSeg5m1
 19693	MTubeSeg5m2a
 19694	MTubeSeg5m2b
@@ -929,8 +1154,22 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19728	MTubeHalf15Bend2b
 19729	MTubeHalf45Bend3
 19730	MTubeHalf45Bend4
+```
+
+### **连接中型与小型管道**
+
+本节中的管道用于连接上方中型管道和下方小型管道。
+
+```
 19731	TubeHalfMtoSJoin1a
 19732	TubeHalfMtoSJoin1B
+```
+
+### **小型管道**
+
+本节中的管道为小型尺寸。
+
+```
 19733	STubeSeg5m1
 19734	STubeSeg5m2a
 19735	STubeSeg5m2b
@@ -970,7 +1209,17 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19769	STubeHalf15Bend2b
 19770	STubeHalf45Bend3
 19771	STubeHalf45Bend4
+```
+
+### **压扁汽车方块**
+
+```
 19772	CrushedCarCube1
+```
+
+### **警察与 FBI 物品**
+
+```
 19773	GunHolster1
 19774	PoliceBadge2
 19775	PoliceBadge3
@@ -984,6 +1233,13 @@ description: 本页面包含由SA-MP添加的自定义物体列表。
 19783	InsigniaPOfficer2
 19784	InsigniaPOfficer3
 19785	InsigniaSeniorLdOff
+```
+
+### **液晶电视**
+
+材质索引 1 是 LCD 屏幕……可以用它将 TXD 文件中的任意图片显示在屏幕上。
+
+```
 19786	LCDTVBig1
 19787	LCDTV1
 ```

@@ -2,10 +2,10 @@
 title: NPC_CreatePath
 sidebar_label: NPC_CreatePath
 description: 创建新的 NPC 路径。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 路径始终创建为空，使用 `NPC_AddPointToPath` 添加路径点
 - 多个 NPC 可以同时使用同一路径
@@ -46,8 +46,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_DestroyPath](NPC_DestroyPath): 销毁路径
-- [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加路径点
+- [NPC_DestroyPath](NPC_DestroyPath): 销毁特定路径
+- [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
 - [NPC_GetPathCount](NPC_GetPathCount): 获取路径总数
 

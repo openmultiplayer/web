@@ -2,7 +2,7 @@
 title: 常量
 sidebar_label: 常量
 description: 标准库常量定义全集，包含各模块常量值及释义
-tags: []
+tags: ["constants"]
 ---
 
 # a_samp
@@ -13,7 +13,7 @@ tags: []
 | ----------------- | --------------------- | ------------------------ |
 | 24                | MAX_PLAYER_NAME       | 最长玩家昵称长度         |
 | 1000              | MAX_PLAYERS           | 最大玩家数量             |
-| 2000              | MAX_VEHICLES          | 最大车辆数量             |
+| 2000              | MAX_VEHICLES          | 最大载具数量             |
 | 1000              | MAX_ACTORS            | 最大角色数量             |
 | 1000              | MAX_OBJECTS           | 最大物体数量             |
 | 1024              | MAX_GANG_ZONES        | 最大帮派区域数量         |
@@ -30,7 +30,7 @@ tags: []
 | ------------------- | ------------------------ | ----------------------- |
 | 255                 | NO_TEAM                  | 无队伍标识              |
 | 0xFFFF              | INVALID_PLAYER_ID        | 无效玩家 ID             |
-| 0xFFFF              | INVALID_VEHICLE_ID       | 无效车辆 ID             |
+| 0xFFFF              | INVALID_VEHICLE_ID       | 无效载具 ID             |
 | 0xFFFF              | INVALID_ACTOR_ID         | 无效角色 ID             |
 | 0xFFFF              | INVALID_OBJECT_ID        | 无效物体 ID             |
 | Menu:0xFF           | INVALID_MENU             | 无效菜单 ID             |
@@ -42,53 +42,53 @@ tags: []
 
 ## 武器常量
 
-| 数值 | 武器名称        | 常量名称                | 对应武器说明     |
-| ---- | --------------- | ----------------------- | ---------------- |
-| 0    | 拳头            | WEAPON_FIST             | 徒手攻击         |
-| 1    | 黄铜指虎        | WEAPON_BRASSKNUCKLE     | 近战武器         |
-| 2    | 高尔夫球杆      | WEAPON_GOLFCLUB         | 钝器打击         |
-| 3    | 警棍            | WEAPON_NITESTICK        | 警用装备         |
-| 4    | 匕首            | WEAPON_KNIFE            | 刺伤武器         |
-| 5    | 棒球棍          | WEAPON_BAT              | 钝器打击         |
-| 6    | 铁铲            | WEAPON_SHOVEL           | 近战工具         |
-| 7    | 台球杆          | WEAPON_POOLSTICK        | 娱乐武器         |
-| 8    | 武士刀          | WEAPON_KATANA           | 冷兵器           |
-| 9    | 电锯            | WEAPON_CHAINSAW         | 高伤害近战       |
-| 10   | 紫色按摩棒      | WEAPON_DILDO            | 搞笑武器         |
-| 11   | 白色按摩棒      | WEAPON_DILDO2           | 搞笑武器         |
-| 12   | 振动器          | WEAPON_VIBRATOR         | 搞笑武器         |
-| 13   | 银色振动器      | WEAPON_VIBRATOR2        | 搞笑武器         |
-| 14   | 花束            | WEAPON_FLOWER           | 近战道具         |
-| 15   | 手杖            | WEAPON_CANE             | 钝器攻击         |
-| 16   | 手榴弹          | WEAPON_GRENADE          | 投掷爆炸物       |
-| 17   | 催泪瓦斯        | WEAPON_TEARGAS          | 范围控制武器     |
-| 18   | 燃烧瓶          | WEAPON_MOLTOV           | 燃烧效果投掷物   |
-| 22   | 柯尔特 45 手枪  | WEAPON_COLT45           | 基础手枪         |
-| 23   | 消音手枪        | WEAPON_SILENCED         | 带消音器的手枪   |
-| 24   | 沙漠之鹰        | WEAPON_DEAGLE           | 高威力手枪       |
-| 25   | 霰弹枪          | WEAPON_SHOTGUN          | 近距离高伤害     |
-| 26   | 短管霰弹枪      | WEAPON_SAWEDOFF         | 双管霰弹枪       |
-| 27   | 战斗霰弹枪      | WEAPON_SHOTGSPA         | 连发霰弹枪       |
-| 28   | UZI 冲锋枪      | WEAPON_UZI              | 高射速微型冲锋枪 |
-| 29   | MP5 冲锋枪      | WEAPON_MP5              | 标准冲锋枪       |
-| 30   | AK-47 突击步枪  | WEAPON_AK47             | 高伤害自动步枪   |
-| 31   | M4 卡宾枪       | WEAPON_M4               | 精准自动步枪     |
-| 32   | TEC9 微型冲锋枪 | WEAPON_TEC9             | 便携式冲锋枪     |
-| 33   | 猎枪            | WEAPON_RIFLE            | 狙击步枪         |
-| 34   | 狙击步枪        | WEAPON_SNIPER           | 高倍镜远程武器   |
-| 35   | 火箭发射器      | WEAPON_ROCKETLAUNCHER   | 爆炸性范围伤害   |
-| 36   | 热追踪导弹      | WEAPON_HEATSEEKER       | 自动追踪火箭     |
-| 37   | 火焰喷射器      | WEAPON_FLAMETHROWER     | 持续火焰伤害     |
-| 38   | 转轮机枪        | WEAPON_MINIGUN          | 超高射速重武器   |
-| 39   | 遥控炸弹包      | WEAPON_SATCHEL          | 可放置的定时炸弹 |
-| 40   | 炸弹            | WEAPON_BOMB             | 即爆炸弹         |
-| 41   | 喷漆罐          | WEAPON_SPRAYCAN         | 涂鸦工具         |
-| 42   | 灭火器          | WEAPON_FIREEXTINGUISHER | 灭火/推动效果    |
-| 43   | 相机            | WEAPON_CAMERA           | 拍照功能         |
-| 46   | 降落伞          | WEAPON_PARACHUTE        | 高空降落装备     |
-| 49   | 车辆            | WEAPON_VEHICLE          | 车辆碰撞伤害     |
-| 53   | 溺水            | WEAPON_DROWN            | 溺水死亡类型     |
-| 54   | 碰撞            | WEAPON_COLLISION        | 物理碰撞伤害类型 |
+| 数值 | 武器名称        | 常量名称                | 对应武器说明       |
+| ---- | --------------- | ----------------------- | ------------------ |
+| 0    | 拳头            | WEAPON_FIST             | 徒手攻击           |
+| 1    | 黄铜指虎        | WEAPON_BRASSKNUCKLE     | 近战武器           |
+| 2    | 高尔夫球杆      | WEAPON_GOLFCLUB         | 钝器打击           |
+| 3    | 警棍            | WEAPON_NITESTICK        | 警用装备           |
+| 4    | 匕首            | WEAPON_KNIFE            | 刺伤武器           |
+| 5    | 棒球棍          | WEAPON_BAT              | 钝器打击           |
+| 6    | 铁铲            | WEAPON_SHOVEL           | 近战工具           |
+| 7    | 台球杆          | WEAPON_POOLSTICK        | 娱乐武器           |
+| 8    | 武士刀          | WEAPON_KATANA           | 冷兵器             |
+| 9    | 电锯            | WEAPON_CHAINSAW         | 高伤害近战         |
+| 10   | 紫色按摩棒      | WEAPON_DILDO            | 搞笑武器           |
+| 11   | 白色按摩棒      | WEAPON_DILDO2           | 搞笑武器           |
+| 12   | 振动器          | WEAPON_VIBRATOR         | 搞笑武器           |
+| 13   | 银色振动器      | WEAPON_VIBRATOR2        | 搞笑武器           |
+| 14   | 花束            | WEAPON_FLOWER           | 近战道具           |
+| 15   | 手杖            | WEAPON_CANE             | 钝器攻击           |
+| 16   | 手榴弹          | WEAPON_GRENADE          | 投掷爆炸物         |
+| 17   | 催泪瓦斯        | WEAPON_TEARGAS          | 范围控制武器       |
+| 18   | 燃烧瓶          | WEAPON_MOLTOV           | 燃烧效果投掷物     |
+| 22   | 柯尔特 45 手枪  | WEAPON_COLT45           | 基础手枪           |
+| 23   | 消音手枪        | WEAPON_SILENCED         | 带消音器的手枪     |
+| 24   | 沙漠之鹰        | WEAPON_DEAGLE           | 高威力手枪         |
+| 25   | 霰弹枪          | WEAPON_SHOTGUN          | 近距离高伤害       |
+| 26   | 短管霰弹枪      | WEAPON_SAWEDOFF         | 双管霰弹枪         |
+| 27   | 战斗霰弹枪      | WEAPON_SHOTGSPA         | 连发霰弹枪         |
+| 28   | UZI 冲锋枪      | WEAPON_UZI              | 高射速微型冲锋枪   |
+| 29   | MP5 冲锋枪      | WEAPON_MP5              | 标准冲锋枪         |
+| 30   | AK-47 突击步枪  | WEAPON_AK47             | 高伤害自动步枪     |
+| 31   | M4 卡宾枪       | WEAPON_M4               | 精准自动步枪       |
+| 32   | TEC9 微型冲锋枪 | WEAPON_TEC9             | 便携式冲锋枪       |
+| 33   | 猎枪            | WEAPON_RIFLE            | 乡村步枪           |
+| 34   | 狙击步枪        | WEAPON_SNIPER           | 高倍镜远程武器     |
+| 35   | 火箭发射器      | WEAPON_ROCKETLAUNCHER   | 爆炸性范围伤害     |
+| 36   | 热追踪导弹      | WEAPON_HEATSEEKER       | 自动追踪火箭       |
+| 37   | 火焰喷射器      | WEAPON_FLAMETHROWER     | 持续火焰伤害       |
+| 38   | 转轮机枪        | WEAPON_MINIGUN          | 超高射速重武器     |
+| 39   | 遥控炸弹包      | WEAPON_SATCHEL          | 可遥控引爆的炸药包 |
+| 40   | 炸弹            | WEAPON_BOMB             | 即爆炸弹           |
+| 41   | 喷漆罐          | WEAPON_SPRAYCAN         | 涂鸦工具           |
+| 42   | 灭火器          | WEAPON_FIREEXTINGUISHER | 灭火/推动效果      |
+| 43   | 相机            | WEAPON_CAMERA           | 拍照功能           |
+| 46   | 降落伞          | WEAPON_PARACHUTE        | 高空降落装备       |
+| 49   | 载具            | WEAPON_VEHICLE          | 载具碰撞伤害       |
+| 53   | 溺水            | WEAPON_DROWN            | 溺水死亡类型       |
+| 54   | 碰撞            | WEAPON_COLLISION        | 物理碰撞伤害类型   |
 
 ## 玩家标记模式
 
@@ -124,25 +124,25 @@ tags: []
 
 ## 对话框样式
 
-| 数值 | 常量名称                     | 界面样式说明         |
-| ---- | ---------------------------- | -------------------- |
-| 0    | DIALOG_STYLE_MSGBOX          | 消息框样式（无输入） |
-| 1    | DIALOG_STYLE_INPUT           | 输入框样式           |
-| 2    | DIALOG_STYLE_LIST            | 列表选择样式         |
-| 3    | DIALOG_STYLE_PASSWORD        | 密码输入样式         |
-| 4    | DIALOG_STYLE_TABLIST         | 分页列表样式         |
-| 5    | DIALOG_STYLE_TABLIST_HEADERS | 带表头的分页列表样式 |
+| 数值 | 常量名称                     | 界面样式说明           |
+| ---- | ---------------------------- | ---------------------- |
+| 0    | DIALOG_STYLE_MSGBOX          | 消息框样式（无输入）   |
+| 1    | DIALOG_STYLE_INPUT           | 输入框样式             |
+| 2    | DIALOG_STYLE_LIST            | 列表选择样式           |
+| 3    | DIALOG_STYLE_PASSWORD        | 密码输入样式           |
+| 4    | DIALOG_STYLE_TABLIST         | 选项卡列表样式         |
+| 5    | DIALOG_STYLE_TABLIST_HEADERS | 带表头的选项卡列表样式 |
 
 ## 文本绘图字体
 
-| 数值 | 常量名称                     | 字体类型说明             |
-| ---- | ---------------------------- | ------------------------ |
-| 0    | TEXT_DRAW_FONT_0             | 标准游戏字体（GTA 样式） |
-| 1    | TEXT_DRAW_FONT_1             | 带黑色描边的粗体字体     |
-| 2    | TEXT_DRAW_FONT_2             | 细长型字体               |
-| 3    | TEXT_DRAW_FONT_3             | 压缩数字字体             |
-| 4    | TEXT_DRAW_FONT_SPRITE_DRAW   | 精灵图字体               |
-| 5    | TEXT_DRAW_FONT_MODEL_PREVIEW | 3D 模型预览字体          |
+| 数值 | 常量名称                     | 字体类型说明           |
+| ---- | ---------------------------- | ---------------------- |
+| 0    | TEXT_DRAW_FONT_0             | 《圣安地列斯》原生字体 |
+| 1    | TEXT_DRAW_FONT_1             | 带黑色描边的粗体字体   |
+| 2    | TEXT_DRAW_FONT_2             | 细长型字体             |
+| 3    | TEXT_DRAW_FONT_3             | GTA 风格字体           |
+| 4    | TEXT_DRAW_FONT_SPRITE_DRAW   | 精灵图字体             |
+| 5    | TEXT_DRAW_FONT_MODEL_PREVIEW | 3D 模型预览字体        |
 
 ## 文本绘图字体(open.mp 扩展)
 
@@ -197,10 +197,10 @@ tags: []
 
 ## 物体选择类型
 
-| 数值 | 常量名称                    | 选择范围说明     |
-| ---- | --------------------------- | ---------------- |
-| 1    | SELECT_OBJECT_GLOBAL_OBJECT | 选择全局物体     |
-| 2    | SELECT_OBJECT_PLAYER_OBJECT | 选择玩家私有物体 |
+| 数值 | 常量名称                    | 选择范围说明 |
+| ---- | --------------------------- | ------------ |
+| 1    | SELECT_OBJECT_GLOBAL_OBJECT | 选择全局物体 |
+| 2    | SELECT_OBJECT_PLAYER_OBJECT | 选择玩家物体 |
 
 ## 子弹命中类型
 
@@ -208,7 +208,7 @@ tags: []
 | ---- | ----------------------------- | ------------------ |
 | 0    | BULLET_HIT_TYPE_NONE          | 未命中任何目标     |
 | 1    | BULLET_HIT_TYPE_PLAYER        | 命中其他玩家       |
-| 2    | BULLET_HIT_TYPE_VEHICLE       | 命中车辆           |
+| 2    | BULLET_HIT_TYPE_VEHICLE       | 命中载具           |
 | 3    | BULLET_HIT_TYPE_OBJECT        | 命中地图物体       |
 | 4    | BULLET_HIT_TYPE_PLAYER_OBJECT | 命中玩家创建的物体 |
 
@@ -228,8 +228,8 @@ tags: []
 | 0    | SPECIAL_ACTION_NONE             | 无特殊动作       |
 | 1    | SPECIAL_ACTION_DUCK             | 蹲下动作         |
 | 2    | SPECIAL_ACTION_USEJETPACK       | 使用喷气背包     |
-| 3    | SPECIAL_ACTION_ENTER_VEHICLE    | 进入车辆动作     |
-| 4    | SPECIAL_ACTION_EXIT_VEHICLE     | 离开车辆动作     |
+| 3    | SPECIAL_ACTION_ENTER_VEHICLE    | 进入载具动作     |
+| 4    | SPECIAL_ACTION_EXIT_VEHICLE     | 离开载具动作     |
 | 5    | SPECIAL_ACTION_DANCE1           | 舞蹈动作1        |
 | 6    | SPECIAL_ACTION_DANCE2           | 舞蹈动作2        |
 | 7    | SPECIAL_ACTION_DANCE3           | 舞蹈动作3        |
@@ -310,23 +310,23 @@ tags: []
 
 ## 观察模式
 
-| 数值 | 常量名称             | 视角模式说明 |
-| ---- | -------------------- | ------------ |
-| 1    | SPECTATE_MODE_NORMAL | 自由视角观察 |
-| 2    | SPECTATE_MODE_FIXED  | 固定位置观察 |
-| 3    | SPECTATE_MODE_SIDE   | 侧面跟随视角 |
+| 数值 | 常量名称             | 视角模式说明             |
+| ---- | -------------------- | ------------------------ |
+| 1    | SPECTATE_MODE_NORMAL | 普通观察模式（第三人称） |
+| 2    | SPECTATE_MODE_FIXED  | 固定位置观察             |
+| 3    | SPECTATE_MODE_SIDE   | 侧面跟随视角             |
 
 ## NPC录制类型
 
 | 数值 | 常量名称                     | 记录用途说明 |
 | ---- | ---------------------------- | ------------ |
 | 0    | PLAYER_RECORDING_TYPE_NONE   | 无录制状态   |
-| 1    | PLAYER_RECORDING_TYPE_DRIVER | 车辆驾驶记录 |
+| 1    | PLAYER_RECORDING_TYPE_DRIVER | 载具驾驶记录 |
 | 2    | PLAYER_RECORDING_TYPE_ONFOOT | 步行动作记录 |
 
 # a_vehicles
 
-## 车辆改装类型
+## 载具改装类型
 
 | 数值 | 常量名称                | 改装部件类型   |
 | ---- | ----------------------- | -------------- |
@@ -345,7 +345,7 @@ tags: []
 | 12   | CARMODTYPE_VENT_RIGHT   | 右侧通风口改装 |
 | 13   | CARMODTYPE_VENT_LEFT    | 左侧通风口改装 |
 
-## 车辆参数状态
+## 载具参数状态
 
 | 数值 | 常量名称             | 参数状态说明 |
 | ---- | -------------------- | ------------ |
@@ -353,11 +353,11 @@ tags: []
 | 0    | VEHICLE_PARAMS_OFF   | 参数关闭状态 |
 | 1    | VEHICLE_PARAMS_ON    | 参数启用状态 |
 
-## 车辆模型信息
+## 载具模型信息
 
 | 数值 | 常量名称                          | 模型数据信息    |
 | ---- | --------------------------------- | --------------- |
-| 1    | VEHICLE_MODEL_INFO_SIZE           | 车辆模型尺寸    |
+| 1    | VEHICLE_MODEL_INFO_SIZE           | 载具模型尺寸    |
 | 2    | VEHICLE_MODEL_INFO_FRONTSEAT      | 前座坐标位置    |
 | 3    | VEHICLE_MODEL_INFO_REARSEAT       | 后座坐标位置    |
 | 4    | VEHICLE_MODEL_INFO_PETROLCAP      | 油箱盖位置      |

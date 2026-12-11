@@ -2,10 +2,10 @@
 title: GetPlayerGravity
 sidebar_label: GetPlayerGravity
 description: 获取玩家当前重力值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,6 +37,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerGravity](SetPlayerGravity): 设置玩家重力值
-- [GetGravity](GetGravity): 获取全局重力值
+- [SetPlayerGravity](SetPlayerGravity): 设置单个玩家的重力值
+- [GetGravity](GetGravity): 获取当前全局重力参数
 - [SetGravity](SetGravity): 设置全局重力值

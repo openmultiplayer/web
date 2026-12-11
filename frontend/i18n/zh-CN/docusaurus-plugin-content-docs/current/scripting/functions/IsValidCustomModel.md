@@ -2,10 +2,10 @@
 title: IsValidCustomModel
 sidebar_label: IsValidCustomModel
 description: 检测自定义模型ID是否有效。
-tags: ["自定义模型", "自定义皮肤", "简单模型"]
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -23,6 +23,6 @@ tags: ["自定义模型", "自定义皮肤", "简单模型"]
 
 ## 相关函数
 
-- [AddSimpleModel](AddSimpleModel): 添加新的自定义简单物体模型
-- [AddSimpleModelTimed](AddSimpleModelTimed): 添加带时限的自定义简单物体模型
-- [GetCustomModelPath](GetCustomModelPath): 获取自定义模型文件路径
+- [AddSimpleModel](AddSimpleModel): 添加一个新的自定义简单物体模型
+- [AddSimpleModelTimed](AddSimpleModelTimed): 添加一个新的自定义简单物体模型
+- [GetCustomModelPath](GetCustomModelPath): 获取自定义模型路径

@@ -2,10 +2,10 @@
 title: NPC_SetWeaponClipSize
 sidebar_label: NPC_SetWeaponClipSize
 description: 设置 NPC 武器的弹匣容量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 必须拥有武器此函数才能工作
 - 弹匣容量影响 NPC 在需要重新装填前可以发射多少弹药
@@ -54,10 +54,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): 获取武器弹匣容量
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置当前弹匣弹药
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取当前弹匣弹药
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
+- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): 获取当前弹夹容量
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置弹匣中的弹药
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
 
 ## 相关回调
 

@@ -2,7 +2,7 @@
 title: StopRecordingPlayerData
 sidebar_label: StopRecordingPlayerData
 description: 停止指定玩家通过StartRecordingPlayerData开始的所有数据录制。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

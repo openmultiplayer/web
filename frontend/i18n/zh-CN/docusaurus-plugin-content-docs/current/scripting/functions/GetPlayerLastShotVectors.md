@@ -2,7 +2,7 @@
 title: GetPlayerLastShotVectors
 sidebar_label: GetPlayerLastShotVectors
 description: 获取玩家最后一次射击子弹的起始点和命中点坐标
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -48,19 +48,20 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
 - 此函数仅在**开启**[延迟补偿](../../server/LagCompensation)时生效
 - 若子弹未命中任何物体，命中点坐标将返回 0。当前无法计算子弹在空中的飞行距离
+- 即使该次射击已脱同步（例如在 [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot) 中返回 0），函数仍会返回该次射击的信息
 
 :::
 
 ## 相关函数
 
-- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家持有的武器信息
-- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持的武器
+- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家指定槽位的武器及弹药数据（例如 SMG 槽位）
+- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
 - [VectorSize](VectorSize): 计算向量的模长
 
 ## 相关回调

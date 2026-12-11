@@ -1,18 +1,18 @@
 ---
 title: OnPlayerExitVehicle
 sidebar_label: OnPlayerExitVehicle
-description: 当玩家开始退出车辆时触发此回调函数。
-tags: ["玩家", "车辆"]
+description: 当玩家开始退出载具时触发此回调函数。
+tags: ["player", "vehicle"]
 ---
 
 ## 描述
 
-当玩家**开始**退出车辆时触发此回调函数。
+当玩家**开始**退出载具时触发此回调函数。
 
 | 参数      | 说明                 |
 | --------- | -------------------- |
-| playerid  | 正在退出车辆的玩家ID |
-| vehicleid | 玩家正在退出的车辆ID |
+| playerid  | 正在退出载具的玩家ID |
+| vehicleid | 玩家正在退出的载具ID |
 
 ## 返回值
 
@@ -24,13 +24,13 @@ tags: ["玩家", "车辆"]
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
-    format(string, sizeof(string), "提示：你正在退出车辆 %i", vehicleid);
+    format(string, sizeof(string), "提示：你正在退出载具 %i", vehicleid);
     SendClientMessage(playerid, 0xFFFFFFFF, string);
     return 1;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -45,14 +45,14 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerEnterVehicle](OnPlayerEnterVehicle): 当玩家开始进入车辆时触发
+- [OnPlayerEnterVehicle](OnPlayerEnterVehicle): 当玩家开始进入载具时触发
 - [OnPlayerStateChange](OnPlayerStateChange): 当玩家状态改变时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [RemovePlayerFromVehicle](../functions/RemovePlayerFromVehicle): 强制将玩家移出车辆
-- [GetPlayerVehicleSeat](../functions/GetPlayerVehicleSeat): 获取玩家所在车辆座位
+- [RemovePlayerFromVehicle](../functions/RemovePlayerFromVehicle): 强制将玩家移出载具
+- [GetPlayerVehicleSeat](../functions/GetPlayerVehicleSeat): 获取玩家所在载具座位

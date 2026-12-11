@@ -2,10 +2,10 @@
 title: OnScriptUnloadPlayer
 sidebar_label: OnScriptUnloadPlayer
 description: 当脚本卸载时，会为每个已连接的玩家调用此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.3.1.2748' />
+<VersionWarn name='callback' version='omp v1.3.1.2748' />
 
 ## 描述
 
@@ -29,7 +29,7 @@ public OnScriptUnloadPlayer(playerid, bool:isEntryScript)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -39,7 +39,7 @@ public OnScriptUnloadPlayer(playerid, bool:isEntryScript)
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnScriptLoadPlayer](OnScriptLoadPlayer): 当脚本加载时为每个玩家触发
 - [OnPlayerConnect](OnPlayerConnect): 当玩家连接服务器时触发

@@ -2,10 +2,10 @@
 title: NPC_GetWeaponReloadTime
 sidebar_label: NPC_GetWeaponReloadTime
 description: 获取 NPC 武器的换弹时间。
-tags: ["npc", "武器", "换弹"]
+tags: ["npc", "weapon", "reload"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回当前自定义换弹时间设置
 - 使用 NPC_GetWeaponActualReloadTime 获取默认游戏换弹时间
@@ -52,11 +52,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetWeaponReloadTime](NPC_SetWeaponReloadTime): 设置换弹时间
+- [NPC_SetWeaponReloadTime](NPC_SetWeaponReloadTime): 设置武器换弹时间
 - [NPC_GetWeaponActualReloadTime](NPC_GetWeaponActualReloadTime): 获取默认换弹时间
 - [NPC_IsReloading](NPC_IsReloading): 检查 NPC 是否正在换弹
 - [NPC_EnableReloading](NPC_EnableReloading): 启用/禁用换弹
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

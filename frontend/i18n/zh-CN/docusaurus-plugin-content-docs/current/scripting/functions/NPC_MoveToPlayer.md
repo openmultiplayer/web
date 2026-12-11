@@ -2,10 +2,10 @@
 title: NPC_MoveToPlayer
 sidebar_label: NPC_MoveToPlayer
 description: 让 NPC 移向并跟随玩家。
-tags: ["npc", "移动", "玩家", "跟随"]
+tags: ["npc", "movement", "player", "follow"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -62,11 +62,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_Move](NPC_Move): 将 NPC 移动到特定位置。
-- [NPC_StopMove](NPC_StopMove): 停止 NPC 移动。
-- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动。
-- [NPC_MoveByPath](NPC_MoveByPath): 让 NPC 沿预定义路径移动。
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
+- [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
+- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动
+- [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 到达目标时调用（连续跟随时不调用）。
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 到达目标时调用（持续跟随时不会调用）

@@ -2,10 +2,10 @@
 title: SetPlayerAdmin
 sidebar_label: SetPlayerAdmin
 description: 设置玩家为RCON管理员。
-tags: ["玩家", "远程控制台", "管理"]
+tags: ["player", "rcon", "administration"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -37,8 +37,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为 RCON 管理员
+- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为RCON管理员
 
 ## 相关回调
 
-- [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt): RCON 登录尝试回调
+- [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt): 当玩家尝试登录 RCON 时触发

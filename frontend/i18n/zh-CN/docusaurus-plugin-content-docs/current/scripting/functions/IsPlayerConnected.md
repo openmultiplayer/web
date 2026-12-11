@@ -2,7 +2,7 @@
 title: IsPlayerConnected
 sidebar_label: IsPlayerConnected
 description: 检查玩家是否已连接
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -34,7 +34,7 @@ KillPlayer(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -44,9 +44,9 @@ KillPlayer(playerid)
 
 ## 相关函数
 
-- [IsPlayerAdmin](IsPlayerAdmin): 检查玩家是否具有 RCON 管理员权限
+- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为RCON管理员
 
 ## 相关回调
 
-- [OnPlayerConnect](../callbacks/OnPlayerConnect): 玩家连接服务器时触发
-- [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect): 玩家断开连接时触发
+- [OnPlayerConnect](../callbacks/OnPlayerConnect): 当玩家连接服务器时触发
+- [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect): 当玩家断开连接时触发

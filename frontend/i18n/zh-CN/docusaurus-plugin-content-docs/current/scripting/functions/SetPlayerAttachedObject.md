@@ -2,7 +2,7 @@
 title: SetPlayerAttachedObject
 sidebar_label: SetPlayerAttachedObject
 description: 将物体附加到玩家指定骨骼上。
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述
@@ -45,11 +45,11 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-此函数与 CreateObject/CreatePlayerObject 物体池相互独立
+此函数与 [CreateObject](CreateObject) / [CreatePlayerObject](CreatePlayerObject) 的物体池相互独立。
 
 :::
 
@@ -62,9 +62,9 @@ public OnPlayerSpawn(playerid)
 ## 相关函数
 
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
-- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检测指定槽位是否被占用
-- [GetPlayerAttachedObject](GetPlayerAttachedObject): 获取指定槽位的附加物体数据
-- [EditAttachedObject](EditAttachedObject): 编辑已附加物体
+- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体
+- [GetPlayerAttachedObject](GetPlayerAttachedObject): 按索引获取玩家附加物体数据
+- [EditAttachedObject](EditAttachedObject): 编辑附加物体
 
 ## 相关资源
 

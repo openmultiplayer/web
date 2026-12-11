@@ -2,10 +2,10 @@
 title: NPC_GetPathPointCount
 sidebar_label: NPC_GetPathPointCount
 description: 获取 NPC 路径中点的数量。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -38,24 +38,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 
-forward ValidatePathBeforeUse(pathid);
-public ValidatePathBeforeUse(pathid)
-{
-    new pointCount = NPC_GetPathPointCount(pathid);
-
-    if (pointCount < 2)
-    {
-        printf("警告: 路径%d只有%d个点，移动需要至少2个点",
-            pathid, pointCount);
-        return 0;
-    }
-
-    printf("路径%d有效，有%d个点", pathid, pointCount);
-    return 1;
-}
 ```
 
-## 须知
+## 值得了解
 
 - 若路径无效或为空则返回 0
 
@@ -63,9 +48,9 @@ public ValidatePathBeforeUse(pathid)
 
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
-- [NPC_GetPathPoint](NPC_GetPathPoint): 获取特定点数据
-- [NPC_ClearPath](NPC_ClearPath): 从路径移除所有点
+- [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径中特定点的信息
+- [NPC_ClearPath](NPC_ClearPath): 清除路径中的所有点
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用

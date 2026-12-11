@@ -2,10 +2,10 @@
 title: NPC_RemovePointFromPath
 sidebar_label: NPC_RemovePointFromPath
 description: 从 NPC 路径中移除路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         if (NPC_RemovePointFromPath(PlayerPatrolPath[playerid], pointIndex))
         {
-            SendClientMessage(playerid, 0x00FF00FF, "从路径 %d 中移除点 %d（现在有 %d 个点）", pointIndex, PlayerPatrolPath[playerid], totalPoints - 1);
+            SendClientMessage(playerid, 0x00FF00FF, "移除点 %d（路径 %d，现在有 %d 个点）", pointIndex, PlayerPatrolPath[playerid], totalPoints - 1);
         }
         else
         {
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 点索引从 0 开始
 - 移除点会将所有后续点的索引向下移动一位
@@ -68,9 +68,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_ClearPath](NPC_ClearPath): 清除路径中的所有点
 - [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
-- [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径点信息
+- [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径中特定点的信息
 
 ## 相关回调
 
 - [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成沿路径移动时调用
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成任何移动时调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成任意移动时调用

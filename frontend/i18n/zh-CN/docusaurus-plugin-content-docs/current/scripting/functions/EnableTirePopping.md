@@ -2,12 +2,12 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: 通过此函数可以启用或禁用轮胎爆胎效果。
-tags: []
+tags: ["vehicle"]
 ---
 
 ## 描述
 
-通过此函数可以启用或禁用车辆轮胎爆胎机制。
+通过此函数可以启用或禁用载具轮胎爆胎机制。
 
 | 参数        | 说明                                   |
 | ----------- | -------------------------------------- |
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -38,7 +38,7 @@ public OnGameModeInit()
 
 :::note
 
-轮胎爆胎机制默认启用若需禁用此函数，需通过 [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) 回调手动实现
+轮胎爆胎机制默认启用若需禁用轮胎爆胎，需通过 [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) 回调手动实现
 
 :::
 

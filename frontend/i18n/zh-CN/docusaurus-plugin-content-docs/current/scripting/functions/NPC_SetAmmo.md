@@ -2,10 +2,10 @@
 title: NPC_SetAmmo
 sidebar_label: NPC_SetAmmo
 description: 设置 NPC 当前武器的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new ammo = strval(cmdtext[9]);
         if (ammo < 0)
-            return SendClientMessage(playerid, 0xFF0000FF, "弹药必须是非负整数。");
+            return SendClientMessage(playerid, 0xFF0000FF, "弹药必须为正数。");
 
         NPC_SetAmmo(npcid, ammo);
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d 弹药设置为 %d", npcid, ammo);
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 将弹药设置为 0 会使武器无法使用
 - 不同武器有不同的最大弹药容量
@@ -56,9 +56,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置当前弹匣弹药
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取当前弹匣弹药
-- [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): 启用无限弹药
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置弹匣中的弹药
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
+- [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): 启用/禁用无限弹药
 
 ## 相关回调
 

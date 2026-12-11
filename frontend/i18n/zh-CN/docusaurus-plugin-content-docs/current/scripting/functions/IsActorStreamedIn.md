@@ -2,10 +2,10 @@
 title: IsActorStreamedIn
 sidebar_label: IsActorStreamedIn
 description: 检查演员是否已为玩家流加载
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -19,7 +19,7 @@ tags: ["演员"]
 ## 返回值
 
 **1** - 演员已为玩家流加载  
-**0** - 演员尚未加载或不存在
+**0** - 演员未为该玩家流加载
 
 ## 示例
 

@@ -1,8 +1,8 @@
 ---
 title: SendCommand
 sidebar_label: SendCommand
-description: 强制 NPC 执行指定控制台命令。
-tags: []
+description: 强制 NPC 输入指定命令，从而产生该命令应有的效果。
+tags: ["npc", "chat"]
 ---
 
 :::warning
@@ -15,7 +15,7 @@ tags: []
 
 ## 描述
 
-此函数允许 NPC 模拟执行指定的控制台命令，并产生相应的游戏效果。
+此函数会强制 NPC 输入指定的命令，从而产生该命令应有的效果。
 
 | 参数          | 说明                 |
 | ------------- | -------------------- |

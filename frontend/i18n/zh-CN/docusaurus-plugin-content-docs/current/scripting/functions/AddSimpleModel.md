@@ -2,10 +2,10 @@
 title: AddSimpleModel
 sidebar_label: AddSimpleModel
 description: 添加可供下载的新自定义简单物体模型
-tags: ["自定义模型", "简单模型"]
+tags: ["custom model", "simple model"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.DL R1' />
+<VersionWarn version='SA-MP 0.3.DL R1' />
 
 ## 描述
 
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -52,7 +52,7 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [AddSimpleModelTimed](AddSimpleModelTimed): 添加一个带时限的自定义简单物体模型供下载
+- [AddSimpleModelTimed](AddSimpleModelTimed): 添加一个新的自定义简单物体模型供下载，仅在一天中的设定时间段内可见
 - [IsValidCustomModel](IsValidCustomModel): 验证自定义模型 ID 有效性
 - [GetCustomModelPath](GetCustomModelPath): 获取自定义模型路径
 

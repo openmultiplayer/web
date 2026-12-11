@@ -2,10 +2,10 @@
 title: GetObjectAttachedData
 sidebar_label: GetObjectAttachedData
 description: 获取物体的附加数据
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -14,7 +14,7 @@ tags: ["物体"]
 | 参数           | 说明                                 |
 | -------------- | ------------------------------------ |
 | objectid       | 需要获取附加数据的物体 ID            |
-| &parentVehicle | 存储父车辆 ID 的变量，通过引用传递。 |
+| &parentVehicle | 存储父载具 ID 的变量，通过引用传递。 |
 | &parentObject  | 存储父物体 ID 的变量，通过引用传递。 |
 | &parentPlayer  | 存储父玩家 ID 的变量，通过引用传递。 |
 

@@ -2,7 +2,7 @@
 title: GetPVarNameAtIndex
 sidebar_label: GetPVarNameAtIndex
 description: 通过索引获取玩家变量的名称
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述
@@ -26,4 +26,3 @@ tags: ["玩家变量"]
 - [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
 - [GetPVarFloat](GetPVarFloat): 获取玩家变量的浮点数值
 - [GetPVarString](GetPVarString): 获取玩家变量的字符串值
-- [GetPVarsUpperIndex](GetPVarsUpperIndex): 获取玩家变量的最大索引值

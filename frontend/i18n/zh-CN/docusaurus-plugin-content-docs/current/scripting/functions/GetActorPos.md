@@ -1,15 +1,15 @@
 ---
 title: GetActorPos
 sidebar_label: GetActorPos
-description: 获取演员的坐标位置。
-tags: ["演员"]
+description: 获取演员的位置。
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-获取演员的坐标位置。
+获取演员的位置。
 
 | 参数     | 说明                                                        |
 | -------- | ----------------------------------------------------------- |
@@ -35,4 +35,4 @@ GetActorPos(actorid, x, y, z);
 
 ## 相关函数
 
-- [SetActorPos](SetActorPos): 设置演员的坐标位置
+- [SetActorPos](SetActorPos): 设置演员的位置

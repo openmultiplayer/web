@@ -1,7 +1,8 @@
 ---
-title: 车辆ID
-sidebar_label: 车辆ID
-description: 车辆ID的完整列表
+title: 载具ID
+sidebar_label: 载具ID
+description: 载具ID的完整列表
+tags: ["vehicle"]
 ---
 
 import VehicleBrowser from "@site/src/components/VehicleBrowser";

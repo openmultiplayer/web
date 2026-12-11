@@ -1,12 +1,13 @@
 ---
-title: 纹理文本对齐方式
-sidebar_label: 纹理文本对齐方式
-description: 纹理文本对齐方式列表。
+title: 材质文本对齐方式
+sidebar_label: 材质文本对齐方式
+description: 材质文本对齐方式列表。
+tags: ["object", "material"]
 ---
 
 :::info
 
-[SetObjectMaterialText](../functions/SetObjectMaterialText) 函数包含两类参数——纹理文本对齐方式和纹理文本尺寸。本页面列出文本对齐方式参数。
+[SetObjectMaterialText](../functions/SetObjectMaterialText) 函数包含两类参数——材质文本对齐方式和材质文本尺寸。本页面列出文本对齐方式参数。
 
 :::
 

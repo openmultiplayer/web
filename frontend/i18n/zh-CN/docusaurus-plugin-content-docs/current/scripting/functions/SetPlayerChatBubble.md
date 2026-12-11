@@ -2,7 +2,7 @@
 title: SetPlayerChatBubble
 sidebar_label: SetPlayerChatBubble
 description: 在玩家名牌上方创建聊天气泡。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -32,7 +32,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -49,4 +49,4 @@ public OnPlayerText(playerid, text[])
 
 ## 相关函数
 
-- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 为玩家附加 3D 文本标签
+- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 将 3D 文本标签附加到玩家身上

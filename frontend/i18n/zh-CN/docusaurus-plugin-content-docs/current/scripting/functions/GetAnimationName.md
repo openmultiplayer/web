@@ -2,20 +2,20 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: 根据动画索引获取对应的动画库名称和动画名称。
-tags: []
+tags: ["animation"]
 ---
 
 ## 描述
 
 根据动画索引获取对应的动画库名称和动画名称。
 
-| 参数               | 说明                                                                   |
-| ------------------ | ---------------------------------------------------------------------- |
-| index              | 动画索引（由 [GetPlayerAnimationIndex](GetPlayerAnimationIndex) 返回） |
-| animationLibrary[] | 字符串变量，用于存储动画库名称                                         |
-| len1               | 存储动画库名称的字符串数组长度                                         |
-| animationName[]    | 字符串变量，用于存储动画名称                                           |
-| len2               | 存储动画名称的字符串数组长度                                           |
+| 参数                             | 说明                                                                   |
+| -------------------------------- | ---------------------------------------------------------------------- |
+| index                            | 动画索引（由 [GetPlayerAnimationIndex](GetPlayerAnimationIndex) 返回） |
+| animationLibrary[]               | 字符串变量，用于存储动画库名称                                         |
+| len1 = sizeof (animationLibrary) | 存储动画库名称的字符串数组长度                                         |
+| animationName[]                  | 字符串变量，用于存储动画名称                                           |
+| len2 = sizeof (animationName)    | 存储动画名称的字符串数组长度                                           |
 
 ## 返回值
 

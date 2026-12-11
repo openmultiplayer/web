@@ -2,7 +2,7 @@
 title: GameTextForAll
 sidebar_label: GameTextForAll
 description: 为所有玩家显示指定持续时间的'游戏文本'（屏幕文本）。
-tags: ["游戏文本"]
+tags: ["gametext"]
 ---
 
 ## 描述
@@ -41,19 +41,19 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-注意：如果游戏文本中使用的波浪号(`~`)符号数量为奇数，可能导致玩家客户端崩溃。在超过 255 个字符后使用颜色代码（例如`~r~`）会导致客户端崩溃。
+注意：如果游戏文本中使用的波浪号(`~`)符号数量为奇数，可能导致玩家客户端崩溃。在超过 255 个字符后使用颜色代码（例如`~r~`）可能会导致客户端崩溃。
 
 :::
 
 ## 相关函数
 
 - [HideGameTextForAll](HideGameTextForAll): 停止为所有玩家显示游戏文本样式
-- [GameTextForPlayer](GameTextForPlayer): 为单个玩家显示游戏文本
-- [HideGameTextForPlayer](HideGameTextForPlayer): 停止为单个玩家显示游戏文本样式
+- [GameTextForPlayer](GameTextForPlayer): 向玩家显示游戏文本
+- [HideGameTextForPlayer](HideGameTextForPlayer): 停止为玩家显示游戏文本样式
 - [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图
 
 ## 相关资源

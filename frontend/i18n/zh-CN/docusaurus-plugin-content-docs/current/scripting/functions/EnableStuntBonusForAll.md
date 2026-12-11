@@ -2,12 +2,12 @@
 title: EnableStuntBonusForAll
 sidebar_label: EnableStuntBonusForAll
 description: 为所有玩家启用或禁用特技奖励。
-tags: []
+tags: ["player", "stunt bonus"]
 ---
 
 ## 描述
 
-为所有玩家启用或禁用车辆特技奖励。启用时，玩家执行车辆特技（例如翘轮动作）将获得金钱奖励。
+为所有玩家启用或禁用载具特技奖励。启用时，玩家执行载具特技（例如翘轮动作）将获得金钱奖励。
 
 | 参数        | 说明                                   |
 | ----------- | -------------------------------------- |
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

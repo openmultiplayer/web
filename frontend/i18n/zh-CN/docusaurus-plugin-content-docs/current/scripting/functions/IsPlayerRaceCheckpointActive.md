@@ -2,10 +2,10 @@
 title: IsPlayerRaceCheckpointActive
 sidebar_label: IsPlayerRaceCheckpointActive
 description: 检测玩家当前是否显示竞速检查点。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -33,6 +33,6 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): 创建玩家专属竞速检查点
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否处于竞速检查点范围内
-- [IsPlayerCheckpointActive](IsPlayerCheckpointActive): 检测玩家是否激活普通检查点
+- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): 为玩家创建竞速检查点
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否在竞速检查点内
+- [IsPlayerCheckpointActive](IsPlayerCheckpointActive): 检查玩家当前是否有可见检查点

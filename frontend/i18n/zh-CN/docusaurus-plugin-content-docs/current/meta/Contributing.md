@@ -1,159 +1,197 @@
 ---
 title: 贡献指南
 sidebar_label: 贡献指南
-description: 参与SA-MP Wiki与open.mp文档贡献的完整指南
+description: 如何修正、新增和翻译 open.mp 文档中的页面。
+tags: ["contributing", "documentation"]
 ---
 
-本文档源码向所有人开放贡献！你只需拥有[GitHub](https://github.com)账号即可参与，无需掌握 Git 技术，所有操作均可通过网页界面完成！
+这些文档向所有人开放改进。你只需要一个 [GitHub](https://github.com) 账号：小修正完全可以在浏览器里完成，无需了解 Git。
 
-如需维护特定语言版本，请向[`CODEOWNERS`](https://github.com/openmultiplayer/web/blob/master/CODEOWNERS)文件提交 PR，在对应语言目录添加你的 GitHub 用户名。
+不想用 GitHub？在 [Discord](https://discord.gg/samp) 或[论坛](https://forum.open.mp)报告错误同样有帮助。
 
-## 内容编辑
+## 修正页面
 
-每个页面顶部均设有编辑入口：
+每个页面都有 **在 GitHub 上编辑** 链接：桌面端在右栏，手机端在页面内容下方。它会打开 GitHub 编辑器中该页面的文件（需要先登录）。
 
-![每个Wiki页面上的"编辑此页面"链接](https://assets.open.mp/assets/images/contributing/edit-this-page.png)
+例如，在 [SetVehicleAngularVelocity](../scripting/functions/SetVehicleAngularVelocity) 页面上，它会打开[这个文件](https://github.com/openmultiplayer/web/edit/master/frontend/docs/scripting/functions/SetVehicleAngularVelocity.md)。
 
-以[SetVehicleAngularVelocity](../scripting/functions/SetVehicleAngularVelocity)页面为例，点击编辑按钮将跳转至[GitHub 编辑界面](https://github.com/openmultiplayer/web/edit/master/frontend/docs/scripting/functions/SetVehicleAngularVelocity.md)，登录后可直接在线修改内容。
+完成修改后，以 **Pull Request** 的形式提出。维护者和其他社区成员会审核，可能会建议修改，然后合并。
 
-提交修改后创建"Pull Request"，Wiki 维护者与社区成员将审核你的变更，经讨论确认后合并至主分支。
+## 新增页面
 
-## 新增内容
+### 在浏览器中
 
-### GitHub 网页端
+在 [GitHub](https://github.com/openmultiplayer/web/tree/master/frontend/docs) 上打开页面应属的文件夹，然后使用 **Add file → Create new file**（如果文件已经写好，也可用 **Upload files**）。
 
-在 GitHub 目录页点击右上角"Add file"按钮：
+文件必须以 `.md` 结尾，并使用 Markdown 编写（[指南](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)）。然后选择 **Propose new file** 发起 Pull Request。
 
-![新增文件按钮](https://assets.open.mp/assets/images/contributing/add-new-file.png)
+### 在电脑上
 
-支持直接上传 Markdown 文件或在线编辑。文件扩展名必须为`.md`，格式规范参考[Markdown 指南](https://guides.github.com/features/mastering-markdown/)。
-
-### Git 本地操作
-
-克隆仓库至本地：
+克隆仓库并在本地启动站点：
 
 ```sh
 git clone https://github.com/openmultiplayer/web.git
+cd web/frontend
+npm install
+npm start
 ```
 
-在你喜欢的编辑器中打开它。我推荐使用Visual Studio Code，因为它提供了出色的Markdown文件编辑和格式化工具。如你所见，我正在使用Visual Studio Code撰写本文！
+站点运行在 `http://localhost:3000`，保存时会自动重新加载。
 
-![Visual Studio Code Markdown预览](https://assets.open.mp/assets/images/contributing/vscode.png)
+任何编辑器都可以。[Visual Studio Code](https://code.visualstudio.com) 配合 [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) 扩展可以发现大多数 Markdown 错误，[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) 可以保持格式一致。
 
-我推荐安装两个扩展以提升体验：
+#### 预览翻译
 
-- [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) by David Anson - 该扩展可确保Markdown格式正确，防止语法和语义错误。并非所有警告都至关重要，但有些有助于提高可读性。请运用最佳判断，如有疑问，直接咨询审阅者！
-- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) by Prettier.js团队 - 这是一个格式化工具，可自动格式化Markdown文件，使其风格统一。维基仓库的`package.json`中包含一些设置，扩展应能自动应用。请务必在编辑器设置中启用"保存时格式化"，这样每次保存时Markdown文件都会自动格式化！
+本地站点一次只显示一种语言，默认为英文。要检查译文，先停止（<kbd>Ctrl</kbd> + <kbd>C</kbd>），然后在同一个 `frontend` 文件夹中用该语言启动：
 
-## 注释、提示与约定
+```sh
+npm start -- --locale pt-BR
+```
 
-### 内部链接
+之后它运行在 `http://localhost:3000/pt-BR/`。使用 `frontend/i18n/` 下的语言文件夹名（`pt-BR`、`de`、`zh-CN`……）。`--` 会把选项传给站点；没有它，npm 会自己留下这个参数。
 
-站点内链接请勿使用绝对URL，应使用相对路径。
+预览时，语言菜单无法切换语言：其他语言会显示「Page not found」，直到你用该语言重启。再次运行 `npm start` 可回到英文。
 
-- ❌
+## 翻译
 
-  ```md
-  需配合[OnPlayerClickPlayer](https://www.open.mp/docs/scripting/callbacks/OnPlayerClickPlayer)使用
-  ```
+每种语言都在 `frontend/i18n/<language>/docusaurus-plugin-content-docs/current/` 下有自己的一份文档副本，目录和文件名与英文 `frontend/docs/` 相同。要翻译某个页面，就在相同路径下新增或编辑文件。没有译文的页面会显示英文版本。
 
-- ✔
+界面文本（按钮、标签、首页）位于 `frontend/i18n/<language>/code.json`；[仓库 README](https://github.com/openmultiplayer/web/blob/master/frontend/README.md#ui-translations-codejson) 说明了如何更新它。
 
-  ```md
-  需配合[OnPlayerClickPlayer](../callbacks/OnPlayerClickPlayer)使用
-  ```
+要帮助维护某种语言，请提交 Pull Request，把你的 GitHub 用户名加到 [`CODEOWNERS`](https://github.com/openmultiplayer/web/blob/master/CODEOWNERS) 中该语言对应的行，这样有改动时就会请你审核。
 
-`../`表示"返回上一级目录"。因此，如果你正在编辑的文件位于`functions`目录下，且要链接到`callbacks`，则使用`../`回到`scripting/`目录，再进入`callbacks/`目录，最后指定目标回调的文件名（不含`.md`）。
+## 约定
 
-### 图片
+想查看页面可用的所有内容（提示框、代码块、表格等）与 Markdown 并排渲染的效果，请参阅[格式示例](Examples)。
 
-图片应放置在`/static/images`内的子目录中。在`![]()`中引用图片时，只需使用`/images/`作为基础路径（无需添加`static`，该目录仅为仓库内部使用）。
+### Front matter
 
-如有疑问，请查阅其他使用了图片的页面，复制其实现方式。
+每个页面都以 front matter 开头：
 
-### 元数据
-
-此处**任何**文档的第一部分应为元数据：
-
-```mdx
+```md
 ---
-title: 我的文档
-sidebar_label: 我的文档
-description: 这是一个关于事物、汉堡等内容的页面，耶！
+title: SetPlayerPos
+sidebar_label: SetPlayerPos
+description: 设置玩家的位置。
+tags: ["player"]
 ---
 ```
 
-每个页面都应包含标题和描述。
+- `title` 和 `description` 是必需的。description 会显示在搜索引擎和链接预览中。
+- `tags` 对函数和回调很重要：**第一个标签决定页面在侧边栏中的分组**（玩家、载具、NPC、字符串、服务器……）。请使用已有标签；第一个标签无法识别的页面会归入「其他」。
+- 如果值中包含冒号，请用引号括起来，否则页面无法构建。
 
-关于`---`之间可包含的内容完整列表，请查看[Docusaurus文档](https://docusaurus.io/docs/markdown-features#markdown-headers)。
+其他可放在 front matter 中的内容，请参阅 [Docusaurus 文档](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-content-docs#markdown-front-matter)。
+
+### 新增资源页
+
+`scripting/resources/` 下的页面由 [`src/lib/resourceGroups.ts`](https://github.com/openmultiplayer/web/blob/master/frontend/src/lib/resourceGroups.ts) 中的列表在侧边栏分组。新增页面时，请把文件名加到对应分组，否则它会出现在「其他」下。
 
 ### 标题
 
-请勿使用`#`创建一级标题（`<h1>`），因为这会由系统自动生成。你的第一个标题**始终**应为`##`
+页面标题会从 front matter 自动显示，因此不要以 `#` 标题开头。章节从 `##` 开始：
 
-- ❌
+**不要：**
 
-  ```md
-  # 我的标题
+```md
+# 我的标题
 
-  这是关于...的文档
+这是关于……的文档
 
-  # 子章节
-  ```
+# 子章节
+```
 
-- ✔
+**要：**
 
-  ```md
-  这是关于...的文档
+```md
+这是关于……的文档
 
-  ## 子章节
-  ```
+## 子章节
+```
 
-### 技术引用使用`代码`片段
+### 内部链接
 
-在撰写包含函数名、数字、表达式或任何非标准书面语言的段落时，请使用反引号\`\`将它们括起来。这有助于区分描述性语言与技术元素的引用，如函数名和代码片段。
+链接其他页面时请使用相对路径，而不是完整 URL，这样链接在所有语言和本地预览中都能正常工作：
 
-- ❌
+**不要：**
 
-  > fopen函数将返回一个带有File:标签的值，该行没有问题，因为返回值被存储到一个同样带有File:标签的变量中（注意大小写也相同）。然而在下一行，值4被添加到文件句柄中。4没有标签[...]
+```md
+需配合 [OnPlayerClickPlayer](https://www.open.mp/docs/scripting/callbacks/OnPlayerClickPlayer) 使用
+```
 
-- ✔
+**要：**
 
-  > `fopen`函数将返回一个带有`File:`标签的值，该行没有问题，因为返回值被存储到一个同样带有`File:`标签的变量中（注意大小写也相同）。然而在下一行，值`4`被添加到文件句柄中。`4`没有标签
+```md
+需配合 [OnPlayerClickPlayer](../callbacks/OnPlayerClickPlayer) 使用
+```
 
-在上述示例中，`fopen`是一个函数名而非英语单词，因此用`代码`片段标记有助于将其与其他内容区分。
+`../` 表示向上一级文件夹：从 `functions/` 中的页面出发，`../callbacks/` 会到达 callbacks 文件夹。不要写 `.md`。
 
-此外，如果段落引用了示例代码块，这有助于读者将文字与示例关联起来。
+### 代码
+
+把代码块的语言标记写成 `pawn`（三个反引号后紧跟 `pawn`）以获得 Pawn 高亮：包括 `Float:` 这样的标签、`format()` 占位符和 `{FFFFFF}` 颜色。现有页面使用 `c`，高亮效果相同。C/C++ 插件代码请使用 `cpp`。
+
+在句子中，函数名、数值以及其他非普通语言的内容都应放在反引号中：
+
+**不要：**
+
+> fopen 函数返回一个带 File: 标签的值，下一行会加上 4。
+
+**要：**
+
+> `fopen` 函数返回一个带 `File:` 标签的值，下一行会加上 `4`。
+
+### 提示与警告
+
+对于读者绝不能错过的事情，请使用提示框：
+
+```md
+:::warning
+
+此函数已在 open.mp 中移除。请改用 [SetPlayerPos](../functions/SetPlayerPos)。
+
+:::
+```
+
+可用类型：`note`、`info`、`tip`、`warning` 和 `danger`。请保持简短并节制使用，否则它们就失去了醒目效果。
+
+### 版本提示
+
+仅在特定版本中存在的函数以版本横幅开头：
+
+```md
+<VersionWarn version='omp v1.1.0.2612' />
+```
+
+请使用函数加入时的版本，例如 `omp v1.1.0.2612` 或 `SA-MP 0.3.7`。
 
 ### 表格
 
-如果表格有表头，它们应位于顶部：
+把列名放在表头行，而不是第一行数据：
 
-- ❌
+**不要：**
 
-  ```md
-  |         |                      |
-  | ------- | -------------------- |
-  | 生命值  | 引擎状态             |
-  | 650     | 完好无损             |
-  | 650-550 | 白色烟雾             |
-  | 550-390 | 灰色烟雾             |
-  | 390-250 | 黑色烟雾             |
-  | < 250   | 起火（数秒后将爆炸） |
-  ```
+```md
+|         |          |
+| ------- | -------- |
+| 耐久度  | 引擎状态 |
+| 650     | 完好无损 |
+| 650-550 | 白色烟雾 |
+```
 
-- ✔
+**要：**
 
-  ```md
-  | 生命值  | 引擎状态             |
-  | ------- | -------------------- |
-  | 650     | 完好无损             |
-  | 650-550 | 白色烟雾             |
-  | 550-390 | 灰色烟雾             |
-  | 390-250 | 黑色烟雾             |
-  | < 250   | 起火（数秒后将爆炸） |
-  ```
+```md
+| 耐久度  | 引擎状态 |
+| ------- | -------- |
+| 650     | 完好无损 |
+| 650-550 | 白色烟雾 |
+```
+
+### 图片
+
+把图片放在 `frontend/public/images/` 下的文件夹中，并从 `/images/` 链接，例如 `![说明](/images/your-folder/picture.png)`。拿不准时，照抄已有带图片页面的做法。
 
 ## 许可协议
 
-所有open.mp项目均设有[贡献者许可协议](https://cla-assistant.io/openmultiplayer/homepage)。这基本上意味着你同意让我们使用你的作品，并将其置于开源许可之下。当你首次发起拉取请求时，CLA-Assistant机器人将发布一个链接，供你签署协议。
+所有 open.mp 项目都有[贡献者许可协议](https://cla-assistant.io/openmultiplayer/homepage)：你同意让我们使用你的作品，并以开源许可证发布。你首次发起 Pull Request 时，CLA Assistant 机器人会发布签署链接。

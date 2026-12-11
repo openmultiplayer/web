@@ -2,10 +2,10 @@
 title: NPC_SetVehicleGearState
 sidebar_label: NPC_SetVehicleGearState
 description: 设置 NPC 驾驶飞机时的起落架状态。
-tags: ["npc", "车辆", "飞机", "起落架"]
+tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -45,22 +45,22 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在 NPC 驾驶飞机时有效
-- 使用与[飞机起落架状态](../resources/landinggearstate)相同的常量：LANDING_GEAR_STATE_DOWN 和 LANDING_GEAR_STATE_UP
+- 使用与[载具起落架状态](../resources/landinggearstate)相同的常量：LANDING_GEAR_STATE_DOWN 和 LANDING_GEAR_STATE_UP
 - 使用 NPC_GetVehicleGearState 检查当前起落架状态
 
 ## 相关函数
 
 - [NPC_GetVehicleGearState](NPC_GetVehicleGearState): 获取当前起落架状态
 - [GetPlayerLandingGearState](GetPlayerLandingGearState): 获取玩家起落架状态
-- [GetVehicleLandingGearState](GetVehicleLandingGearState): 获取飞机起落架状态
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
+- [GetVehicleLandingGearState](GetVehicleLandingGearState): 获取载具起落架状态
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
 
 ## 相关资源
 
-- [飞机起落架状态](../resources/landinggearstate)
+- [载具起落架状态](../resources/landinggearstate)
 
 ## 相关回调
 

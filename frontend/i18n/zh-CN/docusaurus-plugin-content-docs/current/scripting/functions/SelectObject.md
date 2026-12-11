@@ -2,7 +2,7 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: 显示光标并允许玩家选取物体
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -36,9 +36,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [EditObject](EditObject): 编辑物体
-- [EditPlayerObject](EditPlayerObject): 编辑玩家所属物体
+- [EditPlayerObject](EditPlayerObject): 编辑玩家物体
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
-- [CancelEdit](CancelEdit): 取消物体编辑
-- [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): 玩家选取物体时触发的回调
+- [CancelEdit](CancelEdit): 取消编辑操作
+
+## 相关回调
+
+- [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): 当玩家选择物体后触发

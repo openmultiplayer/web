@@ -2,10 +2,10 @@
 title: HideGameTextForPlayer
 sidebar_label: HideGameTextForPlayer
 description: 停止向玩家显示游戏文本样式。
-tags: ["玩家", "游戏文本"]
+tags: ["player", "gametext"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -36,5 +36,5 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 - [GameTextForPlayer](GameTextForPlayer): 向玩家显示游戏文本
 - [GameTextForAll](GameTextForAll): 向所有玩家显示游戏文本
 - [GetGameText](GetGameText): 获取指定游戏文本样式的所有信息
-- [HasGameText](HasGameText): 玩家当前是否显示着指定样式的游戏文本？
-- [TextDrawHideForAll](TextDrawHideForAll): 为所有玩家隐藏文本绘图
+- [HasGameText](HasGameText): 检查玩家当前是否显示指定样式的游戏文本
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

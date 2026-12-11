@@ -1,21 +1,21 @@
 ---
 title: IsVehicleSirenEnabled
 sidebar_label: IsVehicleSirenEnabled
-description: 检测车辆警报器状态
-tags: ["车辆"]
+description: 检测载具警报器状态
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-检测指定车辆的警报器是否处于开启状态。
+检测指定载具的警报器是否处于开启状态。
 
 ## 参数说明
 
 | 参数      | 说明            |
 | --------- | --------------- |
-| vehicleid | 要检测的车辆 ID |
+| vehicleid | 要检测的载具 ID |
 
 ## 返回值
 
@@ -38,5 +38,6 @@ else
 
 ## 相关函数
 
-- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置车辆警报器状态
-- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换车辆警报器状态
+- [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置载具警报器状态
+- [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换载具警报器状态
+- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测载具警报器是否启用

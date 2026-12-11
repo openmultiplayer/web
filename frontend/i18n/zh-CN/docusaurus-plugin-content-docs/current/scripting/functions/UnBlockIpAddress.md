@@ -2,7 +2,7 @@
 title: UnBlockIpAddress
 sidebar_label: UnBlockIpAddress
 description: 解除通过BlockIpAddress封禁的IP地址。
-tags: ["管理", "IP地址"]
+tags: ["administration", "ip address"]
 ---
 
 ## 描述
@@ -29,7 +29,7 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [BlockIpAddress](BlockIpAddress): 封禁 IP 地址禁止连接服务器
+- [BlockIpAddress](BlockIpAddress): 阻止指定IP地址在指定时间内连接服务器
 - [IsBanned](IsBanned): 检测指定 IP 是否被封禁
 
 ## 相关回调

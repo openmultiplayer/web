@@ -1,44 +1,53 @@
 ---
 title: 玩家专属变量系统
-description: 玩家专属变量系统（简称PVar）是一种通过全局动态创建机制高效管理玩家变量的新方法，支持在服务器游戏模式与滤镜脚本中同时使用。
+sidebar_label: 玩家专属变量系统
+description: 玩家专属变量系统（简称 PVar）是一种高效、动态创建玩家变量的新方法，可在服务器游戏模式与滤镜脚本中同时使用。
+tags: ["tutorial", "player variable", "pvar"]
 ---
 
-**玩家专属变量系统**（简称 **PVar**）通过全局动态创建机制高效管理玩家变量，支持在服务器游戏模式与滤镜脚本中同时调用。
+**玩家专属变量系统**（简称 **PVar**）是一种高效、动态创建玩家变量的新方法，因此可在服务器游戏模式与滤镜脚本中同时使用。
 
-本系统类似于[服务器变量系统](servervariablesystem)，但针对单个玩家运作。关于 Pawn 属性与 PVar 的区别，请参阅相关技术文档。
+它类似于[服务器变量系统](servervariablesystem)，但以单个玩家为单位。
 
-## 核心优势
+:::warning
 
-SA-MP 0.3a R5 版本引入的 PVar 系统相比传统 MAX_PLAYERS 数组方案具有以下优势：
+本系统在 SA-MP 0.3a R5 中引入，在更早版本中无法使用！
 
-- **跨脚本共享**：PVar 可在游戏模式脚本和滤镜脚本间共享/访问，提升代码模块化程度
-- **自动内存管理**：玩家离开服务器后自动清除变量（在 OnPlayerDisconnect 之后触发），无需手动重置
-- **简化数据结构**：无需复杂枚举/玩家信息结构体
-- **内存优化**：动态分配内存，避免为未连接玩家预留空间
-- **便捷调试**：支持变量枚举与导出，便于调试和数据存储
-- **安全访问**：未定义变量默认返回 0 值，避免空指针错误
-- **大文本支持**：使用动态内存分配处理超长字符串
-- **运行时操作**：支持游戏内实时创建/修改变量
+:::
 
-## 性能局限
+## 优势
 
-- **速度折衷**：相比常规变量速度慢数倍，需在内存与性能间权衡
+相比创建 `MAX_PLAYERS` 大小的数组，玩家专属变量系统有几项主要优势。
 
-## 核心函数
+- PVar 可在游戏模式脚本与滤镜脚本之间共享/访问，使代码更容易模块化。
 
-| 函数名称                                              | 功能描述               |
-| ----------------------------------------------------- | ---------------------- |
-| [SetPVarInt](../scripting/functions/SetPVarInt)       | 设置玩家变量的整数值   |
-| [GetPVarInt](../scripting/functions/GetPVarInt)       | 获取玩家变量的整数值   |
-| [SetPVarString](../scripting/functions/SetPVarString) | 设置玩家变量的字符串值 |
-| [GetPVarString](../scripting/functions/GetPVarString) | 获取玩家变量的字符串值 |
-| [SetPVarFloat](../scripting/functions/SetPVarFloat)   | 设置玩家变量的浮点数值 |
-| [GetPVarFloat](../scripting/functions/GetPVarFloat)   | 获取玩家变量的浮点数值 |
-| [DeletePVar](../scripting/functions/DeletePVar)       | 删除指定玩家变量       |
+- 玩家离开服务器时（在 [OnPlayerDisconnect](../scripting/callbacks/OnPlayerDisconnect) 之后），PVar 会自动删除，因此无需为下一位加入服务器的玩家手动重置变量。
 
-```pawn
-#define PLAYER_VARTYPE_NONE   (0)  // 未定义类型
-#define PLAYER_VARTYPE_INT    (1)  // 整数类型
-#define PLAYER_VARTYPE_STRING (2)  // 字符串类型
-#define PLAYER_VARTYPE_FLOAT  (3)  // 浮点类型
-```
+- 基本不需要复杂的枚举/玩家信息结构体。
+
+- 不为那些很可能永远不会使用的玩家 ID 分配 Pawn 数组元素，从而节省内存。
+
+- 可以轻松枚举并打印/存储 PVar 列表，便于调试和存储玩家信息。
+
+- 即使尚未创建某个 PVar，它仍会返回默认值 0。
+
+- PVar 可通过动态分配的内存保存超长字符串。
+
+- 可以在游戏内设置、获取、创建 PVar。
+
+## 缺点
+
+- PVar 比普通变量慢数倍。通常更值得用内存换速度，而不是反过来。
+
+## 相关函数
+
+- [SetPVarInt](../scripting/functions/SetPVarInt): 设置整型玩家变量
+- [GetPVarInt](../scripting/functions/GetPVarInt): 获取玩家变量的整数值
+- [SetPVarString](../scripting/functions/SetPVarString): 设置字符串型玩家变量
+- [GetPVarString](../scripting/functions/GetPVarString): 获取玩家变量的字符串值
+- [SetPVarFloat](../scripting/functions/SetPVarFloat): 设置浮点型玩家变量
+- [GetPVarFloat](../scripting/functions/GetPVarFloat): 获取玩家变量的浮点数值
+- [DeletePVar](../scripting/functions/DeletePVar): 删除玩家变量
+- [GetPVarsUpperIndex](../scripting/functions/GetPVarsUpperIndex): 获取玩家变量的最大索引值
+- [GetPVarNameAtIndex](../scripting/functions/GetPVarNameAtIndex): 根据索引获取玩家变量名称
+- [GetPVarType](../scripting/functions/GetPVarType): 获取玩家变量的[类型](../scripting/resources/pvartypes)

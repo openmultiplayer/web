@@ -2,7 +2,7 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: 获取服务器整型变量的值
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -28,10 +28,10 @@ tags: []
 ```pawn
 // 获取服务器端口配置
 new serverPort = GetServerVarAsInt("port");
-printf("服务器端口号：%i", serverPort); // 输出示例："服务器端口号：7777"
+printf("服务器端口号：%i", serverPort);
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -42,4 +42,4 @@ printf("服务器端口号：%i", serverPort); // 输出示例："服务器端�
 ## 相关函数
 
 - [GetServerVarAsString](GetServerVarAsString): 以字符串形式获取服务器变量
-- [GetServerVarAsBool](GetServerVarAsBool): 以布尔值形式获取服务器变量
+- [GetServerVarAsBool](GetServerVarAsBool): 以布尔值获取服务器变量

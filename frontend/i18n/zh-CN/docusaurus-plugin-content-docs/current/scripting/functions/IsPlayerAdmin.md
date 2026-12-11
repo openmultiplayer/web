@@ -2,7 +2,7 @@
 title: IsPlayerAdmin
 sidebar_label: IsPlayerAdmin
 description: 检查玩家是否以RCON管理员身份登录
-tags: ["玩家", "远程控制台", "管理"]
+tags: ["player", "rcon", "administration"]
 ---
 
 ## 描述
@@ -33,8 +33,8 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [SetPlayerAdmin](SetPlayerAdmin): 授予玩家 RCON 管理员权限
-- [SendRconCommand](SendRconCommand): 通过脚本发送 RCON 指令
+- [SetPlayerAdmin](SetPlayerAdmin): 设置玩家为RCON管理员
+- [SendRconCommand](SendRconCommand): 通过脚本发送RCON命令
 
 ## 相关回调
 

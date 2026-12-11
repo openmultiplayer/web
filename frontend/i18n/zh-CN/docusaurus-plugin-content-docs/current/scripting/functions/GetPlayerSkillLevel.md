@@ -2,10 +2,10 @@
 title: GetPlayerSkillLevel
 sidebar_label: GetPlayerSkillLevel
 description: 获取玩家特定武器类型的技能等级
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -51,8 +51,8 @@ skill 参数是武器技能类型，不是武器 ID。点击[此处](../resource
 
 ## 相关函数
 
-- [SetPlayerSkillLevel](SetPlayerSkillLevel): 设置玩家的武器技能等级
+- [SetPlayerSkillLevel](SetPlayerSkillLevel): 设置玩家指定武器类型的技能等级
 
-## 扩展阅读
+## 相关资源
 
-- [武器技能类型](../resources/weaponskills): 用于设置玩家技能等级的武器类型列表
+- [武器技能类型](../resources/weaponskills): 用于设置玩家技能等级的武器技能类型列表

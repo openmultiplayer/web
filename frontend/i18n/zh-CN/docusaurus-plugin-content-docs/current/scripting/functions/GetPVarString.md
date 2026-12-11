@@ -2,7 +2,7 @@
 title: GetPVarString
 sidebar_label: GetPVarString
 description: 获取玩家变量的字符串值
-tags: ["玩家变量"]
+tags: ["player variable", "pvar"]
 ---
 
 ## 描述
@@ -18,7 +18,7 @@ tags: ["玩家变量"]
 
 ## 返回值
 
-返回字符串的实际长度。若变量未设置或玩家不存在，返回 **0**
+返回字符串的实际长度。若变量未设置，返回 **0**
 
 ## 示例代码
 
@@ -42,19 +42,20 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-当返回值为 0 时（变量未设置），`output` 数组内容不会自动清空，需手动重置数组内容以避免脏数据
+- 变量直到调用 [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect) 之后才会重置，因此在 OnPlayerDisconnect 中仍可访问这些值。
+- 当 [GetPVarString](GetPVarString) 返回 0 时（变量未设置），`output` 数组内容不会自动清空，需手动重置数组内容以避免脏数据。
 
 :::
 
 ## 相关函数
 
-- [SetPVarString](SetPVarString): 设置玩家变量的字符串值
-- [SetPVarInt](SetPVarInt): 设置玩家变量的整数值
+- [SetPVarString](SetPVarString): 设置字符串型玩家变量
+- [SetPVarInt](SetPVarInt): 设置整型玩家变量
 - [GetPVarInt](GetPVarInt): 获取玩家变量的整数值
-- [SetPVarFloat](SetPVarFloat): 设置玩家变量的浮点数值
+- [SetPVarFloat](SetPVarFloat): 设置浮点型玩家变量
 - [GetPVarFloat](GetPVarFloat): 获取玩家变量的浮点数值
-- [DeletePVar](DeletePVar): 删除指定玩家变量
+- [DeletePVar](DeletePVar): 删除玩家变量

@@ -2,10 +2,10 @@
 title: GetPlayerObjectMoveSpeed
 sidebar_label: GetPlayerObjectMoveSpeed
 description: 获取玩家物体的移动速度
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -32,6 +32,6 @@ new Float:moveSpeed = GetPlayerObjectMoveSpeed(playerid, playerobjectid);
 
 ## 相关函数
 
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体到新位置并设置速度
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [SetPlayerObjectMoveSpeed](SetPlayerObjectMoveSpeed): 设置玩家物体的移动速度
-- [GetObjectMoveSpeed](GetObjectMoveSpeed): 获取全局物体的移动速度
+- [GetObjectMoveSpeed](GetObjectMoveSpeed): 获取物体的移动速度

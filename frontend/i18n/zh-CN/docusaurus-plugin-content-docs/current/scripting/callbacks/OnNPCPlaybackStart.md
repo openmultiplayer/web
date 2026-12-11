@@ -2,10 +2,10 @@
 title: OnNPCPlaybackStart
 sidebar_label: OnNPCPlaybackStart
 description: 当 NPC 开始回放录制文件时调用此回调。
-tags: ["npc", "回放", "录制"]
+tags: ["npc", "playback", "recording"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -38,7 +38,7 @@ public OnNPCPlaybackStart(npcid, recordid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 `NPC_StartPlayback` 成功执行时立即调用此回调
 - `recordid` 对应已加载的录制文件
@@ -46,13 +46,13 @@ public OnNPCPlaybackStart(npcid, recordid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_StartPlayback](../functions/NPC_StartPlayback): 开始 NPC 录制回放
-- [NPC_StopPlayback](../functions/NPC_StopPlayback): 停止 NPC 回放
-- [NPC_PausePlayback](../functions/NPC_PausePlayback): 暂停/恢复 NPC 回放
+- [NPC_StartPlayback](../functions/NPC_StartPlayback): 开始回放录制
+- [NPC_StopPlayback](../functions/NPC_StopPlayback): 停止回放
+- [NPC_PausePlayback](../functions/NPC_PausePlayback): 暂停/恢复回放
 - [NPC_IsPlayingPlayback](../functions/NPC_IsPlayingPlayback): 检查 NPC 是否正在回放录制
 
 ## 相关回调
 
-- [OnNPCPlaybackEnd](OnNPCPlaybackEnd): 当 NPC 完成回放录制时调用
+- [OnNPCPlaybackEnd](OnNPCPlaybackEnd): 回放结束时调用

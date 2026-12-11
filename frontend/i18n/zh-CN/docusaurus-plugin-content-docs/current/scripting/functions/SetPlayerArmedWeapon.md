@@ -2,7 +2,7 @@
 title: SetPlayerArmedWeapon
 sidebar_label: SetPlayerArmedWeapon
 description: 设置玩家当前手持的武器（必须是玩家已拥有的武器）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -47,7 +47,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -59,8 +59,5 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 - [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 - [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
-
-## 相关资源
-
 - [武器 ID](../resources/weaponids)
 - [武器槽位](../resources/weaponslots)

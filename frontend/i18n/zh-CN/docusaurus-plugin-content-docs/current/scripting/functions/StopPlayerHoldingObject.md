@@ -2,7 +2,7 @@
 title: StopPlayerHoldingObject
 sidebar_label: StopPlayerHoldingObject
 description: 移除附加物体
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

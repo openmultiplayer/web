@@ -2,14 +2,14 @@
 title: fattrib
 sidebar_label: fattrib
 description: 设置文件属性。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-设置文件属性参数。
+设置文件属性。
 
 | 参数             | 说明                                                   |
 | ---------------- | ------------------------------------------------------ |
@@ -39,13 +39,13 @@ else
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 时间戳使用 UNIX 纪元时间（1970 年 1 月 1 日至今的秒数）
+- 时间戳使用 UNIX 纪元时间（自 1970 年 1 月 1 日午夜起经过的秒数）
 - 文件属性使用位掩码机制
-- 具体位掩码含义取决于底层文件系统（FAT/NTFS/ext 等）
+- 每个位的含义取决于底层文件系统（FAT/NTFS/ext 等）
 
 :::
 
@@ -56,18 +56,18 @@ else
 - [ftemp](ftemp): 创建临时文件流
 - [fremove](fremove): 删除文件
 - [fwrite](fwrite): 写入文件
-- [fputchar](fputchar): 写入单个字符到文件
-- [fgetchar](fgetchar): 从文件读取单个字符
-- [fblockwrite](fblockwrite): 写入数据块到文件
-- [fblockread](fblockread): 从文件读取数据块
-- [fseek](fseek): 定位文件指针位置
+- [fputchar](fputchar): 写入单个字符
+- [fgetchar](fgetchar): 读取单个字符
+- [fblockwrite](fblockwrite): 写入数据块
+- [fblockread](fblockread): 读取数据块
+- [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
 - [fmatch](fmatch): 检查文件名模式匹配
-- [ftell](ftell): 获取当前文件指针位置
-- [fflush](fflush): 刷新文件缓冲区到磁盘
-- [fstat](fstat): 获取文件大小和时间戳
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
-- [filecrc](filecrc): 计算文件 32 位 CRC 校验值
+- [filecrc](filecrc): 计算 CRC32 校验值
 - [fcreatedir](fcreatedir): 创建目录

@@ -2,10 +2,10 @@
 title: SetSVarString
 sidebar_label: SetSVarString
 description: 设置字符串型服务器变量。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R2' />
+<VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## 描述
 
@@ -38,8 +38,8 @@ printf("版本号: %s", string);
 ## 相关函数
 
 - [SetSVarInt](SetSVarInt): 设置整型服务器变量
-- [GetSVarInt](GetSVarInt): 获取整型服务器变量值
-- [GetSVarString](GetSVarString): 获取字符串型服务器变量值
+- [GetSVarInt](GetSVarInt): 获取整型服务器变量
+- [GetSVarString](GetSVarString): 获取字符串型服务器变量
 - [SetSVarFloat](SetSVarFloat): 设置浮点型服务器变量
-- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量值
+- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量
 - [DeleteSVar](DeleteSVar): 删除服务器变量

@@ -2,10 +2,10 @@
 title: GetTimerRemaining
 sidebar_label: GetTimerRemaining
 description: 获取定时器的剩余间隔时间。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -40,10 +40,10 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetTimer](SetTimer): 设置定时器
-- [SetTimerEx](SetTimerEx): 带参数设置定时器
+- [SetTimer](SetTimer): 创建基础定时器
+- [SetTimerEx](SetTimerEx): 创建带参数的定时器
 - [KillTimer](KillTimer): 终止定时器
 - [IsValidTimer](IsValidTimer): 验证定时器有效性
 - [IsRepeatingTimer](IsRepeatingTimer): 检测定时器是否循环
 - [GetTimerInterval](GetTimerInterval): 获取定时器间隔时间
-- [CountRunningTimers](CountRunningTimers): 统计运行中的定时器
+- [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量

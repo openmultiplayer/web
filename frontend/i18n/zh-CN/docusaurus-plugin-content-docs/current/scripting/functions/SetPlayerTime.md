@@ -2,7 +2,7 @@
 title: SetPlayerTime
 sidebar_label: SetPlayerTime
 description: 设置玩家的游戏时间。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -51,5 +51,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [SetWorldTime](SetWorldTime): 设置全局服务器时间
-- [GetPlayerTime](GetPlayerTime): 获取玩家时间
-- [TogglePlayerClock](TogglePlayerClock): 切换玩家时钟显示
+- [GetPlayerTime](GetPlayerTime): 获取玩家的当前时间
+- [TogglePlayerClock](TogglePlayerClock): 切换右上角时钟显示

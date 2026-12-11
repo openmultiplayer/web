@@ -2,10 +2,10 @@
 title: SetPlayerGravity
 sidebar_label: SetPlayerGravity
 description: 设置玩家的重力。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,6 +44,6 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [GetPlayerGravity](GetPlayerGravity): 获取玩家的重力参数
-- [SetGravity](SetGravity): 设置全局重力参数
+- [GetPlayerGravity](GetPlayerGravity): 获取玩家个体重力值
+- [SetGravity](SetGravity): 设置全局重力值
 - [GetGravity](GetGravity): 获取当前全局重力参数

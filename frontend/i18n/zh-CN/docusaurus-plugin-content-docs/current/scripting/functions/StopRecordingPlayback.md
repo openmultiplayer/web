@@ -2,7 +2,7 @@
 title: StopRecordingPlayback
 sidebar_label: StopRecordingPlayback
 description: 停止NPC当前正在运行的.rec文件，使其保持空闲状态直到接收到其他指令。
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning

@@ -2,19 +2,19 @@
 title: OnPlayerWeaponShot
 sidebar_label: OnPlayerWeaponShot
 description: 当玩家射击时触发此回调函数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-当玩家射击时触发此回调函数（仅支持枪械类武器）。
+当玩家射击时触发此回调函数（仅支持枪械类武器）。仅支持**乘客**位置的车载射击（不支持驾驶员车载射击，也不支持 Seasparrow / Hunter 射击）。
 
 | 参数                    | 说明                                              |
 | ----------------------- | ------------------------------------------------- |
 | playerid                | 射击的玩家ID                                      |
 | WEAPON:weaponid         | 使用的[武器ID](../resources/weaponids)            |
 | BULLET_HIT_TYPE:hittype | 子弹命中的[目标类型](../resources/bullethittypes) |
-| hitid                   | 被击中的玩家/车辆/物体ID                          |
+| hitid                   | 被击中的玩家/载具/物体ID                          |
 | Float:fX                | 命中点的X坐标                                     |
 | Float:fY                | 命中点的Y坐标                                     |
 | Float:fZ                | 命中点的Z坐标                                     |
@@ -39,7 +39,7 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -56,26 +56,26 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 
 :::
 
+# 已知错误与问题
+
 :::warning
 
-**已知问题**
-
-- 作为车辆驾驶员射击或开启瞄准镜向后射击时不会触发
-- 击中车辆内玩家时返回BULLET_HIT_TYPE_VEHICLE而非PLAYER类型
-- 0.3.7版本后需校验weaponid真实性以防止客户端崩溃
-- 武装车辆（如直升机机炮）射击时不会触发
+- 作为载具驾驶员开火，或在开启瞄准时向后射击（朝空中射击）时，不会调用此回调。
+- 射击载具内的玩家时，此回调会以 `BULLET_HIT_TYPE_VEHICLE` 触发，并带有正确的 `hitid`（被击中玩家所在载具的 ID），而不会以 `BULLET_HIT_TYPE_PLAYER` 触发。
+- **在 SA-MP 0.3.7 中部分修复**：如果恶意客户端发送伪造的武器数据，其他玩家的客户端可能会卡死或崩溃。为防止这种情况，请检查上报的 `weaponid` 是否真的能发射投射物。
+- 作为驾驶员进行驾车射击、发射 Seasparrow、Hunter 或其他武装载具的炮塔时，不会调用此回调。
 
 :::
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerGiveDamage](OnPlayerGiveDamage): 当玩家造成伤害时触发
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [GetPlayerLastShotVectors](../functions/GetPlayerLastShotVectors): 获取玩家最后发射的子弹向量
 

@@ -2,10 +2,10 @@
 title: NPC_IsMeleeAttacking
 sidebar_label: NPC_IsMeleeAttacking
 description: 检查 NPC 是否正在进行近战攻击。
-tags: ["npc", "近战攻击", "战斗风格"]
+tags: ["npc", "melee", "fighting"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 在近战攻击动画期间返回 true
 - 近战攻击通过 NPC_MeleeAttack 启动
@@ -56,4 +56,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 造成伤害时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

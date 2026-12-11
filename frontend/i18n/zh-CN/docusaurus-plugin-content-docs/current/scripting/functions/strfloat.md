@@ -2,10 +2,10 @@
 title: strfloat
 sidebar_label: strfloat
 description: 将字符串转换为浮点数。
-tags: ["字符串", "浮点数"]
+tags: ["string", "floating-point"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -31,7 +31,7 @@ new Float:value = strfloat(string);
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

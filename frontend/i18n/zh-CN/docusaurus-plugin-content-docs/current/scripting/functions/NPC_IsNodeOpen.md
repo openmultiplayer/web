@@ -2,10 +2,10 @@
 title: NPC_IsNodeOpen
 sidebar_label: NPC_IsNodeOpen
 description: 检查 NPC 节点是否打开。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 节点必须先通过 NPC_OpenNode 打开才能使用
 - 只有打开的节点才能被 NPC 播放

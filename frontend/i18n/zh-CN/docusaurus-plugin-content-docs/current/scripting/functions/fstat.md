@@ -1,15 +1,15 @@
 ---
 title: fstat
 sidebar_label: fstat
-description: 获取文件状态信息。
-tags: ["文件管理"]
+description: 返回文件的大小和时间戳。
+tags: ["file management"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取文件大小、最后修改时间戳及相关属性信息。
+返回文件的大小和时间戳。
 
 | 参数             | 说明                                                                            |
 | ---------------- | ------------------------------------------------------------------------------- |
@@ -60,9 +60,9 @@ else
 - [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

@@ -2,10 +2,10 @@
 title: SetModeRestartTime
 sidebar_label: SetModeRestartTime
 description: 设置主脚本加载之间的延迟时间（单位：秒）。
-tags: []
+tags: ["gamemode", "server"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

@@ -622,3 +622,262 @@ export const WEAPONS: Weapon[] = [
       "Only a death icon, can not be used in [GivePlayerWeapon](../functions/GivePlayerWeapon) etc. Used when a player gets 0 HP by SetPlayerHealth, exploding in a vehicle etc.",
   },
 ];
+
+export type WeaponTranslation = { name?: string; notes?: string; clip?: string };
+
+export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslation>> = {
+  "zh-CN": {
+    "0": {
+      "name": "拳头"
+    },
+    "1": {
+      "name": "黄铜指虎"
+    },
+    "2": {
+      "name": "高尔夫球杆"
+    },
+    "3": {
+      "name": "警棍"
+    },
+    "4": {
+      "name": "匕首",
+      "notes": "割喉动作可能导致玩家同步异常（其他玩家视角显示为死亡状态）。AFK 玩家被匕首击杀时可能不同步"
+    },
+    "5": {
+      "name": "棒球棍"
+    },
+    "6": {
+      "name": "铁铲"
+    },
+    "7": {
+      "name": "台球杆"
+    },
+    "8": {
+      "name": "武士刀",
+      "notes": "无法实现单人模式中的斩首效果"
+    },
+    "9": {
+      "name": "电锯"
+    },
+    "10": {
+      "name": "假阳具"
+    },
+    "11": {
+      "name": "假阳具"
+    },
+    "12": {
+      "name": "震动棒"
+    },
+    "13": {
+      "name": "震动棒"
+    },
+    "14": {
+      "name": "花束"
+    },
+    "15": {
+      "name": "手杖"
+    },
+    "16": {
+      "name": "手雷",
+      "notes": "不会产生火焰效果。仅对投掷时已加载的玩家同步",
+      "clip": "1"
+    },
+    "17": {
+      "name": "催泪瓦斯",
+      "notes": "SA-MP 中已禁用咳嗽效果。仅对投掷时已加载的玩家同步",
+      "clip": "1"
+    },
+    "18": {
+      "name": "燃烧瓶",
+      "notes": "会产生火焰效果。仅对投掷时已加载的玩家同步",
+      "clip": "1"
+    },
+    "22": {
+      "name": "柯尔特 45",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "17 (双持时 34)"
+    },
+    "23": {
+      "name": "消音手枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "17"
+    },
+    "24": {
+      "name": "沙漠之鹰",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "7"
+    },
+    "25": {
+      "name": "霰弹枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "1"
+    },
+    "26": {
+      "name": "短管霰弹枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "2 (双持时 4)"
+    },
+    "27": {
+      "name": "战斗霰弹枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "7"
+    },
+    "28": {
+      "name": "乌兹冲锋枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "50 (双持时 100)"
+    },
+    "29": {
+      "name": "MP5 冲锋枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "30"
+    },
+    "30": {
+      "name": "AK-47",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "30"
+    },
+    "31": {
+      "name": "M4 卡宾枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "50"
+    },
+    "32": {
+      "name": "TEC-9 冲锋枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级",
+      "clip": "50 (双持时 100)"
+    },
+    "33": {
+      "name": "乡村步枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级（但无实际效果）",
+      "clip": "1"
+    },
+    "34": {
+      "name": "狙击步枪",
+      "notes": "可通过 [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel) 设置技能等级（但无实际效果）",
+      "clip": "1"
+    },
+    "35": {
+      "name": "火箭发射器",
+      "notes": "仅对发射时已加载的玩家同步",
+      "clip": "1"
+    },
+    "36": {
+      "name": "热追踪火箭",
+      "notes": "锁定功能不同步。仅对发射时已加载的玩家同步",
+      "clip": "1"
+    },
+    "37": {
+      "name": "火焰喷射器",
+      "notes": "火箭爆炸或燃烧瓶引发的火焰伤害也使用此 ID。产生的火焰效果不同步",
+      "clip": "500 (显示为 50)"
+    },
+    "38": {
+      "name": "火神机枪",
+      "clip": "500"
+    },
+    "39": {
+      "name": "遥控炸弹",
+      "notes": "仅对投掷时已加载的玩家同步",
+      "clip": "1"
+    },
+    "40": {
+      "name": "起爆器",
+      "notes": "玩家投掷遥控炸弹时自动获得。也可引爆其他玩家投掷的炸弹"
+    },
+    "41": {
+      "name": "喷漆罐",
+      "notes": "被喷漆的玩家会触发窒息动画",
+      "clip": "500"
+    },
+    "42": {
+      "name": "灭火器",
+      "notes": "被喷射的玩家会窒息",
+      "clip": "500"
+    },
+    "43": {
+      "name": "相机",
+      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：`我的文档\\GTA San Andreas User Files\\Gallery`）",
+      "clip": "36"
+    },
+    "44": {
+      "name": "夜视镜",
+      "notes": "所有玩家都会看到视觉效果（已在 open.mp 中修复）"
+    },
+    "45": {
+      "name": "热成像镜",
+      "notes": "所有玩家都会看到视觉效果（已在 open.mp 中修复）"
+    },
+    "46": {
+      "name": "降落伞",
+      "notes": "使用降落伞俯冲时传送会导致死亡（可通过[ResetPlayerWeapons](../functions/ResetPlayerWeapons)修复）。弃机时自动获得（需在反作弊检测中豁免）"
+    },
+    "47": {
+      "name": "假手枪",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用"
+    },
+    "49": {
+      "name": "载具",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用"
+    },
+    "50": {
+      "name": "直升机旋翼",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用"
+    },
+    "51": {
+      "name": "爆炸",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用。可能通过火箭/手榴弹间接伤害触发"
+    },
+    "53": {
+      "name": "溺水",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用"
+    },
+    "54": {
+      "name": "碰撞",
+      "notes": "仅作为死亡图标，无法通过[GivePlayerWeapon](../functions/GivePlayerWeapon)等函数使用"
+    },
+    "200": {
+      "name": "连接",
+      "notes": "专用于[SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "201": {
+      "name": "断开连接",
+      "notes": "专用于[SendDeathMessage](../functions/SendDeathMessage)"
+    },
+    "255": {
+      "name": "自杀",
+      "notes": "仅作为死亡图标。当玩家通过 SetPlayerHealth 设 0 血、载具爆炸等情况触发"
+    },
+    "Cellphone": {
+      "name": "手机",
+      "notes": "已从游戏移除"
+    },
+    "Jetpack": {
+      "name": "喷气背包",
+      "notes": "无法作为武器使用，详见[SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)"
+    },
+    "Skateboard": {
+      "name": "滑板",
+      "notes": "已从游戏移除"
+    }
+  }
+};
+
+export const WEAPON_SLOT_TRANSLATIONS: Record<string, Record<string, string>> = {
+  "zh-CN": {
+    "Unarmed": "徒手",
+    "Melee": "近战",
+    "Pistols": "手枪",
+    "Shotguns": "霰弹枪",
+    "Machine guns": "冲锋枪",
+    "Assault rifles": "突击步枪",
+    "Rifles": "步枪",
+    "Heavy weapons": "重型武器",
+    "Explosives": "爆炸物",
+    "Equipment": "装备",
+    "Gifts": "礼物",
+    "Gadgets": "道具",
+    "Detonator": "引爆器",
+    "Death reasons": "死亡原因"
+  }
+};

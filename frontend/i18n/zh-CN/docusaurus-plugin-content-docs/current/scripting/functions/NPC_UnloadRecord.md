@@ -2,10 +2,10 @@
 title: NPC_UnloadRecord
 sidebar_label: NPC_UnloadRecord
 description: 从内存中卸载特定的 NPC 录制。
-tags: ["npc", "录制"]
+tags: ["npc", "recording"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 释放特定录制占用的内存
 - 卸载后录制 ID 变为无效

@@ -2,18 +2,18 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: 取消玩家的物体编辑模式。
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-强制终止指定玩家的物体编辑状态。
+取消指定玩家的物体编辑模式。
 
 | 参数     | 说明                |
 | -------- | ------------------- |
-| playerid | 要终止编辑的玩家 ID |
+| playerid | 要取消编辑的玩家 ID |
 
 ## 返回值
 
@@ -36,10 +36,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [BeginObjectSelecting](BeginObjectSelecting): 进入物体选择模式
-- [BeginObjectEditing](BeginObjectEditing): 开始编辑全局物体
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): 开始编辑玩家专属物体
+- [BeginObjectSelecting](BeginObjectSelecting): 选择物体
+- [BeginObjectEditing](BeginObjectEditing): 编辑物体
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): 编辑玩家物体
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
-- [CreateObject](CreateObject): 创建全局物体
-- [DestroyObject](DestroyObject): 销毁全局物体
-- [MoveObject](MoveObject): 移动全局物体
+- [CreateObject](CreateObject): 创建物体
+- [DestroyObject](DestroyObject): 销毁物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置

@@ -2,7 +2,7 @@
 title: acos
 sidebar_label: acos
 description: 获取余弦值的反函数角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述
@@ -37,6 +37,6 @@ public OnGameModeInit()
 - [floatsin](floatsin): 获取指定角度的正弦值
 - [floatcos](floatcos): 获取指定角度的余弦值
 - [floattan](floattan): 获取指定角度的正切值
-- [asin](asin): 获取正弦值的反函数角度（以度为单位）
-- [atan](atan): 获取正切值的反函数角度（以度为单位）
-- [atan2](atan2): 获取多值正切的反函数角度（以度为单位）
+- [asin](asin): 计算反正弦角度值
+- [atan](atan): 计算单值反正切角度值
+- [atan2](atan2): 计算多值反正切角度值

@@ -2,7 +2,7 @@
 title: OnPlayerConnect
 sidebar_label: OnPlayerConnect
 description: 当玩家连接到服务器时触发此回调
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -36,14 +36,14 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerDisconnect](OnPlayerDisconnect)：当玩家离开服务器时触发
+- [OnPlayerDisconnect](OnPlayerDisconnect)：当玩家断开连接时触发
 - [OnIncomingConnection](OnIncomingConnection)：当玩家尝试连接服务器时触发
 - [OnPlayerFinishedDownloading](OnPlayerFinishedDownloading)：当玩家完成自定义模型下载时触发

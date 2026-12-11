@@ -2,10 +2,10 @@
 title: GetVehicleHydraReactorAngle
 sidebar_label: GetVehicleHydraReactorAngle
 description: 获取九头蛇战机推进器角度
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,6 +22,14 @@ tags: ["车辆"]
 ```pawn
 new reactorAngle = GetVehicleHydraReactorAngle(vehicleid);
 ```
+
+## 值得了解
+
+:::note
+
+如果角度没有变化，默认值为 5000；完全抬起时为 0。其他情况下似乎会返回随机值。
+
+:::
 
 ## 相关函数
 

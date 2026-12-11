@@ -2,7 +2,7 @@
 title: StartRecordingPlayerData
 sidebar_label: StartRecordingPlayerData
 description: 开始将玩家移动轨迹录制到文件，该文件后续可供NPC回放使用。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

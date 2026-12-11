@@ -2,10 +2,10 @@
 title: NPC_IsPlayingPlayback
 sidebar_label: NPC_IsPlayingPlayback
 description: 检查 NPC 是否正在回放录制。
-tags: ["npc", "录制", "回放"]
+tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -17,7 +17,7 @@ tags: ["npc", "录制", "回放"]
 
 ## 返回值
 
-如果 NPC 正在回放回放则返回`true`，否则返回`false`。
+如果 NPC 正在回放录制则返回`true`，否则返回`false`。
 
 ## 示例
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 当 NPC 正在进行回放录制时返回 true
 
@@ -55,5 +55,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
-- [../callbacks/OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用
+- [OnNPCPlaybackStart](../callbacks/OnNPCPlaybackStart): 回放开始时调用
+- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用

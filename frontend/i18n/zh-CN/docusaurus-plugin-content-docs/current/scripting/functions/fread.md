@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: 从文件中读取单行内容。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
@@ -14,7 +14,7 @@ tags: ["文件管理"]
 | File:handle            | 要读取的文件句柄（由 [fopen](fopen) 返回）。 |
 | string[]               | 存储读取内容的字符串数组（引用传递）。       |
 | size = sizeof (string) | 要读取的字节数。                             |
-| bool:pack              | 是否启用压缩格式？（默认：false）。          |
+| bool:pack              | 是否使用 Packed 字符串？（默认：false）。    |
 
 ## 返回值
 
@@ -86,7 +86,7 @@ else
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -108,10 +108,10 @@ else
 - [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
-- [fstat](fstat): 获取文件状态信息
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

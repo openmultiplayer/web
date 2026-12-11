@@ -2,7 +2,7 @@
 title: GetRunningTimers
 sidebar_label: GetRunningTimers
 description: 获取当前运行的定时器数量
-tags: []
+tags: ["timer"]
 ---
 
 :::warning
@@ -29,4 +29,4 @@ printf("正在运行的定时器数量: %d", GetRunningTimers());
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器
-- [KillTimer](KillTimer): 终止指定定时器
+- [KillTimer](KillTimer): 终止定时器

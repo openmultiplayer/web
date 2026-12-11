@@ -2,10 +2,10 @@
 title: IsValidActor
 sidebar_label: IsValidActor
 description: 检测演员ID是否有效。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -40,6 +40,6 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [CreateActor](CreateActor): 创建新演员
+- [CreateActor](CreateActor): 创建演员（静态 NPC）
 - [GetActorPoolSize](GetActorPoolSize): 获取服务器最大演员 ID
-- [SetActorHealth](SetActorHealth): 设置演员生命值
+- [SetActorHealth](SetActorHealth): 设置演员的生命值

@@ -2,6 +2,7 @@
 title: 文本绘图
 sidebar_label: 文本绘图
 description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期显示动态内容
+tags: ["textdraw"]
 ---
 
 ## 什么是文本绘图？
@@ -17,7 +18,7 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 
 ## 全局文本绘图
 
-全局文本绘图可被创建并展示给所有玩家，但存在[数量限制](limits)。例如当服务器拥有 500 名玩家时，每个玩家最多只能创建 4 个全局文本绘图。此时便需要采用**玩家专属**文本绘图方案（下文将详细说明）。以下是**全局**文本绘图相关函数列表：
+全局文本绘图可被创建并展示给所有玩家，但存在[数量限制](limits)。例如当服务器拥有 500 名玩家时，每个玩家最多只能创建 4 个全局文本绘图。此时便需要采用**玩家文本绘图**方案（下文将详细说明）。以下是**全局**文本绘图相关函数列表：
 
 - [TextDrawCreate](../functions/TextDrawCreate): 创建文本绘图
 - [TextDrawDestroy](../functions/TextDrawDestroy): 销毁文本绘图
@@ -31,7 +32,7 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 - [TextDrawSetOutline](../functions/TextDrawSetOutline): 设置文本轮廓
 - [TextDrawSetShadow](../functions/TextDrawSetShadow): 设置文本阴影
 - [TextDrawSetProportional](../functions/TextDrawSetProportional): 启用等比例缩放
-- [TextDrawUseBox](../functions/TextDrawUseBox): 启用文本框显示
+- [TextDrawUseBox](../functions/TextDrawUseBox): 切换文本框显示
 - [TextDrawSetString](../functions/TextDrawSetString): 更新文本内容
 - [TextDrawShowForPlayer](../functions/TextDrawShowForPlayer): 对玩家显示
 - [TextDrawHideForPlayer](../functions/TextDrawHideForPlayer): 对玩家隐藏
@@ -46,25 +47,25 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 - [TextDrawGetFont](../functions/TextDrawGetFont): 获取字体样式
 - [TextDrawGetLetterSize](../functions/TextDrawGetLetterSize): 获取字符宽高尺寸
 - [TextDrawGetOutline](../functions/TextDrawGetOutline): 获取文本轮廓线粗细
-- [TextDrawGetPos](../functions/TextDrawGetPos): 获取绘制坐标位置
+- [TextDrawGetPos](../functions/TextDrawGetPos): 获取文本绘图的位置
 - [TextDrawGetPreviewModel](../functions/TextDrawGetPreviewModel): 获取 3D 预览模型 ID
 - [TextDrawGetPreviewRot](../functions/TextDrawGetPreviewRot): 获取模型旋转角度与缩放值
-- [TextDrawGetPreviewVehCol](../functions/TextDrawGetPreviewVehCol): 获取预览车辆颜色配置
-- [TextDrawGetPreviewVehicleColours](../functions/TextDrawGetPreviewVehicleColours): 获取预览车辆完整配色方案
+- [TextDrawGetPreviewVehCol](../functions/TextDrawGetPreviewVehCol): 获取预览载具颜色配置
+- [TextDrawGetPreviewVehicleColours](../functions/TextDrawGetPreviewVehicleColours): 获取预览载具完整配色方案
 - [TextDrawGetShadow](../functions/TextDrawGetShadow): 获取阴影效果尺寸
 - [TextDrawGetString](../functions/TextDrawGetString): 获取当前显示文本内容
 - [TextDrawGetTextSize](../functions/TextDrawGetTextSize): 获取文本框 XY 轴尺寸
 - [TextDrawIsBox](../functions/TextDrawIsBox): 检测文本框状态（是否为框体）
 - [TextDrawIsProportional](../functions/TextDrawIsProportional): 检测是否启用等比例缩放
 - [TextDrawIsSelectable](../functions/TextDrawIsSelectable): 检测文本是否可被选中交互
-- [TextDrawSetPos](../functions/TextDrawSetPos): 重置绘制坐标位置
+- [TextDrawSetPos](../functions/TextDrawSetPos): 设置文本绘图的位置
 - [TextDrawSetStringForPlayer](../functions/TextDrawSetStringForPlayer): 为指定玩家更新文本内容
 
 ---
 
 ## 玩家文本绘图
 
-玩家专属文本绘图仅针对特定玩家创建。每个玩家可创建多达 256 个专属文本绘图，这意味着在 500 名玩家的服务器上可同时存在 128,000 个玩家专属文本绘图，远超 2048 个的限制。此类文本绘图应专用于非静态内容显示，切勿将其用于展示网站地址等静态内容，而应应用于车辆生命值指示器等动态信息显示。
+玩家文本绘图仅针对特定玩家创建。每个玩家可创建多达 256 个玩家文本绘图，这意味着在 500 名玩家的服务器上可同时存在 128,000 个玩家文本绘图，远超 2048 个的限制。此类文本绘图应专用于非静态内容显示，切勿将其用于展示网站地址等静态内容，而应应用于载具耐久度指示器等动态信息显示。
 
 - [CreatePlayerTextDraw](../functions/CreatePlayerTextDraw): 创建玩家文本绘图
 - [PlayerTextDrawDestroy](../functions/PlayerTextDrawDestroy): 销毁玩家文本绘图
@@ -94,24 +95,24 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 - [PlayerTextDrawGetFont](../functions/PlayerTextDrawGetFont): 获取当前字体
 - [PlayerTextDrawGetLetterSize](../functions/PlayerTextDrawGetLetterSize): 获取字符宽高数值
 - [PlayerTextDrawGetOutline](../functions/PlayerTextDrawGetOutline): 获取轮廓线尺寸
-- [PlayerTextDrawGetPos](../functions/PlayerTextDrawGetPos): 获取绘制坐标
+- [PlayerTextDrawGetPos](../functions/PlayerTextDrawGetPos): 获取玩家文本绘图的位置
 - [PlayerTextDrawGetPreviewModel](../functions/PlayerTextDrawGetPreviewModel): 获取 3D 预览模型 ID
 - [PlayerTextDrawGetPreviewRot](../functions/PlayerTextDrawGetPreviewRot): 获取模型旋转与缩放参数
-- [PlayerTextDrawGetPreviewVehicleColours](../functions/PlayerTextDrawGetPreviewVehicleColours): 获取车辆预览配色方案
+- [PlayerTextDrawGetPreviewVehicleColours](../functions/PlayerTextDrawGetPreviewVehicleColours): 获取载具预览配色方案
 - [PlayerTextDrawGetShadow](../functions/PlayerTextDrawGetShadow): 获取阴影尺寸
 - [PlayerTextDrawGetString](../functions/PlayerTextDrawGetString): 获取当前显示文本
 - [PlayerTextDrawGetTextSize](../functions/PlayerTextDrawGetTextSize): 获取文本框尺寸参数
 - [PlayerTextDrawIsBox](../functions/PlayerTextDrawIsBox): 检测文本框状态
 - [PlayerTextDrawIsProportional](../functions/PlayerTextDrawIsProportional): 检测等比缩放状态
 - [PlayerTextDrawIsSelectable](../functions/PlayerTextDrawIsSelectable): 检测可选状态
-- [PlayerTextDrawSetPos](../functions/PlayerTextDrawSetPos): 重置绘制坐标
-- [PlayerTextDrawSetPreviewVehicleColours](../functions/PlayerTextDrawSetPreviewVehicleColours): 设置车辆预览配色（需配合 3D 模型显示）
+- [PlayerTextDrawSetPos](../functions/PlayerTextDrawSetPos): 设置玩家文本绘图的位置
+- [PlayerTextDrawSetPreviewVehicleColours](../functions/PlayerTextDrawSetPreviewVehicleColours): 设置载具预览配色（需配合 3D 模型显示）
 
 ---
 
 ## 变量声明
 
-当创建文本绘图时，必须确定要创建的是全局文本绘图（如网站地址、全局公告）还是玩家专属文本绘图（如击杀数、死亡数、分数）。
+当创建文本绘图时，必须确定要创建的是全局文本绘图（如网站地址、全局公告）还是玩家文本绘图（如击杀数、死亡数、分数）。
 
 ### 全局文本绘图
 
@@ -121,11 +122,11 @@ description: 文本绘图是在玩家屏幕上绘制的文字元素，可长期�
 new Text:gMyText = Text:INVALID_TEXT_DRAW;
 ```
 
-### 玩家专属文本绘图
+### 玩家文本绘图
 
-玩家专属文本绘图与常规"全局"文本绘图在功能上完全一致，但仅针对单个玩家创建。这种机制特别适用于需要展示玩家个性化数据的场景，例如显示击杀数/得分的统计信息栏。
+玩家文本绘图与常规"全局"文本绘图在功能上完全一致，但仅针对单个玩家创建。这种机制特别适用于需要展示玩家个性化数据的场景，例如显示击杀数/得分的统计信息栏。
 
-使用玩家专属文本绘图可有效规避全局文本绘图的数量限制（每个玩家可独立创建 256 个），同时在玩家断开连接时系统会自动销毁其专属文本绘图，显著降低资源管理复杂度。
+使用玩家文本绘图可有效规避全局文本绘图的数量限制（每个玩家可独立创建 256 个），同时在玩家断开连接时系统会自动销毁其玩家文本绘图，显著降低资源管理复杂度。
 
 ```pawn
 new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
@@ -137,7 +138,7 @@ new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 
 :::
 
-函数命名规则：全局函数中的'TextDraw'改为'PlayerTextDraw'（例如 [创建玩家文本绘图](../functions/CreatePlayerTextDraw)），但字符串设置函数例外（'TextDrawSetString' 变为 'PlayerTextDrawSetString'）。
+函数命名规则：全局函数中的 'TextDraw' 改为 'PlayerTextDraw'，唯一的例外是 [创建玩家文本绘图](../functions/CreatePlayerTextDraw)（'TextDrawSetString' 仍按规则变为 'PlayerTextDrawSetString'）。
 
 ---
 
@@ -190,7 +191,7 @@ public OnGameModeInit()
 | 2   | 仅含大写字母的清晰字体 | 通用场景适用               |
 | 3   | GTA 风格字体           | 放大不失真，适合大尺寸文本 |
 
-SA-MP 0.3d 版本新增第四种字体（ID 4），需配合 [TextDrawCreate](../functions/TextDrawCreate) 和 [TextDrawTextSize](../functions/TextDrawTextSize) 函数使用，用于显示材质精灵。此功能后续详解。
+SA-MP 0.3d 版本新增一种字体（ID 4），需配合 [TextDrawCreate](../functions/TextDrawCreate) 和 [TextDrawTextSize](../functions/TextDrawTextSize) 函数使用，用于显示材质精灵。此功能后续详解。
 
 ---
 
@@ -210,6 +211,8 @@ SA-MP 0.3d 版本新增第四种字体（ID 4），需配合 [TextDrawCreate](..
 **返回值：**
 
 不返回特定值。
+
+playerid 由 OnPlayerConnect 回调传入，文本绘图 ID 则保存在 'gMyText' 变量中。
 
 实现代码：
 

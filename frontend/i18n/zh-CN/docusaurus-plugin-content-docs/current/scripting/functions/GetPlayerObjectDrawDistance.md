@@ -2,10 +2,10 @@
 title: GetPlayerObjectDrawDistance
 sidebar_label: GetPlayerObjectDrawDistance
 description: 获取玩家物体的绘制距离
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

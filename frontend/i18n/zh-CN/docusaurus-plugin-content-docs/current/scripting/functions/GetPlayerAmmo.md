@@ -2,7 +2,7 @@
 title: GetPlayerAmmo
 sidebar_label: GetPlayerAmmo
 description: 获取玩家当前武器的弹药量
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -47,4 +47,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [SetPlayerAmmo](SetPlayerAmmo): 设置指定玩家武器的弹药量
-- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家武器数据信息
+- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家指定槽位的武器及弹药数据（例如 SMG 槽位）

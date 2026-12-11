@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToPlayer
 sidebar_label: AttachPlayerObjectToPlayer
 description: 功能与AttachObjectToPlayer相同，但针对玩家创建的物体。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述
@@ -39,7 +39,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -49,25 +49,25 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [CreatePlayerObject](CreatePlayerObject): 为单个玩家创建物体
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体
 - [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体
 - [IsValidPlayerObject](IsValidPlayerObject): 验证玩家物体有效性
-- [MovePlayerObject](MovePlayerObject): 移动玩家物体
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
 - [StopPlayerObject](StopPlayerObject): 停止玩家物体移动
 - [SetPlayerObjectRot](SetPlayerObjectRot): 设置玩家物体旋转
-- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体坐标
-- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体坐标
-- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转
+- [GetPlayerObjectPos](GetPlayerObjectPos): 获取玩家物体的位置
+- [SetPlayerObjectPos](SetPlayerObjectPos): 设置玩家物体的位置
+- [GetPlayerObjectRot](GetPlayerObjectRot): 获取玩家物体旋转角度
 - [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
-- [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加的物体
-- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检测玩家附加物体槽位占用
+- [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
+- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
 - [IsValidObject](IsValidObject): 验证物体有效性
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [StopObject](StopObject): 停止物体移动
-- [SetObjectPos](SetObjectPos): 设置物体坐标
+- [SetObjectPos](SetObjectPos): 设置物体的位置
 - [SetObjectRot](SetObjectRot): 设置物体旋转
-- [GetObjectPos](GetObjectPos): 获取物体坐标
-- [GetObjectRot](GetObjectRot): 获取物体旋转
+- [GetObjectPos](GetObjectPos): 获取物体的位置
+- [GetObjectRot](GetObjectRot): 获取物体旋转角度
 - [AttachObjectToPlayer](AttachObjectToPlayer): 将物体附加到玩家

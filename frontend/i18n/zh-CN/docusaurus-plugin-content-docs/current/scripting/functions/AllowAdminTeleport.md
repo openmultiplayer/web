@@ -2,7 +2,7 @@
 title: AllowAdminTeleport
 sidebar_label: AllowAdminTeleport
 description: 控制远程控制台管理员是否可通过设置路径点传送
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 :::warning
@@ -37,5 +37,5 @@ public OnGameModeInit()
 ## 相关函数
 
 - [IsAdminTeleportAllowed](IsAdminTeleportAllowed): 检测是否允许管理员通过地图右键传送
-- [IsPlayerAdmin](IsPlayerAdmin): 验证玩家是否具有管理员权限
-- [AllowPlayerTeleport](AllowPlayerTeleport): 控制玩家路径点传送功能开关
+- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为RCON管理员
+- [AllowPlayerTeleport](AllowPlayerTeleport): 设置玩家的地图传送权限

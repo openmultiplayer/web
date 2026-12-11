@@ -1,6 +1,7 @@
 ---
 title: 玩家专属变量类型
 sidebar_label: 玩家专属变量类型
+tags: ["player variable", "pvar"]
 ---
 
 :::info

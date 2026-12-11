@@ -2,10 +2,10 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: 设置演员的生命值。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

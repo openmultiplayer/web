@@ -2,7 +2,7 @@
 title: GetMyFacingAngle
 sidebar_label: GetMyFacingAngle
 description: 获取NPC当前的面朝角度
-tags: []
+tags: ["npc", "angle"]
 ---
 
 :::warning

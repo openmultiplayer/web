@@ -2,12 +2,12 @@
 title: floatsin
 sidebar_label: floatsin
 description: 获取指定角度的正弦值
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
 
-获取指定角度的[正弦值](https://en.wikipedia.org/wiki/Sine_and_cosine)。输入角度可使用弧度、角度或梯度单位。
+获取指定角度的[正弦值](https://en.wikipedia.org/wiki/Sine_and_cosine)。输入角度可使用弧度、度数或百分度单位。
 
 | 参数           | 说明                                                                          |
 | -------------- | ----------------------------------------------------------------------------- |
@@ -37,7 +37,7 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: 取消玩家的物体编辑模式
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -40,4 +40,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置

@@ -2,7 +2,7 @@
 title: GetPlayerTargetPlayer
 sidebar_label: GetPlayerTargetPlayer
 description: 检查玩家正在瞄准的目标玩家
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -31,12 +31,12 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
 - 不适用于游戏手柄/控制器，且存在有效距离限制。
-- 狙击步枪（Sniper Rifle）无法锁定目标，因此不会返回任何玩家。
+- 狙击步枪无法锁定目标，因此不会返回任何玩家。
 
 :::
 

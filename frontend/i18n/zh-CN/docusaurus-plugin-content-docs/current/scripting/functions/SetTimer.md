@@ -2,7 +2,7 @@
 title: SetTimer
 sidebar_label: SetTimer
 description: 设置定时器在指定时间后调用函数。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 ## 描述
@@ -35,7 +35,7 @@ public OneSecondTimer()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -47,7 +47,7 @@ public OneSecondTimer()
 :::note
 
 - 定时器 ID 具有全局唯一性，不会重复使用。可通过[KillTimer](KillTimer)安全终止任意定时器（无论是否运行）
-- 目标函数必须声明为`public`且预先`forward`
+- 被调用的函数必须声明为 [public](../language/reference/Functions#-public-functions-function-main)，也就是说必须通过 [forward](../language/reference/Functions#-forward-declarations) 预声明。
 
 :::
 
@@ -59,10 +59,10 @@ public OneSecondTimer()
 
 ## 相关函数
 
-- [SetTimerEx](SetTimerEx): 设置带参数的定时器
+- [SetTimerEx](SetTimerEx): 创建带参数的定时器
 - [KillTimer](KillTimer): 终止定时器
-- [IsValidTimer](IsValidTimer): 验证定时器是否有效
-- [IsRepeatingTimer](IsRepeatingTimer): 检测定时器是否重复执行
-- [GetTimerInterval](GetTimerInterval): 获取定时器间隔设置
+- [IsValidTimer](IsValidTimer): 验证定时器有效性
+- [IsRepeatingTimer](IsRepeatingTimer): 检测定时器是否循环
+- [GetTimerInterval](GetTimerInterval): 获取定时器间隔时间
 - [GetTimerRemaining](GetTimerRemaining): 获取定时器剩余时间
 - [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量

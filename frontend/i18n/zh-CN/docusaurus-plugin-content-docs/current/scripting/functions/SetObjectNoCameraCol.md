@@ -2,10 +2,10 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: 禁用玩家视角与指定物体的碰撞检测。
-tags: ["视角"]
+tags: ["camera"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -35,15 +35,9 @@ public OnObjectMoved(objectid)
     return 1;
 }
 
-public OnGameModeInit()
-{
-    // 在地图边界外创建大型物体
-    CreateObject(6959, 3100.0, 3100.0, 15.0, 0.0, 0.0, 0.0);
-    return 1;
-}
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -53,4 +47,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用视角与玩家专属物体的碰撞检测
+- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家物体的视角碰撞

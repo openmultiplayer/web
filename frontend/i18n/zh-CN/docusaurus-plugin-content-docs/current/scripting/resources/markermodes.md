@@ -1,6 +1,7 @@
 ---
 title: 标记模式
 sidebar_label: 标记模式
+tags: ["player", "nametag"]
 ---
 
 :::info

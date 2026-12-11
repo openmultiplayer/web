@@ -2,10 +2,10 @@
 title: GetPlayerObjectModel
 sidebar_label: GetPlayerObjectModel
 description: 获取玩家物体的模型ID
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

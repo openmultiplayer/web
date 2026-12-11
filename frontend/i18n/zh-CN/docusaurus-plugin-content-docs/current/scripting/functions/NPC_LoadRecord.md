@@ -2,10 +2,10 @@
 title: NPC_LoadRecord
 sidebar_label: NPC_LoadRecord
 description: 加载 NPC 录制文件用于回放。
-tags: ["npc", "录制", "回放"]
+tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 在使用 NPC_StartPlayback 之前加载录制
 

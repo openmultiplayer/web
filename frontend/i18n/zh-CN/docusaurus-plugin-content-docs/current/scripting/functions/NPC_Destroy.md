@@ -5,7 +5,7 @@ description: 销毁 NPC。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -65,4 +65,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCDestroy](../callbacks/OnNPCDestroy): NPC 销毁时调用
+- [OnNPCDestroy](../callbacks/OnNPCDestroy): 当 NPC 被销毁时调用

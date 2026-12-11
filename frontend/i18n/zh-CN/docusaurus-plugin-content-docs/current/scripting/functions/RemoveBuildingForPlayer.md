@@ -2,7 +2,7 @@
 title: RemoveBuildingForPlayer
 sidebar_label: RemoveBuildingForPlayer
 description: 为单个玩家在指定范围内移除圣安地列斯的标准模型。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -42,7 +42,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -60,5 +60,5 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [GetPlayerBuildingsRemoved](GetPlayerBuildingsRemoved): 获取玩家已移除的建筑数量
-- [DestroyObject](DestroyObject): 销毁一个全局物体
-- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家专属物体
+- [DestroyObject](DestroyObject): 销毁物体
+- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体

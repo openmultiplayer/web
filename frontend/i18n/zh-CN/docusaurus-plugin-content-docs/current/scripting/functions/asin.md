@@ -2,7 +2,7 @@
 title: asin
 sidebar_label: asin
 description: 获取正弦值的反正弦角度（以度为单位）
-tags: ["数学"]
+tags: ["math"]
 ---
 
 ## 描述
@@ -38,5 +38,5 @@ public OnGameModeInit()
 - [floatcos](floatcos): 获取指定角度的余弦值
 - [floattan](floattan): 获取指定角度的正切值
 - [acos](acos): 计算反余弦角度值
-- [atan](atan): 计算反正切角度值
+- [atan](atan): 计算单值反正切角度值
 - [atan2](atan2): 计算多值反正切角度值

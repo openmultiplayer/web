@@ -2,10 +2,10 @@
 title: GetObjectMovingTargetPos
 sidebar_label: GetObjectMovingTargetPos
 description: 获取物体的移动目标位置
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -43,5 +43,5 @@ GetObjectMovingTargetPos(objectid, targetX, targetY, targetZ);
 
 ## 相关函数
 
-- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取物体的移动目标旋转参数
+- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取物体的移动目标旋转
 - [GetPlayerObjectMovingTargetPos](GetPlayerObjectMovingTargetPos): 获取玩家物体的移动目标位置

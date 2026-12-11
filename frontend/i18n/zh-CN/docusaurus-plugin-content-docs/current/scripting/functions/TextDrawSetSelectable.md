@@ -2,7 +2,7 @@
 title: TextDrawSetSelectable
 sidebar_label: TextDrawSetSelectable
 description: 设置文本绘图是否可被选中（点击）。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述
@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -48,9 +48,9 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [TextDrawIsSelectable](TextDrawIsSelectable): 检查文本绘图是否可选中
-- [SelectTextDraw](SelectTextDraw): 启用鼠标选择功能
-- [CancelSelectTextDraw](CancelSelectTextDraw): 取消文本绘图的鼠标选择状态
+- [TextDrawIsSelectable](TextDrawIsSelectable): 检查文本绘图是否可被选择
+- [SelectTextDraw](SelectTextDraw): 启用鼠标，使玩家可以选择文本绘图
+- [CancelSelectTextDraw](CancelSelectTextDraw): 取消用鼠标选择文本绘图
 
 ## 相关回调
 

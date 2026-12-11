@@ -2,7 +2,7 @@
 title: PauseRecordingPlayback
 sidebar_label: PauseRecordingPlayback
 description: 暂停录制回放
-tags: []
+tags: ["npc", "recording", "playback"]
 ---
 
 :::warning

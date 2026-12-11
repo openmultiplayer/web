@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: 为所有玩家设置重力值。
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## 描述
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -39,7 +39,7 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [GetGravity](GetGravity): 获取当前重力值
+- [GetGravity](GetGravity): 获取当前全局重力参数
 - [SetPlayerGravity](SetPlayerGravity): 设置单个玩家的重力值
 - [SetWeather](SetWeather): 设置全局天气
 - [SetWorldTime](SetWorldTime): 设置全局服务器时间

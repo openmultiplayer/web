@@ -1,24 +1,24 @@
 ---
 title: GetVehicleDistanceFromPoint
 sidebar_label: GetVehicleDistanceFromPoint
-description: 计算车辆与指定坐标点之间的距离（浮点型）
-tags: ["车辆"]
+description: 计算载具与指定坐标点之间的距离（浮点型）
+tags: ["vehicle"]
 ---
 
 ## 描述
 
-此函数用于计算车辆与指定地图坐标点之间的距离（浮点型），适用于检测车辆与某位置的间距。
+此函数用于计算载具与指定地图坐标点之间的距离（浮点型），适用于检测载具与某位置的间距。
 
 | 参数      | 说明                |
 | --------- | ------------------- |
-| vehicleid | 要计算距离的车辆 ID |
+| vehicleid | 要计算距离的载具 ID |
 | Float:x   | 目标点的 X 坐标     |
 | Float:y   | 目标点的 Y 坐标     |
 | Float:z   | 目标点的 Z 坐标     |
 
 ## 返回值
 
-返回车辆到指定坐标点的距离（浮点型）
+返回载具到指定坐标点的距离（浮点型）
 
 ## 示例
 
@@ -44,5 +44,5 @@ public OnPlayerText(playerid, text[])
 
 ## 相关函数
 
-- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 获取玩家到点的距离
-- [GetVehiclePos](GetVehiclePos): 获取车辆坐标位置
+- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 获取玩家与坐标点之间的距离
+- [GetVehiclePos](GetVehiclePos): 获取载具的位置

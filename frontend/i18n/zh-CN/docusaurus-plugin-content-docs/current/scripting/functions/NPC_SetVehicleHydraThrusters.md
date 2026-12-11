@@ -2,10 +2,10 @@
 title: NPC_SetVehicleHydraThrusters
 sidebar_label: NPC_SetVehicleHydraThrusters
 description: 设置 NPC 驾驶的九头蛇战机推进器方向。
-tags: ["npc", "车辆", "九头蛇战机", "飞机"]
+tags: ["npc", "vehicle", "hydra", "aircraft"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -45,9 +45,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 仅适用于 Hydra 飞机（车辆 ID 520）
+- 仅适用于 Hydra 飞机（载具 ID 520）
 - 方向 0 = 向前推进器（喷气模式）
 - 方向 1 = 向下推进器（垂直起降 模式）
 - 使用 NPC_GetVehicleHydraThrusters 检查当前方向
@@ -55,9 +55,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetVehicleHydraThrusters](NPC_GetVehicleHydraThrusters): 获取推进器方向
-- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的车辆
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [GetVehicleModel](GetVehicleModel): 获取车辆模型
+- [NPC_GetVehicleID](NPC_GetVehicleID): 获取 NPC 的载具
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [GetVehicleModel](GetVehicleModel): 获取载具的模型 ID
 
 ## 相关回调
 

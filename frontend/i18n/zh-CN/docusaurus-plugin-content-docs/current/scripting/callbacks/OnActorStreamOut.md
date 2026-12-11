@@ -2,10 +2,10 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: 当演员被玩家客户端流卸载时触发此回调。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -32,12 +32,13 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnActorStreamIn](OnActorStreamIn): 当演员被玩家客户端流加载时触发
+- [OnPlayerStreamOut](OnPlayerStreamOut): 当玩家被其他客户端流卸载时触发

@@ -2,10 +2,10 @@
 title: NPC_IsStreamedIn
 sidebar_label: NPC_IsStreamedIn
 description: 检查 NPC 是否对特定玩家流加载。
-tags: ["npc", "流加载"]
+tags: ["npc", "streaming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 仅在玩家的流加载距离内才会流加载
 - 流加载取决于距离和室内/虚拟世界匹配
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_IsAnyStreamedIn](NPC_IsAnyStreamedIn): 检查是否有任何玩家可以看到 NPC
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
 
 ## 相关回调
 

@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: 当玩家物体通过MovePlayerObject移动完成后触发此回调函数。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## 描述
@@ -28,22 +28,22 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnObjectMoved](OnObjectMoved): 当全局物体停止移动时触发
+- [OnObjectMoved](OnObjectMoved): 当物体停止移动时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [MovePlayerObject](../functions/MovePlayerObject): 移动玩家物体
 - [IsPlayerObjectMoving](../functions/IsPlayerObjectMoving): 检测玩家物体是否在移动中
-- [StopPlayerObject](../functions/StopPlayerObject): 停止玩家物体的移动
-- [CreatePlayerObject](../functions/CreatePlayerObject): 创建玩家私有物体
+- [StopPlayerObject](../functions/StopPlayerObject): 停止玩家物体移动
+- [CreatePlayerObject](../functions/CreatePlayerObject): 创建玩家物体
 - [DestroyPlayerObject](../functions/DestroyPlayerObject): 销毁玩家物体

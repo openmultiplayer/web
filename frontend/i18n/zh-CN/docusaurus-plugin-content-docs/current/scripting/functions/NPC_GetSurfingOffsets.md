@@ -2,10 +2,10 @@
 title: NPC_GetSurfingOffsets
 sidebar_label: NPC_GetSurfingOffsets
 description: 获取 NPC 的冲浪偏移。
-tags: ["npc", "冲浪"]
+tags: ["npc", "surfing"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -46,16 +46,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
-- 冲浪偏移表示 NPC 相对于其正在冲浪的物体/车辆的相对位置
+- 冲浪偏移表示 NPC 相对于其正在冲浪的物体/载具的相对位置
 - 所有偏移值都以浮点数形式返回
 
 ## 相关函数
 
 - [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): 设置 NPC 的冲浪偏移
 - [NPC_GetSurfingObject](NPC_GetSurfingObject): 获取 NPC 正在冲浪的物体
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 正在冲浪的车辆
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): 获取 NPC 正在冲浪的载具
 - [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): 获取 NPC 正在冲浪的玩家物体
 - [NPC_ResetSurfingData](NPC_ResetSurfingData): 重置 NPC 的所有冲浪数据
 

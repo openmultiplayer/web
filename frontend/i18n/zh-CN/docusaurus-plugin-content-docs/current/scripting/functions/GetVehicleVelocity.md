@@ -1,17 +1,17 @@
 ---
 title: GetVehicleVelocity
 sidebar_label: GetVehicleVelocity
-description: 获取车辆在XYZ轴上的三维速度。
-tags: ["车辆"]
+description: 获取载具在XYZ轴上的三维速度。
+tags: ["vehicle"]
 ---
 
 ## 描述
 
-获取车辆在三维空间中的运动速度分量。
+获取载具在三维空间中的运动速度分量。
 
 | 参数      | 说明                                        |
 | --------- | ------------------------------------------- |
-| vehicleid | 目标车辆 ID                                 |
+| vehicleid | 目标载具 ID                                 |
 | &Float:x  | 存储 X 轴速度分量的浮点变量（通过引用传递） |
 | &Float:y  | 存储 Y 轴速度分量的浮点变量（通过引用传递） |
 | &Float:z  | 存储 Z 轴速度分量的浮点变量（通过引用传递） |
@@ -20,9 +20,9 @@ tags: ["车辆"]
 
 **true** - 操作成功执行
 
-**false** - 操作执行失败（指定车辆不存在）
+**false** - 操作执行失败（指定载具不存在）
 
-车辆的三维速度分量将被存储至指定变量。
+载具的三维速度分量将被存储至指定变量。
 
 ## 示例
 
@@ -50,16 +50,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
-此函数可配合公式计算车辆的实际移动速度（单位：千米/小时 或 米/秒）
+此函数可用于获取载具的速度（千米/小时、米/秒或英里/小时）
 
 :::
 
 ## 相关函数
 
-- [SetVehicleVelocity](SetVehicleVelocity): 设置车辆的三维速度
+- [SetVehicleVelocity](SetVehicleVelocity): 设置载具的运动速度
 - [SetPlayerVelocity](SetPlayerVelocity): 设置玩家的三维速度
 - [GetPlayerVelocity](GetPlayerVelocity): 获取玩家的三维速度

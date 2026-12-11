@@ -2,10 +2,10 @@
 title: NPC_IsShooting
 sidebar_label: NPC_IsShooting
 description: 检查 NPC 是否正在射击。
-tags: ["npc", "武器", "射击"]
+tags: ["npc", "weapon", "shooting"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 仅在实际射击动作期间返回 true
 - NPC 必须有武器和弹药才能射击
@@ -51,9 +51,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_Shoot](NPC_Shoot): 让 NPC 射击
 - [NPC_AimAt](NPC_AimAt): 让 NPC 瞄准并射击
-- [NPC_IsAiming](NPC_IsAiming): 检查是否正在瞄准
+- [NPC_StopAim](NPC_StopAim): 停止 NPC 瞄准
+- [NPC_IsAiming](NPC_IsAiming): 检查 NPC 是否正在瞄准
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 射击时调用
-- [../callbacks/OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCGiveDamage](../callbacks/OnNPCGiveDamage): NPC 对玩家造成伤害时调用

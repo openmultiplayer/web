@@ -2,7 +2,7 @@
 title: OnPlayerEnterCheckpoint
 sidebar_label: OnPlayerEnterCheckpoint
 description: 当玩家进入为其设置的检查点时触发此回调函数。
-tags: ["玩家", "检查点"]
+tags: ["player", "checkpoint"]
 ---
 
 ## 描述
@@ -21,7 +21,7 @@ tags: ["玩家", "检查点"]
 
 ```pawn
 // 这个示例中，玩家生成时会创建检查点
-// 当进入检查点时生成车辆并禁用检查点
+// 当进入检查点时生成载具并禁用检查点
 public OnPlayerSpawn(playerid)
 {
     SetPlayerCheckpoint(playerid, 1982.6150, -220.6680, -0.2432, 3.0);
@@ -36,13 +36,13 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerLeaveCheckpoint](OnPlayerLeaveCheckpoint): 当玩家离开检查点时触发
 - [OnPlayerEnterRaceCheckpoint](OnPlayerEnterRaceCheckpoint): 当玩家进入竞速检查点时触发
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [SetPlayerCheckpoint](../functions/SetPlayerCheckpoint): 为玩家创建检查点
 - [DisablePlayerCheckpoint](../functions/DisablePlayerCheckpoint): 禁用玩家的当前检查点

@@ -2,24 +2,24 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: 清除演员当前应用的所有动画效果
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-终止指定演员当前正在播放的动画序列
+清除应用到演员身上的所有动画。
 
-| 参数    | 说明                                                  |
-| ------- | ----------------------------------------------------- |
-| actorid | 目标演员 ID（通过[CreateActor](CreateActor)函数创建） |
+| 参数    | 说明                                                |
+| ------- | --------------------------------------------------- |
+| actorid | 目标演员 ID（由[CreateActor](CreateActor)函数返回） |
 
 ## 返回值
 
-**1** - 函数执行成功，动画已清除
+**true** - 函数执行成功
 
-**0** - 函数执行失败（指定演员不存在）
+**false** - 函数执行失败（指定演员不存在）
 
 ## 示例代码
 

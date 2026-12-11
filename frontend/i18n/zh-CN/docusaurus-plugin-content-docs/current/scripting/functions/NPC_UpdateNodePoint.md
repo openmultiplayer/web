@@ -2,10 +2,10 @@
 title: NPC_UpdateNodePoint
 sidebar_label: NPC_UpdateNodePoint
 description: 将 NPC 更新到当前播放节点中的特定点。
-tags: ["npc", "节点"]
+tags: ["npc", "node"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - NPC 必须当前正在播放节点
 - 点 ID 必须存在于当前节点中
@@ -54,10 +54,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_PlayNode](NPC_PlayNode): 开始播放节点
-- [NPC_SetNodePoint](NPC_SetNodePoint): 设置节点点坐标
-- [NPC_GetNodePointPosition](NPC_GetNodePointPosition): 获取点位置
-- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否在播放节点
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
+- [NPC_SetNodePoint](NPC_SetNodePoint): 设置当前节点点
+- [NPC_GetNodePointPosition](NPC_GetNodePointPosition): 获取点的位置
+- [NPC_IsPlayingNode](NPC_IsPlayingNode): 检查是否正在播放节点
 
 ## 相关回调
 

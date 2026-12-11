@@ -1,24 +1,24 @@
 ---
 title: GetVehicleComponentInSlot
 sidebar_label: GetVehicleComponentInSlot
-description: 获取车辆指定改装槽位中安装的组件ID
-tags: ["车辆"]
+description: 获取载具指定改装槽位中安装的组件ID
+tags: ["vehicle"]
 ---
 
 ## 描述
 
-获取车辆在特定改装槽位中已安装的组件 ID（改装店改装部件）。
+获取载具在特定改装槽位中已安装的组件 ID（改装店改装部件）。
 
-| 参数            | 说明                                                            |
-| --------------- | --------------------------------------------------------------- |
-| vehicleid       | 要检查改装组件的车辆 ID                                         |
-| CARMODTYPE:slot | [改装槽位类型](../resources/componentslots)（需检查的组件槽位） |
+| 参数            | 说明                                                        |
+| --------------- | ----------------------------------------------------------- |
+| vehicleid       | 要检查改装组件的载具 ID                                     |
+| CARMODTYPE:slot | [组件插槽](../resources/componentslots)（需检查的组件槽位） |
 
 ## 返回值
 
-返回指定槽位中安装的组件 ID。
+返回指定槽位中安装的[组件](../resources/carcomponentid) ID。
 
-若车辆不存在或该槽位未安装组件，则返回 **0**。
+若载具不存在或该槽位未安装组件，则返回 **0**。
 
 ## 示例
 
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -60,14 +60,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [AddVehicleComponent](AddVehicleComponent): 为车辆添加改装组件
+- [AddVehicleComponent](AddVehicleComponent): 为载具添加改装组件
 - [GetVehicleComponentType](GetVehicleComponentType): 通过组件 ID 获取其类型
 
 ## 相关回调
 
-- [OnVehicleMod](../callbacks/OnVehicleMod): 当车辆被改装时触发
-- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当车辆进出改装店时触发
+- [OnVehicleMod](../callbacks/OnVehicleMod): 当载具被改装时触发
+- [OnEnterExitModShop](../callbacks/OnEnterExitModShop): 当载具进入/离开改装店时触发
 
 ## 相关资源
 
-- [车辆改装槽位说明](../resources/componentslots)
+- [组件插槽](../resources/componentslots)

@@ -2,10 +2,10 @@
 title: OnNPCFinishNode
 sidebar_label: OnNPCFinishNode
 description: 当 NPC 完成导航一个完整节点时调用此回调。
-tags: ["npc", "节点", "导航"]
+tags: ["npc", "node", "navigation"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -38,7 +38,7 @@ public OnNPCFinishNode(npcid, nodeid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调仅在 NPC 通过 `NPC_PlayNode` 使用基于节点的导航时调用
 - 当 NPC 完成节点中所有点的导航时调用此回调
@@ -46,11 +46,11 @@ public OnNPCFinishNode(npcid, nodeid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_PlayNode](../functions/NPC_PlayNode): 开始 NPC 基于节点的导航
+- [NPC_PlayNode](../functions/NPC_PlayNode): 让 NPC 开始基于节点的导航
 - [NPC_StopPlayingNode](../functions/NPC_StopPlayingNode): 停止 NPC 节点导航
-- [NPC_IsPlayingNode](../functions/NPC_IsPlayingNode): 检查 NPC 是否正在导航节点
+- [NPC_IsPlayingNode](../functions/NPC_IsPlayingNode): 检查是否正在播放节点
 - [NPC_OpenNode](../functions/NPC_OpenNode): 打开导航节点文件
 
 ## 相关回调

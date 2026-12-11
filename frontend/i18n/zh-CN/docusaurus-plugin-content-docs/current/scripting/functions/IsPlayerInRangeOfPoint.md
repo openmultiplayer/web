@@ -2,7 +2,7 @@
 title: IsPlayerInRangeOfPoint
 sidebar_label: IsPlayerInRangeOfPoint
 description: 检测玩家是否处于指定坐标点范围内
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -42,6 +42,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 获取玩家与坐标点精确距离
-- [GetVehicleDistanceFromPoint](GetVehicleDistanceFromPoint): 获取车辆与坐标点精确距离
-- [GetPlayerPos](GetPlayerPos): 获取玩家当前三维坐标
+- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 获取玩家与坐标点之间的距离
+- [GetVehicleDistanceFromPoint](GetVehicleDistanceFromPoint): 获取载具与指定坐标点之间的距离
+- [GetPlayerPos](GetPlayerPos): 获取玩家的位置

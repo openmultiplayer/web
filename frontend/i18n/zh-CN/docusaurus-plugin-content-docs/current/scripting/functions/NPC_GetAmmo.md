@@ -2,10 +2,10 @@
 title: NPC_GetAmmo
 sidebar_label: NPC_GetAmmo
 description: 获取 NPC 当前武器的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 返回总弹药数量
 - 如果 NPC 没有武器，此函数返回 0
@@ -50,8 +50,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 弹药
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取当前弹匣中的弹药
+- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 的弹药
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
 - [NPC_SetAmmoInClip](NPC_SetAmmoInClip): 设置弹匣中的弹药
 - [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
 

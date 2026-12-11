@@ -2,10 +2,10 @@
 title: Get3DTextLabelVirtualWorld
 sidebar_label: Get3DTextLabelVirtualWorld
 description: 获取3D文本标签的虚拟世界ID
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,4 +34,4 @@ worldid = Get3DTextLabelVirtualWorld(gMyLabel);
 ## 相关函数
 
 - [Set3DTextLabelVirtualWorld](Set3DTextLabelVirtualWorld): 设置 3D 文本标签的虚拟世界 ID
-- [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): 获取玩家专属 3D 文本标签的虚拟世界 ID
+- [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): 获取玩家 3D 文本标签的虚拟世界 ID

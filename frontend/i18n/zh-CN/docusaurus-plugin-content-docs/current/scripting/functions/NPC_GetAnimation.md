@@ -2,10 +2,10 @@
 title: NPC_GetAnimation
 sidebar_label: NPC_GetAnimation
 description: 获取 NPC 的当前动画数据。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         new npcid = PlayerNPC[playerid];
         if (npcid == INVALID_NPC_ID)
-            return SendClientMessage(playerid, 0xFF0000FF, "你没有在调试NPC。");
+            return SendClientMessage(playerid, 0xFF0000FF, "你没有 NPC。");
 
         new animid, time;
         new Float:delta;
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 如果与 [NPC_SetAnimation](NPC_SetAnimation) 一起使用，此函数不会返回数据
 - 除 npcid 外的所有参数都通过引用传递，将被修改
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_SetAnimation](NPC_SetAnimation): 通过 ID 设置动画
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 通过名称应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 - [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
 - [NPC_ResetAnimation](NPC_ResetAnimation): 重置动画状态
 

@@ -1,21 +1,21 @@
 ---
 title: GetVehiclePaintjob
 sidebar_label: GetVehiclePaintjob
-description: 获取车辆的涂装方案编号。
-tags: ["车辆"]
+description: 获取载具的涂装方案编号。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取车辆当前的涂装方案编号。
+获取载具当前的涂装方案编号。
 
 ## 参数
 
 | 参数      | 说明               |
 | --------- | ------------------ |
-| vehicleid | 目标车辆的 ID 编号 |
+| vehicleid | 目标载具的 ID 编号 |
 
 ## 返回值
 
@@ -37,4 +37,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [ChangeVehiclePaintjob](ChangeVehiclePaintjob): 修改车辆涂装方案
+- [ChangeVehiclePaintjob](ChangeVehiclePaintjob): 修改载具涂装样式

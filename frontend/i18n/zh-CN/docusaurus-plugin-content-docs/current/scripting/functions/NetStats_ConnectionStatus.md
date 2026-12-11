@@ -2,7 +2,7 @@
 title: NetStats_ConnectionStatus
 sidebar_label: NetStats_ConnectionStatus
 description: 获取玩家当前连接状态
-tags: ["网络监控"]
+tags: ["network monitoring"]
 ---
 
 ## 描述
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             "已请求连接",
             "处理连接请求",
             "未验证发送方",
-            "多包加密模式",
+            "对多个 16 字节数据包启用加密",
             "已连接"
         };
 
@@ -52,19 +52,19 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络统计数据并存入字符串
 - [GetNetworkStats](GetNetworkStats): 获取服务器网络统计数据并存入字符串
 - [NetStats_GetConnectedTime](NetStats_GetConnectedTime): 获取玩家持续连接时间
-- [NetStats_MessagesReceived](NetStats_MessagesReceived): 获取服务器接收的网络消息数量
-- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器接收的字节总数
-- [NetStats_MessagesSent](NetStats_MessagesSent): 获取服务器发送的网络消息数量
-- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送的字节总数
-- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取每秒接收的消息数量
+- [NetStats_MessagesReceived](NetStats_MessagesReceived): 获取服务器从玩家接收的网络消息数量
+- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器从玩家接收的数据量（以字节为单位）
+- [NetStats_MessagesSent](NetStats_MessagesSent): 获取服务器发送给玩家的网络消息数量
+- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送给玩家的数据量（以字节为单位）
+- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取服务器每秒从玩家接收的消息数量
 - [NetStats_PacketLossPercent](NetStats_PacketLossPercent): 获取玩家丢包率百分比
 - [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家 IP 地址与端口号
-- [IsPlayerConnected](IsPlayerConnected): 检测玩家是否在线
+- [IsPlayerConnected](IsPlayerConnected): 检测玩家是否已连接服务器
 
 ## 相关回调
 
-- [OnPlayerConnect](../callbacks/OnPlayerConnect): 玩家连接服务器时触发
-- [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect): 玩家断开连接时触发
+- [OnPlayerConnect](../callbacks/OnPlayerConnect): 当玩家连接服务器时触发
+- [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect): 当玩家断开连接时触发
 
 ## 相关资源
 

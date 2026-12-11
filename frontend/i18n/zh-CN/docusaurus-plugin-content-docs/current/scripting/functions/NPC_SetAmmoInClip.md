@@ -2,10 +2,10 @@
 title: NPC_SetAmmoInClip
 sidebar_label: NPC_SetAmmoInClip
 description: 设置 NPC 武器弹匣中的弹药数量。
-tags: ["npc", "武器", "子弹"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new ammo = strval(cmdtext[13]);
         if (ammo < 0)
-            return SendClientMessage(playerid, 0xFF0000FF, "弹药必须是非负整数。");
+            return SendClientMessage(playerid, 0xFF0000FF, "弹药必须为正数。");
 
         NPC_SetAmmoInClip(npcid, ammo);
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d 弹匣中的弹药数量设置为 %d", npcid, ammo);
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 数量不能超过武器的最大弹匣容量
 - 设置为 0 将要求 NPC 在射击前重新装弹
@@ -56,11 +56,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹匣中的弹药
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): 获取弹夹中的弹药
 - [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): 获取最大弹匣容量
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
-- [NPC_GetAmmo](NPC_GetAmmo): 获取总弹药
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
+- [NPC_GetAmmo](NPC_GetAmmo): 获取总弹药量
 
 ## 相关回调
 
-- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 射击时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

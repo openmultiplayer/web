@@ -2,7 +2,7 @@
 title: setproperty
 sidebar_label: setproperty
 description: 添加新属性或修改现有属性。
-tags: ["核心", "属性"]
+tags: ["core", "property"]
 ---
 
 ## 描述
@@ -46,7 +46,7 @@ setproperty(.value = 123984334, .string = ":)");
 // 其余操作与上述示例相同
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

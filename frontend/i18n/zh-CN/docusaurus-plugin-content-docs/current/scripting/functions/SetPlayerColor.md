@@ -2,7 +2,7 @@
 title: SetPlayerColor
 sidebar_label: SetPlayerColor
 description: 设置玩家的名牌和地图标记（雷达点）颜色
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -28,20 +28,20 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 此函数将全局修改玩家颜色，即使其他玩家通过 [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) 设置了不同颜色
+- 此函数会将玩家颜色改为所有玩家可见，即使该玩家的颜色曾通过 [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) 为某个其他玩家单独设置过。
 - 在 [OnPlayerConnect](../callbacks/OnPlayerConnect) 回调中使用时，被设置玩家在 TAB 列表中将看不到颜色变化
 
 :::
 
 ## 相关函数
 
-- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 设置指定玩家可见的标记颜色
+- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置其他玩家的雷达标记
 - [GetPlayerColor](GetPlayerColor): 获取玩家当前颜色
-- [ChangeVehicleColor](ChangeVehicleColor): 设置车辆颜色
+- [ChangeVehicleColor](ChangeVehicleColor): 设置载具颜色
 
 ## 相关资源
 

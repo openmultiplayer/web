@@ -2,10 +2,10 @@
 title: IsValidNickName
 sidebar_label: IsValidNickName
 description: 检测昵称是否符合规范。
-tags: []
+tags: ["player", "name", "validation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -32,11 +32,11 @@ else
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-默认允许的昵称字符包含：数字(0-9)、大小写字母(a-z/A-Z)以及符号 `[]()$@.\_=`
+默认仅允许以下昵称字符：数字(0-9)、大小写字母(a-z/A-Z)以及符号 `[]()$@._=`
 
 :::
 
@@ -44,4 +44,4 @@ else
 
 - [AllowNickNameCharacter](AllowNickNameCharacter): 允许特定字符用于昵称
 - [SetPlayerName](SetPlayerName): 设置玩家昵称
-- [GetPlayerName](GetPlayerName): 获取玩家当前昵称
+- [GetPlayerName](GetPlayerName): 获取玩家昵称

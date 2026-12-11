@@ -2,10 +2,10 @@
 title: CreateActor
 sidebar_label: CreateActor
 description: 在游戏世界中创建静态演员实体。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -32,7 +32,7 @@ new gActorCJ;
 
 public OnGameModeInit()
 {
-    // 在蓝莓镇（地图中心）创建CJ演员
+    // 在蓝莓园（地图中心）创建 CJ 演员
     gActorCJ = CreateActor(0, 0.0, 0.0, 3.0, 0.0);
 }
 
@@ -43,7 +43,7 @@ public OnGameModeExit()
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -54,16 +54,17 @@ public OnGameModeExit()
 
 :::warning
 
-- 演员系统独立于 NPC 系统，不占用玩家槽位且操作方式不同（最大数量 1000）
-- 演员会被车辆推动，建议使用定时器重置位置
+- 演员系统与 NPC 系统完全独立：它们不使用服务器上的玩家 ID/槽位，也不能像 NPC 那样处理
+- 演员数量上限为 1000（MAX_ACTORS）
+- 演员会被载具推动，建议使用定时器重置位置
 
 :::
 
-## 关联函数
+## 相关函数
 
 - [DestroyActor](DestroyActor): 销毁演员实体
-- [SetActorPos](SetActorPos): 设置演员坐标
-- [GetActorPos](GetActorPos): 获取演员坐标
+- [SetActorPos](SetActorPos): 设置演员的位置
+- [GetActorPos](GetActorPos): 获取演员的位置
 - [GetActorSpawnInfo](GetActorSpawnInfo): 获取初始生成信息
 - [SetActorFacingAngle](SetActorFacingAngle): 设置演员朝向角度
 - [GetActorFacingAngle](GetActorFacingAngle): 获取当前朝向角度
@@ -81,10 +82,10 @@ public OnGameModeExit()
 - [SetActorInvulnerable](SetActorInvulnerable): 设置无敌状态
 - [IsActorInvulnerable](IsActorInvulnerable): 检测无敌状态
 - [IsValidActor](IsValidActor): 验证 ID 有效性
-- [GetActorPoolSize](GetActorPoolSize): 获取最大有效 ID
+- [GetActorPoolSize](GetActorPoolSize): 获取服务器上已创建的最高演员 ID
 - [GetPlayerTargetActor](GetPlayerTargetActor): 获取玩家瞄准的演员
 
-## 关联回调
+## 相关回调
 
 - [OnActorStreamIn](../callbacks/OnActorStreamIn): 演员流加载时触发
 - [OnActorStreamOut](../callbacks/OnActorStreamOut): 演员流卸载时触发

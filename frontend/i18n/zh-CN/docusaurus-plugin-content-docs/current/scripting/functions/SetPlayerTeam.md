@@ -2,7 +2,7 @@
 title: SetPlayerTeam
 sidebar_label: SetPlayerTeam
 description: 设置玩家所属的队伍。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -29,17 +29,17 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 同队伍玩家之间无法造成伤害（使用割喉刀除外）同队伍玩家驾驶的车辆默认免疫友方伤害，可通过[EnableVehicleFriendlyFire](EnableVehicleFriendlyFire)启用
-- 默认无队伍状态使用 255（或 NO_TEAM），而非 0 号队伍
+- 同队伍玩家之间无法造成伤害（使用割喉刀除外）同队伍玩家驾驶的载具默认免疫友方伤害，可通过[EnableVehicleFriendlyFire](EnableVehicleFriendlyFire)启用
+- 255（或 `NO_TEAM`）是默认可攻击其他玩家的队伍值，而不是 0。
 
 :::
 
 ## 相关函数
 
 - [GetPlayerTeam](GetPlayerTeam): 获取玩家当前所属队伍
-- [SetTeamCount](SetTeamCount): 设置服务器队伍总数
-- [EnableVehicleFriendlyFire](EnableVehicleFriendlyFire): 启用车辆友军伤害功能
+- [SetTeamCount](SetTeamCount): 设置可用队伍数量
+- [EnableVehicleFriendlyFire](EnableVehicleFriendlyFire): 启用载具友军伤害功能

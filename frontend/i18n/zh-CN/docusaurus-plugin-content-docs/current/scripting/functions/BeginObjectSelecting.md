@@ -2,18 +2,18 @@
 title: BeginObjectSelecting
 sidebar_label: BeginObjectSelecting
 description: 显示光标并允许玩家选择物体。
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
 显示光标并允许玩家选择物体。当玩家选择物体时会触发 OnPlayerSelectObject 回调函数。
 
-| 参数     | 说明                      |
-| -------- | ------------------------- |
-| playerid | 需要进行物体选择的玩家 ID |
+| 参数     | 说明                    |
+| -------- | ----------------------- |
+| playerid | 可以选择该物体的玩家 ID |
 
 ## 返回值
 
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [MoveObject](MoveObject): 移动物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
 - [BeginObjectEditing](BeginObjectEditing): 编辑物体
 - [BeginPlayerObjectEditing](BeginPlayerObjectEditing): 编辑玩家物体
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
@@ -46,4 +46,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): 当玩家选择物体时触发
+- [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): 当玩家选择物体后触发

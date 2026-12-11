@@ -1,19 +1,19 @@
 ---
 title: GetVehicleSeats
 sidebar_label: GetVehicleSeats
-description: 获取车辆的座位数量。
-tags: ["车辆"]
+description: 获取载具的座位数量。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取指定车辆模型的座位数量。
+获取指定载具模型的座位数量。
 
 | 参数名  | 说明              |
 | ------- | ----------------- |
-| modelid | 目标车辆的模型 ID |
+| modelid | 目标载具的模型 ID |
 
 ## 返回值
 
@@ -27,10 +27,10 @@ new modelid = GetVehicleModel(vehicleid);
 new seats = GetVehicleSeats(modelid);
 
 new string[64];
-format(string, sizeof(string), "当前车辆座位数: %d", seats);
+format(string, sizeof(string), "当前载具座位数: %d", seats);
 SendClientMessage(playerid, -1, string);
 ```
 
 ## 相关函数
 
-- [PutPlayerInVehicle](PutPlayerInVehicle): 将玩家放入车辆中
+- [PutPlayerInVehicle](PutPlayerInVehicle): 将玩家放入载具中

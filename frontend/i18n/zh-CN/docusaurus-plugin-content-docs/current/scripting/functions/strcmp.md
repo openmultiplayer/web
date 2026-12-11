@@ -2,7 +2,7 @@
 title: strcmp
 sidebar_label: strcmp
 description: 比较两个字符串是否相同。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -47,7 +47,7 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 #endif
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -59,13 +59,13 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 
 - [strfind](strfind): 在字符串中搜索子串
 - [strequal](strequal): 判断两个字符串是否相同
-- [strdel](strdel): 删除字符串片段
-- [strins](strins): 插入字符串内容
+- [strdel](strdel): 删除字符串的部分或全部
+- [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strmid](strmid): 截取子字符串
-- [strpack](strpack): 打包字符串
-- [strval](strval): 字符串转整型
-- [strcat](strcat): 字符串拼接
+- [strmid](strmid): 提取字符串片段
+- [strpack](strpack): 将字符串打包到目标字符串
+- [strval](strval): 将字符串转换为整数值
+- [strcat](strcat): 连接两个字符串到目标引用
 
 ## 教程指南
 

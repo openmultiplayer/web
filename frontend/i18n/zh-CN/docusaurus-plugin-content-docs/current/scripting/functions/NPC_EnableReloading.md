@@ -2,10 +2,10 @@
 title: NPC_EnableReloading
 sidebar_label: NPC_EnableReloading
 description: 启用或禁用 NPC 的自动重新装弹。
-tags: ["npc", "武器", "换弹"]
+tags: ["npc", "weapon", "reload"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 启用时，NPC 会在弹匣空了时自动换弹
 - 禁用时，NPC 不会换弹，最终会耗尽弹匣中的弹药
@@ -56,4 +56,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): NPC 武器状态改变时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

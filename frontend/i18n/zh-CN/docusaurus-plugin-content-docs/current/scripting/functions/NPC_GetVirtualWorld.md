@@ -5,7 +5,7 @@ description: 获取 NPC 所在的虚拟世界。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -54,10 +54,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 虚拟世界。
-- [NPC_GetInterior](NPC_GetInterior): 获取 NPC 室内。
-- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 室内。
+- [NPC_SetVirtualWorld](NPC_SetVirtualWorld): 设置 NPC 的虚拟世界。
+- [NPC_GetInterior](NPC_GetInterior): 获取 NPC 室内场景
+- [NPC_SetInterior](NPC_SetInterior): 设置 NPC 的室内
 
 ## 相关回调
 
-- [../callbacks/OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用。
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

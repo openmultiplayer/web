@@ -1,15 +1,15 @@
 ---
 title: PlayerGangZoneGetPos
 sidebar_label: PlayerGangZoneGetPos
-description: 获取帮派区域的坐标范围（最小X/Y，最大X/Y）
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+description: 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-用于获取玩家专属帮派区域的坐标范围（西/南/东/北边界）
+用于获取玩家帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
 
 | 参数        | 说明                                          |
 | ----------- | --------------------------------------------- |
@@ -31,7 +31,7 @@ new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
 {
-    // 创建玩家专属帮派区域（坐标范围：2236.1475,2424.7266 至 2319.1636,2502.4348）
+    // 创建玩家帮派区域（坐标范围：2236.1475,2424.7266 至 2319.1636,2502.4348）
     gGangZoneID[playerid] = CreatePlayerGangZone(playerid, 2236.1475, 2424.7266, 2319.1636, 2502.4348);
 
     new
@@ -47,14 +47,14 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家专属帮派区域
-- [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁帮派区域
-- [PlayerGangZoneShow](PlayerGangZoneShow): 显示指定颜色的帮派区域
+- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家帮派区域
+- [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
+- [PlayerGangZoneShow](PlayerGangZoneShow): 显示玩家帮派区域
 - [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏帮派区域
 - [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动闪烁效果
 - [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁
 - [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色值
-- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取基础颜色值
+- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域的颜色
 - [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证区域有效性
 - [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
 - [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测区域可见性

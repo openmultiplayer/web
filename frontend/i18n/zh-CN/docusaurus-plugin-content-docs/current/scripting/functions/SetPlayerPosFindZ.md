@@ -2,7 +2,7 @@
 title: SetPlayerPosFindZ
 sidebar_label: SetPlayerPosFindZ
 description: 设置玩家坐标并自动寻找地面高度。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 **true** - 函数执行成功
 
-**false** - 函数执行失败（通常表示指定玩家不存在）
+**false** - 函数执行失败（表示指定玩家不存在）
 
 ## 示例代码
 
@@ -28,17 +28,17 @@ tags: ["玩家"]
 SetPlayerPosFindZ(playerid, 1234.5, 1234.5, 1000.0);
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-当新坐标距离玩家当前位置过远时，此函数可能失效。此时 Z 轴高度会被设为 0，可能导致玩家陷入地下。建议改用 [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) 或 [ColAndreas](https://github.com/Pottus/ColAndreas) 插件进行地面高度检测。
+当新坐标距离玩家当前位置过远时，此函数无法正常工作。此时 Z 轴高度会被设为 0，可能导致玩家陷入地下。建议改用 [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) 或 [ColAndreas](https://github.com/Pottus/ColAndreas) 插件进行地面高度检测。
 
 :::
 
 ## 相关函数
 
-- [SetPlayerPos](SetPlayerPos): 直接设置玩家三维坐标
+- [SetPlayerPos](SetPlayerPos): 设置玩家的位置
 
 ## 相关回调
 

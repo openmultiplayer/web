@@ -2,10 +2,10 @@
 title: GetPlayerAttachedObject
 sidebar_label: GetPlayerAttachedObject
 description: 通过索引获取玩家附加物体的数据
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -50,19 +50,9 @@ GetPlayerAttachedObject(playerid, 3, modelid, bone, offsetX, offsetY, offsetZ,
     materialColour1, materialColour2);
 ```
 
-## 注意事项
-
-:::tip
-
-- 索引范围为 0-9，对应玩家可附加物体的 10 个插槽
-- 偏移量和旋转参数使用浮点数存储，精确到小数点后 4 位
-- 材质颜色使用 32 位 ARGB 格式存储 (0xAARRGGBB)
-
-:::
-
 ## 相关函数
 
-- [SetPlayerAttachedObject](SetPlayerAttachedObject): 给玩家附加物体
-- [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家的附加物体
-- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检测物体附加插槽是否被占用
-- [EditAttachedObject](EditAttachedObject): 编辑已附加的物体
+- [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
+- [RemovePlayerAttachedObject](RemovePlayerAttachedObject): 移除玩家附加物体
+- [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体
+- [EditAttachedObject](EditAttachedObject): 编辑附加物体

@@ -2,10 +2,10 @@
 title: OnPlayerRequestDownload
 sidebar_label: OnPlayerRequestDownload
 description: 当玩家请求下载自定义模型时触发此回调函数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN name='回调' version='SA-MP 0.3.DL R1' />
+<VersionWarn name='callback' version='SA-MP 0.3.DL R1' />
 
 ## 描述
 
@@ -64,25 +64,15 @@ public OnPlayerRequestDownload(playerid, DOWNLOAD_REQUEST:type, crc)
 }
 ```
 
-## 注意事项
-
-:::tip
-
-- 需在服务器配置中启用UsePlayerPedAnims选项
-- 可通过CRC校验确保文件完整性
-- 使用RedirectDownload函数可自定义下载源
-
-:::
-
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerFinishedDownloading](OnPlayerFinishedDownloading): 当玩家完成下载时触发
+- [OnPlayerFinishedDownloading](OnPlayerFinishedDownloading): 当玩家完成自定义模型下载时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [FindModelFileNameFromCRC](../functions/FindModelFileNameFromCRC): 查找现有的自定义皮肤或简单物体模型文件。
 - [FindTextureFileNameFromCRC](../functions/FindTextureFileNameFromCRC): 查找现有的自定义皮肤或简单物体纹理文件。

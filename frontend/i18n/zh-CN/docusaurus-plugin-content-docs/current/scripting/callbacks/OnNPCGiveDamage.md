@@ -2,10 +2,10 @@
 title: OnNPCGiveDamage
 sidebar_label: OnNPCGiveDamage
 description: 当 NPC 对玩家造成伤害时调用此回调。
-tags: ["npc", "伤害"]
+tags: ["npc", "damage"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -21,7 +21,11 @@ tags: ["npc", "伤害"]
 
 ## 返回值
 
-返回 `false` 阻止伤害生效，或返回 `true` 允许伤害。
+**1** - 此回调不会在其他滤镜脚本中被调用。
+
+**0** - 允许在其他滤镜脚本中调用此回调。
+
+此回调始终在滤镜脚本中最先被调用，因此在滤镜脚本中返回 1 会阻止其他滤镜脚本处理此回调。
 
 ## 示例
 
@@ -36,7 +40,7 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 
         if (PlayerNPC[playerid] == npcid)
         {
-            SendClientMessage(playerid, 0xFF8800FF, "NPC %d 对玩家 %d 造成了 %.1f 点伤害（武器：%d，身体部位：%d）",
+            SendClientMessage(playerid, 0xFF8800FF, "NPC %d 造成了 %.1f 点伤害，目标玩家 %d（武器：%d，身体部位：%d）",
                 npcid, amount, damagedid, _:weaponid, bodypart);
         }
     }
@@ -44,23 +48,23 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调在伤害实际应用到玩家之前调用
-- 返回 `false` 将阻止伤害生效
+- 返回 `false` 并不会阻止伤害生效
 - `bodypart` 参数使用与 `OnPlayerTakeDamage` 相同的值
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_AimAt](../functions/NPC_AimAt): 使 NPC 瞄准位置
+- [NPC_AimAt](../functions/NPC_AimAt): 让 NPC 瞄准位置
 - [NPC_AimAtPlayer](../functions/NPC_AimAtPlayer): 使 NPC 瞄准玩家
-- [NPC_Shoot](../functions/NPC_Shoot): 使 NPC 射击
+- [NPC_Shoot](../functions/NPC_Shoot): 让 NPC 射击
 - [NPC_SetWeapon](../functions/NPC_SetWeapon): 设置 NPC 的武器
 
 ## 相关回调
 
-- [OnNPCTakeDamage](OnNPCTakeDamage): 当 NPC 受到伤害时调用
-- [OnPlayerTakeDamage](OnPlayerTakeDamage): 当玩家受到伤害时调用
-- [OnPlayerGiveDamage](OnPlayerGiveDamage): 当玩家造成伤害时调用
+- [OnNPCTakeDamage](OnNPCTakeDamage): NPC 受到伤害时调用
+- [OnPlayerTakeDamage](OnPlayerTakeDamage): 当玩家受到伤害时触发
+- [OnPlayerGiveDamage](OnPlayerGiveDamage): 当玩家造成伤害时触发

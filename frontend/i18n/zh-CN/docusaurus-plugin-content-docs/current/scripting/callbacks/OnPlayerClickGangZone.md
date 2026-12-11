@@ -2,10 +2,10 @@
 title: OnPlayerClickGangZone
 sidebar_label: OnPlayerClickGangZone
 description: 当玩家在暂停菜单地图上右键点击帮派区域时触发此回调
-tags: ["玩家", "帮派区域"]
+tags: ["player", "gangzone"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -36,7 +36,7 @@ public OnPlayerClickGangZone(playerid, zoneid)
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [GangZoneCreate](../functions/GangZoneCreate)：创建帮派区域（彩色雷达区域）
 - [GangZoneDestroy](../functions/GangZoneDestroy)：销毁帮派区域

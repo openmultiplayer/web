@@ -2,10 +2,10 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: 设置浮点型服务器变量。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R2' />
+<VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## 描述
 
@@ -35,8 +35,8 @@ printf("当前版本: %.2f", GetSVarFloat("Version"));
 ## 相关函数
 
 - [SetSVarInt](SetSVarInt): 设置整型服务器变量
-- [GetSVarInt](GetSVarInt): 获取服务器变量的整数值
+- [GetSVarInt](GetSVarInt): 获取整型服务器变量
 - [SetSVarString](SetSVarString): 设置字符串型服务器变量
-- [GetSVarString](GetSVarString): 获取服务器变量的字符串值
-- [GetSVarFloat](GetSVarFloat): 获取服务器变量的浮点数值
+- [GetSVarString](GetSVarString): 获取字符串型服务器变量
+- [GetSVarFloat](GetSVarFloat): 获取浮点型服务器变量
 - [DeleteSVar](DeleteSVar): 删除服务器变量

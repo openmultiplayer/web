@@ -2,7 +2,7 @@
 title: getarg
 sidebar_label: getarg
 description: 获取传递给函数的参数。
-tags: ["核心", "参数"]
+tags: ["core", "arguments", "args"]
 ---
 
 ## 描述
@@ -37,4 +37,4 @@ public OnFilterScriptInit()
 ## 相关函数
 
 - [numargs](numargs): 获取参数数量
-- [setarg](setarg): 设置参数值
+- [setarg](setarg): 设置可变参数的值

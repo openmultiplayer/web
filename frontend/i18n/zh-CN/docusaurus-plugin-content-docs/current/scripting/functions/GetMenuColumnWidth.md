@@ -2,10 +2,10 @@
 title: GetMenuColumnWidth
 sidebar_label: GetMenuColumnWidth
 description: 获取菜单中一列或两列的宽度。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,4 +34,4 @@ GetMenuColumnWidth(menuid, column1Width);
 
 ## 相关函数
 
-- [GetMenuPos](GetMenuPos): 获取菜单在屏幕上的 X/Y 坐标位置
+- [GetMenuPos](GetMenuPos): 获取菜单在屏幕上的 X/Y 位置

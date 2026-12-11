@@ -2,6 +2,7 @@
 title: 安装
 sidebar_label: 安装
 description: 将游戏模式从 SA:MP 服务器迁移至 open.mp 服务器的指南。
+tags: ["server", "installation", "migration"]
 ---
 
 **本教程适用于需要将游戏模式从 SA:MP 服务器迁移至 open.mp 服务器的开发者**
@@ -89,7 +90,7 @@ description: 将游戏模式从 SA:MP 服务器迁移至 open.mp 服务器的指
 | discord-connector | https://github.com/maddinat0r/samp-discord-connector/releases/tag/v0.3.6-pre |
 | sscanf            | https://github.com/Y-Less/sscanf/releases/tag/v2.13.8                        |
 | SKY               | 改用 Pawn.RakNet                                                             |
-| YSF               | 无需使用，open.mp 已原生支持大部分功能                                       |
+| YSF               | 无需使用，open.mp 已声明了大部分相同的原生函数                               |
 | FCNPC             | 传统的 FCNPC 插件已被官方的 open.mp NPC 组件取代                             |
 
 ## 步骤 6
@@ -360,10 +361,10 @@ https://github.com/openmultiplayer/upgrade
 ## 运行时错误与警告
 
 ```
-[信息] 无法向 open.mp 列表注册传统网络
-[信息] [服务器错误] 状态码: 406
-[信息] [服务器错误] 消息: {"error":"failed to query server: socket read timed out"}
-[信息] 此错误不会影响服务器运行
+[Info] Couldn't announce legacy network to open.mp list.
+[Info] [Server Error] Status: 406
+[Info] [Server Error] Message: {"error":"failed to query server: socket read timed out"}
+[Info] This won't affect the server's behaviour.
 ```
 
 - 服务器无法被 open.mp 网站访问
@@ -377,7 +378,7 @@ https://github.com/openmultiplayer/upgrade
 <hr />
 
 ```
-[警告] format 格式说明符不足: "?" < 1
+[Warning] Insufficient specifiers given to `format`: "?" < 1
 ```
 
 格式字符串参数数量不匹配示例：
@@ -387,7 +388,7 @@ new string[32];
 new mp[32] = ".MP";
 
 format(string, sizeof(string), "OPEN", mp);
-// [警告] format 格式说明符不足: "OPEN" < 1
+// [Warning] Insufficient specifiers given to `format`: "OPEN" < 1
 
 // 正确写法：
 format(string, sizeof(string), "OPEN%s", mp);
@@ -396,7 +397,7 @@ format(string, sizeof(string), "OPEN%s", mp);
 
 ## 参考文档
 
-查看新脚本函数与回调：https://www.open.mp/docs/server/omp-functions
+查看新脚本函数与回调：[open.mp 函数](omp-functions)。
 
 新手入门指南：[readme-beginner](https://github.com/openmultiplayer/omp-stdlib/blob/master/documentation/readme-beginner.md)
 

@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: 获取武器的名称。
-tags: []
+tags: ["weapon"]
 ---
 
 ## 描述
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     GetWeaponName(reason, weaponName, sizeof(weaponName));
     GetPlayerName(playerid, playerName, sizeof(playerName));
 
-    // 检测玩家是否被其他玩家击杀
+    // 检测玩家是被其他玩家击杀，还是因环境原因死亡
     if (killerid != INVALID_PLAYER_ID)
     {
         // 清空killerName字符串
@@ -49,7 +49,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     }
 
     // 向全局聊天发送死亡信息
-    format(string, sizeof(string), "%s (%i) 使用 %s 击杀了 %s (%i)", killerName, killerid, playerName, playerid, weaponName);
+    format(string, sizeof(string), "%s (%i) 击杀了 %s (%i)（武器：%s）", killerName, killerid, playerName, playerid, weaponName);
     SendClientMessageToAll(0xFFFFFFAA, string);
     return 1;
 }
@@ -57,6 +57,6 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前持有的武器
-- [AllowInteriorWeapons](AllowInteriorWeapons): 设置室内是否允许使用武器
-- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家指定武器
+- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
+- [AllowInteriorWeapons](AllowInteriorWeapons): 决定是否允许在室内使用武器
+- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器

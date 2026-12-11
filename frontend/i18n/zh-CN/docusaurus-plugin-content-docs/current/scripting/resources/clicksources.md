@@ -2,6 +2,7 @@
 title: 点击来源
 sidebar_label: 点击来源
 description: 点击来源
+tags: ["player", "textdraw"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: TogglePlayerControllable
 sidebar_label: TogglePlayerControllable
 description: 切换玩家角色控制状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述

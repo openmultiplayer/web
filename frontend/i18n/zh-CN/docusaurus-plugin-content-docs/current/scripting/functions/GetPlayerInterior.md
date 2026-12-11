@@ -2,12 +2,12 @@
 title: GetPlayerInterior
 sidebar_label: GetPlayerInterior
 description: 获取玩家当前所在的室内场景
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-获取玩家当前所在的室内编号。已知室内编号及对应坐标位置可参考[室内位置列表](../resources/interiorids)
+获取玩家当前所在的室内编号。已知室内编号及对应坐标位置可参考[室内ID](../resources/interiorids)
 
 | 参数名   | 说明                      |
 | -------- | ------------------------- |
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, text[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,4 +44,4 @@ NPC 玩家将始终返回室内场景 0
 ## 相关函数
 
 - [SetPlayerInterior](SetPlayerInterior): 设置玩家的室内场景
-- [GetPlayerVirtualWorld](GetPlayerVirtualWorld): 获取玩家所在的虚拟世界
+- [GetPlayerVirtualWorld](GetPlayerVirtualWorld): 获取玩家当前所在的虚拟世界

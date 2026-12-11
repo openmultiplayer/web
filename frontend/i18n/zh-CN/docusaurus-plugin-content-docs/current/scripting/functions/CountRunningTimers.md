@@ -2,10 +2,10 @@
 title: CountRunningTimers
 sidebar_label: CountRunningTimers
 description: 获取当前运行的定时器数量。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -21,7 +21,7 @@ tags: ["定时器"]
 printf("运行中的定时器数量: %d", CountRunningTimers());
 ```
 
-## 关联函数
+## 相关函数
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器

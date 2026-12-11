@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: 当玩家完成物体编辑时（通过BeginObjectEditing/BeginPlayerObjectEditing）会触发此回调函数。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -83,23 +83,24 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
-使用'EDIT_RESPONSE_UPDATE'时需注意：当编辑中途释放操作时，最后一次'EDIT_RESPONSE_UPDATE'的物体位置可能与实际最终位置不同步。
+使用 'EDIT_RESPONSE_UPDATE' 时需注意：在编辑进行中释放操作时本回调不会被调用，导致最后一次 'EDIT_RESPONSE_UPDATE' 的位置与物体当前位置不同步。
 
 :::
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [BeginPlayerObjectEditing](../functions/BeginPlayerObjectEditing): 开始编辑玩家物体
-- [BeginObjectEditing](../functions/BeginObjectEditing): 开始编辑物体
+- [BeginPlayerObjectEditing](../functions/BeginPlayerObjectEditing): 编辑玩家物体
+- [BeginObjectEditing](../functions/BeginObjectEditing): 编辑物体
 - [CreateObject](../functions/CreateObject): 创建物体
 - [DestroyObject](../functions/DestroyObject): 销毁物体
 - [MoveObject](../functions/MoveObject): 移动物体
+- [EditObject](../functions/EditObject): 编辑物体
 
 ## 相关资源
 

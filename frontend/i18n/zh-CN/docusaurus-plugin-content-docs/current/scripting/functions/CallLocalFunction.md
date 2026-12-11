@@ -2,7 +2,7 @@
 title: CallLocalFunction
 sidebar_label: CallLocalFunction
 description: 调用当前脚本中的公共函数。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -47,7 +47,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 
@@ -57,4 +57,4 @@ CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 
 ## 相关函数
 
-- [CallRemoteFunction](CallRemoteFunction): 调用任意已加载脚本中的函数
+- [CallRemoteFunction](CallRemoteFunction): 跨脚本调用函数

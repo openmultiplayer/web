@@ -2,10 +2,10 @@
 title: NPC_UnloadAllRecords
 sidebar_label: NPC_UnloadAllRecords
 description: 从内存中卸载所有 NPC 录制文件。
-tags: ["npc", "录制"]
+tags: ["npc", "recording"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 这会释放已加载录制占用的内存
 - 此函数后所有录制 ID 变为无效
@@ -43,10 +43,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_LoadRecord](NPC_LoadRecord): 加载录制文件
-- [NPC_UnloadRecord](NPC_UnloadRecord): 卸载特定录制
+- [NPC_UnloadRecord](NPC_UnloadRecord): 卸载录制
 - [NPC_GetRecordCount](NPC_GetRecordCount): 获取已加载录制数量
 - [NPC_IsValidRecord](NPC_IsValidRecord): 检查录制是否有效
 
 ## 相关回调
 
-- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 播放结束时调用
+- [OnNPCPlaybackEnd](../callbacks/OnNPCPlaybackEnd): 回放结束时调用

@@ -2,10 +2,10 @@
 title: NPC_SetWeapon
 sidebar_label: NPC_SetWeapon
 description: 设置 NPC 的当前武器。
-tags: ["npc", "武器", "战斗"]
+tags: ["npc", "weapon", "combat"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 设置武器将为 NPC 装备该武器
 - 使用 NPC_SetAmmo 为武器提供弹药
@@ -55,9 +55,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 的当前武器
-- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 武器的弹药
-- [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 的当前弹药数量
+- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
+- [NPC_SetAmmo](NPC_SetAmmo): 设置 NPC 的弹药
+- [NPC_GetAmmo](NPC_GetAmmo): 获取 NPC 弹药
 
 ## 相关回调
 

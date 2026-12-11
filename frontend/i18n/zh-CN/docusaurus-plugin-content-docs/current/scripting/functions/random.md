@@ -2,7 +2,7 @@
 title: random
 sidebar_label: random
 description: 获取伪随机数
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -24,6 +24,8 @@ new value = random(5);
 
 // 'value' 可能为 0, 1, 2, 3 或 4 (共5种可能值)
 ```
+
+以下是如何编写随机出生点脚本的示例：
 
 ```pawn
 new Float:RandomSpawn[][4] =
@@ -48,7 +50,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 

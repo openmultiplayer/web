@@ -2,12 +2,12 @@
 title: SetPlayerVirtualWorld
 sidebar_label: SetPlayerVirtualWorld
 description: 设置玩家所在的虚拟世界。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-设置玩家所在的虚拟世界。玩家只能看到同属该虚拟世界的其他玩家和车辆。
+设置玩家所在的虚拟世界。玩家只能看到同属该虚拟世界的其他玩家和载具。
 
 | 参数         | 说明                      |
 | ------------ | ------------------------- |
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -46,4 +46,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [GetPlayerVirtualWorld](GetPlayerVirtualWorld): 获取玩家当前所在的虚拟世界
-- [SetVehicleVirtualWorld](SetVehicleVirtualWorld): 设置车辆所在的虚拟世界
+- [SetVehicleVirtualWorld](SetVehicleVirtualWorld): 设置载具所属的虚拟世界

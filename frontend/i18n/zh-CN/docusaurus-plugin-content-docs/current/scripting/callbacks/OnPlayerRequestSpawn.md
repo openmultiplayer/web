@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: 当玩家通过职业选择界面尝试生成角色时触发此回调函数（按下SHIFT或点击生成按钮）。
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述
@@ -15,7 +15,9 @@ tags: ["玩家", "职业"]
 
 ## 返回值
 
-此回调始终在滤镜脚本中优先触发，返回 **0** 将阻止其他脚本处理
+在此回调中返回 **0** 会阻止该玩家生成。
+
+此回调始终在滤镜脚本中最先被调用，因此在滤镜脚本中返回 0 也会阻止其他脚本继续处理该回调。
 
 ## 示例
 
@@ -31,27 +33,19 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
-<NoteNPCCallbacksZH_CN />
+<NoteNPCCallbacks />
 
 :::tip
 
-如需限制玩家使用特定职业生成，需在 [OnPlayerRequestClass](OnPlayerRequestClass) 回调中保存最后查看的职业类别
+如需限制玩家使用特定职业生成，需在 [OnPlayerRequestClass](OnPlayerRequestClass) 回调中将最后查看的职业类别保存到变量中
 
 :::
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnPlayerSpawn](OnPlayerSpawn): 当玩家成功生成时触发
-- [OnPlayerRequestClass](OnPlayerRequestClass): 当玩家切换职业类别时触发
-
-## 相关函数
-
-以下函数可能与此回调函数相关：
-
-- [SpawnPlayer](../functions/SpawnPlayer): 强制生成玩家角色
-- [SetSpawnInfo](../functions/SetSpawnInfo): 设置玩家生成信息
-- [AddPlayerClass](../functions/AddPlayerClass): 添加职业类别
+- [OnPlayerSpawn](OnPlayerSpawn): 当玩家生成时调用
+- [OnPlayerRequestClass](OnPlayerRequestClass): 当玩家在职业选择界面切换职业时触发

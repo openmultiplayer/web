@@ -2,7 +2,7 @@
 title: TogglePlayerClock
 sidebar_label: TogglePlayerClock
 description: 切换指定玩家的游戏内时钟显示（位于右上角）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -30,11 +30,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-- 玩家时间不会自动同步！需使用[SetPlayerTime](SetPlayerTime)实现时间同步
+- 玩家时间不会与其他玩家同步！可使用[SetPlayerTime](SetPlayerTime)同步时间
 - 玩家死亡时，时间将自动推进 6 小时
 
 :::
@@ -42,5 +42,5 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [GetPlayerTime](GetPlayerTime): 获取玩家的当前时间
-- [SetPlayerTime](SetPlayerTime): 设置玩家的个性化时间
-- [SetWorldTime](SetWorldTime): 设置服务器全局世界时间
+- [SetPlayerTime](SetPlayerTime): 设置玩家时间
+- [SetWorldTime](SetWorldTime): 设置全局服务器时间

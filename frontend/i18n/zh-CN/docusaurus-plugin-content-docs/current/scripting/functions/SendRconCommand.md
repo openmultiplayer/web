@@ -2,7 +2,7 @@
 title: SendRconCommand
 sidebar_label: SendRconCommand
 description: 发送RCON（远程控制台）命令
-tags: ["管理"]
+tags: ["administration"]
 ---
 
 ## 描述
@@ -35,7 +35,7 @@ SendRconCommand(szCmd);
 SendRconCommand("game.map %s", szMapName);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -53,9 +53,9 @@ SendRconCommand("game.map %s", szMapName);
 
 ## 相关函数
 
-- [IsPlayerAdmin](IsPlayerAdmin): 检查玩家是否具有 RCON 权限
+- [IsPlayerAdmin](IsPlayerAdmin): 检测玩家是否为RCON管理员
 
 ## 相关回调
 
-- [OnRconCommand](../callbacks/OnRconCommand): RCON 命令执行时触发
-- [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt): RCON 登录尝试时触发
+- [OnRconCommand](../callbacks/OnRconCommand): 当发送 RCON 命令时触发
+- [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt): 当玩家尝试登录 RCON 时触发

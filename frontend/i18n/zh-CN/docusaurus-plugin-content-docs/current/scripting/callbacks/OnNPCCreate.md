@@ -5,7 +5,7 @@ description: 当 NPC 成功创建时调用此回调。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -34,20 +34,20 @@ public OnNPCCreate(npcid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调在 NPC 创建后立即调用，但在其生成之前
 - NPC 需要使用 `NPC_Spawn` 生成才能在游戏世界中可见
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_Create](../functions/NPC_Create): 创建新的 NPC
-- [NPC_Destroy](../functions/NPC_Destroy): 销毁现有的 NPC
+- [NPC_Create](../functions/NPC_Create): 创建新 NPC
+- [NPC_Destroy](../functions/NPC_Destroy): 销毁 NPC
 - [NPC_Spawn](../functions/NPC_Spawn): 在游戏世界中生成 NPC
 
 ## 相关回调
 
 - [OnNPCDestroy](OnNPCDestroy): 当 NPC 被销毁时调用
-- [OnNPCSpawn](OnNPCSpawn): 当 NPC 被生成时调用
+- [OnNPCSpawn](OnNPCSpawn): NPC 生成时调用

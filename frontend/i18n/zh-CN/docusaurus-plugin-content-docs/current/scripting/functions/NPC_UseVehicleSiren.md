@@ -1,15 +1,15 @@
 ---
 title: NPC_UseVehicleSiren
 sidebar_label: NPC_UseVehicleSiren
-description: 让 NPC 使用或停止使用车辆警报器。
-tags: ["npc", "车辆", "警报器"]
+description: 让 NPC 使用或停止使用载具警报器。
+tags: ["npc", "vehicle", "siren"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
-让 NPC 使用或停止使用车辆警报器。
+让 NPC 使用或停止使用载具警报器。
 
 | 参数  | 说明                                          |
 | ----- | --------------------------------------------- |
@@ -36,31 +36,31 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         new veh = NPC_GetVehicle(npcid);
         if (veh == INVALID_VEHICLE_ID)
-            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 不在任何车辆中。", npcid);
+            return SendClientMessage(playerid, 0xFFFF00FF, "NPC %d 不在任何载具中。", npcid);
 
         new bool:use = strval(cmdtext[13]) ? true : false;
 
         new bool:success = NPC_UseVehicleSiren(npcid, use);
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 车辆警报器%s：%s", npcid, use ? "启用" : "禁用", success ? "成功" : "失败");
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d 载具警报器%s：%s", npcid, use ? "启用" : "禁用", success ? "成功" : "失败");
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
-- 仅在 NPC 作为驾驶员在车辆中时有效
-- 车辆必须支持警报器（紧急车辆）
+- 仅在 NPC 作为驾驶员在载具中时有效
+- 载具必须支持警报器（紧急载具）
 - 警报器状态持续保持直到更改或 NPC 下车
 
 ## 相关函数
 
 - [NPC_IsVehicleSirenUsed](NPC_IsVehicleSirenUsed): 检查警报器是否在使用
-- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前车辆
-- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入车辆
-- [NPC_Move](NPC_Move): 让 NPC 驾驶到位置
+- [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前载具
+- [NPC_PutInVehicle](NPC_PutInVehicle): 将 NPC 放入载具
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 
 ## 相关回调
 

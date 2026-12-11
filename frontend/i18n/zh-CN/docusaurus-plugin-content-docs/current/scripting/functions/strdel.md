@@ -2,7 +2,7 @@
 title: strdel
 sidebar_label: strdel
 description: 删除字符串的一部分。
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -34,7 +34,7 @@ strdel(string, 0, 37); // 字符串现在为 "this"
 - [strfind](strfind): 在字符串中搜索子串
 - [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strmid](strmid): 截取子字符串
-- [strpack](strpack): 压缩字符串存储
-- [strval](strval): 字符串转整型数值
-- [strcat](strcat): 字符串拼接操作
+- [strmid](strmid): 提取字符串片段
+- [strpack](strpack): 将字符串打包到目标字符串
+- [strval](strval): 将字符串转换为整数值
+- [strcat](strcat): 连接两个字符串到目标引用

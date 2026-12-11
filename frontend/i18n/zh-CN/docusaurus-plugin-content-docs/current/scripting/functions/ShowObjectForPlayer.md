@@ -2,10 +2,10 @@
 title: ShowObjectForPlayer
 sidebar_label: ShowObjectForPlayer
 description: 向玩家显示一个被隐藏的物体。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 

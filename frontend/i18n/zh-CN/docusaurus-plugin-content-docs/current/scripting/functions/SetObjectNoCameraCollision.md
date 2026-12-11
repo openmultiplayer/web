@@ -2,10 +2,10 @@
 title: SetObjectNoCameraCollision
 sidebar_label: SetObjectNoCameraCollision
 description: 禁用玩家视角与指定物体的碰撞检测。
-tags: ["物体", "视角"]
+tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -36,7 +36,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -47,4 +47,4 @@ public OnObjectMoved(objectid)
 ## 相关函数
 
 - [HasObjectCameraCollision](HasObjectCameraCollision): 检查物体是否启用了视角碰撞检测
-- [SetPlayerObjectNoCameraCollision](SetPlayerObjectNoCameraCollision): 禁用视角与玩家专属物体的碰撞检测
+- [SetPlayerObjectNoCameraCollision](SetPlayerObjectNoCameraCollision): 禁用玩家物体的视角碰撞

@@ -2,7 +2,7 @@
 title: SetPlayerWorldBounds
 sidebar_label: SetPlayerWorldBounds
 description: 设置玩家的世界边界。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -43,7 +43,7 @@ public OnPlayerSpawn(playerid)
                (南)
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 

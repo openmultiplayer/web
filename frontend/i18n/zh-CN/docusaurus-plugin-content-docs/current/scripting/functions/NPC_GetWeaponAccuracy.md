@@ -2,10 +2,10 @@
 title: NPC_GetWeaponAccuracy
 sidebar_label: NPC_GetWeaponAccuracy
 description: 获取 NPC 武器的精度设置。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 精度是介于 0.0（0%准确）和 1.0（100%准确）之间的值
 - 若 NPC ID 无效或武器不存在则返回-1.0
@@ -53,9 +53,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_SetWeaponAccuracy](NPC_SetWeaponAccuracy): 设置武器精度
 - [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
-- [../callbacks/OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用

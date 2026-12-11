@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: 从字符串中提取指定范围的字符
-tags: ["字符串"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -25,7 +25,7 @@ tags: ["字符串"]
 
 ```pawn
 new string[6];
-// 从字符串提取'HELLO'并去除感叹号
+// 从字符串中提取 'HELLO'
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39);
 // 字符串将包含"HELLO"
 ```
@@ -36,7 +36,7 @@ strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39);
 - [strfind](strfind): 在字符串中搜索子串
 - [strins](strins): 向字符串插入内容
 - [strlen](strlen): 获取字符串长度
-- [strpack](strpack): 压缩字符串到目标地址
+- [strpack](strpack): 将字符串打包到目标字符串
 - [strval](strval): 将字符串转换为整数值
-- [strcat](strcat): 拼接两个字符串到目标地址
-- [strdel](strdel): 删除字符串片段
+- [strcat](strcat): 连接两个字符串到目标引用
+- [strdel](strdel): 删除字符串的部分或全部

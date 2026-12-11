@@ -2,7 +2,7 @@
 title: floatabs
 sidebar_label: floatabs
 description: 返回浮点数的绝对值。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -26,9 +26,3 @@ value = floatabs(47.0); // 返回47.0
 
 value = floatabs(-47.0); // 同样返回47.0
 ```
-
-## 相关函数
-
-- [float](float): 将整数转换为浮点数
-- [floatround](floatround): 对浮点数进行四舍五入取整
-- [floatsqroot](floatsqroot): 计算浮点数的平方根

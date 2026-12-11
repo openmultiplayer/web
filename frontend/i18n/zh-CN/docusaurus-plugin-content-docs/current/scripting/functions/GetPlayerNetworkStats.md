@@ -2,7 +2,7 @@
 title: GetPlayerNetworkStats
 sidebar_label: GetPlayerNetworkStats
 description: 获取玩家的网络统计信息并保存到字符串中
-tags: ["玩家", "网络监控"]
+tags: ["player", "network monitoring"]
 ---
 
 ## 描述
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -44,13 +44,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetNetworkStats](GetNetworkStats): 获取服务器的网络统计信息并保存到字符串
-- [NetStats_GetConnectedTime](NetStats_GetConnectedTime): 获取玩家已连接的时间
+- [GetNetworkStats](GetNetworkStats): 获取服务器网络统计数据并存入字符串
+- [NetStats_GetConnectedTime](NetStats_GetConnectedTime): 获取玩家持续连接时间
 - [NetStats_MessagesReceived](NetStats_MessagesReceived): 获取服务器从玩家接收的网络消息数量
-- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器从玩家接收的数据量（字节）
+- [NetStats_BytesReceived](NetStats_BytesReceived): 获取服务器从玩家接收的数据量（以字节为单位）
 - [NetStats_MessagesSent](NetStats_MessagesSent): 获取服务器发送给玩家的网络消息数量
-- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送给玩家的数据量（字节）
-- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取服务器最近一秒从玩家接收的消息数量
-- [NetStats_PacketLossPercent](NetStats_PacketLossPercent): 获取玩家的丢包率百分比
-- [NetStats_ConnectionStatus](NetStats_ConnectionStatus): 获取玩家的连接状态
-- [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家的 IP 地址和端口号
+- [NetStats_BytesSent](NetStats_BytesSent): 获取服务器发送给玩家的数据量（以字节为单位）
+- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): 获取服务器每秒从玩家接收的消息数量
+- [NetStats_PacketLossPercent](NetStats_PacketLossPercent): 获取玩家丢包率百分比
+- [NetStats_ConnectionStatus](NetStats_ConnectionStatus): 获取玩家连接状态
+- [NetStats_GetIpPort](NetStats_GetIpPort): 获取玩家 IP 地址与端口号

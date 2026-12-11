@@ -2,7 +2,7 @@
 title: tolower
 sidebar_label: tolower
 description: 将单个字符转换为小写形式
-tags: ["字符串处理"]
+tags: ["string"]
 ---
 
 ## 描述

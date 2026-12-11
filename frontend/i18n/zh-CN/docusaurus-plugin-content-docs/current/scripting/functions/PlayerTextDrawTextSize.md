@@ -1,8 +1,8 @@
 ---
 title: PlayerTextDrawTextSize
 sidebar_label: PlayerTextDrawTextSize
-description: 设置玩家文本绘图的尺寸（方框尺寸或可点击区域）
-tags: ["玩家", "文本绘图", "玩家文本绘图"]
+description: 设置玩家文本绘图的尺寸（启用 PlayerTextDrawUseBox 时的方框尺寸，或用于 PlayerTextDrawSetSelectable 的可点击区域）
+tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 ## 描述
@@ -35,7 +35,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -43,9 +43,9 @@ public OnPlayerConnect(playerid)
   - 对齐方式 1（左对齐）: width/height 表示方框右边界绝对坐标
   - 对齐方式 2（居中）: 需交换 width/height 参数，width 表示方框总宽度
   - 对齐方式 3（右对齐）: width/height 表示方框左边界起始坐标
-- 特殊字体处理：使用[字体类型](PlayerTextDrawFont) 4（精灵图）和 5（模型预览）时，width/height 参数将转换为宽高偏移量
-- 坐标系原点：方框坐标系原点位于 TextDrawCreate 坐标点向下 10.0 单位、向右 5.0 单位的位置
-- 交互区域定义：此函数定义的区域将作为[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)的可点击区域
+- 特殊字体处理：使用[字体类型](PlayerTextDrawFont) 4（精灵图）和 5（模型预览）时，width/height 参数将从角点坐标转换为宽高偏移量
+- 坐标系原点：方框从 TextDrawCreate 坐标点向上 10.0 单位、向左 5.0 单位处开始
+- 交互区域定义：此函数定义的区域将作为[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)的可点击区域（无论是否显示方框）
 
 :::
 
@@ -53,17 +53,17 @@ public OnPlayerConnect(playerid)
 
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): 创建玩家文本绘图
 - [PlayerTextDrawDestroy](PlayerTextDrawDestroy): 销毁玩家文本绘图
-- [PlayerTextDrawGetTextSize](PlayerTextDrawGetTextSize): 获取文本尺寸
-- [PlayerTextDrawColor](PlayerTextDrawColor): 设置文本颜色
-- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置方框颜色
-- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置背景颜色
-- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置对齐方式
-- [PlayerTextDrawFont](PlayerTextDrawFont): 设置字体类型
-- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置字符尺寸
-- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换轮廓显示
-- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置阴影效果
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 启用比例缩放
-- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换方框显示
-- [PlayerTextDrawSetString](PlayerTextDrawSetString): 修改文本内容
-- [PlayerTextDrawShow](PlayerTextDrawShow): 显示文本绘图
-- [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏文本绘图
+- [PlayerTextDrawGetTextSize](PlayerTextDrawGetTextSize): 获取玩家文本绘图文本尺寸的 X 轴与 Y 轴值
+- [PlayerTextDrawColor](PlayerTextDrawColor): 设置玩家文本绘图的文本颜色
+- [PlayerTextDrawBoxColor](PlayerTextDrawBoxColor): 设置玩家文本绘图方框颜色
+- [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): 设置玩家文本绘图背景颜色
+- [PlayerTextDrawAlignment](PlayerTextDrawAlignment): 设置玩家文本绘图对齐方式
+- [PlayerTextDrawFont](PlayerTextDrawFont): 设置玩家文本绘图的字体
+- [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): 设置玩家文本绘图的字符尺寸
+- [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): 切换玩家文本绘图轮廓显示
+- [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): 设置玩家文本绘图的阴影
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): 按比例缩放玩家文本绘图的字符间距
+- [PlayerTextDrawUseBox](PlayerTextDrawUseBox): 切换玩家文本绘图的方框显示
+- [PlayerTextDrawSetString](PlayerTextDrawSetString): 设置玩家文本绘图的文本内容
+- [PlayerTextDrawShow](PlayerTextDrawShow): 显示玩家文本绘图
+- [PlayerTextDrawHide](PlayerTextDrawHide): 隐藏玩家文本绘图

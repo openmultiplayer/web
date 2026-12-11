@@ -2,10 +2,10 @@
 title: NPC_StartPlayback
 sidebar_label: NPC_StartPlayback
 description: 为 NPC 开始回放录制文件。
-tags: ["npc", "录制", "回放"]
+tags: ["npc", "recording", "playback"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 录制文件必须存在于 `npcmodes\recordings` 目录中
 - 如果 autoUnload 为 true，回放结束时录制文件将被卸载

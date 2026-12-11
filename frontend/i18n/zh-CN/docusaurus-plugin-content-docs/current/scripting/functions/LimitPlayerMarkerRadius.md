@@ -2,12 +2,12 @@
 title: LimitPlayerMarkerRadius
 sidebar_label: LimitPlayerMarkerRadius
 description: 设置玩家标记的显示半径
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-设置玩家在小地图上的标记可见范围。只有在该半径范围内的其他玩家才会显示位置标记。
+设置玩家标记的半径。
 
 | 参数               | 说明         |
 | ------------------ | ------------ |
@@ -29,6 +29,6 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [ShowPlayerMarkers](ShowPlayerMarkers): 控制雷达是否显示玩家标记
-- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 自定义玩家标记颜色
-- [LimitGlobalChatRadius](LimitGlobalChatRadius): 设置全局聊天可听范围
+- [ShowPlayerMarkers](ShowPlayerMarkers): 控制玩家雷达标记的显示
+- [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): 为指定玩家设置其他玩家的雷达标记
+- [LimitGlobalChatRadius](LimitGlobalChatRadius): 设置全局聊天可见范围

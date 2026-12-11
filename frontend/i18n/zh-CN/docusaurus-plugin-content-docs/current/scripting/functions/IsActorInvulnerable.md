@@ -2,10 +2,10 @@
 title: IsActorInvulnerable
 sidebar_label: IsActorInvulnerable
 description: 检查演员是否处于无敌状态
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -46,4 +46,4 @@ public OnGameModeInit()
 
 - [CreateActor](CreateActor): 创建演员（静态 NPC）
 - [SetActorInvulnerable](SetActorInvulnerable): 设置演员无敌状态
-- [SetActorHealth](SetActorHealth): 设置演员生命值
+- [SetActorHealth](SetActorHealth): 设置演员的生命值

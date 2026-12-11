@@ -1,20 +1,20 @@
 ---
 title: DestroyPlayerPickup
 sidebar_label: DestroyPlayerPickup
-description: 销毁通过 CreatePlayerPickup 创建的玩家专属拾取物。
-tags: ["玩家", "拾取物", "玩家拾取物"]
+description: 销毁通过 CreatePlayerPickup 创建的玩家拾取物。
+tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-销毁通过 [CreatePlayerPickup](CreatePlayerPickup) 创建的玩家专属拾取物。
+销毁通过 [CreatePlayerPickup](CreatePlayerPickup) 创建的玩家拾取物。
 
-| 参数     | 说明                                                    |
-| -------- | ------------------------------------------------------- |
-| playerid | 目标玩家 ID                                             |
-| pickupid | 要销毁的玩家专属拾取物 ID（由 CreatePlayerPickup 返回） |
+| 参数     | 说明                                                |
+| -------- | --------------------------------------------------- |
+| playerid | 目标玩家 ID                                         |
+| pickupid | 要销毁的玩家拾取物 ID（由 CreatePlayerPickup 返回） |
 
 ## 返回值
 
@@ -23,7 +23,7 @@ tags: ["玩家", "拾取物", "玩家拾取物"]
 ## 示例
 
 ```pawn
-new PlayerPickupArmour[MAX_PLAYERS]; // 创建存储玩家专属拾取物ID的数组
+new PlayerPickupArmour[MAX_PLAYERS]; // 创建存储玩家拾取物ID的数组
 
 public OnPlayerConnect(playerid)
 {
@@ -39,8 +39,8 @@ DestroyPlayerPickup(playerid, PlayerPickupArmour[playerid]);
 ## 相关函数
 
 - [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
-- [IsValidPlayerPickup](IsValidPlayerPickup): 检查玩家专属拾取物是否有效
+- [IsValidPlayerPickup](IsValidPlayerPickup): 验证玩家拾取物是否有效
 
 ## 相关回调
 
-- [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup): 当玩家拾取专属拾取物时触发
+- [OnPlayerPickUpPlayerPickup](../callbacks/OnPlayerPickUpPlayerPickup): 当玩家拾取仅对其可见的拾取物时触发

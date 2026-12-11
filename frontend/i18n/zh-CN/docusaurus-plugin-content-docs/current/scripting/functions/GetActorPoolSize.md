@@ -2,10 +2,10 @@
 title: GetActorPoolSize
 sidebar_label: GetActorPoolSize
 description: 获取服务器上已创建的最高演员ID。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 

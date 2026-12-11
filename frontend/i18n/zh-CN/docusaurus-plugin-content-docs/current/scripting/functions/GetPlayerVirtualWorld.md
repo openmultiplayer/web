@@ -2,7 +2,7 @@
 title: GetPlayerVirtualWorld
 sidebar_label: GetPlayerVirtualWorld
 description: 获取玩家当前所在的虚拟世界
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -33,16 +33,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
-虚拟世界与[室内空间](GetPlayerInterior)（Interior）是两个独立的概念
+虚拟世界与[室内空间](GetPlayerInterior)是两个独立的概念
 
 :::
 
 ## 相关函数
 
-- [SetPlayerVirtualWorld](SetPlayerVirtualWorld): 设置玩家虚拟世界
-- [GetVehicleVirtualWorld](GetVehicleVirtualWorld): 获取车辆所在虚拟世界
-- [GetPlayerInterior](GetPlayerInterior): 获取玩家当前室内空间编号
+- [SetPlayerVirtualWorld](SetPlayerVirtualWorld): 设置玩家的虚拟世界
+- [GetVehicleVirtualWorld](GetVehicleVirtualWorld): 获取载具所在虚拟世界
+- [GetPlayerInterior](GetPlayerInterior): 获取玩家当前室内场景

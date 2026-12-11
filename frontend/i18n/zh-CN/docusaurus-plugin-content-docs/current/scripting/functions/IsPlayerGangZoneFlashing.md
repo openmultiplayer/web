@@ -2,10 +2,10 @@
 title: IsPlayerGangZoneFlashing
 sidebar_label: IsPlayerGangZoneFlashing
 description: 检查玩家的私人帮派区域是否处于闪烁状态
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -19,7 +19,7 @@ tags: ["玩家", "帮派区域", "玩家帮派区域"]
 ## 返回值
 
 **true** - 帮派区域正在闪烁  
-**false** - 未闪烁或区域不存在
+**false** - 帮派区域未处于闪烁状态
 
 ## 示例
 
@@ -55,16 +55,16 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家专属帮派区域
+- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家帮派区域
 - [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
 - [PlayerGangZoneShow](PlayerGangZoneShow): 显示玩家帮派区域
-- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏玩家帮派区域
-- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动帮派区域闪烁效果
-- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁效果
+- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏帮派区域
+- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动闪烁效果
+- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁
 - [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色值
-- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取基础颜色值
-- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取区域坐标范围（最小/最大 XY 坐标）
-- [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证帮派区域有效性
-- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在专属区域内
-- [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检查帮派区域可见性状态
+- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域的颜色
+- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
+- [IsValidPlayerGangZone](IsValidPlayerGangZone): 验证区域有效性
+- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
+- [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测区域可见性
 - [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用区域进出回调检测

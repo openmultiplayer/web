@@ -2,7 +2,7 @@
 title: DestroyPickup
 sidebar_label: DestroyPickup
 description: 销毁通过 CreatePickup 创建的拾取物。
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 ## 描述
@@ -34,8 +34,8 @@ DestroyPickup(g_PickupArmour);
 ## 相关函数
 
 - [CreatePickup](CreatePickup): 创建拾取物
-- [IsValidPickup](IsValidPickup): 检查拾取物是否有效
+- [IsValidPickup](IsValidPickup): 验证拾取物有效性
 
 ## 相关回调
 
-- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取拾取物时调用
+- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取拾取物时触发

@@ -2,10 +2,10 @@
 title: HideGameTextForAll
 sidebar_label: HideGameTextForAll
 description: 隐藏所有玩家的指定样式游戏文本。
-tags: ["玩家", "游戏文本"]
+tags: ["player", "gametext"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [HideGameTextForPlayer](HideGameTextForPlayer): 隐藏单个玩家的游戏文本
-- [GameTextForPlayer](GameTextForPlayer): 为玩家显示游戏文本
-- [GameTextForAll](GameTextForAll): 为所有玩家显示游戏文本
-- [TextDrawHideForAll](TextDrawHideForAll): 隐藏全服文本绘图元素
+- [HideGameTextForPlayer](HideGameTextForPlayer): 停止为玩家显示游戏文本样式
+- [GameTextForPlayer](GameTextForPlayer): 向玩家显示游戏文本
+- [GameTextForAll](GameTextForAll): 向所有玩家显示游戏文本
+- [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

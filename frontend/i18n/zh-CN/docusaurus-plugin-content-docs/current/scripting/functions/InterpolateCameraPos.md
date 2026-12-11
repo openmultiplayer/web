@@ -1,13 +1,13 @@
 ---
 title: InterpolateCameraPos
 sidebar_label: InterpolateCameraPos
-description: 在设定时间内将玩家的视角从一个位置平滑移动到另一个位置
-tags: ["玩家", "插值过渡"]
+description: 在设定时间内将玩家的视角从一个位置移动到另一个位置
+tags: ["player", "interpolate"]
 ---
 
 ## 描述
 
-在指定时间内平滑移动玩家视角的位置。常用于脚本控制的过场动画。
+在指定时间内将玩家视角从一个位置移动到另一个位置。常用于脚本控制的过场动画。
 
 | 参数         | 说明                                                                                                       |
 | ------------ | ---------------------------------------------------------------------------------------------------------- |
@@ -34,14 +34,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         TogglePlayerSpectating(playerid, true);
         InterpolateCameraPos(playerid, 0.0, 0.0, 10.0, 1000.0, 1000.0, 30.0, 10000, CAMERA_MOVE);
-        // 在10000毫秒(10秒)内将玩家视角从A点(0,0,10)平滑移动到B点(1000,1000,30)
+        // 在10000毫秒(10秒)内将玩家视角从A点(0,0,10)移动到B点(1000,1000,30)
         return 1;
     }
     return 0;
 }
 ```
 
-## 须知
+## 值得了解
 
 :::tip
 
@@ -53,8 +53,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [InterpolateCameraLookAt](InterpolateCameraLookAt): 平滑调整视角注视点
-- [SetPlayerCameraPos](SetPlayerCameraPos): 直接设置视角位置
-- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 直接设置视角注视方向
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
+- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): 设置玩家视角的观察点
 
 ## 相关资源
 

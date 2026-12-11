@@ -2,10 +2,10 @@
 title: GetObjectAttachedOffset
 sidebar_label: GetObjectAttachedOffset
 description: 获取物体的附加偏移和旋转参数
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -44,4 +44,4 @@ GetObjectAttachedOffset(objectid, offsetX, offsetY, offsetZ, rotationX, rotation
 ## 相关函数
 
 - [GetObjectAttachedData](GetObjectAttachedData): 获取物体的附加数据
-- [GetPlayerObjectAttachedOffset](GetPlayerObjectAttachedOffset): 获取玩家物体的附加偏移和旋转参数
+- [GetPlayerObjectAttachedOffset](GetPlayerObjectAttachedOffset): 获取玩家物体的附加偏移和旋转

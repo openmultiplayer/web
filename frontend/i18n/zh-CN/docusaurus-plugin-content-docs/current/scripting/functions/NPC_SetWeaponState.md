@@ -2,10 +2,10 @@
 title: NPC_SetWeaponState
 sidebar_label: NPC_SetWeaponState
 description: 设置NPC的武器状态
-tags: ["npc", "武器", "状态"]
+tags: ["npc", "weapon", "state"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 - 武器状态控制 NPC 武器的当前动作
 - 使用 [NPC_GetWeaponState](NPC_GetWeaponState) 来获取当前状态
@@ -62,15 +62,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_GetWeaponState](NPC_GetWeaponState): 获取 NPC 武器状态
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
-- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 武器
-- [NPC_IsReloading](NPC_IsReloading): 检查 NPC 是否正在装弹
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
+- [NPC_GetWeapon](NPC_GetWeapon): 获取 NPC 当前武器
+- [NPC_IsReloading](NPC_IsReloading): 检查 NPC 是否正在换弹
 
-## Related Resources
+## 相关资源
 
-- [Weapon States](../resources/weaponstates)
+- [武器状态](../resources/weaponstates)
 
 ## 相关回调
 
-- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 当 NPC 武器状态改变时被调用
-- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): 当 NPC 开火时被调用
+- [OnNPCWeaponStateChange](../callbacks/OnNPCWeaponStateChange): 武器状态改变时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

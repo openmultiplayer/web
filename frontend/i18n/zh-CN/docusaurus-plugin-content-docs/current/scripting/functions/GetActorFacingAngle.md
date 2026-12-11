@@ -2,10 +2,10 @@
 title: GetActorFacingAngle
 sidebar_label: GetActorFacingAngle
 description: 获取演员的朝向角度。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -34,4 +34,4 @@ GetActorFacingAngle(actorid, facingAngle);
 ## 相关函数
 
 - [SetActorFacingAngle](SetActorFacingAngle): 设置演员的朝向角度
-- [GetActorPos](GetActorPos): 获取演员的坐标位置
+- [GetActorPos](GetActorPos): 获取演员的位置

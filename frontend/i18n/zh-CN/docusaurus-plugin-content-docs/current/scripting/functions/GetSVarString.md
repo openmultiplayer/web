@@ -2,10 +2,10 @@
 title: GetSVarString
 sidebar_label: GetSVarString
 description: 获取字符串型服务器变量的值。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R2' />
+<VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## 描述
 

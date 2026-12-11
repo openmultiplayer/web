@@ -1174,3 +1174,420 @@ export const INTERIORS: Interior[] = [
     category: "Non-categorized",
   },
 ];
+
+export type InteriorTranslation = { name?: string };
+
+export const INTERIOR_TRANSLATIONS: Record<string, Record<string, InteriorTranslation>> = {
+  "zh-CN": {
+    "24/7 1": {
+      "name": "24/7 1"
+    },
+    "24/7 2": {
+      "name": "24/7 2"
+    },
+    "24/7 3": {
+      "name": "24/7 3"
+    },
+    "24/7 4": {
+      "name": "24/7 4"
+    },
+    "24/7 5": {
+      "name": "24/7 5"
+    },
+    "24/7 6": {
+      "name": "24/7 6"
+    },
+    "Loco Low Co.": {
+      "name": "Loco Low Co."
+    },
+    "Wheel Arch Angels": {
+      "name": "Wheel Arch Angels"
+    },
+    "TransFender": {
+      "name": "TransFender"
+    },
+    "The Four Dragons": {
+      "name": "四龙赌场"
+    },
+    "Casino (Redsands West)": {
+      "name": "红砂西区赌场"
+    },
+    "Caligula's Casino": {
+      "name": "卡利古拉赌场"
+    },
+    "Caligula's Roof": {
+      "name": "卡利古拉屋顶"
+    },
+    "Victim": {
+      "name": "受害者服饰"
+    },
+    "Sub Urban": {
+      "name": "地下都市"
+    },
+    "Zip": {
+      "name": "拉链快销"
+    },
+    "Didier Sachs": {
+      "name": "迪迪尔·萨克斯"
+    },
+    "Binco": {
+      "name": "缤购服饰"
+    },
+    "Pro-Laps": {
+      "name": "运动专家"
+    },
+    "Well Stacked Pizza": {
+      "name": "料真多披萨"
+    },
+    "Rusty Brown's Donuts": {
+      "name": "罗斯蒂·布朗的甜甜圈工坊"
+    },
+    "Burger Shot": {
+      "name": "吃得饱汉堡"
+    },
+    "Cluckin' Bell": {
+      "name": "当当钟"
+    },
+    "Ten Green Bottles": {
+      "name": "十个绿瓶子"
+    },
+    "Lil' Probe Inn": {
+      "name": "李尔探针小馆"
+    },
+    "Barber shop 1": {
+      "name": "理发店 1"
+    },
+    "Barber shop 2": {
+      "name": "理发店 2"
+    },
+    "Barber shop 3": {
+      "name": "理发店 3"
+    },
+    "Tattoo parlor": {
+      "name": "纹身沙龙"
+    },
+    "Sex shop": {
+      "name": "成人商店"
+    },
+    "Burglary house 1": {
+      "name": "盗窃房屋 1"
+    },
+    "Burglary house 2": {
+      "name": "盗窃房屋 2"
+    },
+    "Burglary house 3": {
+      "name": "盗窃房屋 3"
+    },
+    "Burglary house 4": {
+      "name": "盗窃房屋 4"
+    },
+    "Burglary house 5": {
+      "name": "盗窃房屋 5"
+    },
+    "Burglary house 6": {
+      "name": "盗窃房屋 6"
+    },
+    "Burglary house 7": {
+      "name": "盗窃房屋 7"
+    },
+    "Burglary house 8": {
+      "name": "盗窃房屋 8"
+    },
+    "Burglary house 9": {
+      "name": "盗窃房屋 9"
+    },
+    "Burglary house 10": {
+      "name": "盗窃房屋 10"
+    },
+    "Burglary house 11": {
+      "name": "盗窃房屋 11"
+    },
+    "Burglary house 12": {
+      "name": "盗窃房屋 12"
+    },
+    "Burglary house 13": {
+      "name": "盗窃房屋 13"
+    },
+    "Burglary house 14": {
+      "name": "盗窃房屋 14"
+    },
+    "Burglary house 15": {
+      "name": "盗窃房屋 15"
+    },
+    "Burglary house 16": {
+      "name": "盗窃房屋 16"
+    },
+    "Burglary house 17": {
+      "name": "盗窃房屋 17"
+    },
+    "Burglary house 18": {
+      "name": "盗窃房屋 18"
+    },
+    "Burglary house 19": {
+      "name": "盗窃房屋 19"
+    },
+    "Ammu-nation 1": {
+      "name": "武器商店 1"
+    },
+    "Ammu-nation 2": {
+      "name": "武器商店 2"
+    },
+    "Ammu-nation 3": {
+      "name": "武器商店 3"
+    },
+    "Ammu-nation 4": {
+      "name": "武器商店 4"
+    },
+    "Ammu-nation 5": {
+      "name": "武器商店 5"
+    },
+    "The Johnson house": {
+      "name": "约翰逊的房子"
+    },
+    "Angel Pine trailer": {
+      "name": "天使松拖车屋"
+    },
+    "Abandoned AC tower": {
+      "name": "废弃空调塔"
+    },
+    "Wardrobe/Changing room": {
+      "name": "衣帽间/更衣室"
+    },
+    "The Camel's Toe safehouse": {
+      "name": "骆驼趾安全屋"
+    },
+    "Verdant Bluffs safehouse": {
+      "name": "青翠崖安全屋"
+    },
+    "Willowfield safehouse": {
+      "name": "柳田安全屋"
+    },
+    "Safehouse 1": {
+      "name": "安全屋 1"
+    },
+    "Safehouse 3": {
+      "name": "安全屋 3"
+    },
+    "Safehouse 4": {
+      "name": "安全屋 4"
+    },
+    "Unused safe house": {
+      "name": "未使用安全屋"
+    },
+    "Denise's house": {
+      "name": "丹妮丝的房子"
+    },
+    "Helena's barn": {
+      "name": "海伦娜的谷仓"
+    },
+    "Barbara\\": {
+      "name": "芭芭拉的\"房子\""
+    },
+    "Katie's house": {
+      "name": "凯蒂的房子"
+    },
+    "Michelle's house": {
+      "name": "米歇尔的房子"
+    },
+    "Planning Department": {
+      "name": "规划局"
+    },
+    "Los Santos Police Department": {
+      "name": "洛圣都警局"
+    },
+    "Las Venturas Police Department": {
+      "name": "拉斯云祖华警局"
+    },
+    "San Fierro Police Department": {
+      "name": "圣费耶罗警局"
+    },
+    "Oval Stadium": {
+      "name": "椭圆体育场"
+    },
+    "Vice Stadium": {
+      "name": "罪恶都市体育场"
+    },
+    "Blood Bowl Stadium": {
+      "name": "血腥碗体育场"
+    },
+    "Bike school": {
+      "name": "摩托车驾校"
+    },
+    "Driving school": {
+      "name": "汽车驾校"
+    },
+    "Ganton Gym": {
+      "name": "甘顿健身房"
+    },
+    "Cobra Gym": {
+      "name": "眼镜蛇健身房"
+    },
+    "Below The Belt Gym": {
+      "name": "腰带之下健身房"
+    },
+    "Brothel 1": {
+      "name": "妓院 1"
+    },
+    "Brothel 2": {
+      "name": "妓院 2"
+    },
+    "The Big Spread Ranch": {
+      "name": "大牧场"
+    },
+    "The Pig Pen": {
+      "name": "猪圈夜总会"
+    },
+    "Alhambra": {
+      "name": "舞厅俱乐部"
+    },
+    "Fanny Batter's Whore House": {
+      "name": "范妮妓院"
+    },
+    "Warehouse 1": {
+      "name": "仓库 1"
+    },
+    "Warehouse 2": {
+      "name": "仓库 2"
+    },
+    "Inside Track Betting": {
+      "name": "室内赛道投注站"
+    },
+    "Blastin' Fools Records": {
+      "name": "爆蠢唱片行"
+    },
+    "B Dup's Apartment": {
+      "name": "B 杜普公寓"
+    },
+    "B Dup's Crack Palace": {
+      "name": "B 杜普毒窝"
+    },
+    "OG Loc's House": {
+      "name": "OG 洛克住宅"
+    },
+    "Ryder's house": {
+      "name": "莱德尔住宅"
+    },
+    "Sweet's House": {
+      "name": "斯威特住宅"
+    },
+    "Wu-Zi Mu's": {
+      "name": "吴子穆场所"
+    },
+    "Los Santos Airport": {
+      "name": "洛圣都机场"
+    },
+    "Four Dragons' Janitor's Office": {
+      "name": "四龙赌场管理室"
+    },
+    "Jefferson Motel": {
+      "name": "杰斐逊汽车旅馆"
+    },
+    "Kickstart Stadium": {
+      "name": "极速启动体育馆"
+    },
+    "Liberty City": {
+      "name": "自由城"
+    },
+    "Francis International Airport": {
+      "name": "弗朗西斯国际机场"
+    },
+    "The Pleasure Domes": {
+      "name": "欢乐穹顶"
+    },
+    "RC Battlefield": {
+      "name": "RC 战场"
+    },
+    "San Fierro Garage": {
+      "name": "圣费耶罗车库"
+    },
+    "The Welcome Pump": {
+      "name": "欢迎加油站"
+    },
+    "8-Track Stadium": {
+      "name": "8 字赛道体育馆"
+    },
+    "Dirtbike Stadium": {
+      "name": "越野摩托体育馆"
+    },
+    "Crack Den": {
+      "name": "毒品屋"
+    },
+    "Big Smoke's Crack Palace": {
+      "name": "大斯莫克毒窝"
+    },
+    "Zero's RC Shop": {
+      "name": "零点遥控车店"
+    },
+    "Sherman Dam": {
+      "name": "谢尔曼大坝"
+    },
+    "Rosenberg's Office": {
+      "name": "罗森伯格办公室"
+    },
+    "Secret Valley Diner": {
+      "name": "秘密山谷餐厅"
+    },
+    "World of Coq": {
+      "name": "世界公鸡餐厅"
+    },
+    "Jays Diner": {
+      "name": "杰氏餐厅"
+    },
+    "Madd Dogg's Mansion": {
+      "name": "疯狗多克豪宅"
+    },
+    "Colonel Furhberger's": {
+      "name": "弗尔伯格上校官邸"
+    },
+    "Burning Desire Building": {
+      "name": "燃烧欲望大厦"
+    },
+    "Atrium": {
+      "name": "中庭"
+    },
+    "Sindacco Abatoir": {
+      "name": "辛达科屠宰场"
+    },
+    "Jet Interior": {
+      "name": "喷气机内部"
+    },
+    "Andromada": {
+      "name": "安德罗玛达号"
+    },
+    "Palomino Bank": {
+      "name": "帕洛米诺银行"
+    },
+    "Dillimore Gas Station": {
+      "name": "迪利磨坊加油站"
+    },
+    "Random House": {
+      "name": "随机房屋"
+    },
+    "Budget Inn Motel Room": {
+      "name": "经济旅馆房间"
+    }
+  }
+};
+
+export const INTERIOR_CATEGORY_TRANSLATIONS: Record<string, Record<string, string>> = {
+  "zh-CN": {
+    "24/7's": "便利店（24/7）",
+    "Modding shops": "改装店",
+    "Casinos": "赌场",
+    "Clothing Shops": "服装店",
+    "Restaurants, bars": "餐厅与酒吧",
+    "Barber, tattoo, sex shops": "特殊商店",
+    "Burglary houses": "盗窃任务房屋",
+    "Ammunations": "武器商店",
+    "Safe houses": "安全屋",
+    "Girlfriend related": "女友相关场景",
+    "Departments": "政府机构",
+    "Stadiums": "体育场馆",
+    "Schools": "学校",
+    "GYMs": "健身房",
+    "Clubs, Brothels": "夜总会与妓院",
+    "Warehouses": "仓库",
+    "Cutscene, Missions": "过场动画与任务场景",
+    "Non-categorized": "未分类场景"
+  }
+};

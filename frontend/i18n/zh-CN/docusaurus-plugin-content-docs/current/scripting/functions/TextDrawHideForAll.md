@@ -2,7 +2,7 @@
 title: TextDrawHideForAll
 sidebar_label: TextDrawHideForAll
 description: 隐藏所有玩家可见的文本绘图
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述
@@ -46,6 +46,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): 向指定玩家显示文本绘图
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
 - [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
-- [TextDrawShowForAll](TextDrawShowForAll): 向所有在线玩家显示文本绘图
+- [TextDrawShowForAll](TextDrawShowForAll): 为所有玩家显示文本绘图

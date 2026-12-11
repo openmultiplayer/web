@@ -2,10 +2,10 @@
 title: GetPlayerObjectSyncRotation
 sidebar_label: GetPlayerObjectSyncRotation
 description: 获取玩家物体的同步旋转状态
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -33,5 +33,5 @@ new bool:syncRotation = GetPlayerObjectSyncRotation(playerid, objectid);
 
 ## 相关函数
 
-- [AttachPlayerObjectToObject](AttachPlayerObjectToObject): 将玩家物体附加到其他物体
+- [AttachPlayerObjectToObject](AttachPlayerObjectToObject): 将玩家物体附加到其他玩家物体
 - [GetObjectSyncRotation](GetObjectSyncRotation): 获取全局物体的同步旋转状态

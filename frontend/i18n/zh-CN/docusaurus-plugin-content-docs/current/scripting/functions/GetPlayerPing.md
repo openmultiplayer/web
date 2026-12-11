@@ -2,12 +2,12 @@
 title: GetPlayerPing
 sidebar_label: GetPlayerPing
 description: 获取玩家的网络延迟（Ping）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-获取玩家的网络[延迟](https://en.wikipedia.org/wiki/Ping_(networking_utility))（Ping）。Ping 值表示服务器与客户端之间通信的往返时间。
+获取玩家的网络[延迟](<https://en.wikipedia.org/wiki/Ping_(networking_utility)>)（Ping）。Ping 值表示服务器与客户端之间通信的往返时间。
 
 | 参数名   | 说明                      |
 | -------- | ------------------------- |
@@ -54,6 +54,7 @@ forward Ping_Timer(playerid);
 public Ping_Timer(playerid)
 {
     // 如果玩家的ping值超过通常接受的高ping值，则踢出玩家
+    new ping = GetPlayerPing(playerid);
     if (ping > MAX_ACCEPTED_PING)
     {
         new string[128];
@@ -66,7 +67,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## 须知
+## 值得了解
 
 :::warning
 

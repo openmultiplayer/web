@@ -2,7 +2,7 @@
 title: SetWorldTime
 sidebar_label: SetWorldTime
 description: 为所有玩家设置世界时间至指定小时。
-tags: ["世界时间"]
+tags: ["worldtime"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ tags: ["世界时间"]
 SetWorldTime(12);
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -43,4 +43,4 @@ SetWorldTime(12);
 - [GetWorldTime](GetWorldTime): 获取当前世界时间
 - [SetPlayerTime](SetPlayerTime): 设置玩家时间
 - [SetWeather](SetWeather): 设置全局天气
-- [SetGravity](SetGravity): 设置全局重力
+- [SetGravity](SetGravity): 设置全局重力值

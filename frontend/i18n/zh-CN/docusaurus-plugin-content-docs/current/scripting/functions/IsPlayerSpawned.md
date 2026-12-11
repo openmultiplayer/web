@@ -1,15 +1,15 @@
 ---
 title: IsPlayerSpawned
 sidebar_label: IsPlayerSpawned
-description: 检测玩家是否已重生。
-tags: ["玩家"]
+description: 检测玩家是否已生成。
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-检测指定玩家是否处于重生状态。
+检测指定玩家是否处于生成状态。
 
 | 参数名   | 说明            |
 | -------- | --------------- |
@@ -17,9 +17,9 @@ tags: ["玩家"]
 
 ## 返回值
 
-**true** - 玩家已重生
+**true** - 玩家已生成
 
-**false** - 玩家未重生
+**false** - 玩家未生成
 
 ## 示例代码
 
@@ -28,7 +28,7 @@ public OnPlayerText(playerid, text[])
 {
     if (!IsPlayerSpawned(playerid))
     {
-        SendClientMessage(playerid, COLOR_RED, "错误：你必须重生后才能发送消息。");
+        SendClientMessage(playerid, COLOR_RED, "错误：你必须先生成才能发送消息。");
         return 0;
     }
     return 1;
@@ -37,4 +37,4 @@ public OnPlayerText(playerid, text[])
 
 ## 相关函数
 
-- [SpawnPlayer](SpawnPlayer): 使玩家（重新）重生
+- [SpawnPlayer](SpawnPlayer): 生成（或重新生成）玩家

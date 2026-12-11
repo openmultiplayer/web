@@ -2,7 +2,7 @@
 title: NPC_GetPosMovingTo
 sidebar_label: NPC_GetPosMovingTo
 description: 获取NPC当前正在移动前往的目标位置。
-tags: ["npc", "位置", "移动"]
+tags: ["npc", "position", "movement"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -66,11 +66,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置。
-- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动。
-- [NPC_GetPos](NPC_GetPos): 获取 NPC 的当前位置。
-- [NPC_StopMove](NPC_StopMove): 停止 NPC 的移动。
+- [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
+- [NPC_IsMoving](NPC_IsMoving): 检查 NPC 是否正在移动
+- [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
+- [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时调用。
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

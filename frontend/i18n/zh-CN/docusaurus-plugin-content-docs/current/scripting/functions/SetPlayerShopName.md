@@ -2,7 +2,7 @@
 title: SetPlayerShopName
 sidebar_label: SetPlayerShopName
 description: 加载或卸载玩家的室内脚本（例如武器店菜单）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -12,7 +12,7 @@ tags: ["玩家"]
 | 参数             | 说明                                                               |
 | ---------------- | ------------------------------------------------------------------ |
 | playerid         | 要加载室内脚本的玩家 ID                                            |
-| const shopname[] | 要加载的[商店脚本](../resources/shopnames)。留空("")可卸载当前脚本 |
+| const shopname[] | 要加载的[商店名称](../resources/shopnames)。留空("")可卸载当前脚本 |
 
 ## 返回值
 
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 须知
+## 值得了解
 
 :::note
 
@@ -46,8 +46,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [DisableInteriorEnterExits](DisableInteriorEnterExits): 禁用黄色门框标记
-- [SetPlayerInterior](SetPlayerInterior): 设置玩家室内环境
+- [SetPlayerInterior](SetPlayerInterior): 设置玩家的室内场景
 
 ## 相关资源
 
-- [商店脚本列表](../resources/shopnames)
+- [商店名称](../resources/shopnames)

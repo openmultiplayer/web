@@ -2,10 +2,10 @@
 title: GetPlayerObjectMovingTargetRot
 sidebar_label: GetPlayerObjectMovingTargetRot
 description: 获取玩家物体的移动目标旋转
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -45,4 +45,4 @@ GetPlayerObjectMovingTargetRot(playerid, playerobjectid, rotationX, rotationY, r
 ## 相关函数
 
 - [GetPlayerObjectMovingTargetPos](GetPlayerObjectMovingTargetPos): 获取玩家物体的移动目标位置
-- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取全局物体的移动目标旋转
+- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取物体的移动目标旋转参数

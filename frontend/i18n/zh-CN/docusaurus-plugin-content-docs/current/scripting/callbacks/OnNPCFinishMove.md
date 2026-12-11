@@ -2,10 +2,10 @@
 title: OnNPCFinishMove
 sidebar_label: OnNPCFinishMove
 description: 当 NPC 完成移动到目标位置时调用此回调。
-tags: ["npc", "移动"]
+tags: ["npc", "movement"]
 ---
 
-<VersionWarnZH_CN name='回调' version='omp v1.5.8.3079' />
+<VersionWarn name='callback' version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -37,7 +37,7 @@ public OnNPCFinishMove(npcid)
 }
 ```
 
-## 须知
+## 值得了解
 
 - 此回调适用于所有类型的 NPC 移动（步行、跑步、冲刺、驾驶）
 - 当 NPC 到达移动函数设置的目标位置时调用此回调
@@ -46,15 +46,15 @@ public OnNPCFinishMove(npcid)
 
 ## 相关函数
 
-以下函数可能有用，因为它们与此回调以某种方式相关。
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [NPC_Move](../functions/NPC_Move): 使 NPC 移动到位置
+- [NPC_Move](../functions/NPC_Move): 使 NPC 移动到指定位置
 - [NPC_MoveToPlayer](../functions/NPC_MoveToPlayer): 使 NPC 跟随玩家
 - [NPC_StopMove](../functions/NPC_StopMove): 停止 NPC 移动
 - [NPC_IsMoving](../functions/NPC_IsMoving): 检查 NPC 是否正在移动
 
 ## 相关回调
 
-- [OnNPCFinishNodePoint](OnNPCFinishNodePoint): 当 NPC 到达节点点时调用
-- [OnNPCFinishNode](OnNPCFinishNode): 当 NPC 完成节点导航时调用
-- [OnNPCFinishMovePath](OnNPCFinishMovePath): 当 NPC 完成沿路径移动时调用
+- [OnNPCFinishNodePoint](OnNPCFinishNodePoint): 当 NPC 到达节点中的特定点时调用
+- [OnNPCFinishNode](OnNPCFinishNode): NPC 完成节点导航时调用
+- [OnNPCFinishMovePath](OnNPCFinishMovePath): NPC 完成路径时调用
