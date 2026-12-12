@@ -570,7 +570,7 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "notes": "Será usado no minimapa por padrão"
     },
     "3": {
-      "name": "Player (mapa de menu)",
+      "name": "Jogador (mapa do menu)",
       "notes": "Sua posição no mapa grande no menu de pausa"
     },
     "4": {
@@ -581,7 +581,7 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Pátio Aéreo"
     },
     "7": {
-      "name": "Barbeiros"
+      "name": "Barbearia"
     },
     "9": {
       "name": "Estaleiro"
@@ -590,7 +590,7 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Pedreira"
     },
     "17": {
-      "name": "Jantar"
+      "name": "Lanchonete"
     },
     "19": {
       "name": "Ataque inimigo"
@@ -602,10 +602,10 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Namorada"
     },
     "22": {
-      "name": "Hospitalar"
+      "name": "Hospital"
     },
     "27": {
-      "name": "Mod Garagem"
+      "name": "Oficina de modificação"
     },
     "30": {
       "name": "Polícia"
@@ -622,7 +622,7 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Corrida"
     },
     "35": {
-      "name": "Salvar casa",
+      "name": "Casa de salvamento",
       "notes": "Usado para esconderijos onde você salva o jogo no modo singleplayer"
     },
     "36": {
@@ -645,16 +645,16 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Tríades"
     },
     "44": {
-      "name": "Cassino Tríades"
+      "name": "Cassino das Tríades"
     },
     "45": {
       "name": "Loja de roupas"
     },
     "48": {
-      "name": "Data da discoteca"
+      "name": "Encontro na discoteca"
     },
     "49": {
-      "name": "Data para beber"
+      "name": "Encontro no bar"
     },
     "50": {
       "name": "Restaurante"
@@ -670,10 +670,10 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
       "name": "Torneio de Corrida"
     },
     "54": {
-      "name": "Ginásio"
+      "name": "Academia"
     },
     "55": {
-      "name": "Apreensão de carro"
+      "name": "Pátio de veículos apreendidos"
     },
     "56": {
       "name": "Luz"

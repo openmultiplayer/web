@@ -8,7 +8,7 @@ import { PickupBrowser } from "@site/src/components/IdBrowser";
 
 :::note
 
-O modelo de objeto válido ANY pode ser usado para [CreatePickup](../functions/CreatePickup) e [CreatePlayerPickup](../functions/CreatePlayerPickup). Esta página apenas lista alguns modelos de objetos comuns que têm o tamanho certo para serem usados como captador.
+QUALQUER modelo de objeto válido pode ser usado em [CreatePickup](../functions/CreatePickup) e [CreatePlayerPickup](../functions/CreatePlayerPickup). Esta página apenas lista alguns modelos de objetos comuns que têm o tamanho certo para serem usados como pickup.
 
 :::
 

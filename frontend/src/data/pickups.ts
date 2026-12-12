@@ -733,10 +733,10 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
   },
   "pt-BR": {
     "954": {
-      "name": "Ferradura de cavalo"
+      "name": "Ferradura"
     },
     "1210": {
-      "name": "Pasta"
+      "name": "Maleta"
     },
     "1212": {
       "name": "Dinheiro"
@@ -754,7 +754,7 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Comprimido"
     },
     "1242": {
-      "name": "Armadura corporal"
+      "name": "Colete à prova de balas"
     },
     "1247": {
       "name": "Estrela"
@@ -781,7 +781,7 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Camisa"
     },
     "1277": {
-      "name": "Salvar disco"
+      "name": "Disquete de salvamento"
     },
     "1279": {
       "name": "Pacote Craig"
@@ -790,7 +790,7 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Pára-quedas"
     },
     "1313": {
-      "name": "Caveira dupla (matar o frenesi)"
+      "name": "Caveira dupla (kill frenzy / rampage)"
     },
     "1314": {
       "name": "Dois jogadores"
@@ -802,22 +802,22 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Saco de dinheiro"
     },
     "1575": {
-      "name": "Pacote de medicamentos (branco)"
+      "name": "Pacote de drogas (branco)"
     },
     "1576": {
-      "name": "Pacote de medicamentos (laranja)"
+      "name": "Pacote de drogas (laranja)"
     },
     "1577": {
-      "name": "Pacote de medicamentos (amarelo)"
+      "name": "Pacote de drogas (amarelo)"
     },
     "1578": {
-      "name": "Pacote de medicamentos (verde)"
+      "name": "Pacote de drogas (verde)"
     },
     "1579": {
-      "name": "Pacote de medicamentos (azul)"
+      "name": "Pacote de drogas (azul)"
     },
     "1580": {
-      "name": "Pacote de medicamentos (vermelho)"
+      "name": "Pacote de drogas (vermelho)"
     },
     "1581": {
       "name": "Cartão-chave"
@@ -835,40 +835,40 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Dinamite"
     },
     "2057": {
-      "name": "Latas de chama"
+      "name": "Latas de líquido inflamável"
     },
     "2060": {
       "name": "Saco de areia"
     },
     "2061": {
-      "name": "Conchas"
+      "name": "Cartuchos"
     },
     "2690": {
       "name": "Extintor de incêndio"
     },
     "2710": {
-      "name": "Relógio de mão"
+      "name": "Relógio de pulso"
     },
     "11736": {
       "name": "Bolsa médica"
     },
     "11738": {
-      "name": "Caso médico"
+      "name": "Maleta médica"
     },
     "19130": {
       "name": "Seta (tipo 1)"
     },
     "19131": {
-      "name": "Flecha (tipo 2)"
+      "name": "Seta (tipo 2)"
     },
     "19132": {
-      "name": "Flecha (tipo 3)"
+      "name": "Seta (tipo 3)"
     },
     "19133": {
-      "name": "Flecha (tipo 4)"
+      "name": "Seta (tipo 4)"
     },
     "19134": {
-      "name": "Flecha (tipo 5)"
+      "name": "Seta (tipo 5)"
     },
     "19135": {
       "name": "Marcador exterior (animado)"
@@ -904,13 +904,13 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Marcador exterior (azul)"
     },
     "19832": {
-      "name": "Caixa de munição"
+      "name": "Caixa da Ammu-Nation"
     },
     "321": {
-      "name": "Vibrador normal"
+      "name": "Dildo normal"
     },
     "322": {
-      "name": "Vibrador Branco"
+      "name": "Dildo branco"
     },
     "323": {
       "name": "Vibrador"
@@ -922,19 +922,19 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Flores"
     },
     "326": {
-      "name": "Cana"
+      "name": "Bengala"
     },
     "330": {
       "name": "Telefone de CJ"
     },
     "331": {
-      "name": "Soqueiras de latão"
+      "name": "Soco inglês"
     },
     "333": {
-      "name": "Clube de Golfe"
+      "name": "Taco de golfe"
     },
     "334": {
-      "name": "Bastão noturno"
+      "name": "Cassetete"
     },
     "335": {
       "name": "Faca de Combate"
@@ -967,7 +967,7 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Pistola Colt 45 Silenciada"
     },
     "348": {
-      "name": "Águia do Deserto"
+      "name": "Desert Eagle"
     },
     "349": {
       "name": "Espingarda normal"
@@ -982,7 +982,7 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Mac-10 (ou Micro-UZI)"
     },
     "354": {
-      "name": "Hidra Flare"
+      "name": "Sinalizador do Hydra"
     },
     "355": {
       "name": "Fuzil de assalto AK47"
@@ -991,25 +991,25 @@ export const PICKUP_TRANSLATIONS: Record<string, Record<string, PickupTranslatio
       "name": "Fuzil de assalto M4"
     },
     "357": {
-      "name": "Rifle do país"
+      "name": "Rifle de caça"
     },
     "358": {
-      "name": "Rifle de atirador"
+      "name": "Rifle de precisão"
     },
     "359": {
       "name": "Lançador de foguetes"
     },
     "360": {
-      "name": "Lançador de foguetes em busca de calor"
+      "name": "Lançador de foguetes teleguiados por calor"
     },
     "361": {
       "name": "Lança-chamas"
     },
     "362": {
-      "name": "Metralhadora"
+      "name": "Minigun"
     },
     "363": {
-      "name": "Encargos de mochila"
+      "name": "Cargas explosivas (satchel)"
     },
     "364": {
       "name": "Detonador"
@@ -1295,8 +1295,8 @@ export const PICKUP_GROUP_TRANSLATIONS: Record<string, Record<string, string>> =
     "Weapon pickups": "武器拾取物"
   },
   "pt-BR": {
-    "Pickup model IDs": "Modelo de captação IDs",
-    "Weapon pickups": "Captadores de armas"
+    "Pickup model IDs": "IDs de modelos de pickup",
+    "Weapon pickups": "Pickups de armas"
   },
   "id": {
     "Pickup model IDs": "ID model pickup",
