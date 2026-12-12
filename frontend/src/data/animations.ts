@@ -3,7 +3,9 @@ export interface Animation {
   index: number;
   library: string;
   name: string;
+  /** 0 when unknown */
   frames: number;
+  /** Seconds; 0 when unknown */
   duration: number;
   description: string;
   notes: string;
@@ -13269,6 +13271,15 @@ export const animations: Animation[] = [
     notes: "",
   },
   {
+    index: 1812,
+    library: "SAMP",
+    name: "FishingIdle",
+    frames: 0,
+    duration: 0,
+    description: "A fishing idle animation",
+    notes: "Added in SA-MP 0.3.7",
+  },
+  {
     index: 1408,
     library: "SCRATCHING",
     name: "scdldlp",
@@ -21773,6 +21784,20 @@ export const ANIMATION_TRANSLATIONS: Record<string, Record<string, AnimationTran
     },
     "1811": {
       "description": "舞蹈循环动作"
+    },
+    "1812": {
+      "description": "垂钓待机动画",
+      "notes": "新增于 SA-MP 0.3.7"
     }
-  }
+  },
+  "pt-BR": {
+    "1812": {
+      "notes": "Adicionado no SA-MP 0.3.7"
+    }
+  },
+  "ro": {
+    "1812": {
+      "notes": "Adăugat în SA-MP 0.3.7"
+    }
+  },
 };
