@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["17054"],{60591(e){e.exports=JSON.parse('{"metadata":{"permalink":"/tr/blog","page":1,"postsPerPage":15,"totalPages":1,"totalCount":15,"blogDescription":"open.mp blogu","blogTitle":"Blog"}}')}}]);
