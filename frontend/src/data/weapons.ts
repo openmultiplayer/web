@@ -495,7 +495,7 @@ export const WEAPONS: Weapon[] = [
     clip: "36",
     interchangeable: "No",
     notes:
-      "Saves photos to player's gallery if enabled via pause menu (`My Documents\GTA San Andreas User Files\Gallery`)",
+      "Saves photos to player's gallery if enabled via pause menu (My Documents\\GTA San Andreas User Files\\Gallery)",
   },
   {
     id: 44,
@@ -529,7 +529,7 @@ export const WEAPONS: Weapon[] = [
     slot: 11,
     model: 371,
     notes:
-      "Players will die if teleported while diving with a parachute (can be fixed using [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Parachutes are given when bailing out of aircraft (omit from anti-cheat checks)",
+      "Players will die if teleported while diving with a parachute (can be fixed using [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Parachutes are given when bailing out of aircraft",
   },
   {
     name: "Cellphone",
@@ -797,7 +797,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "43": {
       "name": "相机",
-      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：`我的文档\\GTA San Andreas User Files\\Gallery`）",
+      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：我的文档\\GTA San Andreas User Files\\Gallery）",
       "clip": "36"
     },
     "44": {
@@ -810,7 +810,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "46": {
       "name": "降落伞",
-      "notes": "使用降落伞俯冲时传送会导致死亡（可通过[ResetPlayerWeapons](../functions/ResetPlayerWeapons)修复）。弃机时自动获得（需在反作弊检测中豁免）"
+      "notes": "使用降落伞俯冲时传送会导致死亡（可通过[ResetPlayerWeapons](../functions/ResetPlayerWeapons)修复）。弃机时自动获得"
     },
     "47": {
       "name": "假手枪",

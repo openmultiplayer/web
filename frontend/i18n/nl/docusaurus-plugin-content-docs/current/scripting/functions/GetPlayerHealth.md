@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Beschrijving
 
-Haal de health van een speler op (nuttig o.a. voor cheat‑detectie).
+Haal de health van een speler op.
 
 | Naam          | Beschrijving                               |
 | ------------- | ------------------------------------------ |
