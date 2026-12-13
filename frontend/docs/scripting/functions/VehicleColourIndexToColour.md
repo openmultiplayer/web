@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Convert a car colour index to a HEX colour (RGBA).
 
+## Returns
+
+The colour (RGBA) for the specified colour index.
+
 ## Parameters
 
 | Name         | Description                                    |

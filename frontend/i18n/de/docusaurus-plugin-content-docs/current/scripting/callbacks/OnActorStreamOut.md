@@ -18,6 +18,8 @@ Dieses Callback wird ausgeführt, wenn ein Actor nicht länger von einem Spieler
 
 ## Rückgabe(return value)
 
+Dieses Callback hat keinen Rückgabewert.
+
 Wird in Filterscripts immer zuerst aufgerufen.
 
 ## Beispiele

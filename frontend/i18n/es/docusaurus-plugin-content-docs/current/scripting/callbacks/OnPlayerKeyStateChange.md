@@ -16,8 +16,9 @@ Este callback se llama cuando el estado de alguna tecla [soportada](../resources
 
 ## Devoluciones
 
-- Este callback no controla devoluciones.
-- Siempre se llama primero en el gamemode.
+Este callback no controla devoluciones.
+
+Siempre se llama primero en el gamemode.
 
 ## Conviene saber
 

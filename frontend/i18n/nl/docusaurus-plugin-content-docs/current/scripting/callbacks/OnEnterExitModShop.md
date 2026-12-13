@@ -17,6 +17,10 @@ Deze callback wordt aangeroepen wanneer een speler een modshop binnenkomt of ver
 
 ## Returns
 
+**0** - Voorkomt dat andere filterscripts deze callback ontvangen.
+
+**1** - Geeft aan dat deze callback wordt doorgegeven aan het volgende filterscript.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

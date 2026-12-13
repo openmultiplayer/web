@@ -11,6 +11,10 @@ tags: ["class"]
 
 Get the number of classes defined.
 
+## Returns
+
+The number of classes defined.
+
 ## Examples
 
 ```pawn

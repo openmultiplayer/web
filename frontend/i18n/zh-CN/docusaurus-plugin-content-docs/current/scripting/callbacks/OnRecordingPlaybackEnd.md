@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 当使用 [StartRecordingPlayback](../functions/StartRecordingPlayback) 回放的.rec文件到达结尾时触发此回调函数。
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

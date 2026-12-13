@@ -15,6 +15,8 @@ Este callback se llama cuando un jugador selecciona un item de un menú (ShowMen
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en el gamemode.
 
 ## Ejemplos

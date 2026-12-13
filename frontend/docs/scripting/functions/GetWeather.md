@@ -11,6 +11,10 @@ tags: ["world", "weather"]
 
 Get the current world weather.
 
+## Returns
+
+The current world weather ID.
+
 ## Examples
 
 ```pawn

@@ -8,6 +8,10 @@ tags: ["npc", "recording", "playback"]
 
 Este callback se llama cuando un archivo grabado siendo reproduciendo con StartRecordingPlayback llega a su fin.
 
+## Devoluciones
+
+Este callback no controla devoluciones.
+
 ## Ejemplos
 
 ```pawn

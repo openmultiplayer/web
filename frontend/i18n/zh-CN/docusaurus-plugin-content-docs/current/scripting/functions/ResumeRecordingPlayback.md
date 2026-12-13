@@ -15,6 +15,10 @@ tags: ["npc", "recording", "playback"]
 
 此函数用于恢复之前被暂停的录制回放进程。
 
+## 返回值
+
+此函数不返回特定值。
+
 ## 相关函数
 
 - [PauseRecordingPlayback](PauseRecordingPlayback): 如果录制已暂停则恢复播放

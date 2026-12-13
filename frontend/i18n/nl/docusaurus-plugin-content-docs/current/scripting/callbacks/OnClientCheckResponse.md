@@ -18,6 +18,8 @@ Deze callback wordt aangeroepen wanneer een SendClientCheck-verzoek voltooid is.
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Ta "callback" imenuje se, ko je "filterscript" ustavil. Kliče se samo znotraj "filterscript" v katerem se ustavil.
 
+## Returns
+
+Ta "callback" se ne obdeluje (return).
+
 ## Primeri
 
 ```pawn

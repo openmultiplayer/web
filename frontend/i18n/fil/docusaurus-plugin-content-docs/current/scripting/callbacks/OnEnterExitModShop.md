@@ -17,6 +17,10 @@ Ang callback na ito ay na cacall kapag ang player ay pumasok o umalis mula sa mo
 
 ## Returns
 
+**0** - Pipigilan ang ibang mga filterscript na matanggap ang callback na ito.
+
+**1** - Isinasaad na ang callback na ito ay ipapasa sa susunod na filterscript.
+
 Lagi itong na cacall una sa mga filterscript.
 
 ## Mga Halimbawa

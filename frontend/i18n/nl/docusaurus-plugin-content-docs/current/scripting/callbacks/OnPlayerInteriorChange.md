@@ -17,6 +17,8 @@ Deze callback wordt aangeroepen wanneer een speler van interior verandert. Kan g
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden

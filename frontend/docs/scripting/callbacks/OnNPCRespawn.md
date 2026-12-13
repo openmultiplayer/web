@@ -15,6 +15,10 @@ This callback is called when an NPC respawns.
 | ----- | -------------------------------- |
 | npcid | The ID of the NPC that respawned |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

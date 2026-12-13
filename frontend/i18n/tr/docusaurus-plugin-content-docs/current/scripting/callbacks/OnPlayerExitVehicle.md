@@ -16,6 +16,8 @@ Bu geri çağırma, araçta bulunan bir oyuncu bir araçtan inmeye **başladığ
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek

@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Ovaj callback je pozvan kada snimljeni fajl koji je reproduciran sa "StartRecordingPlayback" došao do kraja.
 
+## Returns
+
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 ## Primjeri
 
 ```pawn

@@ -19,6 +19,10 @@ Set the NPC's facing angle.
 | --------- | --------------------------- |
 | Float:ang | The new NPC's facing angle. |
 
+## Returns
+
+This function does not return any specific values.
+
 ## Examples
 
 ```pawn

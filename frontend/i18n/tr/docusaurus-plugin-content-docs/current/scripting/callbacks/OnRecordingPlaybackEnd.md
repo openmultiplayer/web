@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Bu geri çağırma, StartRecordingPlayback ile oynatılan bir kaydın sonuna gelindiğinde çağrılır.
 
+## Çalışınca Vereceği Sonuçlar
+
+Bu geri çağırma dönüşleri ele almaz.
+
 ## Örnek
 
 ```pawn

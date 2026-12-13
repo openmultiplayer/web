@@ -18,7 +18,11 @@ Get the position of the player's camera.
 
 ## Returns
 
-The player's position is stored in the specified variables.
+**true** on success.
+
+**false** on failure (i.e. player not connected).
+
+The position is stored in the specified variables.
 
 ## Examples
 

@@ -21,6 +21,10 @@ This will force the NPC to write a desired command, and this way, getting the ef
 | ------------- | --------------------------------------- |
 | commandtext[] | The command text to be sent by the NPC. |
 
+## Returns
+
+This function does not return any specific values.
+
 ## Examples
 
 ```pawn

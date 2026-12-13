@@ -16,6 +16,8 @@ This callback is called when a vehicle streams out for a player's client (it's s
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง

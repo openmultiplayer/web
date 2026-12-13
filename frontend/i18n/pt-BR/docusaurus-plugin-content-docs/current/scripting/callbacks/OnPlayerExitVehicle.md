@@ -16,6 +16,8 @@ Esta callback é chamada quando um jogador sai do veículo.
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos

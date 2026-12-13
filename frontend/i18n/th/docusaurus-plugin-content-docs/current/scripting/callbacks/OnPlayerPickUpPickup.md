@@ -16,6 +16,8 @@ Called when a player picks up a pickup created with CreatePickup.
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในเกมโหมดก่อนเสมอ
 
 ## ตัวอย่าง

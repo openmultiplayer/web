@@ -16,6 +16,8 @@ Acest callback este apelat atunci când un jucător **începe** să părăseasc�
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple

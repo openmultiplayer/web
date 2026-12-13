@@ -20,6 +20,10 @@ This will run a .rec file which has to be saved in the `npcmodes/recordings` fol
 | playbacktype | The [type](../resources/recordtypes) of recording to be loaded. |
 | recordname[] | The filename to be loaded, without the .rec extension.          |
 
+## Returns
+
+This function does not return any specific values.
+
 ## Examples
 
 ```pawn

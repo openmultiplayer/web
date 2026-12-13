@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Acest callback este apelat atunci când un fișier înregistrat care este reprodus cu StartRecordingPlayback a ajuns la final.
 
+## Returnări
+
+Acest callback nu se ocupă de returnări.
+
 ## Exemple
 
 ```pawn

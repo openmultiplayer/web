@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Ce rappel est appelé lorsque qu'un fichier enregistré reproduit avec [StartRecordingPlayback](../functions/StartRecordingPlayback) a atteint sa fin.
 
+## Retours
+
+Ce rappel ne gère pas les retours.
+
 ## Exemples
 
 ```pawn

@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Turn the siren for a vehicle on or off.
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Parameters
 
 | Name         | Description                   |

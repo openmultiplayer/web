@@ -12,6 +12,10 @@ This callback is called when a recorded file being reproduced with StartRecordin
 | Name | Description |
 | ---- | ----------- |
 
+## ส่งคืน
+
+Callback นี้ไม่มีการส่งค่ากลับ
+
 ## ตัวอย่าง
 
 ```pawn

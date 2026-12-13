@@ -20,6 +20,10 @@ Isso enviará um texto ao jogador pelo bot, assim como usar [SendPlayerMessageTo
 | ----- | ------------------------------- |
 | msg[] | O texto a ser enviado pelo NPC. |
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Exemplos
 
 ```pawn

@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 ضبط متوقف شده رو از سر می‌گیره.
 
+## مقدار برگشتی
+
+این تابع هیچ مقدار خاصی برنمی‌گردونه.
+
 ## توابع مرتبط
 
 - [PauseRecordingPlayback](PauseRecordingPlayback): اگر ضبط متوقف شده باشه، از سرش می‌گیره.

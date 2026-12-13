@@ -21,6 +21,10 @@ Isso executará um arquivo .rec que deve ser salvo na pasta `npcmodes/recordings
 | playbacktype | O [tipo](../resources/recordtypes) da gravação a ser carregada. |
 | recordname[] | O nome do arquivo a ser carregado, sem a extensão .rec.          |
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Exemplos
 
 ```pawn

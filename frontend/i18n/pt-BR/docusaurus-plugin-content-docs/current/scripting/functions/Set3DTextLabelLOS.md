@@ -17,6 +17,10 @@ Define a linha de visão do rótulo de texto 3D.
 | Text3D:textid | O ID do rótulo de texto 3D para definir a linha de visão.                          |
 | bool:enable | (false/true) Teste a linha de visão para que este texto não possa ser visto através de objetos |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

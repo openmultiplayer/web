@@ -17,8 +17,9 @@ This callback is called when the state of any [supported](../resources/keys) key
 
 ## Returns
 
-- This callback does not handle returns.
-- It is always called first in gamemode.
+This callback does not handle returns.
+
+It is always called first in gamemode.
 
 ## Good to know
 

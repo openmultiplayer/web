@@ -15,6 +15,8 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## 返回值
 
+此回调不处理返回值。
+
 此回调始终在滤镜脚本中优先触发
 
 ## 示例

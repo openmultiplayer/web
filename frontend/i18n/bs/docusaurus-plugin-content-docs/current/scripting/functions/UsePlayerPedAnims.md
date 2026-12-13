@@ -9,6 +9,10 @@ tags: ["player"]
 
 Koristi standardnu animaciju hodanja igrača (animacija CJ kože) umjesto prilagođenih animacija za svaku kožu (npr. Klizanje za kože klizača).
 
+## Returns
+
+Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+
 ## Primjeri
 
 ```pawn

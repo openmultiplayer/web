@@ -17,6 +17,8 @@ Apelat când un jucător schimbă interiorul. Poate fi declanșat de SetPlayerIn
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în modul de joc.
 
 ## Exemple

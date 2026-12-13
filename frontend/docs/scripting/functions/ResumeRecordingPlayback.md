@@ -15,6 +15,10 @@ This function is deprecated. Please see [NPC_PausePlayback](NPC_PausePlayback).
 
 This will resume the paused recording.
 
+## Returns
+
+This function does not return any specific values.
+
 ## Related Functions
 
 - [PauseRecordingPlayback](PauseRecordingPlayback): Resumes the recording if its paused.

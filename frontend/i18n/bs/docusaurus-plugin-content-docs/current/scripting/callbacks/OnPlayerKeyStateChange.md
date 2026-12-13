@@ -17,8 +17,9 @@ Ovaj callback je pozvan kada se stanje bilo koje [podržane](../resources/keys) 
 
 ## Returns
 
-- Ovaj callback ne upravlja return-ovima.
-- Uvijek je pozvan prvi u gamemode-u.
+Ovaj callback ne upravlja return-ovima.
+
+Uvijek je pozvan prvi u gamemode-u.
 
 ## Dobro je znati
 

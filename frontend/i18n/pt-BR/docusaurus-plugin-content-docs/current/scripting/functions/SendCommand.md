@@ -22,6 +22,10 @@ Isso forçará o NPC a escrever o comando desejado, obtendo assim os efeitos que
 | ------------- | --------------------------------------- |
 | commandtext[] | O texto do comando a ser enviado pelo NPC. |
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Exemplos
 
 ```pawn

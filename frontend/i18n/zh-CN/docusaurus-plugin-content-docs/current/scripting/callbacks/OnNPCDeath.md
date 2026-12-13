@@ -17,6 +17,10 @@ tags: ["npc"]
 | killerid      | 击杀 NPC 的玩家/NPC 的 ID（如果没有则为 INVALID_PLAYER_ID） |
 | WEAPON:reason | 死亡原因（武器 ID 或死亡原因）                              |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

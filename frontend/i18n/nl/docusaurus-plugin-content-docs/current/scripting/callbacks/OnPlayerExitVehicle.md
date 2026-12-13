@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een speler **begint** een voertuig te ve
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

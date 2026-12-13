@@ -20,6 +20,8 @@ Questo callback viene chiamato quando una richiesta di [SendClientCheck](../func
 
 ## Ritorna
 
+Questo callback non gestisce alcun valore di ritorno.
+
 È sempre chiamato prima nei _filterscripts_.
 
 ## Esempi

@@ -18,7 +18,11 @@ Get the velocity (speed) of a player on the X, Y and Z axes.
 
 ## Returns
 
-The function itself doesn't return a specific value. The X, Y and Z velocities are stored in the specified variables.
+**true** on success.
+
+**false** on failure (i.e. player not connected).
+
+The X, Y and Z velocities are stored in the specified variables.
 
 ## Examples
 

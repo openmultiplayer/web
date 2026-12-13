@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Isso retomará a gravação pausada.
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Funções Relacionadas
 
 - [PauseRecordingPlayback](PauseRecordingPlayback): Retoma a gravação se ela estiver pausada.

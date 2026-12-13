@@ -18,7 +18,7 @@ Retorna o nome de um campo em um índice específico.
 
 ## Retorno
 
-Retorna **true** se o handle do resultado for válido, caso contrário **false**.
+Retorna **true** se o handle do resultado for válido e a coluna existir, caso contrário **false**.
 
 ## Exemplos
 

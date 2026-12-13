@@ -14,6 +14,8 @@ Este callback se llama cuando un objeto es movido después de usar MoveObject (c
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

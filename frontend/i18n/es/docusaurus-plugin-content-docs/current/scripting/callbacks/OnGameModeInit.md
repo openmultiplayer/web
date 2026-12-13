@@ -12,6 +12,8 @@ Este callback es desencadenado cuando el gamemode inicia.
 
 Este callback no maneja returns.
 
+Siempre se llama primero en el gamemode.
+
 ## Ejemplos
 
 ```pawn

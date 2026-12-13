@@ -17,6 +17,10 @@ Callback này được gọi khi một người chơi vào hoặc ra khỏi cử
 
 ## Trả Về
 
+**0** - Sẽ ngăn các filterscripts khác nhận được callback này.
+
+**1** - Chỉ ra rằng callback này sẽ được chuyển đến filterscript tiếp theo.
+
 Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ

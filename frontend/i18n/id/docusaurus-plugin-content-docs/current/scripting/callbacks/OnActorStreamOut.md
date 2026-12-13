@@ -22,6 +22,8 @@ Callback ini akan terpanggil ketika sebuah aktor keluar di jangkauan stream dari
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama di filterscripts.
 
 ## Contoh

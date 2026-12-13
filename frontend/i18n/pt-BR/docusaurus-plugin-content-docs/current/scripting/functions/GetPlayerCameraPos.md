@@ -19,7 +19,11 @@ Obtenha a posição da câmera do jogador.
 
 ## Retornos
 
-A posição do jogador é armazenada nas variáveis especificadas.
+**true** em caso de sucesso.
+
+**false** em caso de falha (ou seja, jogador não conectado).
+
+A posição é armazenada nas variáveis especificadas.
 
 ## Exemplos
 

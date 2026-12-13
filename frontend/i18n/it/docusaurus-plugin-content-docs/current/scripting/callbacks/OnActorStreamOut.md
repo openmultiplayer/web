@@ -24,6 +24,8 @@ Questo callback è stato aggiunto in SA-MP 0.3.7 e **non funzionerà** nelle ver
 
 ## Ritorna
 
+Questo callback non gestisce alcun valore di ritorno.
+
 È sempre chiamato prima nei _filterscripts_.
 
 ## Esempi

@@ -20,6 +20,10 @@ Defina o ângulo de visão do NPC.
 | --------- | --------------------------- |
 | Float:ang | O ângulo de visão do novo NPC. |
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Exemplos
 
 ```pawn

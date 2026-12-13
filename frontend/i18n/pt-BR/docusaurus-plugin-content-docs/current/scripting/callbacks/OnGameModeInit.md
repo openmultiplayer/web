@@ -13,6 +13,8 @@ Esta callback é acionada quando uma gamemode inicia.
 
 Esta callback não lida com retornos.
 
+Sempre é chamada primeiro na gamemode.
+
 ## Exemplos
 
 ```pawn

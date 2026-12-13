@@ -15,6 +15,8 @@ Este callback se llama cuando un jugador es cargado (se hace visible) por el cli
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

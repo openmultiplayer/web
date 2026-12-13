@@ -14,6 +14,10 @@ tags: ["npc", "recording", "playback"]
 | playbacktype | [نوع](../resources/recordtypes) ضبط که باید بارگذاری شود. |
 | recordname[] | نام فایلی که باید بارگذاری شود، بدون پسوند .rec.          |
 
+## مقدار برگشتی
+
+این تابع هیچ مقدار خاصی برنمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

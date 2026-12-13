@@ -16,6 +16,10 @@ tags: ["npc", "node", "navigation"]
 | npcid  | 完成节点的 NPC 的 ID |
 | nodeid | 已完成的节点的 ID    |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

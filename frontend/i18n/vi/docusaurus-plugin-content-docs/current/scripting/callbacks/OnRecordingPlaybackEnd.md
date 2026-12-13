@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Callback này được gọi khi một tập tin đã được ghi lại và phát lại bằng [StartRecordingPlayback](../functions/StartRecordingPlayback) đã đến cuối.
 
+## Trả Về
+
+Callback này không xử lý trả về.
+
 ## Ví dụ
 
 ```pawn

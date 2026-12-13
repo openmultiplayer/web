@@ -23,6 +23,10 @@ Obtém os dados anexados ao rótulo de texto 3D do jogador.
 | &parentPlayerid | Uma variável na qual armazenar o parentPlayerid, passado por referência.  |
 | &parentVehicleid | Uma variável na qual armazenar o parentVehicleid, passado por referência. |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 Um exemplo para parentPlayerid:

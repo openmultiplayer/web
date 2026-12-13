@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 این کالبک زمانی فراخوانده می‌شود که فایل .rec در حال بازپخش با [StartRecordingPlayback](../functions/StartRecordingPlayback) به انتها برسد.
 
+## مقادیر برگشتی
+
+این کالبک مقادیر برگشتی را پردازش نمی‌کند.
+
 ## مثال‌ها
 
 ```pawn

@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Get the number plate of a vehicle.
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Parameters
 
 | Name                 | Description                                                 |

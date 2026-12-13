@@ -15,6 +15,10 @@ This callback is called when an NPC is destroyed and removed from the server.
 | ----- | ------------------------------------ |
 | npcid | The ID of the NPC that was destroyed |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

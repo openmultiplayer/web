@@ -15,6 +15,8 @@ Este callback se llama cuando un jugador **comienza** a salir de un vehículo.
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

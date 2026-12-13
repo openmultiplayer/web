@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Ова повратна функција се позива када снимљена датотека која се репродукује помоћу [StartRecordingPlayback](../functions/StartRecordingPlayback) достигне крај.
 
+## Враћа
+
+Ова повратна функција не враћа ништа.
+
 ## Пример
 
 ```pawn

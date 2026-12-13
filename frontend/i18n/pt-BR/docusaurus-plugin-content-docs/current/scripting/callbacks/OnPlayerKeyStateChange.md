@@ -17,8 +17,9 @@ Esta callback é chamada quando o estado de qualquer tecla [suportada](../resour
 
 ## Retornos
 
-- Esta callback não suporta retornos.
-- Sempre é chamado primeiro na gamemode.
+Esta callback não suporta retornos.
+
+Sempre é chamado primeiro na gamemode.
 
 ## Bom saber
 

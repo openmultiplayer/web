@@ -16,6 +16,10 @@ This callback is called when an NPC finishes moving along a predefined path.
 | npcid  | The ID of the NPC that finished the path |
 | pathid | The ID of the path that was completed    |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

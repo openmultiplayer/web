@@ -17,6 +17,8 @@ This callback is called when a player changes interior. Can be triggered by [Set
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in gamemode.
 
 ## Examples

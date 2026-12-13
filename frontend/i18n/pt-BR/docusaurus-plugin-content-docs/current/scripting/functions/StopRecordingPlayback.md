@@ -15,6 +15,10 @@ Esta função está obsoleta. Veja [NPC_StopPlayback](NPC_StopPlayback).
 
 Isto interromperá o arquivo .rec atual que está sendo executado pelo NPC, fazendo-o ficar ocioso até que outra ordem seja dada.
 
+## Retornos
+
+Esta função não retorna nenhum valor específico.
+
 ## Exemplos
 
 ```pawn

@@ -18,6 +18,10 @@ Este callback é chamado quando o estado da arma de um NPC muda (por exemplo, re
 | newstate | O novo estado de armas |
 | oldstate | O estado anterior da arma |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

@@ -18,6 +18,8 @@ Dieses Callback wird ausgeführt wenn ein SendClientCheck Request abgeschlossen 
 
 ## Rückgabe (return value)
 
+Dieses Callback hat keinen Rückgabewert.
+
 Wird in Filterscripts immer zuerst aufgerufen.
 
 ## Beispiele

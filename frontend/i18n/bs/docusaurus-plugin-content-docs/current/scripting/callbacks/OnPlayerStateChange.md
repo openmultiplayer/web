@@ -17,6 +17,8 @@ Ovaj callback je pozvan kada igrač promijeni [stanje](../resources/playerstates
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri

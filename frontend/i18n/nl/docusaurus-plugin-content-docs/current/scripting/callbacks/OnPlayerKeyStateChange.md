@@ -17,8 +17,9 @@ Deze callback wordt aangeroepen wanneer de status van een [ondersteunde](../reso
 
 ## Returns
 
-- Deze callback heeft geen returns.
-- Wordt altijd als eerste aangeroepen in gamemode.
+Deze callback heeft geen returns.
+
+Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Goed om te weten
 

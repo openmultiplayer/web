@@ -18,6 +18,8 @@ Tinatawag ang callback na ito kapag nakumpleto ang request sa SendClientCheck
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples

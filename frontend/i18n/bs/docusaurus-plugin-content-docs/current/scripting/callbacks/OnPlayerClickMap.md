@@ -22,7 +22,7 @@ OnPlayerClickMap je pozvan kada igrač postavi metu(target/waypoint) na pause me
 
 **0** - Označava da će ovaj callback biti proslijeđen do sljedeće filterskripte.
 
-Uvijek je pozvana prva u filterskripti.
+Uvijek je pozvana prva u gamemode-u.
 
 ## Primjeri
 

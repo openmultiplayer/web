@@ -15,6 +15,8 @@ Bu fonksiyon, bir oyuncu SetPlayerCheckpoint tarafından kendisi için ayarlanan
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek

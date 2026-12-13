@@ -19,6 +19,10 @@ This will send a player text by the bot, just like using [SendPlayerMessageToAll
 | ----- | ------------------------------- |
 | msg[] | The text to be sent by the NPC. |
 
+## Returns
+
+This function does not return any specific values.
+
 ## Examples
 
 ```pawn

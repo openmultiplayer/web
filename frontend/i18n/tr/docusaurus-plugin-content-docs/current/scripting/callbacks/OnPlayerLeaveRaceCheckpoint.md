@@ -15,7 +15,9 @@ Bu fonksiyon, bir oyuncu yarış kontrol noktasından çıktığında çağrıl�
 
 ## Çalışınca Vereceği Sonuçlar
 
-Filtercsript komutlarında her zaman ilk olarak çağrılır.
+Bu geri çağırma dönüşleri ele almaz.
+
+Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 

@@ -18,6 +18,8 @@ Bir SendClientCheck isteği tamamlandığında bu geri çağırma çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman ilk olarak filterscriptlerde çağrılır.
 
 ## Örnek

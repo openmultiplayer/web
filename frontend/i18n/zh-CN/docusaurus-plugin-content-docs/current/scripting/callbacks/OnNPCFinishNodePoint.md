@@ -17,6 +17,10 @@ tags: ["npc", "node", "navigation"]
 | nodeid  | 正在导航的节点的 ID    |
 | pointid | 到达的特定点的 ID      |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

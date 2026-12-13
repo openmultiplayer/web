@@ -19,6 +19,10 @@ Obtém as cores do veículo de visualização de um player-textdraw de visualiza
 | &colour1          | Uma variável na qual armazenar color1, passada por referência. |
 | &colour2          | Uma variável na qual armazenar color2, passada por referência. |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

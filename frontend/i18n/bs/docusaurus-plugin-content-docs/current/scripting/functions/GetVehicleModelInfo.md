@@ -19,6 +19,10 @@ Dohvatite informacije o određenom modelu vozila, poput veličine ili položaja 
 
 ## Returns
 
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena.
+
 Informacije vozila su pohranjene u navedenim varijablama.
 
 ## Primjeri

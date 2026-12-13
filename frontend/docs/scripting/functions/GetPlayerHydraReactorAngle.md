@@ -11,6 +11,10 @@ tags: ["player", "vehicle"]
 
 Gets the hydra reactor angle of the player's vehicle.
 
+## Returns
+
+The hydra reactor angle of the player's vehicle. `0` if the player does not exist or is not in a vehicle.
+
 ## Parameters
 
 | Name     | Description           |

@@ -15,6 +15,8 @@ Ta "callback" se pokliče, ko se objekt premakne po MoveObject (ko se neha premi
 
 ## Returns
 
+Ta "callback" se ne obdeluje (return).
+
 V filtrih je vedno poklican prvi.
 
 ## Primeri

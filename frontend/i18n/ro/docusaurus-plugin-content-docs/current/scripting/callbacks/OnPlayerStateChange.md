@@ -17,7 +17,9 @@ Acest callback este apelat atunci când un jucător își schimbă [starea](../r
 
 ## Returnări
 
-It is always called first in filterscripts.
+Acest callback nu se ocupă de returnări.
+
+Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 

@@ -9,6 +9,10 @@ tags: ["vehicle"]
 
 Omogućite "friendly-fire" za timska vozila. Igrači neće moći oštetiti vozila suigrača (mora se koristiti [SetPlayerTeam](SetPlayerTeam)!).
 
+## Returns
+
+Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+
 ## Primjeri
 
 ```pawn

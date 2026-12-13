@@ -18,6 +18,10 @@ Esse callback é chamado quando um NPC morre.
 | killerid      | O ID do jogador/NPC que matou o NPC (ou INVALID_PLAYER_ID se nenhum) |
 | WEAPON:reason | O motivo da morte (arma ID ou causa da morte)                        |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

@@ -18,6 +18,8 @@ Essa callback é executada quando a requisição enviada pela função SendClien
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre a primeira a ser declarada em filterscripts.
 
 ## Exemplos

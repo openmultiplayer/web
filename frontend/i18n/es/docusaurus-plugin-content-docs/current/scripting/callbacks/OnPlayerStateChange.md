@@ -16,6 +16,8 @@ Este callback se llama cuando un jugador cambia de [estado](../resources/players
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

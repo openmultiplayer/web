@@ -18,6 +18,8 @@ Ang callback na ito ay natatawag kapag ang actor ay na streamed-out na sa player
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Examples

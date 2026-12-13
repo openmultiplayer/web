@@ -15,6 +15,10 @@ This function is deprecated. Please see [NPC_StopPlayback](NPC_StopPlayback).
 
 This will stop the current .rec file which is being ran by the NPC, making it stay idle until some other order is given.
 
+## Returns
+
+This function does not return any specific values.
+
 ## Examples
 
 ```pawn

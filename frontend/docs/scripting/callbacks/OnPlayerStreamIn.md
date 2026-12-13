@@ -16,6 +16,8 @@ This callback is called when a player is streamed by some other player's client.
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

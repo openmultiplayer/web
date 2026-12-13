@@ -27,6 +27,10 @@ Edita os dados de uma classe existente.
 | WEAPON:weapon3 | Terceira arma que o jogador receberá ao nascer.             |
 | ammo3          | Munição da terceira arma.                                   |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

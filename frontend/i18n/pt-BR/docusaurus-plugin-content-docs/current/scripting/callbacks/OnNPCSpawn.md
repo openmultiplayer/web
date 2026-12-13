@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Essa callback é executada quando o NPC é spawnado.
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

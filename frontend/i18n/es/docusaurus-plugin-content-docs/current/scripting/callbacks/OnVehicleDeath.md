@@ -15,6 +15,8 @@ Este callback se llama cuando un vehículo es destruido - ya sea explotando o si
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

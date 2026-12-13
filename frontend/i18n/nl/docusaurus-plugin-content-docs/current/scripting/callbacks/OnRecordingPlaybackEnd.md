@@ -9,6 +9,10 @@ tags: ["npc", "recording", "playback"]
 
 Deze callback wordt aangeroepen wanneer een .rec bestand, dat wordt afgespeeld met [StartRecordingPlayback](../functions/StartRecordingPlayback), het einde heeft bereikt.
 
+## Returns
+
+Deze callback behandelt geen returns.
+
 ## Voorbeelden
 
 ```pawn

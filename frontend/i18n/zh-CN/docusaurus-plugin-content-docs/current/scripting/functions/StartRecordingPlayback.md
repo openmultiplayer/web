@@ -20,6 +20,10 @@ tags: ["npc", "recording", "playback"]
 | playbacktype | 要加载的录制[类型](../resources/recordtypes) |
 | recordname[] | 要加载的文件名（无需包含.rec 扩展名）        |
 
+## 返回值
+
+此函数不返回特定值。
+
 ## 示例
 
 ```pawn

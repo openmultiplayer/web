@@ -17,6 +17,8 @@ Acest callback este apelat atunci când cineva încearcă să se conecteze la RC
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple

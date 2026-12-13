@@ -18,6 +18,8 @@ Callback này được gọi khi một yêu cầu SendClientCheck hoàn tất.
 
 ## Trả Về
 
+Callback này không xử lý các giá trị trả về.
+
 Nó luôn được gọi đầu tiên trong các filterscripts.
 
 ## Ví Dụ

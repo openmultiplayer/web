@@ -11,6 +11,10 @@ tags: ["worldtime"]
 
 Get the current world time.
 
+## Returns
+
+The current world time (hour).
+
 ## Examples
 
 ```pawn
