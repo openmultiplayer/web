@@ -50,9 +50,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Funções Relacionadas
 
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição NPC
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe atual
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Coloque a munição no clipe
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição de um NPC
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente atual
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Coloque a munição no pente
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual de NPC
 
 ## Callbacks Relacionadas

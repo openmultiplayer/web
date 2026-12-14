@@ -9,7 +9,7 @@ tags: ["limits"]
 Esta página contém todos os IDs iniciais para várias entidades.  
 Tudo como objetos, jogadores ou veículos usam IDs. Alguns IDs começam com 0, outros começam com 1.
 
-| Tipo                                                                                          | Iniciando ID |
+| Tipo                                                                                          | ID inicial |
 | --------------------------------------------------------------------------------------------- | ------------ |
 | [3D Text Label](../functions/Create3DTextLabel)                                               | 0            |
 | [Actor](../functions/CreateActor)                                                             | 0            |

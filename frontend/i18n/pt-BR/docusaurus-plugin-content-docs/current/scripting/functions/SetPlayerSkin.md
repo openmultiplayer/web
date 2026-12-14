@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Descrição
 
-Defina a skin de um jogador. A pele de um jogador é o modelo de seu personagem.
+Defina a skin de um jogador. A skin de um jogador é o modelo de seu personagem.
 
 | Nome     | Descrição                                             |
 | -------- | ----------------------------------------------------- |
@@ -20,7 +20,7 @@ Defina a skin de um jogador. A pele de um jogador é o modelo de seu personagem.
 
 **false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
-Observe que o 'sucesso' é relatado mesmo quando o skin ID é inválido (não 0-311 ou 74), mas o skin será definido como ID 0 (CJ).
+Observe que o 'sucesso' é relatado mesmo quando o ID da skin é inválido (não 0-311 ou 74), mas a skin será definida como ID 0 (CJ).
 
 ## Exemplos
 
@@ -106,4 +106,4 @@ SetPlayerSkinFix(playerid, skinid)
 
 ## Recursos relacionados
 
-- [Pele IDs](../resources/skins)
+- [IDs de skins](../resources/skins)

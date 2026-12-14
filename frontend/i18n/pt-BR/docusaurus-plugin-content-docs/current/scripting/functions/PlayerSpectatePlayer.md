@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 - [PlayerSpectateVehicle](PlayerSpectateVehicle): Visualize um veículo.
 - [TogglePlayerSpectating](TogglePlayerSpectating): Iniciar ou parar de assistir.
-- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo.
 - [GetPlayerSpectateType](GetPlayerSpectateType): Obtém o tipo de espectador do jogador.
 
 ## Recursos relacionados

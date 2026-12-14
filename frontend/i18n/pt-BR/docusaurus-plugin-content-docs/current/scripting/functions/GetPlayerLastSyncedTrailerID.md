@@ -1,7 +1,7 @@
 ---
 title: GetPlayerLastSyncedTrailerID
 sidebar_label: GetPlayerLastSyncedTrailerID
-description: "Obtém o último trailer sincronizado do jogador ID."
+description: "Obtém o ID do último trailer sincronizado do jogador."
 tags: ["player", "vehicle"]
 ---
 
@@ -16,7 +16,7 @@ Esta função ainda não foi implementada.
 
 ## Descrição
 
-Obtém o último trailer sincronizado do jogador ID.
+Obtém o ID do último trailer sincronizado do jogador.
 
 ## Parâmetros
 

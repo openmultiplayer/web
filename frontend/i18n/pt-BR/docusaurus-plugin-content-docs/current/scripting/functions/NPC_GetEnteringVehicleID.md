@@ -1,7 +1,7 @@
 ---
 title: NPC_GetEnteringVehicleID
 sidebar_label: NPC_GetEnteringVehicleID
-description: "Obtém o veículo ID que um NPC está entrando no momento."
+description: "Obtém o ID do veículo que um NPC está entrando no momento."
 tags: ["npc", "vehicle"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "vehicle"]
 
 ## Descrição
 
-Obtém o veículo ID que um NPC está entrando no momento.
+Obtém o ID do veículo que um NPC está entrando no momento.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,7 +18,7 @@ Obtém o veículo ID que um NPC está entrando no momento.
 
 ## Retornos
 
-Devolve o veículo ID em que NPC está entrando, ou INVALID_VEHICLE_ID caso não esteja entrando em nenhum veículo.
+Devolve o ID do veículo em que NPC está entrando, ou INVALID_VEHICLE_ID caso não esteja entrando em nenhum veículo.
 
 ## Exemplos
 

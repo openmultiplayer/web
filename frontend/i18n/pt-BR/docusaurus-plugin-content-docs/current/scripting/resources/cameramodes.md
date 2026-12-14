@@ -28,6 +28,6 @@ Podem haver mais IDs utilizáveis escondidos no jogo e alguns IDs são usados pa
 | 22  | CAM_MODE_BEHINDBOAT        | Câmera normal do bote.                                                                                                                                                  |
 | 46  | CAM_MODE_CAMERA            | Câmera da mira de uma arma normal.                                                                                                                                      |
 | 51  | CAM_MODE_ROCKETLAUNCHER_HS | Mira de Heat-seeking Rocket Launcher.                                                                                                                                   |
-| 53  | CAM_MODE_AIMWEAPON         | Mirando qualquer outra ara.                                                                                                                                             |
+| 53  | CAM_MODE_AIMWEAPON         | Mirando qualquer outra arma.                                                                                                                                             |
 | 55  | CAM_MODE_AIMWEAPON_FROMCAR | Câmera drive-by de passageiros no veículo.                                                                                                                              |
 | 56  | CAM_MODE_DW_HELI_CHASE     | Câmera de perseguição: visão de helicoptero.                                                                                                                            |

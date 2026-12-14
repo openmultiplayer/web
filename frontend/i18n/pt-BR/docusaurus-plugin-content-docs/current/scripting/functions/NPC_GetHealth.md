@@ -18,7 +18,7 @@ Obtém o valor de integridade de um NPC.
 
 ## Retornos
 
-Retorna a integridade do NPC como um valor flutuante.
+Retorna a integridade do NPC como um valor float.
 
 ## Exemplos
 

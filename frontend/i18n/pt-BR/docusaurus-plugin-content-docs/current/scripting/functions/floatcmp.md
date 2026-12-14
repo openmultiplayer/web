@@ -1,19 +1,19 @@
 ---
 title: floatcmp
 sidebar_label: floatcmp
-description: "floatcmp pode ser usado para comparar valores flutuantes entre si, para validar a comparação."
+description: "floatcmp pode ser usado para comparar valores float entre si, para validar a comparação."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-floatcmp pode ser usado para comparar valores flutuantes entre si, para validar a comparação.
+floatcmp pode ser usado para comparar valores float entre si, para validar a comparação.
 
 | Nome | Descrição |
 | ----------- | ---------------------------------- |
-| Float:oper1 | O primeiro valor flutuante a ser comparado.  |
-| Float:oper2 | O segundo valor flutuante a ser comparado. |
+| Float:oper1 | O primeiro valor float a ser comparado.  |
+| Float:oper2 | O segundo valor float a ser comparado. |
 
 ## Retornos
 

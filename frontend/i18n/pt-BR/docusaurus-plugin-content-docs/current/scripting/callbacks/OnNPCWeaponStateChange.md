@@ -58,7 +58,7 @@ As funções a seguir podem ser úteis, pois estão relacionadas a esse callback
 - [NPC_GetWeaponState](../functions/NPC_GetWeaponState): Obtenha o estado atual da arma de NPC
 - [NPC_GetAmmo](../functions/NPC_GetAmmo): Obtenha a contagem de munição de NPC
 - [NPC_SetAmmo](../functions/NPC_SetAmmo): Defina a contagem de munição de NPC
-- [NPC_GetAmmoInClip](../functions/NPC_GetAmmoInClip): Obtenha munição no clipe atual
+- [NPC_GetAmmoInClip](../functions/NPC_GetAmmoInClip): Obtenha munição no pente atual
 - [NPC_EnableReloading](../functions/NPC_EnableReloading): Ativar/desativar recarga automática
 
 ## Callbacks Relacionadas

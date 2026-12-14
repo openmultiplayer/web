@@ -100,7 +100,7 @@ public CheckNPCEnteringVehicle(playerid)
 ## Funções Relacionadas
 
 - [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle): Entrar no veículo
-- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Entrar no veículo ID
+- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Obtém o ID do veículo em que o NPC está entrando
 - [NPC_EnterVehicle](NPC_EnterVehicle): Faça NPC entrar no veículo
 - [NPC_GetVehicleSeat](NPC_GetVehicleSeat): Obtenha o assento atual do veículo
 

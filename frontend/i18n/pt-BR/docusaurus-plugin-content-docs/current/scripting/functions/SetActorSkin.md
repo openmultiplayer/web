@@ -1,7 +1,7 @@
 ---
 title: SetActorSkin
 sidebar_label: SetActorSkin
-description: "Defina a pele do ator."
+description: "Defina a skin do ator."
 tags: ["actor"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["actor"]
 
 ## Descrição
 
-Defina a pele do ator.
+Defina a skin do ator.
 
 | Nome    | Descrição                    |
 | ------- | ---------------------------- |
@@ -38,4 +38,4 @@ public OnGameModeInit()
 ## Funções Relacionadas
 
 - [CreateActor](CreateActor): Crie um ator (estático NPC).
-- [GetActorSkin](GetActorSkin): Obtenha a pele do ator.
+- [GetActorSkin](GetActorSkin): Obtenha a skin do ator.

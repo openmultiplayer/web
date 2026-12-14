@@ -18,7 +18,7 @@ Obtém o estado da arma de um NPC.
 
 ## Retornos
 
-Retorna o estado da arma ID.
+Retorna o ID do estado da arma.
 
 ## Exemplos
 
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual de NPC
 - [NPC_IsReloading](NPC_IsReloading): Verifique se NPC está recarregando
 - [NPC_IsShooting](NPC_IsShooting): Verifique se NPC está disparando
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente
 
 ## Callbacks Relacionadas
 

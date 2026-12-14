@@ -15,8 +15,8 @@ Obtém o eixo X e o eixo Y do textdraw.
 | Nome | Descrição |
 | ------------- | ----------------------------------------------------------------- |
 | Text:textid | O ID do textdraw para obter o tamanho do texto.                       |
-| &Float:width | Uma variável flutuante na qual armazenar a largura, passada por referência.  |
-| &Float:height | Uma variável flutuante na qual armazenar a altura, passada por referência. |
+| &Float:width | Uma variável float na qual armazenar a largura, passada por referência.  |
+| &Float:height | Uma variável float na qual armazenar a altura, passada por referência. |
 
 ## Retornos
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawTextSize](TextDrawTextSize): Altere o tamanho de um textdraw.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -51,7 +51,7 @@ public OnGameModeInit()
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

@@ -1,14 +1,14 @@
 ---
 title: SetPlayerColor
 sidebar_label: SetPlayerColor
-description: "Defina a cor do crachá e do marcador de um jogador (ponto de radar)."
+description: "Defina a cor do name tag e do marcador de um jogador (ponto de radar)."
 tags: ["player"]
 ---
 
 
 ## Descrição
 
-Defina a cor do crachá e do marcador de um jogador (ponto de radar).
+Defina a cor do name tag e do marcador de um jogador (ponto de radar).
 
 | Nome     | Descrição                                                                                          |
 | -------- | -------------------------------------------------------------------------------------------------- |

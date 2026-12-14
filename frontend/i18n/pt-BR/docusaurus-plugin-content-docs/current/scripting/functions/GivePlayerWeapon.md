@@ -29,7 +29,7 @@ GivePlayerWeapon(playerid, WEAPON_SAWEDOFF, 64); // Dê ao playerid uma espingar
 ```
 ## Funções Relacionadas
 
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define a arma armada de um jogador.
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define qual arma o jogador está empunhando.
 - [GetPlayerWeapon](GetPlayerWeapon): Verifique qual arma o jogador está segurando no momento.
 - [ResetPlayerWeapons](ResetPlayerWeapons): Remove todas as armas de um jogador.
 - [RemovePlayerWeapon](RemovePlayerWeapon): Remove uma arma específica de um jogador.

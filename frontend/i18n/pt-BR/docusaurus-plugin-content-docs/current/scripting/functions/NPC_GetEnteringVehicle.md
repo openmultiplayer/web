@@ -18,7 +18,7 @@ Obtém o veículo em que um NPC está entrando no momento.
 
 ## Retornos
 
-Devolve o veículo ID em que NPC está entrando, ou INVALID_VEHICLE_ID caso não esteja entrando em nenhum veículo.
+Devolve o ID do veículo em que NPC está entrando, ou INVALID_VEHICLE_ID caso não esteja entrando em nenhum veículo.
 
 ## Exemplos
 

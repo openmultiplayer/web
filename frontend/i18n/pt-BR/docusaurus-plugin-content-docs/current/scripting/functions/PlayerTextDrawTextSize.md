@@ -62,8 +62,8 @@ public OnPlayerConnect(playerid)
 - [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): Defina o tamanho da letra do texto em um player-textdraw.
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Dimensione o espaçamento do texto em um player-textdraw para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
 - [PlayerTextDrawSetString](PlayerTextDrawSetString): Define o texto de um player-textdraw.
-- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](PlayerTextDrawHide): Ocultar um player-textdraw.

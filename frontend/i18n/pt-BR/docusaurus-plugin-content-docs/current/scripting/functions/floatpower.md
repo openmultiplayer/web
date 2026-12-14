@@ -28,4 +28,4 @@ printf("2 to the power of 8 is %.1f", floatpower(2.0, 8.0));
 ## Funções Relacionadas
 
 - [floatsqroot](floatsqroot): Calcula a raiz quadrada de um valor de ponto flutuante.
-- [floatlog](floatlog): Obtenha o logaritmo do valor flutuante.
+- [floatlog](floatlog): Obtenha o logaritmo do valor float.

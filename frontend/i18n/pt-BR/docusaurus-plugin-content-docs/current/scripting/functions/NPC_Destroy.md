@@ -61,7 +61,7 @@ Isso removerá completamente o NPC do servidor e o ID se tornará inválido apó
 ## Funções Relacionadas
 
 - [NPC_Create](NPC_Create): Cria um novo NPC.
-- [NPC_IsValid](NPC_IsValid): Verifica se um NPC ID é válido.
+- [NPC_IsValid](NPC_IsValid): Verifica se um ID de NPC é válido.
 
 ## Callbacks Relacionadas
 

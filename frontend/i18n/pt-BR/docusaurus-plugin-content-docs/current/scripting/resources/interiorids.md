@@ -7,7 +7,7 @@ tags: ["interior"]
 
 import { InteriorBrowser } from "@site/src/components/IdBrowser";
 
-## Como obter o Interior ID
+## Como obter o ID do Interior
 
 Se você estiver dentro de um tipo de interior
 

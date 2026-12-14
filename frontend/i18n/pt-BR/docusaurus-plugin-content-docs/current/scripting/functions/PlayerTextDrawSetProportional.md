@@ -1,14 +1,14 @@
 ---
 title: PlayerTextDrawSetProportional
 sidebar_label: PlayerTextDrawSetProportional
-description: "Parece dimensionar o espaçamento do texto para uma proporção proporcional."
+description: "Parece tornar o espaçamento do texto proporcional."
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
 
 ## Descrição
 
-Parece dimensionar o espaçamento do texto para uma proporção proporcional. Útil ao usar [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize) para garantir que o texto tenha espaçamento uniforme entre caracteres.
+Parece tornar o espaçamento do texto proporcional. Útil ao usar [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize) para garantir que o texto tenha espaçamento uniforme entre caracteres.
 
 | Nome | Descrição |
 | ----------------- | ------------------------------------------------------------------------ |
@@ -45,10 +45,10 @@ public OnPlayerConnect(playerid)
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): Define o alinhamento de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Define a fonte de um player-textdraw.
 - [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): Defina o tamanho da letra do texto em um player-textdraw.
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto do jogador (ou área clicável para PlayerTextDrawSetSelectable).
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de player-textdraw (ou área clicável para PlayerTextDrawSetSelectable).
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
 - [PlayerTextDrawSetString](PlayerTextDrawSetString): Define o texto de um player-textdraw.
-- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](PlayerTextDrawHide): Ocultar um player-textdraw.

@@ -58,13 +58,13 @@ public OnGameModeInit()
 
 :::note
 
-Esta função afeta apenas a colisão de câmeras de objetos criados AFTER seu uso - ela não alterna as colisões de câmeras de objetos existentes.
+Esta função afeta apenas a colisão de câmeras de objetos criados DEPOIS do seu uso - ela não alterna as colisões de câmeras de objetos existentes.
 
 :::
 
 :::warning
 
-Esta função ONLY funciona fora dos limites normais do mapa SA (últimas 3.000 unidades).
+Esta função SÓ funciona fora dos limites normais do mapa SA (últimas 3.000 unidades).
 
 :::
 

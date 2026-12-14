@@ -15,7 +15,7 @@ Faz um NPC disparar um tiro de arma.
 | Nome | Descrição |
 | ------------------- | --------------------------------------------------------- |
 | npcid | O ID do NPC |
-| weapon | A arma ID para usar para atirar |
+| weapon | O ID da arma para usar para atirar |
 | hitId | O ID da entidade alvo sendo baleada |
 | hitType | O tipo de entidade atingida (jogador, NPC, veículo, etc.) |
 | Float:endPointX | Coordenada X do ponto final do marcador |

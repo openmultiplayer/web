@@ -35,4 +35,4 @@ new vehicleid = GetPlayerLastSyncedVehicleID(playerid);
 ```
 ## Funções Relacionadas
 
-- [GetPlayerLastSyncedTrailerID](GetPlayerLastSyncedTrailerID): Obtém o último trailer sincronizado do jogador ID.
+- [GetPlayerLastSyncedTrailerID](GetPlayerLastSyncedTrailerID): Obtém o ID do último trailer sincronizado do jogador.

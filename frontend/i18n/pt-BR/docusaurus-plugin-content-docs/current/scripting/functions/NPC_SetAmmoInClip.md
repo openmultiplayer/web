@@ -49,15 +49,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- A quantidade não pode exceder o tamanho máximo do clipe da arma
+- A quantidade não pode exceder o tamanho máximo do pente da arma
 - Definir como 0 exigirá que o NPC seja recarregado antes de disparar
-- Use NPC_GetAmmoInClip para verificar a quantidade atual do clipe
+- Use NPC_GetAmmoInClip para verificar a quantidade atual do pente
 - Afeta apenas o pente da arma atual, não a munição total
 
 ## Funções Relacionadas
 
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe
-- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho máximo do clipe
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente
+- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho máximo do pente
 - [NPC_SetWeapon](NPC_SetWeapon): Definir arma NPC
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição total
 

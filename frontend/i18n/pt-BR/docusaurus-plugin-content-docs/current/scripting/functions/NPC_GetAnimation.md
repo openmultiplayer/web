@@ -15,7 +15,7 @@ Obtém os dados de animação atuais de um NPC.
 | Nome | Descrição |
 | ------------ | ----------------------------------------- |
 | npcid | O ID do NPC |
-| &animationId | Variável para armazenar a animação ID |
+| &animationId | Variável para armazenar o ID da animação |
 | &Float:delta | Variável para armazenar a velocidade da animação |
 | &bool:loop | Variável para armazenar se a animação faz loop |
 | &bool:lockX | Variável para armazenar o estado de bloqueio do eixo X |

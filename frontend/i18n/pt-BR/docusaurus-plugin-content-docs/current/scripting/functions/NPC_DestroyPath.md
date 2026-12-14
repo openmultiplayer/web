@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- O caminho ID torna-se inválido após destruição
+- O ID do caminho torna-se inválido após destruição
 - NPCs que atualmente segue este caminho irá parar de se mover, pois todos os pontos no caminho foram removidos
 
 ## Funções Relacionadas

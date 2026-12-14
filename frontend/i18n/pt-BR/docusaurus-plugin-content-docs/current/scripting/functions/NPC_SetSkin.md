@@ -15,7 +15,7 @@ Define o modelo de skin de um NPC para alterar sua aparência.
 | Nome | Descrição |
 | ----- | ------------------------ |
 | npcid | O ID do NPC |
-| model | O modelo de pele ID para definir |
+| model | O ID do modelo de skin para definir |
 
 ## Retornos
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Pele inválida IDs pode causar falhas visuais
+- IDs de skin inválidos podem causar falhas visuais
 
 ## Funções Relacionadas
 

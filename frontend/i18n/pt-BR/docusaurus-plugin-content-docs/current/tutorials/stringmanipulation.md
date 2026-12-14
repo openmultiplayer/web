@@ -589,7 +589,7 @@ SendClientMessageToAll(-1, "Hello everyone!");
 ```
 Assim mesmo, você pode brincar com ele da mesma forma que faz com o outro irmão, dois brinquedos da mesma marca mesmo, só tente não ultrapassar o limite de 144 caracteres.
 
-#### Desenhos de texto
+#### Textdraws
 
 Uma das funcionalidades mais poderosas do SA-MP, basta soltar sua imaginação, textdraws são basicamente formas gráficas/textos/sprites/modelos de visualização...etc. que podem ser exibidos nas telas dos clientes, eles tornam o UI especialmente muito mais animado e interativo (_até certo ponto_). Mas ei, aqui também há limitações, por exemplo, você não pode exibir uma string com mais de 1.024 caracteres, para ser honesto, isso é mais que suficiente. Nada de especial pode ser dito aqui, mesmo com sua ampla funcionalidade, strings que podem ser exibidas são pobres em formatação, você não pode fazer tanto quanto poderia com outras funções de saída, parece um pouco limitado quando se trata disso, mas certamente compensa a falta de formatação com outras coisas interessantes, mais sobre textdraws [aqui](../scripting/resources/textdraws).
 

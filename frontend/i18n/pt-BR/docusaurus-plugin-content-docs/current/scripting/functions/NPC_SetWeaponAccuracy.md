@@ -15,7 +15,7 @@ Define a precisão de uma arma específica para um NPC.
 | Nome | Descrição |
 | -------- | --------------------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para definir a precisão |
+| weaponid | O ID da arma para definir a precisão |
 | Float:accuracy | O valor de precisão (0.0 a 1.0) |
 
 ## Retornos

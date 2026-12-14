@@ -18,7 +18,7 @@ Obtém o ID interno de um NPC.
 
 ## Retornos
 
-Retorna o interior ID em que NPC está atualmente.
+Retorna o ID do interior em que NPC está atualmente.
 
 ## Exemplos
 

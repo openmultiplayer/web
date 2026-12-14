@@ -1,7 +1,7 @@
 ---
 title: SetPickupVirtualWorld
 sidebar_label: SetPickupVirtualWorld
-description: "Define o mundo virtual ID de um captador."
+description: "Define o ID do mundo virtual de um pickup."
 tags: ["pickup"]
 ---
 
@@ -10,12 +10,12 @@ tags: ["pickup"]
 
 ## Descrição
 
-Define o mundo virtual ID de um captador.
+Define o ID do mundo virtual de um pickup.
 
 | Nome | Descrição |
 | ------------ | ---------------------------- |
-| pickupid | O ID do captador.        |
-| virtualWorld | O mundo virtual ID para definir. |
+| pickupid | O ID do pickup.        |
+| virtualWorld | O ID do mundo virtual para definir. |
 
 ## Retornos
 
@@ -37,18 +37,18 @@ public OnGameModeInit()
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.
-- [AddStaticPickup](AddStaticPickup): Adicione um captador estático.
-- [DestroyPickup](DestroyPickup): Destrua um captador.
+- [AddStaticPickup](AddStaticPickup): Adicione um pickup estático.
+- [DestroyPickup](DestroyPickup): Destrua um pickup.
 - [IsValidPickup](IsValidPickup): Verifica se um pickup é válido.
-- [IsPickupStreamedIn](IsPickupStreamedIn): Verifica se uma captura foi transmitida para um jogador específico.
+- [IsPickupStreamedIn](IsPickupStreamedIn): Verifica se um pickup foi transmitido para um jogador específico.
 - [IsPickupHiddenForPlayer](IsPickupHiddenForPlayer): Verifica se um pickup está oculto para um jogador específico.
 - [SetPickupPos](SetPickupPos): Define a posição de um pickup.
 - [GetPickupPos](GetPickupPos): Obtém as coordenadas de um pickup.
-- [SetPickupModel](SetPickupModel): Define o modelo do captador.
-- [GetPickupModel](GetPickupModel): Obtém o modelo ID de um captador.
+- [SetPickupModel](SetPickupModel): Define o modelo do pickup.
+- [GetPickupModel](GetPickupModel): Obtém o ID do modelo de um pickup.
 - [SetPickupType](SetPickupType): Define o tipo de pickup.
-- [GetPickupType](GetPickupType): Obtém o tipo de captador.
-- [GetPickupVirtualWorld](GetPickupVirtualWorld): Obtém o mundo virtual ID de uma picape.
-- [ShowPickupForPlayer](ShowPickupForPlayer): Mostra uma pickup para um jogador específico.
+- [GetPickupType](GetPickupType): Obtém o tipo de pickup.
+- [GetPickupVirtualWorld](GetPickupVirtualWorld): Obtém o ID do mundo virtual de um pickup.
+- [ShowPickupForPlayer](ShowPickupForPlayer): Mostra um pickup para um jogador específico.
 - [HidePickupForPlayer](HidePickupForPlayer): Oculta um pickup para um jogador específico.
-- [SetPickupForPlayer](SetPickupForPlayer): Ajusta o modelo, tipo e posição do captador para um jogador específico.
+- [SetPickupForPlayer](SetPickupForPlayer): Ajusta o modelo, tipo e posição do pickup para um jogador específico.

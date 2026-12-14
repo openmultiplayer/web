@@ -1,7 +1,7 @@
 ---
 title: SelectTextDraw
 sidebar_label: SelectTextDraw
-description: "Exiba o cursor e permita que o jogador selecione um desenho de texto."
+description: "Exiba o cursor e permita que o jogador selecione um textdraw."
 tags: ["textdraw"]
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: ShowPlayerNameTagForPlayer
 sidebar_label: ShowPlayerNameTagForPlayer
-description: "Esta função permite que você alterne o desenho dos crachás dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças."
+description: "Esta função permite que você alterne o desenho dos name tags dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças."
 tags: ["player"]
 ---
 
 
 ## Descrição
 
-Esta função permite que você alterne o desenho dos crachás dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças. Para uso de uma função semelhante como esta em nível global, função [ShowNameTags](ShowNameTags).
+Esta função permite que você alterne o desenho dos name tags dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças. Para uso de uma função semelhante como esta em nível global, função [ShowNameTags](ShowNameTags).
 
 | Nome | Descrição |
 | --------- | ---------------------------------------------------- |
@@ -51,5 +51,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Funções Relacionadas
 
 - [ShowNameTags](ShowNameTags): ativa ou desativa etiquetas de nome.
-- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do crachá.
+- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do name tag.
 - [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): Define o marcador de um jogador.

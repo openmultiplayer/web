@@ -13,7 +13,7 @@ Defina o mundo virtual de um jogador. Eles só podem ver outros jogadores ou ve�
 | Nome         | Descrição                                               |
 | ------------ | ------------------------------------------------------- |
 | playerid     | O ID do jogador cujo mundo virtual você deseja definir. |
-| virtualWorld | O mundo virtual ID para colocar o jogador.              |
+| virtualWorld | O ID do mundo virtual para colocar o jogador.              |
 
 ## Retornos
 

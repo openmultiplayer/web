@@ -32,7 +32,7 @@ Ações especiais marcadas com \* não podem ser definidas usando [SetPlayerSpec
 | 20 | SPECIAL_ACTION_DRINK_BEER | Aumentará o nível de embriaguez do jogador quando usado |
 | 21 | SPECIAL_ACTION_SMOKE_CIGGY | Dará ao jogador um charuto.                                                                                                  |
 | 22 | SPECIAL_ACTION_DRINK_WINE | Dará ao jogador uma garrafa de vinho para se embebedar |
-| 23 | SPECIAL_ACTION_DRINK_SPRUNK | Dará ao jogador uma garrafa para beber |
-| 24 | SPECIAL_ACTION_CUFFED | Forçará o jogador a ficar algemado (as mãos estão atrás das costas) (**não funciona na pele CJ**).                                |
+| 23 | SPECIAL_ACTION_DRINK_SPRUNK | Dará ao jogador uma garrafa de Sprunk para beber |
+| 24 | SPECIAL_ACTION_CUFFED | Forçará o jogador a ficar algemado (as mãos estão atrás das costas) (**não funciona na skin CJ**).                                |
 | 25 | SPECIAL_ACTION_CARRY | Aplicará uma animação de 'carregamento' ao jogador e o impedirá de correr, pular ou socar (**não funciona na skin CJ**).  |
 | 68 | SPECIAL_ACTION_PISSING | Fará com que o jogador execute a animação de urinar com xixi visível (**a macro não está presente nos arquivos incluídos SA-MP**). |

@@ -54,7 +54,7 @@ A iluminação do vértice do objeto desaparecerá se a cor do material for alte
 
 :::warning
 
-Você MUST usa o formato de cores **ARGB**, não RGBA como usado em mensagens de clientes, etc.
+Você DEVE usar o formato de cores **ARGB**, não RGBA como usado em mensagens de clientes, etc.
 
 :::
 

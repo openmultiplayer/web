@@ -18,7 +18,7 @@ Obtenha o ID do veículo que o jogador está olhando.
 
 ## Retornos
 
-O veículo ID do veículo que o jogador está olhando. `INVALID_VEHICLE_ID` se nenhum.
+O ID do veículo que o jogador está olhando. `INVALID_VEHICLE_ID` se nenhum.
 
 ## Exemplos
 
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-Esta função pode (obviamente) retornar apenas um veículo ID por vez, enquanto o jogador pode estar olhando para vários. Geralmente parece detectar primeiro o veículo mais próximo.
+Esta função pode (obviamente) retornar apenas um ID de veículo por vez, enquanto o jogador pode estar olhando para vários. Geralmente parece detectar primeiro o veículo mais próximo.
 
 :::
 

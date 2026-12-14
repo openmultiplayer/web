@@ -15,7 +15,7 @@ Define o interior de um NPC.
 | Nome | Descrição |
 | ---------- | ---------------------- |
 | npcid | O ID do NPC |
-| interiorid | O interior ID para definir |
+| interiorid | O ID do interior para definir |
 
 ## Retornos
 

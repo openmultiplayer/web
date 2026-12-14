@@ -13,7 +13,7 @@ Vincula um veículo a um interior. Os veículos só podem ser vistos pelos jogad
 | Nome | Descrição |
 | ---------- | ---------------------------------------------------------- |
 | vehicleid | O ID do veículo para vincular a um interior.              |
-| interiorid | O [Interior ID](../resources/interiorids) ao qual vinculá-lo. |
+| interiorid | O [ID do interior](../resources/interiorids) ao qual vinculá-lo. |
 
 ## Retornos
 

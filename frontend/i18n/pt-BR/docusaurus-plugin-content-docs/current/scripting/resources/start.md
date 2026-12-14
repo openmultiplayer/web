@@ -269,7 +269,7 @@ Parece que esse código criaria uma matriz do tamanho de qualquer número armaze
 
 ### Acessando
 
-Para definir um valor em um array você precisa dizer em qual parte do array deseja armazenar os dados, isso CAN pode ser feito com outra variável:
+Para definir um valor em um array você precisa dizer em qual parte do array deseja armazenar os dados, isso PODE ser feito com outra variável:
 
 ```pawn
 new
@@ -297,7 +297,7 @@ Se você percorrer a lista depois do número 2 você já teve um número (o 2), 
 0 1 2 3 4
 0 0 7 0 0
 ```
-Existem cinco slots, mas como você pode ver, e isso é muito importante, THERE IS NO SLOT FIVE, fazer o seguinte pode travar seu servidor:
+Existem cinco slots, mas como você pode ver, e isso é muito importante, NÃO EXISTE SLOT CINCO, fazer o seguinte pode travar seu servidor:
 
 ```pawn
 new
@@ -368,7 +368,7 @@ Isso criará um array global (veja a seção sobre escopo) com um slot para cada
 
 Uma string é um tipo especial de array, usado para armazenar vários caracteres para criar uma palavra ou frase ou outro texto legível por humanos. Um caractere tem um byte de tamanho (embora existam conjuntos estendidos onde um caractere tem vários bytes, mas estes não são bem definidos em SA:MP) e por padrão um caractere ocupa uma célula (uma variável normal ou um slot de array). Os caracteres são codificados em um sistema chamado [ASCII](https://www.asciitable.com), o caractere "A" é representado pelo número 65, dizer ao sistema para exibir um número resultará em 65, dizer ao sistema para exibir um caractere resultará em a maiúsculo. Obviamente, se um único caractere ocupa uma única célula, vários caracteres (ou seja, texto) ocuparão várias células, coleções de células, como acabamos de explicar, são chamadas de arrays.
 
-Strings em PAWN (e outras linguagens) são chamadas de "NULL finalizadas", isso significa que quando 0 é alcançado, a string termina. Este não é o mesmo que o caractere "0", representado pelo número 48, este é o caractere NULL, representado pelo número 0. Isso significa que você pode ter uma matriz de string com 20 células de tamanho, mas só ter uma string com 3 caracteres se o quarto caractere for o caractere NULL, sinalizando o fim da string. No entanto, você não pode ter uma sequência de 20 caracteres, pois o caractere NULL MUST está na sequência; portanto, em uma matriz de 20 células, você pode ter uma sequência de 19 caracteres e um caractere de terminação NULL.
+Strings em PAWN (e outras linguagens) são "terminadas em NULL", isso significa que quando 0 é alcançado, a string termina. Este não é o mesmo que o caractere "0", representado pelo número 48, este é o caractere NULL, representado pelo número 0. Isso significa que você pode ter uma matriz de string com 20 células de tamanho, mas só ter uma string com 3 caracteres se o quarto caractere for o caractere NULL, sinalizando o fim da string. No entanto, você não pode ter uma sequência de 20 caracteres, pois o caractere NULL DEVE estar na sequência; portanto, em uma matriz de 20 células, você pode ter uma sequência de 19 caracteres e um caractere de terminação NULL.
 
 ```pawn
 new

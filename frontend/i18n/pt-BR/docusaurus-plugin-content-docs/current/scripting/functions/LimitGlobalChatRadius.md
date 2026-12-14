@@ -29,7 +29,7 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [SetNameTagDrawDistance](SetNameTagDrawDistance): Defina a distância de onde as pessoas podem ver os crachás de outros jogadores.
+- [SetNameTagDrawDistance](SetNameTagDrawDistance): Defina a distância de onde as pessoas podem ver os name tags de outros jogadores.
 - [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): Força um jogador a enviar texto para um jogador.
 - [SendPlayerMessageToAll](SendPlayerMessageToAll): Força um jogador a enviar texto para todos os jogadores.
 

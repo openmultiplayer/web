@@ -13,9 +13,9 @@ Obtenha a posição de um jogador, representada pelas coordenadas X, Y e Z.
 | Nome | Descrição |
 | -------- | ---------------------------------------------------------------------------- |
 | playerid | O ID do jogador para obter a posição.                                 |
-| &Float:x | Uma variável flutuante na qual armazenar a coordenada X, passada por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar a coordenada Y, passada por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar a coordenada Z, passada por referência. |
+| &Float:x | Uma variável float na qual armazenar a coordenada X, passada por referência. |
+| &Float:y | Uma variável float na qual armazenar a coordenada Y, passada por referência. |
+| &Float:z | Uma variável float na qual armazenar a coordenada Z, passada por referência. |
 
 ## Retornos
 

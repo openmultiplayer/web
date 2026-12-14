@@ -51,6 +51,6 @@ public OnPlayerSpawn(playerid)
 ```
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Cria um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Cria um textdraw.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.
 - [TextDrawHideForPlayer](TextDrawHideForPlayer): Oculta um textdraw para um determinado jogador.

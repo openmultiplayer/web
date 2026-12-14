@@ -1,7 +1,7 @@
 ---
 title: GetPlayerMarkerForPlayer
 sidebar_label: GetPlayerMarkerForPlayer
-description: "Obtenha a cor do crachá de um jogador e do sinal de radar de outro jogador."
+description: "Obtenha a cor do name tag de um jogador e do sinal de radar de outro jogador."
 tags: ["player"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["player"]
  
 ## Descrição
 
-Obtenha a cor do **crachá** e do **ponto de radar** de outro jogador.
+Obtenha a cor do **name tag** e do **ponto de radar** de outro jogador.
 
 | Nome     | Descrição                                                      |
 | -------- | -------------------------------------------------------------- |
@@ -19,7 +19,7 @@ Obtenha a cor do **crachá** e do **ponto de radar** de outro jogador.
 
 ## Retornos
 
-A cor do **crachá** e do **ponto de radar** do jogador alvo.
+A cor do **name tag** e do **ponto de radar** do jogador alvo.
 
 ## Exemplos
 
@@ -35,5 +35,5 @@ new markerColour = GetPlayerMarkerForPlayer(42, 1);
 - [ShowPlayerMarkers](ShowPlayerMarkers): Decida se o servidor deve mostrar marcadores no radar.
 - [LimitPlayerMarkerRadius](LimitPlayerMarkerRadius): Limita o raio do marcador do jogador.
 - [SetPlayerColor](SetPlayerColor): Defina a cor de um jogador.
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o crachá de um determinado jogador.
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o name tag de um determinado jogador.
 - [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): Define o marcador de um jogador para um jogador específico.

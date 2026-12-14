@@ -13,7 +13,7 @@ Coloque um ícone/marcador no mapa de um jogador. Pode ser usado para marcar loc
 | Nome          | Descrição                                                                                                                                                       |
 | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid      | O ID do jogador para o qual definir o ícone do mapa.                                                                                                            |
-| iconid        | O ícone do jogador ID, variando de 0 a 99. Isso significa que há no máximo 100 ícones de mapa. ID pode ser usado em [RemovePlayerMapIcon](RemovePlayerMapIcon). |
+| iconid        | O ID do ícone do jogador, variando de 0 a 99. Isso significa que há no máximo 100 ícones de mapa. ID pode ser usado em [RemovePlayerMapIcon](RemovePlayerMapIcon). |
 | Float:x       | A coordenada X na qual colocar o ícone do mapa.                                                                                                                 |
 | Float:y       | A coordenada Y na qual colocar o ícone do mapa.                                                                                                                 |
 | Float:z       | A coordenada Z na qual colocar o ícone do mapa.                                                                                                                 |

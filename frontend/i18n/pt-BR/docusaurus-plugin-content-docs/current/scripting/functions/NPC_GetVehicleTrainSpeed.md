@@ -18,7 +18,7 @@ Obtém a velocidade do trem para um NPC dirigindo um trem.
 
 ## Retornos
 
-Retorna a velocidade do trem como um valor flutuante ou 0.0 se não estiver em um trem.
+Retorna a velocidade do trem como um valor float ou 0.0 se não estiver em um trem.
 
 ## Exemplos
 
