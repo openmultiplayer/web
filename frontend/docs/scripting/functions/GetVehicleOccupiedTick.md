@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## Related Functions
-
-- [SetVehicleOccupiedTick](SetVehicleOccupiedTick): Set the occupied tick of a vehicle.

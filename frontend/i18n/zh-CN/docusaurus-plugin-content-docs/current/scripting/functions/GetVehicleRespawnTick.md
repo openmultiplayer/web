@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## 相关函数
-
-- [SetVehicleRespawnTick](SetVehicleRespawnTick): 设置载具的重生计时

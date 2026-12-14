@@ -79,7 +79,6 @@ pickup_Armour = 0; // متغیر پیکاپ باید ریست شود تا از �
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): دریافت ID دنیای مجازی یک پیکاپ.
 - [ShowPickupForPlayer](ShowPickupForPlayer): نمایش پیکاپ برای یک بازیکن خاص.
 - [HidePickupForPlayer](HidePickupForPlayer): مخفی کردن پیکاپ برای یک بازیکن خاص.
-- [SetPickupForPlayer](SetPickupForPlayer): تنظیم مدل، نوع و موقعیت پیکاپ برای یک بازیکن خاص.
 - [CreatePlayerPickup](CreatePlayerPickup): ایجاد پیکاپی که فقط برای یک بازیکن قابل مشاهده است.
 - [DestroyPlayerPickup](DestroyPlayerPickup): حذف یک player-pickup.
 

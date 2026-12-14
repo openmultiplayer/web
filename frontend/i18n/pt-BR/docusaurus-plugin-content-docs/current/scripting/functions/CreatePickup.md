@@ -79,7 +79,6 @@ Para pickups totalmente programados, o tipo 1 deve ser usado.
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Obtém o ID do mundo virtual de um pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Mostra um pickup para um jogador específico.
 - [HidePickupForPlayer](HidePickupForPlayer): Oculta um pickup para um jogador específico.
-- [SetPickupForPlayer](SetPickupForPlayer): Ajusta o modelo, tipo e posição do pickup para um jogador específico.
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que será visível apenas para um jogador.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destrói um pickup de jogador.
 

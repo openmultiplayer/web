@@ -55,4 +55,3 @@ public OnPlayerSpawn(playerid)
 - [SetPickupVirtualWorld](SetPickupVirtualWorld): 设置拾取物的虚拟世界 ID
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): 获取拾取物虚拟世界 ID
 - [ShowPickupForPlayer](ShowPickupForPlayer): 为指定玩家显示拾取物
-- [SetPickupForPlayer](SetPickupForPlayer): 为指定玩家调整拾取物的模型、类型和位置

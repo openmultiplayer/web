@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleRespawnTick](SetVehicleRespawnTick): تنظیم respawn tick یه وسیله نقلیه.

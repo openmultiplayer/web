@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## Related Functions
-
-- [SetVehicleRespawnTick](SetVehicleRespawnTick): Set the respawn tick of a vehicle.

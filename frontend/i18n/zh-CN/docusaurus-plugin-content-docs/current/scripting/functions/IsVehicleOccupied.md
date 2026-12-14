@@ -35,7 +35,3 @@ else
     // 载具未被占用
 }
 ```
-
-## 相关函数
-
-- [SetVehicleBeenOccupied](SetVehicleBeenOccupied): 设置载具占用状态

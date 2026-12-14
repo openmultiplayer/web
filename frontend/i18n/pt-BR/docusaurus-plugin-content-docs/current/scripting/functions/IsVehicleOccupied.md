@@ -36,6 +36,3 @@ else
     // Veículo não está ocupado
 }
 ```
-## Funções Relacionadas
-
-- [SetVehicleBeenOccupied](SetVehicleBeenOccupied): Define a ocupação do veículo.

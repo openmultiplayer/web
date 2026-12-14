@@ -64,7 +64,6 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SY
 - [ClearAnimations](ClearAnimations): پاک کردن هرگونه انیمیشن که بازیکن اجرا می‌کند.
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): تنظیم عمل خاص بازیکن.
 - [GetPlayerAnimFlags](GetPlayerAnimFlags): دریافت پرچم‌های انیمیشن بازیکن.
-- [IsValidAnimationLibrary](IsValidAnimationLibrary): بررسی اینکه آیا کتابخانه انیمیشن داده شده معتبر است یا خیر.
 - [EnableAllAnimations](EnableAllAnimations): اجازه استفاده از انیمیشن‌های گم شده در برخی نسخه‌ها.
 
 ## منابع مرتبط

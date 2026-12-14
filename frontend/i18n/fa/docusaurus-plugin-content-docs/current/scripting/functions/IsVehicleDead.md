@@ -35,7 +35,3 @@ else
     // Vehicle is not dead
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleDead](SetVehicleDead): تنظیم ماشین به حالت مرده.

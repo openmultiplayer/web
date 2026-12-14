@@ -55,4 +55,3 @@ public OnPlayerSpawn(playerid)
 - [SetPickupVirtualWorld](SetPickupVirtualWorld): ID virtual world یه pickup رو تنظیم می‌کنه.
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): ID virtual world یه pickup رو دریافت می‌کنه.
 - [HidePickupForPlayer](HidePickupForPlayer): یه pickup رو برای یه پلیر خاص مخفی می‌کنه.
-- [SetPickupForPlayer](SetPickupForPlayer): مدل، نوع و موقعیت pickup رو برای یه پلیر خاص تنظیم می‌کنه.

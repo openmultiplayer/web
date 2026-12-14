@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleOccupiedTick](SetVehicleOccupiedTick): تنظیم occupied tick یه وسیله نقلیه.
