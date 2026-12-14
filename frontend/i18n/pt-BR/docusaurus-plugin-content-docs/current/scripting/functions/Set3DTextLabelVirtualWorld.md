@@ -30,4 +30,3 @@ Set3DTextLabelVirtualWorld(gMyLabel, 60);
 ## Funções Relacionadas
 
 - [Get3DTextLabelVirtualWorld](Get3DTextLabelVirtualWorld): Obtém o ID do mundo virtual do rótulo de texto 3D.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Define o ID do mundo virtual do rótulo de texto 3D do jogador.

@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSurfingPlayerObjectID
 sidebar_label: GetPlayerSurfingPlayerObjectID
-description: "Retorna o ID do objeto do jogador em que o jogador está navegando."
+description: "Retorna o ID do objeto do jogador em que o jogador está surfando."
 tags: ["player", "object", "playerobject"]
 ---
 
@@ -10,15 +10,15 @@ tags: ["player", "object", "playerobject"]
 
 ## Descrição
 
-Retorna o ID do objeto do jogador em que o jogador está navegando.
+Retorna o ID do objeto do jogador em que o jogador está surfando.
 
 | Nome     | Descrição                           |
 | -------- | ----------------------------------- |
-| playerid | O ID do jogador navegando no objeto |
+| playerid | O ID do jogador surfando no objeto |
 
 ## Retornos
 
-O ID do objeto em movimento que o jogador está navegando. Se o jogador não estiver navegando em um objeto em movimento, ele retornará INVALID_OBJECT_ID
+O ID do objeto em movimento em que o jogador está surfando. Se o jogador não estiver surfando em um objeto em movimento, ele retornará INVALID_OBJECT_ID
 
 ## Exemplos
 
@@ -39,6 +39,6 @@ public OnPlayerText(playerid, text[])
 ```
 ## Funções Relacionadas
 
-- [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): Obtenha o ID do objeto que o jogador está navegando.
-- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): Obtenha o ID do veículo que o jogador está navegando (preso no teto).
-- [GetPlayerSurfingOffsets](GetPlayerSurfingOffsets): Obtém as compensações de surf de um jogador.
+- [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): Obtenha o ID do objeto em que o jogador está surfando.
+- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): Obtenha o ID do veículo em que o jogador está surfando (em cima do teto).
+- [GetPlayerSurfingOffsets](GetPlayerSurfingOffsets): Obtém os deslocamentos de surf de um jogador.

@@ -35,7 +35,3 @@ else
     // Vehicle is not occupied
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleBeenOccupied](SetVehicleBeenOccupied): وضعیت اشغال بودن وسیله نقلیه رو تنظیم می‌کنه.

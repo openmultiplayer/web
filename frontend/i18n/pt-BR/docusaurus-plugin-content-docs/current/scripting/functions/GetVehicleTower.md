@@ -22,7 +22,7 @@ Obtenha o ID da cabine acoplada a um veículo.
 
 ## Retornos
 
-O veículo ID da cabine ou **0** se nenhuma cabine estiver anexada.
+O ID da cabine ou **0** se nenhuma cabine estiver anexada.
 
 ## Exemplos
 

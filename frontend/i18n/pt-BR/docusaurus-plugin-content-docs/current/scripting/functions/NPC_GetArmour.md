@@ -18,7 +18,7 @@ Obtém o valor da armadura de um NPC.
 
 ## Retornos
 
-Retorna a armadura do NPC como um valor flutuante (0.0 a 100.0).
+Retorna a armadura do NPC como um valor float (0.0 a 100.0).
 
 ## Exemplos
 

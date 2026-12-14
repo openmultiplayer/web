@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Funções Relacionadas
 
 - [NPC_IsInfiniteAmmoEnabled](NPC_IsInfiniteAmmoEnabled): Verifique se a munição infinita está habilitada
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição NPC
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição de um NPC
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
 - [NPC_SetWeapon](NPC_SetWeapon): Definir arma NPC
 

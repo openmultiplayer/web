@@ -1,7 +1,7 @@
 ---
 title: NPC_SetAnimation
 sidebar_label: NPC_SetAnimation
-description: "Define uma animação para um NPC pela animação ID."
+description: "Define uma animação para um NPC pelo ID da animação."
 tags: ["npc", "animation"]
 ---
 
@@ -10,12 +10,12 @@ tags: ["npc", "animation"]
 
 ## Descrição
 
-Define uma animação para um NPC usando a animação ID.
+Define uma animação para um NPC usando o ID da animação.
 
 | Nome | Descrição |
 | ----------- | ------------------------------------------------- |
 | npcid | O ID do NPC |
-| animationid | A animação ID a ser definida |
+| animationid | O ID da animação a ser definida |
 | Float:delta | Velocidade de animação (normalmente 4.1) |
 | bool:loop | Se a animação deve repetir |
 | bool:lockX | Bloquear movimento no eixo X durante a animação |

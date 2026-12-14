@@ -13,9 +13,9 @@ Obtenha a posição da câmera do jogador.
 | Nome | Descrição |
 | -------- | ------------------------------------------------------------------- |
 | playerid | O ID do jogador para obter a posição da câmera.                 |
-| &Float:x | Uma variável flutuante para armazenar a coordenada X, passada por referência. |
-| &Float:y | Uma variável flutuante para armazenar a coordenada Y, passada por referência. |
-| &Float:z | Uma variável flutuante para armazenar a coordenada Z, passada por referência. |
+| &Float:x | Uma variável float para armazenar a coordenada X, passada por referência. |
+| &Float:y | Uma variável float para armazenar a coordenada Y, passada por referência. |
+| &Float:z | Uma variável float para armazenar a coordenada Z, passada por referência. |
 
 ## Retornos
 

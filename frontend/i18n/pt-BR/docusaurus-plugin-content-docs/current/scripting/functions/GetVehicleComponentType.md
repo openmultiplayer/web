@@ -12,7 +12,7 @@ Descubra que tipo de componente é um determinado ID.
 
 | Nome | Descrição |
 | --------- | -------------------------- |
-| component | O componente ID a ser verificado. |
+| component | O ID do componente a ser verificado. |
 
 ## Retornos
 

@@ -15,7 +15,7 @@ Obtém a configuração de precisão para uma arma NPC.
 | Nome | Descrição |
 | -------- | ---------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para verificar |
+| weaponid | O ID da arma para verificar |
 
 ## Retornos
 

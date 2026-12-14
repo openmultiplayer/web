@@ -1,7 +1,7 @@
 ---
 title: NPC_IsValid
 sidebar_label: NPC_IsValid
-description: "Verifica se um NPC ID é válido."
+description: "Verifica se um ID de NPC é válido."
 tags: ["npc"]
 ---
 
@@ -9,11 +9,11 @@ tags: ["npc"]
 
 ## Descrição
 
-Verifica se um NPC ID é válido e se o NPC existe.
+Verifica se um ID de NPC é válido e se o NPC existe.
 
 | Nome  | Descrição                |
 | ----- | ------------------------ |
-| npcid | O NPC ID para verificar. |
+| npcid | O ID do NPC para verificar. |
 
 ## Retornos
 

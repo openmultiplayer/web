@@ -15,7 +15,7 @@ Obtém o tempo de recarga da arma de um NPC.
 | Nome | Descrição |
 | -------- | ------------------------------------ |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para obter tempo de recarga |
+| weaponid | O ID da arma para obter tempo de recarga |
 
 ## Retornos
 

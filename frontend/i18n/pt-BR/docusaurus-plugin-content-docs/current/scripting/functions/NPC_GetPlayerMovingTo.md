@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna o jogador ID se o NPC estiver se movendo usando [NPC_MoveToPlayer](NPC_MoveToPlayer)
+- Retorna o ID do jogador se o NPC estiver se movendo usando [NPC_MoveToPlayer](NPC_MoveToPlayer)
 - Retorna `INVALID_PLAYER_ID` se NPC não estiver se movendo em direção a nenhum jogador
 - Isso é diferente de mover para uma posição fixa com [NPC_Move](NPC_Move)
 

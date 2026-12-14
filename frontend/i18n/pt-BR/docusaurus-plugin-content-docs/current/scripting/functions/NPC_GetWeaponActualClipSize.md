@@ -1,7 +1,7 @@
 ---
 title: NPC_GetWeaponActualClipSize
 sidebar_label: NPC_GetWeaponActualClipSize
-description: "Obtém o tamanho real (padrão) do clipe para uma arma NPC."
+description: "Obtém o tamanho real (padrão) do pente para uma arma NPC."
 tags: ["npc", "weapon"]
 ---
 
@@ -10,16 +10,16 @@ tags: ["npc", "weapon"]
 
 ## Descrição
 
-Obtém o tamanho real (padrão) do clipe para uma arma NPC a partir dos dados do jogo.
+Obtém o tamanho real (padrão) do pente para uma arma NPC a partir dos dados do jogo.
 
 | Nome | Descrição |
 | -------- | ---------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para verificar |
+| weaponid | O ID da arma para verificar |
 
 ## Retornos
 
-Retorna o tamanho padrão do clipe ou -1 em caso de erro.
+Retorna o tamanho padrão do pente ou -1 em caso de erro.
 
 ## Exemplos
 
@@ -46,13 +46,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna o tamanho original do clipe do jogo para a arma
-- Isso é diferente dos tamanhos de clipe personalizados definidos com `NPC_SetWeaponClipSize`
+- Retorna o tamanho original do pente do jogo para a arma
+- Isso é diferente dos tamanhos de pente personalizados definidos com `NPC_SetWeaponClipSize`
 
 ## Funções Relacionadas
 
-- [NPC_SetWeaponClipSize](NPC_SetWeaponClipSize): Definir tamanho de clipe personalizado
-- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho atual do clipe
+- [NPC_SetWeaponClipSize](NPC_SetWeaponClipSize): Definir tamanho de pente personalizado
+- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho atual do pente
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha a munição atual de NPC
 
 ## Callbacks Relacionadas

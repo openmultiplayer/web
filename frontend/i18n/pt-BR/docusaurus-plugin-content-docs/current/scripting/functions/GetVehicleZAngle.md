@@ -13,7 +13,7 @@ Obtenha a rotação de um veículo no eixo Z (guinada).
 | Nome | Descrição |
 | ------------ | ----------------------------------------------------------------------- |
 | vehicleid | O ID do veículo para obter o ângulo Z.                            |
-| &Float:angle | Uma variável flutuante na qual armazenar a rotação Z, passada por referência. |
+| &Float:angle | Uma variável float na qual armazenar a rotação Z, passada por referência. |
 
 ## Retornos
 

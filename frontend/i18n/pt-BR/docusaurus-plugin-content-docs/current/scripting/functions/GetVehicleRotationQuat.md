@@ -13,10 +13,10 @@ Retorna a rotação de um veículo em todos os eixos como um [quatérnio](https:
 | Nome | Descrição |
 | --------- | ------------------------------------------------------------------------------------ |
 | vehicleid | O ID do veículo do qual obter a rotação.                                        |
-| &Float:w | Uma variável flutuante na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
-| &Float:x | Uma variável flutuante na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
-| &Float:z | Uma variável flutuante na qual armazenar o ângulo do quarto quaternion, passado por referência. |
+| &Float:w | Uma variável float na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
+| &Float:x | Uma variável float na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
+| &Float:y | Uma variável float na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
+| &Float:z | Uma variável float na qual armazenar o ângulo do quarto quaternion, passado por referência. |
 
 ## Retornos
 

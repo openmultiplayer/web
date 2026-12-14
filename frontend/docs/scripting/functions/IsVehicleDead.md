@@ -35,7 +35,3 @@ else
     // Vehicle is not dead
 }
 ```
-
-## Related Functions
-
-- [SetVehicleDead](SetVehicleDead): Sets the vehicle to dead.

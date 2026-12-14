@@ -15,7 +15,7 @@ Defina o mundo virtual de um ator. Apenas jogadores do mesmo mundo verão o ator
 | Nome         | Descrição                                                                                |
 | ------------ | ---------------------------------------------------------------------------------------- |
 | actorid      | O ID do ator (retornado por [CreateActor](CreateActor)) para definir o mundo virtual de. |
-| virtualWorld | O mundo virtual para colocar o ator ID.                                                  |
+| virtualWorld | O mundo virtual para colocar o ator.                                                  |
 
 ## Retornos
 

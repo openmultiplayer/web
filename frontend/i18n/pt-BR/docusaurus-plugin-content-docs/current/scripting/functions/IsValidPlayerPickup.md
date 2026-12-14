@@ -1,7 +1,7 @@
 ---
 title: IsValidPlayerPickup
 sidebar_label: IsValidPlayerPickup
-description: "Verifica se uma coleta de jogador é válida."
+description: "Verifica se um player-pickup é válido."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## Descrição
 
-Verifica se uma coleta de jogador é válida.
+Verifica se um player-pickup é válido.
 
 | Nome | Descrição |
 | -------- | ------------------------------------- |
@@ -44,10 +44,10 @@ public OnPlayerConnect(playerid)
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destrua um player-pickup.
 - [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): Verifica se um player-pickup foi transmitido para o jogador.
 - [SetPlayerPickupPos](SetPlayerPickupPos): Define a posição de um player-pickup.
-- [GetPlayerPickupPos](GetPlayerPickupPos): Obtém as coordenadas de uma coleta de jogador.
+- [GetPlayerPickupPos](GetPlayerPickupPos): Obtém as coordenadas de um player-pickup.
 - [SetPlayerPickupModel](SetPlayerPickupModel): Define o modelo de um player-pickup.
-- [GetPlayerPickupModel](GetPlayerPickupModel): Obtém o modelo ID de um player-pickup.
-- [SetPlayerPickupType](SetPlayerPickupType): Define o tipo de captação do jogador.
+- [GetPlayerPickupModel](GetPlayerPickupModel): Obtém o ID do modelo de um player-pickup.
+- [SetPlayerPickupType](SetPlayerPickupType): Define o tipo do player-pickup.
 - [GetPlayerPickupType](GetPlayerPickupType): Obtém o tipo de pickup do jogador.
-- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): Define o mundo virtual ID de um player-pickup.
-- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): Obtém o mundo virtual ID de um player-pickup.
+- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): Define o ID do mundo virtual de um player-pickup.
+- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): Obtém o ID do mundo virtual de um player-pickup.

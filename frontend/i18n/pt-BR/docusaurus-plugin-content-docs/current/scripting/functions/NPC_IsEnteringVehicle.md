@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Funções Relacionadas
 
 - [NPC_EnterVehicle](NPC_EnterVehicle): Faça NPC entrar no veículo
-- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Entrar no veículo ID
+- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Obtém o ID do veículo em que o NPC está entrando
 - [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): Obtenha o assento
 - [NPC_GetVehicle](NPC_GetVehicle): Obtenha o veículo atual
 

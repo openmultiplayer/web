@@ -31,7 +31,7 @@ SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Defina munição de espingarda 
 
 :::note
 
-O parâmetro 'weaponslot' é um erro de digitação no sa-mp include. Você deve usar a arma ID e não o slot da arma cuja munição deseja definir.
+O parâmetro 'weaponslot' é um erro de digitação no sa-mp include. Você deve usar o ID da arma e não o slot da arma cuja munição deseja definir.
 
 :::
 
@@ -45,4 +45,4 @@ Defina a munição como 0 para remover uma arma do inventário de um jogador. Ob
 
 - [GetPlayerAmmo](GetPlayerAmmo): Verifique quanta munição um jogador tem no slot especificado.
 - [GivePlayerWeapon](GivePlayerWeapon): Dê uma arma ao jogador.
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define a arma armada de um jogador.
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define qual arma o jogador está empunhando.

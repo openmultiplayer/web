@@ -15,7 +15,7 @@ Obtenha a saúde de um ator.
 | Nome | Descrição |
 | ------------- | ------------------------------------------------------------------------------- |
 | actorid | O ID do ator para obter a saúde.                                       |
-| &Float:health | Uma variável flutuante, passada por referência, na qual armazenar a saúde do ator. |
+| &Float:health | Uma variável float, passada por referência, na qual armazenar a saúde do ator. |
 
 ## Retornos
 

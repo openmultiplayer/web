@@ -64,7 +64,6 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, true, true, true, true, 1, SY
 - [ClearAnimations](ClearAnimations): 清除玩家当前动画
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): 设置玩家特殊动作
 - [GetPlayerAnimFlags](GetPlayerAnimFlags): 获取动画标志位
-- [IsValidAnimationLibrary](IsValidAnimationLibrary): 验证动画资源库有效性
 - [EnableAllAnimations](EnableAllAnimations): 启用缺失版本动画支持
 
 ## 相关资源

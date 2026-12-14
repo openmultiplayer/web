@@ -77,7 +77,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): 获取可视距离
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): 设置可视距离
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): 获取虚拟世界
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): 设置虚拟世界
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): 获取视线检测状态
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): 设置视线检测状态
 - [Create3DTextLabel](Create3DTextLabel): 创建全局可见标签

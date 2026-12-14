@@ -40,7 +40,7 @@ SendClientMessage(playerid, -1, string);
 ```
 ## Funções Relacionadas
 
-- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador está transmitindo para outro player.
+- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador foi transmitido para outro jogador.
 
 ## Callbacks Relacionadas
 

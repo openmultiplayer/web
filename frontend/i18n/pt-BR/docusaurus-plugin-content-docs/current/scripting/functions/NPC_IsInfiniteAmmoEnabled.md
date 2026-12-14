@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): Ativar/desativar munição infinita
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição NPC
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição de um NPC
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma NPC
 
 ## Callbacks Relacionadas

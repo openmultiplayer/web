@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - Libera memória usada pela gravação específica
-- O registro ID torna-se inválido após o descarregamento
+- O ID do registro torna-se inválido após o descarregamento
 - Qualquer NPCs usando esta gravação interromperá a reprodução
 - Use `NPC_UnloadAllRecords` para descarregar todas as gravações de uma vez
 

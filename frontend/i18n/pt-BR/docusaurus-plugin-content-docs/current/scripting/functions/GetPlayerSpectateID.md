@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSpectateID
 sidebar_label: GetPlayerSpectateID
-description: "Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo)."
+description: "Obtém o ID do jogador ou veículo que o jogador está assistindo."
 tags: ["player"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["player"]
 
 ## Descrição
 
-Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+Obtém o ID do jogador ou veículo que o jogador está assistindo.
 
 | Nome     | Descrição        |
 | -------- | ---------------- |

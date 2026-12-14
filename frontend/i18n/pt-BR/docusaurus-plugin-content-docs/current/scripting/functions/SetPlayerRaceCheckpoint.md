@@ -1,19 +1,19 @@
 ---
 title: SetPlayerRaceCheckpoint
 sidebar_label: SetPlayerRaceCheckpoint
-description: "Cria um ponto de verificação de corrida."
+description: "Cria um checkpoint de corrida."
 tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 
 ## Descrição
 
-Cria um ponto de verificação de corrida. Quando o jogador entra, o callback [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint) é chamado.
+Cria um checkpoint de corrida. Quando o jogador entra, o callback [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint) é chamado.
 
 | Nome | Descrição |
 | ------------- | -------------------------------------------------------------- |
-| playerid | O ID do jogador para o qual definir o ponto de verificação |
-| CP_TYPE:type | [Tipo de posto de controle de corrida](../resources/race-checkpoint-types) |
+| playerid | O ID do jogador para o qual definir o checkpoint |
+| CP_TYPE:type | [Tipo de checkpoint de corrida](../resources/race-checkpoint-types) |
 | Float:centreX | Coordenada X |
 | Float:centreY | Coordenada Y |
 | Float:centreZ | Coordenada Z |
@@ -61,27 +61,27 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 
 :::warning
 
-Os checkpoints de corrida são assíncronos, o que significa que apenas um pode ser mostrado por vez. Para 'transmitir' pontos de verificação de corrida (mostrá-los apenas quando os jogadores estiverem próximos o suficiente), use um streamer de ponto de verificação de corrida.
+Os checkpoints de corrida são assíncronos, o que significa que apenas um pode ser mostrado por vez. Para 'transmitir' checkpoints de corrida (mostrá-los apenas quando os jogadores estiverem próximos o suficiente), use um streamer de checkpoint de corrida.
 
 :::
 
 ## Funções Relacionadas
 
-- [SetPlayerCheckpoint](SetPlayerCheckpoint): Crie um ponto de verificação para um jogador.
+- [SetPlayerCheckpoint](SetPlayerCheckpoint): Crie um checkpoint para um jogador.
 - [DisablePlayerCheckpoint](DisablePlayerCheckpoint): Desativa o checkpoint atual do jogador.
 - [IsPlayerInCheckpoint](IsPlayerInCheckpoint): Verifica se um jogador está em um checkpoint.
 - [DisablePlayerRaceCheckpoint](DisablePlayerRaceCheckpoint): Desativa o checkpoint de corrida atual do jogador.
-- [GetPlayerRaceCheckpoint](GetPlayerRaceCheckpoint): Obtenha a localização do ponto de verificação da corrida atual.
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): Verifica se um jogador está em um posto de controle de corrida.
-- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): Verifique se o jogador tem atualmente um ponto de verificação de corrida visível.
+- [GetPlayerRaceCheckpoint](GetPlayerRaceCheckpoint): Obtenha a localização do checkpoint da corrida atual.
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): Verifica se um jogador está em um checkpoint de corrida.
+- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): Verifique se o jogador tem atualmente um checkpoint de corrida visível.
 
 ## Callbacks Relacionadas
 
 - [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint): Chamado quando um jogador entra em um checkpoint.
-- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): Chamado quando um jogador sai de um posto de controle.
+- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): Chamado quando um jogador sai de um checkpoint.
 - [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint): Chamado quando um jogador entra em um checkpoint de corrida.
-- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): Chamado quando um jogador sai de um posto de controle de corrida.
+- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): Chamado quando um jogador sai de um checkpoint de corrida.
 
 ## Recursos relacionados
 
-- [Tipos de pontos de verificação de corrida](../resources/race-checkpoint-types).
+- [Tipos de checkpoints de corrida](../resources/race-checkpoint-types).

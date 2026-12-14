@@ -1,7 +1,7 @@
 ---
 title: IsPlayerRaceCheckpointActive
 sidebar_label: IsPlayerRaceCheckpointActive
-description: "Verifique se o jogador tem atualmente um ponto de verificação de corrida visível."
+description: "Verifique se o jogador tem atualmente um checkpoint de corrida visível."
 tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## Descrição
 
-Verifique se o jogador tem atualmente um ponto de verificação de corrida visível.
+Verifique se o jogador tem atualmente um checkpoint de corrida visível.
 
 | Nome | Descrição |
 | -------- | ------------------------------ |
@@ -18,7 +18,7 @@ Verifique se o jogador tem atualmente um ponto de verificação de corrida visí
 
 ## Valores de retorno
 
-Retorna **false** se não houver nenhum ponto de verificação de corrida mostrado atualmente, caso contrário, retorna **true**
+Retorna **false** se não houver nenhum checkpoint de corrida mostrado atualmente, caso contrário, retorna **true**
 
 ## Exemplos
 
@@ -33,6 +33,6 @@ public OnPlayerSpawn(playerid)
 ```
 ## Funções Relacionadas
 
-- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): Crie um posto de controle de corrida para um jogador.
+- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): Crie um checkpoint de corrida para um jogador.
 - [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): Verifica se um jogador está em um checkpoint de corrida.
 - [IsPlayerCheckpointActive](IsPlayerCheckpointActive): Verifique se o jogador tem um checkpoint visível no momento.

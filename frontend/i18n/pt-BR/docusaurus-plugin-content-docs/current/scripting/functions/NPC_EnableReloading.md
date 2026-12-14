@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Quando ativado, o NPC será recarregado automaticamente quando seu clipe estiver vazio
+- Quando ativado, o NPC será recarregado automaticamente quando seu pente estiver vazio
 - Quando desativado, o NPC não recarregará e eventualmente ficará sem munição no pente
 - O tempo de recarga pode ser personalizado com `NPC_SetWeaponReloadTime`
 

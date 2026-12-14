@@ -14,7 +14,7 @@ Obtenha a arma e a munição no slot de arma de um jogador específico (por exem
 | ---------------- | ------------------------------------------------------------------------------------------ |
 | playerid | O ID do jogador cujos dados da arma devem ser recuperados.                                        |
 | WEAPON_SLOT:slot | O [slot de arma](../resources/weaponslots) para obter dados para (0-12).                        |
-| &WEAPON:weapons | Uma variável na qual armazenar a [arma ID](../resources/weaponids), passada por referência. |
+| &WEAPON:weapons | Uma variável na qual armazenar o [ID da arma](../resources/weaponids), passada por referência. |
 | &ammo | Uma variável na qual armazenar a munição, passada por referência.                                |
 
 ## Retornos

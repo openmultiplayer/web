@@ -30,4 +30,3 @@ Set3DTextLabelVirtualWorld(gMyLabel, 60);
 ## Related Functions
 
 - [Get3DTextLabelVirtualWorld](Get3DTextLabelVirtualWorld): Gets the 3D text label virtual world id.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Sets the player 3D text label virtual world id.

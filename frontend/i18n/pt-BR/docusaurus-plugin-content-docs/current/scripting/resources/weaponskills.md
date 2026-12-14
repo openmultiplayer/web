@@ -34,7 +34,7 @@ A tabela abaixo contém uma lista de tipos de habilidades com armas válidas usa
 
 Existem 3 níveis de habilidade com armas: Pobre, Gangster e Hitman. A tabela a seguir mostra os níveis de habilidade com armas necessários para avançar para o próximo nível de habilidade:
 
-| Weapon          | Pobre | Gângster | assassino de aluguel |
+| Weapon          | Iniciante | Gângster | Assassino de aluguel |
 | --------------- | ----- | -------- | -------------------- |
 | Pistol          | 0     | 40       | 999                  |
 | Silenced Pistol | 0     | 500      | 999                  |

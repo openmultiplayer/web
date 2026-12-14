@@ -12,10 +12,9 @@ Ce rappel est appelé lorsqu'un PNJ apparaît.
 ## Exemples
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("PNJ apparu");
-    SendChat("Bonjour tout le monde. Je suis un bot.");
     return 1;
 }
 ```

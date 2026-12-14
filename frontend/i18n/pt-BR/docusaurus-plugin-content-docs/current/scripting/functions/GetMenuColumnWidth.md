@@ -15,8 +15,8 @@ Obtenha a largura de uma ou duas colunas.
 | Nome | Descrição |
 | ------------------- | ----------------------------------------------------------------------------- |
 | Menu:menuid | O ID do menu.                                                           |
-| &Float:column1Width | Uma variável flutuante na qual armazenar a largura da coluna1, passada por referência. |
-| &Float:column2Width | Uma variável flutuante na qual armazenar a largura da coluna2, passada por referência. |
+| &Float:column1Width | Uma variável float na qual armazenar a largura da coluna1, passada por referência. |
+| &Float:column2Width | Uma variável float na qual armazenar a largura da coluna2, passada por referência. |
 
 ## Retornos
 

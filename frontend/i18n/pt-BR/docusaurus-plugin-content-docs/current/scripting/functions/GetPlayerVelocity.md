@@ -13,9 +13,9 @@ Obtenha a velocidade (velocidade) de um jogador nos eixos X, Y e Z.
 | Nome | Descrição |
 | -------- | ----------------------------------------------------------------------------------- |
 | playerid | O jogador do qual obter a velocidade.                                                   |
-| &Float:x | Uma variável flutuante na qual armazenar a velocidade no eixo X, passada por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar a velocidade no eixo Y, passada por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar a velocidade no eixo Z, passada por referência. |
+| &Float:x | Uma variável float na qual armazenar a velocidade no eixo X, passada por referência. |
+| &Float:y | Uma variável float na qual armazenar a velocidade no eixo Y, passada por referência. |
+| &Float:z | Uma variável float na qual armazenar a velocidade no eixo Z, passada por referência. |
 
 ## Retornos
 

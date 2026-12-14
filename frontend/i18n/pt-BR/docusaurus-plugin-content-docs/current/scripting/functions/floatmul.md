@@ -1,14 +1,14 @@
 ---
 title: floatmul
 sidebar_label: floatmul
-description: "Multiplica dois carros alegóricos entre si."
+description: "Multiplica dois floats entre si."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-Multiplica dois carros alegóricos entre si.
+Multiplica dois floats entre si.
 
 | Nome        | Descrição                                 |
 | ----------- | ----------------------------------------- |
@@ -40,6 +40,6 @@ Esta função é bastante redundante, pois não é diferente do operador de mult
 
 ## Funções Relacionadas
 
-- [floatadd](floatadd): Adiciona dois carros alegóricos.
-- [floatsub](floatsub): Subtrai dois carros alegóricos.
+- [floatadd](floatadd): Soma dois floats.
+- [floatsub](floatsub): Subtrai dois floats.
 - [floatdiv](floatdiv): Divide um float por outro.

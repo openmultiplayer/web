@@ -1,23 +1,23 @@
 ---
 title: floatdiv
 sidebar_label: floatdiv
-description: "Divida um carro alegórico por outro."
+description: "Divida um float por outro."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-Divida um carro alegórico por outro. Redundante, pois o operador de divisão (/) faz a mesma coisa.
+Divida um float por outro. Redundante, pois o operador de divisão (/) faz a mesma coisa.
 
 | Nome           | Descrição                                |
 | -------------- | ---------------------------------------- |
-| Float:dividend | Primeiro flutuar.                        |
+| Float:dividend | Primeiro float.                        |
 | Float:divisor  | Segundo float (divide o primeiro float.) |
 
 ## Retornos
 
-O quociente dos dois carros alegóricos fornecidos.
+O quociente dos dois floats fornecidos.
 
 ## Exemplos
 
@@ -32,6 +32,6 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [floatadd](floatadd): Adiciona dois carros alegóricos.
+- [floatadd](floatadd): Soma dois floats.
 - [floatsub](floatsub): Subtrai um float de outro float.
-- [floatmul](floatmul): Multiplique dois carros alegóricos.
+- [floatmul](floatmul): Multiplique dois floats.

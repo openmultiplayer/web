@@ -1,7 +1,7 @@
 ---
 title: GetActorSkin
 sidebar_label: GetActorSkin
-description: "Obtenha a pele do ator."
+description: "Obtenha a skin do ator."
 tags: ["actor"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["actor"]
 
 ## Descrição
 
-Obtenha a pele do ator.
+Obtenha a skin do ator.
 
 | Nome    | Descrição                  |
 | ------- | -------------------------- |

@@ -1,7 +1,7 @@
 ---
 title: IsValidActor
 sidebar_label: IsValidActor
-description: "Verifica se um ator ID é válido."
+description: "Verifica se um ID de ator é válido."
 tags: ["actor"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["actor"]
 
 ## Descrição
 
-Verifica se um ator ID é válido.
+Verifica se um ID de ator é válido.
 
 | Nome | Descrição |
 | ------- | ----------------------------- |

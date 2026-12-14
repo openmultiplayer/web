@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-Trava o servidor e o jogador se um menu ID for fornecido inválido. (Corrigido em open.mp)
+Trava o servidor e o jogador se for fornecido um ID de menu inválido. (Corrigido em open.mp)
 
 :::
 

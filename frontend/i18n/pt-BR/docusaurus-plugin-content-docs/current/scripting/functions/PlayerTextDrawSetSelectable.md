@@ -51,7 +51,7 @@ Use [PlayerTextDrawTextSize](PlayerTextDrawTextSize) para definir a área clicá
 
 :::warning
 
-[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable) e [SelectTextDraw](SelectTextDraw) MUST podem ser usados BEFORE o textdraw é mostrado ao jogador.
+[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable) e [SelectTextDraw](SelectTextDraw) DEVEM ser usados ANTES de o textdraw ser mostrado ao jogador.
 
 :::
 

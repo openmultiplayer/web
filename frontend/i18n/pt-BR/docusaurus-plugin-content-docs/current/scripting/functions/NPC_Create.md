@@ -67,7 +67,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_Destroy](NPC_Destroy): Destrói um NPC.
 - [NPC_Spawn](NPC_Spawn): Gera um NPC.
-- [NPC_IsValid](NPC_IsValid): Verifica se um NPC ID é válido.
+- [NPC_IsValid](NPC_IsValid): Verifica se um ID de NPC é válido.
 
 ## Callbacks Relacionadas
 

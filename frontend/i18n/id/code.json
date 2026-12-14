@@ -1433,5 +1433,109 @@
   "skins.additionalHint": {
     "message": "Ditambahkan di SA-MP 0.3.7 RC3; klien lama tidak memilikinya",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.copied": {
+    "message": "Disalin",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "Salin ID",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "Salin kode",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "Tidak ada yang cocok. Coba kata lain atau tampilkan semua kategori.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "Slot {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "Model {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "Magasin {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "Ikon kematian",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "Cari berdasarkan nama, ID, atau konstanta WEAPON_",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "Cari senjata",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} dari {total} senjata dan penyebab kematian",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "Cari berdasarkan nama atau ID interior",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "Cari interior",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} dari {total} interior",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "Membuat game crash saat peta dilihat dengan legenda aktif",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "Cari berdasarkan nama atau ID",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "Cari ikon peta",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} dari {total} ikon peta",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "Cari berdasarkan nama atau ID model",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "Cari pickup",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} dari {total} model pickup",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "Lihat pratinjau",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "Semua pustaka",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "Cari berdasarkan pustaka, nama, deskripsi, atau indeks",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "Cari animasi",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} dari {total} animasi",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

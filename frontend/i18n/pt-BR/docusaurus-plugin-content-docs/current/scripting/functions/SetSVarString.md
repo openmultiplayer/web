@@ -38,7 +38,7 @@ printf("Version: %s", string);
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Defina um número inteiro para uma variável do servidor.
-- [GetSVarInt](GetSVarInt): Obtenha um servidor de jogador como um número inteiro.
+- [GetSVarInt](GetSVarInt): Obtenha o número inteiro definido anteriormente de uma variável do servidor.
 - [GetSVarString](GetSVarString): Obtenha a string definida anteriormente de uma variável do servidor.
 - [SetSVarFloat](SetSVarFloat): Defina um ponto flutuante para uma variável do servidor.
 - [GetSVarFloat](GetSVarFloat): Obtenha o float definido anteriormente de uma variável do servidor.

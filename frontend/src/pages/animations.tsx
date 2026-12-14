@@ -187,13 +187,17 @@ const AnimationsPage = () => {
                         <div className="omp-row">
                           <strong><Translate id="animations.index" description="Index label">Index:</Translate></strong> {currentAnimation.index}
                         </div>
-                        <div className="omp-row">
-                          <strong><Translate id="animations.frames" description="Frames label">Frames:</Translate></strong> {currentAnimation.frames}
-                        </div>
-                        <div className="omp-row">
-                          <strong><Translate id="animations.duration" description="Duration label">Duration:</Translate></strong> {currentAnimation.duration}{" "}
-                          <Translate id="animations.seconds" description="Seconds label">seconds</Translate>
-                        </div>
+                        {currentAnimation.frames > 0 && (
+                          <div className="omp-row">
+                            <strong><Translate id="animations.frames" description="Frames label">Frames:</Translate></strong> {currentAnimation.frames}
+                          </div>
+                        )}
+                        {currentAnimation.duration > 0 && (
+                          <div className="omp-row">
+                            <strong><Translate id="animations.duration" description="Duration label">Duration:</Translate></strong> {currentAnimation.duration}{" "}
+                            <Translate id="animations.seconds" description="Seconds label">seconds</Translate>
+                          </div>
+                        )}
                         <div className="omp-row">
                           <strong><Translate id="animations.description" description="Description label">Description:</Translate></strong>{" "}
                           {currentAnimation.description}

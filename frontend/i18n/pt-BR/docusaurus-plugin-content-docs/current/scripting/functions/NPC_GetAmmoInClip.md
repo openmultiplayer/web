@@ -1,7 +1,7 @@
 ---
 title: NPC_GetAmmoInClip
 sidebar_label: NPC_GetAmmoInClip
-description: "Obtém a munição do clipe atual da arma de um NPC."
+description: "Obtém a munição do pente atual da arma de um NPC."
 tags: ["npc", "weapon", "ammo"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "weapon", "ammo"]
 
 ## Descrição
 
-Obtém a munição do clipe atual da arma de um NPC.
+Obtém a munição do pente atual da arma de um NPC.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,7 +18,7 @@ Obtém a munição do clipe atual da arma de um NPC.
 
 ## Retornos
 
-Retorna a quantidade de munição no clipe de arma atual do NPC.
+Retorna a quantidade de munição no pente de arma atual do NPC.
 
 ## Exemplos
 
@@ -44,12 +44,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna a quantidade de munição atualmente carregada no carregador da arma (clipe), ao contrário de [NPC_GetAmmo](NPC_GetAmmo), que retorna a munição total que o NPC contém.
-- O tamanho do clipe varia dependendo do tipo de arma.
+- Retorna a quantidade de munição atualmente carregada no carregador da arma (pente), ao contrário de [NPC_GetAmmo](NPC_GetAmmo), que retorna a munição total que o NPC contém.
+- O tamanho do pente varia dependendo do tipo de arma.
 
 ## Funções Relacionadas
 
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Coloque a munição no clipe
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Coloque a munição no pente
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição total
 - [NPC_SetAmmo](NPC_SetAmmo): Definir munição total
 - [NPC_IsReloading](NPC_IsReloading): Verifique se NPC está recarregando

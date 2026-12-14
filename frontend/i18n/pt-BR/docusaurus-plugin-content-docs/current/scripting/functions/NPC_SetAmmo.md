@@ -51,13 +51,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - Definir munição para 0 torna a arma inutilizável
 - Diferentes armas têm diferentes capacidades máximas de munição
-- Isso define a munição total, não apenas o clipe atual
+- Isso define a munição total, não apenas o pente atual
 
 ## Funções Relacionadas
 
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição no clipe atual
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe atual
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição no pente atual
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente atual
 - [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): Habilita munição infinita
 
 ## Callbacks Relacionadas

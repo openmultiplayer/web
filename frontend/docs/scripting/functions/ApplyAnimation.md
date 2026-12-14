@@ -64,7 +64,6 @@ An invalid animation library will crash the player's game. (Fixed in open.mp)
 - [ClearAnimations](ClearAnimations): Clear any animations a player is performing.
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): Set a player's special action.
 - [GetPlayerAnimFlags](GetPlayerAnimFlags): Get the player animation flags.
-- [IsValidAnimationLibrary](IsValidAnimationLibrary): Checks if the given animation library is valid.
 - [EnableAllAnimations](EnableAllAnimations): Allow use of the animations missing from some versions.
 
 ## Related Resources

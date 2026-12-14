@@ -1,7 +1,7 @@
 ---
 title: NPC_SetSurfingPlayerObject
 sidebar_label: NPC_SetSurfingPlayerObject
-description: "Define o objeto do jogador em que um NPC está navegando."
+description: "Define o objeto do jogador em que um NPC está surfando."
 tags: ["npc", "surfing"]
 ---
 
@@ -10,12 +10,12 @@ tags: ["npc", "surfing"]
 
 ## Descrição
 
-Define o objeto do jogador em que um NPC está navegando.
+Define o objeto do jogador em que um NPC está surfando.
 
 | Nome | Descrição |
 | -------- | -------------------- |
 | npcid | O ID do NPC |
-| objectid | O objeto do jogador ID |
+| objectid | O ID do objeto do jogador |
 
 ## Retornos
 
@@ -49,15 +49,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - O NPC se moverá junto com o objeto do jogador se ele se mover
 - Objetos de jogador são objetos do lado do cliente criados especificamente para jogadores individuais
-- O objeto do jogador deve existir para que a navegação funcione corretamente
+- O objeto do jogador deve existir para que o surf funcione corretamente
 
 ## Funções Relacionadas
 
-- [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): Obtém o objeto do jogador em que um NPC está navegando
-- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está navegando
-- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): Define o veículo em que um NPC está navegando
-- [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): Define o deslocamento de navegação para um NPC
-- [NPC_ResetSurfingData](NPC_ResetSurfingData): redefine todos os dados de navegação para um NPC
+- [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): Obtém o objeto do jogador em que um NPC está surfando
+- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está surfando
+- [NPC_SetSurfingVehicle](NPC_SetSurfingVehicle): Define o veículo em que um NPC está surfando
+- [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): Define o deslocamento de surf para um NPC
+- [NPC_ResetSurfingData](NPC_ResetSurfingData): redefine todos os dados de surf para um NPC
 
 ## Callbacks Relacionadas
 

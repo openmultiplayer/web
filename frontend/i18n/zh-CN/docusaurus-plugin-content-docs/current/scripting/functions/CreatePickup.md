@@ -79,7 +79,6 @@ pickup_Armour = 0; // 重置变量避免冲突
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): 获取拾取物的虚拟世界 ID
 - [ShowPickupForPlayer](ShowPickupForPlayer): 为指定玩家显示拾取物
 - [HidePickupForPlayer](HidePickupForPlayer): 为指定玩家隐藏拾取物
-- [SetPickupForPlayer](SetPickupForPlayer): 为指定玩家调整拾取物的模型、类型和位置
 - [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
 - [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
 

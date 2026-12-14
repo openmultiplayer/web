@@ -2525,6 +2525,12 @@ article > footer:not(:has(a, time, .theme-tags)) {
    sounds and SA-MP objects. They reuse the vehicle browser's toolbar, filters and cards
    above; these rules add icon tiles, a copyable code line and compact rows. */
 
+/* Lists without category filters (map icons) follow the search box directly */
+.omp-vehicles-toolbar + .omp-idb-section,
+.markdown .omp-vehicles-toolbar + .omp-vehicles-empty {
+  margin-top: 1.25rem;
+}
+
 /* One section per category, each with its heading and count */
 .omp-idb-section + .omp-idb-section {
   margin-top: 1.75rem;
@@ -2549,7 +2555,7 @@ article > footer:not(:has(a, time, .theme-tags)) {
 .omp-idb-select {
   width: 100%;
   max-width: 22rem;
-  margin-bottom: 1.25rem;
+  margin: 1rem 0 1.25rem;
 }
 
 /* Only cards that link somewhere light up on hover */

@@ -1,14 +1,14 @@
 ---
 title: ShowNameTags
 sidebar_label: ShowNameTags
-description: "Alterne o desenho de crachás, barras de saúde e barras de armadura acima dos jogadores."
+description: "Alterne o desenho de name tags, barras de saúde e barras de armadura acima dos jogadores."
 tags: ["player", "nametag"]
 ---
 
 
 ## Descrição
 
-Alterne o desenho de crachás, barras de saúde e barras de armadura acima dos jogadores.
+Alterne o desenho de name tags, barras de saúde e barras de armadura acima dos jogadores.
 
 | Nome | Descrição |
 | --------- | ---------------------------------------------------------- |
@@ -48,6 +48,6 @@ Você também pode alternar os nametags dos jogadores via [config.json](../../se
 
 ## Funções Relacionadas
 
-- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do crachá.
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o crachá de um determinado jogador.
+- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do name tag.
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o name tag de um determinado jogador.
 - [ShowPlayerMarkers](ShowPlayerMarkers): Decida se o servidor deve mostrar marcadores no radar.

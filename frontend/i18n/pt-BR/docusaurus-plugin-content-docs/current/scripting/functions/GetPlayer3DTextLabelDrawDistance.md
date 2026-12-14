@@ -19,7 +19,7 @@ Obtém a distância de desenho do rótulo de texto 3D do jogador.
 
 ## Retornos
 
-Retorna a distância de desenho do rótulo de texto 3D do jogador como flutuante.
+Retorna a distância de desenho do rótulo de texto 3D do jogador como float.
 
 ## Exemplos
 

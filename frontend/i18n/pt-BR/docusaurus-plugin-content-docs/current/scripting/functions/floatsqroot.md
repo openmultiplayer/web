@@ -34,4 +34,4 @@ Esta função gera um erro de “domínio” se o valor de entrada for negativo.
 ## Funções Relacionadas
 
 - [floatpower](floatpower): Aumenta o valor fornecido para uma potência de expoente.
-- [floatlog](floatlog): Obtenha o logaritmo do valor flutuante.
+- [floatlog](floatlog): Obtenha o logaritmo do valor float.

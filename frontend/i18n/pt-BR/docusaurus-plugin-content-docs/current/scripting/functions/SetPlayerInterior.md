@@ -13,7 +13,7 @@ Defina o interior de um jogador. Uma lista de interiores atualmente conhecidos e
 | Nome | Descrição |
 | ---------- | ----------------------------------------------------------------- |
 | playerid | O ID do jogador para definir o interior.                      |
-| interiorid | O [interior ID](../resources/interiorids) para instalar o jogador. |
+| interiorid | O [ID do interior](../resources/interiorids) para instalar o jogador. |
 
 ## Retornos
 
