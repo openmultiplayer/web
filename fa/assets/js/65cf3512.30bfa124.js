@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["62623"],{81072(e){e.exports=JSON.parse('{"metadata":{"permalink":"/fa/blog","page":1,"postsPerPage":15,"totalPages":1,"totalCount":15,"blogDescription":"\u0648\u0628\u0644\u0627\u06AF","blogTitle":"\u0648\u0628\u0644\u0627\u06AF"}}')}}]);
