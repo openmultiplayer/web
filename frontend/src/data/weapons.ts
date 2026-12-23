@@ -534,19 +534,19 @@ export const WEAPONS: Weapon[] = [
   {
     name: "Cellphone",
     icon: "https://assets.open.mp/assets/images/weaponIcons/cellphone.png",
-    notes: "Cut from the game.",
+    notes: "Cut from the game",
   },
   {
     name: "Jetpack",
     icon: "https://assets.open.mp/assets/images/weaponIcons/jetpack.png",
     model: 370,
     notes:
-      "Doesn't work as a weapon. See [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction).",
+      "Doesn't work as a weapon. See [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)",
   },
   {
     name: "Skateboard",
     icon: "https://assets.open.mp/assets/images/weaponIcons/skateboard.png",
-    notes: "Cut from the game.",
+    notes: "Cut from the game",
   },
   {
     id: 47,
@@ -955,13 +955,13 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Os jogadores morrerão se forem teletransportados enquanto mergulham de pára-quedas (pode ser corrigido usando [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Pára-quedas são dados ao saltar da aeronave"
     },
     "Cellphone": {
-      "notes": "Corte do jogo."
+      "notes": "Corte do jogo"
     },
     "Jetpack": {
-      "notes": "Não funciona como arma. Consulte [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+      "notes": "Não funciona como arma. Consulte [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)"
     },
     "Skateboard": {
-      "notes": "Corte do jogo."
+      "notes": "Corte do jogo"
     },
     "47": {
       "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
@@ -1047,7 +1047,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
     },
     "36": {
-      "notes": "Penguncian tidak tersingkron dengan baik."
+      "notes": "Penguncian tidak tersingkron dengan baik"
     },
     "39": {
       "notes": "Hanya singkron untuk player yang sudah di-_stream_ ketika satchel dilempar"
@@ -1074,13 +1074,13 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Pemain akan mati jika dipindah ketika dengan terjun dengan parasut; Parasut diberikan ketika lompat keluar dari pesawat"
     },
     "Cellphone": {
-      "notes": "Dihiangkan dari _game_."
+      "notes": "Dihiangkan dari _game_"
     },
     "Jetpack": {
-      "notes": "Tidak bekerja sebagai senjata. Lihat [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+      "notes": "Tidak bekerja sebagai senjata. Lihat [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)"
     },
     "Skateboard": {
-      "notes": "Dihiangkan dari _game_."
+      "notes": "Dihiangkan dari _game_"
     },
     "47": {
       "name": "Pistol Palsu",
