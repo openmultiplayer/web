@@ -1,7 +1,7 @@
 ---
 title: NPC_GetVehicleSeat
 sidebar_label: NPC_GetVehicleSeat
-description: "Obtém o assento ID de um NPC em um veículo."
+description: "Obtém o ID do assento de um NPC em um veículo."
 tags: ["npc", "vehicle"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "vehicle"]
 
 ## Descrição
 
-Obtém o assento ID de um NPC em um veículo.
+Obtém o ID do assento de um NPC em um veículo.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,7 +18,7 @@ Obtém o assento ID de um NPC em um veículo.
 
 ## Retornos
 
-Retorna o assento ID ou -1 se não estiver em um veículo.
+Retorna o ID do assento ou -1 se não estiver em um veículo.
 
 ## Exemplos
 

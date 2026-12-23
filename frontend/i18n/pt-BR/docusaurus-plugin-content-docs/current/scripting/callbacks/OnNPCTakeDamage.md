@@ -17,7 +17,7 @@ Este callback é chamado quando um NPC sofre dano de um jogador ou de outro NPC.
 | npcid | O ID do NPC que sofreu danos |
 | issuerid | O ID do jogador/NPC que causou o dano |
 | Float:amount | A quantidade de dano sofrido |
-| WEAPON:weaponid | A arma ID usada para causar o dano |
+| WEAPON:weaponid | O ID da arma usada para causar o dano |
 | bodypart | A [parte do corpo](../resources/bodyparts) que foi atingida |
 
 ## Retornos

@@ -79,7 +79,6 @@ pickup = 0; // варијабла се мора ресетовати да би �
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Добија виртуелни свет ID pickup-а.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Приказује pickup за одређеног играча.
 - [HidePickupForPlayer](HidePickupForPlayer): Скрива pickup од одређеног играча.
-- [SetPickupForPlayer](SetPickupForPlayer): Подешава модел, тип и позицију pickup-а за одређеног играча.
 - [CreatePlayerPickup](CreatePlayerPickup): Креира pickup који ће бити видљив само једном играчу.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Уништава player-pickup.
 

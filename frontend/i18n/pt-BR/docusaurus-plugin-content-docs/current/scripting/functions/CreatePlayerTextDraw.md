@@ -49,7 +49,7 @@ Textdraws de jogador são automaticamente destruídos quando um jogador se desco
 
 :::tip
 
-Recomenda-se usar números WHOLE em vez de posições decimais ao criar desenhos de texto para garantir um design de resolução amigável.
+Recomenda-se usar números INTEIROS em vez de posições decimais ao criar textdraws para garantir um design de resolução amigável.
 
 :::
 
@@ -71,7 +71,7 @@ Códigos de mapeamento de teclas do teclado (como `~k~~VEHICLE_ENTER_EXIT~`) nã
 - [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Define o tamanho de uma caixa de textdraw de jogador (ou área clicável para PlayerTextDrawSetSelectable).
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um textdraw de jogador.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Define a sombra em um textdraw de jogador.
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Escala o espaçamento do texto em um textdraw de jogador para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Alterna a caixa em um textdraw de jogador.
 - [PlayerTextDrawSetString](PlayerTextDrawSetString): Define o texto de um textdraw de jogador.
 - [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um textdraw de jogador.

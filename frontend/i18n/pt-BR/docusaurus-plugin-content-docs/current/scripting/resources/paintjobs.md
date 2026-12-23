@@ -15,7 +15,7 @@ Cada pintura contém informações sobre o ID e o nome do veículo.
 
 ## Tabela de pintura
 
-| Image                                                                               | Pintura ID | Modelo ID | Nome do modelo | Cor                            | Pode adicionar Single Player |
+| Image                                                                               | ID da pintura | ID do modelo | Nome do modelo | Cor                            | Disponível no single player |
 | ----------------------------------------------------------------------------------- | ---------- | --------- | -------------- | ------------------------------ | ---------------------------- |
 | ![](https://assets.open.mp/assets/images/paintjobs/VehiclePaintjob_Camper_0.png)    | 0          | 483       | Camper         | Padrão (sem cor personalizada) | Não                          |
 | ![](https://assets.open.mp/assets/images/paintjobs/VehiclePaintjob_Remington_0.png) | 0          | 534       | Remington      | Padrão (sem cor personalizada) | Sim                          |

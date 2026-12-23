@@ -19,10 +19,10 @@ Obtenha a animação que o ator está realizando no momento.
 | librarySize | O tamanho da matriz animationLibrary.                                    |
 | animationName[] | Uma matriz na qual armazenar o animationName, passada por referência.    |
 | nameSize | O tamanho da matriz animationName.                                       |
-| &Float:delta | Uma variável flutuante na qual armazenar o delta, passada por referência.    |
+| &Float:delta | Uma variável float na qual armazenar o delta, passada por referência.    |
 | &bool:loop | Uma variável booleana na qual armazenar o loop, passada por referência.   |
 | &bool:lockX | Uma variável float na qual armazenar o lockX, passada por referência.    |
-| &bool:lockY | Uma variável flutuante na qual armazenar o lockY, passada por referência.    |
+| &bool:lockY | Uma variável float na qual armazenar o lockY, passada por referência.    |
 | &bool:freeze | Uma variável booleana na qual armazenar o congelamento, passada por referência. |
 | &time | Uma variável na qual armazenar a hora, passada por referência.           |
 

@@ -50,17 +50,17 @@ Use [TextDrawBackgroundColor](TextDrawBackgroundColor) para definir a cor de fun
 
 :::warning
 
-O textdraw MUST utiliza o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
+O textdraw DEVE utilizar o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
 
 :::
 
 ## Funções Relacionadas
 
 - [TextDrawGetPreviewModel](TextDrawGetPreviewModel): Obtém o modelo de visualização de um textdraw de visualização 3D.
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto 3D.
-- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização de desenho de texto 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um textdraw.
+- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização 3D de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o modelo ID de uma visualização de desenho de texto do jogador 3D.
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o ID do modelo de uma visualização 3D de um player-textdraw.
 
 ## Callbacks Relacionadas
 

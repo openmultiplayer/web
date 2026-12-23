@@ -44,4 +44,4 @@ public OnPlayerSpawn(playerid)
 ## Funções Relacionadas
 
 - [Create3DTextLabel](Create3DTextLabel): Cria uma etiqueta de texto 3D em um local específico do mundo.
-- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador está transmitindo para outro player.
+- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador foi transmitido para outro jogador.

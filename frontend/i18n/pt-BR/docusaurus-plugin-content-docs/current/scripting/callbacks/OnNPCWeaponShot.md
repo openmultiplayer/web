@@ -15,7 +15,7 @@ Este callback é chamado quando um NPC dispara uma arma.
 | Nome | Descrição |
 | ----------------------- | ------------------------------------------ |
 | npcid | O ID do NPC que disparou a arma |
-| WEAPON:weaponid | A arma ID que foi disparada |
+| WEAPON:weaponid | O ID da arma que foi disparada |
 | BULLET_HIT_TYPE:hittype | O tipo de entidade atingida (se houver) |
 | hitid | O ID da entidade que foi atingida (se houver) |
 | Float:fX | A coordenada X onde a bala atingiu |

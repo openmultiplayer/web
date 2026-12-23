@@ -45,13 +45,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - Retorna true somente durante a animação de recarga real
-- A recarga é automática quando a munição do clipe acaba
+- A recarga é automática quando a munição do pente acaba
 - Use NPC_EnableReloading para controlar o comportamento de recarga
 
 ## Funções Relacionadas
 
 - [NPC_EnableReloading](NPC_EnableReloading): Habilitar/desabilitar recarregamento
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente
 - [NPC_GetWeaponReloadTime](NPC_GetWeaponReloadTime): Obtenha o tempo de recarga
 
 ## Callbacks Relacionadas

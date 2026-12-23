@@ -16,10 +16,9 @@ Hindi nag rereturn ang callback na ito.
 ## Examples
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("NPC spawned");
-    SendChat("Hello World. I'm a bot.");
     return 1;
 }
 ```

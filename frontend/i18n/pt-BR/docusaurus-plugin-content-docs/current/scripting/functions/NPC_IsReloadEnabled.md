@@ -44,8 +44,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- O recarregamento automático faz com que o NPCs seja recarregado automaticamente quando o clipe estiver vazio
-- NPCs sem recarga automática irá parar de gravar quando o clipe acabar
+- O recarregamento automático faz com que o NPCs seja recarregado automaticamente quando o pente estiver vazio
+- NPCs sem recarga automática vão parar de atirar quando o pente acabar
 - Isso afeta apenas a munição do pente, não a munição total
 - Use `NPC_EnableReloading` para alterar a configuração de recarga
 
@@ -53,8 +53,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_EnableReloading](NPC_EnableReloading): Ativar/desativar recarga automática
 - [NPC_IsReloading](NPC_IsReloading): Verifique se está recarregando no momento
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição de clipe
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição de clipe
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição de pente
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição de pente
 
 ## Callbacks Relacionadas
 

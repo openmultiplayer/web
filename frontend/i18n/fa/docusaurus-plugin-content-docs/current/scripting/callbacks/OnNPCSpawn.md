@@ -20,10 +20,9 @@ tags: ["npc"]
 </div>
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("NPC spawned");
-    SendChat("Hello World. I'm a bot.");
     return 1;
 }
 ```

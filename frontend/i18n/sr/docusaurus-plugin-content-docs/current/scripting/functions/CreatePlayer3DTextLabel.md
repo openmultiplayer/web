@@ -76,7 +76,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): Добија дистанцу на којој се приказује 3D текстуална ознака играча.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): Поставља дистанцу на којој се приказује 3D текстуална ознака играча.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): Добија виртуелни свет ID 3D текстуалне ознаке играча.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Поставља виртуелни свет ID 3D текстуалне ознаке играча.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): Добија линију вида 3D текстуалне ознаке играча.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): Поставља линију вида 3D текстуалне ознаке играча.
 - [Create3DTextLabel](Create3DTextLabel): Креира глобалну 3D текстуалну ознаку.

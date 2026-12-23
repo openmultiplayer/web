@@ -16,9 +16,9 @@ Obtém a posição do rótulo de texto 3D do jogador.
 | ------------------- | ---------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                        |
 | PlayerText3D:textid | O ID do rótulo de texto 3D do jogador para obter a posição.                 |
-| &Float:x | Uma variável flutuante na qual armazenar a coordenada X, passada por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar a coordenada Y, passada por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar a coordenada Z, passada por referência. |
+| &Float:x | Uma variável float na qual armazenar a coordenada X, passada por referência. |
+| &Float:y | Uma variável float na qual armazenar a coordenada Y, passada por referência. |
+| &Float:z | Uma variável float na qual armazenar a coordenada Z, passada por referência. |
 
 ## Retornos
 

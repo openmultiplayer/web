@@ -15,9 +15,9 @@ Retorna a rotação de um veículo como euler.
 | Nome | Descrição |
 | --------- | ------------------------------------------------------------------------- |
 | vehicleid | O ID do veículo do qual obter a rotação.                             |
-| &Float:x | Uma variável flutuante na qual armazenar o ângulo do eixo X, passado por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar o ângulo do eixo Y, passado por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar o ângulo Z como seis, passado por referência. |
+| &Float:x | Uma variável float na qual armazenar o ângulo do eixo X, passado por referência. |
+| &Float:y | Uma variável float na qual armazenar o ângulo do eixo Y, passado por referência. |
+| &Float:z | Uma variável float na qual armazenar o ângulo Z como seis, passado por referência. |
 
 ## Retornos
 

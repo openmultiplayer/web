@@ -35,4 +35,4 @@ A distância padrão é 70.0 unidades SA
 
 - [LimitGlobalChatRadius](LimitGlobalChatRadius): Limite a distância necessária entre os jogadores para ver o chat.
 - [ShowNameTags](ShowNameTags): Ativa ou desativa etiquetas de nome.
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o crachá de um determinado jogador.
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o name tag de um determinado jogador.

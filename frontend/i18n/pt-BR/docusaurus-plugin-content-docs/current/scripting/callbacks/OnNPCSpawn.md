@@ -16,10 +16,9 @@ Esta callback não lida com retornos.
 ## Exemplos
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("NPC foi spawnado!");
-    SendChat("Olá mundo! Eu sou um BOT.");
     return 1;
 }
 ```

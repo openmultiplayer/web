@@ -15,7 +15,7 @@ Obtém o tempo de recarga real (padrão) da arma NPC a partir dos dados do jogo.
 | Nome | Descrição |
 | -------- | ---------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para verificar |
+| weaponid | O ID da arma para verificar |
 
 ## Retornos
 

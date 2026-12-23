@@ -1589,5 +1589,25 @@ export const INTERIOR_CATEGORY_TRANSLATIONS: Record<string, Record<string, strin
     "Warehouses": "仓库",
     "Cutscene, Missions": "过场动画与任务场景",
     "Non-categorized": "未分类场景"
-  }
+  },
+  "pt-BR": {
+    "24/7's": "Lojas 24/7",
+    "Modding shops": "Lojas de mods",
+    "Casinos": "Cassinos",
+    "Clothing Shops": "Lojas de roupas",
+    "Restaurants, bars": "Restaurantes, bares",
+    "Barber, tattoo, sex shops": "Barbearias, tatuagem, sex shops",
+    "Burglary houses": "Casas para assalto",
+    "Ammunations": "Ammu-Nations",
+    "Safe houses": "Esconderijos",
+    "Girlfriend related": "Relacionados às namoradas",
+    "Departments": "Departamentos",
+    "Stadiums": "Estádios",
+    "Schools": "Escolas",
+    "GYMs": "Academias",
+    "Clubs, Brothels": "Clubes, bordéis",
+    "Warehouses": "Armazéns",
+    "Cutscene, Missions": "Cutscenes, missões",
+    "Non-categorized": "Não categorizado"
+  },
 };

@@ -33,7 +33,3 @@ public OnGameModeInit()
     return 1;
 }
 ```
-
-## 相关函数
-
-- [SetVehicleOccupiedTick](SetVehicleOccupiedTick): 设置载具的占用时间

@@ -53,4 +53,3 @@ public OnGameModeInit()
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): دریافت ID virtual world یه pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): نمایش یه pickup برای یه بازیکن خاص.
 - [HidePickupForPlayer](HidePickupForPlayer): مخفی کردن یه pickup برای یه بازیکن خاص.
-- [SetPickupForPlayer](SetPickupForPlayer): تنظیم model، نوع و موقعیت pickup برای یه بازیکن خاص.

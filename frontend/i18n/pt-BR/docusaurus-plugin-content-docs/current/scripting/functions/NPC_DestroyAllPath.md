@@ -40,7 +40,7 @@ public OnGameModeExit()
 ```
 ## Bom saber
 
-- Esta função destrói os caminhos ALL no servidor e os caminhos NPCs atualmente seguindo irão parar de se mover
+- Esta função destrói TODOS os caminhos no servidor, e os NPCs que estiverem seguindo caminhos vão parar de se mover
 - Todos os caminhos IDs tornam-se inválidos após esta função ser chamada
 - Isso é útil para limpeza durante o desligamento/reinicialização do modo de jogo
 

@@ -16,10 +16,9 @@ Deze callback behandelt geen returns.
 ## Voorbeelden
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("NPC spawned");
-    SendChat("Hello World. I'm a bot.");
     return 1;
 }
 ```

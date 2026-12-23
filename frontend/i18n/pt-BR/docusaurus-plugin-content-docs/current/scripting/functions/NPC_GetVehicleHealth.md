@@ -18,7 +18,7 @@ Obtém a integridade do veículo de um NPC.
 
 ## Retornos
 
-Retorna a integridade do veículo como um valor flutuante ou 0.0 se NPC não estiver em um veículo.
+Retorna a integridade do veículo como um valor float ou 0.0 se NPC não estiver em um veículo.
 
 ## Exemplos
 
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_SetVehicleHealth](NPC_SetVehicleHealth): Definir a integridade do veículo
 - [NPC_GetVehicle](NPC_GetVehicle): Obtenha o veículo atual de NPC
-- [NPC_GetVehicleID](NPC_GetVehicleID): Obtenha o veículo ID
+- [NPC_GetVehicleID](NPC_GetVehicleID): Obtenha o ID do veículo
 - [NPC_PutInVehicle](NPC_PutInVehicle): Coloque NPC no veículo
 
 ## Callbacks Relacionadas

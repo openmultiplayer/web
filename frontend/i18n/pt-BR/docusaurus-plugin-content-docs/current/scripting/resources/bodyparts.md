@@ -13,7 +13,7 @@ Para ser usado com [OnPlayerGiveDamage](../callbacks/OnPlayerGiveDamage), [OnPla
 | 5   | Braço esquerdo  |
 | 6   | Braço direito   |
 | 7   | Perna esquerda  |
-| 8   | Pena direita    |
+| 8   | Perna direita    |
 | 9   | Cabeça          |
 
 :::note

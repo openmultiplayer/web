@@ -17,7 +17,7 @@ Obtém o ID do modelo de um objeto ([CreateObject](CreateObject)).
 
 ## Retorno
 
-O modelo ID do objeto. **-1** se o objeto não existir.
+O ID do modelo do objeto. **-1** se o objeto não existir.
 
 ## Exemplos
 
@@ -28,4 +28,4 @@ new modelid = GetObjectModel(objectid);
 
 ## Funções Relacionadas
 
-- [GetPlayerObjectModel](GetPlayerObjectModel): Obtém o modelo ID de um objeto de jogador (player-object).
+- [GetPlayerObjectModel](GetPlayerObjectModel): Obtém o ID do modelo de um objeto de jogador (player-object).

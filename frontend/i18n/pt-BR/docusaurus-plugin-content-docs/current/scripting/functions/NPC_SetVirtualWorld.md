@@ -15,7 +15,7 @@ Define o mundo virtual de um NPC, controlando quais jogadores podem ver e intera
 | Nome | Descrição |
 | ----- | ---------------------------- |
 | npcid | O ID do NPC.           |
-| vw | O mundo virtual ID para definir. |
+| vw | O ID do mundo virtual para definir. |
 
 ## Retornos
 

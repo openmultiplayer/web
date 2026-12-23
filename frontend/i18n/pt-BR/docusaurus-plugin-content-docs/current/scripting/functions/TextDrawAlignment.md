@@ -1,14 +1,14 @@
 ---
 title: TextDrawAlignment
 sidebar_label: TextDrawAlignment
-description: "Defina o alinhamento do texto em um desenho de texto."
+description: "Defina o alinhamento do texto em um textdraw."
 tags: ["textdraw"]
 ---
 
 
 ## Descrição
 
-Defina o alinhamento do texto em um desenho de texto.
+Defina o alinhamento do texto em um textdraw.
 
 | Parameter                 | Descrição                                                               |
 | ------------------------- | ----------------------------------------------------------------------- |
@@ -41,14 +41,14 @@ public OnGameModeInit()
 
 :::note
 
-- Para alinhamento TEXT_DRAW_ALIGN_CENTER (centro), os valores x e y de TextSize precisam ser trocados, consulte as notas em [TextDrawTextSize](TextDrawTextSize), também a coordenada de posição se torna a posição do centro do desenho de texto e não das bordas esquerda/superior.
+- Para alinhamento TEXT_DRAW_ALIGN_CENTER (centro), os valores x e y de TextSize precisam ser trocados, consulte as notas em [TextDrawTextSize](TextDrawTextSize), também a coordenada de posição se torna a posição do centro do textdraw e não das bordas esquerda/superior.
 - Caso o textdraw já esteja sendo mostrado, ele deve ser mostrado novamente ([TextDrawShowForAll](TextDrawShowForAll)/[TextDrawShowForPlayer](TextDrawShowForPlayer)) para mostrar as alterações desta função.
 
 :::
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawGetAlignment](TextDrawGetAlignment): Obtém o alinhamento do texto de um textdraw.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -56,10 +56,10 @@ public OnGameModeInit()
 - [TextDrawBackgroundColor](TextDrawBackgroundColor): Defina a cor de fundo de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

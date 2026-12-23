@@ -1,7 +1,7 @@
 ---
 title: NPC_GetSkin
 sidebar_label: NPC_GetSkin
-description: "Obtém o skin/modelo ID de um NPC."
+description: "Obtém o ID da skin/do modelo de um NPC."
 tags: ["npc", "skin", "model"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "skin", "model"]
 
 ## Descrição
 
-Obtém o skin/modelo ID de um NPC.
+Obtém o ID da skin/do modelo de um NPC.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,7 +18,7 @@ Obtém o skin/modelo ID de um NPC.
 
 ## Retornos
 
-Retorna o skin/modelo ID do NPC ou -1 se for inválido.
+Retorna o ID da skin/do modelo do NPC ou -1 se for inválido.
 
 ## Exemplos
 

@@ -30,4 +30,3 @@ Set3DTextLabelVirtualWorld(gMyLabel, 60);
 ## توابع مرتبط
 
 - [Get3DTextLabelVirtualWorld](Get3DTextLabelVirtualWorld): گرفتن virtual world id ای 3D text label.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): تنظیم virtual world id ای player 3D text label.

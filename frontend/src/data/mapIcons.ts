@@ -555,5 +555,229 @@ export const MAP_ICON_TRANSLATIONS: Record<string, Record<string, MapIconTransla
     "63": {
       "name": "喷漆店"
     }
-  }
+  },
+  "pt-BR": {
+    "0": {
+      "name": "Quadrado/Triângulo Colorido (Dinâmico)",
+      "notes": "Pode ser usado em qualquer cor. Usado para objetivos de jogador único. Exibido como triângulo quando o marcador não está no mesmo nível do solo com um jogador"
+    },
+    "1": {
+      "name": "Quadrado Branco",
+      "notes": "2 vezes maior que ID 0 e sem borda"
+    },
+    "2": {
+      "name": "Posição do jogador",
+      "notes": "Será usado no minimapa por padrão"
+    },
+    "3": {
+      "name": "Jogador (mapa do menu)",
+      "notes": "Sua posição no mapa grande no menu de pausa"
+    },
+    "4": {
+      "name": "Norte",
+      "notes": "Aparece sempre no radar em direção ao norte"
+    },
+    "5": {
+      "name": "Pátio Aéreo"
+    },
+    "7": {
+      "name": "Barbearia"
+    },
+    "9": {
+      "name": "Estaleiro"
+    },
+    "11": {
+      "name": "Pedreira"
+    },
+    "17": {
+      "name": "Lanchonete"
+    },
+    "19": {
+      "name": "Ataque inimigo"
+    },
+    "20": {
+      "name": "Fogo"
+    },
+    "21": {
+      "name": "Namorada"
+    },
+    "22": {
+      "name": "Hospital"
+    },
+    "27": {
+      "name": "Oficina de modificação"
+    },
+    "30": {
+      "name": "Polícia"
+    },
+    "31": {
+      "name": "Imóvel à venda",
+      "notes": "Um imóvel que você pode comprar gratuitamente"
+    },
+    "32": {
+      "name": "Imóvel não à venda",
+      "notes": "Um imóvel que não está disponível para compra"
+    },
+    "33": {
+      "name": "Corrida"
+    },
+    "35": {
+      "name": "Casa de salvamento",
+      "notes": "Usado para esconderijos onde você salva o jogo no modo singleplayer"
+    },
+    "36": {
+      "name": "Escola"
+    },
+    "37": {
+      "name": "Mistério"
+    },
+    "39": {
+      "name": "Tatuagem"
+    },
+    "41": {
+      "name": "Ponto de referência",
+      "notes": "Pode ser colocado pelos jogadores no mapa do menu de pausa clicando com o botão direito ([OnPlayerClickMap](../callbacks/OnPlayerClickMap))"
+    },
+    "42": {
+      "name": "Fazenda do Toreno"
+    },
+    "43": {
+      "name": "Tríades"
+    },
+    "44": {
+      "name": "Cassino das Tríades"
+    },
+    "45": {
+      "name": "Loja de roupas"
+    },
+    "48": {
+      "name": "Encontro na discoteca"
+    },
+    "49": {
+      "name": "Encontro no bar"
+    },
+    "50": {
+      "name": "Restaurante"
+    },
+    "51": {
+      "name": "Transporte rodoviário"
+    },
+    "52": {
+      "name": "Roubo",
+      "notes": "Frequentemente usado para bancos"
+    },
+    "53": {
+      "name": "Torneio de Corrida"
+    },
+    "54": {
+      "name": "Academia"
+    },
+    "55": {
+      "name": "Pátio de veículos apreendidos"
+    },
+    "56": {
+      "name": "Luz"
+    },
+    "57": {
+      "name": "Pista aérea mais próxima"
+    }
+  },
+  "id": {
+    "0": {
+      "name": "Kotak/Segitiga Berwarna (Dinamis)"
+    },
+    "1": {
+      "name": "Kotak Putih"
+    },
+    "2": {
+      "name": "Posisi Pemain"
+    },
+    "4": {
+      "name": "Utara (North)"
+    },
+    "7": {
+      "name": "Tempat cukur (Barber)"
+    },
+    "11": {
+      "name": "Penambangan (Quarry)"
+    },
+    "17": {
+      "name": "Tempat Makan"
+    },
+    "19": {
+      "name": "Serangan Musuh"
+    },
+    "20": {
+      "name": "Pemadam Kebakaran"
+    },
+    "21": {
+      "name": "Pacar"
+    },
+    "22": {
+      "name": "Rumah Sakit"
+    },
+    "27": {
+      "name": "Mod garage"
+    },
+    "30": {
+      "name": "Polisi"
+    },
+    "31": {
+      "name": "Properti (Hijau)"
+    },
+    "32": {
+      "name": "Properti (Merah)"
+    },
+    "33": {
+      "name": "Balapan"
+    },
+    "35": {
+      "name": "Save Game"
+    },
+    "36": {
+      "name": "Sekolah Mengemudi"
+    },
+    "37": {
+      "name": "Tidak diketahui"
+    },
+    "41": {
+      "name": "Titik Jalan"
+    },
+    "42": {
+      "name": "Toreno"
+    },
+    "44": {
+      "name": "Kasino Triads"
+    },
+    "45": {
+      "name": "Pakaian"
+    },
+    "48": {
+      "name": "Club"
+    },
+    "49": {
+      "name": "Bar"
+    },
+    "50": {
+      "name": "Restoran"
+    },
+    "51": {
+      "name": "Truk"
+    },
+    "52": {
+      "name": "Perampokan"
+    },
+    "53": {
+      "name": "Balapan"
+    },
+    "55": {
+      "name": "Mobil"
+    },
+    "56": {
+      "name": "Lampu"
+    },
+    "57": {
+      "name": "Bandara terdekat"
+    }
+  },
 };

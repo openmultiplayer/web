@@ -1,14 +1,14 @@
 ---
 title: floatlog
 sidebar_label: floatlog
-description: "Esta função permite obter o logaritmo de um valor flutuante."
+description: "Esta função permite obter o logaritmo de um valor float."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-Esta função permite obter o [logaritmo](https://en.wikipedia.org/wiki/Logarithm) de um valor flutuante.
+Esta função permite obter o [logaritmo](https://en.wikipedia.org/wiki/Logarithm) de um valor float.
 
 | Nome        | Descrição                          |
 | ----------- | ---------------------------------- |
@@ -17,7 +17,7 @@ Esta função permite obter o [logaritmo](https://en.wikipedia.org/wiki/Logarith
 
 ## Retornos
 
-O logaritmo como um valor flutuante.
+O logaritmo como um valor float.
 
 ## Exemplos
 

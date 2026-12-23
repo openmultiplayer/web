@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_MoveToPlayer](NPC_MoveToPlayer): Faça NPC se mover em direção a um jogador
 - [NPC_IsMoving](NPC_IsMoving): Verifique se NPC está se movendo
 - [NPC_StopMove](NPC_StopMove): Parar o movimento NPC
-- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): Obtenha o jogador ID para o qual NPC está se movendo
+- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): Obtenha o ID do jogador para o qual NPC está se movendo
 
 ## Callbacks Relacionadas
 

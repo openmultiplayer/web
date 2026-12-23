@@ -1,7 +1,7 @@
 ---
 title: NPC_SetWeaponClipSize
 sidebar_label: NPC_SetWeaponClipSize
-description: "Define o tamanho do clipe para uma arma NPC."
+description: "Define o tamanho do pente para uma arma NPC."
 tags: ["npc", "weapon", "ammo"]
 ---
 
@@ -10,13 +10,13 @@ tags: ["npc", "weapon", "ammo"]
 
 ## Descrição
 
-Define o tamanho do clipe para a arma atual de um NPC.
+Define o tamanho do pente para a arma atual de um NPC.
 
 | Nome | Descrição |
 | ------ | -------------------- |
 | npcid | O ID do NPC |
-| weapon | A arma ID para definir |
-| size | O novo tamanho do clipe |
+| weapon | O ID da arma para definir |
+| size | O novo tamanho do pente |
 
 ## Retornos
 
@@ -49,13 +49,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - O NPC deve ter uma arma para que esta função funcione
-- O tamanho do clipe afeta a quantidade de munição que o NPC pode disparar antes de precisar recarregar
-- Diferentes armas têm diferentes tamanhos de clipes padrão
+- O tamanho do pente afeta a quantidade de munição que o NPC pode disparar antes de precisar recarregar
+- Diferentes armas têm diferentes tamanhos de pente padrão
 
 ## Funções Relacionadas
 
-- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho do clipe da arma
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição de clipe atual
+- [NPC_GetWeaponClipSize](NPC_GetWeaponClipSize): Obtenha o tamanho do pente da arma
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição de pente atual
 - [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição atual
 - [NPC_SetWeapon](NPC_SetWeapon): Definir arma NPC
 

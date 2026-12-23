@@ -57,7 +57,7 @@ Use isto para iterar todos os NPCs no servidor.
 ## Funções Relacionadas
 
 - [NPC_Create](NPC_Create): Crie um novo NPC.
-- [NPC_IsValid](NPC_IsValid): Verifique se um NPC ID é válido.
+- [NPC_IsValid](NPC_IsValid): Verifique se um ID de NPC é válido.
 - [NPC_Destroy](NPC_Destroy): Destrua um NPC.
 
 ## Callbacks Relacionadas

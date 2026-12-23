@@ -32,7 +32,7 @@ RemovePlayerWeapon(playerid, WEAPON_DEAGLE); // Remova a Desert-Eagle do jogador
 
 - [GivePlayerWeapon](GivePlayerWeapon): Dê uma arma ao jogador.
 - [ResetPlayerWeapons](ResetPlayerWeapons): Remove todas as armas de um jogador.
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define a arma armada de um jogador.
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define qual arma o jogador está empunhando.
 - [GetPlayerWeapon](GetPlayerWeapon): Verifique qual arma o jogador está segurando no momento.
 
 ## Recursos relacionados

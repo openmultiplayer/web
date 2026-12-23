@@ -8,7 +8,7 @@ tags: ["timer"]
 
 ## Descrição
 
-Define um cronômetro para chamar uma função após o intervalo especificado. Esta variante ('Ex') pode passar parâmetros (como um jogador ID) para a função.
+Define um cronômetro para chamar uma função após o intervalo especificado. Esta variante ('Ex') pode passar parâmetros (como um ID de jogador) para a função.
 
 | Nome                 | Descrição                                                                                                                                                           |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

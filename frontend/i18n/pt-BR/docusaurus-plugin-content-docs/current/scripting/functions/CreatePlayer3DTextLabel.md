@@ -76,7 +76,6 @@ Se `text[]` estiver vazio, o servidor/clientes próximos ao texto podem crashar!
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): Obtém a distância de desenho do rótulo de texto 3D do jogador.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): Define a distância de desenho do rótulo de texto 3D do jogador.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): Obtém o ID do mundo virtual do rótulo de texto 3D do jogador.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Define o ID do mundo virtual do rótulo de texto 3D do jogador.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): Obtém a linha de visão do rótulo de texto 3D do jogador.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): Define a linha de visão do rótulo de texto 3D do jogador.
 - [Create3DTextLabel](Create3DTextLabel): Cria um rótulo de texto 3D global.

@@ -16,7 +16,7 @@ Coloca um NPC em um veículo em um assento específico.
 | --------- | ----------------------------- |
 | npcid | O ID do NPC |
 | vehicleid | O ID do veículo |
-| seatid | O assento ID para colocar o NPC |
+| seatid | O ID do assento para colocar o NPC |
 
 ## Retornos
 

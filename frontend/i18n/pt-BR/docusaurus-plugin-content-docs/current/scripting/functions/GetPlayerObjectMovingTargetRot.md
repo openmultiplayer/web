@@ -16,9 +16,9 @@ Obtenha a rotação do alvo do movimento de um objeto do jogador.
 | ---------------- | --------------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                             |
 | objectid | O ID do objeto do jogador do qual obter a rotação do alvo de movimento.                   |
-| &Float:rotationX | Uma variável flutuante na qual armazenar a coordenada rotaçãoX, passada por referência. |
-| &Float:rotationY | Uma variável flutuante na qual armazenar a coordenada de rotaçãoY, passada por referência. |
-| &Float:rotationZ | Uma variável flutuante na qual armazenar a coordenada rotaçãoZ, passada por referência. |
+| &Float:rotationX | Uma variável float na qual armazenar a coordenada rotaçãoX, passada por referência. |
+| &Float:rotationY | Uma variável float na qual armazenar a coordenada de rotaçãoY, passada por referência. |
+| &Float:rotationZ | Uma variável float na qual armazenar a coordenada rotaçãoZ, passada por referência. |
 
 ## Retornos
 

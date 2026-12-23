@@ -15,7 +15,7 @@ Define o tempo de recarga para uma arma específica de um NPC.
 | Nome | Descrição |
 | -------- | ------------------------------------ |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para definir o tempo de recarga |
+| weaponid | O ID da arma para definir o tempo de recarga |
 | time | O tempo de recarga em milissegundos |
 
 ## Retornos

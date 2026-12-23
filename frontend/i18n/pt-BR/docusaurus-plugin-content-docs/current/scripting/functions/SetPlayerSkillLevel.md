@@ -43,7 +43,7 @@ O parâmetro de **habilidade** não é o ID da arma; é o tipo de habilidade. Cl
 ## Funções Relacionadas
 
 - [GetPlayerSkillLevel](GetPlayerSkillLevel): Obtenha o nível de habilidade do jogador de um determinado tipo de arma.
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define a arma armada de um jogador.
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define qual arma o jogador está empunhando.
 - [GivePlayerWeapon](GivePlayerWeapon): Dê uma arma ao jogador.
 
 ## Informações relacionadas

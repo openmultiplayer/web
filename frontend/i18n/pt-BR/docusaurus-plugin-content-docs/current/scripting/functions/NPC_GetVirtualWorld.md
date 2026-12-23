@@ -18,7 +18,7 @@ Obtém o mundo virtual em que um NPC está.
 
 ## Retornos
 
-Retorna o mundo virtual ID ou 0 em caso de erro.
+Retorna o ID do mundo virtual ou 0 em caso de erro.
 
 ## Exemplos
 

@@ -16,10 +16,9 @@ Ce rappel ne gère pas les retours.
 ## Exemples
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("PNJ apparu");
-    SendChat("Bonjour tout le monde. Je suis un bot.");
     return 1;
 }
 ```

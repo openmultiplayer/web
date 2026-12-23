@@ -15,10 +15,10 @@ Obtém a rotação e o zoom de um textdraw de visualização de modelo 3D.
 | Nome | Descrição |
 | ---------------- | ------------------------------------------------------------------------------- |
 | Text:textid | O ID do textdraw para obter rotação e zoom.                             |
-| &Float:rotationX | Uma variável flutuante na qual armazenar a coordenada de rotaçãoX, passada por referência. |
-| &Float:rotationY | Uma variável flutuante na qual armazenar a coordenada de rotaçãoY, passada por referência. |
-| &Float:rotationZ | Uma variável flutuante na qual armazenar a coordenada de rotaçãoZ, passada por referência. |
-| &Float:zoom | Uma variável flutuante na qual armazenar o valor de zoom, passada por referência.           |
+| &Float:rotationX | Uma variável float na qual armazenar a coordenada de rotaçãoX, passada por referência. |
+| &Float:rotationY | Uma variável float na qual armazenar a coordenada de rotaçãoY, passada por referência. |
+| &Float:rotationZ | Uma variável float na qual armazenar a coordenada de rotaçãoZ, passada por referência. |
+| &Float:zoom | Uma variável float na qual armazenar o valor de zoom, passada por referência.           |
 
 ## Retornos
 
@@ -50,10 +50,10 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Define a rotação e o zoom de um desenho de texto de visualização de modelo 3D.
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização do desenho de texto do jogador 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Define a rotação e o zoom de um textdraw com visualização de modelo 3D.
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um player-textdraw.
 - [TextDrawSetPreviewModel](TextDrawSetPreviewModel): Defina o modelo de visualização 3D de um textdraw.
-- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização de desenho de texto 3D.
+- [TextDrawSetPreviewVehCol](TextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização 3D de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 
 ## Callbacks Relacionadas

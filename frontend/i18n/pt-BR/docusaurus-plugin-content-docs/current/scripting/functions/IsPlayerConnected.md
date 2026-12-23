@@ -1,14 +1,14 @@
 ---
 title: IsPlayerConnected
 sidebar_label: IsPlayerConnected
-description: "Verifica se um jogador está conectado (se um ID for capturado por um jogador conectado)."
+description: "Verifica se um jogador está conectado (se um ID está sendo usado por um jogador conectado)."
 tags: ["player"]
 ---
 
 
 ## Descrição
 
-Verifica se um jogador está conectado (se um ID for capturado por um jogador conectado).
+Verifica se um jogador está conectado (se um ID está sendo usado por um jogador conectado).
 
 | Nome | Descrição |
 | -------- | ------------------------------ |

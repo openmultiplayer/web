@@ -16,7 +16,7 @@ Converte uma string em um float.
 
 ## Retornos
 
-O valor flutuante solicitado.
+O valor float solicitado.
 
 ## Exemplos
 

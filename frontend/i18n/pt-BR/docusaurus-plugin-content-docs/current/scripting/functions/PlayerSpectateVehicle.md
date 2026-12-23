@@ -18,7 +18,7 @@ Define um jogador para assistir outro veículo. A câmera deles será acoplada a
 
 ## Retornos
 
-**true** – A função foi executada com sucesso. Observe que o sucesso é relatado se o jogador não estiver no modo espectador ([TogglePlayerSpectating](TogglePlayerSpectating)), mas nada acontecerá. TogglePlayerSpectating MUST seja usado primeiro.
+**true** – A função foi executada com sucesso. Observe que o sucesso é relatado se o jogador não estiver no modo espectador ([TogglePlayerSpectating](TogglePlayerSpectating)), mas nada acontecerá. TogglePlayerSpectating DEVE ser usado primeiro.
 
 **false** - Falha na execução da função. O jogador, o veículo ou ambos não existem.
 
@@ -41,7 +41,7 @@ PlayerSpectateVehicle(playerid, vehicleid);
 
 - [PlayerSpectatePlayer](PlayerSpectatePlayer): Espectar um jogador.
 - [TogglePlayerSpectating](TogglePlayerSpectating): Iniciar ou parar de assistir.
-- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo.
 - [GetPlayerSpectateType](GetPlayerSpectateType): Obtém o tipo de espectador do jogador.
 
 ## Recursos relacionados

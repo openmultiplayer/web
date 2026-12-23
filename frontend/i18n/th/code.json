@@ -1433,5 +1433,109 @@
   "skins.additionalHint": {
     "message": "เพิ่มใน SA-MP 0.3.7 RC3 ไคลเอนต์รุ่นเก่าไม่มี",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.copied": {
+    "message": "คัดลอกแล้ว",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "คัดลอก ID",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "คัดลอกโค้ด",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "ไม่พบรายการที่ตรงกัน ลองคำอื่นหรือแสดงทุกหมวดหมู่",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "สล็อต {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "โมเดล {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "แม็กกาซีน {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "ไอคอนการตาย",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "ค้นหาด้วยชื่อ ID หรือค่าคงที่ WEAPON_",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "ค้นหาอาวุธ",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} จาก {total} อาวุธและสาเหตุการตาย",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "ค้นหาด้วยชื่อหรือ ID ของ interior",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "ค้นหา interior",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} จาก {total} interior",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "ทำให้เกมแครชเมื่อดูแผนที่ขณะเปิดคำอธิบายสัญลักษณ์",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "ค้นหาด้วยชื่อหรือ ID",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "ค้นหาไอคอนแผนที่",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} จาก {total} ไอคอนแผนที่",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "ค้นหาด้วยชื่อหรือ ID โมเดล",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "ค้นหา pickup",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} จาก {total} โมเดล pickup",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "ดูตัวอย่าง",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "ไลบรารีทั้งหมด",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "ค้นหาด้วยไลบรารี ชื่อ คำอธิบาย หรือดัชนี",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "ค้นหาแอนิเมชัน",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} จาก {total} แอนิเมชัน",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

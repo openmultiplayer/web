@@ -14,7 +14,7 @@ O componente é legal no modelo do veículo?
 
 | Nome | Descrição |
 | ---------------------------------------- | ----------------------------- |
-| [modelid](../resources/vehicleid) | Modelo do veículo ID |
+| [modelid](../resources/vehicleid) | ID do modelo do veículo |
 | [component](../resources/carcomponentid) | ID do componente a ser verificado. |
 
 ## Retornos

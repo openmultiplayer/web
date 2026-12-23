@@ -16,7 +16,7 @@ Esse callback é chamado quando um NPC morre.
 | ------------- | -------------------------------------------------------------------- |
 | npcid         | O ID do NPC que morreu                                               |
 | killerid      | O ID do jogador/NPC que matou o NPC (ou INVALID_PLAYER_ID se nenhum) |
-| WEAPON:reason | O motivo da morte (arma ID ou causa da morte)                        |
+| WEAPON:reason | O motivo da morte (ID da arma ou causa da morte)                        |
 
 ## Retornos
 
@@ -53,7 +53,7 @@ public OnNPCDeath(npcid, killerid, WEAPON:reason)
 ## Bom saber
 
 - O parâmetro `killerid` será `INVALID_PLAYER_ID` se a morte do NPC não tiver sido causada por um jogador
-- O parâmetro `reason` contém a arma ID que causou a morte (255 por causas desconhecidas/outras)
+- O parâmetro `reason` contém o ID da arma que causou a morte (255 por causas desconhecidas/outras)
 
 ## Funções Relacionadas
 

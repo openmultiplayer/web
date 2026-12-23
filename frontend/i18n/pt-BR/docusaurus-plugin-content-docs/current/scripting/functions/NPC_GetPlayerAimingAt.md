@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna o jogador ID se o NPC estiver mirando usando [NPC_AimAtPlayer](NPC_AimAtPlayer)
+- Retorna o ID do jogador se o NPC estiver mirando usando [NPC_AimAtPlayer](NPC_AimAtPlayer)
 - Retorna `INVALID_PLAYER_ID` se NPC não estiver mirando em nenhum jogador
 
 ## Funções Relacionadas

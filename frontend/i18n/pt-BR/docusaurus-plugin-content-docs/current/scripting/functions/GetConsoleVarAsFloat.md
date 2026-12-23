@@ -1,14 +1,14 @@
 ---
 title: GetConsoleVarAsFloat
 sidebar_label: GetConsoleVarAsFloat
-description: "Obtenha o valor flutuante de uma variável de console."
+description: "Obtenha o valor float de uma variável de console."
 tags: ["server", "console variable"]
 ---
 
 
 ## Descrição
 
-Obtenha o valor flutuante de uma variável de console.
+Obtenha o valor float de uma variável de console.
 
 | Nome         | Descrição                                       |
 | ------------ | ----------------------------------------------- |

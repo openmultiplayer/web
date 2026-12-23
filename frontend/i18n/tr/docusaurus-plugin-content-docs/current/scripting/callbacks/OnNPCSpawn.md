@@ -16,10 +16,9 @@ Bu geri çağırma dönüşleri ele almaz.
 ## Örnek
 
 ```pawn
-public OnNPCSpawn()
+public OnNPCSpawn(npcid)
 {
     print("NPC doğdu");
-    SendChat("Merhaba Dünya. Ben bir botum.");
     return 1;
 }
 ```

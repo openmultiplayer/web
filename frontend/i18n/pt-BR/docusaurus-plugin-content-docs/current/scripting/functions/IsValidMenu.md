@@ -1,14 +1,14 @@
 ---
 title: IsValidMenu
 sidebar_label: IsValidMenu
-description: "Verifica se um menu ID é válido."
+description: "Verifica se um ID de menu é válido."
 tags: ["menu"]
 ---
 
 
 ## Descrição
 
-Verifica se um menu ID é válido.
+Verifica se um ID de menu é válido.
 
 | Nome | Descrição |
 | ----------- | ---------------------------- |

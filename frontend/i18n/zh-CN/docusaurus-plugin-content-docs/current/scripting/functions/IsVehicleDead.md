@@ -35,7 +35,3 @@ else
     // 载具未损毁
 }
 ```
-
-## 相关函数
-
-- [SetVehicleDead](SetVehicleDead): 设置载具损毁状态

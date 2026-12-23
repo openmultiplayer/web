@@ -17,7 +17,7 @@ Subtrai um float de outro. Observe que esta função não tem uso real, pois pod
 
 ## Retornos
 
-A diferença dos dois carros alegóricos fornecidos.
+A diferença dos dois floats fornecidos.
 
 ## Exemplos
 
@@ -32,6 +32,6 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [floatadd](floatadd): Adiciona dois carros alegóricos.
-- [floatmul](floatmul): Multiplica dois carros alegóricos.
+- [floatadd](floatadd): Soma dois floats.
+- [floatmul](floatmul): Multiplica dois floats.
 - [floatdiv](floatdiv): Divide um float por outro.

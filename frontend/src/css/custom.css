@@ -392,6 +392,7 @@ html {
 .footer__link-item {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   gap: 0.4rem;
 }
 
@@ -412,11 +413,19 @@ html {
   transform: translate(2px, -2px);
 }
 
-@media (max-width: 900px) {
+/* The four columns don't fit beside the wordmark here. Overflowing made the page wider
+   than the viewport on phones in desktop mode, which then mixed the two layouts. */
+@media (max-width: 1100px) {
   .omp-footer {
-    gap: 1.5rem 2rem;
+    grid-template-columns: minmax(0, 1fr);
   }
 
+  .omp-footer-links .footer__links {
+    justify-content: start;
+  }
+}
+
+@media (max-width: 900px) {
   .omp-footer-links .footer__links {
     gap: 1rem 1.75rem;
   }

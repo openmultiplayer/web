@@ -50,4 +50,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Recursos relacionados
 
-- [Pele IDs](../resources/skins)
+- [IDs de skins](../resources/skins)
