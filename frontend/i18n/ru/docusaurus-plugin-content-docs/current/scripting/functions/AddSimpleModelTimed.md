@@ -55,5 +55,8 @@ public OnGameModeInit()
 
 ## Связанные функции
 
-- [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Вызывается когда игрок закончил скачивание сторонних файлов.
 - [AddSimpleModel](AddSimpleModel): Добавляет стороннюю модель объекта для скачивания.
+
+## Связанные автовызываемые функции
+
+- [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Вызывается когда игрок закончил скачивание сторонних файлов.

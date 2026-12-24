@@ -31,6 +31,9 @@ SetPlayerInterior(playerid, 0);
 
 - [GetPlayerInterior](GetPlayerInterior): 获取玩家当前室内场景
 - [LinkVehicleToInterior](LinkVehicleToInterior): 更改载具显示所在的室内场景
+
+## 相关回调
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): 当玩家切换室内场景时触发
 
 ## 相关资源

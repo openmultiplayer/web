@@ -40,4 +40,7 @@ Esta função não funciona na atual versão do SA:MP!
 
 - [SetPlayerInterior](SetPlayerInterior): Define o interior de um jogador.
 - [GetPlayerInterior](GetPlayerInterior): Obtém o atual interior de um jogador.
+
+## Callbacks Relacionadas
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): É chamado quando um jogador muda de interior.

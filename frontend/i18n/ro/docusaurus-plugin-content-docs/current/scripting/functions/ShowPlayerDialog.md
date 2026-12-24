@@ -77,4 +77,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy We
 ## Funcții Asociate
 
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Arată un textdraw unui jucător.
+
+## Callback-uri similare
+
 - [OnDialogResponse](../callbacks/OnDialogResponse): Apelat atunci când un jucător răspunde unui dialog.

@@ -57,5 +57,8 @@ There is a limit of 12 items per menu, and a limit of 128 menus in total.
 - [DestroyMenu](DestroyMenu): Menüyü silme.
 - [ShowMenuForPlayer](ShowMenuForPlayer): Menüyü oyuncu gösterme.
 - [HideMenuForPlayer](HideMenuForPlayer): Menüyü oyuncu için gizleme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Fonksiyon, bir oyuncu menü içerisinde bir satır seçtiğinde çağrılır.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Fonksiyon, oyuncu menüden çıkış yaptığında çağrılır.

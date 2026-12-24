@@ -51,4 +51,7 @@ Ta funkcja nie zwraca ID pickupu, którego możesz użyć na przykład w OnPlaye
 
 - [CreatePickup](CreatePickup): Tworzy pickup.
 - [DestroyPickup](DestroyPickup): Kasuje pickup.
+
+## Powiązane callbacki
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Wywoływane, gdy gracz podnosi pickup.

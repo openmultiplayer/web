@@ -54,5 +54,8 @@ Vozovi se mogu dodati samo sa [AddStaticVehicle](AddStaticVehicle) i [AddStaticV
 - [AddStaticVehicle](AddStaticVehicle): Dodaj statično vozilo.
 - [AddStaticVehicleEx](AddStaticVehicleEx): Dodaj statično vozilo sa prilagođenim vremenom respawnovanja.
 - [GetVehicleParamsSirenState](GetVehicleParamsSirenState): Provjeri da li je sirena vozila upaljena ili ugašena.
+
+## Srodne Callbacks
+
 - [OnVehicleSpawn](../callbacks/OnVehicleSpawn): Pozvano kada se vozilo respawnuje.
 - [OnVehicleSirenStateChange](../callbacks/OnVehicleSirenStateChange): Pozvano kada se sirena vozila upali ili ugasi.

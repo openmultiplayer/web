@@ -55,5 +55,8 @@ Se blochează la trecerea unui ID de meniu nevalid.
 - [CreateMenu](CreateMenu): Creați un meniu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Setați antetul pentru una dintre coloanele dintr-un meniu.
 - [DestroyMenu](DestroyMenu): Distrugeți un meniu.
+
+## Callback-uri similare
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Apelat atunci când un jucător a selectat un rând dintr-un meniu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Apelat când un jucător iese din meniu.

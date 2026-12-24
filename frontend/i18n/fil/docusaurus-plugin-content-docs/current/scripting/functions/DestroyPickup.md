@@ -30,4 +30,7 @@ DestroyPickup(pickup_armour);
 ## Related Functions
 
 - [CreatePickup](CreatePickup): Gumawa ng pickup.
+
+## Related Callbacks
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Tinatawag kapag may player na kumuha ng pickup.

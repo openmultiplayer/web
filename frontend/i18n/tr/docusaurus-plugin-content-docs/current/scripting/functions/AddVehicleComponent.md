@@ -58,5 +58,8 @@ Yanlış modifikasyon ID'si kullanmak bölgedeki oyuncuların oyununun çökmesi
 - [RemoveVehicleComponent](RemoveVehicleComponent): Araçtan bir modifikasyon silin.
 - [GetVehicleComponentInSlot](GetVehicleComponentInSlot): Slottaki araç modifikasyonunu öğrenin.
 - [GetVehicleComponentType](GetVehicleComponentType): Aracın modifikasyon tipini öğrenin.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnVehicleMod](../callbacks/OnVehicleMod): Bu callback araç modifiye edildiğinde çağrılır.
 - [OnEnterExitModShop](../callbacks/OnEnterExitModShop): Bu callback bir araç modifiye noktasına girdiğinde/çıktığında çağrılır.

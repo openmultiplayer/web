@@ -38,5 +38,8 @@ Retorna o menu anterior quando nenhum é mostrado.
 - [CreateMenu](CreateMenu): Cria um menu.
 - [DestroyMenu](DestroyMenu): Destrói um menu.
 - [AddMenuItem](AddMenuItem): Adiciona um item a um menu.
+
+## Callbacks Relacionadas
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): É chamado quando o jogador seleciona uma linha de um menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): É chamado quando um jogador sai de um menu.

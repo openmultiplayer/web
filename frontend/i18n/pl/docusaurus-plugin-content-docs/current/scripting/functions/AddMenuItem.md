@@ -55,5 +55,8 @@ Podanie nieprawidłowego ID menu powoduje crash.
 - [CreateMenu](CreateMenu): Tworzy menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Ustawia nagłówek dla jednej z kolumn w menu.
 - [DestroyMenu](DestroyMenu): Kasuje menu.
+
+## Powiązane callbacki
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Wywoływane, gdy gracz wybrał rząd w menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Wywoływane, gdy gracz zamknie menu.

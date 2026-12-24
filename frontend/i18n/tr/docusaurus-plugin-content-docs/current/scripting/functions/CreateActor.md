@@ -80,6 +80,9 @@ public OnGameModeExit()
 - [IsValidActor](IsValidActor): Aktörün oluşturulup oluşturulmadığını kontrol etme.
 - [GetActorPoolSize](GetActorPoolSize): Sunucuda oluşturulan en son aktörü kontrol etme.
 - [GetPlayerTargetActor](GetPlayerTargetActor): Oyuncunun hedef aldığı (silahla) aktörün ID'sini kontrol etme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnActorStreamIn](../callbacks/OnActorStreamIn): Bu callback, bir aktör başka bir oyuncunun akış alanına girdiğinde tetiklenir.
 - [OnActorStreamOut](../callbacks/OnActorStreamOut): Bu callback, bir aktör oyuncunun akış alanından ayrıldığında tetiklenir.
 - [OnPlayerGiveDamageActor](../callbacks/OnPlayerGiveDamageActor): Bu callback, bir oyuncu bir NPC'ye hasar verdiğinde çağırılır.

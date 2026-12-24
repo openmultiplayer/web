@@ -42,4 +42,7 @@ Ang function na ito ay hindi nagsasagawa ng pagbabago ng estado sa PLAYER_STATE_
 - [AddPlayerClass](AddPlayerClass): Magdagdag ng class.
 - [SetPlayerSkin](SetPlayerSkin): Magtakda ng skin ng manlalaro.
 - [GetPlayerSkin](GetPlayerSkin): Kunin ang kasalukuyang skin ng manlalaro.
+
+## Related Callbacks
+
 - [OnPlayerRequestClass](../callbacks/OnPlayerRequestClass): Tinatawag kapag nagpalit ng class ang manlalaro sa class selection.

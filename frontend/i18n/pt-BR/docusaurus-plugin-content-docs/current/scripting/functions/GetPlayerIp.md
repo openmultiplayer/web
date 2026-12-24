@@ -54,6 +54,9 @@ public OnPlayerConnect(playerid)
 - [GetPlayerName](GetPlayerName): Obtém o nome de um jogador.
 - [GetPlayerPing](GetPlayerPing): Obtém o ping de um jogador.
 - [GetPlayerVersion](GetPlayerVersion): Obtém a versão-client do jogador.
+
+## Callbacks Relacionadas
+
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): É chamado quando um jogador está tentando se conectar ao servidor.
 - [OnPlayerConnect](../callbacks/OnPlayerConnect): É chamado quando um jogador se conecta ao servidor.
 - [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect): É chamado quando um jogador sai do servidor.

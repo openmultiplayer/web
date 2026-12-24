@@ -50,6 +50,6 @@ Saat ini tidak ada batasan kapan Anda dapat memanggil fungsi ini, tetapi perhati
 
 :::
 
-## Related Functions
+## Fungsi Terkait
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Dipanggil jika player sudah mendownload custom models.

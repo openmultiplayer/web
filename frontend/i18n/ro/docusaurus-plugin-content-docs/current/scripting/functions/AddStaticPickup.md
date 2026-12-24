@@ -51,4 +51,7 @@ Această funcție nu returnează un ID de preluare pe care îl puteți utiliza, 
 
 - [CreatePickup](CreatePickup): Creați un pick-up.
 - [DestroyPickup](DestroyPickup): Distruge un pick-up.
+
+## Callback-uri similare
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Apelat când un jucător ridică un pickup.

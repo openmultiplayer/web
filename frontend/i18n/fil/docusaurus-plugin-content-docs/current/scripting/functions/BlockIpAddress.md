@@ -42,4 +42,7 @@ Maaaring gamitin ang mga wildcard sa function na ito, halimbawa, ang pagharang s
 ## Related Functions
 
 - [UnBlockIpAddress](UnBlockIpAddress): I-unblock ang isang IP na dati nang na-block.
+
+## Related Callbacks
+
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): Tinatawag kapag sinusubukan ng isang manlalaro na kumonekta sa server.

@@ -55,5 +55,8 @@ public OnGameModeInit()
 - [CreateMenu](CreateMenu): Создание меню.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Устанавливает загаловок столбца.
 - [DestroyMenu](DestroyMenu): Удаляет меню.
+
+## Связанные автовызываемые функции
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Вызывается, когда игрок выбрал строку в меню.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Вызывается, когда игрок закрыл меню.

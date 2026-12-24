@@ -23,6 +23,6 @@ Find an existing custom [skin](AddCharModel) or simple [object](AddSimpleModel) 
 
 **0:** The function failed to execute.
 
-## Related Functions
+## Related Callbacks
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Called when a player finishes downloading custom models.

@@ -45,4 +45,7 @@ Bu fonksiyon şu anki SA:MP sürümünde çalışmamakta!
 
 - [IsPlayerAdmin](IsPlayerAdmin): Oyuncunun interiorunu değiştirin.
 - [AllowPlayerTeleport](AllowPlayerTeleport): Oyuncunun interiorunu öğrenin.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): Bu callback oyuncunun interioru değiştiğinde çağrılır.

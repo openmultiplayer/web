@@ -75,6 +75,9 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy We
 ## Funções relacionadas
 
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Apresenta um textdraw para certo jogador.
+
+## Callbacks Relacionadas
+
 - [OnDialogResponse](../callbacks/OnDialogResponse): É chamada quando um jogador responde a um dialog.
 
 ## Recursos relacionados

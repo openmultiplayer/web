@@ -55,5 +55,8 @@ Nag-crash kapag naipasa ang isang di-wastong ID ng menu.
 - [CreateMenu](CreateMenu): Gumawa ng menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Itakda ang header para sa isa sa mga column sa isang menu.
 - [DestroyMenu](DestroyMenu): Sirain ang menu.
+
+## Related Callbacks
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Tinatawag kapag ang manlalaro ay pumili ng isang row sa menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Tinatawag kapag umalis ang manlalaro sa menu.

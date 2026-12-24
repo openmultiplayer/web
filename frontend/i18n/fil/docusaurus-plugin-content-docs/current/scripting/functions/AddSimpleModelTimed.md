@@ -55,4 +55,7 @@ Kasalukuyang walang mga paghihigpit sa kung kailan mo maaaring tawagan ang funct
 ## Related Functions
 
 - [AddSimpleModel](AddSimpleModel): Nagdaragdag ng bagong custom na simpleng object model para sa pag-download.
+
+## Related Callbacks
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Tinatawag kapag natapos na ng player ang pag-download ng mga custom na modelo.

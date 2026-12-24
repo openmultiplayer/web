@@ -41,4 +41,7 @@ Mata o jogador se ele tiver no veículo e depois ele spawna com uma garrafa na m
 
 - [SetSpawnInfo](SetSpawnInfo): Define a configuração de spawn de um jogador.
 - [AddPlayerClass](AddPlayerClass): Adiciona uma classe.
+
+## Callbacks Relacionadas
+
 - [OnPlayerSpawn](../callbacks/OnPlayerSpawn): É chamado quando um jogador spawna.

@@ -41,4 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditPlayerObject](EditPlayerObject): Edite um objeto.
 - [EditAttachedObject](EditAttachedObject): Edite um objeto anexado.
 - [CancelEdit](CancelEdit): Cancela a edição de um objeto.
+
+## Callbacks Relacionadas
+
 - [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): Chamado quando um jogador seleciona um objeto.

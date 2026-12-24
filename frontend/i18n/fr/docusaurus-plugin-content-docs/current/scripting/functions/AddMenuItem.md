@@ -54,5 +54,8 @@ Crash lors de la transmission d'un ID de menu non valide.
 - [CreateMenu](CreateMenu): Créer un menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): définit l'en-tête d'une des colonnes d'un menu.
 - [DestroyMenu](DestroyMenu): Détruit un menu.
+
+## Callbacks connexes
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Appelé lorsqu'un joueur sélectionne une ligne dans un menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Appelé lorsqu'un joueur quitte un menu.

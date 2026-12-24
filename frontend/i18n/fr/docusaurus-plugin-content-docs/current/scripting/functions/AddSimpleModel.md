@@ -49,6 +49,6 @@ Il n'y a actuellement aucune restriction sur le moment où vous pouvez appeler c
 
 :::
 
-## Fonctions associées
+## Callbacks connexes
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): appelé lorsqu'un joueur a fini de télécharger des modèles personnalisés.

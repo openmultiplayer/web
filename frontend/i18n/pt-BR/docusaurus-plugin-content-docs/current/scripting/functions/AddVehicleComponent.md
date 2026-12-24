@@ -58,6 +58,9 @@ Usar um ID de componente inválido causa um crash no jogador. (Corrigido em open
 - [RemoveVehicleComponent](RemoveVehicleComponent): Remove um componente de um veículo.
 - [GetVehicleComponentInSlot](GetVehicleComponentInSlot): Verifica quais componentes o veículo tem.
 - [GetVehicleComponentType](GetVehicleComponentType): Verifica o tipo de componente pelo ID.
+
+## Callbacks Relacionadas
+
 - [OnVehicleMod](../callbacks/OnVehicleMod): É chamado quando o veículo é modificado/tem componentes.
 - [OnEnterExitModShop](../callbacks/OnEnterExitModShop): É chamado quando um veículo entra ou sai de uma loja de tunning.
 
