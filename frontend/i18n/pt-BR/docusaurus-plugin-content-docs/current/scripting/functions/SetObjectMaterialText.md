@@ -13,7 +13,7 @@ Substitua a textura de um objeto por texto.
 | Nome                                     | Descrição                                                                        |
 | ---------------------------------------- | -------------------------------------------------------------------------------- |
 | objectid                                 | O ID do objeto cuja textura será substituída por texto.                          |
-| const text[]                             | O texto a ser mostrado no objeto. (MAX 2.048 caracteres)                         |
+| const text[]                             | O texto a ser mostrado no objeto. (MAX 2048 caracteres)                          |
 | materialIndex                            | O índice de material do objeto a ser substituído por texto.                      |
 | OBJECT_MATERIAL_SIZE:materialsize        | O [tamanho](../resources/materialtextsizes) do material.                         |
 | const fontFace[]                         | A fonte a ser usada.                                                             |

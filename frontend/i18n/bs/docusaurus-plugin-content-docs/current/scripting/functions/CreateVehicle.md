@@ -16,8 +16,8 @@ Creates a vehicle in the world. Can be used in place of [AddStaticVehicleEx](Add
 | Float:Y                               | Y kordinata vozila.                                                                                                                 |
 | Float:Z                               | Z kordinata vozila.                                                                                                                 |
 | Float:rotation                        | Rotacija/smjer vozila.                                                                                                              |
-| [color1](../resources/vehiclecolorid) | ID Primarne boje.                                                                                                                   |
-| [color2](../resources/vehiclecolorid) | ID Sekundarne boje                                                                                                                  |
+| [color1](../resources/vehiclecolorid) | ID Primarne boje. -1 za random.                                                                                                     |
+| [color2](../resources/vehiclecolorid) | ID Sekundarne boje. -1 za random.                                                                                                   |
 | respawn_delay                         | Razmak do ponovnog respawnovanja automobila bez vozača u **sekundi**. Korištenjem **-1** spriječit će ponovno respawnovanje vozila. |
 | bool:addsiren                         | Ima zadanu vrijednost 'false'. Omogućuje vozilu da ima sirenu, pod uvjetom da vozilo ima sirenu(trubu H).                           |
 

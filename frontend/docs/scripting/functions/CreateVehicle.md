@@ -16,8 +16,8 @@ Creates a vehicle in the world. Can be used in place of [AddStaticVehicleEx](Add
 | Float:spawnY                           | The Y coordinate for the vehicle.                                                                                            |
 | Float:spawnZ                           | The Z coordinate for the vehicle.                                                                                            |
 | Float:angle                            | The facing angle for the vehicle.                                                                                            |
-| [colour1](../resources/vehiclecolorid) | The primary color ID.                                                                                                        |
-| [colour2](../resources/vehiclecolorid) | The secondary color ID.                                                                                                      |
+| [colour1](../resources/vehiclecolorid) | The primary color ID. -1 for random.                                                                                         |
+| [colour2](../resources/vehiclecolorid) | The secondary color ID. -1 for random.                                                                                       |
 | respawnDelay                           | The delay until the car is respawned without a driver in **seconds**. Using **-1** will prevent the vehicle from respawning. |
 | bool:addSiren                          | Has a default value 'false'. Enables the vehicle to have a siren, providing the vehicle has a horn.                          |
 

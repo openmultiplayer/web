@@ -12,7 +12,7 @@ This function allows you to get the [logarithm](https://en.wikipedia.org/wiki/Lo
 | Name        | Description                              |
 | ----------- | ---------------------------------------- |
 | Float:value | The value of which to get the logarithm. |
-| Float:base  | The logarithm base.                      |
+| Float:base  | The logarithm base (default: 10.0).      |
 
 ## ส่งคืน
 
