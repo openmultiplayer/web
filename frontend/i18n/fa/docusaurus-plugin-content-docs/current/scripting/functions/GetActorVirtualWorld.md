@@ -27,7 +27,7 @@ Virtual World Actor رو برمی‌گردونه. به صورت پیش‌فرض 
 
 </div>
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

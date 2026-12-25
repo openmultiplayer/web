@@ -2,7 +2,7 @@
 title: NPC_SetAmmo
 sidebar_label: NPC_SetAmmo
 description: "Define a contagem de munição para a arma atual de um NPC."
-tags: ["npc", "weapon", "ammo", "ammunition"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 
@@ -23,7 +23,7 @@ Retorna `true` se a munição foi definida com sucesso, caso contrário, `false`
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setammo ", true, 9))
@@ -47,17 +47,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Definir munição para 0 torna a arma inutilizável
 - Diferentes armas têm diferentes capacidades máximas de munição
-- Isso define a munição total, não apenas o clipe atual
+- Isso define a munição total, não apenas o pente atual
 
 ## Funções Relacionadas
 
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
-- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição no clipe atual
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe atual
+- [NPC_SetAmmoInClip](NPC_SetAmmoInClip): Definir munição no pente atual
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente atual
 - [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): Habilita munição infinita
 
 ## Callbacks Relacionadas

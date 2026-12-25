@@ -18,13 +18,13 @@ Adds a death to the 'killfeed' on the right-hand side of the screen for a single
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute.
+**0**: The function failed to execute.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Sends a death message to "playerid" shows that "killerid" killed "playerid" for "reason"

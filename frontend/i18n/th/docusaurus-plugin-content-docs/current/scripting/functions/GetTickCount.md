@@ -2,7 +2,7 @@
 title: GetTickCount
 sidebar_label: GetTickCount
 description: Returns the uptime of the server in milliseconds.
-tags: []
+tags: ["time"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Returns the uptime of the server in milliseconds.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new count = GetTickCount();
@@ -24,11 +24,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-One common use for GetTickCount is for benchmarking. It can be used to calculate how much time some code takes to execute.
+One common use for GetTickCount is for [benchmarking](https://en.wikipedia.org/wiki/Benchmark_(computing)). It can be used to calculate how much time some code takes to execute.
 
 :::
 

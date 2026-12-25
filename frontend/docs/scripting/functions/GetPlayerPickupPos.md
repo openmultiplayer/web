@@ -25,7 +25,7 @@ This function does not return a specific value.
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -2,7 +2,7 @@
 title: funcidx
 sidebar_label: funcidx
 description: 通过函数名获取公共函数的ID。
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("OnFilterScriptInit的ID: %d", funcidx("OnFilterScriptInit"));
@@ -30,5 +30,5 @@ public OnFilterScriptInit()
 
 ## 相关函数
 
-- [CallLocalFunction](CallLocalFunction): 调用脚本内的函数
+- [CallLocalFunction](CallLocalFunction): 调用当前脚本中的函数
 - [CallRemoteFunction](CallRemoteFunction): 跨脚本调用函数

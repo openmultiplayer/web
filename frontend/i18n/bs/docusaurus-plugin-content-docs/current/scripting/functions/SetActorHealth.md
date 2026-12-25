@@ -2,7 +2,7 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: Postavi healthe (zdravlje) aktoru.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -22,13 +22,13 @@ Postavi healthe (zdravlje) aktoru.
 
 ## Returns
 
-1 - uspješno
+**1** - uspješno
 
-0 - greška (Aktor nije kreiran).
+**0** - greška (Aktor nije kreiran).
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

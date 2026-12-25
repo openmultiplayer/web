@@ -2,7 +2,7 @@
 title: setarg
 sidebar_label: setarg
 description: Postavite argument koji je proslijeđen funkciji.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## Deskripcija

@@ -2,6 +2,7 @@
 title: 竞速检查点类型
 sidebar_label: 竞速检查点类型
 description: 竞速检查点类型定义。
+tags: ["checkpoint", "racecheckpoint"]
 ---
 
 :::note

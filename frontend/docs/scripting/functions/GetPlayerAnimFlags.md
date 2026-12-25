@@ -21,7 +21,7 @@ Returns the player animation flags as integer.
 
 ## Examples
 
-```c
+```pawn
 new flags = GetPlayerAnimFlags(playerid);
 ```
 

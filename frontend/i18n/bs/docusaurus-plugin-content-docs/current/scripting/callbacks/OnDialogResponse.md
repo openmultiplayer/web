@@ -2,18 +2,18 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan ShowPlayerDialog funkcijom.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Deskripcija
 
-Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan ShowPlayerDialog funkcijom bilo klikom dugmeta, klikom ENTER7ESC tipke ili duplim klikom na list item (ukoliko koristite list style dijalog).
+Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan [ShowPlayerDialog](../functions/ShowPlayerDialog) funkcijom bilo klikom dugmeta, klikom ENTER7ESC tipke ili duplim klikom na list item (ukoliko koristite list style dijalog).
 
 | Ime         | Deskripcija                                                                                                                            |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | ID igrača koji je odgovorio na dijalog.                                                                                                |
-| dialogid    | ID dijaloga na koji je igrač odgovorio, dodijeljenog pozivanjem ShowPlayerDialog funkcije.                                             |
-| response    | 1 za lijevo i 0 za desno dugme (ako je samo jedno dugme prikazano, uvijek 1)                                                           |
+| dialogid    | ID dijaloga na koji je igrač odgovorio, dodijeljenog pozivanjem [ShowPlayerDialog](../functions/ShowPlayerDialog) funkcije.            |
+| response    | **1** za lijevo i **0** za desno dugme (ako je samo jedno dugme prikazano, uvijek 1).                                                  |
 | listitem    | ID list item-a koji je selektovan od strane igrača (počinje od 0) (samo ukoliko koristite list style dijalog, u suprotnom će biti -1). |
 | inputtext[] | Tekst upisan u input box od strane igrača text selektovanog list item-a.                                                               |
 
@@ -25,7 +25,7 @@ Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definiramo ID dijaloga kako bismo mogli upravljati odgovorima
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // definiramo drugi dijalog, dajemo mu za jednu veću vrijednost od prošlog
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // definiramo treci dijalog, ponovno je vrijednost veca od vrijednosti proslog dijaloga
 #define DIALOG_WEAPONS 3
 
@@ -105,7 +105,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Ako su pritisnuli 'Odaberi' ili dva puta pritisnuli na list item
         {
             // Daje im weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Daje im desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Daje im AK-47
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // ovo je drugi nacin za prikaz i upravljanje za treci dijalog
 #define DIALOG_WEAPONS 3
 
@@ -140,7 +140,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Ako je pritisnuo 'Odaberi' ili dva puta pritisnuo na weapon
         {
             // Daje im weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Daje im M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Daje im MP5
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

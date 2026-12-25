@@ -2,6 +2,7 @@
 title: Redirecionamento de Portas
 sidebar_label: Redirecionamento de Portas
 description: Tutorial de redirecionamento de portas do servidor.
+tags: ["tutorial", "server", "networking"]
 ---
 
 **Bem-vindo ao tutorial de Redirecionamento de Portas (Port Forward)!**

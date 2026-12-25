@@ -21,7 +21,7 @@ Returns the textdraw outline size.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

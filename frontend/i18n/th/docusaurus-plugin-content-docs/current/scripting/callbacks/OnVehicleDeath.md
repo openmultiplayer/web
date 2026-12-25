@@ -20,7 +20,7 @@ This callback is called when a vehicle is destroyed - either by exploding or bec
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -30,7 +30,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

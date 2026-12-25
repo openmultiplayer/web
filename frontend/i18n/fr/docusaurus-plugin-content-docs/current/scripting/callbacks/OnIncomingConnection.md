@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Cette callback est appelée quand une adresse IP tente de se connecter au serveur.
-tags: [IP, connexion, joueur]
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Paramètres
@@ -21,7 +21,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Tentative de connexion du joueur ID %i [IP/port: %s:%i]", playerid, ip_address, port);

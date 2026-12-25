@@ -24,7 +24,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -41,18 +41,18 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-O textdraw MUST utiliza o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
+O textdraw DEVE utilizar o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
 
 :::
 
 ## Funções Relacionadas
 
 - [TextDrawSetPreviewModel](TextDrawSetPreviewModel): Defina o modelo de visualização 3D de um textdraw.
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 
 ## Callbacks Relacionadas

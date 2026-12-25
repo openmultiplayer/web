@@ -2,6 +2,7 @@
 title: Cooldowns
 sidebar_label: Cooldowns
 description: Cooldowns bouwen met tick counts in plaats van timers.
+tags: ["tutorial", "timer"]
 ---
 
 Deze tutorial behandelt een veelgebruikte gameplay-mechaniek: cooldowns. Een cooldown beperkt hoe vaak een speler iets mag doen (ability, chat, etc.) voor balans of antispam.
@@ -16,9 +17,9 @@ Vervolgens een stopwatch met `SetTimerEx` die elke seconde telt.
 
 Beide werken, maar er is een betere manier: nauwkeuriger, en met milliseconden!
 
-## `GetTickCount()` en `gettime()`
+## `GetTickCount` en `gettime`
 
-`GetTickCount()` geeft milliseconden sinds het serverproces startte. `gettime()` geeft Unix-tijd (seconden sinds 1-1-1970). Neem twee meetmomenten en trek ze af: je hebt een interval.
+`GetTickCount` geeft milliseconden sinds het serverproces startte. `gettime` geeft Unix-tijd (seconden sinds 1-1-1970). Neem twee meetmomenten en trek ze af: je hebt een interval.
 
 ### Een cooldown
 
@@ -43,17 +44,17 @@ OnPlayerInteractWithServer(playerid)
 }
 ```
 
-Of met seconden via `gettime()`.
+Of met seconden via `gettime`.
 
 Je kunt de resterende tijd tonen door het verschil uit te rekenen en in het bericht te zetten.
 
 ### Een stopwatch
 
-Meet de tijd tussen start en finish met twee `GetTickCount()`-calls en trek ze af. Formatteer desgewenst naar `mm:ss.ms` voor spelers.
+Meet de tijd tussen start en finish met twee `GetTickCount`-calls en trek ze af. Formatteer desgewenst naar `mm:ss.ms` voor spelers.
 
 ## Samenvatting
 
-- `GetTickCount()`: milliseconden sinds start serverproces
+- `GetTickCount`: milliseconden sinds start serverproces
 - Neem twee timestamps en bereken nauwkeurig het interval zonder timers
 - Handig voor cooldowns én metingen (stopwatch)
 

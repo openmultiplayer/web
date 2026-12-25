@@ -2,7 +2,7 @@
 title: GetPVarFloat
 sidebar_label: GetPVarFloat
 description: Gets a player variable as a float.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -20,16 +20,16 @@ The float from the specified player variable
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward LoadPos(playerid);
 public LoadPos(playerid)
 {
-    SetPlayerPos(playerid, GetPVarFloat(playerid,"xpos"), GetPVarFloat(playerid,"ypos"), GetPVarFloat(playerid,"zpos"));
+    SetPlayerPos(playerid, GetPVarFloat(playerid, "xpos"), GetPVarFloat(playerid, "ypos"), GetPVarFloat(playerid, "zpos"));
     return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

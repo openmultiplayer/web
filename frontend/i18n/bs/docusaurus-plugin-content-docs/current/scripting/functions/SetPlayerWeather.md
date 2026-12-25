@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/storm", true))
@@ -32,11 +32,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ako je omogućen TogglePlayerClock, vrijeme će se polako mijenjati s vremenom, umjesto da se promijeni trenutno. U igri postoje samo važeći 21 vremenski ID (0 - 20), ali igra nema bilo kakav oblik provjere dometa.
+- Ako je omogućen [TogglePlayerClock](TogglePlayerClock), vrijeme će se polako mijenjati s vremenom, umjesto da se promijeni trenutno.
+- U igri postoje samo važeći 23 vremenski ID (0 - 22), ali igra nema bilo kakav oblik provjere dometa.
 
 :::
 

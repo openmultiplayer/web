@@ -17,7 +17,7 @@ Returns the number of recording files currently loaded.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkrecordcount", true))
@@ -30,7 +30,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the total number of valid recordings in memory
 - Only successfully loaded recordings are counted

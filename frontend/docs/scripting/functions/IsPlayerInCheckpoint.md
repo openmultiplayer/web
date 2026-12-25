@@ -19,7 +19,7 @@ Check if the player is currently inside a checkpoint, this could be used for pro
 
 ## Examples
 
-```c
+```pawn
 if (IsPlayerInCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

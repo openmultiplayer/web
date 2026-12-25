@@ -2,7 +2,7 @@
 title: floatdiv
 sidebar_label: floatdiv
 description: 将一个浮点数除以另一个浮点数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 8.05, Float:Number2 = 3.5; // 声明两个浮点数 Number1(8.05) 和 Number2(3.5)

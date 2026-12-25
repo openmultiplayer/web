@@ -17,7 +17,7 @@ This callback is called when an NPC is successfully created and added to the ser
 
 ## Examples
 
-```c
+```pawn
 public OnNPCCreate(npcid)
 {
     printf("[NPC] NPC %d has been created", npcid);
@@ -34,7 +34,7 @@ public OnNPCCreate(npcid)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is called immediately after the NPC is created but before it's spawned
 - The NPC will need to be spawned using `NPC_Spawn` to become visible in the game world

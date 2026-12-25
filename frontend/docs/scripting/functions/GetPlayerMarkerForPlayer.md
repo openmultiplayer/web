@@ -22,7 +22,7 @@ The target player's **nametag** and **radar blip** colour.
 
 ## Examples
 
-```c
+```pawn
 // Make player 42 see player 1 as a red marker
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

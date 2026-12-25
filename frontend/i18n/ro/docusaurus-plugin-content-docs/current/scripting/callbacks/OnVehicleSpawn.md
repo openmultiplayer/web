@@ -13,7 +13,7 @@ Acest callback se numește **doar** când vehiculul **re**apare! CreateVehicle �
 
 ## Descriere
 
-Acest callback este apelat atunci când un vehicul reapare.
+Acest callback este apelat atunci când un vehicul **re**apare.
 
 | Nume      | Descriere                        |
 | --------- | -------------------------------- |
@@ -21,18 +21,18 @@ Acest callback este apelat atunci când un vehicul reapare.
 
 ## Returnări
 
-0 - Va împiedica alte filterscript-uri să primească acest apel invers.
+**0** - Va împiedica alte filterscript-uri să primească acest apel invers.
 
-1 - Indică faptul că acest callback va fi transmis următorului filterscript.
+**1** - Indică faptul că acest callback va fi transmis următorului filterscript.
 
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehiculul %i a apărut!",vehicleid);
+    printf("Vehiculul %i a apărut!", vehicleid);
     return 1;
 }
 ```

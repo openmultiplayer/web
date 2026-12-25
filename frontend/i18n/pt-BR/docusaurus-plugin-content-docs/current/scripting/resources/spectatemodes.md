@@ -2,7 +2,7 @@
 title: Modos de Espectador
 sidebar_label: Modos de Espectador
 description: Modos de espectador usados pelas funções PlayerSpectatePlayer e PlayerSpectateVehicle.
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

@@ -1,16 +1,25 @@
-# Wikipedia SA-MP i dokumentacja open.mp
+---
+tags: ["getting started"]
+---
 
-Witamy na wikipedii SA-MP, utrzymywanej przez zespół open.mp i szerszą społeczność SA-MP!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Ta strona ma na celu zapewnienie łatwo dostępnego,
-łatwego do współtworzenia źródła dokumentacji dla SA-MP oraz, docelowo, open.mp.
+# Dokumentacja open.mp
 
-## Wikipedia SA-MP została wyłączona
+Wszystko o uruchamianiu serwera, skryptowaniu w Pawn i grze na open.mp, łącznie z całym wiki SA-MP, aktualizowanym przez zespół open.mp i społeczność.
 
-Niestety, wikipedia SA-MP została wyłączona pod koniec września - chociaż większość jej zawartości można znaleźć w publicznym archiwum internetowym.
-Niestety, potrzebujemy pomocy społeczności, aby przenieść zawartość starej wikipedii do jej nowego domu, tutaj!
+<DocsIntroCards />
 
-Jeśli jesteś zainteresowany, sprawdź [tę stronę](/docs/meta/Contributing) po więcej informacji.
-Jeśli nie masz doświadczenia w używaniu GitHuba lub konwersji HTML, nie martw się! Możesz pomóc, po prostu informując nas o problemach (poprzez [Discord](https://discord.gg/samp), [forum](https://forum.open.mp) lub media społecznościowe) i najważniejsza rzecz: _rozpowszechnianie informacji!_ Więc pamiętaj, aby założyć tę stronę i podzielić się nią z każdym, kogo znasz i kto zastanawia się, gdzie podziała się wikipedia SA-MP.
+## Przechodzisz z SA-MP?
 
-Chętnie zawitamy poprawki do dokumentacji, jak również tutoriale i przewodniki do typowych zadań, takich jak tworzenie prostych gamemodów i używanie popularnych bibliotek i pluginów. Jeśli jesteś zainteresowany współtworzeniem dokumentacji, udaj się na stronę [GitHub](https://github.com/openmultiplayer/web).
+open.mp jest wstecznie kompatybilny z SA-MP: twój gamemode, filterscripty i klienty graczy dalej działają. [Poradnik instalacji](/docs/server/Installation) pokazuje, jak przenieść serwer SA-MP, a [funkcje open.mp](/docs/server/omp-functions) pokazują, co nowego.
+
+Szukasz czegoś konkretnego? Naciśnij <kbd>Ctrl</kbd> + <kbd>K</kbd>, aby przeszukać wszystkie strony.
+
+## Co się stało z wiki SA-MP
+
+Oryginalne wiki SA-MP zostało wyłączone we wrześniu 2020 i wróciło tylko jako archiwum do odczytu. Jego treść żyje teraz tutaj, przeniesiona przez społeczność, gdzie można ją dalej poprawiać i rozwijać.
+
+## Pomóż ulepszyć dokumentację
+
+Każdą stronę można edytować. Zajrzyj do [Współtworzenia](/docs/meta/Contributing), aby zacząć, albo użyj **Edytuj na GitHubie** na dowolnej stronie. Nie korzystasz z GitHuba? Zgłaszanie błędów na [Discordzie](https://discord.gg/samp) lub [forum](https://forum.open.mp) pomaga tak samo. Szczególnie mile widziane są poradniki do typowych zadań.

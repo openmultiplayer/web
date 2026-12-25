@@ -16,18 +16,18 @@ Prikvačite vozilo za drugo vozilo kao prikolicu.
 
 ## Returns
 
-Ova funkcija uvijek returna(vraća) 1, bilo da ni jedan od ID-eva vozila koji su proslijeđeni ne budu validni.
+Ova funkcija uvijek returna(vraća) **1**, bilo da ni jedan od ID-eva vozila koji su proslijeđeni ne budu validni.
 
 ## Primjeri
 
-```c
+```pawn
 new vehicleId = CreateVehicle(...);
 new trailerId = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

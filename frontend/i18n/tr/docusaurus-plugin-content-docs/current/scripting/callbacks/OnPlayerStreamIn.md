@@ -20,7 +20,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerStreamIn(playerid, forplayerid)
 {
     new string[40];
@@ -30,7 +30,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

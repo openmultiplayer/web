@@ -15,11 +15,11 @@ tags: ["player", "class"]
 
 ## Враћа
 
-Увек се прво позива у филтер скриптама, тако да враћање 0 такође блокира остале скрипте да је виде.
+Увек се прво позива у филтер скриптама, тако да враћање **0** такође блокира остале скрипте да је виде.
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,7 +31,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

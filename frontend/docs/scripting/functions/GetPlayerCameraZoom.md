@@ -19,13 +19,13 @@ The player's camera zoom level (camera, sniper etc.), a float.
 
 ## Examples
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "Your camera zoom level: %f", GetPlayerCameraZoom(playerid));
 SendClientMessage(playerid, -1, string);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

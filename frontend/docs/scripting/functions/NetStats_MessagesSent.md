@@ -19,13 +19,13 @@ The number of messages the server has sent to the player.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgsent"))
     {
         new szString[144];
-        format(szString, sizeof(szString), "You have recieved %i network messages.", NetStats_MessagesSent(playerid));
+        format(szString, sizeof(szString), "You have received %i network messages.", NetStats_MessagesSent(playerid));
         SendClientMessage(playerid, -1, szString);
     }
     return 1;

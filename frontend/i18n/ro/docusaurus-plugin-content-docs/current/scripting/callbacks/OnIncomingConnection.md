@@ -2,7 +2,7 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Acest callback este apelat atunci când o adresă IP încearcă să se conecteze la server.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Descriere
@@ -17,15 +17,15 @@ This callback is called when an IP address attempts a connection to the server. 
 
 ## Returnări
 
-1 - Va împiedica alte filterscript-uri să primească acest apel invers.
+**1** - Va împiedica alte filterscript-uri să primească acest apel invers.
 
-0 - Indică faptul că acest callback va fi transmis următorului filterscript.
+**0** - Indică faptul că acest callback va fi transmis următorului filterscript.
 
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Incoming connection for player ID %i [IP/port: %s:%i]", playerid, ip_address, port);

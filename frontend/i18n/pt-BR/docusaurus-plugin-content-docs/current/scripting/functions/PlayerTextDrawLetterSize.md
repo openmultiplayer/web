@@ -23,7 +23,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -35,11 +35,11 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-- Ao usar esta função apenas para afetar a caixa de desenho de texto, multiplique 'Y' por 0.135 para converter para medidas semelhantes a TextDrawTextSize
+- Ao usar esta função apenas para afetar a caixa de textdraw, multiplique 'Y' por 0.135 para converter para medidas semelhantes a TextDrawTextSize
 - As fontes parecem ter melhor aparência com uma proporção de X para Y de 1 para 4 (por exemplo, se x for 0.5, y deverá ser 2).
 
 :::
@@ -54,11 +54,11 @@ public OnPlayerConnect(playerid)
 - [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor): Defina a cor de fundo de um player-textdraw.
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): Define o alinhamento de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Defina a fonte de um player-textdraw.
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto do jogador (ou área clicável para PlayerTextDrawSetSelectable).
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de player-textdraw (ou área clicável para PlayerTextDrawSetSelectable).
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Dimensione o espaçamento do texto em um player-textdraw para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
 - [PlayerTextDrawSetString](PlayerTextDrawSetString): Define o texto de um player-textdraw.
-- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](PlayerTextDrawHide): Ocultar um player-textdraw.

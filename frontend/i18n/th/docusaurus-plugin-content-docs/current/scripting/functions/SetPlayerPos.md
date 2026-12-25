@@ -18,15 +18,15 @@ Set a player's position.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player specified does not exist.
+**0**: The function failed to execute. This means the player specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Teleports players to the center of San Andreas when they type /middle
-public OnPlayerCommandText(playerid,cmdtext[])
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/middle", true))
     {
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

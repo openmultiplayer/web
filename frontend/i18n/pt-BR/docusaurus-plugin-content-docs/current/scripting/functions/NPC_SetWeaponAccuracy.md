@@ -15,8 +15,8 @@ Define a precisão de uma arma específica para um NPC.
 | Nome | Descrição |
 | -------- | --------------------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para definir a precisão |
-| accuracy | O valor de precisão (0.0 a 1.0) |
+| weaponid | O ID da arma para definir a precisão |
+| Float:accuracy | O valor de precisão (0.0 a 1.0) |
 
 ## Retornos
 
@@ -24,7 +24,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponaccuracy ", true, 19))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O valor de precisão varia de 0.0 (nunca acerta) a 1.0 (sempre acerta)
 - A precisão padrão varia de acordo com o tipo de arma

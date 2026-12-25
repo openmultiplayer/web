@@ -2,7 +2,7 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: I-set ang health ng isang actor.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -18,13 +18,13 @@ I-set ang health ng isang actor.
 
 ## Returns
 
-1 - tagumpay
+**1** - tagumpay
 
-0 - pagkabigo (ibig sabihin, hindi nilikha ang aktor).
+**0** - pagkabigo (ibig sabihin, hindi nilikha ang aktor).
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

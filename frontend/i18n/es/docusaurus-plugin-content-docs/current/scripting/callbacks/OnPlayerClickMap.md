@@ -1,7 +1,7 @@
 ---
 title: OnPlayerClickMap
 description: OnPlayerClickMap se llama cuando un jugador pone un objetivo/marca en el mapa del menú de pausa (usando click derecho).
-tags: ["jugador"]
+tags: ["player"]
 ---
 
 ## Descripción
@@ -17,15 +17,15 @@ OnPlayerClickMap se llama cuando un jugador pone un objetivo/marca en el mapa de
 
 ## Devoluciones
 
-1 - Prevendrá a otros filterscripts de recibir este callback.
+**1** - Prevendrá a otros filterscripts de recibir este callback.
 
-0 - Indica que este callback será pasado al siguiente filterscript.
+**0** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -33,11 +33,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 
-Como dice el nombre del callback, sólo se llama cuando el jugador hace click para marcar el punto y no cuando presiona la tecla. El valor Z devuelto será 0 (inválido) si el área clickeada en el mapa está muy lejos del jugador; usá los plugins MapAndreas o ColAndreas para recibir una coordenada Z más precisa.
+- Como dice el nombre del callback, sólo se llama cuando el jugador hace click para marcar el punto y no cuando presiona la tecla.
+- El valor Z devuelto será 0 (inválido) si el área clickeada en el mapa está muy lejos del jugador; usá los plugins [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) o [ColAndreas](https://github.com/Pottus/ColAndreas) para recibir una coordenada Z más precisa.
 
 :::
 

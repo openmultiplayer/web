@@ -21,7 +21,7 @@ tags: ["player", "gametext"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hidegametext3", true))

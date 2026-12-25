@@ -2,7 +2,7 @@
 title: DisableInteriorEnterExits
 sidebar_label: DisableInteriorEnterExits
 description: Disable all the interior entrances and exits in the game (the yellow arrows at doors).
-tags: []
+tags: ["interior"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Disable all the interior entrances and exits in the game (the yellow arrows at d
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableInteriorEnterExits();
@@ -22,7 +22,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

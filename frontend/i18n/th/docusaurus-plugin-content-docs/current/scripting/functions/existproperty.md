@@ -2,18 +2,18 @@
 title: existproperty
 sidebar_label: existproperty
 description: Check if a property exist.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
 
 Check if a property exist.
 
-| Name   | Description                                                                    |
-| ------ | ------------------------------------------------------------------------------ |
-| id     | The virtual machine to use, you should keep this zero.                         |
-| name[] | The property's name, you should keep this "".                                  |
-| value  | The property's unique ID. Use the hash-function to calculate it from a string. |
+| Name   | Description                                                                                             |
+| ------ | ------------------------------------------------------------------------------------------------------- |
+| id     | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. |
+| name[] | The property's name, you should keep this "".                                                           |
+| value  | The property's unique ID. Use the hash-function to calculate it from a string.                          |
 
 ## ส่งคืน
 
@@ -21,8 +21,8 @@ True if the property exists and false otherwise.
 
 ## ตัวอย่าง
 
-```c
-if ( existproperty(0, "", 123984334) )
+```pawn
+if (existproperty(0, "", 123984334))
 {
     //the property exists, do something
 }

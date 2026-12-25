@@ -2,18 +2,18 @@
 title: fblockread
 sidebar_label: fblockread
 description: Ova funkcija vam omogućuje čitanje podataka iz datoteke, bez kodiranja i završetaka linije.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Ova funkcija vam omogućuje čitanje podataka iz datoteke, bez kodiranja i završetaka linije.
 
-| Ime                  | Deskripcija                                           |
-| -------------------- | ----------------------------------------------------- |
-| handle               | Upravitelj datoteke za upotrebu, otvorila je fopen () |
-| buffer               | Upremnik za spremanje pročitanih podataka.            |
-| size = sizeof buffer | Broj ćelija za čitanje.                               |
+| Ime                  | Deskripcija                                                  |
+| -------------------- | ------------------------------------------------------------ |
+| handle               | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| buffer               | Upremnik za spremanje pročitanih podataka.                   |
+| size = sizeof buffer | Broj ćelija za čitanje.                                      |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Broj pročitanih ćelija. Nula, ako je dostignut kraj datoteke.
 
 ## Primjeri
 
-```c
+```pawn
 // Definiraj "some_enum" (neki enum)
 enum _:some_enum
 {
@@ -50,7 +50,7 @@ if (handle)
     file_len = flength(handle);
 
     // Ako je datoteka jednako velika od niza
-    if (file_len == (some_enum*4))
+    if (file_len == (some_enum * 4))
     {
         // Uspješno
 
@@ -73,11 +73,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

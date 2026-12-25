@@ -17,10 +17,10 @@ Obtenha os dados da classe.
 | classid | O ID da classe da qual obter dados.                                                   |
 | &team | Uma variável na qual armazenar a equipe, passada por referência.                   |
 | &skin | Uma variável na qual armazenar o skin, passada por referência.                   |
-| &Float:spawnX | Uma variável flutuante na qual armazenar a coordenada X, passada por referência.     |
-| &Float:spawnY | Uma variável flutuante na qual armazenar a coordenada Y, passada por referência.     |
-| &Float:spawnZ | Uma variável flutuante na qual armazenar a coordenada Z, passada por referência.     |
-| &Float:angle | Uma variável flutuante na qual armazenar a coordenada do ângulo, passada por referência. |
+| &Float:spawnX | Uma variável float na qual armazenar a coordenada X, passada por referência.     |
+| &Float:spawnY | Uma variável float na qual armazenar a coordenada Y, passada por referência.     |
+| &Float:spawnZ | Uma variável float na qual armazenar a coordenada Z, passada por referência.     |
+| &Float:angle | Uma variável float na qual armazenar a coordenada do ângulo, passada por referência. |
 | &WEAPON:weapon1 | Uma variável na qual armazenar a arma1, passada por referência.                |
 | &ammo1 | Uma variável na qual armazenar a munição1, passada por referência.                  |
 | &WEAPON:weapon2 | Uma variável na qual armazenar a arma2, passada por referência.                |
@@ -30,7 +30,7 @@ Obtenha os dados da classe.
 
 ## Exemplos
 
-```c
+```pawn
 new
     classid = 10,
     team,

@@ -2,12 +2,12 @@
 title: floatlog
 sidebar_label: floatlog
 description: 计算浮点数的对数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
 
-此函数用于计算以指定底数的浮点数对数。
+此函数用于计算以指定底数的浮点数[对数](https://en.wikipedia.org/wiki/Logarithm)。
 
 | 参数        | 说明                   |
 | ----------- | ---------------------- |
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("数值15.0以10.0为底的对数结果为 %.1f", floatlog(15.0, 10.0));
@@ -31,5 +31,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [floatsqroot](floatsqroot): 计算浮点数的平方根
-- [floatpower](floatpower): 计算浮点数的幂运算
-- [floatabs](floatabs): 获取浮点数的绝对值
+- [floatpower](floatpower): 对指定数值进行幂运算

@@ -20,7 +20,7 @@ Gets the preview vehicle colors of a 3D preview player-textdraw.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

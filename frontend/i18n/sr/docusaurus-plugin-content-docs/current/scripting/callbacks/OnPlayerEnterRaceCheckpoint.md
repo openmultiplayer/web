@@ -19,7 +19,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("Player %d entered a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerEnterRaceCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

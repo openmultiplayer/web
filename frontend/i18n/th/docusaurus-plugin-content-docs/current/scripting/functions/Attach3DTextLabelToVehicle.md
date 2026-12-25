@@ -13,9 +13,9 @@ Attaches a 3D Text Label to a specific vehicle.
 | ------------- | ---------------------------------------------------------------------------- |
 | Text3D:textid | The 3D Text Label you want to attach.                                        |
 | vehicleid     | The vehicle you want to attach the 3D Text Label to.                         |
-| OffsetX       | The Offset-X coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
-| OffsetY       | The Offset-Y coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
-| OffsetZ       | The Offset-Z coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
+| Float:OffsetX | The Offset-X coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
+| Float:OffsetY | The Offset-Y coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
+| Float:OffsetZ | The Offset-Z coordinate of the player vehicle (the vehicle is 0.0,0.0,0.0).. |
 
 ## ส่งคืน
 
@@ -23,20 +23,20 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new
     Text3D:vehicle3Dtext[MAX_VEHICLES], // Creating the TextLabel for later use
     vehicle_id;
 
-public OnGameModeInit ( )
+public OnGameModeInit()
 {
-    vehicle_id = CreateVehicle( 510, 0.0. 0.0, 15.0, 5, 0, 120 ); // Creating the Vehicle.
-    vehicle3Dtext[ vehicle_id ] = Create3DTextLabel( "Example Text", 0xFF0000AA, 0.0, 0.0, 0.0, 50.0, 0, 1 );
-    Attach3DTextLabelToVehicle( vehicle3Dtext[ vehicle_id ] , vehicle_id, 0.0, 0.0, 2.0); // Attaching Text Label To Vehicle.
+    vehicle_id = CreateVehicle(510, 0.0, 0.0, 15.0, 5, 0, 120); // Creating the Vehicle.
+    vehicle3Dtext[vehicle_id] = Create3DTextLabel("Example Text", 0xFF0000AA, 0.0, 0.0, 0.0, 50.0, 0, 1);
+    Attach3DTextLabelToVehicle(vehicle3Dtext[vehicle_id], vehicle_id, 0.0, 0.0, 2.0); // Attaching Text Label To Vehicle.
 }
-public OnGameModeExit ( )
+public OnGameModeExit()
 {
-    Delete3DTextLabel( vehicle3Dtext[ vehicle_id ] );
+    Delete3DTextLabel(vehicle3Dtext[vehicle_id]);
     return true;
 }
 ```

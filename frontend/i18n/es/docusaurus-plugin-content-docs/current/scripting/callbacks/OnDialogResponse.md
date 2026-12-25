@@ -1,7 +1,7 @@
 ---
 title: OnDialogResponse
 description: Este callback se llama cuando un jugador responde a un cuadro de diálogo mostrado usando ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Descripción
@@ -12,15 +12,15 @@ Este callback se llama cuando un jugador responde a un cuadro de diálogo mostra
 | ----------- | ---------------------------------------------------------------------------------------------------------------------- |
 | playerid    | El ID del jugador que respondió el diálogo.                                                                            |
 | dialogid    | El ID del diálogo al que respondió el jugador, asignado en ShowPlayerDialog.                                           |
-| response    | 1 para botón izquierdo y 0 para botón derecho (si sólo hay un botón, siempre 1).                                       |
+| response    | **1** para botón izquierdo y **0** para botón derecho (si sólo hay un botón, siempre 1).                               |
 | listitem    | El ID del elemento de lista que seleccionó el jugador (empieza de 0) (si no se está usando DIALOG_STYLE_LIST, será -1) |
 | inputtext[] | El texto ingresado en la caja de entrada por el jugador o el texto del elemento de lista seleccionado.                 |
 
 ## Devoluciones
 
-1 - Prevendrá a otros filterscripts de recibir este callback.
+**1** - Prevendrá a otros filterscripts de recibir este callback.
 
-0 - Indica que este callback será pasado al siguiente filterscript.
+**0** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
@@ -28,7 +28,7 @@ Siempre se llama primero en filterscripts.
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definimos el ID del diálogo para poder controlar las respuestas
 #define DIALOG_RULES 1
 
@@ -56,7 +56,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // En algún comando
@@ -93,7 +93,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // En algún comando
@@ -106,7 +106,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Si clickeó en 'Seleccionar' o apretó enter.
         {
             // Dándole el arma al jugador
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Dándole una Desert Eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Dándole una AK-47
@@ -122,7 +122,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // En algún comando
@@ -140,7 +140,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Si clickeó en seleccionar o hizo doble click en algún arma
         {
             // Dándole el arma al jugador
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Dándole una M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Dándole una MP5
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

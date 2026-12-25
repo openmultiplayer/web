@@ -20,7 +20,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/tdselect", true))
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

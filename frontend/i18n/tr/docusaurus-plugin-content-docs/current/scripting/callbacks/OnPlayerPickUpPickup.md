@@ -20,7 +20,7 @@ Oyun modunda her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

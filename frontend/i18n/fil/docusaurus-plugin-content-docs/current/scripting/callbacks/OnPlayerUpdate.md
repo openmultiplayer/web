@@ -15,25 +15,25 @@ Ang callback na ito ay tinatawag sa tuwing ina-update ng isang kliyente/manlalar
 
 ## Returns
 
-0 - Ang pag-update mula sa player na ito ay hindi mai-replicate sa ibang mga kliyente.
+**0** - Ang pag-update mula sa player na ito ay hindi mai-replicate sa ibang mga kliyente.
 
-1 - Isinasaad na ang update na ito ay maaaring maproseso nang normal at maipadala sa iba pang mga manlalaro.
+**1** - Isinasaad na ang update na ito ay maaaring maproseso nang normal at maipadala sa iba pang mga manlalaro.
 
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Ibalik ang kasalukuyang sandata ng manlalaro
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Kung nagpalit siya ng armas simula noong huling update
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Kung nagpalit siya ng armas simula noong huling update
     {
         // Tawagan natin ang isang callback na pinangalanang OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);// I-update ang variable ng armas
     }
-    return 1; // Ipadala ang update na ito sa ibang mga manlalaro.
+    return 1; // Ipadala ang update na ito sa ibang mga manlalaro
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -51,17 +51,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Ang kalusugan ng manlalaro ay nagbago mula noong huling pag-update -> server, kaya malinaw na na-update ang bagay.
-        // Suriin natin kung mawawalan o makakakuha ng buhay ang manlalaro, anti-health cheat? ;)
+        // Ang kalusugan ng manlalaro ay nagbago mula noong huling pag-update -> server, kaya malinaw na na-update ang bagay
+        // Suriin natin kung mawawalan o makakakuha ng buhay ang manlalaro
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

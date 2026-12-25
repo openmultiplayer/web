@@ -1,25 +1,25 @@
 ---
 title: GetVehicleRespawnDelay
 sidebar_label: GetVehicleRespawnDelay
-description: 获取车辆的重生延迟时间。
-tags: ["车辆"]
+description: 获取载具的重生延迟时间。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取车辆当前设置的重生延迟时间（单位：秒）。
+获取载具当前设置的重生延迟时间（单位：秒）。
 
 ## 参数
 
 | 参数      | 说明               |
 | --------- | ------------------ |
-| vehicleid | 目标车辆的 ID 编号 |
+| vehicleid | 目标载具的 ID 编号 |
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 1, 8, 60);
@@ -32,4 +32,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetVehicleRespawnDelay](SetVehicleRespawnDelay): 设置车辆的重生延迟时间
+- [SetVehicleRespawnDelay](SetVehicleRespawnDelay): 设置载具重生延迟

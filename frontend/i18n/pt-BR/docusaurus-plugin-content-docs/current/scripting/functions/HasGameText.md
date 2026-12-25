@@ -23,7 +23,7 @@ Esta função retorna **true** se o jogador tiver gametext, ou **false** se não
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     GameTextForPlayer(playerid, "Welcome to the server!", 5000, 3);

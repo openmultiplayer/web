@@ -18,13 +18,13 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-این همیشه ابتدا در فیلتر اسکریپت ها فرا خوانده می شود بنابراین برگداندن 1 جلوی دیدن اسکریپت های دیگر را میگیرد.
+این همیشه ابتدا در فیلتر اسکریپت ها فرا خوانده می شود بنابراین برگداندن **1** جلوی دیدن اسکریپت های دیگر را میگیرد.
 
 ## مثال ها
 
 </div>
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::note
 

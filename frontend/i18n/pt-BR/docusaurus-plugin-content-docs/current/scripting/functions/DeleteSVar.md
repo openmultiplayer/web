@@ -2,7 +2,7 @@
 title: DeleteSVar
 sidebar_label: DeleteSVar
 description: Exclui uma variável do servidor definida anteriormente.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## Descrição
@@ -15,13 +15,13 @@ Exclui uma variável do servidor definida anteriormente.
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. Não existe variável definida com o nome fornecido.
+**0**: A função falhou ao ser executada. Não existe variável definida com o nome fornecido.
 
 ## Exemplos
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // Depois, quando a varíavel não for necessária...
@@ -29,11 +29,11 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Quando a variável é excluída, tentativas de recuperar o valor irão retornar 0 (para integers/floats e NULL para strings).
+Quando a variável é excluída, tentativas de recuperar o valor irão retornar **0** (para integers/floats e **NULL** para strings).
 
 :::
 

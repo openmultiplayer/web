@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

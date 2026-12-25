@@ -2,6 +2,7 @@
 title: "Hoekmodi"
 sidebar_label: "Hoekmodi"
 description: SI‑eenheden voor het meten van hoeken.
+tags: ["math", "angle"]
 ---
 
 :::note

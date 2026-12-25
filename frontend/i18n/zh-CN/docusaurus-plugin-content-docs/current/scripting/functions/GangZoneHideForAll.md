@@ -2,7 +2,7 @@
 title: GangZoneHideForAll
 sidebar_label: GangZoneHideForAll
 description: 为所有玩家隐藏帮派区域。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述
@@ -19,7 +19,7 @@ tags: ["帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

@@ -2,6 +2,7 @@
 id: Style
 title: "Pawn Style Guide"
 description: A short guide on the generally accepted naming conventions and other aspects of Pawn source code.
+tags: ["pawn", "language"]
 ---
 
 Ang documentation na ito a maikli lang para sa general accepted naming convensions (Please sumunod sa mga naming convensions para madali matrack ang mga variables or macros mo) at iba
@@ -17,19 +18,19 @@ Tignan den ang mga ito:
 
 Ang `statement` ay isang pirasong code na nagsasabi sa host program na gawen ang isang bagay. And `statement` ay isang valid na pirasong code na naghahawak ng isang result/resulta.
 
-```c
+```pawn
 a = b + c;
 ```
 
 Eto ang isang statement na kinokompose ng variable na nakaassign dito ang isang resulta na tinatawag na [Expression](#expression)
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 Eto ay statement na nagsasabi sa program na tumawag ng function na may arugmento.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,14 +40,14 @@ Ang isang to ay _HINDI_ statement kasi yung resulta ay hindi naman ginagamit kah
 
 Ang compound statement ay isang collection ng mga statements na pinapalibutan ng braces
 
-```c
+```pawn
     new message[] = "Magandang Umaga!";
     print(message);
 ```
 
 Eto ay isang compound statement na kinokompose ng dalawang statement.
 
-```c
+```pawn
 if (a == b)
 {
     print("Kamusta ka?");
@@ -55,7 +56,7 @@ if (a == b)
 
 Eto ay isang compound statement na may `if` condition, eto ay usually na tinatawag na "if statement".
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -67,7 +68,7 @@ Ang expression ay isang pirasong syntax na naghahawak ng value/halaga, Eto ay hi
 
 Expressions ay madalas na kinokompose para makabuo ng statements.
 
-```c
+```pawn
 a + b
 ```
 

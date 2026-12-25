@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Deskripcija
 
-Provjerava ako vozilo ima prikvačenu prikolicu za sebe. Koristi GetVehicleTrailer da dobiješ ID vozila prikolice (ako ima).
+Provjerava ako vozilo ima prikvačenu prikolicu za sebe. Koristi [GetVehicleTrailer](GetVehicleTrailer) da dobiješ ID vozila prikolice (ako ima).
 
 | Ime       | Deskripcija                               |
 | --------- | ----------------------------------------- |
@@ -15,13 +15,13 @@ Provjerava ako vozilo ima prikvačenu prikolicu za sebe. Koristi GetVehicleTrail
 
 ## Returns
 
-1: Vozilo ima prikvačenu prikolicu.
+**1**: Vozilo ima prikvačenu prikolicu.
 
-0: Vozilo nema prikvačenu prikolicu.
+**0**: Vozilo nema prikvačenu prikolicu.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vozilo %i ima prikolicu!", vehicleid);

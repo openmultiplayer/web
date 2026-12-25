@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## คำอธิบาย
 
-Toggles player markers (blips on the radar). Must be used when the server starts (OnGameModeInit). For other times, see SetPlayerMarkerForPlayer.
+Toggles player markers (blips on the radar). Must be used when the server starts ([OnGameModeInit](../callbacks/OnGameModeInit)). For other times, see SetPlayerMarkerForPlayer.
 
 | Name | Description                                                                                                                           |
 | ---- | ------------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Player markers only visible to nearby players
@@ -35,7 +35,7 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL   |
 | 2   | PLAYER_MARKERS_MODE_STREAMED |
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

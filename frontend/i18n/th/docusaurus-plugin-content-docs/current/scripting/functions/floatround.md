@@ -2,17 +2,17 @@
 title: floatround
 sidebar_label: floatround
 description: Round a floating point number to an integer value.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
 
 Round a floating point number to an integer value.
 
-| Name   | Description                   |
-| ------ | ----------------------------- |
-| value  | The value to round.           |
-| method | The floatround method to use. |
+| Name        | Description                   |
+| ----------- | ----------------------------- |
+| Float:value | The value to round.           |
+| method      | The floatround method to use. |
 
 ## ส่งคืน
 
@@ -20,7 +20,7 @@ The rounded value as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 floatround(3.3, floatround_ceil);
 ```
 

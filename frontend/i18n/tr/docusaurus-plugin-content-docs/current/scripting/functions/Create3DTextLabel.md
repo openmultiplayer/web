@@ -9,16 +9,16 @@ tags: ["3dtextlabel"]
 
 3D Metin Etiketi oluşturma.
 
-| Parametre    | Açıklama                                                       |
-| ------------ | -------------------------------------------------------------- |
-| text[]       | Metin dizesi.                                                  |
-| color        | RGBA renk biçiminde renk kodu.                                 |
-| x            | X Koordinatı                                                   |
-| y            | Y Koordinatı                                                   |
-| z            | Z oordinatı                                                    |
-| DrawDistance | 3D Metin Etiketinin maksimum görülebileceği uzaklık.           |
-| VirtualWorld | 3D Metin Etiketinin sanal dünya değeri.                        |
-| testLOS      | 3D Metin Etiketinin nesneler arasından görülüp/görülemeyeceği. |
+| Parametre          | Açıklama                                                       |
+| ------------------ | -------------------------------------------------------------- |
+| text[]             | Metin dizesi.                                                  |
+| color              | **RGBA** renk biçiminde renk kodu.                             |
+| Float:x            | X Koordinatı                                                   |
+| Float:y            | Y Koordinatı                                                   |
+| Float:z            | Z oordinatı                                                    |
+| Float:DrawDistance | 3D Metin Etiketinin maksimum görülebileceği uzaklık.           |
+| VirtualWorld       | 3D Metin Etiketinin sanal dünya değeri.                        |
+| bool:testLOS       | 3D Metin Etiketinin nesneler arasından görülüp/görülemeyeceği. |
 
 ## Çalışınca Vereceği Sonuçlar
 
@@ -26,7 +26,7 @@ Yeni oluşturulan 3D Metin Etiketinin ID'si, veya 3D Metin Etiketinin limitine (
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Ben şu koordinattayım:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
@@ -50,7 +50,8 @@ Metinde birden çok renk için renk katıştırmayı kullanın.
 
 :::warning
 
-Eğer metin alanı (text[]) boşsa sunucuyu çökertebilir! Sanal dünya değeri -1 olarak ayarlanmışsa metin görünmeyecektir.
+- Eğer metin alanı (`text[]`) boşsa sunucuyu çökertebilir!
+- Sanal dünya değeri -1 olarak ayarlanmışsa metin görünmeyecektir.
 
 :::
 

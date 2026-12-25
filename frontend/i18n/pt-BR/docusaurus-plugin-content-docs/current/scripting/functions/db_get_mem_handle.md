@@ -9,7 +9,7 @@ tags: ["sqlite"]
 
 ## Descrição
 
-A função obtém o handle de memória para uma conexão de banco de dados SQLite que foi aberta com [db_open](db_open).
+A função obtém o **handle de memória** para uma conexão de banco de dados SQLite que foi aberta com [db_open](db_open).
 
 | Nome  | Descrição                                                                 |
 | ----- | ------------------------------------------------------------------------- |
@@ -21,7 +21,7 @@ Retorna o handle de memória do handle da conexão do banco de dados.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -66,7 +66,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

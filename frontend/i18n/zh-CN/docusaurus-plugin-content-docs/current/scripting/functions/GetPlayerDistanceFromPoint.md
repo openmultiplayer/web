@@ -2,7 +2,7 @@
 title: GetPlayerDistanceFromPoint
 sidebar_label: GetPlayerDistanceFromPoint
 description: 计算玩家与指定地图坐标点之间的距离
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -18,11 +18,11 @@ tags: ["玩家"]
 
 ## 返回值
 
-玩家与目标点之间的三维空间距离（浮点数值）
+玩家与目标点之间的三维空间距离（**浮点数值**）
 
 ## 示例代码
 
-```c
+```pawn
 /* 当玩家在聊天框中输入'/vend'时触发 */
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -43,5 +43,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [IsPlayerInRangeOfPoint](IsPlayerInRangeOfPoint): 检测玩家是否在指定坐标点范围内
-- [GetVehicleDistanceFromPoint](GetVehicleDistanceFromPoint): 计算车辆与坐标点之间的距离
-- [GetPlayerPos](GetPlayerPos): 获取玩家当前位置坐标
+- [GetVehicleDistanceFromPoint](GetVehicleDistanceFromPoint): 获取载具与指定坐标点之间的距离
+- [GetPlayerPos](GetPlayerPos): 获取玩家的位置

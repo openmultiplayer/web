@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Mô tả
 
-Callback này được gọi khi người chơi thay đổi trạng thái. Ví dụ, khi người chơi thay đổi từ việc là tài xế của một phương tiện sang đi bộ.
+Callback này được gọi khi người chơi thay đổi [trạng thái](../resources/playerstates). Ví dụ, khi người chơi thay đổi từ việc là tài xế của một phương tiện sang đi bộ.
 
 | Tên                   | Mô tả                                     |
 | --------------------- | ----------------------------------------- |
@@ -15,15 +15,13 @@ Callback này được gọi khi người chơi thay đổi trạng thái. Ví d
 | PLAYER_STATE:newstate | Trạng thái mới của người chơi.            |
 | PLAYER_STATE:oldstate | Trạng thái trước đó của người chơi.       |
 
-Tham khảo [Trạng thái Người chơi](../resources/playerstates) để biết danh sách tất cả các trạng thái người chơi có sẵn.
-
 ## Giá trị trả về
 
 Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Người chơi vào xe làm tài xế
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

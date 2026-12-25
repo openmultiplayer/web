@@ -2,7 +2,7 @@
 title: SetTimer
 sidebar_label: SetTimer
 description: Postavlja 'timer' za pozvati funkciju nakon određenog vremena.
-tags: []
+tags: ["timer"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ ID tajmera koji je pokrenut. ID-ovi tajmera počinju od 1.
 
 ## Primjeri
 
-```c
+```pawn
 forward message();
 
 public OnGameModeInit()
@@ -36,7 +36,7 @@ public message()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

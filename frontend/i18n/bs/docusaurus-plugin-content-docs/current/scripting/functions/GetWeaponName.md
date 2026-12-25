@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: Dobij ime oružja.
-tags: []
+tags: ["weapon"]
 ---
 
 ## Deskripcija
@@ -17,15 +17,15 @@ Dobij ime oružja.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeno oružje ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeno oružje ne postoji.
 
 Ime oružja pohranjeno je u navedenom nizu.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Deklaracije varijabli, s killerName koji ima zadanu vrijednost "World".

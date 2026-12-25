@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: Cette callback est appelée quand un joueur a fini d'éditer un objet (EditObject/EditPlayerObject).
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Paramètres
@@ -30,7 +30,7 @@ Cette callback est appelée quand un joueur a fini d'éditer un objet (EditObjec
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -80,7 +80,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 

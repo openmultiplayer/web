@@ -9,18 +9,18 @@ tags: ["administration"]
 
 Sends an RCON (Remote Console) command.
 
-| Name             | Description                                |
-| ---------------- | ------------------------------------------ |
-| const format[]   | The RCON command to be executed.           |
-| OPEN_MP_TAGS:... | Indefinite number of arguments of any tag. |
+| Name             | Description                                                                      |
+| ---------------- | -------------------------------------------------------------------------------- |
+| const format[]   | The [RCON command](../../server/ControllingServer#rcon-commands) to be executed. |
+| OPEN_MP_TAGS:... | Indefinite number of arguments of any tag.                                       |
 
 ## Returns
 
-This function always returns 1.
+This function always returns **1**.
 
 ## Examples
 
-```c
+```pawn
 SendRconCommand("gmx");
 // This is a scripted version of typing "/rcon gmx" in-game.
 // GMX restarts the game mode.
@@ -35,11 +35,11 @@ SendRconCommand(szCmd);
 SendRconCommand("game.map %s", szMapName);
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- Does not support login, due to the lack of a 'playerid' parameter.
+- Does not support **login**, due to the lack of a `playerid` parameter.
 - 'password 0' will remove the server's password if one is set.
 - This function will result in [OnRconCommand](../callbacks/OnRconCommand) being called.
 

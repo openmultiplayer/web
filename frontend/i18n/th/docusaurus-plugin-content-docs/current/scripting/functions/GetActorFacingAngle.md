@@ -2,7 +2,7 @@
 title: GetActorFacingAngle
 sidebar_label: GetActorFacingAngle
 description: Get the facing angle of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -22,15 +22,15 @@ Get the facing angle of an actor.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The actor specified does not exist.
+**0**: The function failed to execute. The actor specified does not exist.
 
 The actor's facing angle is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:angle;
 GetActorFacingAngle(actorid, angle);
 ```

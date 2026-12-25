@@ -1,13 +1,14 @@
 ---
 title: "关键字：语句"
 sidebar_label: "关键字：语句"
+tags: ["pawn", "language"]
 ---
 
 ## `assert`
 
-当表达式结果为逻辑假时，触发运行时错误并终止程序执行。该语句仅在`main()`代码块中生效。`assert`应用于标识逻辑（程序员）错误，而非运行时（用户）错误。
+当表达式结果为逻辑假时，触发运行时错误并终止程序执行。该语句似乎仅在`main()`代码块中生效。`assert`应用于标识逻辑（程序员）错误，而非运行时（用户）错误。
 
-```c
+```pawn
 main()
 {
     assert (MAX_PLAYERS == GetMaxPlayers()); // 验证MAX_PLAYERS宏定义是否与实际服务器玩家槽位数一致
@@ -18,7 +19,7 @@ main()
 
 立即终止当前循环执行，仅退出最内层循环而非所有嵌套循环。
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     printf("%d", i);
@@ -31,7 +32,7 @@ for (new i = 0; i < 10; i++)
 
 输出结果：
 
-```c
+```pawn
 0
 1
 2
@@ -42,7 +43,7 @@ for (new i = 0; i < 10; i++)
 
 而：
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -55,7 +56,7 @@ for (new i = 0; i < 10; i++)
 
 输出结果：
 
-```c
+```pawn
 0
 1
 2
@@ -69,7 +70,7 @@ for (new i = 0; i < 10; i++)
 
 处理`switch`语句中的特定匹配结果。支持单值匹配、多值枚举或数值范围匹配：
 
-```c
+```pawn
 new
     switchVar = 10;
 switch (switchVar)
@@ -101,7 +102,7 @@ switch (switchVar)
 
 跳过当前循环迭代剩余代码，直接进入下一轮循环。需注意其在不同类型循环中的跳转位置差异。
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -114,7 +115,7 @@ for (new i = 0; i < 10; i++)
 
 输出结果：
 
-```c
+```pawn
 0
 1
 2
@@ -128,7 +129,7 @@ for (new i = 0; i < 10; i++)
 
 若`continue`置于打印语句之后则无效。在`for`循环中，`continue`跳转至循环条件更新部分（示例中的`i++`），而`while`循环中表现不同：
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)
@@ -152,7 +153,7 @@ while (i < 10)
 
 `do-while`循环结构，保证代码块至少执行一次。注意`while()`后的分号：
 
-```c
+```pawn
 new
     i = 10;
 do
@@ -165,13 +166,13 @@ while (i < 10);
 
 尽管初始条件`i < 10`不成立，仍输出：
 
-```c
+```pawn
 10
 ```
 
 对应的`while`循环：
 
-```c
+```pawn
 new
     i = 10;
 while (i < 10)
@@ -185,7 +186,7 @@ while (i < 10)
 
 `do-while`可优化双重条件检查场景：
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -202,7 +203,7 @@ if (checkVar == 10)
 
 虽然这不算严重问题，但你在循环开始时快速连续检查了两次`checkVar`变量，这显然没有实际意义。然而`if`语句是必要的，因为需要在条件为真时执行循环外的代码（这在编程中是较为常见的情况）。可通过以下方式优化：
 
-```c
+```pawn
 new
     checkVar = 10;
 if (checkVar == 10)
@@ -224,7 +225,7 @@ if (checkVar == 10)
 
 当`if`语句条件不满足时执行`else`代码块：
 
-```c
+```pawn
 new
     checkVar = 5;
 if (checkVar == 10)
@@ -239,7 +240,7 @@ else
 
 支持`else if`链式条件：
 
-```c
+```pawn
 new
     checkVar = 2;
 if (checkVar == 1)
@@ -260,7 +261,7 @@ else
 
 此指令立即退出当前程序。
 
-```c
+```pawn
 main()
 {
     exit;
@@ -272,7 +273,7 @@ main()
 
 for 循环是一种包含初始化、条件判断和更新三阶段的循环结构。各阶段由分号分隔（眨眼符号;），均可留空。最基础的 for 循环格式为：
 
-```c
+```pawn
 for ( ; ; ) {}
 ```
 
@@ -280,7 +281,7 @@ for ( ; ; ) {}
 
 典型应用示例如下：
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -289,7 +290,7 @@ for (new i = 0; i < MAX_PLAYERS; i++)
 
 此循环的初始化部分为：
 
-```c
+```pawn
 new i = 0;
 ```
 
@@ -297,7 +298,7 @@ new i = 0;
 
 该循环将输出 0 到 499（含）的所有数字。等效的 while 循环（忽略 continue 的影响）为：
 
-```c
+```pawn
 new
     i = 0;
 while (i < MAX_PLAYERS)
@@ -309,7 +310,7 @@ while (i < MAX_PLAYERS)
 
 通过逗号运算符扩展初始化和更新阶段，可构建复杂循环结构：
 
-```c
+```pawn
 for (new i = 0, j = 200; i < MAX_PLAYERS && j > 10; i++, j -= 2)
 {
     printf("%d %d", i, j);
@@ -320,7 +321,7 @@ for (new i = 0, j = 200; i < MAX_PLAYERS && j > 10; i++, j -= 2)
 
 注意循环变量的作用域限制：
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -328,9 +329,9 @@ for (new i = 0; i < MAX_PLAYERS; i++)
 printf("%d", i);  // 错误：i在循环外不可访问
 ```
 
-若需在循环外访问变量，需在外部声明：
+这会产生错误，因为循环结束后 `i` 就不存在了。不过：
 
-```c
+```pawn
 new
     i = 0;
 for ( ; i < MAX_PLAYERS; i++)
@@ -342,7 +343,7 @@ printf("%d", i);
 
 或采用外部变量初始化：
 
-```c
+```pawn
 new
     i;
 for (i = 0; i < MAX_PLAYERS; i++)
@@ -354,9 +355,9 @@ printf("%d", i);
 
 ## `goto`
 
-goto 语句和标签在编程社区中通常不推荐使用，因其功能可通过代码重构更好实现。基本语法为：
+goto 语句和标签在编程社区中通常不推荐使用，因其功能可通过代码重构更好实现。不过，goto 本质上就是一次跳转：
 
-```c
+```pawn
 goto my_label;
 printf("此语句永不执行");
 my_label:
@@ -365,7 +366,7 @@ printf("此语句将被执行");
 
 编译器对 goto 语句的处理并不理想，因此这类代码完全不会进行优化处理，例如以下情况：
 
-```c
+```pawn
 stock MyFunction()
 {
     new
@@ -384,7 +385,7 @@ stock MyFunction()
 
 当遇到带有条件的返回分支时，编译器会发出"返回类型不一致"的警告——它错误地认为条件为真（true）的分支没有返回值，但实际上该分支通过非常迂回的方式（即 `goto` 跳转）最终仍会返回一个值。此外需注意：
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -403,7 +404,7 @@ MyFunction()
 
 基本语法结构如下：
 
-```c
+```pawn
 label:
 
 goto label;
@@ -415,7 +416,7 @@ goto label;
 
 `if` 是最重要的操作符之一。它用于判断是否执行某段代码，与 `goto` 共同构成几乎所有控制结构的基础：
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
 }
@@ -423,7 +424,7 @@ for (new i = 0; i < 10; i++)
 
 等价于：
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -450,7 +451,7 @@ if (i < 10)
 
 通过组合这些操作符可构建复杂条件判断：
 
-```c
+```pawn
 if (a == b && (c != d || f < g))
 ```
 
@@ -460,7 +461,7 @@ if (a == b && (c != d || f < g))
 
 该关键字用于从函数中返回，并可向调用函数传递数据：
 
-```c
+```pawn
 MyFunction()
 {
     new
@@ -475,7 +476,7 @@ OtherFunction()
 
 此时 someVar 的值将为 5。
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -492,7 +493,7 @@ SomeFunction()
 
 该代码将向调用函数的 if 语句返回 1 或 0。在条件判断中，1 代表真，0 代表假，因此仅当返回 1 时会打印文本。再看以下示例：
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -511,7 +512,7 @@ SomeFunction()
 
 也可用于返回字符串：
 
-```c
+```pawn
 MyFunction()
 {
     printf("%s", SomeFunction());
@@ -529,7 +530,7 @@ SomeFunction()
 
 函数可不返回任何值：
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -543,7 +544,7 @@ SomeFunction()
 
 但需确保返回值不被使用：
 
-```c
+```pawn
 MyFunction()
 {
     if (SomeFunction())
@@ -560,7 +561,7 @@ SomeFunction()
 
 此情况下 SomeFunction 未返回有效值，而 MyFunction 尝试检查其返回值的真假性，将导致编译器报错。空返回是默认行为，因此：
 
-```c
+```pawn
 SomeFunction()
 {
     return;
@@ -569,7 +570,7 @@ SomeFunction()
 
 与：
 
-```c
+```pawn
 SomeFunction()
 {
 }
@@ -579,7 +580,7 @@ SomeFunction()
 
 注意返回值类型不可混用：
 
-```c
+```pawn
 MyFunction()
 {
     SomeFunction();
@@ -600,7 +601,7 @@ SomeFunction()
 
 将引发错误，因编译器无法确定返回类型。
 
-```c
+```pawn
 SomeFunction()
 {
     if (random(2))
@@ -616,7 +617,7 @@ SomeFunction()
 
 该伪函数可使当前执行暂停指定毫秒数：
 
-```c
+```pawn
 printf("Time 0s");
 sleep(1000);
 printf("Time 1s");
@@ -632,7 +633,7 @@ printf("Time 1s");
 
 `switch` 本质上是一种结构化的 if/else if/else 体系：
 
-```c
+```pawn
 switch (someVar)
 {
     case 1:
@@ -656,7 +657,7 @@ switch (someVar)
 
 这等同于以下代码，但具有效率略高（且更加整洁）的实现方式：
 
-```c
+```pawn
 if (someVar == 1)
 {
     printf("one");
@@ -679,7 +680,7 @@ else
 
 `while` 是与 `for` 和 `do..while` 相似的循环类型。其基本逻辑是：若条件判断为真则执行代码块并跳转回条件判断处，若为假则退出循环（无 else 分支）。参考以下 goto 实现示例：
 
-```c
+```pawn
 new
     i = 0;
 for_loop:
@@ -692,7 +693,7 @@ if (i < 10)
 
 等价于：
 
-```c
+```pawn
 new
     i = 0;
 while (i < 10)

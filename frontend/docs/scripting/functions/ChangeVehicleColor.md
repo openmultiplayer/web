@@ -9,21 +9,21 @@ tags: ["vehicle"]
 
 Change a vehicle's primary and secondary colors.
 
-| Name      | Description                                    |
-| --------- | ---------------------------------------------- |
-| vehicleid | The ID of the vehicle to change the colors of. |
-| color1    | The new vehicle's primary color ID.            |
-| color2    | The new vehicle's secondary color ID.          |
+| Name      | Description                                                          |
+| --------- | -------------------------------------------------------------------- |
+| vehicleid | The ID of the vehicle to change the colors of.                       |
+| color1    | The new vehicle's primary [color ID](../resources/vehiclecolorid).   |
+| color2    | The new vehicle's secondary [color ID](../resources/vehiclecolorid). |
 
 ## Returns
 
-1: The function executed successfully. The vehicle's color was successfully changed.
+**1**: The function executed successfully. The vehicle's color was successfully changed.
 
-0: The function failed to execute. The vehicle does not exist.
+**0**: The function failed to execute. The vehicle does not exist.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Change the primary color to black and the secondary color to white
@@ -34,7 +34,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## Snippets
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] = {
 // The existing colours from San Andreas
 0x000000FF, 0xF5F5F5FF, 0x2A77A1FF, 0x840410FF, 0x263739FF, 0x86446EFF, 0xD78E10FF, 0x4C75B7FF, 0xBDBEC6FF, 0x5E7072FF,
@@ -67,7 +67,7 @@ new VehicleColoursTableRGBA[256] = {
 };
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,7 +2,7 @@
 title: DisableNameTagLOS
 sidebar_label: DisableNameTagLOS
 description: Disables the nametag Line-Of-Sight checking so that players can see nametags through objects.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Disables the nametag Line-Of-Sight checking so that players can see nametags thr
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableNameTagLOS();
@@ -22,7 +22,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

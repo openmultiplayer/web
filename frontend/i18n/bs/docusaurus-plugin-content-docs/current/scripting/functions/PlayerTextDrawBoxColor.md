@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Deskripcija
 
-Postavlja boju box-a textdraw-a (PlayerTextDrawUseBox).
+Postavlja boju box-a textdraw-a ([PlayerTextDrawUseBox](PlayerTextDrawUseBox)).
 
 | Ime             | Deskripcija                                               |
 | --------------- | --------------------------------------------------------- |
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

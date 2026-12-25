@@ -2,6 +2,7 @@
 title: Estados de Porta
 sidebar_label: Estados de Porta
 description: Informações sobre o tamanho de byte e seus bits de estado de porta correspondentes.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -105,7 +106,7 @@ Estático      Portas                   Capô / Porta-malas
 
 Trecho útil para evitar trabalhar demais com os bits e bytes.
 
-```c
+```pawn
 enum Door
 {
     DOOR_HOOD,
@@ -131,7 +132,7 @@ stock GetDoorState(doorStates, Door:door, DoorState:doorState)
 
 ## Exemplo de uso
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -2,7 +2,7 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: Aktörün animasyonunu durdurma.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -17,13 +17,13 @@ Herhangi bir oluşturulan aktörün yaptığı animasyonunu durdurur.
 
 ## Çalışınca Vereceği Sonuçlar
 
-1: Fonksiyon başarıyla çalıştı.
+**1**: Fonksiyon başarıyla çalıştı.
 
-0: Fonksiyon geçersiz aktör ID'si girildiği için çalışmadı.
+**0**: Fonksiyon geçersiz aktör ID'si girildiği için çalışmadı.
 
 ## Örnekler
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

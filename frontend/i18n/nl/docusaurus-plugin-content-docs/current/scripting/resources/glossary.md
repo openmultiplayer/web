@@ -2,7 +2,7 @@
 title: "Begrippenlijst"
 sidebar_label: "Begrippenlijst"
 description: Verklarende woordenlijst.
-tags: []
+tags: ["glossary"]
 ---
 
 | Term                                              | Betekenis                                                |

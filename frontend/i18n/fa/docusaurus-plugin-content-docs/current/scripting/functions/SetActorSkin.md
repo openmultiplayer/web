@@ -24,7 +24,7 @@ skin actor رو تنظیم می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

@@ -18,11 +18,11 @@ tags: ["vehicle"]
 
 ## مقادیر برگشتی
 
-همیشه اول در gamemode فراخوانده می‌شود بنابراین برگرداندن 0 در آنجا سایر filterscript ها را نیز از پردازش آن مسدود می‌کند.
+همیشه اول در gamemode فراخوانده می‌شود بنابراین برگرداندن **0** در آنجا سایر filterscript ها را نیز از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,11 +32,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
-این کالبک توسط ChangeVehicleColor فراخوانده نمی‌شود. گمراه‌کننده است، این کالبک برای pay 'n' spray فراخوانده نمی‌شود (فقط modshop ها).
+- این کالبک توسط [ChangeVehicleColor](../functions/ChangeVehicleColor) فراخوانده نمی‌شود.
+- گمراه‌کننده است، این کالبک برای pay 'n' spray فراخوانده نمی‌شود (فقط modshop ها).
 
 رفع اینجا: https://pastebin.com/G81da7N1
 
@@ -44,7 +45,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 
 :::warning
 
-باگ‌های شناخته شده: پیش‌نمایش کامپوننت داخل mod shop ممکن است این کالبک را فراخوانی کند.
+**باگ‌های شناخته شده:** پیش‌نمایش کامپوننت داخل mod shop ممکن است این کالبک را فراخوانی کند.
 
 :::
 

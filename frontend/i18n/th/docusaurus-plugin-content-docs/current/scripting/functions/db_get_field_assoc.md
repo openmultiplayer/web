@@ -18,16 +18,16 @@ Get the contents of field with specified name.
 
 ## ส่งคืน
 
-Returns 1 if successful, otherwise 0 if DBResult:dbresult is a NULL reference or the column index not available.
+Returns **1** if successful, otherwise **0** if **DBResult:dbresult** is a _NULL_ reference or the column index not available.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {
     // Declare "p_name"
-    new p_name[MAX_PLAYER_NAME+1];
+    new p_name[MAX_PLAYER_NAME + 1];
 
     // Declare "query" and "db_result"
     static query[61], DBResult:db_result;
@@ -53,11 +53,11 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

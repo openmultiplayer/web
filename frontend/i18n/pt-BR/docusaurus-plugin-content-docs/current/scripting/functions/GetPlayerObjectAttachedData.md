@@ -28,7 +28,7 @@ Obtenha os dados de anexo de um objeto de jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new
     parentVehicle,
     parentObject,

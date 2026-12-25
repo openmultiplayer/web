@@ -31,7 +31,7 @@ Retrieve the damage statuses of a vehicle.
 
 ## Examples
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

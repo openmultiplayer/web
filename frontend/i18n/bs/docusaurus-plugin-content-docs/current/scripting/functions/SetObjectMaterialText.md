@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: Zamijeni teksturu objekta sa tekstom.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -24,13 +24,13 @@ Zamijeni teksturu objekta sa tekstom.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena.
+**0**: Funkcija neuspješno izvršena.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new objectId = CreateObject(19353, 0, 0, 10, 0.0, 0.0, 90.0); // kreiraj objekat
@@ -41,7 +41,7 @@ if (strcmp("/text", cmdtext, true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
@@ -51,7 +51,7 @@ Ugradnja boja može se koristiti za više boja u tekstu.
 
 :::warning
 
-MORAŠ koristiti ARGB format boje, ne RGBA kao što se koristi u klijent porukama i sl.
+MORAŠ koristiti **ARGB** format boje, ne RGBA kao što se koristi u klijent porukama i sl.
 
 :::
 
@@ -62,6 +62,6 @@ MORAŠ koristiti ARGB format boje, ne RGBA kao što se koristi u klijent porukam
 
 ## Filterskripte koje podržavaju teksturisanje/text
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) od Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) od Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) od RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) od Pottus

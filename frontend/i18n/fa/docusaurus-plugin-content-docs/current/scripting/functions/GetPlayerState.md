@@ -15,16 +15,16 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-وضعیت فعلی بازیکن به صورت integer (مراجعه کنید به: [Player States](../resources/playerstates)).
+**وضعیت** فعلی بازیکن به صورت integer (مراجعه کنید به: [Player States](../resources/playerstates)).
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    new PLAYER_STATE:state = GetPlayerState(killerid); // Get the killer's state
+    new PLAYER_STATE:playerState = GetPlayerState(killerid); // Get the killer's state
 
-    if (state == PLAYER_STATE_DRIVER) // If the killer was in a vehicle
+    if (playerState == PLAYER_STATE_DRIVER) // If the killer was in a vehicle
     {
         //It's a driver drive-by, take some money
         GivePlayerMoney(killerid, -10000);

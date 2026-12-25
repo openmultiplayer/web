@@ -13,7 +13,7 @@ tags: ["vehicle"]
 
 ## Опис
 
-Ова повратна функција се позива када се возило респаунује.
+Ова повратна функција се позива када се возило **ре**спаунује.
 
 | Име       | Опис                            |
 | --------- | ------------------------------- |
@@ -29,10 +29,10 @@ tags: ["vehicle"]
 
 ## Приемри
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehicle %i spawned!",vehicleid);
+    printf("Vehicle %i spawned!", vehicleid);
     return 1;
 }
 ```

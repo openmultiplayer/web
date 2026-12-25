@@ -2,6 +2,7 @@
 title: "Material‑tekstuitlijning"
 sidebar_label: "Material‑tekstuitlijning"
 description: Lijst met uitlijningen voor SetObjectMaterialText.
+tags: ["object", "material"]
 ---
 
 :::info

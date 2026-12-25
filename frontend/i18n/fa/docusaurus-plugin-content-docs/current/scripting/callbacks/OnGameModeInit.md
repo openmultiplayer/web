@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: این کالبک با استارت شدن gamemode فعال می شود.
-tags: []
+tags: ["gamemode"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -21,7 +21,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode start shod!");
@@ -31,11 +31,11 @@ public OnGameModeInit()
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::tip
 
-این تابع همچنین میتواند در یک فیلتر اسکریپت مورد استفاده قرار گیرد تا تشخیص دهد که حالت gamemode با دستورات
+این تابع همچنین میتواند در یک فیلتر اسکریپت مورد استفاده قرار گیرد تا تشخیص دهد که حالت gamemode با [دستورات](../../server/ControllingServer#دستورات-rcon)
 مانند changemode یا gmx تغییر می کند، زیرا تغییر gamemode باعث بارگیری مجدد فیلتر اسکریپت نمی شود.
 
 :::

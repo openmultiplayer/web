@@ -24,7 +24,7 @@ Verifica se a tela widescreen do jogador está ligada ou desligada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/widescreencheck", true))

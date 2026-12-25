@@ -2,7 +2,7 @@
 title: GetSVarFloat
 sidebar_label: GetSVarFloat
 description: Dobija float vrijednost server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -15,17 +15,17 @@ Ova funkcija je dodana u SA-MP 0.3.7 R2 i ne radi u nižim verzijama!
 
 Dobija float vrijednost server varijable.
 
-| Ime     | Deskripcija                                                                           |
-| ------- | ------------------------------------------------------------------------------------- |
-| varname | Ime server varijable (osjetljivo na mala i velika slova). Dodijeljeno u SetSVarFloat. |
+| Ime     | Deskripcija                                                                                           |
+| ------- | ----------------------------------------------------------------------------------------------------- |
+| varname | Ime server varijable (osjetljivo na mala i velika slova). Dodijeljeno u [SetSVarFloat](SetSVarFloat). |
 
 ## Returns
 
-Float vrijednost navedene varijable poslužitelja. I dalje će vraćati 0 ako varijabla nije postavljena.
+Float vrijednost navedene varijable poslužitelja. I dalje će vraćati **0** ako varijabla nije postavljena.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarFloat("Version", 0.37);
 // ispisati će verziju koju server ima

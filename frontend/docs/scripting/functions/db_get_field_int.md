@@ -13,7 +13,7 @@ This function is deprecated. Please see [DB_GetFieldInt](DB_GetFieldInt).
 
 ## Description
 
-Get the content of a field as an integer from db_query
+Get the content of a field as an integer from [db_query](db_query).
 
 | Name              | Description                      |
 | ----------------- | -------------------------------- |
@@ -26,7 +26,7 @@ Retrieved value as an integer.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -101,7 +101,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -152,11 +152,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
 
 :::
 

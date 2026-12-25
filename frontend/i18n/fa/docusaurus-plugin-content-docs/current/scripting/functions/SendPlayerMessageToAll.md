@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     // format a message to contain the player's id in front of it
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

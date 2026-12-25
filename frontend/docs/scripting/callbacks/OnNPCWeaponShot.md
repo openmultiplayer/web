@@ -27,7 +27,7 @@ Return `false` to prevent the shot from being processed, or `true` to allow it.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     // Only notify players tracking this NPC
@@ -54,7 +54,7 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is called for each shot fired by the NPC
 - The `hittype` parameter indicates what was hit (none, player, vehicle, object, etc.)

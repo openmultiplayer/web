@@ -18,19 +18,19 @@ Set posisi pada kendaraan.
 
 ## Returns
 
-1: Fungsi berhasil dijalankan.
+**1**: Fungsi berhasil dijalankan.
 
-0: Fungsi gagal dijalankan. Ini berarti kendaraan tidak ada.
+**0**: Fungsi gagal dijalankan. Ini berarti kendaraan tidak ada.
 
 ## Contoh
 
-```c
+```pawn
 // Letakkan kendaraan player pada koordinat 0, 0, 3 (Tengah Map SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0, 0, 3);
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 

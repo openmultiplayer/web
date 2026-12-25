@@ -25,7 +25,7 @@ Defina a velocidade de um jogador nos eixos X, Y e Z.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/jump", cmdtext))

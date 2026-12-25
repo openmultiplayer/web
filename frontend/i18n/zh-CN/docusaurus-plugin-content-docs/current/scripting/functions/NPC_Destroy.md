@@ -5,7 +5,7 @@ description: 销毁 NPC。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -21,7 +21,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/destroynpc", true))
@@ -50,11 +50,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-- 这将从服务器中完全移除 NPC，ID 在销毁后变为无效。
+这将从服务器中完全移除 NPC，ID 在销毁后变为无效。
 
 :::
 
@@ -65,4 +65,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [OnNPCDestroy](../callbacks/OnNPCDestroy): NPC 销毁时调用
+- [OnNPCDestroy](../callbacks/OnNPCDestroy): 当 NPC 被销毁时调用

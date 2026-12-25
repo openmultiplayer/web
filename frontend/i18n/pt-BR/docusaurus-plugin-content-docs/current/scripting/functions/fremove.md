@@ -10,9 +10,9 @@ tags: ["file management"]
 
 Exclua um arquivo.
 
-| Nome | Descrição |
-| ---------------- | ------------------------------- |
-| const filename[] | O caminho do arquivo a ser excluído. |
+| Nome             | Descrição                                |
+| ---------------- | ---------------------------------------- |
+| const filename[] | O **caminho** do arquivo a ser excluído. |
 
 ## Retornos
 
@@ -24,7 +24,7 @@ Exclua um arquivo.
 
 **Excluir um arquivo:**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("The file \"example.txt\" removed.");
@@ -36,7 +36,7 @@ else
 ```
 **Excluir um diretório:**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("The directory \"logs\" removed.");
@@ -46,11 +46,11 @@ else
     print("The directory \"logs\" does not exists, or it is not empty.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Os arquivos que estão atualmente abertos (fopen) devem ser fechados primeiro (fclose) para serem excluídos.
+Os arquivos que estão atualmente abertos ([fopen](fopen)) devem ser fechados primeiro ([fclose](fclose)) para serem excluídos.
 
 :::
 

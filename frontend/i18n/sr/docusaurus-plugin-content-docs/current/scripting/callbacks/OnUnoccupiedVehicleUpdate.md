@@ -23,11 +23,11 @@ tags: ["vehicle"]
 
 ## Враћа
 
-Увек се прво позива у филтер скриптама, па враћање 0 такође блокира друге скрипте да је виде.
+Увек се прво позива у филтер скриптама, па враћање **0** такође блокира друге скрипте да је виде.
 
 ## Пример
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Проверавамо да ли се много удаљио
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

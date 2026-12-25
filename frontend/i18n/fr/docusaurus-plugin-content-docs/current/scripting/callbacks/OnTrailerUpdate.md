@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Cette callback est appelée quand un joueur envoie une mise à jour d'un trailer (véhicule).
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Paramètres
@@ -22,7 +22,7 @@ Cette callback est appelée quand un joueur envoie une mise à jour d'un trailer
 
 ## Exemple
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -30,7 +30,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 

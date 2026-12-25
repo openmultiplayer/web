@@ -18,18 +18,18 @@ Converte uma string em um float.
 
 ## Retornos
 
-O valor flutuante solicitado.
+O valor float solicitado.
 
 ## Exemplos
 
-```c
+```pawn
 new string[4] = "6.9"; // Uma string contendo um float.
 
 new Float:value = strfloat(string);
 
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
-## Notas
+## Bom saber
 
 :::note
 

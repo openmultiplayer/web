@@ -18,7 +18,7 @@ virtual world id ای 3D text label رو تنظیم می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 10.0, 20, false);
@@ -30,4 +30,3 @@ Set3DTextLabelVirtualWorld(gMyLabel, 60);
 ## توابع مرتبط
 
 - [Get3DTextLabelVirtualWorld](Get3DTextLabelVirtualWorld): گرفتن virtual world id ای 3D text label.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): تنظیم virtual world id ای player 3D text label.

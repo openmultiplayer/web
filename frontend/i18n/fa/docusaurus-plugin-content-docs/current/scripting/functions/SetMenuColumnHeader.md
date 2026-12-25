@@ -22,7 +22,7 @@ tags: ["menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:gTestMenu;
 
 // There are two rows in this menu
@@ -35,7 +35,7 @@ AddMenuItem(gTestMenu, 0, "Row1 Item1");
 AddMenuItem(gTestMenu, 1, "Row2 Item1");
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

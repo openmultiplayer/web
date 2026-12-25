@@ -15,25 +15,25 @@ Callback ini di panggil ketika klien/pemain memperbarui server dengan statusnya.
 
 ## Returns
 
-0 - Pembaruan dari pemain ini tidak akan di duplikat ke klien lain.
+**0** - Pembaruan dari pemain ini tidak akan di duplikat ke klien lain.
 
-1 - Menunjukkan bahwa pembaruan ini dapat diproses secara normal dan dikirim ke pemain lain.
+**1** - Menunjukkan bahwa pembaruan ini dapat diproses secara normal dan dikirim ke pemain lain.
 
 Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Mengembalikan senjata kepada pemain saat ini
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Jika dia mengganti senjata sejak pembaruan terakhir
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Jika dia mengganti senjata sejak pembaruan terakhir
     {
         // Mari kita memanggil balik panggilan bernama OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Memperbarui variabel senjata
     }
-    return 1; // Kirim pembaruan ini ke pemain lain.
+    return 1; // Kirim pembaruan ini ke pemain lain
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -51,17 +51,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Darah pemain telah berubah sejak pembaruan terakhir -> server, jadi jelas itu yang diperbarui.
-        // Mari kita lakukan pemeriksaan lanjutan untuk melihat apakah dia kehilangan atau memperoleh Darah, cheat anti-health? ;)
+        // Darah pemain telah berubah sejak pembaruan terakhir -> server, jadi jelas itu yang diperbarui
+        // Mari kita lakukan pemeriksaan lanjutan untuk melihat apakah dia kehilangan atau memperoleh Darah
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 <NoteNPCCallbacks />
 

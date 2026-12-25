@@ -19,7 +19,7 @@ tags: ["math"]
 
 ## مثال‌ها
 
-```c
+```pawn
 //The arc cosine of 0.500000 is 60.000000 degrees.
 
 public OnGameModeInit()

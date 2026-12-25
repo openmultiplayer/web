@@ -2,10 +2,10 @@
 title: SetPlayerObjectMoveSpeed
 sidebar_label: SetPlayerObjectMoveSpeed
 description: 设置玩家物体的移动速度。
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -25,7 +25,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 MovePlayerObject(playerid, playerobjectid, 1003.3915, -643.3342, 114.5122,  0.8);
 
@@ -35,6 +35,6 @@ SetPlayerObjectMoveSpeed(playerid, playerobjectid, 1.5);
 
 ## 相关函数
 
-- [MovePlayerObject](MovePlayerObject): 以指定速度移动玩家物体至新坐标
-- [GetPlayerObjectMoveSpeed](GetPlayerObjectMoveSpeed): 获取玩家物体的当前移动速度
-- [SetObjectMoveSpeed](SetObjectMoveSpeed): 设置全局物体的移动速度
+- [MovePlayerObject](MovePlayerObject): 以指定速度将玩家物体移动到新位置
+- [GetPlayerObjectMoveSpeed](GetPlayerObjectMoveSpeed): 获取玩家物体的移动速度
+- [SetObjectMoveSpeed](SetObjectMoveSpeed): 设置物体的移动速度

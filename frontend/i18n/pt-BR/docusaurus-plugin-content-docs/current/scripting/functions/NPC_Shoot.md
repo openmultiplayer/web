@@ -2,7 +2,7 @@
 title: NPC_Shoot
 sidebar_label: NPC_Shoot
 description: "Faz um NPC disparar um tiro de arma."
-tags: ["npc", "weapon", "shoot", "combat"]
+tags: ["npc", "weapon", "shooting", "combat"]
 ---
 
 
@@ -15,16 +15,16 @@ Faz um NPC disparar um tiro de arma.
 | Nome | Descrição |
 | ------------------- | --------------------------------------------------------- |
 | npcid | O ID do NPC |
-| weapon | A arma ID para usar para atirar |
+| weapon | O ID da arma para usar para atirar |
 | hitId | O ID da entidade alvo sendo baleada |
 | hitType | O tipo de entidade atingida (jogador, NPC, veículo, etc.) |
-| endPointX | Coordenada X do ponto final do marcador |
-| endPointY | Coordenada Y do ponto final do marcador |
-| endPointZ | Coordenada Z do ponto final do marcador |
-| offsetX | Deslocamento X do ponto de acerto |
-| offsetY | Deslocamento Y do ponto de acerto |
-| offsetZ | Deslocamento Z do ponto de acerto |
-| isHit | Se o tiro realmente atinge o alvo |
+| Float:endPointX | Coordenada X do ponto final do marcador |
+| Float:endPointY | Coordenada Y do ponto final do marcador |
+| Float:endPointZ | Coordenada Z do ponto final do marcador |
+| Float:offsetX | Deslocamento X do ponto de acerto |
+| Float:offsetY | Deslocamento Y do ponto de acerto |
+| Float:offsetZ | Deslocamento Z do ponto de acerto |
+| bool:isHit | Se o tiro realmente atinge o alvo |
 | checkInBetweenFlags | Sinalizadores de verificação de entidade (padrão: NPC_ENTITY_CHECK_ALL) |
 
 ## Retornos
@@ -33,7 +33,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcshoot", true))
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC deve ter uma arma definida com `NPC_SetWeapon` antes de disparar
 - Use `isHit = false` para tiros de advertência ou fogo de supressão

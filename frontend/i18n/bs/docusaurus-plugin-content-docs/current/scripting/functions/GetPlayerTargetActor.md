@@ -25,7 +25,7 @@ ID naciljanog aktora, ili INVALID_ACTOR_ID ako ga nema.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -38,11 +38,12 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Ne radi za joypad/kontrolere i nakon određene udaljenosti. Ne radi za snajpersku pušku, jer se ništa ne zaključava i kao takva ne može i neće vratiti igrača.
+- Ne radi za joypad/kontrolere i nakon određene udaljenosti.
+- Ne radi za snajpersku pušku, jer se ništa ne zaključava i kao takva ne može i neće vratiti igrača.
 
 :::
 

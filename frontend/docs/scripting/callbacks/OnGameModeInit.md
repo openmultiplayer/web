@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: This callback is triggered when the gamemode starts.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Description
@@ -17,7 +17,7 @@ It is always called first in gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started!");
@@ -25,11 +25,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-This function can also be used in a filterscript to detect if the gamemode changes with RCON commands like changemode or gmx, as changing the gamemode does not reload a filterscript.
+This function can also be used in a filterscript to detect if the gamemode changes with [RCON commands](../../server/ControllingServer#rcon-commands) like changemode or gmx, as changing the gamemode does not reload a filterscript.
 
 :::
 

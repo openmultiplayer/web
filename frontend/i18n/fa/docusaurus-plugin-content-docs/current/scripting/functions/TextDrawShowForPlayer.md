@@ -7,7 +7,7 @@ tags: ["player", "textdraw"]
 
 ## توضیحات
 
-یک textdraw رو برای یک بازیکن خاص نشون می‌ده.
+یک [textdraw](TextDrawCreate) رو برای یک بازیکن خاص نشون می‌ده.
 
 | نام         | توضیحات                                                                                           |
 | ----------- | ------------------------------------------------------------------------------------------------- |
@@ -22,7 +22,7 @@ tags: ["player", "textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -38,11 +38,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
-اگر فقط یک بازیکن textdraw رو می‌بینه، بهتره از player-textdraw ها استفاده کنی. این برای textdraw هایی که باید اطلاعات مخصوص یک بازیکن رو نشون بدن هم مفیده.
+اگر فقط یک بازیکن textdraw رو می‌بینه، بهتره از [player-textdraw ها](CreatePlayerTextDraw) استفاده کنی. این برای textdraw هایی که باید اطلاعات مخصوص یک بازیکن رو نشون بدن هم مفیده.
 
 :::
 

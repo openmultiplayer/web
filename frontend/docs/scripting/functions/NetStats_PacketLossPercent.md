@@ -15,12 +15,12 @@ Gets the packet loss percentage of a player. Packet loss means data the player i
 
 ## Returns
 
-The percentage packet loss as a float. 0 if player not connected.
+The percentage packet loss as a float. **0** if player not connected.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
     {
@@ -32,29 +32,29 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
 This function has been found to be currently unreliable the output is not as expected when compared to the client. Therefore this function should not be used as a packet loss kicker. A more accurate packetloss function:
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* Returns the packetloss percentage of the given playerid - Made by Fusez */
 
-    if(!IsPlayerConnected(playerid))
+    if (!IsPlayerConnected(playerid))
     {
         return 0;
     }
 
-    new nstats[400+1], nstats_loss[20], start, end;
+    new nstats[400 + 1], nstats_loss[20], start, end;
     GetPlayerNetworkStats(playerid, nstats, sizeof (nstats));
 
     start = strfind(nstats, "packetloss", true);
     end = strfind(nstats, "%", true, start);
 
-    strmid(nstats_loss, nstats, start+12, end, sizeof (nstats_loss));
+    strmid(nstats_loss, nstats, start + 12, end, sizeof (nstats_loss));
     packetLoss = floatstr(nstats_loss);
     return 1;
 }

@@ -2,6 +2,7 @@
 title: "Wapenslots"
 sidebar_label: "Wapenslots"
 description: Wapenslots gebruikt door GetWeaponSlot en GetPlayerWeaponData.
+tags: ["weapon"]
 ---
 
 :::info

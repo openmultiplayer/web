@@ -22,7 +22,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (fcopy("example.txt", "file.txt"))
 {
     // موفقیت
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

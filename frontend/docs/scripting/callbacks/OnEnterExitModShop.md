@@ -9,11 +9,11 @@ tags: ["player"]
 
 This callback is called when a player enters or exits a mod shop.
 
-| Name       | Description                                                                  |
-| ---------- | ---------------------------------------------------------------------------- |
-| playerid   | The ID of the player that entered or exited the modshop                      |
-| enterexit  | 1 if the player entered or 0 if they exited                                  |
-| interiorid | The interior ID of the modshop that the player is entering (or 0 if exiting) |
+| Name       | Description                                                                                                            |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------- |
+| playerid   | The ID of the player that entered or exited the modshop                                                                |
+| enterexit  | **1** if the player entered or **0** if they exited                                                                    |
+| interiorid | The [interior ID](../resources/interiorids#modding-shops) of the modshop that the player is entering (or 0 if exiting) |
 
 ## Returns
 
@@ -21,7 +21,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // If enterexit is 0, this means they are exiting
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Known Bug(s): Players collide when they get into the same mod shop.
+**Known Bug(s):** Players collide when they get into the same mod shop.
 
 :::
 

@@ -16,13 +16,13 @@ Set the health of a player.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player specified does not exist.
+**0**: The function failed to execute. This means the player specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //Sets the players health to full
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -40,11 +40,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-If a player's health is set to 0 or a minus value, they will die instantly. If a player's health is below 10 or above 98303, their health bar will flash.
+- If a player's health is set to 0 or a minus value, they will die instantly.
+- If a player's health is below 10 or above 32768, their health bar will flash.
 
 :::
 

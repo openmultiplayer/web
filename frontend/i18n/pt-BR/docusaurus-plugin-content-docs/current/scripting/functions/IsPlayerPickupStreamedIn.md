@@ -1,7 +1,7 @@
 ---
 title: IsPlayerPickupStreamedIn
 sidebar_label: IsPlayerPickupStreamedIn
-description: "Verifica se uma captura de jogador foi transmitida para o jogador."
+description: "Verifica se um player-pickup foi transmitido para o jogador."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
@@ -10,20 +10,20 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## Descrição
 
-Verifica se uma captura de jogador foi transmitida para o jogador.
+Verifica se um player-pickup foi transmitido para o jogador.
 
 | Nome | Descrição |
 | -------- | ---------------------------- |
 | playerid | O ID do jogador.        |
-| pickupid | O ID do captador do jogador. |
+| pickupid | O ID do player-pickup. |
 
 ## Retornos
 
-Esta função retorna **true** se a captação do jogador for transmitida para o jogador ou **false** se não for.
+Esta função retorna **true** se o player-pickup for transmitido para o jogador ou **false** se não for.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS]; // Crie uma variável para armazenar o ID de coleta do jogador
 
 public OnPlayerConnect(playerid)
@@ -46,12 +46,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que ficará visível para apenas um jogador.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destrua um player-pickup.
-- [IsValidPlayerPickup](IsValidPlayerPickup): Verifica se a coleta do jogador é válida.
+- [IsValidPlayerPickup](IsValidPlayerPickup): Verifica se o player-pickup é válido.
 - [SetPlayerPickupPos](SetPlayerPickupPos): Define a posição de um player-pickup.
-- [GetPlayerPickupPos](GetPlayerPickupPos): Obtém as coordenadas de uma coleta de jogador.
+- [GetPlayerPickupPos](GetPlayerPickupPos): Obtém as coordenadas de um player-pickup.
 - [SetPlayerPickupModel](SetPlayerPickupModel): Define o modelo de um player-pickup.
-- [GetPlayerPickupModel](GetPlayerPickupModel): Obtém o modelo ID de um player-pickup.
-- [SetPlayerPickupType](SetPlayerPickupType): Define o tipo de captação do jogador.
+- [GetPlayerPickupModel](GetPlayerPickupModel): Obtém o ID do modelo de um player-pickup.
+- [SetPlayerPickupType](SetPlayerPickupType): Define o tipo do player-pickup.
 - [GetPlayerPickupType](GetPlayerPickupType): Obtém o tipo de pickup do jogador.
-- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): Define o mundo virtual ID de um player-pickup.
-- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): Obtém o mundo virtual ID de um player-pickup.
+- [SetPlayerPickupVirtualWorld](SetPlayerPickupVirtualWorld): Define o ID do mundo virtual de um player-pickup.
+- [GetPlayerPickupVirtualWorld](GetPlayerPickupVirtualWorld): Obtém o ID do mundo virtual de um player-pickup.

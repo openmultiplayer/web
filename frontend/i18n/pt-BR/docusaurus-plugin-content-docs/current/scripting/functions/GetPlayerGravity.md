@@ -22,7 +22,7 @@ A gravidade do jogador como flutuador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mygravity", true))

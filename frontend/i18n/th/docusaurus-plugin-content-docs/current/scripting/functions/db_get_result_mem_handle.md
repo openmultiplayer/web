@@ -13,11 +13,11 @@ This function was added in SA-MP 0.3.7 R1 and will not work in earlier versions!
 
 ## คำอธิบาย
 
-Get memory handle for an SQLite query that was executed with db_query.
+Get **memory handle** for an SQLite query that was executed with db_query.
 
-| Name  | Description                                    |
-| ----- | ---------------------------------------------- |
-| DB:db | The index of the query (returned by db_query). |
+| Name            | Description                                    |
+| --------------- | ---------------------------------------------- |
+| DBResult:result | The index of the query (returned by db_query). |
 
 ## ส่งคืน
 
@@ -25,7 +25,7 @@ Returns the memory handle for a specified query.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -75,7 +75,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

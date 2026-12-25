@@ -2,7 +2,7 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: This function does exactly the same as AddStaticPickup, except it returns a pickup ID.
-tags: []
+tags: ["pickup"]
 ---
 
 ## คำอธิบาย
@@ -24,7 +24,7 @@ The ID of the created pickup, -1 on failure (pickup max limit).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new pickup; // Create a variable to store the pickup ID in
 
 public OnGameModeInit()
@@ -39,13 +39,13 @@ DestroyPickup(pickup); // Example of using the pickup ID
 pickup = 0; // pickup variable needs to be reset to avoid future conflicts
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-- The only type of pickup that can be picked up from inside a vehicle is 14 (except for special pickups such as bribes).
+- The only type of pickup that can be picked up from inside a vehicle is **14** (except for special pickups such as bribes).
 - Pickups are shown to, and can be picked up by all players.
-- It is possible that if DestroyPickup() is used when a pickup is picked up, more than one player can pick up the pickup, due to lag. This can be circumvented through the use of variables.
+- It is possible that if DestroyPickup is used when a pickup is picked up, more than one player can pick up the pickup, due to lag. This can be circumvented through the use of variables.
 - Certain pickup types come with 'automatic responses', for example using an M4 model in the pickup will automatically give the player the weapon and some ammo.
 
 :::
@@ -58,7 +58,7 @@ For fully scripted pickups, type 1 should be used.
 
 :::warning
 
-Known Bug(s): Pickups that have a X or Y lower than -4096.0 or bigger than 4096.0 won't show up and won't trigger OnPlayerPickUpPickup either.
+**Known Bug(s):** Pickups that have a X or Y lower than -4096.0 or bigger than 4096.0 won't show up and won't trigger OnPlayerPickUpPickup either.
 
 :::
 

@@ -2,7 +2,7 @@
 title: max
 sidebar_label: max
 description: Funkcija korištena za usporedbu vrijednosti.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -20,8 +20,8 @@ Returna/vraća najmanji od a i b. Ako su oba ekvivalentna, vraća se a.
 
 ## Primjeri
 
-```c
-//S obzirom da je b veće rezultat će biti 5.
+```pawn
+//S obzirom da je b veće rezultat će biti 10.
 
 public OnGameModeInit()
 {
@@ -29,8 +29,8 @@ public OnGameModeInit()
         a, b, rezultat;
     a = 5;
     b = 10;
-    rezultat = max(a,b);
-    printf ("max(a,b) =", param, rezultat);
+    rezultat = max(a, b);
+    printf("max(a,b) =", param, rezultat);
     return 0;
 }
 ```

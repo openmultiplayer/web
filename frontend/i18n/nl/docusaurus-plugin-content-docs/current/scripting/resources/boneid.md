@@ -1,6 +1,7 @@
 ---
 title: "Bone‑ID's"
 sidebar_label: "Bone‑ID's"
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

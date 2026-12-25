@@ -24,7 +24,7 @@ tags: ["core", "arguments", "args"]
 
 </div>
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));

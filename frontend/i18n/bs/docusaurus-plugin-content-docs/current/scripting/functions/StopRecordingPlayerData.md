@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Zaustavlja sve snimke započete sa StartRecordingPlayerData za određenog igrača.
+Zaustavlja sve snimke započete sa [StartRecordingPlayerData](StartRecordingPlayerData) za određenog igrača.
 
 | Ime      | Deskripcija                              |
 | -------- | ---------------------------------------- |
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/stoprecording", cmdtext))

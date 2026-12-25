@@ -19,11 +19,11 @@ Defina a rotação de um objeto nos três eixos (X, Y e Z).
 
 ## Retornos
 
-Esta função sempre retorna 1, mesmo que o objeto não exista.
+Esta função sempre retorna **1**, mesmo que o objeto não exista.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new objectid = CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0);

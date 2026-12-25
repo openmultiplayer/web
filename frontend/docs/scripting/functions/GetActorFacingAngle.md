@@ -26,7 +26,7 @@ The actor's facing angle is stored in the specified variable.
 
 ## Examples
 
-```c
+```pawn
 new Float:facingAngle;
 GetActorFacingAngle(actorid, facingAngle);
 ```

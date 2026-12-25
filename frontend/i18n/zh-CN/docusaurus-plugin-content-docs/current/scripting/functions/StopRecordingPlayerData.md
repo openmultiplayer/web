@@ -2,7 +2,7 @@
 title: StopRecordingPlayerData
 sidebar_label: StopRecordingPlayerData
 description: 停止指定玩家通过StartRecordingPlayerData开始的所有数据录制。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/stoprecording", cmdtext))

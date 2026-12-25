@@ -9,10 +9,10 @@ tags: ["player"]
 
 Set the colour of a player's nametag and marker (radar blip).
 
-| Name     | Description                              |
-| -------- | ---------------------------------------- |
-| playerid | The ID of the player whose color to set. |
-| colour   | The color to set. Supports alpha values. |
+| Name     | Description                                                                                   |
+| -------- | --------------------------------------------------------------------------------------------- |
+| playerid | The ID of the player whose color to set.                                                      |
+| colour   | The color to set. Supports [alpha values](../resources/colorslist#alpha-values-transparency). |
 
 ## Returns
 
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Red, using hexadecimal notation:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,12 +28,12 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- This function will change player's color for everyone, even if player's color was changed with SetPlayerMarkerForPlayer for any other player.
-- If used under OnPlayerConnect, the affecting player will not see the color in the TAB menu.
+- This function will change player's color for everyone, even if player's color was changed with [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) for any other player.
+- If used under [OnPlayerConnect](../callbacks/OnPlayerConnect), the affecting player will not see the color in the TAB menu.
 
 :::
 

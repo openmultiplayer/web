@@ -15,7 +15,7 @@ Se llama cuando un jugador envía un mensaje en el chat.
 
 ## Devoluciones
 
-Retornar 0 en esta callback evitará que el texto escrito se muestre en el chat.
+Retornar **0** en esta callback evitará que el texto escrito se muestre en el chat.
 
 0 - Prevendrá a otros filterscripts de recibir este callback.
 
@@ -25,7 +25,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new pText[144];
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

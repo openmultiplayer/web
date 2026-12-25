@@ -2,7 +2,7 @@
 title: fseek
 sidebar_label: fseek
 description: Change the current position in the file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -24,7 +24,7 @@ The new position; relative to the start of the file.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,11 +52,11 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

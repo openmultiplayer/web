@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Этот коллбэк вызывается, когда игрок взаимодействует с диалогом, показанным ему через ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -11,13 +11,13 @@ tags: []
 
 Этот коллбэк вызывается, когда игрок взаимодействует с диалогом, показанным ему через ShowPlayerDialog.
 
-| Аргумент    | Описание                                                                                                                         |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| playerid    | ID игрока, взаимодействующего с диалогом.                                                                                        |
-| dialogid    | ID диалога, показанного через ShowPlayerDialog, с которым взаимодействует игрок.                                                 |
-| response    | 1 - нажатие на левую кнопку диалога (Enter), 0 нажатие на правую кнопку диалога (ESC) (всегда 1, если показана только 1 кнопка). |
-| listitem    | ID элемента списка, выбранного игроком (начинается с 0) (если у диалога выбран стиль списка, иначе всегда будет -1).             |
-| inputtext[] | Текст, введённый игроком в диалог или текст элемента списка, если у диалога выбран стиль списка.                                 |
+| Аргумент    | Описание                                                                                                                                 |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid    | ID игрока, взаимодействующего с диалогом.                                                                                                |
+| dialogid    | ID диалога, показанного через ShowPlayerDialog, с которым взаимодействует игрок.                                                         |
+| response    | **1** - нажатие на левую кнопку диалога (Enter), **0** нажатие на правую кнопку диалога (ESC) (всегда 1, если показана только 1 кнопка). |
+| listitem    | ID элемента списка, выбранного игроком (начинается с 0) (если у диалога выбран стиль списка, иначе всегда будет -1).                     |
+| inputtext[] | Текст, введённый игроком в диалог или текст элемента списка, если у диалога выбран стиль списка.                                         |
 
 ## Результат
 
@@ -27,7 +27,7 @@ tags: []
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Макрос ID диалога, с которым будет взаимодействие
 #define DIALOG_RULES 1
 
@@ -55,7 +55,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // В каком-либо месте кода
@@ -92,7 +92,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -105,7 +105,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Если игрок нажал 'Выбрать' или сделал двойной клик по оружию
         {
             // Выдаём ему оружие
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Выдаём desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Выдаём AK-47
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -139,7 +139,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Если игрок нажал 'Выбрать' или сделал двойной клик по оружию
         {
             // Выдаём ему оружие
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Выдаём M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Выдаём MP5
@@ -153,7 +153,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Примечания
+## Полезно знать
 
 :::note
 

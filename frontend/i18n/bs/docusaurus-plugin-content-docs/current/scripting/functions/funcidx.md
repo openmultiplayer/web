@@ -2,7 +2,7 @@
 title: funcidx
 sidebar_label: funcidx
 description: Ova funkcija vraća ID javne funkcije po imenu.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ ID funkcije (ID-ovi počinju na 0). -1 ako funkcija ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("ID od OnFilterScriptInit: %d", funcidx("OnFilterScriptInit"));

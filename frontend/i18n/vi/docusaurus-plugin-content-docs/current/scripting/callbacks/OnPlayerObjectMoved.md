@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Đối tượng người chơi đã được di chuyển: objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

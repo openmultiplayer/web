@@ -17,14 +17,14 @@ Essa callback é executada quando um veículo é modificado.
 
 ## Retornos
 
-Sempre executada primeiro no gamemode, retornar 0 irá impedir outros filterscripts de acessar a mesma.
+Sempre executada primeiro no gamemode, retornar **0** irá impedir outros filterscripts de acessar a mesma.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("O veículo %d foi modificado pelo ID %d com o componente %d",vehicleid, playerid,componentid);
+    printf("O veículo %d foi modificado pelo ID %d com o componente %d", vehicleid, playerid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Tuning Hacks"); // Anti-tuning hacks script
@@ -35,11 +35,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Essa callback NÃO É EXECUTADA ao utilizar a função AddVehicleComponent.
+Essa callback NÃO É EXECUTADA ao utilizar a função [AddVehicleComponent](../functions/AddVehicleComponent).
 
 :::
 

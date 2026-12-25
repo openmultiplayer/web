@@ -19,13 +19,13 @@ Abra um arquivo (para ler ou gravar).
 
 Retorna o identificador do arquivo. Este identificador é usado para leitura e escrita.
 
-0 se não conseguir abrir o arquivo.
+**0** se não conseguir abrir o arquivo.
 
 ## Exemplos
 
 **modo io_read:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -38,7 +38,7 @@ if (handle)
     // Sucesso
 
     // Leia o arquivo inteiro
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -56,7 +56,7 @@ else
 
 **modo io_write:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente escrita"
 new File:handle = fopen("file.txt", io_write);
 
@@ -82,7 +82,7 @@ else
 
 **modo io_readwrite:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 
 new File:handle = fopen("file.txt", io_readwrite);
@@ -96,7 +96,7 @@ if (handle)
     // Sucesso
 
     // Leia o arquivo inteiro
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -120,7 +120,7 @@ else
 
 **modo io_append:**
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 
@@ -141,12 +141,12 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
 - Esta função não pode acessar arquivos fora da pasta 'scriptfiles'!
-- Se você usar `io_read` e o arquivo não existir, ele retornará uma referência NULL. Usar referências inválidas em funções de arquivo irá travar seu servidor!
+- Se você usar `io_read` e o arquivo não existir, ele retornará uma referência _NULL_. Usar **referências inválidas** em funções de arquivo irá **travar** seu servidor! (Corrigido em open.mp)
 
 :::
 

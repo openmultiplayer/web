@@ -2,7 +2,7 @@
 title: fmatch
 sidebar_label: fmatch
 description: Pronađite naziv datoteke koji odgovara uzorku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -13,14 +13,14 @@ Pronađite naziv datoteke koji odgovara uzorku.
 | ------------- | -------------------------------------------------------------------- |
 | name          | Niz u kojem se nalazi rezultat vraćen je kao spakirani niz.          |
 | const pattern | Uzorak koji bi trebao odgovarati. Može sadržavati zamjenske znakove. |
-| indeks        | Broj datoteke, u slučaju da postoji više podudaranja.                |
-| veličina      | Maksimalna veličina imena parametra                                  |
+| index         | Broj datoteke, u slučaju da postoji više podudaranja.                |
+| size          | Maksimalna veličina _imena_ parametra                                |
 
 ## Returns
 
-Tačno(true) na uspjehu, netačno(false) na neuspjehu.
+Tačno(**true**) na uspjehu, netačno(**false**) na neuspjehu.
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

@@ -2,10 +2,10 @@
 title: NPC_DestroyAllPath
 sidebar_label: NPC_DestroyAllPath
 description: 销毁所有 NPC 路径。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -17,7 +17,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeExit()
 {
     // 获取清除前的路径数量
@@ -38,7 +38,7 @@ public OnGameModeExit()
 
 ```
 
-## 注意事项
+## 值得了解
 
 - 此函数会销毁服务器上的所有路径，当前正在沿路径移动的 NPC 将停止移动
 - 调用此函数后，所有路径 ID 都变为无效

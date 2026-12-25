@@ -18,13 +18,13 @@ Get the weapon and ammo in a specific player's weapon slot (e.g. the weapon in t
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The player isn't connected and/or the weapon slot specified is invalid (valid is 0-12).
+**0**: The function failed to execute. The player isn't connected and/or the weapon slot specified is invalid (valid is 0-12).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Common use: get all weapons and store info in an array containing 13 slots
 // The first value is the weapon ID, and second is the ammo
 
@@ -36,7 +36,7 @@ for (new i = 0; i <= 12; i++)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

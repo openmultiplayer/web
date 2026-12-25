@@ -2,7 +2,7 @@
 title: tolower
 sidebar_label: tolower
 description: This function changes a single character to lowercase.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The ASCII value of the character provided as lowercase.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

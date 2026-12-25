@@ -24,7 +24,7 @@ tags: ["player", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (HasPlayerObjectCameraCollision(playerid, playerobjectid))
 {
     printf("Player: %d  Object: %d  Camera collision: enable", playerid, playerobjectid);

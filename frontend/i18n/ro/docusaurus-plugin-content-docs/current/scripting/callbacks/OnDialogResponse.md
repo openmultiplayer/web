@@ -2,18 +2,18 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Acest callback este apelat atunci când un jucător răspunde unui dialog afișat prin ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Descriere
 
-Acest callback este apelat când un jucător răspunde unui dialog afișat prin ShowPlayerDialog, după apăsarea unui buton, apăsarea de ENTER/ESC sau dublu-click pe un element al unei liste (dacă s-a folosit un dialog de tip listă).
+Acest callback este apelat când un jucător răspunde unui dialog afișat prin [ShowPlayerDialog](../functions/ShowPlayerDialog), după apăsarea unui buton, apăsarea de ENTER/ESC sau dublu-click pe un element al unei liste (dacă s-a folosit un dialog de tip listă).
 
 | Nume        | Descriere                                                                                                                    |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | ID-ul jucătorului care a răspuns dialogului.                                                                                 |
-| dialogid    | ID-ul dialogului căruia jucătorul i-a răspuns, atribuit în ShowPlayerDialog.                                                 |
-| response    | 1 pentru butonul din stânga, 0 pentru butonul din dreapta (dacă numai un buton este afișat atunci mereu 1)                   |
+| dialogid    | ID-ul dialogului căruia jucătorul i-a răspuns, atribuit în [ShowPlayerDialog](../functions/ShowPlayerDialog).                |
+| response    | **1** pentru butonul din stânga, **0** pentru butonul din dreapta (dacă numai un buton este afișat atunci mereu 1).          |
 | listitem    | ID-ul elementului din listă selectat (începe de la 0) (doar dacă s-a folosit un dialog de tip listă, altfel va fi mereu -1). |
 | inputtext[] | Textul inserat de către jucător în căsuța de intrare, sau textul elementului din listă selectat.                             |
 
@@ -25,7 +25,7 @@ Mereu este apelat primul în filterscript-uri deci returnează 1 și blochează 
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Definim ID-ul dialogului pentru a putea prelucra răspunsurile
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // În ceva comandă
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // În ceva comandă
@@ -103,7 +103,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Dacă au apăsat pe butonul de 'Select' or sau au dat dublu-click pe o armă
         {
             // Give them the weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Le dăm desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Le dăm un AK-47
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // În ceva comandă
@@ -137,7 +137,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Dacă au apăsat pe butonul de 'Select' or sau au dat dublu-click pe o armă
         {
             // Give them the weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Give them an M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Give them an MP5
@@ -151,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

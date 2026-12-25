@@ -2,7 +2,7 @@
 title: GetConsoleVarAsInt
 sidebar_label: GetConsoleVarAsInt
 description: Get the integer value of a console variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## คำอธิบาย
@@ -19,12 +19,12 @@ The value of the specified console variable. 0 if the specified console variable
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new serverPort = GetConsoleVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

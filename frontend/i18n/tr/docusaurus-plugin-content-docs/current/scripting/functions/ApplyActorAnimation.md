@@ -2,7 +2,7 @@
 title: ApplyActorAnimation
 sidebar_label: ApplyActorAnimation
 description: Aktörlere animasyon yaptırma.
-tags: []
+tags: ["actor", "animation"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -11,27 +11,27 @@ tags: []
 
 Bu fonksiyon aktörlere animasyon uygulatmak için kullanılır.
 
-| Parametre  | Açıklama                                                                                             |
-| ---------- | ---------------------------------------------------------------------------------------------------- |
-| actorid    | Animasyonun uygulanacağı aktörün ID'si                                                               |
-| animlib[]  | Uygulanacak animasyonun kütüphanesi                                                                  |
-| animname[] | Uygulanacak animasyonun ismi                                                                         |
-| fDelta     | Animasyon oynatma hızı (4.1 tavsiye edilir)                                                          |
-| loop       | Döngü (Eğer 1 seçilirse animasyon sürekli oynatılır. Eğer 0 seçilirse animasyon bir defa oynatılır.) |
-| lockx      | Eğer 0 seçilirse aktör animasyon bittikten sonra başlamadan önceki koordinatlarına döner             |
-| locky      | Üsttekinin aynısı ancak Y ekseni için geçerlidir                                                     |
-| freeze     | Eğer 1 seçilirse animasyon sonunda aktör dondurulur, hareket edemez. 0 ise tam tersidir              |
-| time       | Milisaniye cinsinden animasyon süresi. Eğer 0 seçilirse sonsuz kez animasyon oynatılır               |
+| Parametre    | Açıklama                                                                                                     |
+| ------------ | ------------------------------------------------------------------------------------------------------------ |
+| actorid      | Animasyonun uygulanacağı aktörün ID'si                                                                       |
+| animlib[]    | Uygulanacak animasyonun kütüphanesi                                                                          |
+| animname[]   | Uygulanacak animasyonun ismi                                                                                 |
+| Float:fDelta | Animasyon oynatma hızı (4.1 tavsiye edilir)                                                                  |
+| bool:loop    | Döngü (Eğer **1** seçilirse animasyon sürekli oynatılır. Eğer **0** seçilirse animasyon bir defa oynatılır.) |
+| bool:lockx   | Eğer **0** seçilirse aktör animasyon bittikten sonra başlamadan önceki koordinatlarına döner                 |
+| bool:locky   | Üsttekinin aynısı ancak Y ekseni için geçerlidir                                                             |
+| bool:freeze  | Eğer **1** seçilirse animasyon sonunda aktör dondurulur, hareket edemez. **0** ise tam tersidir              |
+| time         | Milisaniye cinsinden animasyon süresi. Eğer **0** seçilirse sonsuz kez animasyon oynatılır                   |
 
 ## Çalışınca Vereceği Sonuçlar
 
-1: Fonksiyon başarıyla çalıştı.
+**1**: Fonksiyon başarıyla çalıştı.
 
-0: Fonksiyon çalışamadı. Hatalı aktör ID'si.
+**0**: Fonksiyon çalışamadı. Hatalı aktör ID'si.
 
 ## Örnekler
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -42,7 +42,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

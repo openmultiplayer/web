@@ -19,7 +19,7 @@ Destroys the specified menu.
 
 ## Examples
 
-```c
+```pawn
 new Menu:exampleMenu;
 exampleMenu = CreateMenu("Your Menu", 2, 200.0, 100.0, 150.0, 150.0);
 

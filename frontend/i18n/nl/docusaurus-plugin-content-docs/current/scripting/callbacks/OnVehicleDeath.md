@@ -20,7 +20,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -30,7 +30,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

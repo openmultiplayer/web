@@ -20,7 +20,7 @@ Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleStreamOut(vehicleid, forplayerid)
 {
     new string[48];
@@ -30,7 +30,7 @@ public OnVehicleStreamOut(vehicleid, forplayerid)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

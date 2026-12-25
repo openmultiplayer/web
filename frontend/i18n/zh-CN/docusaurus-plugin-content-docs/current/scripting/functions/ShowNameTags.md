@@ -2,7 +2,7 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: 切换玩家头顶名称标签、血条和护甲条的显示。
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## 描述
@@ -11,7 +11,7 @@ tags: []
 
 | 参数      | 说明                                        |
 | --------- | ------------------------------------------- |
-| bool:显示 | 'false'禁用显示，'true'启用显示（默认启用） |
+| bool:show | 'false'禁用显示，'true'启用显示（默认启用） |
 
 ## 返回值
 
@@ -19,7 +19,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 这将完全禁用所有玩家的名称标签
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意
+## 值得了解
 
 :::warning
 

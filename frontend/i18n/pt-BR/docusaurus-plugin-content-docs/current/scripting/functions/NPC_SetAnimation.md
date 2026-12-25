@@ -1,7 +1,7 @@
 ---
 title: NPC_SetAnimation
 sidebar_label: NPC_SetAnimation
-description: "Define uma animação para um NPC pela animação ID."
+description: "Define uma animação para um NPC pelo ID da animação."
 tags: ["npc", "animation"]
 ---
 
@@ -10,17 +10,17 @@ tags: ["npc", "animation"]
 
 ## Descrição
 
-Define uma animação para um NPC usando a animação ID.
+Define uma animação para um NPC usando o ID da animação.
 
 | Nome | Descrição |
 | ----------- | ------------------------------------------------- |
 | npcid | O ID do NPC |
-| animationid | A animação ID a ser definida |
-| delta | Velocidade de animação (normalmente 4.1) |
-| loop | Se a animação deve repetir |
-| lockX | Bloquear movimento no eixo X durante a animação |
-| lockY | Bloquear movimento no eixo Y durante a animação |
-| freeze | Congelar o NPC após a animação |
+| animationid | O ID da animação a ser definida |
+| Float:delta | Velocidade de animação (normalmente 4.1) |
+| bool:loop | Se a animação deve repetir |
+| bool:lockX | Bloquear movimento no eixo X durante a animação |
+| bool:lockY | Bloquear movimento no eixo Y durante a animação |
+| bool:freeze | Congelar o NPC após a animação |
 | time | Duração da animação em milissegundos (0 = infinito) |
 
 ## Retornos
@@ -29,7 +29,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setdance", true))
@@ -56,7 +56,7 @@ public ClearNPCAnimations(playerid, npcid)
     SendClientMessage(playerid, 0x00FF00FF, "NPC %d animations were cleared.", npcid);
 }
 ```
-## Notas
+## Bom saber
 
 - A animação IDs corresponde aos índices de animação GTA San Andreas
 - Use `NPC_ApplyAnimation` para animações por biblioteca e nome

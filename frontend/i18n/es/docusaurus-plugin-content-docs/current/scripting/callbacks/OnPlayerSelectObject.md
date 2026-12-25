@@ -1,7 +1,7 @@
 ---
 title: OnPlayerSelectObject
 description: Este callback se llama cuando un jugador selecciona un objeto después de que SelectObject fue usado.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descripción
@@ -20,15 +20,15 @@ Este callback se llama cuando un jugador selecciona un objeto después de que Se
 
 ## Devoluciones
 
-1 - Prevendrá a otros filterscripts de recibir este callback.
+**1** - Prevendrá a otros filterscripts de recibir este callback.
 
-0 - Indica que este callback será pasado al siguiente filterscript.
+**0** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("El jugador %d seleccionó el objeto %d", playerid, objectid);

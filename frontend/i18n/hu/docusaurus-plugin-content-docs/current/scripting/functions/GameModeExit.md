@@ -2,7 +2,7 @@
 title: GameModeExit
 sidebar_label: GameModeExit
 description: Leállítja a jelenlegi játékmódot
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Leírás
@@ -15,7 +15,7 @@ Ez a függvény nem ad vissza konkrét értékeket.
 
 ## Példák
 
-```c
+```pawn
 if (OneTeamHasWon)
 {
     GameModeExit();

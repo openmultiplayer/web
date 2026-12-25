@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -32,14 +32,17 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- Os x e y têm significados diferentes com valores TextDrawAlignment diferentes: 1 (esquerda): são o canto mais direito da caixa, coordenadas absolutas. 2 (centro): eles precisam ser invertidos (trocar os dois) e o valor x é a largura total da caixa. 3 (direita): x e y são as coordenadas do canto mais esquerdo da caixa
-- Usar o tipo de fonte 4 (sprite) e 5 (visualização do modelo) converte X e Y desta função das coordenadas de canto para WIDTH e HEIGHT (offsets).
+- Os x e y têm significados diferentes com valores [TextDrawAlignment](TextDrawAlignment) diferentes:
+  - 1 (esquerda): são o canto mais direito da caixa, coordenadas absolutas.
+  - 2 (centro): eles precisam ser invertidos (trocar os dois) e o valor x é a largura total da caixa.
+  - 3 (direita): x e y são as coordenadas do canto mais esquerdo da caixa
+- Usar o [tipo de fonte](TextDrawFont) 4 (sprite) e 5 (visualização do modelo) converte X e Y desta função das coordenadas de canto para WIDTH e HEIGHT (offsets).
 - A caixa TextDraw inicia 10.0 unidades para cima e 5.0 para a esquerda como origem (coordenada TextDrawCreate).
-- Esta função define a área clicável para uso com TextDrawSetSelectable, seja uma caixa mostrada ou não.
+- Esta função define a área clicável para uso com [TextDrawSetSelectable](TextDrawSetSelectable), seja uma caixa mostrada ou não.
 
 :::
 
@@ -51,7 +54,7 @@ Se quiser alterar o tamanho do texto de um textdraw que já está mostrado, não
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawGetTextSize](TextDrawGetTextSize): Obtém o eixo X e o eixo Y do textdraw.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -62,7 +65,7 @@ Se quiser alterar o tamanho do texto de um textdraw que já está mostrado, não
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

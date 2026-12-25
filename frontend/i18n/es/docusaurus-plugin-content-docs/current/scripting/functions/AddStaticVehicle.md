@@ -23,11 +23,11 @@ Añade un vehículo 'estático' (los modelos están pre-cargados para los jugado
 
 El ID del vehículo creado (entre 1 y MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) si el vehículo no fue creado (se alcanzó el límite de vehículos o se pasó un ID de modelo de vehículo no válido).
+**INVALID_VEHICLE_ID (65535)** si el vehículo no fue creado (se alcanzó el límite de vehículos o se pasó un ID de modelo de vehículo no válido).
 
 ## Ejemplos
 
-```c
+```pawn
 public OnGameModeInit() {
     // Añadir un Hydra al juego
     AddStaticVehicle(520, 2109.1763, 1503.0453, 32.2887, 82.2873, 0, 1);

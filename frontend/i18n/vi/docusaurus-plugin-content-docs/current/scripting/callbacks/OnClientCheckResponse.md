@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Callback này được gọi khi một yêu cầu SendClientCheck hoàn tất.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Mô Tả
@@ -22,7 +22,7 @@ Nó luôn được gọi đầu tiên trong các filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,13 +39,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::warning
 
-**Máy chủ SA:MP**: Callback này chỉ được gọi khi nó nằm trong một filterscript.
-
-**Máy chủ Open Multiplayer**: Callback này hoạt động bình thường trong gamemode / filterscript.
+- **Máy chủ SA-MP**: Callback này chỉ được gọi khi nó nằm trong một filterscript.
+- **Máy chủ open.mp**: Callback này hoạt động bình thường trong gamemode / filterscript.
 
 :::
 

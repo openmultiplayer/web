@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač klikne na player-textdraw. Nije pozvan kada igrač napusti select mode (ESC) - međutim, OnPlayerClickTextDraw jeste.
+Ovaj callback je pozvan kada igrač klikne na player-textdraw. Nije pozvan kada igrač napusti select mode (ESC) - međutim, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) jeste.
 
 | Ime          | Deskripcija                                    |
 | ------------ | ---------------------------------------------- |
@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -28,8 +28,8 @@ public OnPlayerConnect(playerid)
     // Napravi textdraw
     gPlayerTextDraw[playerid] = CreatePlayerTextDraw(playerid, 10.000000, 141.000000, "MyTextDraw");
     PlayerTextDrawTextSize(playerid, gPlayerTextDraw[playerid], 60.000000, 20.000000);
-    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid],0);
-    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid],0x000000ff);
+    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid], 0);
+    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid], 0x000000ff);
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
@@ -65,11 +65,11 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Kada igrač pritisne ESC da prekine selektovanje textdraw-a, OnPlayerClickTextDraw biva pozvan sa textdraw IDem od 'INVALID_TEXT_DRAW'. OnPlayerClickPlayerTextDraw neće biti pozvan.
+Kada igrač pritisne ESC da prekine selektovanje textdraw-a, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) biva pozvan sa textdraw IDem od 'INVALID_TEXT_DRAW'. OnPlayerClickPlayerTextDraw neće biti pozvan.
 
 :::
 

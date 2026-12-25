@@ -2,7 +2,7 @@
 title: Spectate Modes
 sidebar_label: Spectate Modes
 description: Spectate Modes used by PlayerSpectatePlayer and PlayerSpectateVehicle functions.
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info

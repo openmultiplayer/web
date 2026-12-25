@@ -21,7 +21,7 @@ Oyun modunda her zaman ilk olarak çağrılır, bu nedenle 0 döndürülürse di
 
 ## Örnek
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Bu fonksiyon ChangeVehiclePaintjob tarafından çağrılmaz. Oyuncunun kaplamayı ne zaman satın aldığını kontrol etmek için vSync'nin OnVehicleChangePaintjob'ını kullanabilirsiniz.
+- Bu fonksiyon [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob) tarafından çağrılmaz.
+- Oyuncunun kaplamayı ne zaman **satın aldığını** kontrol etmek için [vSync](https://github.com/Vasily-X/vSync)'nin OnVehicleChangePaintjob'ını kullanabilirsiniz.
 
 :::
 

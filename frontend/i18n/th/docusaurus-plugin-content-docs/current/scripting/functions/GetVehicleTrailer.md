@@ -19,12 +19,12 @@ The vehicle ID of the trailer or 0 if no trailer is attached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new trailerid = GetVehicleTrailer(vehicleid);
 DetachTrailerFromVehicle(trailerid);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

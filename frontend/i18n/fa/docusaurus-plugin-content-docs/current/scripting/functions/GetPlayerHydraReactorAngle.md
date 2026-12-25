@@ -19,7 +19,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new reactorAngle = GetPlayerHydraReactorAngle(playerid);
 ```
 

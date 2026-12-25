@@ -2,7 +2,7 @@
 title: DisableNameTagLOS
 sidebar_label: DisableNameTagLOS
 description: بررسی خط دید برچسب نام را غیرفعال می‌کند تا بازیکنان بتوانند برچسب نام‌ها را از میان آبجکت‌ها ببینند.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## توضیحات
@@ -15,7 +15,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableNameTagLOS();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

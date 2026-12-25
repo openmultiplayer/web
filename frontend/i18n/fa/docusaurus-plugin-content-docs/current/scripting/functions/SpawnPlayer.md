@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/spawn", true) == 0)
@@ -33,13 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 
-باگ‌های شناخته شده:
-
-- اگر آنها در خودرو باشند بازیکن را می‌کشد و سپس با یک بطری در دست spawn می‌شوند. (در open.mp اصلاح شده)
+**باگ‌های شناخته شده:** اگر آنها در خودرو باشند بازیکن را می‌کشد و سپس با یک بطری در دست spawn می‌شوند. (در open.mp اصلاح شده)
 
 :::
 

@@ -2,6 +2,7 @@
 title: Katkıda Bulunmak
 sidebar_label: Katkıda Bulunmak
 description: SA-MP ve open.mp wikisine katkıda bulunmak istiyorsanız bu başlığı inceleyebilirsiniz.
+tags: ["contributing", "documentation"]
 ---
 
 Bu dökümantasyon kaynağı katkıda bulunmak isteyen herkese açıktır. İhtiyacınız olan şeyler [GitHub](https://github.com) üzerinden bir hesap ve birazcık boş zaman. Git'i bilmenize gerek yok, giriş yaptığınız arayüz web arayüzünden her şeyi yapabilirsiniz.

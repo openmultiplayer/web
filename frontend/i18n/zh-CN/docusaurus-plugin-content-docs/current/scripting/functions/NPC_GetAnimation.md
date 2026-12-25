@@ -2,10 +2,10 @@
 title: NPC_GetAnimation
 sidebar_label: NPC_GetAnimation
 description: 获取 NPC 的当前动画数据。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -15,11 +15,11 @@ tags: ["npc", "动画"]
 | ------------ | ------------------------ |
 | npcid        | NPC 的 ID                |
 | &animationId | 存储动画 ID 的变量       |
-| &delta       | 存储动画速度的变量       |
-| &loop        | 存储动画是否循环的变量   |
-| &lockX       | 存储 X 轴锁定状态的变量  |
-| &lockY       | 存储 Y 轴锁定状态的变量  |
-| &freeze      | 存储结束时冻结状态的变量 |
+| &Float:delta | 存储动画速度的变量       |
+| &bool:loop   | 存储动画是否循环的变量   |
+| &bool:lockX  | 存储 X 轴锁定状态的变量  |
+| &bool:lockY  | 存储 Y 轴锁定状态的变量  |
+| &bool:freeze | 存储结束时冻结状态的变量 |
 | &time        | 存储动画时间的变量       |
 
 ## 返回值
@@ -28,14 +28,14 @@ tags: ["npc", "动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/getanim", true))
     {
         new npcid = PlayerNPC[playerid];
         if (npcid == INVALID_NPC_ID)
-            return SendClientMessage(playerid, 0xFF0000FF, "你没有在调试NPC。");
+            return SendClientMessage(playerid, 0xFF0000FF, "你没有 NPC。");
 
         new animid, time;
         new Float:delta;
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 如果与 [NPC_SetAnimation](NPC_SetAnimation) 一起使用，此函数不会返回数据
 - 除 npcid 外的所有参数都通过引用传递，将被修改
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_SetAnimation](NPC_SetAnimation): 通过 ID 设置动画
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 通过名称应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 - [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
 - [NPC_ResetAnimation](NPC_ResetAnimation): 重置动画状态
 

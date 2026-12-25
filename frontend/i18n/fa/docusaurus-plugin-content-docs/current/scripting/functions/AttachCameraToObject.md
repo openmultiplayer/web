@@ -20,7 +20,7 @@ tags: ["player", "object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-شما باید ابتدا شیء را ایجاد کنید، قبل از تلاش برای اتصال دوربین بازیکن به آن.
+شما باید ابتدا شیء را [ایجاد](CreateObject) کنید، قبل از تلاش برای اتصال دوربین بازیکن به آن.
 
 :::
 

@@ -7,12 +7,12 @@ tags: ["player"]
 
 ## Deskripcija
 
-Pozvano kada igrač pokupi pickup kreiran funkcijom CreatePickup.
+Pozvano kada igrač pokupi pickup kreiran funkcijom [CreatePickup](../functions/CreatePickup).
 
-| Ime      | Deskripcija                                      |
-| -------- | ------------------------------------------------ |
-| playerid | ID igrača koji je pokupio pickup.                |
-| pickupid | ID pickup-a, return-ovan od strane CreatePickup. |
+| Ime      | Deskripcija                                                                   |
+| -------- | ----------------------------------------------------------------------------- |
+| playerid | ID igrača koji je pokupio pickup.                                             |
+| pickupid | ID pickup-a, return-ovan od strane [CreatePickup](../functions/CreatePickup). |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

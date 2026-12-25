@@ -2,6 +2,7 @@
 title: SQLite 打开标志
 sidebar_label: SQLite 打开标志
 description: SQLite 数据库打开标志定义
+tags: ["sqlite"]
 ---
 
 :::note
@@ -38,6 +39,7 @@ description: SQLite 数据库打开标志定义
 
 :::note
 
-关于 VFS 的详细信息请参考：https://www.sqlite.org/c3ref/vfs.html
+- 关于这些标志的详细信息请参考：https://www.sqlite.org/c3ref/open.html
+- 关于 VFS 的详细信息请参考：https://www.sqlite.org/c3ref/vfs.html
 
 :::

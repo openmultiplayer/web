@@ -20,7 +20,7 @@ tags: ["math", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2.3, Float:Number2 = 3.5; // تعریف دو عدد اعشاری، Number1 (2.3) و Number2 (3.5)
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

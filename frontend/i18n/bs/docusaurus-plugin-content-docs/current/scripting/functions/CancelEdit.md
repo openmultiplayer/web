@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: Prekida mod za editovanje objekta za igrača.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne vraća nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopedit", true))

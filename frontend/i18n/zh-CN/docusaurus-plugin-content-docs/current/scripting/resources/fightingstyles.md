@@ -1,6 +1,7 @@
 ---
 title: 战斗风格
 sidebar_label: 战斗风格
+tags: ["player", "fighting"]
 ---
 
 :::info

@@ -15,13 +15,13 @@ U potpunosti popravlja vozilo, uključujući vidljivu štetu (neravnine, udublje
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeno vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeno vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/repair", cmdtext))

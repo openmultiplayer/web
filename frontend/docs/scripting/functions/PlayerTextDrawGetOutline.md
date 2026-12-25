@@ -22,7 +22,7 @@ Returns the player-textdraw outline size.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

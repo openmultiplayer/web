@@ -2,12 +2,12 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Ovaj callback se poziva kada je objekt pomjeren nakon MoveObject (kada se prestane kretati).
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
 
-Ovaj callback se poziva kada je objekt pomjeren nakon MoveObject (kada se prestane kretati).
+Ovaj callback se poziva kada je objekt pomjeren nakon [MoveObject](../functions/MoveObject) (kada se prestane kretati).
 
 | Ime      | Deskripcija                 |
 | -------- | --------------------------- |
@@ -19,7 +19,7 @@ Callback OnObjectMoved uvijek je prvo pozvan u filterskriptama!
 
 ## Primjeri
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Objekat %d je završio svoje kretanje.", objectid);
@@ -27,11 +27,11 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-SetObjectPos ne radi kada ga koristite u ovom callback-u. Kako biste popravili to, ponovo kreirajte objekat.
+[SetObjectPos](../functions/SetObjectPos) ne radi kada ga koristite u ovom callback-u. Kako biste popravili to, ponovo kreirajte objekat.
 
 :::
 

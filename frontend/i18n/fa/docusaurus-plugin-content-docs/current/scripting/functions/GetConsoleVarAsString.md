@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: مقدار رشته‌ای یک متغیر کنسول را دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## توضیحات
@@ -23,7 +23,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -32,11 +32,11 @@ public OnGameModeInit()
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
-وقتی filterscripts یا plugins به عنوان varname مشخص می‌شن، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه.
+وقتی _filterscripts_ یا _plugins_ به عنوان varname مشخص می‌شن، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه.
 
 :::
 
@@ -48,7 +48,7 @@ public OnGameModeInit()
 
 :::warning
 
-- استفاده از این تابع با چیزی غیر از رشته (عدد صحیح، بولین یا اعشاری) باعث کرش سرورت می‌شه. (توی open.mp درست شده)
+- استفاده از این تابع با چیزی غیر از **رشته** (عدد صحیح، بولین یا اعشاری) باعث کرش سرورت می‌شه. (توی open.mp درست شده)
 - استفاده‌ش با متغیر کنسول غیرموجود هم باعث کرش سرورت می‌شه. (توی open.mp درست شده)
 
 :::

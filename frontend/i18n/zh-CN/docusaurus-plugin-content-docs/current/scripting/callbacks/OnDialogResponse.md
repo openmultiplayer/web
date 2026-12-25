@@ -2,24 +2,24 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: 当玩家响应通过ShowPlayerDialog显示的对话框时触发此回调。
-tags: ["对话框"]
+tags: ["dialog"]
 ---
 
 ## 描述
 
-当玩家响应通过ShowPlayerDialog显示的对话框时触发此回调。响应方式包括：
+当玩家响应通过[ShowPlayerDialog](../functions/ShowPlayerDialog)显示的对话框时触发此回调。响应方式包括：
 
 - 点击按钮
 - 按下ENTER/ESC键
 - 双击列表项（针对列表式对话框）
 
-| 参数        | 说明                                                        |
-| ----------- | ----------------------------------------------------------- |
-| playerid    | 响应对话框的玩家ID                                          |
-| dialogid    | 对话框ID（与ShowPlayerDialog中设置的ID对应）                |
-| response    | 按钮响应值：1=左按钮，0=右按钮（若仅显示单个按钮则始终为1） |
-| listitem    | 玩家选择的列表项ID（从0开始计数），非列表式对话框该值为-1   |
-| inputtext[] | 玩家在输入框中输入的文本内容 或 选中的列表项文本            |
+| 参数        | 说明                                                                          |
+| ----------- | ----------------------------------------------------------------------------- |
+| playerid    | 响应对话框的玩家ID                                                            |
+| dialogid    | 对话框ID（与[ShowPlayerDialog](../functions/ShowPlayerDialog)中设置的ID对应） |
+| response    | 按钮响应值：**1**=左按钮，**0**=右按钮（若仅显示单个按钮则始终为1）           |
+| listitem    | 玩家选择的列表项ID（从0开始计数），非列表式对话框该值为-1                     |
+| inputtext[] | 玩家在输入框中输入的文本内容 或 选中的列表项文本                              |
 
 ## 返回值
 
@@ -29,7 +29,7 @@ tags: ["对话框"]
 
 **消息框样式 (DIALOG_STYLE_MSGBOX)**
 
-```c
+```pawn
 // 定义对话框ID
 #define DIALOG_RULES 1
 
@@ -58,7 +58,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **输入框样式 (DIALOG_STYLE_INPUT)**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // 在某个指令中
@@ -97,7 +97,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **列表样式 (DIALOG_STYLE_LIST)**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // 在某个指令中
@@ -126,7 +126,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **带表头的表格列表样式 (DIALOG_STYLE_TABLIST_HEADERS)**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // 在某个指令中
@@ -157,7 +157,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## 注意
+## 值得了解
 
 :::note
 
@@ -167,21 +167,21 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 :::tip
 
-使用switch-case语句处理多个对话框比if语句更高效
+使用 [switch-case](../language/Statements#switch) 语句代替 if 块是处理多个对话框的合适方式
 
 :::
 
 :::warning
 
-服务器重启后玩家的对话框不会自动关闭。若玩家在服务器重启后响应对话框，服务端会提示警告："Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID"
+游戏模式重启后玩家的对话框不会自动关闭。若玩家在服务器重启后响应对话框，服务端会提示警告："Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID"
 
 :::
 
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [ShowPlayerDialog](../functions/ShowPlayerDialog)：向玩家显示对话框
-- [GetPlayerDialogID](../functions/GetPlayerDialogID)：获取玩家当前对话框ID
+- [GetPlayerDialogID](../functions/GetPlayerDialogID)：获取玩家当前显示的对话框 ID
 - [GetPlayerDialogData](../functions/GetPlayerDialogData)：获取玩家当前对话框数据
 - [HidePlayerDialog](../functions/HidePlayerDialog)：隐藏玩家当前对话框

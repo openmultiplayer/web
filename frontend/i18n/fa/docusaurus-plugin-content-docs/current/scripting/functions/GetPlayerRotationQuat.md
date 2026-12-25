@@ -29,7 +29,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -39,7 +39,7 @@ new
 GetPlayerRotationQuat(playerid, w, x, y, z);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

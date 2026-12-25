@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Descrição
 
-Esta callback é chamada quando o estado de um jogador muda. Por exemplo, quando um jogador deixa de ser o piloto de um veículo e fica a pé.
+Esta callback é chamada quando o [estado](../resources/playerstates) de um jogador muda. Por exemplo, quando um jogador deixa de ser o piloto de um veículo e fica a pé.
 
 | Nome     | Desrição                                    |
 | -------- | ------------------------------------------- |
@@ -15,15 +15,13 @@ Esta callback é chamada quando o estado de um jogador muda. Por exemplo, quando
 | newstate | O novo estado do jogador.                   |
 | oldstate | O antigo estado do jogador.                 |
 
-Verifique em [Player States](../resources/playerstates) a lista de todos os estados disponíveis.
-
 ## Retorno
 
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplo
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Jogador entrou no veículo como piloto
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

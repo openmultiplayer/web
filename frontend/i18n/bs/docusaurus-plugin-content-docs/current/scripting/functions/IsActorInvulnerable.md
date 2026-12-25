@@ -2,7 +2,7 @@
 title: IsActorInvulnerable
 sidebar_label: IsActorInvulnerable
 description: Provjerite je li aktor neranjiv.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -21,13 +21,13 @@ Provjerite je li aktor neranjiv.
 
 ## Returns
 
-1: Aktor je neranjiv.
+**1**: Aktor je neranjiv.
 
-0: Aktor je ranjiv.
+**0**: Aktor je ranjiv.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

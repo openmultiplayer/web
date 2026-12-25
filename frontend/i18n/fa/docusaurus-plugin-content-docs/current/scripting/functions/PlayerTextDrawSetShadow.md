@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | ------------------------------------------------------------- |
 | playerid          | ID بازیکنی که اندازه سایه player textdraw اون باید تنظیم بشه. |
 | PlayerText:textid | ID player textdraw که سایه‌اش باید تغییر کنه                  |
-| shadowSize        | اندازه سایه. 0 سایه رو مخفی می‌کنه.                           |
+| shadowSize        | اندازه سایه. **0** سایه رو مخفی می‌کنه.                       |
 
 ## مقدار برگشتی
 
@@ -23,7 +23,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

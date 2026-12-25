@@ -15,11 +15,11 @@ Dobij trenutno stanje igrača.
 
 ## Returns
 
-Trenutno stanje igrača kao cijeli broj (pogledaj: [Stanja Igrača](../resources/playerstates)).
+Trenutno **stanje** igrača kao cijeli broj (pogledaj: [Stanja Igrača](../resources/playerstates)).
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new playerState = GetPlayerState(killerid); // Dobij stanje ubice

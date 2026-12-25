@@ -2,16 +2,16 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: Toggle whether the usage of weapons in interiors is allowed or not.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## คำอธิบาย
 
 Toggle whether the usage of weapons in interiors is allowed or not.
 
-| Name  | Description                                                                               |
-| ----- | ----------------------------------------------------------------------------------------- |
-| allow | 1 to enable weapons in interiors (enabled by default), 0 to disable weapons in interiors. |
+| Name  | Description                                                                                       |
+| ----- | ------------------------------------------------------------------------------------------------- |
+| allow | **1** to enable weapons in interiors (enabled by default), **0** to disable weapons in interiors. |
 
 ## ส่งคืน
 
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // This will allow weapons inside interiors.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

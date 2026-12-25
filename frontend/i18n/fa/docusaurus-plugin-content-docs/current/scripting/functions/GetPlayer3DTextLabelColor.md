@@ -30,7 +30,7 @@ tags: ["player", "3dtextlabel"]
 
 </div>
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new color;

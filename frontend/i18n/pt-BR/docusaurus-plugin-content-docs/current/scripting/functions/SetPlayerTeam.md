@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Defina a equipe de um jogador como 4 quando ele aparecer
@@ -29,7 +29,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

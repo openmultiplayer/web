@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // if they supplied a bad password
@@ -31,11 +31,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-Wildcards can be used with this function, for example blocking the IP '6.9._._' will block all IPs where the first two octets are 6 and 9 respectively. Any number can be in place of an asterisk.
+Wildcards can be used with this function, for example blocking the IP `6.9.*.*` will block all IPs where the first two octets are **6** and **9** respectively. Any number can be in place of an asterisk.
 
 :::
 

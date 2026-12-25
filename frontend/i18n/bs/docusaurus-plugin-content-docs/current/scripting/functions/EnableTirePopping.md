@@ -2,16 +2,16 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: Sa ovom funkcijom možete da omogućite ili onemogućite pucanje guma.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Deskripcija
 
 Sa ovom funkcijom možete da omogućite ili onemogućite pucanje guma.
 
-| Ime  | Deskripcija                                    |
-| ---- | ---------------------------------------------- |
-| show | 1 da omogućite, 0 da onemogućite pucanje guma. |
+| Ime  | Deskripcija                                            |
+| ---- | ------------------------------------------------------ |
+| show | **1** da omogućite, **0** da onemogućite pucanje guma. |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Ovo će onemogućiti pucanje guma na vašem gamemode-u.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

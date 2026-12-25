@@ -2,7 +2,7 @@
 title: ClearActorAnimations
 sidebar_label: ClearActorAnimations
 description: I-clear ang anumang mga animation na inilapat sa isang aktor.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -17,13 +17,13 @@ I-clear ang anumang mga animation na inilapat sa isang aktor.
 
 ## Returns
 
-1: Matagumpay na naisakatuparan ang function.
+**1**: Matagumpay na naisakatuparan ang function.
 
-0: Nabigo ang function na isagawa. Ang aktor na tinukoy ay wala.
+**0**: Nabigo ang function na isagawa. Ang aktor na tinukoy ay wala.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

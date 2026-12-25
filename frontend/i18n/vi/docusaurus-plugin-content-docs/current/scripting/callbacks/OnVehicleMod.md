@@ -21,7 +21,7 @@ Luôn được gọi đầu tiên trong gamemode.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Xe %d đã được tùy chỉnh bởi ID %d với componentid %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 

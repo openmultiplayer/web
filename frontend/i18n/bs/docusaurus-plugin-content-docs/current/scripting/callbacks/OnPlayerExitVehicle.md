@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač krene da izlazi iz vozila.
+Ovaj callback je pozvan kada igrač **krene** da izlazi iz vozila.
 
 | Name      | Deskripcija                      |
 | --------- | -------------------------------- |
@@ -20,7 +20,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Nije pozvan kada igrač spadne sa bicikla ili ako je uklonjen iz vozila iz drugih namjera ili načina kao npr. korištenjem funkcije `SetPlayerPos`. Moraš koristiti `OnPlayerStateChange` i provjeriti da li je igračevo posljednje stanje PLAYER_STATE_DRIVER ili PLAYER_STATE_PASSENGER i da li je njihovo novo stanje PLAYER_STATE_ONFOOT.
+- Nije pozvan kada igrač spadne sa bicikla ili ako je uklonjen iz vozila iz drugih namjera ili načina kao npr. korištenjem funkcije [SetPlayerPos](../functions/SetPlayerPos).
+- Moraš koristiti [OnPlayerStateChange](OnPlayerStateChange) i provjeriti da li je igračevo posljednje stanje PLAYER_STATE_DRIVER ili PLAYER_STATE_PASSENGER i da li je njihovo novo stanje PLAYER_STATE_ONFOOT.
 
 :::
 

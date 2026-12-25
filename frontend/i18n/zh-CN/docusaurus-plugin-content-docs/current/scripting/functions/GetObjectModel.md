@@ -2,10 +2,10 @@
 title: GetObjectModel
 sidebar_label: GetObjectModel
 description: 获取物体的模型ID（通过CreateObject创建）
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new objectid = CreateObject(19609, 666.57239, 1750.79749, 4.95627,   0.00000, 0.00000, -156.00000);

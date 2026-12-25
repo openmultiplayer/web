@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Deskripcija
 
-Oslobađa memoriju rezultata dodijeljenu iz db_query.
+Oslobađa memoriju rezultata dodijeljenu iz [db_query](db_query).
 
 | Ime               | Deskripcija                                                      |
 | ----------------- | ---------------------------------------------------------------- |
@@ -19,7 +19,7 @@ Returna/vraća 1 ako je obrada skupa rezultata važeća, u suprotnom 0.
 
 ## Primjeri
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -38,7 +38,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>

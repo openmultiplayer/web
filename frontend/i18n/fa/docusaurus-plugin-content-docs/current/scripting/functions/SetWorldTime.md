@@ -19,12 +19,12 @@ tags: ["worldtime"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // zaman ro be 12 o'clock (zohr) set kon
 SetWorldTime(12);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

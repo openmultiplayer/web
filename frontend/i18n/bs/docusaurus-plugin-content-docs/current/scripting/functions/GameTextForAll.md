@@ -2,7 +2,7 @@
 title: GameTextForAll
 sidebar_label: GameTextForAll
 description: Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za sve igrače.
-tags: []
+tags: ["gametext"]
 ---
 
 ## Deskripcija
@@ -17,29 +17,29 @@ Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za sve igrače.
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1.
+Ova funkcija uvijek returna (vraća) **1**.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Ovaj primjer prikazuje veliki, bijeli tekst koji kaže
     // "[playerName] je preminuo" na ekranu svih,
     // nakon što je igrač umro ili ubijen.
     // Prikazuje se u obliku teksta 3, na 5 sekundi (5000 ms)
-    new name[ 24 ], string[ 64 ];
-    GetPlayerName( playerid, name, 24 );
+    new name[24], string[64];
+    GetPlayerName(playerid, name, 24);
 
     // Pravilno formatirajte preminulu poruku i pokažite je svima:
-    format( string, sizeof(string), "~w~%s je umro", name );
-    GameTextForAll( string, 5000, 3 );
+    format(string, sizeof(string), "~w~%s je umro", name);
+    GameTextForAll(string, 5000, 3);
 
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

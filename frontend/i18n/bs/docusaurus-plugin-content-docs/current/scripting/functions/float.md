@@ -2,7 +2,7 @@
 title: float
 sidebar_label: float
 description: Konvertuje cijeli broj u float.
-tags: []
+tags: ["floating-point"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Dati cijeli broj u floatu.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // Pretvara vrijednost (52) u float i pohranjuje je u 'FloatValue' (52.0)

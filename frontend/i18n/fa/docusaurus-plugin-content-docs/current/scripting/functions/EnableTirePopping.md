@@ -2,7 +2,7 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: با این تابع می‌توانید ترکیدن لاستیک را فعال یا غیرفعال کنید.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // این کار ترکیدن لاستیک را در gamemode شما غیرفعال خواهد کرد.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

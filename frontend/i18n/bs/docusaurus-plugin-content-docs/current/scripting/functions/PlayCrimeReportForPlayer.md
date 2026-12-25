@@ -23,7 +23,7 @@ Ova funkcija reproducira prijavu zločina za igrača - baš kao i kod jednog igr
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/suspect"))

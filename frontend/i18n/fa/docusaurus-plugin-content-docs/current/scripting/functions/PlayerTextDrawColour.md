@@ -23,7 +23,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -36,17 +36,17 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 
-همچنین می‌توانید از رنگ‌های Gametext در textdraw ها استفاده کنید. (مثل `~r~` `~g~` `~b~`)
+همچنین می‌توانید از رنگ‌های Gametext در textdraw ها استفاده کنید.
 
 :::
 
 :::note
 
-textdraw باید دوباره به بازیکن نشان داده شود تا رنگ به‌روزرسانی شود.
+textdraw باید دوباره به بازیکن [نشان داده شود](PlayerTextDrawShow) تا رنگ به‌روزرسانی شود.
 
 :::
 

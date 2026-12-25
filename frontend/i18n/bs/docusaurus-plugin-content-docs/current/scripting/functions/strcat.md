@@ -2,18 +2,18 @@
 title: strcat
 sidebar_label: strcat
 description: Ova funkcija spaja dva stringa u odredišni string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
 
-Ova funkcija spaja dva stringa u odredišni string.
+Ova funkcija [spaja](https://en.wikipedia.org/wiki/Concatenation) dva stringa u odredišni string.
 
 | Ime                   | Deskripcija                              |
 | --------------------- | ---------------------------------------- |
 | dest[]                | String za pohraniti dva spojena stringa. |
 | const source[]        | Izvorni string.                          |
-| maxlength=sizeof dest | Maksimalna dužina odredišta.             |
+| maxlength = sizeof dest | Maksimalna dužina odredišta.             |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Dužina novog odredišnog stringa.
 
 ## Primjeri
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

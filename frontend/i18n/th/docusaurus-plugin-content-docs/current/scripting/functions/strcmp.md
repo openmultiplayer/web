@@ -2,12 +2,12 @@
 title: strcmp
 sidebar_label: strcmp
 description: Compares two strings to see if they are the same.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
 
-Compares two strings to see if they are the same.
+**C**o**mp**ares two **str**ings to see if they are the same.
 
 | Name                  | Description                                                                                                                                 |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -18,11 +18,15 @@ Compares two strings to see if they are the same.
 
 ## ส่งคืน
 
-0 if strings match each other on given length;1 o r -1 if some character do not match: string1[i] - string2[i] ('i' represents character index starting from 0);difference in number of characters if one string matches only part of another string.
+**0** if strings match each other on given length;
+
+**1** o r **-1** if some character do not match: string1[i] - string2[i] ('i' represents character index starting from 0);
+
+**difference in number of characters** if one string matches only part of another string.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -35,15 +39,15 @@ new string3[] = "Hell";
 if (!strcmp(string2, string3, false, 4))
 
 // Check for null strings with isnull()
-if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
+if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 
 // Definition for isnull():
-#if !defined isnull
+#if !defined isnull
     #define isnull(%1) ((!(%1[0])) || (((%1[0]) == '\1') && (!(%1[1]))))
 #endif
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

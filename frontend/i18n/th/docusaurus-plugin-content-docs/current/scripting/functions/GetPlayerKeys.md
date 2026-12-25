@@ -9,12 +9,12 @@ tags: ["player"]
 
 Check which keys a player is pressing.
 
-| Name      | Description                                                                                                               |
-| --------- | ------------------------------------------------------------------------------------------------------------------------- |
-| playerid  | The ID of the player to get the keys of.                                                                                  |
-| keys      | A set of bits containing the player's key states. This value is what is called a bit mask. Click here for a list of keys. |
-| updown    | Up/down state.                                                                                                            |
-| leftright | Left/right state.                                                                                                         |
+| Name      | Description                                                                                                                                                                 |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid  | The ID of the player to get the keys of.                                                                                                                                    |
+| keys      | A set of bits containing the player's key states. This value is what is called a [bit mask](https://en.wikipedia.org/wiki/Mask_(computing)). Click here for a list of keys. |
+| updown    | Up/down state.                                                                                                                                                              |
+| leftright | Left/right state.                                                                                                                                                           |
 
 ## ส่งคืน
 
@@ -24,7 +24,7 @@ The keys are stored in the specified variables.
 
 The following example shows how you can regularly check the up/down/left/right values using [OnPlayerUpdate](../callbacks/OnPlayerUpdate).
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new
@@ -54,11 +54,11 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-- Only the FUNCTION of keys can be detected; not actual keys. For example, it is not possible to detect if a player presses SPACE, but you can detect if they press SPRINT (which can be mapped (assigned/binded) to ANY key (but is space by default)).
+- Only the FUNCTION of keys can be detected; not actual keys. For example, it is not possible to detect if a player presses **SPACE**, but you can detect if they press **SPRINT** (which can be mapped (assigned/binded) to ANY key (but is space by default)).
 - As of update 0.3.7, the keys "A" and "D" are not recognized when in a vehicle. However, keys "W" and "S" can be detected with the "keys" parameter.
 
 :::

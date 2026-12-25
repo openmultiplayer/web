@@ -21,7 +21,7 @@ Retorna o número de colunas ativas.
 
 ## Exemplos
 
-```c
+```pawn
 new columns = GetMenuColumns(menuid);
 ```
 

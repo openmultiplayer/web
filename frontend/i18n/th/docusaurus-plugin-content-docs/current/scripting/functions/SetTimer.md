@@ -2,7 +2,7 @@
 title: SetTimer
 sidebar_label: SetTimer
 description: Sets a 'timer' to call a function after some time.
-tags: []
+tags: ["timer"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ The ID of the timer that was started. Timer IDs start at 1.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 forward message();
 
 public OnGameModeInit()
@@ -36,7 +36,7 @@ public message()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
@@ -47,7 +47,7 @@ public message()
 
 :::note
 
-- Timer IDs are never used twice. You can use KillTimer() on a timer ID and it won't matter if it's running or not.
+- Timer IDs are never used twice. You can use KillTimer on a timer ID and it won't matter if it's running or not.
 - The function that should be called, must be public, meaning it has to be forwarded.
 
 :::

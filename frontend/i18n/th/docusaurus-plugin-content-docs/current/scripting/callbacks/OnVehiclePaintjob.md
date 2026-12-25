@@ -21,7 +21,7 @@ It is always called first in gamemode so returning 0 there blocks other filtersc
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-This callback is not called by ChangeVehiclePaintjob. You might use OnVehicleChangePaintjob from vSync in order to know when the player buys the paintjob.
+- This callback is not called by ChangeVehiclePaintjob.
+- You might use OnVehicleChangePaintjob from [vSync](https://github.com/Vasily-X/vSync) in order to know when the player **buys** the paintjob.
 
 :::
 

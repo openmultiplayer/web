@@ -11,10 +11,10 @@ tags: ["npc", "recording", "playback"]
 
 Pauses or resumes an NPC's recording playback.
 
-| Name  | Description                               |
-| ----- | ----------------------------------------- |
-| npcid | The ID of the NPC                         |
-| pause | Whether to pause (true) or resume (false) |
+| Name   | Description                               |
+| ------ | ----------------------------------------- |
+| npcid  | The ID of the NPC                         |
+| paused | Whether to pause (true) or resume (false) |
 
 ## Returns
 
@@ -22,7 +22,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/pauseplayback ", true, 15))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works when NPC is actively playing a recording
 - Paused playback can be resumed by calling with pause = false

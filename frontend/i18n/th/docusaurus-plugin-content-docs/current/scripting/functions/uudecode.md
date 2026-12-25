@@ -2,7 +2,7 @@
 title: uudecode
 sidebar_label: uudecode
 description: Decode an UU-encoded string.
-tags: []
+tags: ["string", "encryption"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 uudecode(normalString, encodedString);
 ```
 

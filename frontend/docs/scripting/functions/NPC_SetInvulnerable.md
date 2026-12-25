@@ -22,7 +22,7 @@ Returns `true` if the invulnerability was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/toggleinvulnerable", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## Notes
+## Good to know
 
 - Invulnerable NPCs will not take any damage from weapons, explosions, or other damage sources
 - This setting persists until changed or the NPC is destroyed

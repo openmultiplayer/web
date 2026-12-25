@@ -1,22 +1,22 @@
 ---
 title: SetActorPos
 sidebar_label: SetActorPos
-description: 设置演员的坐标位置。
-tags: ["演员"]
+description: 设置演员的位置。
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-设置演员的坐标位置。
+设置演员的位置。
 
-| 参数    | 说明                                             |
-| ------- | ------------------------------------------------ |
-| actorid | 要设置坐标位置的演员 ID，由 CreateActor 函数返回 |
-| Float:x | X 坐标值                                         |
-| Float:y | Y 坐标值                                         |
-| Float:z | Z 坐标值                                         |
+| 参数    | 说明                                                            |
+| ------- | --------------------------------------------------------------- |
+| actorid | 要设置坐标位置的演员 ID，由 [CreateActor](CreateActor) 函数返回 |
+| Float:x | X 坐标值                                                        |
+| Float:y | Y 坐标值                                                        |
+| Float:z | Z 坐标值                                                        |
 
 ## 返回值
 
@@ -26,7 +26,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -49,5 +49,5 @@ SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 
 ## 相关函数
 
-- [GetActorPos](GetActorPos): 获取演员的坐标位置
+- [GetActorPos](GetActorPos): 获取演员的位置
 - [CreateActor](CreateActor): 创建演员（静态 NPC）

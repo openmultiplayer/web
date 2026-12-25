@@ -16,11 +16,11 @@ Acest callback este apelat atunci când un jucător introduce o comandă în cha
 
 ## Returns
 
-Este întotdeauna numit primul în filterscript-uri, astfel încât returnarea 1 blochează alte scripturi să-l vadă.
+Este întotdeauna numit primul în filterscript-uri, astfel încât returnarea **1** blochează alte scripturi să-l vadă.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ajutor", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

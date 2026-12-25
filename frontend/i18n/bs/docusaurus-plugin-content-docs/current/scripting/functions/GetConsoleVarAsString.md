@@ -2,7 +2,7 @@
 title: GetConsoleVarAsString
 sidebar_label: GetConsoleVarAsString
 description: Dobij string vrijednost varijable iz konzole.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Dužina returnanog stringa. 0 ako navedena console varijabla nije string ili ne 
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -30,11 +30,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Kada su filterskripte ili plugini specificirani kao varname, ova funkcija returna samo ime prve specificirane filterskripte ili plugina.
+Kada su _filterscripts_ ili _plugins_ specificirani kao varname, ova funkcija returna samo ime prve specificirane filterskripte ili plugina.
 
 :::
 
@@ -46,7 +46,7 @@ Upišite 'varlist' u konzolu servera da biste prikazali listu dostupnih console 
 
 :::warning
 
-Korištenje ove funkcije s bilo čim drugim osim stringom (integerom, booleanom ili floatom) će uzrokovati pad vašeg servera. Korištenje s nepostojećom console varijablom također će uzrokovati pad vašeg servera.
+Korištenje ove funkcije s bilo čim drugim osim **stringom** (integerom, booleanom ili floatom) će uzrokovati pad vašeg servera. Korištenje s nepostojećom console varijablom također će uzrokovati pad vašeg servera.
 
 :::
 

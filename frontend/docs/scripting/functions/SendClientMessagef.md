@@ -2,7 +2,7 @@
 title: SendClientMessagef
 sidebar_label: SendClientMessagef
 description: This function sends a formatted message to a specific player with a chosen color in the chat.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <VersionWarn version='open.mp beta build 6' />
@@ -48,7 +48,7 @@ This function sends a formatted message to a specific player with a chosen color
 
 ## Examples
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -59,7 +59,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -9,10 +9,10 @@ tags: ["player", "vehicle"]
 
 Verifica se um jogador está em um veículo específico.
 
-| Nome      | Descrição                             |
-| --------- | ------------------------------------- |
-| playerid  | ID do jogador.                        |
-| vehicleid | ID do veículo. Nota: NÃO é o modelid! |
+| Nome      | Descrição                                 |
+| --------- | ----------------------------------------- |
+| playerid  | ID do jogador.                            |
+| vehicleid | ID do veículo. **Nota:** NÃO é o modelid! |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ Verifica se um jogador está em um veículo específico.
 
 ## Exemplos
 
-```c
+```pawn
 new gSpecialCar;
 
 public OnGameModeInit()

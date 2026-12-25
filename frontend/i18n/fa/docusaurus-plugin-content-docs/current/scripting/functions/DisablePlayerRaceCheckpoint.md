@@ -19,7 +19,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     DisablePlayerRaceCheckpoint(playerid);

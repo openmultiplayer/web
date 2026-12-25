@@ -24,7 +24,7 @@ Compares two strings to see if they are the same.
 
 ## Examples
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -39,7 +39,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

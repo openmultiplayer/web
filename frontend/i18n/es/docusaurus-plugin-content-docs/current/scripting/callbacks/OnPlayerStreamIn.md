@@ -19,7 +19,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerStreamIn(playerid, forplayerid)
 {
     new string[40];
@@ -29,7 +29,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

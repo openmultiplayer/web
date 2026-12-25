@@ -23,7 +23,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

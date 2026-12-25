@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver realizando um ataque corpo a corpo, caso contrári
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmeleeattacking", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true durante a animação do ataque corpo a corpo
 - Ataques corpo a corpo são iniciados com NPC_MeleeAttack

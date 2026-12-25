@@ -2,31 +2,31 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Define a posição de um ator.
-tags: []
+tags: ["actor"]
 ---
 
-Esta função foi adicionada no SA-MP 0.3.7 e não funcionará em versões anteriores!
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Descrição
 
 Define a posição de um ator.
 
-| Nome    | Descrição                                                     |
-| ------- | ------------------------------------------------------------- |
-| actorid | O ID do ator a definir a posição. Retornado pelo CreateActor. |
-| X       | A coordenada X na qual posicionar o ator.                     |
-| Y       | A coordenada Y na qual posicionar o ator.                     |
-| Z       | A coordenada Z na qual posicionar o ator.                     |
+| Nome    | Descrição                                                                    |
+| ------- | ---------------------------------------------------------------------------- |
+| actorid | O ID do ator a definir a posição. Retornado pelo [CreateActor](CreateActor). |
+| Float:X | A coordenada X na qual posicionar o ator.                                    |
+| Float:Y | A coordenada Y na qual posicionar o ator.                                    |
+| Float:Z | A coordenada Z na qual posicionar o ator.                                    |
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. O ator especificado não existe.
+**0**: A função falhou ao ser executada. O ator especificado não existe.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,11 +39,11 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 1.0, 2.0, 3.0);
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Ao criar um ator com CreateActor, você específica a sua posição. Você não precisa usar esta função, a menos que queira alterar a posição depois.
+Ao criar um ator com [CreateActor](CreateActor), você específica a sua posição. Você não precisa usar esta função, a menos que queira alterar a posição depois.
 
 :::
 

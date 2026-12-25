@@ -15,15 +15,15 @@ Deze callback wordt aangeroepen wanneer een speler verbindt met de server.
 
 ## Returns
 
-0 - Voorkomt dat andere filterscripts deze callback ontvangen.
+**0** - Voorkomt dat andere filterscripts deze callback ontvangen.
 
-1 - Geeft aan dat deze callback wordt doorgegeven aan het volgende filterscript.
+**1** - Geeft aan dat deze callback wordt doorgegeven aan het volgende filterscript.
 
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

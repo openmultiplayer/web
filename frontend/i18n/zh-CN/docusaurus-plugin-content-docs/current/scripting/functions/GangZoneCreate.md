@@ -2,7 +2,7 @@
 title: GangZoneCreate
 sidebar_label: GangZoneCreate
 description: 创建帮派区域（彩色雷达区域）。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnGameModeInit()
              最小Y坐标
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 

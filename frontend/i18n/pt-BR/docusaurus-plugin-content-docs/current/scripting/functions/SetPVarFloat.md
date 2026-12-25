@@ -1,14 +1,14 @@
 ---
 title: SetPVarFloat
 sidebar_label: SetPVarFloat
-description: "Defina o valor de uma variável flutuante do jogador."
+description: "Defina o valor de uma variável float do jogador."
 tags: ["player variable", "pvar"]
 ---
 
 
 ## Descrição
 
-Defina o valor de uma variável flutuante do jogador.
+Defina o valor de uma variável float do jogador.
 
 | Nome         | Descrição                                              |
 | ------------ | ------------------------------------------------------ |
@@ -24,7 +24,7 @@ Defina o valor de uma variável flutuante do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SavePlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

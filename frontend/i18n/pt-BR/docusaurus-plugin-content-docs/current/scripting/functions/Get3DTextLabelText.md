@@ -20,7 +20,7 @@ Obtém o texto do rótulo de texto 3D.
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

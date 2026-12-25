@@ -18,11 +18,11 @@ Shows 'game text' (on-screen text) for a certain length of time for all players.
 
 ## Returns
 
-This function always returns 1.
+This function always returns **1**.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // This example shows a large, white text saying "[playerName] has
@@ -42,7 +42,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

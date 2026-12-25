@@ -2,7 +2,7 @@
 title: SetPlayerObjectMaterialText
 sidebar_label: SetPlayerObjectMaterialText
 description: Zamijeni teksturu player objekta sa tekstom.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -29,7 +29,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new myObject = CreatePlayerObject(playerid, 19353, 0, 0, 10, 0.0, 0.0, 90.0); // kreiraj objekat
@@ -40,7 +40,7 @@ return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
@@ -55,6 +55,6 @@ Ugradnja boja može se koristiti za više boja u tekstu.
 
 ## Filterskripte koje podržavaju teksturisanje/text
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) od Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) od Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) od RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) od Pottus

@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Postavite poravnanje teksta u textdrawu.
 
-| Ime       | Deskripcija                           |
-| --------- | ------------------------------------- |
-| Text:text | ID textdrawa za postaviti poravnanje. |
-| alignment | 1-lijevo 2-centrirano 3-desno.        |
+| Ime       | Deskripcija                                |
+| --------- | ------------------------------------------ |
+| Text:text | ID textdrawa za postaviti poravnanje.      |
+| alignment | **1**-lijevo **2**-centrirano **3**-desno. |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,12 +31,12 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-- Za poravnanje 2 (centrirano) x i y vrijednosti TextSize-a treba zamijeniti, pogledaj zabilješke na TextDrawTextSize, zakođer pozicija kordinata postaje pozicija centra textdrawa a ne lijevi/gornji rubovi.
 - Ako je textdraw već prikazan, on mora biti ponovno prikazan (TextDrawShowForAll/TextDrawShowForPlayer) kako bi se prikazale promjene ove funkcije.
+- Za poravnanje 2 (centrirano) x i y vrijednosti TextSize-a treba zamijeniti, pogledaj zabilješke na [TextDrawTextSize](TextDrawTextSize), zakođer pozicija kordinata postaje pozicija centra textdrawa a ne lijevi/gornji rubovi.
 
 :::
 

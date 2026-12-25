@@ -22,7 +22,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopplayback", true))
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC irá parar na posição atual quando a reprodução terminar
 - Se o NPC não estiver reproduzindo uma gravação, esta função não terá efeito

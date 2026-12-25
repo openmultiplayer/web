@@ -2,7 +2,7 @@
 title: min
 sidebar_label: min
 description: 返回两个数值中的较小者
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -12,7 +12,7 @@ tags: ["核心"]
 | 参数   | 说明                  |
 | ------ | --------------------- |
 | value1 | 待比较的第一个值（a） |
-| value1 | 待比较的第二个值（b） |
+| value2 | 待比较的第二个值（b） |
 
 ## 返回值
 
@@ -22,7 +22,7 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new a, b, result;

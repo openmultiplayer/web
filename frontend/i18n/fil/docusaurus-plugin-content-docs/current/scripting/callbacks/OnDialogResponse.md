@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: This callback is called when a player responds to a dialog shown using ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Deskripsyon
@@ -13,7 +13,7 @@ Ang callback na ito ay na cacall kapag ang player ay nag respond sa isang dialog
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | Ang ID ng player na nag respond sa dialog.                                                                                                            |
 | dialogid    | Ang ID ng dialog na pinag respond ng player, naka assign ito sa ShowPlayerDialog.                                                                     |
-| response    | 1 para sa unang button (kaliwa) at 0 para sa pangalawang button (kanan), kung isa lang ang button, ang 1 ang magagamit.                               |
+| response    | **1** para sa unang button (kaliwa) at **0** para sa pangalawang button (kanan), kung isa lang ang button, ang 1 ang magagamit.                       |
 | listitem    | Ang ID ng nilalaman ng list na pinili ng isang player (nag uumpisa sa 0) (kapag lamang gumagamit ng DIALOG_STYLE_LIST, kung hindi ito ay magiging -1. |
 | inputtext[] | Ang text/sulat na nilagay ng player sa input box o ang piniling nilalaman ng list.                                                                    |
 
@@ -25,7 +25,7 @@ Lagi itong na cacall una sa mga filterscript kaya kapag nag return ng 1 binobloc
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Dito ilalagay ang ID ng isang dialog
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // Panagalawang halimbawa
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // Pangatlong halimbawa
 #define DIALOG_WEAPONS 3
 
@@ -105,7 +105,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Kung pinili ang `Select` o pumili sa isang baril na nakalista
         {
             // Ibibigay ang baril na pinili
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Magbibigay ng ID 24 na baril o (Deagle)
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Magbibigay ng ID 30 na baril o (AK-47)
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // Pangatlong halimbawa pero ibang paraan at ibang mga baril
 #define DIALOG_WEAPONS 3
 
@@ -140,7 +140,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Kung pinili ang `Select` o pumili sa isang baril na nakalista
         {
             // Ibibigay ang baril na pinili
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Magbibigay ng ID 31 na baril o (M4)
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Magbibigay ng ID 29 na baril o (MP5)
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 

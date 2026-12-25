@@ -30,7 +30,7 @@ tags: ["actor"]
 
 </div>
 
-```c
+```pawn
 new Float:facingAngle;
 GetActorFacingAngle(actorid, facingAngle);
 ```

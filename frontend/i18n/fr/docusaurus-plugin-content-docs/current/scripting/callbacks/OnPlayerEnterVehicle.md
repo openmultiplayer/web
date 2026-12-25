@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Paramètres
 
-Cette callback est appelée quand un joueur commence à entrer dans un véhicule, c'est-à-dire que le joueur n'est pas encore dans le véhicule quand la callback est appelée.
+Cette callback est appelée quand un joueur **commence** à entrer dans un véhicule, c'est-à-dire que le joueur n'est pas encore dans le véhicule quand la callback est appelée.
 
 | Nom               | Description                                                  |
 | ----------------- | ------------------------------------------------------------ |
@@ -21,7 +21,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -31,13 +31,12 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 
-Cette callback est appelée quand le joueur **COMMENCE** à entrer dans un véhicule, pas quand il effectivement dedans _(v. [OnPlayerStateChange](OnPlayerStateChange))_.
-
-OnPlayerEnterVehicle est quand même appelé si le joueur est interdit d'entrer dans le véhicule _(par exemple si celui-ci est verrouillé)_.
+- Cette callback est appelée quand le joueur **COMMENCE** à entrer dans un véhicule, pas quand il effectivement dedans _(v. [OnPlayerStateChange](OnPlayerStateChange))_.
+- OnPlayerEnterVehicle est quand même appelé si le joueur est interdit d'entrer dans le véhicule _(par exemple si celui-ci est verrouillé)_.
 
 :::
 

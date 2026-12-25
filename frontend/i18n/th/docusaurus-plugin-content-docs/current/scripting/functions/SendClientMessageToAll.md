@@ -2,7 +2,7 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: Displays a message in chat to all players.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## คำอธิบาย
@@ -12,15 +12,15 @@ Displays a message in chat to all players. This is a multi-player equivalent of 
 | Name            | Description                                       |
 | --------------- | ------------------------------------------------- |
 | color           | The color of the message (0xRRGGBBAA Hex format). |
-| const message[] | The message to show (max 144 characters).         |
+| const message[] | The message to show **(max 144 characters)**.     |
 
 ## ส่งคืน
 
-This function always returns true (1).
+This function always returns **true (1)**.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

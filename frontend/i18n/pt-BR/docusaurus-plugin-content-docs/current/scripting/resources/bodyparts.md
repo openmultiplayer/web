@@ -1,6 +1,7 @@
 ---
 title: Partes do Corpo
 sidebar_label: Partes do Corpo
+tags: ["player", "damage"]
 ---
 
 Para ser usado com [OnPlayerGiveDamage](../callbacks/OnPlayerGiveDamage), [OnPlayerTakeDamage](../callbacks/OnPlayerTakeDamage) e [OnPlayerGiveDamageActor](../callbacks/OnPlayerGiveDamageActor).
@@ -12,7 +13,7 @@ Para ser usado com [OnPlayerGiveDamage](../callbacks/OnPlayerGiveDamage), [OnPla
 | 5   | Braço esquerdo  |
 | 6   | Braço direito   |
 | 7   | Perna esquerda  |
-| 8   | Pena direita    |
+| 8   | Perna direita    |
 | 9   | Cabeça          |
 
 :::note

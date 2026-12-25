@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy v
 
 ## Ví Dụ
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::warning
 

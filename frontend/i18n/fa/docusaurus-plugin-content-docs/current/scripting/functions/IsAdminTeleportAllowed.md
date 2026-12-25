@@ -2,7 +2,7 @@
 title: IsAdminTeleportAllowed
 sidebar_label: IsAdminTeleportAllowed
 description: چک می‌کنه که آیا ادمین‌های RCON اجازه teleport با کلیک راست روی نقشه رو دارن یا نه.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ false: مجاز نیست.
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsAdminTeleportAllowed())
 {
     // Do something

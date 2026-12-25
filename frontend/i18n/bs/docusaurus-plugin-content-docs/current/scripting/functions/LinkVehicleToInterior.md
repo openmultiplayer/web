@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Deskripcija
 
-Povezuje vozilo za enterijer. Vozila mogu biti vidljiva samo igračima u istom enterijeru (SetPlayerInterior).
+Povezuje vozilo za enterijer. Vozila mogu biti vidljiva samo igračima u istom enterijeru ([SetPlayerInterior](SetPlayerInterior)).
 
 | Ime        | Deskripcija                                          |
 | ---------- | ---------------------------------------------------- |
@@ -16,13 +16,13 @@ Povezuje vozilo za enterijer. Vozila mogu biti vidljiva samo igračima u istom e
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleId = AddStaticVehicle(559, 2543.7505, -21.8345, 27.1899, 52.6054, -1, -1);

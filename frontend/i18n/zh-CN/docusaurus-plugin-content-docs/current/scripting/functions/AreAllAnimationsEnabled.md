@@ -2,10 +2,10 @@
 title: AreAllAnimationsEnabled
 sidebar_label: AreAllAnimationsEnabled
 description: 检测是否已启用某些版本缺失的动画支持
-tags: ["动画"]
+tags: ["animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -19,7 +19,7 @@ false：未启用缺失动画支持
 
 ## 示例
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // 执行相关动画操作
@@ -34,4 +34,4 @@ if (AreAllAnimationsEnabled())
 
 ## 相关资源
 
-- [动画资源列表](../resources/animations)
+- [动画](../resources/animations)

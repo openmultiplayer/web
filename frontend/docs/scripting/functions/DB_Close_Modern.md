@@ -21,7 +21,7 @@ Closes a SQLite database connection that was opened with [DB_Open](DB_Open_Moder
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -65,11 +65,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [DB_Open](DB_Open_Modern).
+Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [DB_Open](DB_Open_Modern).
 
 :::
 

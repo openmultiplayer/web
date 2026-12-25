@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: Креира се експлозија на одређеним координатама.
-tags: []
+tags: ["explosion"]
 ---
 
 ## Опис
@@ -19,11 +19,11 @@ tags: []
 
 ## Враћа
 
-Ова функција увек враћа 1, иако су тип експлозије или вечичина неправилни.
+Ова функција увек враћа **1**, иако су тип експлозије или вечичина неправилни.
 
 ## Primeri
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // Узима позицију играча
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

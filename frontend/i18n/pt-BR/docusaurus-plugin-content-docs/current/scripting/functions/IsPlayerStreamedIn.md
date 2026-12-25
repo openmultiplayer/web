@@ -17,25 +17,24 @@ Verifica se um jogador está sendo transmitido no cliente de outro player.
 
 ## Retornos
 
-**true** – O jogador está sendo transmitido.
+**true** – O jogador _está_ sendo transmitido.
 
-**false** - O jogador não está transmitindo.
+**false** - O jogador _não_ está transmitindo.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 can see you.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-**Servidor SA-MP:** Os jogadores transmitem se estiverem a mais de 200.0 metros de distância (consulte [server.cfg](../../server/server.cfg) - **stream_distance**)
-
-**servidor open.mp:** Os jogadores transmitem se estiverem a mais de 200.0 metros de distância (consulte [config.json](../../server/config.json) - **network.stream_radius**)
+- **Servidor SA-MP:** Os jogadores transmitem se estiverem a mais de 200.0 metros de distância (consulte [server.cfg](../../server/server.cfg) - **stream_distance**)
+- **Servidor open.mp:** Os jogadores transmitem se estiverem a mais de 200.0 metros de distância (consulte [config.json](../../server/config.json) - **network.stream_radius**)
 
 :::
 

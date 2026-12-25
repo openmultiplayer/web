@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -41,7 +41,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
@@ -51,7 +51,7 @@ Use [PlayerTextDrawTextSize](PlayerTextDrawTextSize) para definir a área clicá
 
 :::warning
 
-[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable) e [SelectTextDraw](SelectTextDraw) MUST podem ser usados BEFORE o textdraw é mostrado ao jogador.
+[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable) e [SelectTextDraw](SelectTextDraw) DEVEM ser usados ANTES de o textdraw ser mostrado ao jogador.
 
 :::
 

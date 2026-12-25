@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver entrando em um veículo, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenteringvehicle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true somente durante a entrada da animação/processo
 - Assim que NPC estiver totalmente dentro, isso retornará false
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Funções Relacionadas
 
 - [NPC_EnterVehicle](NPC_EnterVehicle): Faça NPC entrar no veículo
-- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Entrar no veículo ID
+- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Obtém o ID do veículo em que o NPC está entrando
 - [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): Obtenha o assento
 - [NPC_GetVehicle](NPC_GetVehicle): Obtenha o veículo atual
 

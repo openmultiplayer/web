@@ -22,7 +22,7 @@ tags: ["player", "rcon", "administration"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/admin", true))

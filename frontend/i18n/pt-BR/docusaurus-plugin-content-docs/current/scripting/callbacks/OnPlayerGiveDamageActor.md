@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: Esta callback é chamada quando o jogador causa dano a um ator.
-tags: ["player"]
+tags: ["player", "actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -11,25 +11,25 @@ tags: ["player"]
 
 Esta callback é chamada quando o jogador causa dano a um ator.
 
-| Nome            | Descrição                                                 |
-| --------------- | --------------------------------------------------------- |
-| playerid        | ID do jogador que realizou o dano.                        |
-| damaged_actorid | ID do ator que recebeu o dano.                            |
-| Float:amount    | A quantidade de vida/colete que o damaged_actorid perdeu. |
-| WEAPON:weaponid | O motivo que causou o dano.                               |
-| bodypart        | A parte do corpo que foi acertada                         |
+| Nome            | Descrição                                                   |
+| --------------- | ----------------------------------------------------------- |
+| playerid        | ID do jogador que realizou o dano.                          |
+| damaged_actorid | ID do ator que recebeu o dano.                              |
+| Float:amount    | A quantidade de vida/colete que o damaged_actorid perdeu.   |
+| WEAPON:weaponid | O [motivo](../resources/weaponids) que causou o dano.       |
+| bodypart        | A [parte do corpo](../resources/bodyparts) que foi acertada |
 
 ## Retorno
 
-1 - Callback não será chamada em outros fillterscripts.
+**1** - Callback não será chamada em outros fillterscripts.
 
-0 - Permite que essa callback seja chamada em outros filterscripts.
+**0** - Permite que essa callback seja chamada em outros filterscripts.
 
 É sempre chamada primeiro em filterscripts então ao retornar 1 bloqueia outros filterscripts de vê-la.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], attacker[MAX_PLAYER_NAME];
@@ -43,7 +43,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

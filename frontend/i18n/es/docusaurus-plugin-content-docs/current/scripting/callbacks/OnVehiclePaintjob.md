@@ -22,7 +22,7 @@ Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -32,11 +32,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 
-Este callback no se llama por ChangeVehiclePaintJob. Puede usar OnVehicleChangePaintjob desde Vsync para saber cuándo el jugador compra el trabajo de pintura.
+- Este callback no se llama por ChangeVehiclePaintJob.
+- Puede usar OnVehicleChangePaintjob desde [Vsync](https://github.com/Vasily-X/vSync) para saber cuándo el jugador **compra** el trabajo de pintura.
 
 :::
 

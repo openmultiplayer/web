@@ -20,7 +20,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new colour = VehicleColourIndexToColour(3, 0xFF);
 ```
 

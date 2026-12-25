@@ -20,7 +20,7 @@ tags: ["player", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Player object moved: objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

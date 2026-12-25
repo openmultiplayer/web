@@ -9,23 +9,23 @@ tags: ["player"]
 
 Chamado quando um jogador realiza um clique duplo em um jogador no placar.
 
-| Nome            | Descrição                                      |
-| --------------- | ---------------------------------------------- |
-| playerid        | O ID do jogador que clicou em outro no placar. |
-| clickedplayerid | O ID do jogador que foi clicado.               |
-| source          | A fonte do clique do jogador.                  |
+| Nome            | Descrição                                                  |
+| --------------- | ---------------------------------------------------------- |
+| playerid        | O ID do jogador que clicou em outro no placar.             |
+| clickedplayerid | O ID do jogador que foi clicado.                           |
+| source          | A [fonte](../resources/clicksources) do clique do jogador. |
 
 ## Retornos
 
-1 - Irá previnir que outro filterscript receba esta callback.
+**1** - Irá previnir que outro filterscript receba esta callback.
 
-0 - Indica que esta callback será passada para o próximo filterscript.
+**0** - Indica que esta callback será passada para o próximo filterscript.
 
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

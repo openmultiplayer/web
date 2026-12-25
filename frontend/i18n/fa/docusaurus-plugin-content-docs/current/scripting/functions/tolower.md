@@ -19,7 +19,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

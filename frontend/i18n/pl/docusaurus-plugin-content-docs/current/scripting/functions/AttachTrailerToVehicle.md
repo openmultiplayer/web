@@ -16,18 +16,18 @@ Przyczepia jeden pojazd do drugiego jako przyczepa.
 
 ## Zwracane wartości
 
-Ta funkcja zawsze zwraca 1, nawet jeśli żadne z podanych ID pojazdów nie jest prawidłowe.
+Ta funkcja zawsze zwraca **1**, nawet jeśli żadne z podanych ID pojazdów nie jest prawidłowe.
 
 ## Przykłady
 
-```c
+```pawn
 new vehicleId = CreateVehicle(...);
 new trailerId = CreateVehicle(...);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

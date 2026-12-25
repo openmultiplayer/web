@@ -20,7 +20,7 @@ floatcmp can be used to compare float values to each other, to validate the comp
 
 ## Examples
 
-```c
+```pawn
 new value;
 
 value = floatcmp(2.0, 2.0); // Returns 0 because they match.

@@ -21,22 +21,22 @@ For a library that lists all sounds, check out [this](https://github.com/WoutPro
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. This means the player is not connected.
+**0**: The function failed to execute. This means the player is not connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // player punching sound (fits for commands such as /slap well). The sound will be quiet, as the source is actually 10 meters above the player.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-Only use the coordinates if you want the sound to be played at a certain position. Set coordinates all to 0.0 to just play the sound.
+Only use the coordinates if you want the sound to be played at a certain position. Set coordinates all to **0.0** to just play the sound.
 
 :::
 

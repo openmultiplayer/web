@@ -2,7 +2,7 @@
 title: IsValidNickName
 sidebar_label: IsValidNickName
 description: Checks if a nick name is valid.
-tags: []
+tags: ["player", "name", "validation"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -21,7 +21,7 @@ Returns true if the nick name is valid, otherwise false.
 
 ## Examples
 
-```c
+```pawn
 if (IsValidNickName("Barnaby_Keene"))
 {
     // Do something
@@ -32,7 +32,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

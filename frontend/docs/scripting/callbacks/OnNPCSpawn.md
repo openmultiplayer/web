@@ -15,7 +15,7 @@ This callback is called when an NPC spawns.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCSpawn(npcid)
 {
     printf("[NPC] NPC %d has spawned", npcid);
@@ -37,7 +37,7 @@ public OnNPCSpawn(npcid)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is called when `NPC_Spawn` is successfully executed
 - The NPC becomes visible and interactive in the game world

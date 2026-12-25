@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: Obtém as estatísticas da rede do servidor e as armazena em uma string.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Descrição
@@ -16,16 +16,16 @@ Obtém as estatísticas da rede do servidor e as armazena em uma string.
 
 ## Retorno
 
-Esta função sempre retorna 1.
+Esta função sempre retorna **1**.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/netstats"))
     {
-        new stats[400+1];
+        new stats[400 + 1];
         GetNetworkStats(stats, sizeof(stats)); // Obtém  as estatísticas da rede do servidor.
         ShowPlayerDialog(playerid, 0, DIALOG_STYLE_MSGBOX, "Server Network Stats", stats, "Close", "");
     }

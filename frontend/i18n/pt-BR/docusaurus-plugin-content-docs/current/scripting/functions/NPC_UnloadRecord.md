@@ -22,7 +22,7 @@ Retorna `true` se o registro foi descarregado com sucesso, caso contrário, `fal
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcunloadrecord ", true, 17))
@@ -40,10 +40,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Libera memória usada pela gravação específica
-- O registro ID torna-se inválido após o descarregamento
+- O ID do registro torna-se inválido após o descarregamento
 - Qualquer NPCs usando esta gravação interromperá a reprodução
 - Use `NPC_UnloadAllRecords` para descarregar todas as gravações de uma vez
 

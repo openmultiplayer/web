@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Doznajte trenutno igračevo vrijeme igre. Postavlja SetWorldTime ili vraća vrijeme igre automatski ako se koristi TogglePlayerClock.
+Doznajte trenutno igračevo vrijeme igre. Postavlja [SetWorldTime](SetWorldTime) ili vraća vrijeme igre automatski ako se koristi [TogglePlayerClock](TogglePlayerClock).
 
 | Ime      | Deskripcija                                             |
 | -------- | ------------------------------------------------------- |
@@ -17,15 +17,15 @@ Doznajte trenutno igračevo vrijeme igre. Postavlja SetWorldTime ili vraća vrij
 
 ## Returns
 
-1: Funkcija uspješno izvršena..
+**1**: Funkcija uspješno izvršena..
 
-0: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 Trenutno vrijeme igre pohranjeno je u navedenim varijablama.
 
 ## Primjeri
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

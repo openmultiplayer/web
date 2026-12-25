@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: Adds a death to the 'killfeed' on the right-hand side of the screen for all players.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## คำอธิบาย
@@ -17,11 +17,11 @@ Adds a death to the 'killfeed' on the right-hand side of the screen for all play
 
 ## ส่งคืน
 
-This function always returns 1, even if the function fails to execute. The function fails to execute (no death message shown) if 'playerid' is invalid. If 'reason' is invalid, a generic skull-and-crossbones icon is shown. 'killerid' being invalid (INVALID_PLAYER_ID) is valid.
+This function always returns 1, even if the function fails to execute. The function fails to execute (no death message shown) if `playerid` is invalid. If `weapon` is invalid, a generic skull-and-crossbones icon is shown. `killer` being invalid (INVALID_PLAYER_ID) is valid.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -29,11 +29,11 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-- Death messages can be cleared by using a valid player ID for 'playerid' that is not connected.
+- Death messages can be cleared by using a valid player ID for `playerid` that **is not connected**.
 - To show a death message for just a single player, use SendDeathMessageToPlayer.
 - You can use NPCs to create your own custom death reasons.
 

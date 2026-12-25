@@ -2,7 +2,7 @@
 title: acos
 sidebar_label: acos
 description: Podaje odwróconą wartość arcus cosinusa w radianach.
-tags: []
+tags: ["math"]
 ---
 
 ## Opis
@@ -19,7 +19,7 @@ Główny arcus cosinus z x w przedziale [0, π] radianów. Jeden radian jest ró
 
 ## Przykłady
 
-```c
+```pawn
 //Arcus cosinus dla 0.500000 wynosi 60.000000 stopni.
 
 public OnGameModeInit()

@@ -2,17 +2,17 @@
 title: HideMenuForPlayer
 sidebar_label: HideMenuForPlayer
 description: 隐藏玩家的菜单
-tags: ["玩家", "菜单"]
+tags: ["player", "menu"]
 ---
 
 ## 描述
 
 隐藏指定玩家的菜单。
 
-| 参数        | 说明                                                                                                             |
-| ----------- | ---------------------------------------------------------------------------------------------------------------- |
-| Menu:menuid | 要隐藏的菜单 ID。由 CreateMenu 生成并传递给[OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow)回调。 |
-| playerid    | 需要隐藏菜单的玩家 ID                                                                                            |
+| 参数        | 说明                                                                                                                           |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Menu:menuid | 要隐藏的菜单 ID。由 [CreateMenu](CreateMenu) 生成并传递给[OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow)回调。 |
+| playerid    | 需要隐藏菜单的玩家 ID                                                                                                          |
 
 ## 返回值
 
@@ -22,7 +22,7 @@ tags: ["玩家", "菜单"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/menuhide", true) == 0)
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 旧代码可能如下所示：
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(gShopMenu, playerid);
@@ -57,7 +57,7 @@ HideMenuForPlayer(gShopMenu, playerid);
 
 这种写法会始终关闭玩家当前查看的菜单，无论实际显示的是哪个菜单。现在你需要记录玩家当前查看的菜单，或直接获取：
 
-```c
+```pawn
 gShopMenu = CreateMenu("text", 2, 100.0, 30.0, 7.0);
 
 HideMenuForPlayer(GetPlayerMenu(playerid), playerid);
@@ -68,6 +68,6 @@ HideMenuForPlayer(GetPlayerMenu(playerid), playerid);
 ## 相关函数
 
 - [CreateMenu](CreateMenu): 创建菜单
-- [AddMenuItem](AddMenuItem): 为指定菜单添加选项
+- [AddMenuItem](AddMenuItem): 为菜单添加项目
 - [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
 - [ShowMenuForPlayer](ShowMenuForPlayer): 为玩家显示菜单

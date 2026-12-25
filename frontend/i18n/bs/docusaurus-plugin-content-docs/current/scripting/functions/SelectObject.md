@@ -2,12 +2,12 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: Prikaži miš i dozvoli igraču da selektuje objekat.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
 
-Prikaži miš i dozvoli igraču da selektuje objekat. OnPlayerSelectObject je pozvan kada igrač selektuje objekat.
+Prikaži miš i dozvoli igraču da selektuje objekat. [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject) je pozvan kada igrač selektuje objekat.
 
 | Ime      | Deskripcija                        |
 | -------- | ---------------------------------- |
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/select", true))

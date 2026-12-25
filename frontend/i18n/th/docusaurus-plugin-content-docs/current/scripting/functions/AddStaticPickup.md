@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: This function adds a 'static' pickup to the game.
-tags: []
+tags: ["pickup"]
 ---
 
 ## คำอธิบาย
@@ -20,13 +20,13 @@ This function adds a 'static' pickup to the game. These pickups support weapons,
 
 ## ส่งคืน
 
-1 if the pickup is successfully created.
+**1** if the pickup is successfully created.
 
-0 if failed to create.
+**0** if failed to create.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Create a pickup for armor
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

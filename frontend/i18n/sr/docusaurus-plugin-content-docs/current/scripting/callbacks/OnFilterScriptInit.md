@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: Ова повратна функција се позива када се филтер скрипта иницијализује (учита).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Опис
@@ -11,7 +11,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

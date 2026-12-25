@@ -21,7 +21,7 @@ Returns 1 if the player is using the official client, otherwise 0.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerUsingOfficialClient(playerid) == 0)

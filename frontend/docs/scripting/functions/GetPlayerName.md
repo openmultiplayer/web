@@ -23,7 +23,7 @@ Returns the length of the player's name.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Get the name of the player that connected and display a join message to other players
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

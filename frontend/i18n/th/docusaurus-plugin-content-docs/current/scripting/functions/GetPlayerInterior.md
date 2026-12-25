@@ -19,13 +19,13 @@ The interior ID the player is currently in
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
-    if (strcmp(cmdtext,"/int",true) == 0)
+    if (strcmp(cmdtext, "/int", true) == 0)
     {
         new string[128];
-        format(string, sizeof(string), "You are in interior %i",GetPlayerInterior(playerid));
+        format(string, sizeof(string), "You are in interior %i", GetPlayerInterior(playerid));
         SendClientMessage(playerid, 0xFF8000FF, string);
         return 1;
     }
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid,text[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

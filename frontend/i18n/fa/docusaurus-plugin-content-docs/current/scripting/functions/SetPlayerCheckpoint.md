@@ -7,7 +7,7 @@ tags: ["player", "checkpoint"]
 
 ## توضیحات
 
-یک checkpoint (استوانه قرمز) برای پلیر تنظیم می‌کنه. همچنین یک نقطه قرمز در رادار نشون می‌ده. وقتی پلیر وارد checkpoint می‌شه، OnPlayerEnterCheckpoint فراخوانی می‌شه و می‌تونی اکشن‌های مختلفی انجام بدی.
+یک checkpoint (استوانه قرمز) برای پلیر تنظیم می‌کنه. همچنین یک نقطه قرمز در رادار نشون می‌ده. وقتی پلیر وارد checkpoint می‌شه، [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint) فراخوانی می‌شه و می‌تونی اکشن‌های مختلفی انجام بدی.
 
 | نام           | توضیحات                                       |
 | ------------- | --------------------------------------------- |
@@ -25,7 +25,7 @@ tags: ["player", "checkpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // dar in mesal checkpoint e player vaghti spawn mishe set mishe.
 // vaghti vared checkpoint beshe 1000$ daryaft mikone va checkpoint khamos mishe.
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

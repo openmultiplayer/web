@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Dieses Callback wird ausgeführt, wenn ein Actor nicht länger von einem Spieler gestreamt wird.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ Wird in Filterscripts immer zuerst aufgerufen.
 
 ## Beispiele
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -32,7 +32,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 <NoteNPCCallbacks />
 

@@ -2,16 +2,16 @@
 title: floatfract
 sidebar_label: floatfract
 description: Get the fractional part of a float.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
 
 Get the fractional part of a float. This means the value of the numbers after the decimal point.
 
-| Name  | Description                              |
-| ----- | ---------------------------------------- |
-| value | The float to get the fractional part of. |
+| Name        | Description                              |
+| ----------- | ---------------------------------------- |
+| Float:value | The float to get the fractional part of. |
 
 ## ส่งคืน
 
@@ -19,7 +19,7 @@ The fractional part of the float, as a float value.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:fFract = floatfract(3.14159); // returns 0.14159
 ```
 

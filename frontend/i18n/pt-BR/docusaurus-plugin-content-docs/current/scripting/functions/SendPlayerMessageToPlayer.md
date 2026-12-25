@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Envia uma mensagem em nome de um jogador para outro jogador no servidor. A mensagem aparecerá na caixa de chat, mas só poderá ser vista pelo usuário especificado com 'playerid'. A linha começará com o nome do remetente na sua cor, seguido da mensagem em branco.
+Envia uma mensagem em nome de um jogador para outro jogador no servidor. A mensagem aparecerá na caixa de chat, mas só poderá ser vista pelo usuário especificado com `playerid`. A linha começará com o nome do remetente na sua cor, seguido da mensagem em branco.
 
 | Nome | Descrição |
 | ---------------- | ---------------------------------------------------------- |
@@ -25,7 +25,7 @@ Envia uma mensagem em nome de um jogador para outro jogador no servidor. A mensa
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hello", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

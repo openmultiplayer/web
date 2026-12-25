@@ -23,7 +23,7 @@ Makes a player spectate (watch) another player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, 1);
@@ -32,12 +32,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-- Order is CRITICAL! Ensure that you use TogglePlayerSpectating before PlayerSpectatePlayer.
-- playerid and targetplayerid's virtual world and interior must be the same for this function to work properly.
+- Order is CRITICAL! Ensure that you use [TogglePlayerSpectating](TogglePlayerSpectating) before PlayerSpectatePlayer.
+- playerid and targetplayerid's [virtual world](SetPlayerVirtualWorld) and [interior](SetPlayerInterior) must be the same for this function to work properly.
 
 :::
 

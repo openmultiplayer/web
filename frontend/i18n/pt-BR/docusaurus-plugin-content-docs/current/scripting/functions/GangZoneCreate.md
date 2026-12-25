@@ -9,12 +9,12 @@ tags: ["gangzone"]
 
 Cria uma gangzone (zona colorida no radar).
 
-| Nome | Descrição                                     |
-| ---- | --------------------------------------------- |
-| minx | A coordenada X para o lado oeste da gangzone. |
-| miny | A coordenada Y para o lado sul da gangzone.   |
-| maxx | A coordenada X para o lado este da gangzone.  |
-| maxy | A coordenada Y para o lado norte da gangzone. |
+| Nome       | Descrição                                     |
+| ---------- | --------------------------------------------- |
+| Float:minx | A coordenada X para o lado oeste da gangzone. |
+| Float:miny | A coordenada Y para o lado sul da gangzone.   |
+| Float:maxx | A coordenada X para o lado este da gangzone.  |
+| Float:maxy | A coordenada Y para o lado norte da gangzone. |
 
 ## Retorno
 
@@ -22,7 +22,7 @@ O ID da zona criada, retorna -1 se não for criada.
 
 ## Exemplos
 
-```c
+```pawn
 new gangzone;
 gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 ```
@@ -40,17 +40,18 @@ gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
                           MaxY
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Esta função apenas CRIA a gangzone, você deve usar GangZoneShowForPlayer ou GangZoneShowForAll para mostrá-la.
+Esta função apenas CRIA a gangzone, você deve usar [GangZoneShowForPlayer](GangZoneShowForPlayer) ou [GangZoneShowForAll](GangZoneShowForAll) para mostrá-la.
 
 :::
 
 :::warning
 
-Existe um limite de 1024 gangzones. Colocar parâmetros na ordem errada resulta em glitches.
+- Existe um limite de 1024 gangzones.
+- Colocar parâmetros na ordem errada resulta em glitches.
 
 :::
 

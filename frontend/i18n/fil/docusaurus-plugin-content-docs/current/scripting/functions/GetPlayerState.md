@@ -15,11 +15,11 @@ Kunin ang kasalukuyang estado ng isang manlalaro.
 
 ## Returns
 
-Ang kasalukuyang estado ng manlalaro bilang isang integer (tingnan ang: [Player States](../resources/playerstates)).
+Ang kasalukuyang **estado** ng manlalaro bilang isang integer (tingnan ang: [Player States](../resources/playerstates)).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new playerState = GetPlayerState(killerid); // Kunin ang estado ng pumatay

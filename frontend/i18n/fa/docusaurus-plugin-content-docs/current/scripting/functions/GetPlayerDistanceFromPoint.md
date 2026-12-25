@@ -18,11 +18,11 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-فاصله بین بازیکن و نقطه به صورت float.
+فاصله بین بازیکن و نقطه به صورت **float**.
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types '/vend' into the chat box, they'll see this.*/
 public OnPlayerCommandText(playerid, cmdtext[])
 {

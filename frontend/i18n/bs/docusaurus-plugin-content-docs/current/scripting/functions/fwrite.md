@@ -2,17 +2,17 @@
 title: fwrite
 sidebar_label: fwrite
 description: Napišite tekst u datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Napišite tekst u datoteku.
 
-| Ime    | Deskripcija                                           |
-| ------ | ----------------------------------------------------- |
-| handle | Upravitelj datoteke za upotrebu, otvorila je fopen () |
-| string | String za upisati u fajl.                             |
+| Ime    | Deskripcija                                                  |
+| ------ | ------------------------------------------------------------ |
+| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| string | String za upisati u fajl.                                    |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Duljina zapisanog niza kao cijeli broj.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,7 +42,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -55,7 +55,7 @@ if (handle)
     // Uspješno
 
     // Čitajte cijelu datoteku
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Postavite pokazivač datoteke na prvi bajt
     fseek(handle, _, seek_begin);
@@ -73,7 +73,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -95,17 +95,17 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ova funkcija zapisuje u datoteku u UTF-8, koja ne podržava neke simbole lokaliziranog jezika.
+Ova funkcija zapisuje u datoteku u [UTF-8](https://en.wikipedia.org/wiki/UTF-8), koja ne podržava neke simbole lokaliziranog jezika.
 
 :::
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

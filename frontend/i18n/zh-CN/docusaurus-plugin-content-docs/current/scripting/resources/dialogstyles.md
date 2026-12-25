@@ -1,6 +1,7 @@
 ---
 title: 对话框样式
 sidebar_label: 对话框样式
+tags: ["dialog"]
 ---
 
 :::note
@@ -9,7 +10,7 @@ sidebar_label: 对话框样式
   - 按下**button1**会将**response**设为**1**
   - 按下**button2**会将**response**设为**0**
 - 所有对话框都可选配按钮 2，留空则不显示（如首个示例）。玩家无法点击隐藏按钮，但按 ESC 键仍会触发[OnDialogResponse](../callbacks/OnDialogResponse)且**response**=**0**
-- [ShowPlayerDialog](../functions/ShowPlayerDialog)支持在以下字符串中使用颜色嵌入：**caption**（标题）、**info**（内容）、**button1**和**button2**
+- [ShowPlayerDialog](../functions/ShowPlayerDialog)支持在以下字符串中使用[颜色嵌入](colorslist#颜色嵌入)：**caption**（标题）、**info**（内容）、**button1**和**button2**
 
 :::
 
@@ -17,8 +18,8 @@ sidebar_label: 对话框样式
 - 各类限制详见[限制说明](limits)
 - 响应示例均使用以下测试代码：
 
-```c
-public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[ ] )
+```pawn
+public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("玩家id = %d, 对话框id = YOUR_DIALOGID, 响应 = %d, 列项 = %d, 输入文本 = '%s' (长度: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
     return 1;
@@ -37,11 +38,11 @@ public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[ ] )
 
 - **\t** 添加制表符（增加间距）
 - **\n** 创建新行
-- [颜色嵌入](colorslist#颜色嵌入)效果在换行后依然持续
+- [颜色嵌入](colorslist#颜色嵌入)效果在换行或制表符后依然持续
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "标题", "信息\n\t信息", "按钮 1", "");
 ```
 
@@ -54,7 +55,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "标题", "信息
 
 :::
 
-```c
+```pawn
 // 点击按钮
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -74,11 +75,11 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 - **\t** 添加制表符（增加间距）
 - **\n** 创建新行
-- [颜色嵌入](colorslist#颜色嵌入)效果在换行后依然持续
+- [颜色嵌入](colorslist#颜色嵌入)效果在换行或制表符后依然持续
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "标题", "在下面输入信息:", "按钮 1", "按钮 2");
 ```
 
@@ -91,7 +92,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "标题", "在下�
 
 :::
 
-```c
+```pawn
 // 输入"input"后点击左按钮
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -115,7 +116,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "项 0\n{FFFF00}项 1\n项 2", "按钮 1", "按钮 2");
 ```
 
@@ -128,12 +129,12 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "项 0\n
 
 :::
 
-```c
+```pawn
 // 选择第一项后点击左按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 0' (size: 6)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 0' (size: 3)
 
 // 选择第二项后点击右按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 1' (size: 6)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 1' (size: 3)
 ```
 
 ---
@@ -142,7 +143,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_INPUT**
+功能类似 **DIALOG_STYLE_INPUT**
 
 :::
 
@@ -157,7 +158,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "标题", "在下面输入私密信息:", "按钮 1", "按钮 2");
 ```
 
@@ -166,11 +167,11 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "标题", "在�
 :::note
 
 - **listitem** 固定为 **-1**
-- **inputtext** 返回用户输入的明文
+- **inputtext** 返回用户输入的文本（不含颜色代码）
 
 :::
 
-```c
+```pawn
 // 输入"input"后点击左按钮
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -184,7 +185,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_LIST**
+功能类似 **DIALOG_STYLE_LIST**
 
 :::
 
@@ -200,7 +201,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = -1, inputtext =
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST, "标题",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -215,7 +216,7 @@ Pistol\t$1000\t50",
 
 :::
 
-```c
+```pawn
 // 选择第一项后点击左按钮
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -229,7 +230,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note
 
-- 功能类似 **DIALOG_STYLE_LIST**
+功能类似 **DIALOG_STYLE_LIST**
 
 :::
 
@@ -246,7 +247,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "标题",
 "表头 1\t表头 2\t表头 3\n\
 项 1 列 1\t项 1 列 2\t项 1 列 3\n\
@@ -261,10 +262,10 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "标题"
 
 :::
 
-```c
+```pawn
 // 选择第一项后点击左按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 1 列 1' (size: 15)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = '项 1 列 1' (size: 7)
 
 // 选择第二项后点击右按钮
-playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 2 列 1' (size: 15)
+playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = '项 2 列 1' (size: 7)
 ```

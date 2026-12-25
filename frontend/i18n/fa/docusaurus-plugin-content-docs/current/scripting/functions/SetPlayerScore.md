@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 1 ta be emtiaze in killer ezafe kon. bayad avval check konim ke mo'tabar bashe.

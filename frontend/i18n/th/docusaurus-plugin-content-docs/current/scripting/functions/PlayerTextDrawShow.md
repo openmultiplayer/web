@@ -18,7 +18,7 @@ Show a player-textdraw to the player it was created for
 
 This function does not return any specific values.
 
-## บันทึก
+## ควรรู้
 
 :::note
 

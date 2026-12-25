@@ -2,6 +2,7 @@
 title: "Voertuig deurstatus"
 sidebar_label: "Voertuig deurstatus"
 description: Definities voor deurstatus.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

@@ -7,7 +7,7 @@ tags: ["player"]
 
 :::warning
 
-This function, as of 0.3d, is deprecated. Check OnPlayerClickMap.
+This function, as of 0.3d, is deprecated. Check [OnPlayerClickMap](../callbacks/OnPlayerClickMap).
 
 :::
 
@@ -18,7 +18,7 @@ Enable/Disable the teleporting ability for a player by right-clicking on the map
 | Name     | Description                             |
 | -------- | --------------------------------------- |
 | playerid | The ID of the player to allow teleport. |
-| allow    | 1-allow, 0-disallow                     |
+| allow    | **1** - allow, **0** - disallow.        |
 
 ## ส่งคืน
 
@@ -26,16 +26,16 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerConnect( playerid )
+```pawn
+public OnPlayerConnect(playerid)
 {
     // Allows the Player to teleport by right-clicking on the map
     // since this is in OnPlayerConnect, this will be done for EACH player
-    AllowPlayerTeleport( playerid, 1 );
+    AllowPlayerTeleport(playerid, 1);
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

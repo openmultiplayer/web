@@ -7,22 +7,22 @@ tags: ["player"]
 
 ## Deskripcija
 
-Uklanja ikonicu na mapi koja je prethodno postavljena za igrača koristeći SetPlayerMapIcon.
+Uklanja ikonicu na mapi koja je prethodno postavljena za igrača koristeći [SetPlayerMapIcon](SetPlayerMapIcon).
 
-| Ime      | Deskripcija                                                         |
-| -------- | ------------------------------------------------------------------- |
-| playerid | ID igrača čija će ikonica biti uklonjena.                           |
-| iconid   | ID ikonice za ukloniti. Ovo je drugi parametar od SetPlayerMapIcon. |
+| Ime      | Deskripcija                                                                             |
+| -------- | --------------------------------------------------------------------------------------- |
+| playerid | ID igrača čija će ikonica biti uklonjena.                                               |
+| iconid   | ID ikonice za ukloniti. Ovo je drugi parametar od [SetPlayerMapIcon](SetPlayerMapIcon). |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena.
+**0**: Funkcija neuspješno izvršena.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Kasnije

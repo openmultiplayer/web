@@ -2,7 +2,7 @@
 title: gpci
 sidebar_label: gpci
 description: 获取玩家的客户端识别码（CI），该编码关联玩家的SAMP/GTA客户端实例。
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## 描述
@@ -31,7 +31,7 @@ tags: []
 
 **SA-MP 服务器:**
 
-```c
+```pawn
 #include <a_samp>
 
 #if !defined gpci
@@ -52,7 +52,7 @@ public OnPlayerConnect(playerid)
 
 **open.mp 服务器:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnPlayerConnect(playerid)
@@ -64,7 +64,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
@@ -74,5 +74,5 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [GetNetworkStats](GetNetworkStats): 获取服务器网络状态统计信息
-- [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络状态统计信息
+- [GetNetworkStats](GetNetworkStats): 获取服务器网络统计数据并存入字符串
+- [GetPlayerNetworkStats](GetPlayerNetworkStats): 获取玩家网络统计数据并存入字符串

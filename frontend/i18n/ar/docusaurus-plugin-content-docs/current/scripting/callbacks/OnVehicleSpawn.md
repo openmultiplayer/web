@@ -11,13 +11,13 @@ tags: ["vehicle"]
     
 :::warning
 
-هذا الكال باك يتم إستدعائه فقط عندم يتم إعادة رسبنت السيارة . CreateVehicle و AddStaticVehicle(Ex) لن يفعلو هذا الكال باك
+هذا الكال باك يتم إستدعائه فقط عندم يتم **إعادة** رسبنت السيارة . CreateVehicle و AddStaticVehicle(Ex) لن يفعلو هذا الكال باك
 
 :::
 
 ## الوصف
 
-This callback is called when a vehicle respawns.
+This callback is called when a vehicle **re**spawns.
 
 | Name      | Description             |
 | --------- | ----------------------- |
@@ -25,9 +25,9 @@ This callback is called when a vehicle respawns.
 
 ## Returns
 
-0 - سيمنع بقيت الفلترسكريبتات من تلقي هذا الكال باك
+**0** - سيمنع بقيت الفلترسكريبتات من تلقي هذا الكال باك
 
-1 - يشير إلى أنه سيتم تمرير هذا الكال باك إلى الفيلتر سكريبت القادم
+**1** - يشير إلى أنه سيتم تمرير هذا الكال باك إلى الفيلتر سكريبت القادم
 
 يتم إستدعائه أولا في الفيلترسكريبت
 
@@ -35,10 +35,10 @@ This callback is called when a vehicle respawns.
 
 </div>
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehicle %i spawned!",vehicleid);
+    printf("Vehicle %i spawned!", vehicleid);
     return 1;
 }
 ```

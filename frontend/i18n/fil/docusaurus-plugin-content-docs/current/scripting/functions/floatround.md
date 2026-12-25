@@ -11,7 +11,7 @@ I-round ang isang floating point number sa isang integer value.
 
 | Name                                 | Description                           |
 | ------------------------------------ | ------------------------------------- |
-| value                                | Ang value na i-round                  |
+| Float:value                          | Ang value na i-round                  |
 | [mode](../resources/floatroundmodes) | Ang mga floatround mode na gagamitin. |
 
 ## Returns
@@ -20,7 +20,7 @@ Ang bilugan na halaga bilang isang integer.
 
 ## Examples
 
-```c
+```pawn
 floatround(3.3, floatround_ceil);
 ```
 

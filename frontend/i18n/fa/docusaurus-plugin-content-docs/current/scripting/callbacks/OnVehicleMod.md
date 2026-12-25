@@ -17,11 +17,11 @@ tags: ["vehicle"]
 
 ## مقادیر برگشتی
 
-همیشه اول در gamemode فراخوانده می‌شود بنابراین برگرداندن 0 در آنجا سایر filterscript ها را نیز از پردازش آن مسدود می‌کند.
+همیشه اول در gamemode فراخوانده می‌شود بنابراین برگرداندن **0** در آنجا سایر filterscript ها را نیز از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -36,11 +36,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
-این کالبک توسط AddVehicleComponent فراخوانده نمی‌شود.
+این کالبک توسط [AddVehicleComponent](../functions/AddVehicleComponent) فراخوانده نمی‌شود.
 
 :::
 

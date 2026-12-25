@@ -2,34 +2,34 @@
 title: fremove
 sidebar_label: fremove
 description: Obriši datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Obriši datoteku.
 
-| Ime    | Deskripcija                                                           |
-| ------ | --------------------------------------------------------------------- |
-| name[] | Path do datoteke koju želite izbrisati. (NOTE: Ne upravljač datoteke) |
+| Ime    | Deskripcija                                                               |
+| ------ | ------------------------------------------------------------------------- |
+| name[] | **Path** do datoteke koju želite izbrisati. (NOTE: Ne upravljač datoteke) |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Datoteka ne postoji ili nemate dozvolu da je izbrišete.
+**0**: Funkcija neuspješno izvršena. Datoteka ne postoji ili nemate dozvolu da je izbrišete.
 
 ## Primjeri
 
-```c
+```pawn
 fremove("Example.txt");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Datoteke koje su trenutno otvorene (fopen) moraju se prvo zatvoriti (fclose) da bi se izbrisale.
+Datoteke koje su trenutno otvorene ([fopen](fopen)) moraju se prvo zatvoriti ([fclose](fclose)) da bi se izbrisale.
 
 :::
 

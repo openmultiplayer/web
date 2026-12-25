@@ -2,7 +2,7 @@
 title: AllowPlayerTeleport
 sidebar_label: AllowPlayerTeleport
 description: 启用/禁用玩家通过右键点击地图进行传送的能力
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 允许玩家通过右键点击地图传送
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
@@ -47,4 +47,4 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [IsPlayerTeleportAllowed](IsPlayerTeleportAllowed): 检测玩家是否允许通过地图右键传送
-- [AllowAdminTeleport](AllowAdminTeleport): 控制管理员路径点传送功能开关
+- [AllowAdminTeleport](AllowAdminTeleport): 切换远程控制台管理员的路径点传送功能

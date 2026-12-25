@@ -17,7 +17,7 @@ Place an icon/marker on a player's map. Can be used to mark locations such as ba
 | Float:y       | The Y coordinate to place the map icon at.                                                                                                                |
 | Float:z       | The Z coordinate to place the map icon at.                                                                                                                |
 | markerType    | The [icon](../resources/mapicons) to set.                                                                                                                 |
-| colour        | The color of the icon, as an integer or hex in RGBA color format. This should only be used with the square icon (ID: 0).                                  |
+| colour        | The color of the icon, as an integer or hex in **RGBA** color format. This should only be used with the square icon (ID: 0).                              |
 | MAPICON:style | The [style](../resources/mapiconstyles) of icon.                                                                                                          |
 
 ## Returns
@@ -28,7 +28,7 @@ Place an icon/marker on a player's map. Can be used to mark locations such as ba
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // This example demonstrates how to create a dollar-icon on top of a 24/7 located
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -19,7 +19,7 @@ This callback is called when an NPC dies.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCDeath(npcid, killerid, WEAPON:reason)
 {
     printf("[NPC] NPC %d died (killer: %d, weapon: %d)", npcid, killerid, _:reason);
@@ -46,7 +46,7 @@ public OnNPCDeath(npcid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 - The `killerid` parameter will be `INVALID_PLAYER_ID` if the NPC death was not player inflicted
 - The `reason` parameter contains the weapon ID that caused the death (255 for unknown/other causes)

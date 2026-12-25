@@ -21,7 +21,7 @@ tags: ["player", "animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new flags = GetPlayerAnimFlags(playerid);
 ```
 

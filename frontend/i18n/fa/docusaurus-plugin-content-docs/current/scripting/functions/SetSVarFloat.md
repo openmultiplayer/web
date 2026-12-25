@@ -24,7 +24,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // "Version" ro set kon
 SetSVarFloat("Version", 0.37);
 

@@ -22,7 +22,7 @@ Retorna o índice do ponto do caminho atual para o qual NPC está se movendo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // Os comandos para criar caminhos e para criar pontos em caminhos
@@ -84,7 +84,7 @@ public CheckPathProgress(playerid)
 }
 
 ```
-## Notas
+## Bom saber
 
 - Retorna -1 se NPC não estiver seguindo um caminho
 - Isso indica o ponto em que NPC está se movendo atualmente

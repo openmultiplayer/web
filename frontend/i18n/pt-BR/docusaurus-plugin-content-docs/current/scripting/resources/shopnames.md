@@ -1,6 +1,7 @@
 ---
 title: Nomes de Lojas
 sidebar_label: Nomes de Lojas
+tags: ["interior"]
 ---
 
 :::note

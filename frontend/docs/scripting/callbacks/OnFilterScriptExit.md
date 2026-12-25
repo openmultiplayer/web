@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: This callback is called when a filterscript is unloaded.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Description
@@ -11,7 +11,7 @@ This callback is called when a filterscript is unloaded. It is only called insid
 
 ## Examples
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

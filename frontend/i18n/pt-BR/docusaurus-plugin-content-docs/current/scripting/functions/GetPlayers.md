@@ -25,7 +25,7 @@ A função retorna o número de jogadores armazenados no array.
 
 Suponha que haja 5 jogadores no servidor:
 
-```c
+```pawn
 new players[MAX_PLAYERS];
 new length;
 

@@ -25,7 +25,7 @@ ID وسیله نقلیه کابین یا **0** اگه هیچ کابینی وصل
 
 ## مثال‌ها
 
-```c
+```pawn
 new cabId = GetVehicleTower(vehicleid);
 ```
 

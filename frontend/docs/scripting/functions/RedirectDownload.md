@@ -9,7 +9,7 @@ tags: ["custom model", "custom skin", "simple model"]
 
 ## Description
 
-Redirect a player custom AddCharModel or AddSimpleModel download to a specific HTTP webpage.
+Redirect a player custom [AddCharModel](AddCharModel) or [AddSimpleModel](AddSimpleModel) download to a specific HTTP webpage.
 
 ## Parameters
 
@@ -26,7 +26,7 @@ Redirect a player custom AddCharModel or AddSimpleModel download to a specific H
 
 ## Example Usage from dl_redirect filterscript
 
-```c
+```pawn
 new baseurl[] = "https://assets.open.mp";
 
 public OnPlayerRequestDownload(playerid, type, crc)

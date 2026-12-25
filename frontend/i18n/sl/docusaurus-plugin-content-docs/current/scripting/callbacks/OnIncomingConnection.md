@@ -2,12 +2,12 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: Ta "callback" se pokliče, ko se naslov IP poskuša povezati s strežnikom.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Opis
 
-Ta "callback" se pokliče, ko se naslov IP poskuša povezati s strežnikom. Če želite blokirati dohodne povezave, uporabite "BlockIpAddress".
+Ta "callback" se pokliče, ko se naslov IP poskuša povezati s strežnikom. Če želite blokirati dohodne povezave, uporabite BlockIpAddress.
 
 | Ime          | Opis                                            |
 | ------------ | ----------------------------------------------- |
@@ -17,18 +17,18 @@ Ta "callback" se pokliče, ko se naslov IP poskuša povezati s strežnikom. Če 
 
 ## Returns
 
-1 - Preprečil bo druge "filterscript" to prejmem "callback".
+**1** - Preprečil bo druge "filterscript" to prejmem "callback".
 
-0 -Pomeni, da bo ta "callback" se posreduje na naslednjo "filterscript".
+**0** -Pomeni, da bo ta "callback" se posreduje na naslednjo "filterscript".
 
 Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
-    printf(Dohodna povezava iz ID-ja igralca %i [IP/port: %s:%i]", playerid, ip_address, port);
+    printf("Dohodna povezava iz ID-ja igralca %i [IP/port: %s:%i]", playerid, ip_address, port);
     return 1;
 }
 ```

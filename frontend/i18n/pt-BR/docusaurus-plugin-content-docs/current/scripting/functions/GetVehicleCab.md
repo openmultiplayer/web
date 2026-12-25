@@ -21,7 +21,7 @@ O ID do veículo do cavalo mecânico ou **0** se nenhum estiver anexado.
 
 ## Exemplos
 
-```c
+```pawn
 new cabId = GetVehicleCab(vehicleid);
 ```
 

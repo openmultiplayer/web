@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Obje oluşturma.
-tags: []
+tags: ["object"]
 ---
 
 ## Açıklama
@@ -11,7 +11,7 @@ Oyun dünyası üzerinde obje oluşturma.
 
 | Parametre          | Açıklama                                                                                              |
 | ------------------ | ----------------------------------------------------------------------------------------------------- |
-| modelid            | Oluşturulacak objenin modeli.                                                                         |
+| modelid            | Oluşturulacak [objenin modeli](https://models.open.mp/?cat=objects).                                  |
 | Float:X            | Oluşturulacak objenin X koordinatı.                                                                   |
 | Float:Y            | Oluşturulacak objenin Y koordinatı.                                                                   |
 | Float:Z            | Oluşturulacak objenin Z koordinatı.                                                                   |
@@ -22,7 +22,7 @@ Oyun dünyası üzerinde obje oluşturma.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Obje, varsayılan görüş mesafesinde oluşturulacaktır.
@@ -31,11 +31,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Obje sınırı 1000(MAX_OBJECTS)'dir. Sınırın aşılması için streamer kullanılabilir.
+Obje sınırı 1000(MAX_OBJECTS)'dir. Sınırın aşılması için [streamer](https://github.com/samp-incognito/samp-streamer-plugin) kullanılabilir.
 
 :::
 

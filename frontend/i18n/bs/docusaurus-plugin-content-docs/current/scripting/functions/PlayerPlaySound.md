@@ -21,22 +21,22 @@ Pogledajte library koji sadrži sve zvukove, [ovo](https://github.com/WoutProvos
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 // zvuk udaranja igrača (odgovara za naredbe kao što je /slap). Zvuk će biti tih, jer je izvor zapravo 10 metara iznad igrača.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Koristite kordinate samo ako želite da se zvuk reproducira na određenoj poziciji. Postavite kordinatama sve na 0.0 da samo reproducira zvuk.
+Koristite kordinate samo ako želite da se zvuk reproducira na određenoj poziciji. Postavite kordinatama sve na **0.0** da samo reproducira zvuk.
 
 :::
 

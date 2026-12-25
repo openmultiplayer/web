@@ -18,11 +18,11 @@ Ovaj callback je pozvan kada igrač napusti mod shop (respray mod shop), bilo da
 
 ## Returns
 
-Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje 0 ovdje blokirati ostale skripte da ga vide.
+Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje **0** ovdje blokirati ostale skripte da ga vide.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,11 +32,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ovaj callback nije pozvan od strane `ChangeVehicleColor`. Zavaravajući, ovaj callback nije pozvan za pay 'n' spray (samo modshopovi).
+- Ovaj callback nije pozvan od strane [ChangeVehicleColor](../functions/ChangeVehicleColor).
+- Zavaravajući, ovaj callback nije pozvan za pay 'n' spray (samo modshopovi).
 
 Rješenje ovdje: https://pastebin.com/G81da7N1
 
@@ -44,7 +45,7 @@ Rješenje ovdje: https://pastebin.com/G81da7N1
 
 :::warning
 
-Poznati bug(ovi): pregled komponente unutar mod shopa može pozvati ovaj callback.
+**Poznati bug(ovi):** pregled komponente unutar mod shopa može pozvati ovaj callback.
 
 :::
 

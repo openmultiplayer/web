@@ -16,22 +16,22 @@ Set a vehicle numberplate.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The vehicle does not exist
+**0**: The function failed to execute. The vehicle does not exist
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new vehicleid = CreateVehicle(542, 2074.73, 1089.89, 10.51, 0.0, -1, -1, -1);
 SetVehicleNumberPlate(vehicleid, "ABCD 123");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-- This function has no internal error checking.
+- This function has no internal error checking. Do not assign custom number plates to vehicles without plates (boats, planes, etc) as this will result in some unneeded processing time on the client.
 - The vehicle must be re-spawned or re-streamed for the changes to take effect.
 - There's a limit of 32 characters on each number plate (including embedded colors).
 - The text length that can be seen on the number plate is around 9 to 10 characters, more characters will cause the text to split.
@@ -41,8 +41,7 @@ SetVehicleNumberPlate(vehicleid, "ABCD 123");
 
 :::tip
 
-- Do not assign custom number plates to vehicles without plates (boats, planes, etc) as this will result in some unneeded processing time on the client.
-- You can use color embedding on the number plate text.
+You can use color embedding on the number plate text.
 
 :::
 

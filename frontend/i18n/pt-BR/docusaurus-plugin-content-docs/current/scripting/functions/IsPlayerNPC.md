@@ -22,7 +22,7 @@ Verifique se um jogador é um jogador real ou um NPC.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

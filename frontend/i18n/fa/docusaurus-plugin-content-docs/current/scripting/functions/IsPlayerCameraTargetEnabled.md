@@ -23,7 +23,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCameraTargetEnabled(playerid))

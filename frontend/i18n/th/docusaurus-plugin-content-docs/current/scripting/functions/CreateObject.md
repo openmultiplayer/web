@@ -2,7 +2,7 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Creates an object at specified coordinates in the game world.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -11,7 +11,7 @@ Creates an object at specified coordinates in the game world.
 
 | Name               | Description                                                                                                               |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| modelid            | The model to create.                                                                                                      |
+| modelid            | The [model](https://models.open.mp/?cat=objects) to create.                                                               |
 | Float:X            | The X coordinate to create the object at.                                                                                 |
 | Float:Y            | The Y coordinate to create the object at.                                                                                 |
 | Float:Z            | The Z coordinate to create the object at.                                                                                 |
@@ -22,7 +22,7 @@ Creates an object at specified coordinates in the game world.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // Object will render at its default distance.
@@ -31,11 +31,11 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-There is a limit of 1000 objects (MAX_OBJECTS). To circumvent this limit, you can use a streamer.
+There is a limit of 1000 objects (MAX_OBJECTS). To circumvent this limit, you can use a [streamer](https://github.com/samp-incognito/samp-streamer-plugin).
 
 :::
 

@@ -26,7 +26,7 @@ tags: ["menu"]
 
 </div>
 
-```c
+```pawn
 // تعداد ردیف‌های منو تو ستون ۱ رو بگیر
 new items = GetMenuItems(menuid, 1);
 ```

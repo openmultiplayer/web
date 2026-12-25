@@ -2,7 +2,7 @@
 title: SetPlayerCameraPos
 sidebar_label: SetPlayerCameraPos
 description: Postavlja kameru u određenu poziciju za igrača.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## Deskripcija
@@ -18,27 +18,28 @@ Postavlja kameru u određenu poziciju za igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Možda ćete morati koristiti SetPlayerCameraLookAt s ovom funkcijom da bis ispravno radila. Koristite SetCameraBehindPlayer da vratite kameru iza uređaja.
+- Možda ćete morati koristiti [SetPlayerCameraLookAt](SetPlayerCameraLookAt) s ovom funkcijom da bis ispravno radila.
+- Koristite [SetCameraBehindPlayer](SetCameraBehindPlayer) da vratite kameru iza uređaja.
 
 :::
 
 :::warning
 
-Korištenje funkcija kamere izravno nakon omogućavanja režima spectatora ne radi.
+Korištenje funkcija kamere izravno nakon [omogućavanja režima spectatora](TogglePlayerSpectating) ne radi.
 
 :::
 

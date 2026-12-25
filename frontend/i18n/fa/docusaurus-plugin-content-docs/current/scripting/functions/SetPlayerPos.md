@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // بازیکن را به مرکز San Andreas تلپورت کنید
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -37,11 +37,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 
-- اگر بازیکن در خودرو باشد، از [RemovePlayerFromVehicle](RemovePlayerFromVehicle) قبل از SetPlayerPos استفاده کنید.
+اگر بازیکن در خودرو باشد، از [RemovePlayerFromVehicle](RemovePlayerFromVehicle) قبل از SetPlayerPos استفاده کنید.
 
 :::
 

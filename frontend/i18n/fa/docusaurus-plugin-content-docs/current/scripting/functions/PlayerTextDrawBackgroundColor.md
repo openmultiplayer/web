@@ -21,7 +21,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-اگه از [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) با اندازه > 0 استفاده کنی، رنگ outline با رنگی که در PlayerTextDrawBackgroundColour استفاده شده مطابقت می‌کنه. تغییر مقدار رنگ به نظر می‌رسه که رنگ استفاده شده در PlayerTextDrawColour رو تغییر می‌ده.
+اگه از [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) با اندازه > 0 استفاده کنی، رنگ outline با رنگی که در PlayerTextDrawBackgroundColour استفاده شده مطابقت می‌کنه. تغییر مقدار رنگ به نظر می‌رسه که رنگ استفاده شده در [PlayerTextDrawColour](PlayerTextDrawColour) رو تغییر می‌ده.
 
 :::
 

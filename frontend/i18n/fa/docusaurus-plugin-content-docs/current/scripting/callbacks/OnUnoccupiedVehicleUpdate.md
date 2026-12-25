@@ -23,11 +23,11 @@ tags: ["vehicle"]
 
 ## مقادیر برگشتی
 
-همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن 0 در آنجا سایر اسکریپت‌ها را نیز از پردازش آن مسدود می‌کند.
+همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن **0** در آنجا سایر اسکریپت‌ها را نیز از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Check if it moved far
@@ -41,7 +41,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

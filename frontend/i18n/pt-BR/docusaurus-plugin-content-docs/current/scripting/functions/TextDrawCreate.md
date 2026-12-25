@@ -1,14 +1,14 @@
 ---
 title: TextDrawCreate
 sidebar_label: TextDrawCreate
-description: "Cria um desenho de texto."
+description: "Cria um textdraw."
 tags: ["textdraw"]
 ---
 
 
 ## Descrição
 
-Cria um desenho de texto. Textdraws são, como o nome indica, texto (principalmente - pode haver caixas, sprites e visualizações de modelos (skins/veículos/armas/objetos também) que é desenhado nas telas de um jogador. Consulte [esta página](../resources/textdraws) para obter informações abrangentes sobre textdraws.
+Cria um textdraw. Textdraws são, como o nome indica, texto (principalmente - pode haver caixas, sprites e visualizações de modelos (skins/veículos/armas/objetos também) que é desenhado nas telas de um jogador. Consulte [esta página](../resources/textdraws) para obter informações abrangentes sobre textdraws.
 
 | Nome | Descrição |
 | ---------------- | -------------------------------------------------------- |
@@ -25,7 +25,7 @@ Textdraw IDs começa em **0**.
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id do textdraw
 // para que possamos usá-lo em todo o script
 new Text:gMyTextdraw;
@@ -45,18 +45,18 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- A coordenada `x, y` é a coordenada superior esquerda para a área de desenho de texto com base em uma "tela" de 640x480 (independentemente da resolução da tela). Se você planeja usar [TextDrawAlignment](TextDrawAlignment) com alinhamento 3 (`TEXT_DRAW_ALIGN_RIGHT`), a coordenada `x, y` é a coordenada superior direita para o desenho do texto.
+- A coordenada `x`, `y` é a coordenada superior esquerda para a área de textdraw com base em uma "tela" de 640x480 (independentemente da resolução da tela). Se você planeja usar [TextDrawAlignment](TextDrawAlignment) com alinhamento 3 (`TEXT_DRAW_ALIGN_RIGHT`), a coordenada `x`, `y` é a coordenada superior direita para o desenho do texto.
 - Esta função apenas CREATES o textdraw, você deve usar [TextDrawShowForPlayer](TextDrawShowForPlayer) ou [TextDrawShowForAll](TextDrawShowForAll) para mostrá-lo.
 
 :::
 
 :::tip
 
-Recomenda-se usar números WHOLE em vez de posições decimais ao criar desenhos de texto para garantir um design de resolução amigável.
+Recomenda-se usar números INTEIROS em vez de posições decimais ao criar textdraws para garantir um design de resolução amigável.
 
 :::
 
@@ -75,13 +75,13 @@ Os códigos de mapeamento de teclas do teclado (como `~k~~VEHICLE_ENTER_EXIT~`) 
 - [TextDrawAlignment](TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
-- [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um desenho de texto para um determinado jogador.
+- [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.
 - [TextDrawHideForPlayer](TextDrawHideForPlayer): Oculta um textdraw para um determinado jogador.
 - [TextDrawShowForAll](TextDrawShowForAll): Mostra um textdraw para todos os jogadores.
 - [TextDrawHideForAll](TextDrawHideForAll): Oculta um textdraw para todos os jogadores.
@@ -96,7 +96,7 @@ Os códigos de mapeamento de teclas do teclado (como `~k~~VEHICLE_ENTER_EXIT~`) 
 - [TextDrawGetOutline](TextDrawGetOutline): Obtém a espessura do contorno do texto de um textdraw.
 - [TextDrawGetPos](TextDrawGetPos): Obtém a posição de um textdraw.
 - [TextDrawGetPreviewModel](TextDrawGetPreviewModel): Obtém o modelo de visualização de um textdraw de visualização 3D.
-- [TextDrawGetPreviewRot](TextDrawGetPreviewRot): Obtém a rotação e o zoom de um desenho de texto de visualização de modelo 3D.
+- [TextDrawGetPreviewRot](TextDrawGetPreviewRot): Obtém a rotação e o zoom de um textdraw com visualização de modelo 3D.
 - [TextDrawGetPreviewVehCol](TextDrawGetPreviewVehCol): Obtém as cores do veículo de visualização de um textdraw de visualização 3D.
 - [TextDrawGetPreviewVehicleColours](TextDrawGetPreviewVehicleColours): Obtém as cores do veículo de visualização de um textdraw de visualização 3D.
 - [TextDrawGetShadow](TextDrawGetShadow): Obtém o tamanho da sombra do texto de um textdraw.

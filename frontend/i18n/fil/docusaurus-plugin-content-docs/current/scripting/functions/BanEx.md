@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: Ipagbawal ang isang manlalaro na may dahilan.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -20,8 +20,8 @@ Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
 
 ## Examples
 
-```c
-public OnPlayerCommandText( playerid, cmdtext[] )
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
     {
@@ -32,7 +32,7 @@ public OnPlayerCommandText( playerid, cmdtext[] )
 }
 ```
 
-```c
+```pawn
 /*Upang magpakita ng mensahe (hal. dahilan) para sa player bago isara ang koneksyon
 kailangan mong gumamit ng timer para gumawa ng pagkaantala. Ang pagkaantala na ito ay kailangan lang ng ilang millisecond ang haba,
 ngunit ang halimbawang ito ay gumagamit ng isang buong segundo para lamang maging ligtas.*/
@@ -63,11 +63,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 
-Ang anumang aksyon na direktang ginawa bago ang BanEx() (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pagbabawal.
+Ang anumang aksyon na direktang ginawa bago ang BanEx (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pagbabawal.
 
 :::
 

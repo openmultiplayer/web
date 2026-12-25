@@ -9,12 +9,12 @@ tags: ["player", "vehicle"]
 
 Defina os parâmetros de um veículo para um jogador.
 
-| Nome        | Descrição                                                                                                                             |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| vehicle     | O ID do veículo para definir os parâmetros.                                                                                           |
-| playerid    | O ID do jogador para o qual definir os parâmetros do veículo.                                                                         |
-| objective   | VEHICLE_PARAMS_OFF para desativar o objetivo ou VEHICLE_PARAMS_ON para mostrá-lo. Esta é uma seta amarela oscilante acima do veículo. |
-| doorslocked | VEHICLE_PARAMS_OFF para destravar as portas ou VEHICLE_PARAMS_ON para travá-las.                                                      |
+| Nome        | Descrição                                                                                                                                     |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| vehicle     | O ID do veículo para definir os parâmetros.                                                                                                   |
+| playerid    | O ID do jogador para o qual definir os parâmetros do veículo.                                                                                 |
+| objective   | **VEHICLE_PARAMS_OFF** para desativar o objetivo ou **VEHICLE_PARAMS_ON** para mostrá-lo. Esta é uma seta amarela oscilante acima do veículo. |
+| doorslocked | **VEHICLE_PARAMS_OFF** para destravar as portas ou **VEHICLE_PARAMS_ON** para travá-las.                                                      |
 
 ## Retornos
 
@@ -24,7 +24,7 @@ Defina os parâmetros de um veículo para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 // algum tempo antes:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, VEHICLE_PARAMS_ON, VEHICLE_PARAMS_OFF);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, VEHICLE_PARAMS_OFF);
 ```
 
-```c
+```pawn
 // Bloqueia o próprio carro de todos os jogadores, exceto o jogador que usou o comando.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         if (!IsPlayerInAnyVehicle(playerid))
         {
-            return SendClientMessage(playerid,0xFFFFFFAA,"You have to be inside a vehicle.");
+            return SendClientMessage(playerid, 0xFFFFFFAA, "You have to be inside a vehicle.");
         }
 
         for (new i = 0; i < MAX_PLAYERS; i++)
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Mostrará marcadores de veículos para jogadores fazendo streaming para 0.3a+
 new iVehicleObjective[MAX_VEHICLES][2];
 
@@ -88,7 +88,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 // No topo
 new myMarkedCar;
 
@@ -109,11 +109,11 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Os veículos devem ser respawnados para que o ‘objetivo’ seja removido.
+Os veículos devem ser [respawnados](SetVehicleToRespawn) para que o ‘objetivo’ seja removido.
 
 :::
 

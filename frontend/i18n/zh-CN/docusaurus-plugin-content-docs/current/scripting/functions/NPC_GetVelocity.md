@@ -2,10 +2,10 @@
 title: NPC_GetVelocity
 sidebar_label: NPC_GetVelocity
 description: 获取NPC的速度
-tags: ["npc", "速度", "移动"]
+tags: ["npc", "velocity", "movement"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -24,7 +24,7 @@ tags: ["npc", "速度", "移动"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvelocity", true))
@@ -46,20 +46,20 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-- 所有速度参数都通过引用传递，将被修改
+所有速度参数都通过引用传递，将被修改
 
 :::
 
 ## 相关函数
 
-- [NPC_SetVelocity](NPC_SetVelocity): 设置 NPC 速度
+- [NPC_SetVelocity](NPC_SetVelocity): 设置 NPC 的速度
 - [NPC_GetPos](NPC_GetPos): 获取 NPC 位置
 - [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 
 ## 相关回调
 
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): 当 NPC 完成移动时被调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

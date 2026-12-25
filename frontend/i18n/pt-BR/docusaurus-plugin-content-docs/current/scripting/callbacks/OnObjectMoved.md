@@ -2,12 +2,12 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Esta callback é chamada quando um objeto é movido após o MoveObject (quando para de se mover).
-tags: []
+tags: ["object"]
 ---
 
 ## Descrição
 
-Esta callback é chamada quando um objeto é movido após o MoveObject (quando para de se mover).
+Esta callback é chamada quando um objeto é movido após o [MoveObject](../functions/MoveObject) (quando para de se mover).
 
 | Nome     | Descrição                     |
 | -------- | ----------------------------- |
@@ -19,7 +19,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Objeto %d terminou de se mover.", objectid);
@@ -27,11 +27,11 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-SetObjectPos não funciona quando usado nesta callback. Para consertar isso, recrie o objeto.
+[SetObjectPos](../functions/SetObjectPos) não funciona quando usado nesta callback. Para consertar isso, recrie o objeto.
 
 :::
 

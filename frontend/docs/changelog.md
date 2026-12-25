@@ -2,6 +2,7 @@
 title: Changelog
 sidebar_label: Changelog
 description: open.mp development progress and changelog.
+tags: ["changelog"]
 ---
 
 ## **[v1.5.8.3079](https://github.com/openmultiplayer/open.mp/releases/tag/v1.5.8.3079) (Latest)**

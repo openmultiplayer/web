@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new WeaponMenu;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Observações
+## Bom saber
 
 :::warning
 

@@ -23,7 +23,7 @@ Limpa todas as animações aplicadas a um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

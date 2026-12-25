@@ -19,10 +19,10 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
-    TogglePlayerControllable(playerid,1); // dezgheață playerul când iese dintr-un meniu
+    TogglePlayerControllable(playerid, 1); // dezgheață playerul când iese dintr-un meniu
     return 1;
 }
 ```

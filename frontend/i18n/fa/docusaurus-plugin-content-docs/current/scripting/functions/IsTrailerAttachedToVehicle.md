@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## توضیحات
 
-چک می‌کنه که آیا یه ماشین trailer داره یا نه. از GetVehicleTrailer استفاده کن تا ID ماشین trailer رو دریافت کنی (اگه داشته باشه).
+چک می‌کنه که آیا یه ماشین trailer داره یا نه. از [GetVehicleTrailer](GetVehicleTrailer) استفاده کن تا ID ماشین trailer رو دریافت کنی (اگه داشته باشه).
 
 | نام       | توضیحات                                |
 | --------- | -------------------------------------- |
@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vehicle %i has a trailer!", vehicleid);

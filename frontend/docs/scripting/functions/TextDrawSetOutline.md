@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## Description
 
-Sets the thickness of a textdraw's text's outline. TextDrawBackgroundColor can be used to change the color.
+Sets the thickness of a textdraw's text's outline. [TextDrawBackgroundColor](TextDrawBackgroundColor) can be used to change the color.
 
 | Name        | Description                                                    |
 | ----------- | -------------------------------------------------------------- |
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: KillTimer
 sidebar_label: KillTimer
 description: 终止（停止）正在运行的定时器。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
 ## 描述
@@ -11,17 +11,17 @@ tags: ["定时器"]
 
 ## 参数说明
 
-| 参数名  | 说明                                                |
-| ------- | --------------------------------------------------- |
-| timerid | 要终止的定时器 ID（由 SetTimer 或 SetTimerEx 返回） |
+| 参数名  | 说明                                                                          |
+| ------- | ----------------------------------------------------------------------------- |
+| timerid | 要终止的定时器 ID（由 [SetTimer](SetTimer) 或 [SetTimerEx](SetTimerEx) 返回） |
 
 ## 返回值
 
-此函数总是返回 0。
+此函数总是返回 **0**。
 
 ## 示例代码
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...}; // 玩家定时器存储数组
 
 public OnPlayerConnect(playerid)
@@ -51,8 +51,8 @@ public WelcomeTimer(playerid)
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器
-- [IsValidTimer](IsValidTimer): 检测定时器有效性
-- [IsRepeatingTimer](IsRepeatingTimer): 检测定时器循环状态
-- [GetTimerInterval](GetTimerInterval): 获取定时器间隔时长
+- [IsValidTimer](IsValidTimer): 验证定时器有效性
+- [IsRepeatingTimer](IsRepeatingTimer): 检测定时器是否循环
+- [GetTimerInterval](GetTimerInterval): 获取定时器间隔时间
 - [GetTimerRemaining](GetTimerRemaining): 获取定时器剩余时间
 - [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量

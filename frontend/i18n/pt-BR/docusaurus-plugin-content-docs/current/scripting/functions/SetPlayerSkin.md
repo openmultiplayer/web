@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Descrição
 
-Defina a skin de um jogador. A pele de um jogador é o modelo de seu personagem.
+Defina a skin de um jogador. A skin de um jogador é o modelo de seu personagem.
 
 | Nome     | Descrição                                             |
 | -------- | ----------------------------------------------------- |
@@ -20,11 +20,11 @@ Defina a skin de um jogador. A pele de um jogador é o modelo de seu personagem.
 
 **false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
-Observe que o 'sucesso' é relatado mesmo quando o skin ID é inválido (não 0-311 ou 74), mas o skin será definido como ID 0 (CJ).
+Observe que o 'sucesso' é relatado mesmo quando o ID da skin é inválido (não 0-311 ou 74), mas a skin será definida como ID 0 (CJ).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -76,7 +76,7 @@ SetPlayerSkinFix(playerid, skinid)
         SetPlayerFacingAngle(playerid, tmpPos[3]);
         TogglePlayerControllable(playerid, true); // evitando qualquer congelamento - importante! por causa de fazer animações de saída do veículo
         tmp = SetPlayerSkin(playerid, skinid);
-        PutPlayerInVehicle(playerid, vehicleid, (seatid == 128) ? 0 : seatid);
+        PutPlayerInVehicle(playerid, vehicleid, (seatid == 128) ? 0 : seatid);
         return tmp;
     }
     else
@@ -86,15 +86,15 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Erros conhecidos:
+**Erros conhecidos:**
 
-- Se a skin de um jogador for definida quando ele estiver agachado, em um veículo ou executando certas animações, ele ficará congelado ou com falhas. Isso pode ser corrigido usando [TogglePlayerControllable](TogglePlayerControllable). Os jogadores podem ser detectados como agachados através de [GetPlayerSpecialAction](GetPlayerSpecialAction) (SPECIAL_ACTION_DUCK).
+- Se a skin de um jogador for definida quando ele estiver agachado, [em um veículo](IsPlayerInAnyVehicle) ou [executando certas animações](GetPlayerAnimationIndex), ele ficará congelado ou com falhas. Isso pode ser corrigido usando [TogglePlayerControllable](TogglePlayerControllable). Os jogadores podem ser detectados como agachados através de [GetPlayerSpecialAction](GetPlayerSpecialAction) (SPECIAL_ACTION_DUCK).
 - Outros jogadores ao redor do jogador podem bater se ele estiver em um veículo ou se estiver entrando/saindo de um veículo.
-- Definir a skin de um jogador quando ele está morto pode derrubar os jogadores ao seu redor.
+- Definir a skin de um jogador quando ele está [morto](../callbacks/OnPlayerDeath) pode derrubar os jogadores ao seu redor.
 - Pausas sentadas nas bicicletas.
 
 :::
@@ -106,4 +106,4 @@ Erros conhecidos:
 
 ## Recursos relacionados
 
-- [Pele IDs](../resources/skins)
+- [IDs de skins](../resources/skins)

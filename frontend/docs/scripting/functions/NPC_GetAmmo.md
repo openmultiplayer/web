@@ -21,7 +21,7 @@ Returns the amount of ammunition the NPC has for its current weapon.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkammo", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the total ammunition count
 - If the NPC has no weapon, this returns 0

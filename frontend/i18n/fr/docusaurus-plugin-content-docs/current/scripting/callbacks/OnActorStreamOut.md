@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Cette fonction est appelée quand un actor est déchargé (n'est plus visible) pour un joueur.
-tags: [actors, actorstream, forplayerid, actorid]
+tags: ["actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -32,7 +32,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

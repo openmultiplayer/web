@@ -21,7 +21,7 @@ ID تابع (IDها از **0** شروع میشن).
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("ID of OnFilterScriptInit: %d", funcidx("OnFilterScriptInit"));

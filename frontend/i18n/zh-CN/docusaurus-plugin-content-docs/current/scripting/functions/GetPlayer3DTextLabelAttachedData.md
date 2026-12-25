@@ -2,10 +2,10 @@
 title: GetPlayer3DTextLabelAttachedData
 sidebar_label: GetPlayer3DTextLabelAttachedData
 description: 获取玩家3D文本标签的附加数据
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -16,13 +16,13 @@ tags: ["玩家", "3D文本标签"]
 | playerid            | 玩家的 ID                             |
 | PlayerText3D:textid | 需要获取附加数据的玩家 3D 文本标签 ID |
 | &parentPlayerid     | 存储父玩家 ID 的变量，通过引用传递    |
-| &parentVehicleid    | 存储父车辆 ID 的变量，通过引用传递    |
+| &parentVehicleid    | 存储父载具 ID 的变量，通过引用传递    |
 
 ## 示例代码
 
 ### 父玩家 ID 示例
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new attachedplayer = 37; // 附加到ID为37的玩家
@@ -37,9 +37,9 @@ GetPlayer3DTextLabelAttachedData(playerid, playerTextId, parentPlayerid, parentV
 // `parentPlayerid` 将为 '37'
 ```
 
-### 父车辆 ID 示例
+### 父载具 ID 示例
 
-```c
+```pawn
 new PlayerText3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 

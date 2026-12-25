@@ -17,11 +17,11 @@ tags: ["core"]
 
 ## مقدار بازگشتی
 
-value، اگر در محدوده min–max باشد، min، اگر value کمتر از min باشد یا max، اگر value بیشتر از max باشد.
+**value**، اگر در محدوده min–max باشد، **min**، اگر value کمتر از min باشد یا **max**، اگر value بیشتر از max باشد.
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

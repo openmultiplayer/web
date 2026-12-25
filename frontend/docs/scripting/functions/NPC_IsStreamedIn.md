@@ -22,7 +22,7 @@ Returns `true` if the NPC is streamed in for the player, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkstreamedin", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - NPCs are only streamed in when within the player's streaming distance
 - Streaming depends on distance and interior/virtual world matching

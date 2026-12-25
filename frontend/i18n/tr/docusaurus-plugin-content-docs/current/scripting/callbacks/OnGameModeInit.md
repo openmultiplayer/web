@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Bu geri çağırma oyun modu başladığında tetiklenir.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Açıklama
@@ -17,7 +17,7 @@ Her zaman ilk olarak gamemode'da çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started!");
@@ -25,11 +25,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 
-Bu geri çağırma ayrıca bir filterscript içinde eğer oyun modu changemode veya gmx gibi komutlarla değiştirilirse oyun modu değişim kontrolünün yapılması için kullanılabilir.(filterscript yeniden yüklenmez)
+Bu geri çağırma ayrıca bir filterscript içinde eğer oyun modu changemode veya gmx gibi [komutlarla](../../server/ControllingServer#rcon-komutları) değiştirilirse oyun modu değişim kontrolünün yapılması için kullanılabilir.(filterscript yeniden yüklenmez)
 
 :::
 

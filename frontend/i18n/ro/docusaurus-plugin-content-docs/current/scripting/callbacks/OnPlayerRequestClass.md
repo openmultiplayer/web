@@ -2,17 +2,17 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Apelat atunci când un jucător schimbă clasa la selecția clasei (și când apare prima dată selecția clasei).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descriere
 
 Apelat atunci când un jucător schimbă clasa la selecția clasei (și când apare prima dată selecția clasei).
 
-| Nume     | Descriere                                                                |
-| -------- | ------------------------------------------------------------------------ |
-| playerid | ID-ul jucătorului care a schimbat clasa.                                 |
-| classid  | ID-ul clasei curente care este vizualizată (returnat de AddPlayerClass). |
+| Nume     | Descriere                                                                                               |
+| -------- | ------------------------------------------------------------------------------------------------------- |
+| playerid | ID-ul jucătorului care a schimbat clasa.                                                                |
+| classid  | ID-ul clasei curente care este vizualizată (returnat de [AddPlayerClass](../functions/AddPlayerClass)). |
 
 ## Returnări
 
@@ -20,8 +20,8 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
     {
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
-Acest callback este apelat și atunci când un jucător apasă F4.
+Acest callback este apelat și atunci când un jucător apasă **F4**.
 
 :::
 

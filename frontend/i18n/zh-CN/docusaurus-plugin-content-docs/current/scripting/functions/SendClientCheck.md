@@ -2,7 +2,7 @@
 title: SendClientCheck
 sidebar_label: SendClientCheck
 description: 在客户端执行内存检查
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## 描述
@@ -25,7 +25,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -42,7 +42,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -54,16 +54,15 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 
 :::warning
 
-**SA:MP 服务器**：此函数仅在滤镜脚本中生效
-
-**Open Multiplayer 服务器**：此函数在游戏模式/滤镜脚本中均可正常使用
+- **SA-MP 服务器**：此函数仅在滤镜脚本中生效
+- **open.mp 服务器**：此函数在游戏模式/滤镜脚本中均可正常使用
 
 :::
 
 ## 相关函数
 
-- [IsPlayerUsingOfficialClient](IsPlayerUsingOfficialClient): 检查玩家是否使用官方 SA-MP 客户端
-- [IsPlayerUsingOmp](IsPlayerUsingOmp): 检查玩家是否使用 open.mp 启动器
+- [IsPlayerUsingOfficialClient](IsPlayerUsingOfficialClient): 检测玩家是否使用官方 SA-MP 客户端
+- [IsPlayerUsingOmp](IsPlayerUsingOmp): 检测玩家是否使用 open.mp 启动器
 
 ## 相关回调
 

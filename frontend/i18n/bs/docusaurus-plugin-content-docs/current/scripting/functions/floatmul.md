@@ -2,17 +2,17 @@
 title: floatmul
 sidebar_label: floatmul
 description: Množi dva floata jedni s drugima.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
 
 Množi dva floata jedni s drugima.
 
-| Ime   | Deskripcija                         |
-| ----- | ----------------------------------- |
-| oper1 | Prvi Float.                         |
-| oper2 | Drugi Float, s kojim se prvi množi. |
+| Ime         | Deskripcija                         |
+| ----------- | ----------------------------------- |
+| Float:oper1 | Prvi Float.                         |
+| Float:oper2 | Drugi Float, s kojim se prvi množi. |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Proizvod dva data plovka
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2.3, Float:Number2 = 3.5; //Deklarira dva floata, Number1 (2.3) i Number2 (3.5)
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

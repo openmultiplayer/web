@@ -1,6 +1,7 @@
 ---
 title: "ساختارهای پیشرفته"
 sidebar_label: "ساختارهای پیشرفته"
+tags: ["tutorial", "pawn", "arrays"]
 ---
 
 ## دستکاری آرایه

@@ -2,7 +2,7 @@
 title: OnActorStreamOut
 sidebar_label: OnActorStreamOut
 description: Callback ini akan terpanggil ketika sebuah aktor keluar di jangkauan stream dari klien pemain.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[40];
@@ -36,7 +36,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## Notes
+## Perlu diketahui
 
 :::note
 

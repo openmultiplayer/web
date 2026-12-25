@@ -15,15 +15,15 @@ Callback ini akan terpanggil ketika pemain terhubung kedalam server.
 
 ## Returns
 
-0 - Akan melarang filterscript lain untuk menerima callback ini.
+**0** - Akan melarang filterscript lain untuk menerima callback ini.
 
-1 - Mengindikasikan bahwa callback ini akan dilanjutkan ke filtercript lain.
+**1** - Mengindikasikan bahwa callback ini akan dilanjutkan ke filtercript lain.
 
 Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new string[64], pName[MAX_PLAYER_NAME];
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

@@ -2,7 +2,7 @@
 title: GetPlayerFacingAngle
 sidebar_label: GetPlayerFacingAngle
 description: 获取玩家当前朝向角度
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/angle", true))
@@ -41,22 +41,22 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-当玩家处于车辆内时，此函数返回的角度通常不准确。建议使用[GetVehicleZAngle](GetVehicleZAngle)获取车辆 Z 轴旋转角度
+当玩家处于载具内时，此函数返回的角度通常不准确。建议使用[GetVehicleZAngle](GetVehicleZAngle)获取载具 Z 轴旋转角度
 
 :::
 
 :::warning
 
-GTA:SA 中的角度方向与现实相反：90 度实际指向西方（现实为东方）。角度转换公式为：360 - 角度值。北/南方向仍对应 0/360 度和 180 度
+GTA:SA 中的角度方向与现实相反：90 度实际指向*西方*（现实为*东方*）。角度转换公式为：**360 - 角度值**。北/南方向仍对应 0/360 度和 180 度
 
 :::
 
 ## 相关函数
 
-- [GetVehicleZAngle](GetVehicleZAngle): 获取车辆 Z 轴旋转角度
-- [SetPlayerFacingAngle](SetPlayerFacingAngle): 设置玩家朝向角度
+- [GetVehicleZAngle](GetVehicleZAngle): 获取载具 Z 轴水平旋转角度
+- [SetPlayerFacingAngle](SetPlayerFacingAngle): 设置玩家面朝方向（Z 轴旋转）
 - [GetPlayerRotationQuat](GetPlayerRotationQuat): 获取玩家的四元数旋转参数

@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Deskripcija
 
-Preuzmite sadržaj polja iz db_query.
+Preuzmite sadržaj polja iz [db_query](db_query).
 
 | Ime               | Deskripcija                      |
 | ----------------- | -------------------------------- |
@@ -22,7 +22,7 @@ Vraća 1 ako je upravitelj skupa rezultata važeći i stupac dostupan, inače 0.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -94,7 +94,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -145,11 +145,11 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Upotreba nevaljanog upravitelja databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
 
 :::
 

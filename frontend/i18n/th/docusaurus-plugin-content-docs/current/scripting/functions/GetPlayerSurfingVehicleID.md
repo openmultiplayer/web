@@ -19,7 +19,7 @@ The ID of the vehicle that the player is surfing. If they are not surfing a vehi
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new surf = GetPlayerSurfingVehicleID(playerid);
 if (surf == INVALID_VEHICLE_ID)
 {

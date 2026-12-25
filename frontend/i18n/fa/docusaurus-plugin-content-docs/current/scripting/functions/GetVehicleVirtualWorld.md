@@ -19,7 +19,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
 	vehicleWorld = GetVehicleVirtualWorld(vehicleid);
 SetPlayerVirtualWorld(playerid, vehicleWorld);

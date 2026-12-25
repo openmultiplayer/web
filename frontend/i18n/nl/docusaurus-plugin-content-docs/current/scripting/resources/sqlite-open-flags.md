@@ -2,6 +2,7 @@
 title: "SQLite Open‑flags"
 sidebar_label: "SQLite Open‑flags"
 description: SQLite open‑flags definities.
+tags: ["sqlite"]
 ---
 
 :::note

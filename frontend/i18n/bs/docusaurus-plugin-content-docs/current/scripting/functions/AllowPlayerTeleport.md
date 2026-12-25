@@ -15,10 +15,10 @@ Ova funkcija, kao u 0.3d, je zastarjela. Provjerite [OnPlayerClickMap](../callba
 
 O(ne)mogući mogućnost teleportovanja igrača kada koristi desni klik na mapu.
 
-| Ime      | Deskripcija                            |
-| -------- | -------------------------------------- |
-| playerid | ID igrača kojem je teleport dozvoljen. |
-| allow    | 1-omogući/dozvoli, 0-onemogući/zabrani |
+| Ime      | Deskripcija                                         |
+| -------- | --------------------------------------------------- |
+| playerid | ID igrača kojem je teleport dozvoljen.              |
+| allow    | **1** - omogući/dozvoli, **0** - onemogući/zabrani. |
 
 ## Returns
 
@@ -26,16 +26,16 @@ Ova funkcija ne return-a nikakve specifične vrijednosti.
 
 ## Primjeri
 
-```c
-public OnPlayerConnect( playerid )
+```pawn
+public OnPlayerConnect(playerid)
 {
     // Dozvoljava mogućnost teleportovanja igrača kada koristi desni klik na mapu
     // s obzirom da se ovo nalazi u OnPlayerConnect, ovo će biti primijenjeno na SVAKOG igrača
-    AllowPlayerTeleport( playerid, 1 );
+    AllowPlayerTeleport(playerid, 1);
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

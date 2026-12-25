@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Опис
 
-Ова функција се позива када играч кликне на текстдрава играча. Не позива се када играч откаже режим селекције (ESC) - међутим, OnPlayerClickTextDraw јесте.
+Ова функција се позива када играч кликне на текстдрава играча. Не позива се када играч откаже режим селекције (ESC) - међутим, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) јесте.
 
 | Име                     | Опис                                        |
 | ----------------------- | ------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Пример
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -65,7 +65,7 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

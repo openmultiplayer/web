@@ -12,7 +12,7 @@ Creates an object which will be visible to only one player.
 | Name               | Description                                                                                                                                                                                                 |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid           | The ID of the player to create the object for.                                                                                                                                                              |
-| modelid            | The model to create.                                                                                                                                                                                        |
+| modelid            | The [model](https://models.open.mp/?cat=objects) to create.                                                                                                                                                 |
 | Float:x            | The X coordinate to create the object at.                                                                                                                                                                   |
 | Float:y            | The Y coordinate to create the object at.                                                                                                                                                                   |
 | Float:z            | The Z coordinate to create the object at.                                                                                                                                                                   |
@@ -27,7 +27,7 @@ The ID of the object that was created, or INVALID_OBJECT_ID if the object limit 
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

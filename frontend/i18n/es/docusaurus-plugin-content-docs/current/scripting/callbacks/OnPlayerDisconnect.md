@@ -15,9 +15,9 @@ Este callback se llama cuando un jugador se desconecta del servidor.
 
 ## Devoluciones
 
-0 - Prevendrá a otros filterscripts de recibir este callback.
+**0** - Prevendrá a otros filterscripts de recibir este callback.
 
-1 - Indica que este callback será pasado al siguiente filterscript.
+**1** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
@@ -31,7 +31,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -54,7 +54,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

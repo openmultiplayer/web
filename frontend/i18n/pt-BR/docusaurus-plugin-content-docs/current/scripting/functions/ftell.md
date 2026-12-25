@@ -22,7 +22,7 @@ A posição atual, relativa ao início do arquivo.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 

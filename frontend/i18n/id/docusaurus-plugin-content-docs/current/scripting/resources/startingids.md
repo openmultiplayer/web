@@ -2,6 +2,7 @@
 id: startingids
 title: ID Permulaan
 description: Semuanya, seperti objek, pemain, atau ID kendaraan menggunakan ID.
+tags: ["limits"]
 ---
 
 Semuanya, seperti objek, pemain, atau ID kendaraan menggunakan ID. Beberapa ID dimulai dari 0, ada juga yang dimulai dari 1.

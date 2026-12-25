@@ -16,10 +16,10 @@ Obtém as coordenadas e o intervalo de parada de um ponto específico em um cami
 | ----------- | ---------------------------------------- |
 | pathid | O ID do caminho |
 | point_index | O índice do ponto (começando em 0) |
-| &x | Variável para armazenar a coordenada X |
-| &y | Variável para armazenar a coordenada Y |
-| &z | Variável para armazenar a coordenada Z |
-| &stopRange | Variável para armazenar o intervalo de parada |
+| &Float:x | Variável para armazenar a coordenada X |
+| &Float:y | Variável para armazenar a coordenada Y |
+| &Float:z | Variável para armazenar a coordenada Z |
+| &Float:stopRange | Variável para armazenar o intervalo de parada |
 
 ## Retornos
 
@@ -27,7 +27,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpoint", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Todos os parâmetros coordenados e stopRange são passados por referência
 - Os índices de pontos começam em 0

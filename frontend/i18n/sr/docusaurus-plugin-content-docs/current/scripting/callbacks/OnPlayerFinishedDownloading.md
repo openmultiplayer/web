@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xFFFFFFFF, "Downloads finished.");
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

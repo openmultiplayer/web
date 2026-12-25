@@ -30,7 +30,7 @@ tags: ["vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Прегледајте статус оштећења свих компоненти
@@ -51,7 +51,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

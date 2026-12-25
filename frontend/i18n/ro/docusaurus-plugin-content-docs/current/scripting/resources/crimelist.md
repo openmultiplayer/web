@@ -2,6 +2,7 @@
 title: Lista crime
 sidebar_label: Lista crime
 description: Lista de crime se foloseste in functia [PlayCrimeReportForPlayer](../functions/PlayCrimeReportForPlayer).
+tags: ["player", "sound"]
 ---
 
 Se foloseste in functia [PlayCrimeReportForPlayer](../functions/PlayCrimeReportForPlayer).

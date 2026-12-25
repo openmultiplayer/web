@@ -2,18 +2,18 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: Zapišite podatke u datoteku u binarnom formatu, zanemarujući linijske kočnice i kodiranje.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Zapišite podatke u datoteku u binarnom formatu, zanemarujući linijske kočnice i kodiranje.
 
-| Ime                  | Deskripcija                                           |
-| -------------------- | ----------------------------------------------------- |
-| handle               | Upravitelj datoteke za upotrebu, otvorila je fopen () |
-| buffer               | Upremnik za spremanje pročitanih podataka.            |
-| size = sizeof buffer | Broj ćelija za čitanje.                               |
+| Ime                  | Deskripcija                                                  |
+| -------------------- | ------------------------------------------------------------ |
+| handle               | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| buffer               | Upremnik za spremanje pročitanih podataka.                   |
+| size = sizeof buffer | Broj ćelija za čitanje.                                      |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Definiraj "some_enum" (neki enum)
 enum _:some_enum
 {
@@ -56,11 +56,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

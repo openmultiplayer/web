@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Get the ping of a player. The ping measures the amount of time it takes for the server to 'ping' the client and for the client to send the message back.
+Get the [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) of a player. The ping measures the amount of time it takes for the server to 'ping' the client and for the client to send the message back.
 
 | Name     | Description                              |
 | -------- | ---------------------------------------- |
@@ -19,7 +19,7 @@ The current ping of the player (expressed in milliseconds).
 
 ## Examples
 
-```c
+```pawn
 new string[24];
 format(string, sizeof(string), "Your ping: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, string);
@@ -29,7 +29,7 @@ SendClientMessage(playerid, -1, string);
 
 **Example to kick high ping players:**
 
-```c
+```pawn
 // Declare an array of all possible timer identifiers for timers for kicking players with
 // generally high ping with default value of 0
 new gPlayerPingTimer[MAX_PLAYERS] = {0, ...};
@@ -68,7 +68,7 @@ public Ping_Timer(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

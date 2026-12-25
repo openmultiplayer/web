@@ -13,13 +13,13 @@ Are the animations missing from some versions enabled?
 
 ## Returns
 
-true: Enable.
+true: Enabled.
 
-false: False.
+false: Disabled.
 
 ## Examples
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // Do something

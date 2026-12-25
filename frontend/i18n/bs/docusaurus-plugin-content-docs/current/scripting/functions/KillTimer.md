@@ -2,24 +2,24 @@
 title: KillTimer
 sidebar_label: KillTimer
 description: Ubija (stopira) pokrenuti tajmer.
-tags: []
+tags: ["timer"]
 ---
 
 ## Deskripcija
 
 Ubija (stopira) pokrenuti tajmer.
 
-| Ime     | Deskripcija                                                         |
-| ------- | ------------------------------------------------------------------- |
-| timerid | ID tajmera za ubiti (returnovan/vraćen od SetTimer ili SetTimerEx). |
+| Ime     | Deskripcija                                                                                   |
+| ------- | --------------------------------------------------------------------------------------------- |
+| timerid | ID tajmera za ubiti (returnovan/vraćen od [SetTimer](SetTimer) ili [SetTimerEx](SetTimerEx)). |
 
 ## Returns
 
-Ova funkcija uvijek returna/vraća 0.
+Ova funkcija uvijek returna/vraća **0**.
 
 ## Primjeri
 
-```c
+```pawn
 new
     gConnectTimer[MAX_PLAYERS] = {0, ...};
 

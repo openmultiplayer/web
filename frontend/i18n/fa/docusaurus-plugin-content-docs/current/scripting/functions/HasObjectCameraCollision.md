@@ -23,7 +23,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (HasObjectCameraCollision(objectid))
 {
     printf("Object %d camera collision: enable", objectid);

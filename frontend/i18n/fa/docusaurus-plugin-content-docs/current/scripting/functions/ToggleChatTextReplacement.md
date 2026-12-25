@@ -2,7 +2,7 @@
 title: ToggleChatTextReplacement
 sidebar_label: ToggleChatTextReplacement
 description: فیلتر ورودی چت رو فعال/غیرفعال میکنه.
-tags: []
+tags: ["chat"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -23,7 +23,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ToggleChatTextReplacement(false);
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

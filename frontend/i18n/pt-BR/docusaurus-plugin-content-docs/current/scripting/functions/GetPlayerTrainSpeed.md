@@ -19,7 +19,7 @@ Obtém a velocidade do trem do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:speed = GetPlayerTrainSpeed(playerid);
 SendClientMessage(playerid, 0xFFFF00FF, "A velocidade do seu trem: %f", speed);
 ```

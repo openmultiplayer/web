@@ -10,11 +10,11 @@ tags: ["file management"]
 
 Grave dados em um arquivo em formato binário, ignorando freios de linha e codificação.
 
-| Nome | Descrição |
-| ---------------------- | ------------------------------------------ |
-| File:handle | O identificador de arquivo a ser usado, aberto por fopen(). |
-| const buffer[] | Os dados a serem gravados no arquivo.             |
-| size = sizeof (buffer) | O número de células a serem gravadas.              |
+| Nome                   | Descrição                                                          |
+| ---------------------- | ------------------------------------------------------------------ |
+| File:handle            | O identificador de arquivo a ser usado, aberto por [fopen](fopen). |
+| const buffer[]         | Os dados a serem gravados no arquivo.                              |
+| size = sizeof (buffer) | O número de células a serem gravadas.                              |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Defina "some_enum"
 enum _:some_enum
 {
@@ -56,11 +56,11 @@ else
     print("Failed to open \"file.bin\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

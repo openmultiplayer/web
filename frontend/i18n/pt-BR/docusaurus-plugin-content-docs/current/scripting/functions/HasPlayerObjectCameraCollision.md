@@ -25,7 +25,7 @@ Verifica se um objeto do jogador tem colisão de câmera habilitada. ([SetPlayer
 
 ## Exemplos
 
-```c
+```pawn
 if (HasPlayerObjectCameraCollision(playerid, playerobjectid))
 {
     printf("Player: %d  Object: %d  Camera collision: enable", playerid, playerobjectid);

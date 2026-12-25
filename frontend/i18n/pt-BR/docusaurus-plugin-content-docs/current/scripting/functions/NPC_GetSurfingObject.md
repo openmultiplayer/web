@@ -1,7 +1,7 @@
 ---
 title: NPC_GetSurfingObject
 sidebar_label: NPC_GetSurfingObject
-description: "Obtém o objeto em que um NPC está navegando."
+description: "Obtém o objeto em que um NPC está surfando."
 tags: ["npc", "surfing"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "surfing"]
 
 ## Descrição
 
-Obtém o objeto no qual um NPC está navegando.
+Obtém o objeto no qual um NPC está surfando.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,11 +18,11 @@ Obtém o objeto no qual um NPC está navegando.
 
 ## Retornos
 
-Retorna o objeto ID ou `INVALID_OBJECT_ID` se não estiver navegando em um objeto.
+Retorna o ID do objeto ou `INVALID_OBJECT_ID` se não estiver surfando em um objeto.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingobject", true))
@@ -45,17 +45,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
-- Retorna INVALID_OBJECT_ID se NPC não estiver navegando em nenhum objeto
+- Retorna INVALID_OBJECT_ID se NPC não estiver surfando em nenhum objeto
 
 ## Funções Relacionadas
 
-- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está navegando
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está navegando
-- [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): Obtém o objeto do jogador em que um NPC está navegando
-- [NPC_GetSurfingOffsets](NPC_GetSurfingOffsets): Obtém o deslocamento de navegação para um NPC
-- [NPC_ResetSurfingData](NPC_ResetSurfingData): Redefine todos os dados de navegação para um NPC
+- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está surfando
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está surfando
+- [NPC_GetSurfingPlayerObject](NPC_GetSurfingPlayerObject): Obtém o objeto do jogador em que um NPC está surfando
+- [NPC_GetSurfingOffsets](NPC_GetSurfingOffsets): Obtém o deslocamento de surf para um NPC
+- [NPC_ResetSurfingData](NPC_ResetSurfingData): Redefine todos os dados de surf para um NPC
 
 ## Callbacks Relacionadas
 

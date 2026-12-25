@@ -18,27 +18,27 @@ OnPlayerClickMap akan terpanggil ketika pemain menaruh target/waypoint saat jeda
 
 ## Returns
 
-0 - Akan melarang filterscript lain untuk menerima callback ini.
+**1** - Akan melarang filterscript lain untuk menerima callback ini.
 
-1 - Mengindikasikan bahwa callback ini akan dilanjutkan ke filtercript lain.
+**0** - Mengindikasikan bahwa callback ini akan dilanjutkan ke filtercript lain.
 
 Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
-    SetPlayerPostFindZ(playerid, fX, fY, fZ);
+    SetPlayerPosFindZ(playerid, fX, fY, fZ);
     return 1;
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-Nilai Z akan berubah menjadi 0 (invalid) jika sangat jauh dari pemain, gunakan MapAndreas plugin untuk mendapatkan koordinat Z yang akurat.
+Nilai Z akan berubah menjadi 0 (invalid) jika sangat jauh dari pemain, gunakan [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) plugin untuk mendapatkan koordinat Z yang akurat.
 
 :::
 

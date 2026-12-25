@@ -27,7 +27,7 @@ Retorna a cor do rótulo do texto 3D do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new color;

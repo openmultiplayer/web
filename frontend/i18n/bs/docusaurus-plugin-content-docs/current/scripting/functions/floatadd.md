@@ -2,7 +2,7 @@
 title: floatadd
 sidebar_label: floatadd
 description: Dodaje dva floata zajedno.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Zbir dva zadana float.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; //Deklarira dva plovka, Number1 (2) i Number2 (3)

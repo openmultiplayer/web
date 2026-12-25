@@ -10,9 +10,9 @@ tags: ["file management"]
 
 Retorna o comprimento de um arquivo.
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------ |
-| File:handle | O identificador de arquivo retornado por fopen ou ftemp |
+| Nome        | Descrição                                                                 |
+| ----------- | ------------------------------------------------------------------------- |
+| File:handle | O identificador de arquivo retornado por [fopen](fopen) ou [ftemp](ftemp) |
 
 ## Retornos
 
@@ -20,7 +20,7 @@ O comprimento de um arquivo, em bytes.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,11 +41,11 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

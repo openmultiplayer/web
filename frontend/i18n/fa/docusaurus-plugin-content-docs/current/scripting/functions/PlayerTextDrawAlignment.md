@@ -21,7 +21,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /*
     TEXT_DRAW_ALIGN_LEFT
     TEXT_DRAW_ALIGN_CENTER
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

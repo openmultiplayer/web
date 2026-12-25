@@ -17,7 +17,7 @@ Retorna a quantidade de timers em execução.
 
 ## Exemplos
 
-```c
+```pawn
 printf("Timers em execução: %d", CountRunningTimers());
 ```
 

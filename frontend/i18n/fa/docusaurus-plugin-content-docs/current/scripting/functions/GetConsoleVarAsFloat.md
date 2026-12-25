@@ -2,7 +2,7 @@
 title: GetConsoleVarAsFloat
 sidebar_label: GetConsoleVarAsFloat
 description: مقدار اعشاری یک متغیر کنسول را دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## توضیحات
@@ -21,12 +21,12 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 new Float:radius = GetConsoleVarAsInt("game.nametag_draw_radius");
 printf("Nametag Draw Radius: %i", radius);
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

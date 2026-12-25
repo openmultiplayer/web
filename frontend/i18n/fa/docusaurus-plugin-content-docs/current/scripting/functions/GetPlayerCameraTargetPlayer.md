@@ -21,7 +21,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,11 +30,11 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-این تابع را با GetPlayerTargetPlayer اشتباه نگیرید. GetPlayerTargetPlayer شناسه بازیکنی که playerid با سلاح به آن نشانه‌گیری می‌کند را برمی‌گرداند. GetPlayerCameraTargetPlayer شناسه بازیکنی که playerid به آن نگاه می‌کند (نقطه مرجع مرکز صفحه است) را برمی‌گرداند.
+این تابع را با [GetPlayerTargetPlayer](GetPlayerTargetPlayer) اشتباه نگیرید. GetPlayerTargetPlayer شناسه بازیکنی که playerid با سلاح به آن **نشانه‌گیری می‌کند** را برمی‌گرداند. GetPlayerCameraTargetPlayer شناسه بازیکنی که playerid به آن **نگاه می‌کند** (نقطه مرجع مرکز صفحه است) را برمی‌گرداند.
 
 :::
 

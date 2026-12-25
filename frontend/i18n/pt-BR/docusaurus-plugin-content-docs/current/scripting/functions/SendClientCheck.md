@@ -2,7 +2,7 @@
 title: SendClientCheck
 sidebar_label: SendClientCheck
 description: "Execute uma verificação de memória no cliente."
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 
@@ -13,7 +13,7 @@ Execute uma verificação de memória no cliente.
 | Nome | Descrição |
 | --------- | -------------------------------------------------------------- |
 | playerid | O ID do jogador a ser verificado.                                 |
-| tipo | O tipo de verificação a ser executada. [Veja aqui](../resources/opcodes) |
+| type | O tipo de verificação a ser executada. [Veja aqui](../resources/opcodes) |
 | memAddr | O endereço base a ser verificado.                                     |
 | memOffset | O deslocamento do endereço base.                              |
 | byteCount | O número de bytes a serem verificados.                                  |
@@ -26,7 +26,7 @@ Execute uma verificação de memória no cliente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -42,7 +42,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -54,9 +54,8 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 
 :::warning
 
-**SA:MP Servidor**: Esta função só funciona quando está em um filterscript.
-
-**Servidor multijogador aberto**: Funciona normalmente dentro de um gamemode/filterscript.
+- **SA-MP servidor**: Esta função só funciona quando está em um filterscript.
+- **open.mp servidor**: Funciona normalmente dentro de um gamemode/filterscript.
 
 :::
 

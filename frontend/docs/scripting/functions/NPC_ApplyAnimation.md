@@ -11,17 +11,17 @@ tags: ["npc", "animation"]
 
 Applies a specific animation to an NPC using animation library and name.
 
-| Name       | Description                                |
-| ---------- | ------------------------------------------ |
-| npcid      | The ID of the NPC                          |
-| animlib[]  | The animation library name                 |
-| animname[] | The animation name within the library      |
-| delta      | The speed of the animation (typically 4.1) |
-| loop       | Whether the animation should loop          |
-| lockX      | Lock movement on the X axis                |
-| lockY      | Lock movement on the Y axis                |
-| freeze     | Freeze the NPC at the end of animation     |
-| time       | Time in milliseconds to play the animation |
+| Name        | Description                                |
+| ----------- | ------------------------------------------ |
+| npcid       | The ID of the NPC                          |
+| animlib[]   | The animation library name                 |
+| animname[]  | The animation name within the library      |
+| Float:delta | The speed of the animation (typically 4.1) |
+| bool:loop   | Whether the animation should loop          |
+| bool:lockX  | Lock movement on the X axis                |
+| bool:lockY  | Lock movement on the Y axis                |
+| bool:freeze | Freeze the NPC at the end of animation     |
+| time        | Time in milliseconds to play the animation |
 
 ## Returns
 
@@ -29,7 +29,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Use `time` parameter to set animation duration
 - Lock parameters prevent movement on specific axes during animation

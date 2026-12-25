@@ -15,11 +15,11 @@ Returns the ID of the weapon a player is currently holding.
 
 ## Returns
 
-The ID of the player's current weapon. Returns -1 if the player specified does not exist.
+The ID of the player's current [weapon](../resources/weaponids). Returns **-1** if the player specified does not exist.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Check if the killerid is not an invalid player (which means is connected).
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

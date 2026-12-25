@@ -1,6 +1,7 @@
 ---
 title: Probleme comune
 sidebar_label: Probleme comune
+tags: ["server", "troubleshooting"]
 ---
 
 ## Serverul se blochează instantaneu la pornire

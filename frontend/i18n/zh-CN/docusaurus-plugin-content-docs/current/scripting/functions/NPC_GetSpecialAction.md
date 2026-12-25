@@ -5,7 +5,7 @@ description: 获取 NPC 当前的特殊动作。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -21,7 +21,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkspecialaction", true))
@@ -42,17 +42,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 返回当前的特殊动作常量
 - 使用此函数检查 NPC 当前正在执行的动作
 
 ## 相关函数
 
-- [NPC_SetSpecialAction](NPC_SetSpecialAction): 设置 NPC 特殊动作
+- [NPC_SetSpecialAction](NPC_SetSpecialAction): 设置 NPC 的特殊动作
 - [NPC_ClearAnimations](NPC_ClearAnimations): 清除所有动画
-- [NPC_ApplyAnimation](NPC_ApplyAnimation): 为 NPC 应用动画
+- [NPC_ApplyAnimation](NPC_ApplyAnimation): 按名称应用动画
 
 ## 相关回调
 
-- [../callbacks/OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用
+- [OnNPCSpawn](../callbacks/OnNPCSpawn): NPC 生成时调用

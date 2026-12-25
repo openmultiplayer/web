@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Callback ini akan terpanggil ketika seorang pemain mengubah kelas pada pemilihan kelas (dan saat pemilihan kelas pertama kali muncul).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripsi
@@ -20,10 +20,10 @@ Selalu terpanggil pertama di filterscript.
 
 ## Contoh
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
-    if (classid == 3 && !IsPlayerAdmin(playerid))
+    if (classid == 3 && !IsPlayerAdmin(playerid))
     {
         SendClientMessage(playerid, COLOR_RED, "This skin is only for admins!");
         return 0;
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-Callback ini juga dipanggil ketika pemain menekan tombol F4.
+Callback ini juga dipanggil ketika pemain menekan tombol **F4**.
 
 :::
 

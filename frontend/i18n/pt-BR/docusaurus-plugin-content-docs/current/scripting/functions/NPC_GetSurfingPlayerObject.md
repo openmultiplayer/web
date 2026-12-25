@@ -1,7 +1,7 @@
 ---
 title: NPC_GetSurfingPlayerObject
 sidebar_label: NPC_GetSurfingPlayerObject
-description: "Obtém o objeto do jogador no qual um NPC está navegando."
+description: "Obtém o objeto do jogador no qual um NPC está surfando."
 tags: ["npc", "surfing"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "surfing"]
 
 ## Descrição
 
-Obtém o objeto do jogador no qual um NPC está navegando.
+Obtém o objeto do jogador no qual um NPC está surfando.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,11 +18,11 @@ Obtém o objeto do jogador no qual um NPC está navegando.
 
 ## Retornos
 
-Retorna o objeto de jogador ID ou `INVALID_OBJECT_ID` se não estiver navegando em um objeto de jogador.
+Retorna o ID do objeto de jogador ou `INVALID_OBJECT_ID` se não estiver surfando em um objeto de jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingplayerobject", true))
@@ -45,18 +45,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
-- Retorna INVALID_OBJECT_ID se NPC não estiver navegando em nenhum objeto do jogador
+- Retorna INVALID_OBJECT_ID se NPC não estiver surfando em nenhum objeto do jogador
 - Esta função verifica apenas objetos específicos do jogador, não objetos globais
 
 ## Funções Relacionadas
 
-- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): Define o objeto do jogador em que um NPC está navegando
-- [NPC_GetSurfingObject](NPC_GetSurfingObject): Obtém o objeto em que um NPC está navegando
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está navegando
-- [NPC_GetSurfingOffsets](NPC_GetSurfingOffsets): Obtém o deslocamento de navegação para um NPC
-- [NPC_ResetSurfingData](NPC_ResetSurfingData): Redefine todos os dados de navegação para um NPC
+- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): Define o objeto do jogador em que um NPC está surfando
+- [NPC_GetSurfingObject](NPC_GetSurfingObject): Obtém o objeto em que um NPC está surfando
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está surfando
+- [NPC_GetSurfingOffsets](NPC_GetSurfingOffsets): Obtém o deslocamento de surf para um NPC
+- [NPC_ResetSurfingData](NPC_ResetSurfingData): Redefine todos os dados de surf para um NPC
 
 ## Callbacks Relacionadas
 

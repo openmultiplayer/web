@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-رنگ nametag و radar blip یک پلیر رو برای پلیر دیگه تغییر می‌ده.
+رنگ **nametag** و **radar blip** یک پلیر رو برای پلیر دیگه تغییر می‌ده.
 
 | نام      | توضیحات                                               |
 | -------- | ----------------------------------------------------- |
@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Player 42 ro vadar kon player 1 ro be onvan ye marker ghermez bebine
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

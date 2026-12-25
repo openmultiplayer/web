@@ -23,7 +23,7 @@ Retorna `true` se NPC estiver mirando no jogador especificado, caso contrário, 
 
 ## Exemplos
 
-```c
+```pawn
 
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true somente quando NPC tem como alvo específico o determinado jogador
 - Use isto para verificar se um jogador está sendo alvo de um NPC

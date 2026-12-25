@@ -1,7 +1,7 @@
 ---
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
-description: "Defina uma variável de servidor flutuante."
+description: "Defina uma variável float do servidor."
 tags: ["server variable", "svar"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["server variable", "svar"]
 
 ## Descrição
 
-Defina uma variável de servidor flutuante.
+Defina uma variável float do servidor.
 
 | Nome         | Descrição                       |
 | ------------ | ------------------------------- |
@@ -25,7 +25,7 @@ Defina uma variável de servidor flutuante.
 
 ## Exemplos
 
-```c
+```pawn
 // definir "Version"
 SetSVarFloat("Version", 0.37);
 
@@ -35,7 +35,7 @@ printf("Version: %.2f", GetSVarFloat("Version"));
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Defina um número inteiro para uma variável do servidor.
-- [GetSVarInt](GetSVarInt): Obtenha um servidor de jogador como um número inteiro.
+- [GetSVarInt](GetSVarInt): Obtenha o número inteiro definido anteriormente de uma variável do servidor.
 - [SetSVarString](SetSVarString): Defina uma string para uma variável de servidor.
 - [GetSVarString](GetSVarString): Obtenha a string definida anteriormente de uma variável de servidor.
 - [GetSVarFloat](GetSVarFloat): Obtenha o float definido anteriormente de uma variável do servidor.

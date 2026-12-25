@@ -1,22 +1,22 @@
 ---
 title: SetPlayerCheckpoint
 sidebar_label: SetPlayerCheckpoint
-description: "Define um ponto de verificação (cilindro vermelho) para um jogador."
+description: "Define um checkpoint (cilindro vermelho) para um jogador."
 tags: ["player", "checkpoint"]
 ---
 
 
 ## Descrição
 
-Define um ponto de verificação (cilindro vermelho) para um jogador. Também mostra uma mancha vermelha no radar. Quando os jogadores entram em um checkpoint, OnPlayerEnterCheckpoint é chamado e ações podem ser executadas.
+Define um checkpoint (cilindro vermelho) para um jogador. Também mostra uma mancha vermelha no radar. Quando os jogadores entram em um checkpoint, [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint) é chamado e ações podem ser executadas.
 
 | Nome | Descrição |
 | ------------- | -------------------------------------------------- |
-| playerid | O ID do jogador para quem definir um ponto de verificação. |
-| Float:centreX | A coordenada X para definir o ponto de verificação.         |
-| Float:centreY | A coordenada Y para definir o ponto de verificação.         |
-| Float:centreZ | A coordenada Z para definir o ponto de verificação.         |
-| Float:radius | O tamanho do ponto de verificação.                        |
+| playerid | O ID do jogador para quem definir um checkpoint. |
+| Float:centreX | A coordenada X para definir o checkpoint.         |
+| Float:centreY | A coordenada Y para definir o checkpoint.         |
+| Float:centreZ | A coordenada Z para definir o checkpoint.         |
+| Float:radius | O tamanho do checkpoint.                        |
 
 ## Retornos
 
@@ -26,7 +26,7 @@ Define um ponto de verificação (cilindro vermelho) para um jogador. Também mo
 
 ## Exemplos
 
-```c
+```pawn
 // Neste exemplo, o checkpoint do jogador será definido quando ele aparecer.
 // Ao entrar no posto de controle eles receberão $1000 e o posto de controle será desabilitado.
 
@@ -50,27 +50,27 @@ public OnPlayerEnterCheckpoint(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Os pontos de verificação são assíncronos, o que significa que apenas um pode ser mostrado por vez. Para 'transmitir' checkpoints (mostrá-los apenas quando os jogadores estiverem próximos o suficiente), use um streamer de checkpoint.
+Os checkpoints são assíncronos, o que significa que apenas um pode ser mostrado por vez. Para 'transmitir' checkpoints (mostrá-los apenas quando os jogadores estiverem próximos o suficiente), use um streamer de checkpoint.
 
 :::
 
 ## Funções Relacionadas
 
 - [DisablePlayerCheckpoint](DisablePlayerCheckpoint): Desativa o checkpoint atual do jogador.
-- [GetPlayerCheckpoint](GetPlayerCheckpoint): Obtenha a localização do ponto de verificação atual.
+- [GetPlayerCheckpoint](GetPlayerCheckpoint): Obtenha a localização do checkpoint atual.
 - [IsPlayerInCheckpoint](IsPlayerInCheckpoint): Verifica se um jogador está em um checkpoint.
 - [IsPlayerCheckpointActive](IsPlayerCheckpointActive): Verifique se o jogador tem um checkpoint visível no momento.
-- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): Crie um posto de controle de corrida para um jogador.
+- [SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint): Crie um checkpoint de corrida para um jogador.
 - [DisablePlayerRaceCheckpoint](DisablePlayerRaceCheckpoint): Desativa o checkpoint de corrida atual do jogador.
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): Verifica se um jogador está em um posto de controle de corrida.
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): Verifica se um jogador está em um checkpoint de corrida.
 
 ## Callbacks Relacionadas
 
 - [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint): Chamado quando um jogador entra em um checkpoint.
-- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): Chamado quando um jogador sai de um posto de controle.
+- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): Chamado quando um jogador sai de um checkpoint.
 - [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint): Chamado quando um jogador entra em um checkpoint de corrida.
-- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): Chamado quando um jogador sai de um posto de controle de corrida.
+- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): Chamado quando um jogador sai de um checkpoint de corrida.

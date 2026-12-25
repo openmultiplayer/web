@@ -2,7 +2,7 @@
 title: GetPlayerPos
 sidebar_label: GetPlayerPos
 description: 获取玩家的三维坐标位置
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 声明三个浮点变量存储坐标
@@ -39,17 +39,17 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-在[OnPlayerDisconnect](../callbacks/OnPlayerDisconnect)和 OnPlayerRequestClass 回调中使用时可能返回不可靠值（因玩家尚未生成）
+在[OnPlayerDisconnect](../callbacks/OnPlayerDisconnect)和 [OnPlayerRequestClass](../callbacks/OnPlayerRequestClass) 回调中使用时可能返回不可靠值（因玩家尚未生成）
 
 :::
 
 ## 相关函数
 
-- [SetPlayerPos](SetPlayerPos): 设置玩家坐标位置
-- [GetVehiclePos](GetVehiclePos): 获取车辆坐标位置
-- [IsPlayerInRangeOfPoint](IsPlayerInRangeOfPoint): 检测玩家是否在指定点附近
-- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 计算玩家与指定点的距离
+- [SetPlayerPos](SetPlayerPos): 设置玩家的位置
+- [GetVehiclePos](GetVehiclePos): 获取载具的位置
+- [IsPlayerInRangeOfPoint](IsPlayerInRangeOfPoint): 检测玩家是否在指定坐标点范围内
+- [GetPlayerDistanceFromPoint](GetPlayerDistanceFromPoint): 获取玩家与坐标点之间的距离

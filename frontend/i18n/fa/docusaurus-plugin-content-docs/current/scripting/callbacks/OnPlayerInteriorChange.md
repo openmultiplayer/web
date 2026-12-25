@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-این کالبک زمانی فراخوانده می‌شود که یک بازیکن interior را تغییر دهد. می‌تواند توسط SetPlayerInterior یا زمانی که بازیکن وارد/خارج ساختمان می‌شود فعال شود.
+این کالبک زمانی فراخوانده می‌شود که یک بازیکن interior را تغییر دهد. می‌تواند توسط [SetPlayerInterior](../functions/SetPlayerInterior) یا زمانی که بازیکن وارد/خارج ساختمان می‌شود فعال شود.
 
 | نام           | توضیحات                                  |
 | ------------- | ---------------------------------------- |
@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

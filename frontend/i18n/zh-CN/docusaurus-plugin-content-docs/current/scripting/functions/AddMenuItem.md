@@ -2,7 +2,7 @@
 title: AddMenuItem
 sidebar_label: AddMenuItem
 description: 向指定菜单添加一个项目
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["菜单"]
 
 ## 示例
 
-```c
+```pawn
 new Menu:gExampleMenu;
 
 public OnGameModeInit()
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
@@ -46,7 +46,8 @@ public OnGameModeInit()
 
 - 每个菜单最多容纳 12 个项目（第 13 个项目会显示在列名的右侧，第 14 个及后续项目不可见）
 - 仅支持 2 列（0 和 1）
-- 单个菜单项最多支持 8 个颜色代码（如`~r~`,`~g~`等），最大显示长度为 31 个字符
+- 单个菜单项最多支持 8 个颜色代码（如`~r~`,`~g~`等）
+- 最大显示长度为 31 个字符
 
 :::
 
@@ -55,7 +56,7 @@ public OnGameModeInit()
 - [CreateMenu](CreateMenu): 创建菜单
 - [SetMenuColumnHeader](SetMenuColumnHeader): 设置菜单列标题
 - [DestroyMenu](DestroyMenu): 销毁菜单
-- [IsMenuRowDisabled](IsMenuRowDisabled): 检测菜单行是否禁用
+- [IsMenuRowDisabled](IsMenuRowDisabled): 检查菜单行是否禁用
 
 ## 相关回调
 

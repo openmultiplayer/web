@@ -23,7 +23,7 @@ The length of the new destination string.
 
 ## Examples
 
-```c
+```pawn
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);
 

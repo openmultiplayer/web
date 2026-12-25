@@ -22,7 +22,7 @@ Crie um diretório.
 
 ## Exemplos
 
-```c
+```pawn
 if (fcreatedir("logs"))
 {
     // Sucesso
@@ -34,7 +34,7 @@ else
     print("Failed to create the directory \"logs\"");
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

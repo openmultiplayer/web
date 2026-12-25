@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (!strcmp("/recordme", cmdtext))
 {
     if (GetPlayerState(playerid) == PLAYER_STATE_ONFOOT)

@@ -18,7 +18,7 @@ Sets the 3D text label virtual world id.
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 10.0, 20, false);
@@ -30,4 +30,3 @@ Set3DTextLabelVirtualWorld(gMyLabel, 60);
 ## Related Functions
 
 - [Get3DTextLabelVirtualWorld](Get3DTextLabelVirtualWorld): Gets the 3D text label virtual world id.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Sets the player 3D text label virtual world id.

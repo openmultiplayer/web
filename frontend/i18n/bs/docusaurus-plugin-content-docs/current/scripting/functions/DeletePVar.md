@@ -2,7 +2,7 @@
 title: DeletePVar
 sidebar_label: DeletePVar
 description: Briše prethodno postavljenu varijablu igrača.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -16,13 +16,13 @@ Briše prethodno postavljenu varijablu igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan ili nema postavljene varijable sa tim imenom.
+**0**: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan ili nema postavljene varijable sa tim imenom.
 
 ## Primjeri
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // Kasnije, kada varijabla nije više potrebna...
@@ -30,11 +30,11 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Jednom kada se varijabla izbriše, pokušavajući vratiti vrijednost vratiti će 0 (za integere i floatove i NULL za stringove).
+Jednom kada se varijabla izbriše, pokušavajući vratiti vrijednost vratiti će **0** (za integere i floatove i **NULL** za stringove).
 
 :::
 

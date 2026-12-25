@@ -7,11 +7,11 @@ tags: ["sqlite"]
 
 ## Deskripcija
 
-Vraća broj redaka iz db_query.
+Vraća broj redaka iz [db_query](db_query).
 
-| Ime               | Deskripcija          |
-| ----------------- | -------------------- |
-| DBResult:dbresult | Rezultat od db_query |
+| Ime               | Deskripcija                      |
+| ----------------- | -------------------------------- |
+| DBResult:dbresult | Rezultat od [db_query](db_query) |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Broj redaka u rezultatu.
 
 ## Primjeri
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -51,7 +51,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -102,11 +102,11 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Upotreba nevaljanog upravitelja databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
 
 :::
 

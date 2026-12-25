@@ -11,12 +11,12 @@ tags: ["npc", "node", "navigation", "position"]
 
 Gets the position of the current point in an NPC node.
 
-| Name   | Description                        |
-| ------ | ---------------------------------- |
-| nodeid | The ID of the node                 |
-| &x     | Variable to store the X coordinate |
-| &y     | Variable to store the Y coordinate |
-| &z     | Variable to store the Z coordinate |
+| Name     | Description                        |
+| -------- | ---------------------------------- |
+| nodeid   | The ID of the node                 |
+| &Float:x | Variable to store the X coordinate |
+| &Float:y | Variable to store the Y coordinate |
+| &Float:z | Variable to store the Z coordinate |
 
 ## Returns
 
@@ -24,7 +24,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointpos ", true, 19))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The node must be opened with `NPC_OpenNode` first
 - A point must be set with `NPC_SetNodePoint` before getting its position

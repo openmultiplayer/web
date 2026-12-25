@@ -22,7 +22,7 @@ Returns the background color of the player-textdraw.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

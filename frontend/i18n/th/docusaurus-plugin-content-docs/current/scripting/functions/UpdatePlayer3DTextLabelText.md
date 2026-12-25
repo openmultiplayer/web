@@ -20,7 +20,7 @@ Updates a player 3D Text Label's text and color
 
 This function does not return any specific values.
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

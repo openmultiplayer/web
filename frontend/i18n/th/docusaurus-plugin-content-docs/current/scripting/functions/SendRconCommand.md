@@ -15,13 +15,13 @@ Sends an RCON (Remote Console) command.
 
 ## ส่งคืน
 
-This function always returns 1.
+This function always returns **1**.
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-- Does not support login, due to the lack of a 'playerid' parameter.
+- Does not support **login**, due to the lack of a `playerid` parameter.
 - 'password 0' will remove the server's password if one is set.
 - This function will result in OnRconCommand being called.
 
@@ -29,7 +29,7 @@ This function always returns 1.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SendRconCommand("gmx");
 // This is a scripted version of typing "/rcon gmx" in-game.
 // GMX restarts the game mode.

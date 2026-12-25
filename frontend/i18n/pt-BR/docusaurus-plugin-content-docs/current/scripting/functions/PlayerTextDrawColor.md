@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -34,17 +34,17 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-Você também pode usar cores do Gametext em textdraws.
+Você também pode usar [cores do Gametext](../resources/gametextstyles) em textdraws.
 
 :::
 
 :::note
 
-O textdraw deve ser mostrado novamente ao jogador para atualizar a cor.
+O textdraw deve ser [mostrado novamente](PlayerTextDrawShow) ao jogador para atualizar a cor.
 
 :::
 
@@ -57,11 +57,11 @@ O textdraw deve ser mostrado novamente ao jogador para atualizar a cor.
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): Define o alinhamento de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Defina a fonte de um player-textdraw.
 - [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): Defina o tamanho da letra do texto em um player-textdraw.
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto do jogador (ou área clicável para PlayerTextDrawSetSelectable).
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de player-textdraw (ou área clicável para PlayerTextDrawSetSelectable).
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Dimensione o espaçamento do texto em um player-textdraw para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
 - [PlayerTextDrawSetString](PlayerTextDrawSetString): Define o texto de um player-textdraw.
-- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](PlayerTextDrawHide): Ocultar um player-textdraw.

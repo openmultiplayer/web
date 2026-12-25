@@ -25,11 +25,11 @@ tags: ["player", "3dtextlabel"]
 
 ## Враћа
 
-ID од новокреираног 3D label-а, или `INVALID_3DTEXT_ID` ако смо прешли ограничење 3D Player Text Label-а (`MAX_3DTEXT_PLAYER`).
+ID од новокреираног 3D label-а, или `INVALID_3DTEXT_ID` ако смо прешли ограничење 3D **Player** Text Label-а (`MAX_3DTEXT_PLAYER`).
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,17 +51,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 
-DrawDistance изгледа као да је мањи у spectate моду.
+`drawDistance` изгледа као да је мањи у spectate моду.
 
 :::
 
 :::warning
 
-Ако је text[] празан, играчи близу лабела могу да crash-ају. (Поправљено у open.mp верзији)
+Ако је `text[]` празан, играчи близу лабела могу да crash-ају. (Поправљено у open.mp верзији)
 
 :::
 
@@ -76,7 +76,6 @@ DrawDistance изгледа као да је мањи у spectate моду.
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): Добија дистанцу на којој се приказује 3D текстуална ознака играча.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): Поставља дистанцу на којој се приказује 3D текстуална ознака играча.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): Добија виртуелни свет ID 3D текстуалне ознаке играча.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Поставља виртуелни свет ID 3D текстуалне ознаке играча.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): Добија линију вида 3D текстуалне ознаке играча.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): Поставља линију вида 3D текстуалне ознаке играча.
 - [Create3DTextLabel](Create3DTextLabel): Креира глобалну 3D текстуалну ознаку.

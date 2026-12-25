@@ -15,11 +15,11 @@ tags: ["player", "class"]
 
 ## مقادیر برگشتی
 
-همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن 0 در آنجا سایر اسکریپت‌ها را نیز از پردازش آن مسدود می‌کند.
+همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن **0** در آنجا سایر اسکریپت‌ها را نیز از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,13 +31,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 
 :::tip
 
-برای جلوگیری از spawn شدن بازیکنان با کلاس‌های خاص، آخرین کلاس مشاهده شده باید در یک متغیر در OnPlayerRequestClass ذخیره شود.
+برای جلوگیری از spawn شدن بازیکنان با کلاس‌های خاص، آخرین کلاس مشاهده شده باید در یک متغیر در [OnPlayerRequestClass](OnPlayerRequestClass) ذخیره شود.
 
 :::
 

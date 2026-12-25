@@ -23,7 +23,7 @@ Get the ID of the team the player is on.
 
 ## Examples
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

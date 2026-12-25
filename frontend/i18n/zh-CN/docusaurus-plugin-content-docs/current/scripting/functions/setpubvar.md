@@ -2,7 +2,7 @@
 title: setpubvar
 sidebar_label: setpubvar
 description: 设置当前脚本中的特定公共变量。
-tags: ["核心", "公共变量"]
+tags: ["core", "pubvar", "public variable"]
 ---
 
 ## 描述
@@ -22,4 +22,4 @@ tags: ["核心", "公共变量"]
 
 - [getpubvar](getpubvar): 获取当前脚本中的特定公共变量
 - [existpubvar](existpubvar): 检查当前脚本中是否存在特定公共变量
-- [numpubvars](numpubvars): 统计脚本中公共变量的总数
+- [numpubvars](numpubvars): 统计脚本中公共变量数量

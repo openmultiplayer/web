@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickupArmour[MAX_PLAYERS]; // Create a variable to store the player-pickup ID in
 
 public OnPlayerConnect(playerid)

@@ -19,7 +19,7 @@ tags: ["class"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/class", true))
@@ -33,11 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-این تابع وقتی با TogglePlayerSpectating ترکیب می‌شه (مثال بالا رو ببینین) تغییر وضعیت به `PLAYER_STATE_WASTED` انجام نمی‌ده، همونطور که اینجا لیست شده.
+این تابع وقتی با [TogglePlayerSpectating](TogglePlayerSpectating) ترکیب می‌شه (مثال بالا رو ببینین) [تغییر وضعیت](../callbacks/OnPlayerStateChange) به `PLAYER_STATE_WASTED` انجام نمی‌ده، همونطور که اینجا لیست شده.
 
 :::
 

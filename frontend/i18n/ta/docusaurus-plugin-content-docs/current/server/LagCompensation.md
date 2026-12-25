@@ -2,6 +2,7 @@
 title: "Lag Compensation"
 sidebar_label: "Lag Compensation"
 description: தாமத இழப்பீடு விளக்கம்.
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 SA-MP சேவையகங்களில் சுடப்பட்ட தோட்டாக்களுக்கான தாமத இழப்பீடு இயல்பாகவே இயக்கப்படும்.

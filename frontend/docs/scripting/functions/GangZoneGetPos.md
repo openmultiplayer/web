@@ -25,7 +25,7 @@ This function always returns **true**.
 
 ## Examples
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()

@@ -2,11 +2,12 @@
 title: ID Cuaca
 sidebar_label: ID Cuaca
 description: Informasi tentang ID cuaca
+tags: ["world", "weather"]
 ---
 
 Informasi ini untuk digunakan dengan [SetWeather](../functions/SetWeather) dan [SetPlayerWeather](../functions/SetPlayerWeather).
 
-```c
+```pawn
 0 = EXTRASUNNY_LA
 1 = SUNNY_LA
 2 = EXTRASUNNY_SMOG_LA

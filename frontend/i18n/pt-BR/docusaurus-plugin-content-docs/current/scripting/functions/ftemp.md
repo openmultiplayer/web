@@ -8,15 +8,15 @@ tags: ["file management"]
 
 ## Descrição
 
-Cria um arquivo no diretório “tmp”, “temp” ou raiz com nome aleatório para leitura e escrita. O arquivo é excluído após fclose() ser usado no arquivo.
+Cria um arquivo no diretório “tmp”, “temp” ou raiz com nome aleatório para leitura e escrita. O arquivo é excluído após fclose ser usado no arquivo.
 
 ## Retornos
 
-O identificador do arquivo temporário. 0 se falhar.
+O identificador do arquivo temporário. **0** se falhar.
 
 ## Exemplos
 
-```c
+```pawn
 // Crie um fluxo de arquivos temporário
 new File:t_handle = ftemp();
 
@@ -35,7 +35,7 @@ if (t_handle)
     if (handle = fopen("file.txt", io_read))
     {
         // Obtenha todos os caracteres de "file.txt"
-        while((g_char = fgetchar(handle, 0, false)) != EOF)
+        while ((g_char = fgetchar(handle, 0, false)) != EOF)
         {
             // Escreva caracteres em letras minúsculas no fluxo de arquivos temporários
             fputchar(t_handle, tolower(g_char), false);
@@ -53,7 +53,7 @@ if (t_handle)
             // Sucesso
 
             // Obtenha todos os caracteres do fluxo de arquivos temporários
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // Escreva o caractere em "file1.txt"
                 fputchar(handle, g_char, false);
@@ -77,7 +77,7 @@ if (t_handle)
             // Sucesso
 
             // Obtenha todos os caracteres do fluxo de arquivos temporários
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // Escreva o caractere em "file2.txt"
                 fputchar(handle, g_char, false);
@@ -107,11 +107,11 @@ else
     print("Failed to create a temporary file stream.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Esta função pode travar o servidor quando o diretório correto não for criado.
+Esta função pode travar o servidor quando o diretório correto não for criado. (Corrigido em open.mp)
 
 :::
 

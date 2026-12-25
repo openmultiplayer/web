@@ -1,31 +1,32 @@
 ---
 title: 损坏状态
 sidebar_label: 损坏状态
-description: 车辆损坏状态信息及代码示例
+description: 载具损坏状态信息及代码示例
+tags: ["vehicle", "damage"]
 ---
 
 :::note
 
-有关[GetVehicleDamageStatus](../functions/GetVehicleDamageStatus)和[UpdateVehicleDamageStatus](../functions/UpdateVehicleDamageStatus)函数使用的车辆损坏状态信息。
+有关[GetVehicleDamageStatus](../functions/GetVehicleDamageStatus)和[UpdateVehicleDamageStatus](../functions/UpdateVehicleDamageStatus)函数使用的载具损坏状态信息。
 
 :::
 
-车辆损坏状态通过 4 个数值存储：**车身面板**、**车门**、**车灯**和**轮胎**。每个数值都使用位掩码来记录所有对应部件的状态，这意味着大多数情况下需要使用位运算进行处理。
+载具损坏状态通过 4 个数值存储：**车身面板**、**车门**、**车灯**和**轮胎**。每个数值都使用位掩码来记录所有对应部件的状态，这意味着大多数情况下需要使用位运算进行处理。
 
 例如，轮胎状态使用 4 个比特位表示 4 个轮胎。当轮胎爆胎时对应位为 1，正常则为 0。因此数值`1010`表示前轮爆胎而后轮正常。
 
 :::note
 
-有关面板状态的更多信息，请参阅[面板状态](panelstates)  
-有关车门状态的更多信息，请参阅[车门状态](doorstates)  
-有关车灯状态的更多信息，请参阅[车灯状态](lightstates)  
-有关轮胎状态的更多信息，请参阅[轮胎状态](tirestates)
+- 有关面板状态的更多信息，请参阅[面板状态](panelstates)
+- 有关车门状态的更多信息，请参阅[车门状态](doorstates)
+- 有关车灯状态的更多信息，请参阅[车灯状态](lightstates)
+- 有关轮胎状态的更多信息，请参阅[轮胎状态](tirestates)
 
 :::
 
 为了方便处理这些状态，以下提供了一些编码和解码函数：
 
-```c
+```pawn
 // 车身面板
 decode_panels(panels, &front_left_panel, &front_right_panel, &rear_left_panel, &rear_right_panel, &windshield, &front_bumper, &rear_bumper)
 {

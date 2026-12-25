@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // قرمز، با استفاده از نماد هگزادسیمال:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,12 +28,12 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-- این تابع رنگ بازیکن را برای همه تغییر می‌دهد، حتی اگر رنگ بازیکن با SetPlayerMarkerForPlayer برای هر بازیکن دیگری تغییر کرده باشد.
-- اگر تحت OnPlayerConnect استفاده شود، بازیکن متأثر رنگ را در منوی TAB نخواهد دید.
+- این تابع رنگ بازیکن را برای همه تغییر می‌دهد، حتی اگر رنگ بازیکن با [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) برای هر بازیکن دیگری تغییر کرده باشد.
+- اگر تحت [OnPlayerConnect](../callbacks/OnPlayerConnect) استفاده شود، بازیکن متأثر رنگ را در منوی TAB نخواهد دید.
 
 :::
 

@@ -2,26 +2,26 @@
 title: NPC_ApplyAnimation
 sidebar_label: NPC_ApplyAnimation
 description: 对 NPC 应用特定动画。
-tags: ["npc", "动画"]
+tags: ["npc", "animation"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 使用动画库名称和动画名称为 NPC 应用特定动画。
 
-| 参数       | 说明                       |
-| ---------- | -------------------------- |
-| npcid      | NPC 的 ID                  |
-| animlib[]  | 动画库名称                 |
-| animname[] | 动画库中的动画名称         |
-| delta      | 动画播放速度（通常为 4.1） |
-| loop       | 动画是否循环播放           |
-| lockX      | 锁定 X 轴移动              |
-| lockY      | 锁定 Y 轴移动              |
-| freeze     | 在动画结束时冻结 NPC       |
-| time       | 动画播放时间（毫秒）       |
+| 参数        | 说明                       |
+| ----------- | -------------------------- |
+| npcid       | NPC 的 ID                  |
+| animlib[]   | 动画库名称                 |
+| animname[]  | 动画库中的动画名称         |
+| Float:delta | 动画播放速度（通常为 4.1） |
+| bool:loop   | 动画是否循环播放           |
+| bool:lockX  | 锁定 X 轴移动              |
+| bool:lockY  | 锁定 Y 轴移动              |
+| bool:freeze | 在动画结束时冻结 NPC       |
+| time        | 动画播放时间（毫秒）       |
 
 ## 返回值
 
@@ -29,7 +29,7 @@ tags: ["npc", "动画"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 使用 `time` 参数设置动画持续时间
 - 锁定参数可防止动画期间在特定轴上移动

@@ -2,7 +2,7 @@
 title: floatsub
 sidebar_label: floatsub
 description: 将一个浮点数减去另一个浮点数。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5.0, Float:Number2 = 2.0; // 声明两个浮点数 Number1(5.0) 和 Number2(2.0)
@@ -33,5 +33,5 @@ public OnGameModeInit()
 ## 相关函数
 
 - [floatadd](floatadd): 将两个浮点数相加
-- [floatmul](floatmul): 执行浮点数乘法运算
-- [floatdiv](floatdiv): 执行浮点数除法运算
+- [floatmul](floatmul): 浮点数乘法运算
+- [floatdiv](floatdiv): 浮点数除法运算

@@ -2,7 +2,7 @@
 title: SetGameModeText
 sidebar_label: SetGameModeText
 description: نام game mode رو تنظیم می‌کنه، که در server browser نمایش داده می‌شه.
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 ## توضیحات
@@ -20,7 +20,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetGameModeText("Team Deathmatch");
@@ -30,7 +30,7 @@ public OnGameModeInit()
 
 <br />
 
-```c
+```pawn
 #define GAME_MODE_VERSION "1.5.0"
 
 public OnGameModeInit()

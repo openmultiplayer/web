@@ -2,6 +2,7 @@
 title: 端口转发
 sidebar_label: 端口转发
 description: 服务器端口转发配置教程。
+tags: ["tutorial", "server", "networking"]
 ---
 
 **欢迎来到端口转发教程！**

@@ -7,13 +7,13 @@ tags: ["player"]
 
 ## Description
 
-Change the colour of a player's nametag and radar blip for another player.
+Change the colour of a player's **nametag** and **radar blip** for another player.
 
-| Name     | Description                                                      |
-| -------- | ---------------------------------------------------------------- |
-| playerid | The player that will see the player's changed blip/nametag color |
-| targetid | The player whose color will be changed                           |
-| colour   | New color. Supports alpha values.                                |
+| Name     | Description                                                                            |
+| -------- | -------------------------------------------------------------------------------------- |
+| playerid | The player that will see the player's changed blip/nametag color                       |
+| targetid | The player whose color will be changed                                                 |
+| colour   | New color. Supports [alpha values](../resources/colorslist#alpha-values-transparency). |
 
 ## Returns
 
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Make player 42 see player 1 as a red marker
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 

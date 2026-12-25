@@ -14,7 +14,7 @@ Defina uma variável de jogador inteira.
 | ------------ | ------------------------------------------------------ |
 | playerid     | O ID do jogador cuja variável de player será definida. |
 | const pvar[] | O nome da variável do jogador.                         |
-| valor        | O número inteiro a ser definido.                       |
+| value        | O número inteiro a ser definido.                       |
 
 ## Retornos
 
@@ -24,14 +24,14 @@ Defina uma variável de jogador inteira.
 
 ## Exemplos
 
-```c
+```pawn
 // defina GetPlayerMoney o valor da variável do jogador chamada "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 
 // imprimirá o dinheiro que o jogador possui
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
-## Notas
+## Bom saber
 
 :::note
 

@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: Dobij library/ime animacije za indeks.
-tags: []
+tags: ["animation"]
 ---
 
 ## Deskripcija
@@ -23,7 +23,7 @@ Dobij library/ime animacije za indeks.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

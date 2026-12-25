@@ -22,7 +22,7 @@ Retorna o ID da gravação carregada ou `INVALID_RECORD_ID` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcloadrecord ", true, 15))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 - Carregue as gravações antes de usá-las com NPC_StartPlayback
 

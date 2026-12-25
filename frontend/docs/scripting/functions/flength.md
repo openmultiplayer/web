@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Returns the length of a file.
 
-| Name        | Description                                |
-| ----------- | ------------------------------------------ |
-| File:handle | The file handle returned by fopen or ftemp |
+| Name        | Description                                                  |
+| ----------- | ------------------------------------------------------------ |
+| File:handle | The file handle returned by [fopen](fopen) or [ftemp](ftemp) |
 
 ## Returns
 
@@ -19,7 +19,7 @@ The length of a file, in bytes.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,11 +41,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

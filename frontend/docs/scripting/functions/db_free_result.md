@@ -13,7 +13,7 @@ This function is deprecated. Please see [DB_FreeResultSet](DB_FreeResultSet).
 
 ## Description
 
-Frees result memory allocated from db_query.
+Frees result memory allocated from [db_query](db_query).
 
 | Name              | Description                                              |
 | ----------------- | -------------------------------------------------------- |
@@ -25,7 +25,7 @@ Returns 1 if result set handle is valid, otherwise 0.
 
 ## Examples
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -44,7 +44,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>

@@ -15,25 +15,25 @@ This callback is called every time a client/player updates the server with their
 
 ## ส่งคืน
 
-0 - Update from this player will not be replicated to other clients.
+**0** - Update from this player will not be replicated to other clients.
 
-1 - Indicates that this update can be processed normally and sent to other players.
+**1** - Indicates that this update can be processed normally and sent to other players.
 
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Return the player's current weapon
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // If he changed weapons since the last update
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // If he changed weapons since the last update
     {
         // Lets call a callback named OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Update the weapon variable
     }
-    return 1; // Send this update to other players.
+    return 1; // Send this update to other players
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -51,17 +51,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Player health has changed since the last update -> server, so obviously thats the thing updated.
-        // Lets do further checks see if he's lost or gained health, anti-health cheat? ;)
+        // Player health has changed since the last update -> server, so obviously thats the thing updated
+        // Lets do further checks see if he's lost or gained health
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

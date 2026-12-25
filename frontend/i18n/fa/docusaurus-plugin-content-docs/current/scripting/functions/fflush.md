@@ -23,7 +23,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" در حالت "فقط اضافه کردن"
 new File:handle = fopen("file.txt", io_append);
 

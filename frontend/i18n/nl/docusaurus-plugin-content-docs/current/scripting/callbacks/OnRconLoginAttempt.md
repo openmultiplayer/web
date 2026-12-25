@@ -9,11 +9,11 @@ tags: ["rcon", "administration"]
 
 Deze callback wordt aangeroepen wanneer iemand in-game probeert in te loggen op RCON, ongeacht of die poging slaagt of niet.
 
-| Naam       | Beschrijving                                                   |
-| ---------- | -------------------------------------------------------------- |
-| ip[]       | Het IP-adres van de speler die probeerde in te loggen op RCON. |
-| password[] | Het wachtwoord dat bij de poging is gebruikt.                  |
-| success    | 0 als het wachtwoord onjuist was, 1 als het correct was.       |
+| Naam       | Beschrijving                                                     |
+| ---------- | ---------------------------------------------------------------- |
+| ip[]       | Het IP-adres van de speler die probeerde in te loggen op RCON.   |
+| password[] | Het wachtwoord dat bij de poging is gebruikt.                    |
+| success    | **0** als het wachtwoord onjuist was, **1** als het correct was. |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // Wachtwoord onjuist
@@ -51,11 +51,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
-- Deze callback wordt alleen aangeroepen wanneer /rcon login in-game wordt gebruikt.
+- Deze callback wordt alleen aangeroepen wanneer `/rcon login` in-game wordt gebruikt.
 - Deze callback wordt alleen aangeroepen wanneer de speler nog niet is ingelogd. Zodra de speler is ingelogd, wordt [OnRconCommand](OnRconCommand) aangeroepen in plaats daarvan.
 
 :::

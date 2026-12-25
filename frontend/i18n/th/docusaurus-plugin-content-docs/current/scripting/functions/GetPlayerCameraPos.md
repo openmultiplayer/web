@@ -2,7 +2,7 @@
 title: GetPlayerCameraPos
 sidebar_label: GetPlayerCameraPos
 description: Get the position of the player's camera.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -12,9 +12,9 @@ Get the position of the player's camera.
 | Name     | Description                                                         |
 | -------- | ------------------------------------------------------------------- |
 | playerid | The ID of the player to get the camera position of.                 |
-| Float:x  | A float variable to store the X coordinate in, passed by reference. |
-| Float:y  | A float variable to store the Y coordinate in, passed by reference. |
-| Float:z  | A float variable to store the Z coordinate in, passed by reference. |
+| &Float:x | A float variable to store the X coordinate in, passed by reference. |
+| &Float:y | A float variable to store the Y coordinate in, passed by reference. |
+| &Float:z | A float variable to store the Z coordinate in, passed by reference. |
 
 ## ส่งคืน
 
@@ -22,7 +22,7 @@ The player's position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -35,11 +35,11 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Player's camera positions are only updated once a second, unless aiming. It is recommended to set a 1 second timer if you wish to take action that relies on a player's camera position.
+Player's camera positions are only updated once a second, **unless aiming**. It is recommended to set a 1 second timer if you wish to take action that relies on a player's camera position.
 
 :::
 

@@ -15,15 +15,15 @@ Haal de huidige staat van een speler op.
 
 ## Retourneert
 
-De huidige staat als integer (zie: [Player States](../resources/playerstates)).
+De huidige **staat** als integer (zie: [Player States](../resources/playerstates)).
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    new PLAYER_STATE:state = GetPlayerState(killerid);
-    if (state == PLAYER_STATE_DRIVER)
+    new PLAYER_STATE:playerState = GetPlayerState(killerid);
+    if (playerState == PLAYER_STATE_DRIVER)
     {
         GivePlayerMoney(killerid, -10000);
     }

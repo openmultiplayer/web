@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Pára todas as gravações iniciadas com StartRecordingPlayerData para um jogador específico.
+Pára todas as gravações iniciadas com [StartRecordingPlayerData](StartRecordingPlayerData) para um jogador específico.
 
 | Nome | Descrição |
 | -------- | ---------------------------------------------- |
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/stoprecording", cmdtext))

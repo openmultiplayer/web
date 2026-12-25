@@ -20,7 +20,7 @@ tags: ["player", "menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

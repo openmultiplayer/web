@@ -24,7 +24,7 @@ tags: ["actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

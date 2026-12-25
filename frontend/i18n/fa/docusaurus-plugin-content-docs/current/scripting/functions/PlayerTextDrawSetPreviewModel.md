@@ -23,7 +23,7 @@ sprite مدل 3D preview یک player textdraw رو از شناسه مدل مشخ
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

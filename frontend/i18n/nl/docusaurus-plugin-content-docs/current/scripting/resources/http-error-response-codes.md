@@ -2,6 +2,7 @@
 title: "HTTP-foutcodes"
 sidebar_label: "HTTP-foutcodes"
 description: HTTP-foutcodes en beschrijvingen.
+tags: ["http"]
 ---
 
 :::note

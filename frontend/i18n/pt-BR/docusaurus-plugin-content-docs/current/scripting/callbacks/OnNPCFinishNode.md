@@ -19,7 +19,7 @@ Esse callback é chamado quando um NPC termina de navegar em um nó completo dur
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCFinishNode(npcid, nodeid)
 {
     printf("[NPC] NPC %d finished node %d", npcid, nodeid);
@@ -38,7 +38,7 @@ public OnNPCFinishNode(npcid, nodeid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback só é chamado quando NPCs está usando navegação baseada em nó via `NPC_PlayNode`
 - É chamado quando o NPC completou a navegação por todos os pontos do nó

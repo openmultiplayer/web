@@ -19,7 +19,7 @@ This callback is called when a player enters the checkpoint set for that player.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //In this example, a checkpoint is created for the player when spawning,
 //which creates a vehicle and disables the checkpoint.
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

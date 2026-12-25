@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Opis
 
-Dodaje „statyczny” pojazd (pojazdy są wstępnie ładowane dla graczy) do gamemodu. Różnica pomiędzy AddStaticVehicle polega na tym, że ta funkcja umożliwia ustawienie czasu respawnu pojazdu, gdy kierowca go porzuci.
+Dodaje „statyczny” pojazd (pojazdy są wstępnie ładowane dla graczy) do gamemodu. Różnica pomiędzy [AddStaticVehicle](AddStaticVehicle) polega na tym, że ta funkcja umożliwia ustawienie czasu respawnu pojazdu, gdy kierowca go porzuci.
 
 | Nazwa                                 | Opis                                                                                                                                                 |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,15 +25,15 @@ Dodaje „statyczny” pojazd (pojazdy są wstępnie ładowane dla graczy) do ga
 
 ID stworzonego pojazdu (pomiędzy 1, a MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) jeżeli pojazd nie został utworzony (osiągnięto limit pojazdów lub podano nieprawidłowe ID modelu).
+**INVALID_VEHICLE_ID (65535)** jeżeli pojazd nie został utworzony (osiągnięto limit pojazdów lub podano nieprawidłowe ID modelu).
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Dodaje Hydrę (520) do gry, która będzie respawnowana po 15 sekundach od porzucenia
-    AddStaticVehicleEx (520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
+    AddStaticVehicleEx(520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
 
     return 1;
 }

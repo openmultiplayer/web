@@ -2,7 +2,7 @@
 title: GetConsoleVarAsBool
 sidebar_label: GetConsoleVarAsBool
 description: مقدار بولین یک متغیر کنسول را دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetConsoleVarAsBool("enable_query");
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

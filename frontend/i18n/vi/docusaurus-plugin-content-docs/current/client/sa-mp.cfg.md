@@ -2,11 +2,12 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: Tệp cấu hình client của SA-MP.
+tags: ["client", "configuration"]
 ---
 
 ## Mô Tả
 
-`sa-mp.cfg` là tệp cấu hình của client cho phép bạn thay đổi các cài đặt liên quan đến SA-MP. Tệp này được tìm thấy trong thư mục 'Document\\GTA San Andreas User Files\\SAMP' dưới tài khoản người dùng Windows của bạn. Bạn có thể chỉnh sửa tệp này bằng trình soạn thảo văn bản như Notepad.
+sa-mp.cfg là tệp cấu hình của client cho phép bạn thay đổi các cài đặt liên quan đến SA-MP. Tệp này được tìm thấy trong thư mục `Document\GTA San Andreas User Files\SAMP` dưới tài khoản người dùng Windows của bạn. Bạn có thể chỉnh sửa tệp này bằng trình soạn thảo văn bản như Notepad.
 
 ## Các Tùy Chọn
 

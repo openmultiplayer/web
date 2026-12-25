@@ -24,7 +24,7 @@ Check if the player in player gangzone.
 
 ## Examples
 
-```c
+```pawn
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

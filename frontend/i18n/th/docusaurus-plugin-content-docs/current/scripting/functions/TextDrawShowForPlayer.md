@@ -16,13 +16,13 @@ Shows a textdraw for a specific player.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means either the player and/or textdraw specified does not exist.
+**0**: The function failed to execute. This means either the player and/or textdraw specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text:textid = TextDrawCreate(100.0, 100.0, "Welcome!");
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

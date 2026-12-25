@@ -21,7 +21,7 @@ Returns the actor's current skin.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

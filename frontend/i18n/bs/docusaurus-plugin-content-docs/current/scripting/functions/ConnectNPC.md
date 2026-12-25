@@ -17,16 +17,16 @@ Konektuj NPC-a na server.
 
 | Ime      | Deskripcija                                                                       |
 | -------- | --------------------------------------------------------------------------------- |
-| Ime[]    | Ime sa kojim će se NPC konektovati. Mora poštovati ista pravila kao i ime igrača. |
-| script[] | Naziv NPC skripte koji se nalazi u mapi npcmodes (bez nastavka .amx).             |
+| name[]   | Ime sa kojim će se NPC konektovati. Mora poštovati ista pravila kao i ime igrača. |
+| script[] | Naziv NPC skripte koji se nalazi u mapi **npcmodes** (bez nastavka .amx).         |
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1.
+Ova funkcija uvijek returna (vraća) **1**.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -34,11 +34,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-NPC-evi nemaju nametagove. Ovo može biti iskriptano sa Attach3DTextLabelToPlayer.
+NPC-evi nemaju nametagove. Ovo može biti iskriptano sa [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer).
 
 :::
 

@@ -19,7 +19,7 @@ tags: ["3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

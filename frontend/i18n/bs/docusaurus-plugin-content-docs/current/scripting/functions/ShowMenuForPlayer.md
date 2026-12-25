@@ -7,22 +7,22 @@ tags: ["player", "menu"]
 
 ## Deskripcija
 
-Prikazuje prethodno kreirani meni za igrača.
+Prikazuje [prethodno kreirani](CreateMenu) meni za igrača.
 
-| Ime      | Deskripcija                                              |
-| -------- | -------------------------------------------------------- |
-| menuid   | ID menija za prikazati. Returnovan/vraćen od CreateMenu. |
-| playerid | ID igrača kojem će meni biti prikazan.                   |
+| Ime      | Deskripcija                                                            |
+| -------- | ---------------------------------------------------------------------- |
+| menuid   | ID menija za prikazati. Returnovan/vraćen od [CreateMenu](CreateMenu). |
+| playerid | ID igrača kojem će meni biti prikazan.                                 |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Menu i/ili igrač ne postoje.
+**0**: Funkcija neuspješno izvršena. Menu i/ili igrač ne postoje.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:gPlayerTeleport;
 
 public OnGameModeInit()
@@ -38,7 +38,7 @@ if (strcmp(cmdtext, "/tele", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

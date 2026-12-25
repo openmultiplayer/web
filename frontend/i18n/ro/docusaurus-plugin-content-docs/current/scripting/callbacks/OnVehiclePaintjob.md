@@ -21,7 +21,7 @@ Este întotdeauna numit primul în modul de joc, astfel încât returnarea 0 aco
 
 ## Exemple
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
-Acest apel invers nu este apelat de ChangeVehiclePaintjob. Puteți utiliza OnVehicleChangePaintjob de la vSync pentru a ști când jucătorul cumpără lucrarea.
+- Acest apel invers nu este apelat de ChangeVehiclePaintjob.
+- Puteți utiliza OnVehicleChangePaintjob de la [vSync](https://github.com/Vasily-X/vSync) pentru a ști când jucătorul **cumpără** lucrarea.
 
 :::
 

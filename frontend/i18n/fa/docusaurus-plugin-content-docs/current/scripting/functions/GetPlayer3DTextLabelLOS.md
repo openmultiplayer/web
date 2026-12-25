@@ -26,7 +26,7 @@ line-of-sight 3D text label بازیکن رو به صورت boolean (false/true)
 
 </div>
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new bool:testLOS;

@@ -22,7 +22,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 
@@ -44,7 +44,7 @@ Solution ici: https://pastebin.com/zX96D4dA
 
 :::warning
 
-Bug connu : la prévisualisation d'un composant dans une boutique de mods peut appeler la callback.
+**Bug connu :** la prévisualisation d'un composant dans une boutique de mods peut appeler la callback.
 
 :::
 

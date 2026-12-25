@@ -15,11 +15,11 @@ Returns the current GTA [camera mode](../resources/cameramodes) for the requeste
 
 ## Returns
 
-The camera mode as an integer (or -1 if player is not connected)
+The [camera mode](../resources/cameramodes) as an integer (or -1 if player is not connected)
 
 ## Examples
 
-```c
+```pawn
 /* when the player types 'cameramode' in to the chat box, they'll see this. */
 public OnPlayerText(playerid, text[])
 {

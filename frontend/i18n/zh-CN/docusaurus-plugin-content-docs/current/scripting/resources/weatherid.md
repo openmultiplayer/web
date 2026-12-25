@@ -1,11 +1,12 @@
 ---
-title: 天气ID列表
-sidebar_label: 天气ID列表
+title: 天气ID
+sidebar_label: 天气ID
+tags: ["world", "weather"]
 ---
 
 [SetWeather](../functions/SetWeather) 和 [SetPlayerWeather](../functions/SetPlayerWeather) 函数使用的天气 ID 列表。
 
-| ID  | 参数                   | 类型                   | 描述（单人模式）     |
+| ID  | 名称                   | 类型                   | 描述（单人模式）     |
 | --- | ---------------------- | ---------------------- | -------------------- |
 | 0   | EXTRASUNNY_LA          | 晴朗                   | 洛圣都专属天气       |
 | 1   | SUNNY_LA               | 晴朗                   | 洛圣都专属天气       |
@@ -24,9 +25,9 @@ sidebar_label: 天气ID列表
 | 14  | SUNNY_COUNTRYSIDE      | 灰暗单调               | 乡村地区专属天气     |
 | 15  | CLOUDY_COUNTRYSIDE     | 灰暗单调               | 乡村地区专属天气     |
 | 16  | RAINY_COUNTRYSIDE      | 阴云密布有雨           | 乡村地区专属天气     |
-| 17  | EXTRASUNNY_DESERT      | 热浪                   | 骨镇专属天气         |
-| 18  | SUNNY_DESERT           | 热浪                   | 骨镇专属天气         |
-| 19  | SANDSTORM_DESERT       | 沙尘暴                 | 骨镇专属天气         |
+| 17  | EXTRASUNNY_DESERT      | 热浪                   | 骨县专属天气         |
+| 18  | SUNNY_DESERT           | 热浪                   | 骨县专属天气         |
+| 19  | SANDSTORM_DESERT       | 沙尘暴                 | 骨县专属天气         |
 | 20  | UNDERWATER             | 绿色雾状               | 视角在水下时内部使用 |
 | 21  | EXTRACOLOURS_1         | 极暗渐变天际线（紫色） | 室内场景专用天气     |
 | 22  | EXTRACOLOURS_2         | 极暗渐变天际线（紫色） | 室内场景专用天气     |
@@ -35,7 +36,7 @@ sidebar_label: 天气ID列表
 
 :::note
 
-- 某些天气在不同时间段会呈现显著差异，可参考[此链接](http://hotmist.ddo.jp/id/weather.html)查看各天气类型的实时表现
+- 某些天气在不同时间段会呈现显著差异，可参考[此链接](http://hotmist.ddo.jp/id/weather.html)查看不同天气类型在不同时段的表现
 
 - [GTA 圣安地列斯天气图库](https://dev.prineside.com/en/gtasa_weather_id/)通过可视化形式更直观地展示了天气 ID 的运作机制。你可用其查看特定时段的天气效果，并排查引发异常效果的天气类型
 

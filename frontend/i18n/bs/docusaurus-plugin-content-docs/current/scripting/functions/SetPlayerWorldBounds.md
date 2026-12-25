@@ -23,7 +23,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -43,7 +43,7 @@ public OnPlayerSpawn(playerid)
                  (Jug)
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

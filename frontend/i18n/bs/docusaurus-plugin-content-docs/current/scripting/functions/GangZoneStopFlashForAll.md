@@ -9,19 +9,19 @@ tags: ["gangzone"]
 
 Zaustavlja treptanje gangzone za sve igrače.
 
-| Ime  | Deskripcija                                                          |
-| ---- | -------------------------------------------------------------------- |
-| zone | ID zone za prestati treptati. Returnovana/vraćena od GangZoneCreate. |
+| Ime  | Deskripcija                                                                            |
+| ---- | -------------------------------------------------------------------------------------- |
+| zone | ID zone za prestati treptati. Returnovana/vraćena od [GangZoneCreate](GangZoneCreate). |
 
 ## Returns
 
-1: Funkcija uspješno izvršena. Izvještava se o uspjehu čak i ako zona bandi za početak nije treptala.
+**1**: Funkcija uspješno izvršena. Izvještava se o uspjehu čak i ako zona bandi za početak nije treptala.
 
-0: Funkcija neuspješno izvršena. Navedeni gangzone ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni gangzone ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

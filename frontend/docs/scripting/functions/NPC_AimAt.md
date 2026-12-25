@@ -31,7 +31,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/aim", true))
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The NPC will continuously aim at the specified position until `NPC_StopAim` is called
 - If `shoot` is `true`, the NPC will fire at the target position with the specified delay

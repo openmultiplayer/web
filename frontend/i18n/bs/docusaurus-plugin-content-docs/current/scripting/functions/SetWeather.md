@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: Postavite vrijeme (weather) za sve igrače.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/sandstorm", true))
 {
     SetWeather(19);
@@ -27,11 +27,12 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ako je omogućen TogglePlayerClock, vrijeme će se polahko mijenjati s vremenom, umjesto da se promijeni trenutno. U igri postoje samo važeći 21 vremenski ID (0 - 20), ali igra nema bilo kakav oblik provjere dometa.
+- Ako je omogućen [TogglePlayerClock](TogglePlayerClock), vrijeme će se polahko mijenjati s vremenom, umjesto da se promijeni trenutno.
+- U igri postoje samo važeći 23 vremenski ID (0 - 22), ali igra nema bilo kakav oblik provjere dometa.
 
 :::
 

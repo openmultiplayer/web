@@ -20,7 +20,7 @@ tags: ["player", "object", "attachment"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remove", true)) // Hazfe Attached Objects

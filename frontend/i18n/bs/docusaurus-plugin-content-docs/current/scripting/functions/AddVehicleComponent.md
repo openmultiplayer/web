@@ -16,13 +16,13 @@ Dodaje 'komponentu' (često nazvana'mod' (modifikacija)) na vozilo. Validne komp
 
 ## Returns
 
-0 - Komponenta nije dodana zato što vozilo ne postoji.
+**0** - Komponenta nije dodana zato što vozilo ne postoji.
 
-1 - Komponenta je uspješno dodana na vozilo.
+**1** - Komponenta je uspješno dodana na vozilo.
 
 ## Primjeri
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

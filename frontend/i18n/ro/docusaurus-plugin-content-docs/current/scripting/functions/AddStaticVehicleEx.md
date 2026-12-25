@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Descriere
 
-Adaugă un vehicul 'static' (modelele sunt preîncărcate pentru jucători) la modul de joc. Diferă de la AddStaticVehicle într-un singur mod: permite setarea unui timp de respawn pentru când vehiculul este lăsat neocupat de șofer.
+Adaugă un vehicul 'static' (modelele sunt preîncărcate pentru jucători) la modul de joc. Diferă de la [AddStaticVehicle](AddStaticVehicle) într-un singur mod: permite setarea unui timp de respawn pentru când vehiculul este lăsat neocupat de șofer.
 
 | Nume                                  | Descriere                                                                                                                                                                |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -25,15 +25,15 @@ Adaugă un vehicul 'static' (modelele sunt preîncărcate pentru jucători) la m
 
 Codul vehiculului vehiculului creat (1 - MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) dacă vehiculul nu a fost creat (limita vehiculului a fost atinsă sau ID-ul modelului vehiculului nevalid a fost trecut).
+**INVALID_VEHICLE_ID (65535)** dacă vehiculul nu a fost creat (limita vehiculului a fost atinsă sau ID-ul modelului vehiculului nevalid a fost trecut).
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Add a Hydra (520) to the game that will respawn 15 seconds after being left
-    AddStaticVehicleEx (520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
+    AddStaticVehicleEx(520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
 
     return 1;
 }

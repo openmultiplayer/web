@@ -19,7 +19,7 @@ Tačno ukoliko je uspješno uništen, u protivnom netačno
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:examplemenu;
 examplemenu = CreateMenu("Your Menu", 2, 200.0, 100.0, 150.0, 150.0);
 

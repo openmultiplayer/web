@@ -2,7 +2,7 @@
 title: GetActorVirtualWorld
 sidebar_label: GetActorVirtualWorld
 description: Aktörün sanal dünya değerini kontrol etme.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
@@ -21,7 +21,7 @@ Aktörün sanal dünyasını çeker. Varsayılan değer sıfırdır. Eğer aktö
 
 ## Örnekler
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

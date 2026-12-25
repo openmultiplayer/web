@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Essa callback é executada quando o jogador envia um update para um trailer.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Descrição
@@ -16,15 +16,15 @@ Essa callback é executada quando o jogador envia um update para um trailer.
 
 ## Retornos
 
-0 - Cancela o update ser transmitido para outros jogadores. O update continua a ser processado pelo jogador que enviou.
+**0** - Cancela o update ser transmitido para outros jogadores. O update continua a ser processado pelo jogador que enviou.
 
-1 - Processa o update do trailer normalmente e sincroniza com todos os jogadores.
+**1** - Processa o update do trailer normalmente e sincroniza com todos os jogadores.
 
 Sempre executada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

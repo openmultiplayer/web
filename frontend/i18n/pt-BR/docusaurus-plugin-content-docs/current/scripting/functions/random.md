@@ -7,7 +7,7 @@ tags: ["core"]
 
 ## Descrição
 
-Obtenha um número pseudo-aleatório.
+Obtenha um [número pseudo-aleatório](https://en.wikipedia.org/wiki/Pseudorandom_number_generator).
 
 | Nome | Descrição                                                                   |
 | ---- | --------------------------------------------------------------------------- |
@@ -19,13 +19,13 @@ Um número aleatório variando de 0 a no máximo 1.
 
 ## Exemplos
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' pode ser 0, 1, 2, 3 ou 4 (5 valores possíveis)
 ```
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Posições, (X, Y, Z e ângulo de face)
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

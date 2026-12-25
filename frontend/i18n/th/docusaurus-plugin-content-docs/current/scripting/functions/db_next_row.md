@@ -15,11 +15,11 @@ Moves to the next row of the result allocated from db_query.
 
 ## ส่งคืน
 
-Returns 1 on success, otherwise 0 if DBResult:dbresult is a NULL reference or the last row is reached.
+Returns **1** on success, otherwise **0** if **DBResult:dbresult** is a _NULL_ reference or the last row is reached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Callback
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         }
 
         // While next row has been fetched
-        while(db_next_row(db_result));
+        while (db_next_row(db_result));
 
         // Returns 1
         return 1;
@@ -57,11 +57,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

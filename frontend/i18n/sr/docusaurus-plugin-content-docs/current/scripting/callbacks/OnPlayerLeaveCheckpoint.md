@@ -19,7 +19,7 @@ tags: ["player", "checkpoint"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Player %i left a checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

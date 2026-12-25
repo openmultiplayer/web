@@ -2,7 +2,7 @@
 title: TextDrawShowForAll
 sidebar_label: TextDrawShowForAll
 description: 为所有玩家显示文本绘图。
-tags: ["文本绘图"]
+tags: ["textdraw"]
 ---
 
 ## 描述
@@ -21,7 +21,7 @@ tags: ["文本绘图"]
 
 ## 示例
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -44,5 +44,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): 为特定玩家显示文本绘图
-- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对玩家隐藏文本绘图
+- [TextDrawHideForPlayer](TextDrawHideForPlayer): 对指定玩家隐藏文本绘图
 - [TextDrawHideForAll](TextDrawHideForAll): 对所有玩家隐藏文本绘图

@@ -16,13 +16,13 @@ Postavlja igraču enterijer. Lista trenutno poznatih enterijera i njihovih pozic
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi igraču zadani enterijer (napolju)
 SetPlayerInterior(playerid, 0);
 ```

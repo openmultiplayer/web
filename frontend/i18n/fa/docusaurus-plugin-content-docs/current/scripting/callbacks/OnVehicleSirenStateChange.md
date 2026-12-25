@@ -19,15 +19,15 @@ tags: ["vehicle"]
 
 ## مقادیر برگشتی
 
-1 - از دریافت این کالبک توسط gamemode جلوگیری می‌کند.
+**1** - از دریافت این کالبک توسط gamemode جلوگیری می‌کند.
 
-0 - نشان می‌دهد که این کالبک به gamemode منتقل خواهد شد.
+**0** - نشان می‌دهد که این کالبک به gamemode منتقل خواهد شد.
 
 همیشه اول در filterscript ها فراخوانده می‌شود.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -42,7 +42,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

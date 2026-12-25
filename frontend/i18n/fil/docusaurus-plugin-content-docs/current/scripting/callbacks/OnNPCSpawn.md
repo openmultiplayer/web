@@ -11,11 +11,10 @@ Tinatawag ang callback na ito kapag nagkaroon ng NPC.
 
 ## Examples
 
-```c
-public OnNPCSpawn()
+```pawn
+public OnNPCSpawn(npcid)
 {
     print("NPC spawned");
-    SendChat("Hello World. I'm a bot.");
     return 1;
 }
 ```

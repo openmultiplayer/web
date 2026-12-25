@@ -24,7 +24,7 @@ Retorna o intervalo do cronômetro em milissegundos.
 
 ## Exemplos
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

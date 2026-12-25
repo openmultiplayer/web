@@ -15,13 +15,13 @@ tags: ["player"]
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. Isso significa que o jogador não está conectado.
+**0**: A função falhou ao ser executada. Isso significa que o jogador não está conectado.
 
 ## Exemplos
 
-```c
+```pawn
 if (strcmp(cmdtext, "/spawn", true) == 0)
 {
     SpawnPlayer(playerid);
@@ -29,7 +29,7 @@ if (strcmp(cmdtext, "/spawn", true) == 0)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

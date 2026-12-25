@@ -1,6 +1,6 @@
 ---
-title: atan
-sidebar_label: atan
+title: atan2
+sidebar_label: atan2
 description: مقدار معکوس چند مقداره یک تانژانت را به درجه دریافت کنید.
 tags: ["math"]
 ---
@@ -26,7 +26,7 @@ tags: ["math"]
 
 ## مثال‌ها
 
-```c
+```pawn
 //The arc tangent for (x=-10.000000, y=10.000000) is 135.000000 degrees.
 
 public OnGameModeInit()

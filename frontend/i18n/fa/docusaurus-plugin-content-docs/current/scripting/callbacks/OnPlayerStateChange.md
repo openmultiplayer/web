@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-این کالبک زمانی فراخوانده می‌شود که بازیکن وضعیت تغییر می‌دهد. برای مثال، وقتی بازیکن از راننده بودن وسیله نقلیه به پیاده بودن تغییر وضعیت می‌دهد.
+این کالبک زمانی فراخوانده می‌شود که بازیکن [وضعیت](../resources/playerstates) خود را تغییر می‌دهد. برای مثال، وقتی بازیکن از راننده بودن وسیله نقلیه به پیاده بودن تغییر وضعیت می‌دهد.
 
 | نام                   | توضیحات                            |
 | --------------------- | ---------------------------------- |
@@ -15,15 +15,13 @@ tags: ["player"]
 | PLAYER_STATE:newstate | وضعیت جدید بازیکن.                 |
 | PLAYER_STATE:oldstate | وضعیت قبلی بازیکن.                 |
 
-برای لیست تمام وضعیت‌های موجود بازیکن به [وضعیت‌های بازیکن](../resources/playerstates) مراجعه کنید.
-
 ## مقادیر برگشتی
 
 همیشه ابتدا در فیلتراسکریپت‌ها فراخوانده می‌شود.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Player entered a vehicle as a driver
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

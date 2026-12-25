@@ -1,8 +1,8 @@
 ---
-title: 停止玩家音频流
+title: StopAudioStreamForPlayer
 sidebar_label: StopAudioStreamForPlayer
 description: 停止玩家当前正在播放的音频流。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -21,10 +21,10 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
-    // 当玩家离开车辆时
+    // 当玩家离开载具时
     if (oldstate == PLAYER_STATE_DRIVER || oldstate == PLAYER_STATE_PASSENGER)
     {
         StopAudioStreamForPlayer(playerid); // 停止音频流

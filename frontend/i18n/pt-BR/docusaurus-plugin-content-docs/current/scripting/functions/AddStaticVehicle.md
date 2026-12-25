@@ -11,7 +11,7 @@ Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao 
 
 | Name                                  | Descrição                                  |
 | ------------------------------------- | ------------------------------------------ |
-| modelid                               | O modelo ID para o veículo.                |
+| [modelid](../resources/vehicleid)     | O ID do modelo para o veículo.                |
 | Float:spawn_X                         | A coordenada-X para o veículo.             |
 | Float:spawn_Y                         | A coordenada-Y para o veículo.             |
 | Float:spawn_Z                         | A coordenada-Z para o veículo.             |
@@ -23,11 +23,11 @@ Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao 
 
 O ID do veículo criado (entre 1 e MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) caso o veículo não tenha sido criado (limite de veículos alcançado ou modelo inválido).
+**INVALID_VEHICLE_ID (65535)** caso o veículo não tenha sido criado (limite de veículos alcançado ou modelo inválido).
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Adiciona um Hydra ao jogo

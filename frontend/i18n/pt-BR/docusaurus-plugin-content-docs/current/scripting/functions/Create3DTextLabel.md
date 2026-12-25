@@ -12,7 +12,7 @@ Cria um rótulo de texto 3D em uma localização específica no mundo
 | Nome               | Descrição                                                                                      |
 | ------------------ | ---------------------------------------------------------------------------------------------- |
 | const text[]       | A string de texto inicial.                                                                     |
-| colour             | A cor do texto, como um inteiro ou hex no formato de cor RGBA                                  |
+| colour             | A cor do texto, como um inteiro ou hex no formato de cor **RGBA**                              |
 | Float:x            | Coordenada X                                                                                   |
 | Float:y            | Coordenada Y                                                                                   |
 | Float:z            | Coordenada Z                                                                                   |
@@ -27,7 +27,7 @@ O ID do rótulo de texto 3D recém-criado, ou `INVALID_3DTEXT_ID` se o limite de
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Estou nas coordenadas:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
@@ -53,24 +53,24 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-drawDistance parece ser muito menor quando especta.
+`drawDistance` parece ser muito menor quando especta.
 
 :::
 
 :::tip
 
-Use incorporação de cores para múltiplas cores no texto.
+Use [incorporação de cores](../resources/colorslist#color-embedding) para múltiplas cores no texto.
 
 :::
 
 :::warning
 
-- Se text[] estiver vazio, o servidor/clientes próximos ao texto podem travar! (Corrigido no open.mp)
-- Se o virtualworld for definido como -1, o texto não aparecerá.
+- Se `text[]` estiver vazio, o servidor/clientes próximos ao texto podem travar! (Corrigido no open.mp)
+- Se o `virtualWorld` for definido como -1, o texto não aparecerá.
 
 :::
 

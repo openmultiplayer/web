@@ -13,7 +13,7 @@ This callback is called **only** when vehicle **re**spawns! CreateVehicle and Ad
 
 ## คำอธิบาย
 
-This callback is called when a vehicle respawns.
+This callback is called when a vehicle **re**spawns.
 
 | Name      | Description                         |
 | --------- | ----------------------------------- |
@@ -21,18 +21,18 @@ This callback is called when a vehicle respawns.
 
 ## ส่งคืน
 
-0 - Will prevent other filterscripts from receiving this callback.
+**0** - Will prevent other filterscripts from receiving this callback.
 
-1 - Indicates that this callback will be passed to the next filterscript.
+**1** - Indicates that this callback will be passed to the next filterscript.
 
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehicle %i spawned!",vehicleid);
+    printf("Vehicle %i spawned!", vehicleid);
     return 1;
 }
 ```

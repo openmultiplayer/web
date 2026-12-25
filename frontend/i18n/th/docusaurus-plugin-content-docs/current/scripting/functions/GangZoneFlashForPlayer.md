@@ -9,11 +9,11 @@ tags: ["player", "gangzone"]
 
 Makes a gangzone flash for a player.
 
-| Name       | Description                                                                                                |
-| ---------- | ---------------------------------------------------------------------------------------------------------- |
-| playerid   | The ID of the player to flash the gangzone for.                                                            |
-| zone       | The ID of the zone to flash.                                                                               |
-| flashcolor | The color to flash the gang zone, as an integer or hex in RGBA color format. Alpha transparency supported. |
+| Name       | Description                                                                                                    |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
+| playerid   | The ID of the player to flash the gangzone for.                                                                |
+| zone       | The ID of the zone to flash.                                                                                   |
+| flashcolor | The color to flash the gang zone, as an integer or hex in **RGBA** color format. Alpha transparency supported. |
 
 ## ส่งคืน
 
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 
 public OnGameModeInit()
@@ -32,7 +32,7 @@ public OnGameModeInit()
 
 public OnPlayerSpawn(playerid)
 {
-    GangZoneFlashForPlayer(playerid,gangzone,COLOR_RED);
+    GangZoneFlashForPlayer(playerid, gangzone, COLOR_RED);
     return 1;
 }
 ```

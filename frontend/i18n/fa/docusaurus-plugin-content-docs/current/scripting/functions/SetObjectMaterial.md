@@ -14,9 +14,9 @@ tags: ["object"]
 | objectid               | شناسه آبجکتی که قرار است بافت آن تغییر کند                                                                                            |
 | materialIndex          | شاخص متریال روی آبجکت برای تغییر (۰ تا ۱۵)                                                                                            |
 | modelid                | شناسه مدلی که بافت جایگزین روی آن قرار دارد. از ۰ برای شفافیت استفاده کنید. از -۱ برای تغییر رنگ متریال بدون تغییر بافت استفاده کنید. |
-| const textureLibrary[] | نام فایل txd که شامل بافت جایگزین است (در صورت عدم نیاز از "none" استفاده کنید)                                                       |
-| const textureName[]    | نام بافتی که به عنوان جایگزین استفاده می‌شود (در صورت عدم نیاز از "none" استفاده کنید)                                                |
-| materialColour         | رنگ آبجکت که تنظیم می‌شود، به صورت عدد صحیح یا هگزادسیمال در فرمت رنگ ARGB. استفاده از ۰ رنگ موجود متریال را حفظ می‌کند.              |
+| const textureLibrary[] | نام [فایل txd](https://models.open.mp/?cat=textures) که شامل بافت جایگزین است (در صورت عدم نیاز از "none" استفاده کنید)               |
+| const textureName[]    | نام [بافتی](https://models.open.mp/?cat=textures) که به عنوان جایگزین استفاده می‌شود (در صورت عدم نیاز از "none" استفاده کنید)         |
+| materialColour         | رنگ آبجکت که تنظیم می‌شود، به صورت عدد صحیح یا هگزادسیمال در فرمت رنگ **ARGB**. استفاده از **۰** رنگ موجود متریال را حفظ می‌کند.        |
 
 ## مقدار بازگشتی
 
@@ -26,8 +26,8 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mycommand", true))
     {
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
             myObject;
 
         GetPlayerPos(playerid, x, y, z);
-        myObject = CreateObject(19371, x, y, z+0.5, 0.0, 0.0, 0.0, 300.0);
+        myObject = CreateObject(19371, x, y, z + 0.5, 0.0, 0.0, 0.0, 300.0);
         SetObjectMaterial(myObject, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
         // بافت آبجکت ما را با بافت آبجکت 19341 جایگزین می‌کند
         return 1;
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 
 :::warning
 
-شما باید از فرمت رنگ ARGB استفاده کنید، نه RGBA که در پیام‌های کلاینت و غیره استفاده می‌شود.
+شما باید از فرمت رنگ **ARGB** استفاده کنید، نه RGBA که در پیام‌های کلاینت و غیره استفاده می‌شود.
 
 :::
 
@@ -66,6 +66,6 @@ public OnPlayerCommandText(playerid,cmdtext[])
 
 ## ویرایشگرهای نقشه پیشرفته
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) توسط Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) توسط Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) توسط RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) توسط Pottus

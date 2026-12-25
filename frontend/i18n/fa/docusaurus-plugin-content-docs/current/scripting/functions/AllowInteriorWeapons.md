@@ -2,7 +2,7 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: فعال/غیرفعال کردن استفاده از اسلحه در اینتریورها.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## توضیحات
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // این اجازه استفاده از اسلحه در داخل اینتریورها را می‌دهد.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

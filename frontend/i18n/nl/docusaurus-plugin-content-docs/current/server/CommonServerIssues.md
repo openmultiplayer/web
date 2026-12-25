@@ -1,6 +1,7 @@
 ---
 title: Veelvoorkomende server issues
 sidebar_label: Veelvoorkomende server issues
+tags: ["server", "troubleshooting"]
 ---
 
 ## Server crasht direct bij starten

@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: Bane um jogador com um motivo específico.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## Descrição
@@ -20,8 +20,8 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText( playerid, cmdtext[] )
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
     {
@@ -34,7 +34,7 @@ public OnPlayerCommandText( playerid, cmdtext[] )
 
 O seguinte exemplo de código mostra uma forma de exibir uma mensagem para o jogador, antes de serem banidos:
 
-```c
+```pawn
 // Para exibir uma mensagem (por exemplo, motivo) para o jogador antes que a conexão seja fechada
 // você tem que usar um cronômetro (timer) para criar um atraso. Esse atraso precisa ser de apenas alguns milissegundos,
 // mas este exemplo usa um segundo inteiro apenas por garantia.
@@ -65,11 +65,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Qualquer ação realizada diretamente antes do Ban() (como enviar uma mensagem com SendClientMessage) não chegará ao jogador. Um cronômetro (timer) deve ser usado para atrasar o banimento.
+Qualquer ação realizada diretamente antes do BanEx (como enviar uma mensagem com [SendClientMessage](SendClientMessage)) não chegará ao jogador. Um cronômetro (timer) deve ser usado para atrasar o banimento.
 
 :::
 

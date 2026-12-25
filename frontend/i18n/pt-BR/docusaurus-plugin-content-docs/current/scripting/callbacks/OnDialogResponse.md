@@ -2,18 +2,18 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Esta callback é chamada quando um jogador responde a um dialog mostrado usando ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Descrição
 
-Esta callback é chamada quando um jogador responde a um dialog mostrado usando ShowPlayerDialog ao clicar em um botão, pressionar ENTER/ESC ou dar clique duplo em um item da lista. (se estiver usando o formato lista).
+Esta callback é chamada quando um jogador responde a um dialog mostrado usando [ShowPlayerDialog](../functions/ShowPlayerDialog) ao clicar em um botão, pressionar ENTER/ESC ou dar clique duplo em um item da lista. (se estiver usando o formato lista).
 
 | Parâmetro   | Descrição                                                                                                                                |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | O ID do jogador que respondeu ao dialog.                                                                                                 |
-| dialogid    | O ID do dialog que foi respondido, conforme definido no ShowPlayerDialog.                                                                |
-| response    | 1 para o botão esquerdo e 0 para o botão direito (se for apenas um botão, sempre será 1)                                                 |
+| dialogid    | O ID do dialog que foi respondido, conforme definido no [ShowPlayerDialog](../functions/ShowPlayerDialog).                               |
+| response    | **1** para o botão esquerdo e **0** para o botão direito (se for apenas um botão, sempre será 1).                                        |
 | listitem    | O ID do item da lista selecionado pelo jogador (inicia 0) (apenas se estiver usando dialog no estilo de lista, caso contrário, será -1). |
 | inputtext[] | O texto inserido no campo pelo jogador ou texto do item da lista que foi selecionado.                                                    |
 
@@ -25,7 +25,7 @@ Esta callback é chamada quando um jogador responde a um dialog mostrado usando 
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Define the dialog ID so we can handle responses
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // Em algum comando
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Em um comando
@@ -103,7 +103,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Se clicar em 'Select' ou dar clique duplo na arma
         {
             // Give them the weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Entrega uma Deagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Entra uma AK-47
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Em um comando
@@ -137,7 +137,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Se clicar em 'Select' ou usar clique duplo na arma
         {
             // Devolve uma arma
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Entrega uma M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Entrega uma MP5
@@ -151,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notes
+## Bom saber
 
 :::note
 

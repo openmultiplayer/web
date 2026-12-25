@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: Cancel object edition mode for a player.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopedit", true))

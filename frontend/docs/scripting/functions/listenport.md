@@ -23,7 +23,7 @@ Sets up the port number to listen at.
 
 This function always returns **0**.
 
-## Notes
+## Good to know
 
 :::warning
 

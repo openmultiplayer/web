@@ -2,6 +2,7 @@
 title: "Material‑tekstgroottes"
 sidebar_label: "Material‑tekstgroottes"
 description: Lijst met groottes voor SetObjectMaterialText.
+tags: ["object", "material"]
 ---
 
 :::info

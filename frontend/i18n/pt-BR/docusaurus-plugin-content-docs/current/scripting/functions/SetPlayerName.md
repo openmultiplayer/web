@@ -25,7 +25,7 @@ Define o nome de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 // O comando simplesmente define o nome do jogador como "Superman", se possível, sem verificação de erros ou mensagens.
 if (strcmp(cmdtext, "/superman", true) == 0)
 {
@@ -55,14 +55,14 @@ if (strcmp(cmdtext, "/superman", true) == 0)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
 - Alterar o nome dos jogadores para o mesmo nome, mas com casos de personagem diferentes (por exemplo, "John" para "JOHN") não funcionará.
-- Se usado em [OnPlayerConnect](../callbacks/OnPlayerConnect), o novo nome não será mostrado para o jogador conectado.
+- Se usado em [OnPlayerConnect](../callbacks/OnPlayerConnect), o novo nome **não** será mostrado para o jogador conectado.
 - Passar uma string nula como novo nome irá travar o servidor. (Corrigido em open.mp)
-- Os nomes dos jogadores podem ter até 24 caracteres ao usar esta função, mas ao ingressar no servidor a partir do navegador do servidor SA-MP, os nomes dos jogadores não devem ter mais que 20 e menos que 3 caracteres (o servidor negará a entrada). Isso permite 4 caracteres extras ao usar SetPlayerName.
+- Os nomes dos jogadores podem ter até **24** caracteres ao usar esta função, mas ao ingressar no servidor a partir do navegador do servidor SA-MP, os nomes dos jogadores não devem ter mais que **20** e menos que **3** caracteres (o servidor negará a entrada). Isso permite 4 caracteres extras ao usar SetPlayerName.
 
 :::
 

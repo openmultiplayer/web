@@ -26,7 +26,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Allows the Player to teleport by right-clicking on the map
@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

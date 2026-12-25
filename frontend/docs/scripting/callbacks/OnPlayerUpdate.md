@@ -15,9 +15,9 @@ This callback is called every time a client/player updates the server with their
 
 ## Returns
 
-0 - Update from this player will not be replicated to other clients.
+**0** - Update from this player will not be replicated to other clients.
 
-1 - Indicates that this update can be processed normally and sent to other players.
+**1** - Indicates that this update can be processed normally and sent to other players.
 
 It is always called first in filterscripts.
 
@@ -25,7 +25,7 @@ It is always called first in filterscripts.
 
 **Example 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Update the weapon variable
     }
-    return 1; // Send this update to other players.
+    return 1; // Send this update to other players
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -61,16 +61,16 @@ In this example you will probably also want to reset `gPlayerCurrentWeapon[playe
 
 **Example 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Player health has changed since the last update -> server, so obviously thats the thing updated.
-        // Lets do further checks see if he's lost or gained health, anti-health cheat? ;)
+        // Player health has changed since the last update -> server, so obviously thats the thing updated
+        // Lets do further checks see if he's lost or gained health
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -87,7 +87,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

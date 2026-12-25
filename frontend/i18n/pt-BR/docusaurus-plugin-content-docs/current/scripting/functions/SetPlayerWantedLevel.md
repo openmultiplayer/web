@@ -23,7 +23,7 @@ Defina o nível de procurado de um jogador (6 estrelas marrons em HUD).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/turnuptheheat", true) == 0)

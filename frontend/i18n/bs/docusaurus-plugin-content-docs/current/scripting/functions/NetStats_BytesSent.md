@@ -2,7 +2,7 @@
 title: NetStats_BytesSent
 sidebar_label: NetStats_BytesSent
 description: Dobija količinu podataka (u bajtovima) koju je server poslao klijentu za reprodukciju.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -19,8 +19,8 @@ Returna/vraća količinu navedenih podataka.
 
 ## Primjeri
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytes_sent"))
     {

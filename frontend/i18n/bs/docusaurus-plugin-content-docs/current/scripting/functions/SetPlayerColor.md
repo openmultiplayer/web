@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Crvena, koristeći se hexadecimalnom notacijom:
 SetPlayerColor(playerid, 0xFF0000FF);
 
@@ -28,12 +28,12 @@ SetPlayerColor(playerid, 0xFF0000FF);
 SetPlayerColor(playerid, 4278190335);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-- Ova funkcija će promijeniti boju igrača za sve, čak i ako je boja igrača promijenjena pomoću SetPlayerMarkerForPlayer za bilo koji drugi igrač.
-- Ako se koristi pod OnPlayerConnect, igrač koji utječe neće vidjeti boju u TAB izborniku.
+- Ova funkcija će promijeniti boju igrača za sve, čak i ako je boja igrača promijenjena pomoću [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) za bilo koji drugi igrač.
+- Ako se koristi pod [OnPlayerConnect](../callbacks/OnPlayerConnect), igrač koji utječe neće vidjeti boju u TAB izborniku.
 
 :::
 

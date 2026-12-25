@@ -15,7 +15,7 @@ Obtenha a saúde de um ator.
 | Nome | Descrição |
 | ------------- | ------------------------------------------------------------------------------- |
 | actorid | O ID do ator para obter a saúde.                                       |
-| &Float:health | Uma variável flutuante, passada por referência, na qual armazenar a saúde do ator. |
+| &Float:health | Uma variável float, passada por referência, na qual armazenar a saúde do ator. |
 
 ## Retornos
 
@@ -23,11 +23,11 @@ Obtenha a saúde de um ator.
 
 **false** - falha (ou seja, o ator não foi criado).
 
-NOTE: A saúde do ator é armazenada na variável especificada, não no valor de retorno.
+**NOTE:** A saúde do ator é armazenada na variável especificada, não no valor de retorno.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

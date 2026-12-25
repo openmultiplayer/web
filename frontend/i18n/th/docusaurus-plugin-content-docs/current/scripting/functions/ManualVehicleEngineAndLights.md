@@ -7,14 +7,14 @@ tags: ["vehicle"]
 
 ## คำอธิบาย
 
-Use this function before any player connects (OnGameModeInit) to tell all clients that the script will control vehicle engines and lights. This prevents the game automatically turning the engine on/off when players enter/exit vehicles and headlights automatically coming on when it is dark.
+Use this function before any player connects ([OnGameModeInit](../callbacks/OnGameModeInit)) to tell all clients that the script will control vehicle engines and lights. This prevents the game automatically turning the engine on/off when players enter/exit vehicles and headlights automatically coming on when it is dark.
 
 | Name | Description |
 | ---- | ----------- |
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ManualVehicleEngineAndLights();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

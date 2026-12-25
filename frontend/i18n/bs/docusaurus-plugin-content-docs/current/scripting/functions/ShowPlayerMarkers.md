@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Omogućava/onemogućava markere/oznake igrača (bljeskalice na radaru). Mora se koristiti kada server počne (OnGameModeInit). Za ostala vremena, pogledaj SetPlayerMarkerForPlayer.
+Omogućava/onemogućava markere/oznake igrača (bljeskalice na radaru). Mora se koristiti kada server počne ([OnGameModeInit](../callbacks/OnGameModeInit)). Za ostala vremena, pogledaj [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer).
 
 | Ime  | Deskripcija                                                                                                                                         |
 | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oznake igrača vidljive samo igračima u blizini
@@ -35,11 +35,11 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL   |
 | 2   | PLAYER_MARKERS_MODE_STREAMED |
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Takođe je moguće postaviti boju igrača na boju koja ima potpunu prozirnost (bez alfa vrijednosti). To omogućava prikazivanje markera/oznaka po igraču.
+Takođe je moguće [postaviti boju igrača](SetPlayerColor) na boju koja ima potpunu prozirnost (bez alfa vrijednosti). To omogućava prikazivanje markera/oznaka po igraču.
 
 :::
 

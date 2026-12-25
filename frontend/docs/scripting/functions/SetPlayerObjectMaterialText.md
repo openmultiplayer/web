@@ -30,7 +30,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/text", cmdtext, true) == 0)
@@ -44,11 +44,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-Color embedding can be used for multiple colors in the text.
+[Color embedding](../resources/colorslist#color-embedding) can be used for multiple colors in the text.
 
 :::
 
@@ -59,6 +59,6 @@ Color embedding can be used for multiple colors in the text.
 
 ## Advanced Map Editors
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) by Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) by Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) by RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) by Pottus

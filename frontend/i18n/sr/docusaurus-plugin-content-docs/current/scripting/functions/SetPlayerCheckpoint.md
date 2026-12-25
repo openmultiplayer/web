@@ -7,7 +7,7 @@ tags: ["player", "checkpoint"]
 
 ## Опис
 
-Поставља checkpoint (црвени круг) за играча. Такође приказује црвену коцку на мапи. Када играч уђе у checkpoint, OnPlayerEnterCheckpoint се позива и извршава оно што је у њему.
+Поставља checkpoint (црвени круг) за играча. Такође приказује црвену коцку на мапи. Када играч уђе у checkpoint, [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint) се позива и извршава оно што је у њему.
 
 | ИМе        | Опис                                   |
 | ---------- | -------------------------------------- |
@@ -25,7 +25,7 @@ tags: ["player", "checkpoint"]
 
 ## Пример
 
-```c
+```pawn
 // У овом примеру се checkpoint поставља када се играч спаун-ује
 // Када уђу у checkpoint, добијају 1000$ и checkpoint се гаси
 
@@ -50,7 +50,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 

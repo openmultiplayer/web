@@ -2,6 +2,7 @@
 title: "Lichtstatussen"
 sidebar_label: "Lichtstatussen"
 description: Byte‑indeling en bijbehorende lichtstatusbits.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

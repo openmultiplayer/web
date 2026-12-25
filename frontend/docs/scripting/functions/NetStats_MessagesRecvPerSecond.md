@@ -19,8 +19,8 @@ the number of messages the player has received in the last second.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgpersec"))
     {

@@ -2,7 +2,7 @@
 title: NPC_SetAmmo
 sidebar_label: NPC_SetAmmo
 description: Sets the ammunition count for an NPC's current weapon.
-tags: ["npc", "weapon", "ammo", "ammunition"]
+tags: ["npc", "weapon", "ammo"]
 ---
 
 <VersionWarn version='omp v1.5.8.3079' />
@@ -22,7 +22,7 @@ Returns `true` if the ammo was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setammo ", true, 9))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Setting ammo to 0 makes the weapon unusable
 - Different weapons have different maximum ammo capacities

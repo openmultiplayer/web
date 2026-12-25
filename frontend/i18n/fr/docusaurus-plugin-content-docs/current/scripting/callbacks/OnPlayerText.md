@@ -20,7 +20,7 @@ Retourner **0** dans cette callback empêchera l'affichage du message.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new
@@ -38,7 +38,7 @@ public OnPlayerText(playerid, text[])
 
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

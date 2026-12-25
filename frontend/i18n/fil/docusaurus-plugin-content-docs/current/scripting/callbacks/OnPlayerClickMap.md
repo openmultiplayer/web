@@ -18,15 +18,15 @@ Ang OnPlayerClickMap ay itinatawag kapag ang player ay naglagay ng isang target 
 
 ## Returns
 
-1 - Pinipigilan ang ibang filterscript na tanggapin itong callback.
+**1** - Pinipigilan ang ibang filterscript na tanggapin itong callback.
 
-0 - Ipinapahiwatig na ang callback na ito ay ipapasa sa ibang filterscript.
+**0** - Ipinapahiwatig na ang callback na ito ay ipapasa sa ibang filterscript.
 
 Ito ay palaging itinatawag una sa mga gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,11 +34,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 
-Sabi nga sa pangalan ng callback, ito ay itinatawag lang kapag ang player ay nag right click upang mag mark sa kanilang mapa, at hindi sa pagpindot ng key. Ang Z value na irereturn ay magiging 0 (invalid) kapag ang area na ipinindot ng player ay malayo sa kanila; gamitin ang MapAndreas o ColAndreas na plugin upang makakuha ng mas tumpak na Z coordinate.
+- Sabi nga sa pangalan ng callback, ito ay itinatawag lang kapag ang player ay nag right click upang mag mark sa kanilang mapa, at hindi sa pagpindot ng key.
+- Ang Z value na irereturn ay magiging 0 (invalid) kapag ang area na ipinindot ng player ay malayo sa kanila; gamitin ang [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) o [ColAndreas](https://github.com/Pottus/ColAndreas) na plugin upang makakuha ng mas tumpak na Z coordinate.
 
 :::
 

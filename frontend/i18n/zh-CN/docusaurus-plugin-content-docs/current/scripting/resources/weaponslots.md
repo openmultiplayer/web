@@ -2,6 +2,7 @@
 title: 武器槽位
 sidebar_label: 武器槽位
 description: 用于GetWeaponSlot和GetPlayerWeaponData的武器槽位。
+tags: ["weapon"]
 ---
 
 :::info

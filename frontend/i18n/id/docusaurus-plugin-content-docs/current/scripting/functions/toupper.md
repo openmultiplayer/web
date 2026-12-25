@@ -1,6 +1,6 @@
 ---
-title: tolower
-sidebar_label: tolower
+title: toupper
+sidebar_label: toupper
 description: Fungsi ini mengubah sebuah huruf menjadi huruf besar.
 tags: ["string"]
 ---
@@ -19,7 +19,7 @@ Nilai ASCII dari karakter yang telah disediakan menjadi bentuk huruf besar.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = toupper(text[0]);

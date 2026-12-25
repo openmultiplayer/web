@@ -22,7 +22,7 @@ Retorna true se a função foi executada com sucesso, caso contrário, false.
 
 ## Exemplos
 
-```c
+```pawn
 RemoveServerRule("rule");
 ```
 ## Funções Relacionadas

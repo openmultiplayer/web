@@ -2,13 +2,13 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: "Obtenha o valor inteiro de uma variável de servidor."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
 :::warning
 
-Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte GetConsoleVarAsInt
+Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte [GetConsoleVarAsInt](GetConsoleVarAsInt)
 
 :::
 
@@ -26,11 +26,11 @@ O valor da variável de servidor especificada. 0 se a variável de servidor espe
 
 ## Exemplos
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
-## Notas
+## Bom saber
 
 :::tip
 

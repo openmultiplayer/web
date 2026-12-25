@@ -1,7 +1,7 @@
 ---
 title: OnGameModeInit
 description: Este callback es desencadenado cuando el gamemode inicia.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Descripción
@@ -14,7 +14,7 @@ Este callback no maneja returns.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode iniciado!");
@@ -22,7 +22,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::tip
 

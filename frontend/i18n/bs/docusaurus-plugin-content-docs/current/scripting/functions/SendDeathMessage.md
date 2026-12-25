@@ -2,7 +2,7 @@
 title: SendDeathMessage
 sidebar_label: SendDeathMessage
 description: Dodaje smrt 'killfeedu' s desne strane ekrana za sve igrače.
-tags: []
+tags: ["player", "death"]
 ---
 
 ## Deskripcija
@@ -17,11 +17,11 @@ Dodaje smrt 'killfeedu' s desne strane ekrana za sve igrače.
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1, bilo da se funkcija neuspješno izvrši. Funkcija će neuspješno da se izvrši (neće se prikazati poruka o smrti) ako je 'playerid' nevažeći. Ako je 'reason' nevažeći, prikazana je generička ikona lobanje i kostiju. 'killerid' nevažeći (INVALID_PLAYER_ID) je važeći.
+Ova funkcija uvijek returna (vraća) 1, bilo da se funkcija neuspješno izvrši. Funkcija će neuspješno da se izvrši (neće se prikazati poruka o smrti) ako je `playerid` nevažeći. Ako je `weapon` nevažeći, prikazana je generička ikona lobanje i kostiju. `killer` nevažeći (INVALID_PLAYER_ID) je važeći.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     SendDeathMessage(killerid, playerid, reason);
@@ -29,12 +29,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-- Poruke smrti mogu se obrisati upotrebom važećeg ID-a igrača za 'playerid' koji nije povezan.
-- Da biste prikazali smrtnu poruku samo za jednog igrača, koristite SendDeathMessageToPlayer.
+- Poruke smrti mogu se obrisati upotrebom važećeg ID-a igrača za `playerid` koji **nije povezan**.
+- Da biste prikazali smrtnu poruku samo za jednog igrača, koristite [SendDeathMessageToPlayer](SendDeathMessageToPlayer).
 - NPC-ove možete koristiti za stvaranje vlastitih razloga smrti.
 
 :::

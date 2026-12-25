@@ -24,7 +24,7 @@ Configura o número da porta para escutar.
 
 Esta função sempre retorna **0**.
 
-## Notas
+## Bom saber
 
 :::warning
 

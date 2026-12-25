@@ -19,7 +19,7 @@ The number of fields in the result.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // ...
 // Declare "db_result" and select all rows and columns from "spawn_list"
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `spawn_list` WHERE 1;");
@@ -34,18 +34,18 @@ do
 }
 
 // While next row has been fetched
-while(db_next_row(db_handle));
+while (db_next_row(db_handle));
 
 // Frees result
 db_free_result(db_result);
 // ...
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

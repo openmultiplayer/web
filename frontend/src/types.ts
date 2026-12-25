@@ -18,6 +18,13 @@ export interface ServerAllData {
   ru: { [x: string]: string };
   description?: string;
   banner?: string;
+  // What an open.mp server publishes about itself, as the launcher shows it.
+  extra?: {
+    discord?: string;
+    bannerLight?: string;
+    bannerDark?: string;
+    logo?: string;
+  };
   active: boolean;
   pending: boolean;
   lastUpdated: string;

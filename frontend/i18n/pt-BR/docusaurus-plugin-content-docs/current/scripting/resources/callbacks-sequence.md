@@ -2,7 +2,7 @@
 title: Sequência de Callbacks
 sidebar_label: Sequência de Callbacks
 description: Uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequência de chamada
-tags: []
+tags: ["callbacks"]
 ---
 
 Abaixo está uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequência de chamada. A caixa marcada representa o callback chamado primeiro.
@@ -12,7 +12,6 @@ Abaixo está uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequênc
 | [OnActorStreamIn](../callbacks/OnActorStreamIn)                         | ✅           |          |
 | [OnActorStreamOut](../callbacks/OnActorStreamOut)                       | ✅           |          |
 | [OnClientCheckResponse](../callbacks/OnClientCheckResponse)             | ✅           |          |
-| [OnClientMessage](../callbacks/OnClientMessage)                         | ✅           |          |
 | [OnDialogResponse](../callbacks/OnDialogResponse)                       | ✅           |          |
 | [OnEnterExitModShop](../callbacks/OnEnterExitModShop)                   | ✅           |          |
 | [OnFilterScriptExit](../callbacks/OnFilterScriptExit)                   | ✅           |          |
@@ -65,7 +64,6 @@ Abaixo está uma lista de callbacks disponíveis no SA-MP/open.mp e sua sequênc
 | [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot)                   | ✅           |          |
 | [OnRconCommand](../callbacks/OnRconCommand)                             | ✅           |          |
 | [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt)                   | ✅           |          |
-| [OnRecordingPlaybackEnd](../callbacks/OnRecordingPlaybackEnd)           | ✅           |          |
 | [OnTrailerUpdate](../callbacks/OnTrailerUpdate)                         | ✅           |          |
 | [OnUnoccupiedVehicleUpdate](../callbacks/OnUnoccupiedVehicleUpdate)     | ✅           |          |
 | [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) | ✅           |          |

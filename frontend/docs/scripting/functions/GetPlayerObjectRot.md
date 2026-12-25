@@ -23,7 +23,7 @@ The object's rotation is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

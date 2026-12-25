@@ -2,7 +2,7 @@
 title: Ban
 sidebar_label: Ban
 description: 封禁当前在线的玩家。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述
@@ -13,7 +13,7 @@ tags: ["玩家", "管理"]
 
 使用[BanEx](BanEx)可以指定封禁原因。
 
-可通过 RCON 命令`banip`和`unbanip`管理 IP 封禁（需配合[SendRconCommand](SendRconCommand)使用）。
+可通过 [RCON](../../server/RemoteConsole) 命令`banip`和`unbanip`管理 IP 封禁（见[SendRconCommand](SendRconCommand)）。
 
 | 参数     | 说明            |
 | -------- | --------------- |
@@ -23,17 +23,17 @@ tags: ["玩家", "管理"]
 
 此函数不返回特定值。
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-在 Ban()之前立即执行的操作（如使用[SendClientMessage](SendClientMessage)发送消息）将无法送达玩家。必须使用定时器延迟封禁操作。
+在 Ban之前立即执行的操作（如使用[SendClientMessage](SendClientMessage)发送消息）将无法送达玩家。必须使用定时器延迟封禁操作。
 
 :::
 
 ## 示例
 
-```c
+```pawn
 // 为了在连接关闭前显示消息（如封禁原因）
 // 必须使用定时器延迟操作。延迟仅需数毫秒，
 // 本示例使用1秒确保可靠性
@@ -65,5 +65,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [BanEx](BanEx): 封禁玩家并指定原因
 - [Kick](Kick): 踢出服务器
-- [BlockIpAddress](BlockIpAddress): 临时封禁 IP 地址
-- [UnBlockIpAddress](UnBlockIpAddress): 解除 IP 封禁
+- [BlockIpAddress](BlockIpAddress): 阻止指定IP地址在指定时间内连接服务器
+- [UnBlockIpAddress](UnBlockIpAddress): 解除先前被阻止的 IP 地址

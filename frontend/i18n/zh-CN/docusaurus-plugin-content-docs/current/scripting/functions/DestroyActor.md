@@ -2,18 +2,18 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: 销毁通过CreateActor创建的演员。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
-销毁通过 CreateActor 创建的演员。
+销毁通过 [CreateActor](CreateActor) 创建的演员。
 
-| 参数    | 说明                                         |
-| ------- | -------------------------------------------- |
-| actorid | 要销毁的演员 ID。该 ID 由 CreateActor 返回。 |
+| 参数    | 说明                                                        |
+| ------- | ----------------------------------------------------------- |
+| actorid | 要销毁的演员 ID。该 ID 由 [CreateActor](CreateActor) 返回。 |
 
 ## 返回值
 
@@ -23,7 +23,7 @@ tags: ["演员"]
 
 ## 示例
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

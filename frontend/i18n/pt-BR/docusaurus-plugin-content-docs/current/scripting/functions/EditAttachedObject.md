@@ -20,7 +20,7 @@ Entra no modo de edição para um objeto anexado a um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,17 +38,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Observações
+## Bom saber
 
 :::tip
 
-Você pode mover a câmera durante a edição pressionando e segurando a barra de espaço (ou W em veículo) e movendo o mouse.
+Você pode mover a câmera durante a edição pressionando e segurando a **barra de espaço** (ou **W** em veículo) e movendo o mouse.
 
 :::
 
 :::warning
 
-Jogadores poderão escalonar objetos para tamanhos muito grandes ou valores negativos. Limites devem ser implementados usando OnPlayerEditAttachedObject para abortar a edição ou limitar os valores de escala.
+Jogadores poderão escalonar objetos para tamanhos muito grandes ou valores negativos. Limites devem ser implementados usando [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject) para abortar a edição ou limitar os valores de escala.
 
 :::
 

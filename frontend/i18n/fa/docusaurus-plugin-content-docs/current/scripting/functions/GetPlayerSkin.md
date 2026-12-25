@@ -15,13 +15,11 @@ tags: ["player"]
 
 ## مقدار بازگشتی
 
-[شناسه اسکین](../resources/skins).
-
-**0** اگر نامعتبر باشد.
+[شناسه اسکین](../resources/skins). **0** اگر نامعتبر باشد.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -37,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## คำอธิบาย
 
-Returns a vehicle's rotation on all axes as a quaternion.
+Returns a vehicle's rotation on all axes as a [quaternion](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation).
 
 | Name      | Description                                                                          |
 | --------- | ------------------------------------------------------------------------------------ |
@@ -19,13 +19,13 @@ Returns a vehicle's rotation on all axes as a quaternion.
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. This means the vehicle specified does not exist.
+**0**: The function failed to execute. This means the vehicle specified does not exist.
 
 The vehicle's rotation is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::note
 

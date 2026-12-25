@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Alterna marcadores de jogador (pontos no radar). Deve ser usado quando o servidor for iniciado (OnGameModeInit). Para outras ocasiões, consulte [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer).
+Alterna marcadores de jogador (pontos no radar). Deve ser usado quando o servidor for iniciado ([OnGameModeInit](../callbacks/OnGameModeInit)). Para outras ocasiões, consulte [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer).
 
 | Nome | Descrição |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Marcadores de jogadores visíveis apenas para jogadores próximos
@@ -35,11 +35,11 @@ public OnGameModeInit()
 | 1 | PLAYER_MARKERS_MODE_GLOBAL |
 | 2 | PLAYER_MARKERS_MODE_STREAMED |
 
-## Notas
+## Bom saber
 
 :::tip
 
-Também é possível definir a cor de um jogador para uma cor que tenha transparência total (sem valor alfa). Isso torna possível mostrar marcadores por jogador.
+Também é possível [definir a cor de um jogador](SetPlayerColor) para uma cor que tenha transparência total (sem valor alfa). Isso torna possível mostrar marcadores por jogador.
 
 :::
 

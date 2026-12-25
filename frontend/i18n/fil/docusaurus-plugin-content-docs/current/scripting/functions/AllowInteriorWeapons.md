@@ -2,16 +2,16 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: I-toggle kung pinapayagan o hindi ang paggamit ng mga armas sa interior.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## Description
 
 I-toggle kung pinapayagan o hindi ang paggamit ng mga armas sa interior.
 
-| Name  | Description                                                                                                                    |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------ |
-| allow | 1 upang paganahin ang mga armas sa mga interior (naka-enable bilang default), 0 upang i-disable ang mga armas sa mga interior. |
+| Name  | Description                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| allow | **1** upang paganahin ang mga armas sa mga interior (naka-enable bilang default), **0** upang i-disable ang mga armas sa mga interior. |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Papayagan nito ang mga armas sa loob ng interior.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

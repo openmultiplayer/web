@@ -21,7 +21,7 @@ Returns the ID of the player being moved toward, or `INVALID_PLAYER_ID` if not m
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcmoving", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the player ID if the NPC is moving using [NPC_MoveToPlayer](NPC_MoveToPlayer)
 - Returns `INVALID_PLAYER_ID` if the NPC is not moving toward any player

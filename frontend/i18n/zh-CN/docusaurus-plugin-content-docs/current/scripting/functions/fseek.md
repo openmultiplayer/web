@@ -2,7 +2,7 @@
 title: fseek
 sidebar_label: fseek
 description: 修改文件指针位置。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
@@ -11,7 +11,7 @@ tags: ["文件管理"]
 
 | 参数                                                | 说明                                         |
 | --------------------------------------------------- | -------------------------------------------- |
-| File:handle                                         | 要操作的文件句柄（由 fopen 返回）。          |
+| File:handle                                         | 要操作的文件句柄（由 [fopen](fopen) 返回）。 |
 | position                                            | 相对于基准位置的偏移量（详见 whence 参数）。 |
 | [seek_whence:whence](../resources/file-seek-whence) | 定位基准点（指定偏移量计算的起始位置）。     |
 
@@ -21,7 +21,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 以"只读"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_read);
 
@@ -49,11 +49,11 @@ else
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-使用无效句柄会导致服务器崩溃！请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取有效文件句柄。
+使用**无效句柄**会导致服务器崩溃！请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取**有效文件句柄**。
 
 :::
 
@@ -71,10 +71,10 @@ else
 - [fblockread](fblockread): 读取数据块
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
-- [fstat](fstat): 获取文件状态信息
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

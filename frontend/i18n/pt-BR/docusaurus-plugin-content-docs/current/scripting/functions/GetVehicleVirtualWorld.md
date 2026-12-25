@@ -20,7 +20,7 @@ O mundo virtual em que o veículo está.
 
 ## Exemplos
 
-```c
+```pawn
 new
 	vehicleWorld = GetVehicleVirtualWorld(vehicleid);
 SetPlayerVirtualWorld(playerid, vehicleWorld);

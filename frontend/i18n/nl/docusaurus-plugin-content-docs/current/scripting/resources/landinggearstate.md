@@ -2,6 +2,7 @@
 title: "Landingsgestel‑status"
 sidebar_label: "Landingsgestel‑status"
 description: Statuswaarden voor landingsgestel.
+tags: ["vehicle", "aircraft", "landing gear"]
 ---
 
 :::note

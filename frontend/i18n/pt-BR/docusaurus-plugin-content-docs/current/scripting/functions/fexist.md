@@ -20,7 +20,7 @@ O número de arquivos que correspondem ao padrão.
 
 ## Exemplos
 
-```c
+```pawn
 // Verifique se "file.txt" existe
 if (fexist("file.txt"))
 {

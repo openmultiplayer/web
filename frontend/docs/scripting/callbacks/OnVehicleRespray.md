@@ -18,13 +18,13 @@ This callback is called when a player exits a mod shop, even if the colors weren
 
 ## Returns
 
-Returning 0 in this callback will deny the colour change. Returning 1 will allow it.
+Returning **0** in this callback will deny the colour change. Returning **1** will allow it.
 
 It is always called first in gamemode so returning 0 there also blocks other filterscripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -34,11 +34,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-This callback is not called by ChangeVehicleColor. Misleadingly, this callback is not called for pay 'n' spray (only modshops).
+- This callback is not called by [ChangeVehicleColor](../functions/ChangeVehicleColor).
+- Misleadingly, this callback is not called for pay 'n' spray (only modshops).
 
 Fix here: https://pastebin.com/G81da7N1
 
@@ -46,7 +47,7 @@ Fix here: https://pastebin.com/G81da7N1
 
 :::warning
 
-Known Bug(s): Previewing a component inside a mod shop might call this callback.
+**Known Bug(s):** Previewing a component inside a mod shop might call this callback.
 
 :::
 

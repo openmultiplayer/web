@@ -2,7 +2,7 @@
 title: SetPlayerHealth
 sidebar_label: SetPlayerHealth
 description: 设置玩家的生命值
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/heal", cmdtext, true))
@@ -41,12 +41,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
 - 当生命值设为 0.0 或负数时，玩家会立即死亡
-- 当生命值低于 10.0 或超过 98303.0 时，生命值条会闪烁
+- 当生命值低于 10.0 或超过 32768.0 时，生命值条会闪烁
 
 :::
 
@@ -58,6 +58,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [GetPlayerHealth](GetPlayerHealth): 获取玩家当前生命值
+- [GetPlayerHealth](GetPlayerHealth): 获取玩家生命值
 - [GetPlayerArmour](GetPlayerArmour): 获取玩家护甲值
 - [SetPlayerArmour](SetPlayerArmour): 设置玩家护甲值

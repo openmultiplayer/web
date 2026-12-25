@@ -12,7 +12,7 @@ Callback này được gọi khi một người chơi vào hoặc ra khỏi cử
 | Tên        | Mô Tả                                                                                |
 | ---------- | ------------------------------------------------------------------------------------ |
 | playerid   | ID của người chơi đã vào hoặc ra khỏi cửa hàng độ xe.                                |
-| enterexit  | 1 nếu người chơi vào hoặc 0 nếu họ ra khỏi cửa hàng độ xe                            |
+| enterexit  | **1** nếu người chơi vào hoặc **0** nếu họ ra khỏi cửa hàng độ xe                    |
 | interiorid | ID của nội thất của cửa hàng độ xe mà người chơi đang vào (hoặc 0 nếu đang ra ngoài) |
 
 ## Trả Về
@@ -21,7 +21,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Nếu enterexit là 0, điều này có nghĩa là họ đang ra ngoài
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::warning
 
-Lỗi Đã Biết: Người chơi va chạm khi họ vào cùng một cửa hàng độ xe.
+**Lỗi Đã Biết:** Người chơi va chạm khi họ vào cùng một cửa hàng độ xe.
 
 :::
 

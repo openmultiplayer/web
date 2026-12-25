@@ -15,11 +15,11 @@ Deze callback wordt aangeroepen wanneer een command wordt verstuurd via de serve
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert het hoofdscript.
+Wordt altijd als eerste aangeroepen in filterscripts; return **1** blokkeert het hoofdscript.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: You typed '/rcon %s'!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,14 +40,14 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
 - De /rcon prefix zit niet in de `cmd` parameter wanneer een speler een command typt.
 - Als je hier `print` gebruikt, gaat het bericht naar zowel de speler die het command intypte als de serverlog.
 - Deze callback wordt niet aangeroepen als de speler niet is ingelogd als RCON admin.
-- Wanneer een speler /rcon login gebruikt om in te loggen, wordt deze callback niet aangeroepen; in plaats daarvan wordt OnRconLoginAttempt aangeroepen. Zodra je bent ingelogd als RCON admin, triggert elk volgend command deze callback.
+- Wanneer een speler `/rcon login` gebruikt om in te loggen, wordt deze callback niet aangeroepen; in plaats daarvan wordt [OnRconLoginAttempt](OnRconLoginAttempt) aangeroepen. Zodra je bent ingelogd als RCON admin, triggert elk volgend command deze callback.
 
 :::
 

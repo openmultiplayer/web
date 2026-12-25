@@ -8,11 +8,11 @@ tags: ["math", "floating-point"]
 
 ## Descrição
 
-Obtenha o cosseno de um determinado ângulo. O ângulo de entrada pode estar em radianos, graus ou graus.
+Obtenha o [cosseno](https://en.wikipedia.org/wiki/Sine_and_cosine) de um determinado ângulo. O ângulo de entrada pode estar em radianos, graus ou graus.
 
-| Nome | Descrição |
-| -------------- | --------------------------------------------------------------------------------------------------- |
-| Float:value | O ângulo a partir do qual obter o cosseno.                                                             |
+| Nome           | Descrição                                                                                                |
+| -------------- | -------------------------------------------------------------------------------------------------------- |
+| Float:value    | O ângulo a partir do qual obter o cosseno.                                                               |
 | anglemode:mode | O [modo de ângulo](../resources/anglemodes) a ser usado, dependendo do valor inserido. (padrão: radiano) |
 
 ## Retornos
@@ -21,7 +21,7 @@ O cosseno do valor inserido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The cosine from 90° is %.0f", floatcos(90.0, degrees));
@@ -29,11 +29,12 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-GTA/SA-MP usam graus para ângulos na maioria das circunstâncias, por exemplo [GetPlayerFacingAngle](GetPlayerFacingAngle). Portanto, é mais provável que você queira usar o modo de ângulo 'graus', não radianos. Observe também que os ângulos em GTA são no sentido anti-horário; 270° é Leste e 90° é Oeste. O Sul ainda é 180° e o Norte ainda é 0°/360°.
+- GTA/SA-MP usam **graus** para ângulos na maioria das circunstâncias, por exemplo [GetPlayerFacingAngle](GetPlayerFacingAngle). Portanto, é mais provável que você queira usar o modo de ângulo '**degrees**', _não_ radianos.
+- Observe também que os ângulos em GTA são no sentido anti-horário; 270° é Leste e 90° é Oeste. O Sul ainda é 180° e o Norte ainda é 0°/360°.
 
 :::
 

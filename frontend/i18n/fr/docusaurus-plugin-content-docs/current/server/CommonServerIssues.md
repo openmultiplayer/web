@@ -1,5 +1,6 @@
 ---
 title: Problèmes courants
+tags: ["server", "troubleshooting"]
 ---
 
 ## Le serveur plante instantanément au démarrage

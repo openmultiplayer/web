@@ -17,14 +17,14 @@ Puts a player in a vehicle.
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The player or vehicle don't exist.
+**0**: The function failed to execute. The player or vehicle don't exist.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerEnterVehicle(playerid,vehicleid,ispassanger)
+```pawn
+public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
     return 1;
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid,vehicleid,ispassanger)
 4+ - Passenger seats (coach etc.)
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

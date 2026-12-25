@@ -2,21 +2,25 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: 获取当前服务器的全局重力值。
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## 描述
 
-获取当前服务器的全局重力值。
+获取当前服务器的全局[重力](SetGravity)值。
+
+## 返回值
+
+当前设置的重力值（浮点数）。
 
 ## 示例代码
 
 **SA-MP 服务器示例：**
 
-```c
+```pawn
 #include <a_samp>
 
-#if !defined GetGravity
+#if !defined GetGravity
     native Float:GetGravity();
 #endif
 
@@ -29,7 +33,7 @@ public OnGameModeInit()
 
 **open.mp 服务器示例：**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnGameModeInit()
@@ -39,7 +43,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 

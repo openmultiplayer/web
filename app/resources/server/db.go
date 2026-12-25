@@ -53,7 +53,7 @@ func (s *DB) Upsert(ctx context.Context, e All) error {
 
 	svr, err = s.client.Server.
 		FindUnique(db.Server.IP.Equals(e.IP)).
-		Update(
+		Update(append([]db.ServerSetParam{
 			db.Server.IP.Set(e.IP),
 			db.Server.Hn.Set(e.Core.Hostname),
 			db.Server.Pc.Set(db.BigInt(e.Core.Players)),
@@ -68,7 +68,7 @@ func (s *DB) Upsert(ctx context.Context, e All) error {
 			db.Server.Banner.SetOptional(e.Banner),
 			db.Server.Active.Set(e.Active),
 			db.Server.LastActive.Set(time.Now()),
-		).Exec(ctx)
+		}, extraParams(e.Extra)...)...).Exec(ctx)
 	if errors.Is(err, db.ErrNotFound) {
 		if !e.Active {
 			// don't store inactive servers that don't exist.
@@ -84,12 +84,14 @@ func (s *DB) Upsert(ctx context.Context, e All) error {
 				db.Server.Pa.Set(e.Core.Password),
 				db.Server.Vn.Set(e.Core.Version),
 				db.Server.Active.Set(e.Active),
-				db.Server.Omp.Set(e.Core.IsOmp),
-				db.Server.Pending.Set(true),
-				db.Server.Domain.SetOptional(e.Domain),
-				db.Server.Description.SetOptional(e.Description),
-				db.Server.Banner.SetOptional(e.Banner),
-				db.Server.LastActive.Set(time.Now()),
+				append([]db.ServerSetParam{
+					db.Server.Omp.Set(e.Core.IsOmp),
+					db.Server.Pending.Set(true),
+					db.Server.Domain.SetOptional(e.Domain),
+					db.Server.Description.SetOptional(e.Description),
+					db.Server.Banner.SetOptional(e.Banner),
+					db.Server.LastActive.Set(time.Now()),
+				}, extraParams(e.Extra)...)...,
 			).Exec(ctx); err != nil {
 				return errors.Wrapf(err, "failed to create '%v'", e)
 			}
@@ -119,6 +121,26 @@ func (s *DB) Upsert(ctx context.Context, e All) error {
 	}
 
 	return nil
+}
+
+// extraParams writes the open.mp extra info when this query got it. Without it
+// (a SA-MP server, or the extra query failed) the stored values are left alone.
+func extraParams(extra *Extra) []db.ServerSetParam {
+	if extra == nil {
+		return nil
+	}
+	optional := func(value string) *string {
+		if value == "" {
+			return nil
+		}
+		return &value
+	}
+	return []db.ServerSetParam{
+		db.Server.Discord.SetOptional(optional(extra.Discord)),
+		db.Server.BannerLight.SetOptional(optional(extra.BannerLight)),
+		db.Server.BannerDark.SetOptional(optional(extra.BannerDark)),
+		db.Server.Logo.SetOptional(optional(extra.Logo)),
+	}
 }
 
 func (s *DB) GetByID(ctx context.Context, id string) (*All, error) {

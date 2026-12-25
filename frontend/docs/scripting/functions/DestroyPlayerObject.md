@@ -9,10 +9,10 @@ tags: ["player", "object", "playerobject"]
 
 Destroy a player-object created using [CreatePlayerObject](CreatePlayerObject).
 
-| Name     | Description                                                             |
-| -------- | ----------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-object to destroy.                    |
-| objectid | The ID of the player-object to destroy. Returned by CreatePlayerObject. |
+| Name     | Description                                                                                   |
+| -------- | --------------------------------------------------------------------------------------------- |
+| playerid | The ID of the player whose player-object to destroy.                                          |
+| objectid | The ID of the player-object to destroy. Returned by [CreatePlayerObject](CreatePlayerObject). |
 
 ## Returns
 
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

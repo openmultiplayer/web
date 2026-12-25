@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 SetVehicleVirtualWorld(GetPlayerVehicleID(playerid), 10);
 SetPlayerVirtualWorld(playerid, 10);
 ```

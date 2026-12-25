@@ -21,7 +21,7 @@ Obtém o texto do rótulo de texto 3D do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new text[16];

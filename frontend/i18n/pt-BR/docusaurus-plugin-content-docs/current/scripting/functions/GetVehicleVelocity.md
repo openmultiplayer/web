@@ -14,8 +14,8 @@ Obtenha a velocidade de um veículo nos eixos X, Y e Z.
 | --------- | ------------------------------------------------------------------------------------ |
 | vehicleid | O ID do veículo cuja velocidade será obtida.                                        |
 | &Float:x | Uma variável float na qual armazenar a velocidade X do veículo, passada por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar a velocidade Y do veículo, passada por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar a velocidade Z do veículo, passada por referência. |
+| &Float:y | Uma variável float na qual armazenar a velocidade Y do veículo, passada por referência. |
+| &Float:z | Uma variável float na qual armazenar a velocidade Z do veículo, passada por referência. |
 
 ## Retornos
 
@@ -23,11 +23,11 @@ Obtenha a velocidade de um veículo nos eixos X, Y e Z.
 
 **false** - Falha na execução da função. Isso significa que o veículo especificado não existe.
 
-A velocidade do veículo é armazenada nas variáveis ​​especificadas.
+A velocidade do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/GetMyCarVelocity", cmdtext))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: This callback is called when a player selects an object after SelectObject has been used.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## คำอธิบาย
@@ -21,15 +21,15 @@ This callback is called when a player selects an object after SelectObject has b
 
 ## ส่งคืน
 
-1 - Will prevent other scripts from receiving this callback.
+**1** - Will prevent other scripts from receiving this callback.
 
-0 - Indicates that this callback will be passed to the next script.
+**0** - Indicates that this callback will be passed to the next script.
 
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

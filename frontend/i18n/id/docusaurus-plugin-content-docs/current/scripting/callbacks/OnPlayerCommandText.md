@@ -16,14 +16,14 @@ Callback ini akan terpanggil ketika pemain memasukkan perintah kedalam chat wind
 
 ## Returns
 
-Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai 1 akan melarang filterscript lain untuk melihatnya.
+Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai **1** akan melarang filterscript lain untuk melihatnya.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if(!strcmp(cmdtext, "/help", true))
+    if (!strcmp(cmdtext, "/help", true))
     {
         SendClientMessage(playerid, -1, "SERVER: Ini adalah perintah /help");
         return 1;
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

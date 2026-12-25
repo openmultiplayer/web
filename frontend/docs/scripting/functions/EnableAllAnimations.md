@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableAllAnimations(true);
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

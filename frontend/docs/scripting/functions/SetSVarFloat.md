@@ -24,7 +24,7 @@ Set a float server variable.
 
 ## Examples
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 

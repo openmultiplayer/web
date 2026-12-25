@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitPlayerMarkerRadius(100.0);

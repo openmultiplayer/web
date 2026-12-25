@@ -1,25 +1,26 @@
 ---
 title: "Keywords: Operators"
 sidebar_label: "Keywords: Operators"
+tags: ["pawn", "language"]
 ---
 
 ## `char`
 
 ibabalik ng char ang bilang ng mga cell na kinakailangan upang hawakan ang ibinigay na bilang ng mga character sa isang naka-pack na string. I.e. ang bilang ng mga 4-byte na cell na kinakailangan upang humawak ng isang naibigay na bilang ng mga byte. Halimbawa:
 
-```c
+```pawn
 4 char
 ```
 
 Returns 1.
 
-```c
+```pawn
 3 char
 ```
 
 Returns 1 (Hindi pwedeng 3/4 ang variable).
 
-```c
+```pawn
 256 char
 ```
 
@@ -27,7 +28,7 @@ Returns 64 (256 divided by 4).
 
 Ito ay karaniwang ginagamit sa mga variable na deklarasyon.
 
-```c
+```pawn
 new
     someVar[40 char];
 ```
@@ -40,7 +41,7 @@ Para sa karagdagang impormasyon sa naka-pack na mga string basahin ang pawn-lang
 
 Sinusuri kung mayroong isang simbolo. Karaniwang ginagamit sa #if statements:
 
-```c
+```pawn
 new
     someVar = 5;
 #if defined someVar
@@ -52,7 +53,7 @@ new
 
 Karamihan sa mga karaniwang ginagamit ito upang suriin kung ang isang tumutukoy ay tinukoy at makabuo ng code nang naaayon:
 
-```c
+```pawn
 #define FILTERSCRIPT
 
 #if defined FILTERSCRIPT
@@ -76,7 +77,7 @@ public OnGameModeInit()
 
 Ibinabalik ang laki sa ELEMENTS ng isang array:
 
-```c
+```pawn
 new
     someVar[10];
 printf("%d", sizeof (someVar));
@@ -84,13 +85,13 @@ printf("%d", sizeof (someVar));
 
 Output:
 
-```c
+```pawn
 10
 ```
 
 At:
 
-```c
+```pawn
 new
     someVar[2][10];
 printf("%d %d", sizeof (someVar), sizeof (someVar[]));
@@ -98,7 +99,7 @@ printf("%d %d", sizeof (someVar), sizeof (someVar[]));
 
 Gives:
 
-```c
+```pawn
 2 10
 ```
 
@@ -110,7 +111,7 @@ Muli ito ay nauugnay sa PAWN autonoma code at sa gayon ay hindi saklaw dito.
 
 Nagbabalik ito ng isang numero na kumakatawan sa tag ng isang variable:
 
-```c
+```pawn
 new
     someVar,
     Float:someFloat;
@@ -119,19 +120,19 @@ printf("%d %d", tagof (someVar), tagof (someFloat));
 
 Gives:
 
-```c
+```pawn
 -./,),(-*,( -1073741820
 ```
 
 Alin ang isang bahagyang bug ngunit karaniwang nangangahulugang:
 
-```c
+```pawn
 0x80000000 0xC0000004
 ```
 
 Upang suriin, halimbawa, kung ang isang variable ay isang float (na may tag na 'Float:'):
 
-```c
+```pawn
 new Float: fValue = 6.9;
 
 new tag = tagof (fValue);

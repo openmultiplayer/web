@@ -11,7 +11,7 @@ Uses standard player walking animation (animation of the CJ skin) instead of cus
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims();
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

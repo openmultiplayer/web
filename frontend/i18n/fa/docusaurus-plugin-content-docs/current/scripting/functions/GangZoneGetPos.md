@@ -25,7 +25,7 @@ tags: ["player", "gangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()

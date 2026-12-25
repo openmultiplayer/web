@@ -16,11 +16,13 @@ Haal de rotatie op waar de speler naartoe kijkt.
 
 ## Retourneert
 
-**true** bij succes, **false** als de speler niet bestaat. De rotatie wordt in de variabele opgeslagen.
+**true** bij succes, **false** als de speler niet bestaat.
+
+De rotatie wordt in de variabele opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/angle", true))
@@ -35,10 +37,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - In voertuigen is de teruggegeven rotatie vaak onjuist; gebruik [GetVehicleZAngle](GetVehicleZAngle).
-- Hoeken zijn in GTA:SA gespiegeld: 90° is West (i.p.v. Oost). Converteer met `360 - angle`.
+- Hoeken zijn in GTA:SA gespiegeld: 90° is _West_ (i.p.v. _Oost_). Converteer met `360 - angle`.
 
 ## Gerelateerd
 

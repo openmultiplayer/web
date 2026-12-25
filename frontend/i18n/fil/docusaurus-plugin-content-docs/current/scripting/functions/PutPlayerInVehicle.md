@@ -17,13 +17,13 @@ Inilalagay ang isang manlalaro sa isang sasakyan.
 
 ## Returns
 
-1: Matagumpay na naisakatuparan ang function.
+**1**: Matagumpay na naisakatuparan ang function.
 
-0: Nabigong maisagawa ang function. Ang manlalaro o sasakyan ay wala.
+**0**: Nabigong maisagawa ang function. Ang manlalaro o sasakyan ay wala.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,17 +39,17 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 4+ - Passenger seats (coach etc.)
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::tip
 
-- Maaari mong gamitin ang GetPlayerVehicleSeat sa isang loop upang tingnan kung ang isang upuan ay inookupahan ng sinumang manlalaro.
+Maaari mong gamitin ang [GetPlayerVehicleSeat](GetPlayerVehicleSeat) sa isang loop upang tingnan kung ang isang upuan ay inookupahan ng sinumang manlalaro.
 
 :::
 
 :::warning
 
-- Kung ang upuan ay hindi wasto o kinuha, ay magdudulot ng pag-crash kapag LUMABAS sila sa sasakyan.
+Kung ang upuan ay hindi wasto o kinuha, ay magdudulot ng pag-crash kapag LUMABAS sila sa sasakyan.
 
 :::
 

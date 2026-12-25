@@ -19,7 +19,7 @@ Ova funkcija ne vraća nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/cancelselect", true))
@@ -32,11 +32,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-\*Ova funkcija poziva OnPlayerClickTextDraw sa INVALID_TEXT_DRAW (65535). Korištenje ove funkcije unutar OnPlayerClickTextDraw bez zahvatanja ovog slučaja izazvati će to da će klijenti ući u beskonačnu petlju.
+Ova funkcija poziva [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw) sa INVALID_TEXT_DRAW (65535). Korištenje ove funkcije unutar OnPlayerClickTextDraw bez zahvatanja ovog slučaja izazvati će to da će klijenti ući u beskonačnu petlju.
 
 :::
 

@@ -22,7 +22,7 @@ Obtenha um caminho de modelo personalizado.
 
 ## Exemplos
 
-```c
+```pawn
 new
     modelid = -2000,
     dffPath[64],

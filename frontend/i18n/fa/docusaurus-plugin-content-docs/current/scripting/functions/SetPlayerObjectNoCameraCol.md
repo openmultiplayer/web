@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -37,7 +37,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

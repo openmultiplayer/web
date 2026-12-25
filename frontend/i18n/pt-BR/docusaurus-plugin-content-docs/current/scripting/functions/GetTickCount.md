@@ -14,7 +14,7 @@ Retorna um valor que aumenta a cada milissegundo, deve ser usado para comparar d
 
 Permitir que um jogador chame um comando apenas uma vez a cada dez segundos (10.000 milissegundos):
 
-```c
+```pawn
 static gLastCommandUse[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -36,13 +36,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
 A diferença nos valores que `GetTickCount` pode manipular é limitada a pouco menos de 25 dias (2147483647 milissegundos). Contanto que os eventos que estão sendo comparados sejam inferiores a esse valor, esta função funciona perfeitamente com uma pequena ressalva. Devido ao estouro de número inteiro, o código a seguir pode não funcionar:
 
-```c
+```pawn
 new start = GetTickCount();
 // Código longo.
 new end = GetTickCount();
@@ -53,7 +53,7 @@ if (start + 2000 > end)
 ```
 Se `start` for muito alto, esse código será contornado e poderá fazer com que a verificação seja aprovada erroneamente. Porém, resolver isso é muito simples:
 
-```c
+```pawn
 new start = GetTickCount();
 // Código longo.
 new end = GetTickCount();

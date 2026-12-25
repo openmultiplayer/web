@@ -25,7 +25,7 @@ Verifique se a gangzone do jogador é válida.
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id da gangzone
 // para que possamos usá-lo em todo o script
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 public OnPlayerSpawn(playerid)
 {
     // Verifique se esta gangzone existe
-    if(IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
+    if (IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
     {
         PlayerGangZoneDestroy(playerid, gGangZoneID[playerid]);
         gGangZoneID[playerid] = INVALID_GANG_ZONE;

@@ -13,7 +13,7 @@ The ban will be IP-based, and be saved in the **bans.json** file in the server's
 
 [BanEx](BanEx) can be used to give a reason for the ban.
 
-IP bans can be added/removed using the RCON `banip` and `unbanip` commands ([SendRconCommand](SendRconCommand)).
+IP bans can be added/removed using the [RCON](../../server/RemoteConsole) `banip` and `unbanip` commands ([SendRconCommand](SendRconCommand)).
 
 | Name     | Description                  |
 | -------- | ---------------------------- |
@@ -23,17 +23,17 @@ IP bans can be added/removed using the RCON `banip` and `unbanip` commands ([Sen
 
 This function does not return any specific values.
 
-## Notes
+## Good to know
 
 :::warning
 
-Any action taken directly before Ban() (such as sending a message with [SendClientMessage](SendClientMessage)) will not reach the player. A timer must be used to delay the ban.
+Any action taken directly before Ban (such as sending a message with [SendClientMessage](SendClientMessage)) will not reach the player. A timer must be used to delay the ban.
 
 :::
 
 ## Examples
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay needs only to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

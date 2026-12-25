@@ -16,14 +16,14 @@ Obtém a rotação e o zoom de um player-textdraw de visualização de modelo 3D
 | ----------------- | ------------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                           |
 | PlayerText:textid | O ID do player-textdraw para obter rotação e zoom.                      |
-| &Float:rotationX | Uma variável flutuante na qual armazenar a coordenada de rotaçãoX, passada por referência. |
-| &Float:rotationY | Uma variável flutuante na qual armazenar a coordenada de rotaçãoY, passada por referência. |
-| &Float:rotationZ | Uma variável flutuante na qual armazenar a coordenada de rotaçãoZ, passada por referência. |
-| &Float:zoom | Uma variável flutuante na qual armazenar o valor de zoom, passada por referência.           |
+| &Float:rotationX | Uma variável float na qual armazenar a coordenada de rotaçãoX, passada por referência. |
+| &Float:rotationY | Uma variável float na qual armazenar a coordenada de rotaçãoY, passada por referência. |
+| &Float:rotationZ | Uma variável float na qual armazenar a coordenada de rotaçãoZ, passada por referência. |
+| &Float:zoom | Uma variável float na qual armazenar o valor de zoom, passada por referência.           |
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -48,9 +48,9 @@ public OnPlayerConnect(playerid)
 ```
 ## Funções Relacionadas
 
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto do jogador 3D.
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um player-textdraw.
 - [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o modelo de visualização 3D de um textdraw do jogador.
-- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização de desenho de texto do jogador 3D.
+- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização 3D de um player-textdraw.
 
 ## Callbacks Relacionadas
 

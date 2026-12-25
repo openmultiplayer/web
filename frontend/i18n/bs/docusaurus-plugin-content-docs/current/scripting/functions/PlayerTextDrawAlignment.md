@@ -13,7 +13,7 @@ Postavlja poravnanje teksta player-textdrawa.
 | --------- | --------------------------------------------------------- |
 | playerid  | ID igrača čijem se player-textdrawu postavlja poravnanje. |
 | Text:text | ID player-textdrawa za postaviti poravnanje.              |
-| alignment | 1-lijevo 2-centrirano 3-desno                             |
+| alignment | **1**-lijevo **2**-centrirano **3**-desno                 |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -32,11 +32,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Za poravnanje 2 (u sredini) vrijednosti x i y TextSize moraju se zamijeniti, pogledajte bilješke na PlayerTextDrawTextSize.
+Za poravnanje 2 (u sredini) vrijednosti x i y TextSize moraju se zamijeniti, pogledajte bilješke na [PlayerTextDrawTextSize](PlayerTextDrawTextSize).
 
 :::
 

@@ -21,9 +21,9 @@ tags: ["vehicle"]
 
 ## Returns
 
-1 - سيمنع ال(الغيم مود¹) من تلقي هذا الكالباك
+**1** - سيمنع ال(الغيم مود¹) من تلقي هذا الكالباك
 
-0 - يشير إلى أنه سيتم تمرير هذا الكال باك إلى ال(الغيم مود¹) القادم
+**0** - يشير إلى أنه سيتم تمرير هذا الكال باك إلى ال(الغيم مود¹) القادم
 
 ¹الغيم مود = gamemode
 
@@ -33,7 +33,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -50,7 +50,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
     
-## Notes
+## من المفيد معرفته
 
 :::note
 

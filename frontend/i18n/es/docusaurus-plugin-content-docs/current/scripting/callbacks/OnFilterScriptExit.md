@@ -1,7 +1,7 @@
 ---
 title: OnFilterScriptExit
 description: Este callback se llama cuando termina la ejecución de un filterscript.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Descripción
@@ -10,7 +10,7 @@ Este callback se llama cuando termina la ejecución de un filterscript. Sólo se
 
 ## Ejemplos
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

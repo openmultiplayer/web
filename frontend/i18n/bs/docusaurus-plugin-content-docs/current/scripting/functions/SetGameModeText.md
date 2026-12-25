@@ -2,7 +2,7 @@
 title: SetGameModeText
 sidebar_label: SetGameModeText
 description: Postavi ime gamemode-a, koje se pojavljuje u pretraživaču servera (server listi).
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetGameModeText("dDOT-GM v1.0");

@@ -22,7 +22,7 @@ Returns the default clip size, or -1 on error.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponactualclipsize", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the original game clip size for the weapon
 - This is different from custom clip sizes set with `NPC_SetWeaponClipSize`

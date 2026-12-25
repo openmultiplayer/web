@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Callback นี้ถูกเรียกเมื่อวัตถุถูกย้ายหลังจาก MoveObject (เมื่อมันหยุดเคลื่อนย้าย)
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ Callback นี้ถูกเรียกเมื่อวัตถุถู�
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("วัตถุ %d ถูกย้ายสำเร็จแล้ว", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

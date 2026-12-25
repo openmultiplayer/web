@@ -2,22 +2,22 @@
 title: NPC_AddPointToPath
 sidebar_label: NPC_AddPointToPath
 description: 向 NPC 路径添加路径点。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 向 NPC 路径添加一个路径点。
 
-| 参数      | 说明                     |
-| --------- | ------------------------ |
-| pathid    | 要添加路径点的路径 ID    |
-| x         | 路径点的 X 坐标          |
-| y         | 路径点的 Y 坐标          |
-| z         | 路径点的 Z 坐标          |
-| stopRange | 认为到达该点时的距离阈值 |
+| 参数            | 说明                     |
+| --------------- | ------------------------ |
+| pathid          | 要添加路径点的路径 ID    |
+| Float:x         | 路径点的 X 坐标          |
+| Float:y         | 路径点的 Y 坐标          |
+| Float:z         | 路径点的 Z 坐标          |
+| Float:stopRange | 认为到达该点时的距离阈值 |
 
 ## 返回值
 
@@ -25,7 +25,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/addpatrolpos", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## 注意事项
+## 值得了解
 
 - 路径点按顺序添加以形成路径路线
 - `stopRange` 参数定义 NPC 需要距离点多近才能移动到下一个点
@@ -59,13 +59,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 相关函数
 
 - [NPC_CreatePath](NPC_CreatePath): 创建新路径
-- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径中移除路径点
-- [NPC_GetPathPoint](NPC_GetPathPoint): 获取特定点的详细信息
+- [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
+- [NPC_GetPathPoint](NPC_GetPathPoint): 获取路径中特定点的信息
 - [NPC_MoveByPath](NPC_MoveByPath): 使 NPC 沿路径移动
-- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的路径点数量
+- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 
 ## 相关回调
 
 - [OnNPCFinishMovePathPoint](../callbacks/OnNPCFinishMovePathPoint): NPC 到达每个路径点时调用
-- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成沿路径移动时调用
-- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成任何移动时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

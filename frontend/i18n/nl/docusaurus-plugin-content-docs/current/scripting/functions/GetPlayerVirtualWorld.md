@@ -19,7 +19,7 @@ De virtual world‑ID waarin de speler zich bevindt.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/world", true))
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 Virtual worlds zijn niet hetzelfde als interiors.
 

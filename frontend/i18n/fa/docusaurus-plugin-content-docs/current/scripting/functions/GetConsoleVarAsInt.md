@@ -2,7 +2,7 @@
 title: GetConsoleVarAsInt
 sidebar_label: GetConsoleVarAsInt
 description: مقدار عددی یک متغیر کنسول را دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## توضیحات
@@ -19,12 +19,12 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 new serverPort = GetConsoleVarAsInt("network.port");
 printf("Server Port: %i", serverPort);
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

@@ -14,7 +14,7 @@ Obtém o playerid mais alto atualmente em uso no servidor. Observe que em SA:MP 
 
 ## Exemplos
 
-```c
+```pawn
 FreezeAll()
 {
     // observe que atribuímos o valor de retorno a uma nova variável (j) para evitar chamar a função a cada iteração

@@ -23,7 +23,7 @@ Retorna `true` se NPC for transmitido para o jogador, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkstreamedin", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - NPCs só são transmitidos quando estão dentro da distância de transmissão do jogador
 - A transmissão depende da distância e da correspondência entre o interior e o mundo virtual

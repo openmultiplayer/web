@@ -2,7 +2,7 @@
 title: IsValidObject
 sidebar_label: IsValidObject
 description: Checks if an object with the ID provided exists.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -15,20 +15,20 @@ Checks if an object with the ID provided exists.
 
 ## ส่งคืน
 
-1: The object exists.
+**1**: The object exists.
 
-0: The object does not exist.
+**0**: The object does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsValidObject(objectid))
 {
 	DestroyObject(objectid);
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

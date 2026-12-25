@@ -2,7 +2,7 @@
 title: NPC 常量
 sidebar_label: NPC 常量
 description: NPC 函数和回调中使用的常量。
-tags: ["npc", "常量"]
+tags: ["npc", "constants"]
 ---
 
 本页面列出了 open.mp 中所有 NPC 函数特有的常量。
@@ -34,7 +34,7 @@ tags: ["npc", "常量"]
 | 1   | NPC_MOVE_TYPE_WALK    | NPC 步行前往目标                       |
 | 2   | NPC_MOVE_TYPE_JOG     | NPC 慢跑前往目标（大多数函数的默认值） |
 | 3   | NPC_MOVE_TYPE_SPRINT  | NPC 冲刺前往目标                       |
-| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（车辆移动）           |
+| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（载具移动）           |
 | 5   | NPC_MOVE_TYPE_AUTO    | 自动移动类型                           |
 
 ## 移动速度
@@ -58,7 +58,7 @@ tags: ["npc", "常量"]
 | 1   | NPC_ENTITY_CHECK_PLAYER       | 检查与玩家的碰撞             |
 | 2   | NPC_ENTITY_CHECK_NPC          | 检查与其他 NPC 的碰撞        |
 | 4   | NPC_ENTITY_CHECK_ACTOR        | 检查与演员的碰撞             |
-| 8   | NPC_ENTITY_CHECK_VEHICLE      | 检查与车辆的碰撞             |
+| 8   | NPC_ENTITY_CHECK_VEHICLE      | 检查与载具的碰撞             |
 | 16  | NPC_ENTITY_CHECK_OBJECT       | 检查与物体的碰撞             |
 | 32  | NPC_ENTITY_CHECK_POBJECT_ORIG | 检查与玩家物体的碰撞（原始） |
 | 64  | NPC_ENTITY_CHECK_POBJECT_TARG | 检查与玩家物体的碰撞（目标） |
@@ -78,7 +78,7 @@ tags: ["npc", "常量"]
 
 ### 移动类型
 
-```c
+```pawn
 // 让 NPC 缓慢步行
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK);
 
@@ -97,7 +97,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_AUTO);
 
 ### 移动速度
 
-```c
+```pawn
 // 使用自动速度
 NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_WALK, NPC_MOVE_SPEED_AUTO);
 
@@ -113,7 +113,7 @@ NPC_Move(npcid, x, y, z, NPC_MOVE_TYPE_SPRINT, NPC_MOVE_SPEED_SPRINT);
 
 ### 实体检查标志
 
-```c
+```pawn
 // 瞄准时不进行碰撞检查
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_NONE);
 
@@ -123,7 +123,7 @@ NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_ALL)
 // 仅检查与玩家的碰撞
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_PLAYER);
 
-// 检查与玩家和车辆的碰撞
+// 检查与玩家和载具的碰撞
 NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6,
          NPC_ENTITY_CHECK_PLAYER | NPC_ENTITY_CHECK_VEHICLE);
 
@@ -133,7 +133,7 @@ NPC_AimAt(npcid, x, y, z, true, 1000, true, 0.0, 0.0, 0.6, NPC_ENTITY_CHECK_OBJE
 
 ### 子弹命中类型
 
-```c
+```pawn
 // 向特定位置射击（无目标）
 NPC_Shoot(npcid, WEAPON_SNIPER, INVALID_PLAYER_ID, BULLET_HIT_TYPE_NONE,
          x, y, z, 0.0, 0.0, 0.0, false);
@@ -145,7 +145,7 @@ NPC_Shoot(npcid, WEAPON_M4, playerid, BULLET_HIT_TYPE_PLAYER,
 
 ### 无效常量
 
-```c
+```pawn
 // 检查 NPC ID 是否有效
 new npcid = NPC_Create("Bot");
 if (npcid != INVALID_NPC_ID)
@@ -168,7 +168,7 @@ NPC_Kill(npcid, INVALID_PLAYER_ID, REASON_SUICIDE);
 
 ### 限制
 
-```c
+```pawn
 // 遍历所有可能的 NPC
 for (new i = 0; i < MAX_NPCS; i++)
 {
@@ -193,4 +193,4 @@ for (new i = 0; i < NPC_MAX_NODES; i++)
 
 - [武器常量](constants#武器常量) - 用于 NPC 的武器 ID
 - [玩家状态](playerstates) - 可能适用于 NPC 的玩家状态常量
-- [车辆 ID](vehicleid) - NPC 车辆函数中使用的车辆模型 ID
+- [载具 ID](vehicleid) - NPC 载具函数中使用的载具模型 ID

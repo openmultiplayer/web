@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerUsingOfficialClient(playerid) == 0)

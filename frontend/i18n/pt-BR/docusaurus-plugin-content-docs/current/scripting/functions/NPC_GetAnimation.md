@@ -15,12 +15,12 @@ Obtém os dados de animação atuais de um NPC.
 | Nome | Descrição |
 | ------------ | ----------------------------------------- |
 | npcid | O ID do NPC |
-| &animationId | Variável para armazenar a animação ID |
-| &delta | Variável para armazenar a velocidade da animação |
-| &loop | Variável para armazenar se a animação faz loop |
-| &lockX | Variável para armazenar o estado de bloqueio do eixo X |
-| &lockY | Variável para armazenar o estado de bloqueio do eixo Y |
-| &freeze | Variável para armazenar o estado de congelamento no final |
+| &animationId | Variável para armazenar o ID da animação |
+| &Float:delta | Variável para armazenar a velocidade da animação |
+| &bool:loop | Variável para armazenar se a animação faz loop |
+| &bool:lockX | Variável para armazenar o estado de bloqueio do eixo X |
+| &bool:lockY | Variável para armazenar o estado de bloqueio do eixo Y |
+| &bool:freeze | Variável para armazenar o estado de congelamento no final |
 | &time | Variável para armazenar o tempo de animação |
 
 ## Retornos
@@ -29,7 +29,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/getanim", true))
@@ -53,11 +53,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Isso não retornará dados se usado com [NPC_SetAnimation](NPC_SetAnimation)
 - Todos os parâmetros exceto npcid são passados por referência e serão modificados
-- Se NPC não tiver animação ativa, AnimationId será 0
+- Se NPC não tiver animação ativa, animationId será 0
 
 ## Funções Relacionadas
 

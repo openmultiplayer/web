@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Bu fonksiyon, RCON oturumu açmış oyuncu RCON komutu kullandığında çağrılır.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Açıklama
@@ -15,11 +15,11 @@ Bu fonksiyon, RCON oturumu açmış oyuncu RCON komutu kullandığında çağrı
 
 ## Çalışınca Verilen Sonuçlar
 
-Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle 1 döndürmek oyun modunun görmesini engeller.
+Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle **1** döndürmek oyun modunun görmesini engeller.
 
 ## Örnek
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: '/rcon %s' komutu girildi!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "merhaba", true))
@@ -40,14 +40,14 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
 - Bir oyuncu bir komut yazdığında "/rcon" "cmd" ye dahil edilmez.
 - Burada "print" işlevini kullanırsanız, hem oyun içinde komutu yazan oyuncuya hem de günlüğe bir mesaj gönderir.
 - Bu fonksiyon, oyuncu RCON yöneticisi olarak oturum açmadığında çağrılmaz.
-- Oyuncu RCON yöneticisi olarak oturum açmadığında ve /rcon login kullandığında, bu fonksiyon çağrılmaz ve onun yerine OnRconLoginAttempt çağrılır. Ancak, oyuncu RCON yöneticisi olarak oturum açtığında, bu komutun kullanılması bu fonksiyonu çağıracaktır.
+- Oyuncu RCON yöneticisi olarak oturum açmadığında ve `/rcon login` kullandığında, bu fonksiyon çağrılmaz ve onun yerine [OnRconLoginAttempt](OnRconLoginAttempt) çağrılır. Ancak, oyuncu RCON yöneticisi olarak oturum açtığında, bu komutun kullanılması bu fonksiyonu çağıracaktır.
 
 :::
 

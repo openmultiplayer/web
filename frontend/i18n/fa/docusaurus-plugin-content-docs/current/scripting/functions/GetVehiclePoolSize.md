@@ -13,11 +13,11 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 RepairAllVehicles()
 {
     // vehicleids start at 1
-    for(new i = 1, j = GetVehiclePoolSize(); i <= j; i++)
+    for (new i = 1, j = GetVehiclePoolSize(); i <= j; i++)
     {
         RepairVehicle(i);
     }

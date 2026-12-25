@@ -19,7 +19,7 @@ Número de linhas no resultado.
 
 ## Exemplo
 
-```c
+```pawn
 // examples.inc
 
 Examples_ListNames(DB:dbConnectionHandle)
@@ -44,7 +44,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <examples>
@@ -78,7 +78,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 ## Funções Relacionadas
 

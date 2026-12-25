@@ -7,7 +7,7 @@ tags: ["menu"]
 
 ## Description
 
-Disable a specific row in a menu for all players. It will be greyed-out and can't be selected by players.
+Disable a specific row in a menu **for all players**. It will be greyed-out and can't be selected by players.
 
 | Name        | Description                                                                                                       |
 | ----------- | ----------------------------------------------------------------------------------------------------------------- |
@@ -22,7 +22,7 @@ If an invalid row is specified, nothing will happen.
 
 ## Examples
 
-```c
+```pawn
 new Menu:WeaponMenu;
 
 public OnGameModeInit()
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
@@ -56,7 +56,7 @@ Crashes when passed an invalid menu ID. (Fixed in open.mp)
 
 :::note
 
-This function disabled the specified menu row for all players. There is no function to disable a menu row for a specific player. You'd have to create two menus - one with a row disabled, and one without. Or one per player.
+This function disabled the specified menu row for **all players**. There is no function to disable a menu row for a specific player. You'd have to create two menus - one with a row disabled, and one without. Or one per player.
 
 :::
 

@@ -25,7 +25,7 @@ Change a vehicle's primary and secondary colours.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Change the primary colour to black and the secondary colour to white
@@ -36,7 +36,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## Snippets
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] =
 {
     // The existing colours from San Andreas
@@ -70,7 +70,7 @@ new VehicleColoursTableRGBA[256] =
 };
 ```
 
-## Notes
+## Good to know
 
 :::note
 

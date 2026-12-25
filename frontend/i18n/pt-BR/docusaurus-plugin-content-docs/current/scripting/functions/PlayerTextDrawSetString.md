@@ -23,7 +23,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 new pVehicleHealthTimer[MAX_PLAYERS];
 
@@ -65,7 +65,7 @@ public UpdateVehicleHealthTextDraw(playerid)
 
 /* NOTA: Este exemplo é apenas para fins de demonstração, não é garantido que funcione no jogo. É apenas para mostrar o uso da função PlayerTextDrawSetString. */
 ```
-## Notas
+## Bom saber
 
 :::tip
 
@@ -90,10 +90,10 @@ Existem limites para o comprimento das strings textdraw! Consulte [Limites](../r
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): Define o alinhamento de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Defina a fonte de um player-textdraw.
 - [PlayerTextDrawLetterSize](PlayerTextDrawLetterSize): Defina o tamanho da letra do texto em um player-textdraw.
-- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto do jogador (ou área clicável para PlayerTextDrawSetSelectable).
+- [PlayerTextDrawTextSize](PlayerTextDrawTextSize): Defina o tamanho de uma caixa de player-textdraw (ou área clicável para PlayerTextDrawSetSelectable).
 - [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
-- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Dimensione o espaçamento do texto em um player-textdraw para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
-- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](PlayerTextDrawHide): Ocultar um player-textdraw.

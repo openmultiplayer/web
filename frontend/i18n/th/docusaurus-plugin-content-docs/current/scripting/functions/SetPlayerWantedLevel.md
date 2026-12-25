@@ -16,13 +16,13 @@ Set a player's wanted level (6 brown stars under HUD).
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The player specified does not exist.
+**0**: The function failed to execute. The player specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/turnuptheheat", true) == 0)
 {
     SetPlayerWantedLevel(playerid, 6);

@@ -11,12 +11,12 @@ tags: ["actor"]
 
 Set the position of an actor.
 
-| Name    | Description                                                          |
-| ------- | -------------------------------------------------------------------- |
-| actorid | The ID of the actor to set the position of. Returned by CreateActor. |
-| Float:x | The X coordinate to position the actor at.                           |
-| Float:y | The Y coordinate to position the actor at.                           |
-| Float:z | The Z coordinate to position the actor at.                           |
+| Name    | Description                                                                         |
+| ------- | ----------------------------------------------------------------------------------- |
+| actorid | The ID of the actor to set the position of. Returned by [CreateActor](CreateActor). |
+| Float:x | The X coordinate to position the actor at.                                          |
+| Float:y | The Y coordinate to position the actor at.                                          |
+| Float:z | The Z coordinate to position the actor at.                                          |
 
 ## Returns
 
@@ -26,7 +26,7 @@ Set the position of an actor.
 
 ## Examples
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,7 +39,7 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 2062.2332, -1908.1423, 13.5485);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

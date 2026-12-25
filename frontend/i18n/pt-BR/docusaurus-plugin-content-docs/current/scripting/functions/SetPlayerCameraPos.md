@@ -25,21 +25,21 @@ Define a câmera para uma posição específica para um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 652.23, 457.21, 10.84);
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-- Talvez você também precise usar SetPlayerCameraLookAt com esta função para funcionar corretamente.
-- Use SetCameraBehindPlayer para redefinir a câmera para trás do jogador.
+- Talvez você também precise usar [SetPlayerCameraLookAt](SetPlayerCameraLookAt) com esta função para funcionar corretamente.
+- Use [SetCameraBehindPlayer](SetCameraBehindPlayer) para redefinir a câmera para trás do jogador.
 
 :::
 
 :::warning
 
-Usar as funções da câmera diretamente após ativar o modo espectador não funciona.
+Usar as funções da câmera diretamente após [ativar o modo espectador](TogglePlayerSpectating) não funciona.
 
 :::
 

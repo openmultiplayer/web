@@ -2,12 +2,12 @@
 title: SetPlayerRaceCheckpoint
 sidebar_label: SetPlayerRaceCheckpoint
 description: 创建竞速检查点。
-tags: ["玩家", "检查点", "竞速检查点"]
+tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
 ## 描述
 
-创建竞速检查点。当玩家进入时，将触发 OnPlayerEnterRaceCheckpoint 回调。
+创建竞速检查点。当玩家进入时，将触发 [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint) 回调。
 
 | 参数          | 说明                                                 |
 | ------------- | ---------------------------------------------------- |
@@ -29,13 +29,13 @@ tags: ["玩家", "检查点", "竞速检查点"]
 
 ## 示例
 
-```c
+```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
 
 另一个示例：
 
-```c
+```pawn
 // 来自Yagu的竞速滤镜脚本，版权所有：Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -58,30 +58,31 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## 注意
+## 值得了解
 
 :::warning
 
-竞速检查点是异步的，同一时间只能显示一个。要实现"流加载"效果（仅在玩家接近时显示），请使用竞速检查点流加载器。
+- 竞速检查点是异步的，同一时间只能显示一个。要实现"流加载"效果（仅在玩家接近时显示），请使用竞速检查点流加载器。
+- 在服务器创建的物体（[CreateObject](CreateObject)/[CreatePlayerObject](CreatePlayerObject)）上创建的竞速检查点会下移到「真实地面」，但功能仍然正常。
 
 :::
 
 ## 相关函数
 
-- [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建普通检查点
+- [SetPlayerCheckpoint](SetPlayerCheckpoint): 为玩家创建检查点
 - [DisablePlayerCheckpoint](DisablePlayerCheckpoint): 禁用玩家的当前检查点
-- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检测玩家是否处于检查点内
+- [IsPlayerInCheckpoint](IsPlayerInCheckpoint): 检测玩家是否在检查点内
 - [DisablePlayerRaceCheckpoint](DisablePlayerRaceCheckpoint): 禁用玩家的当前竞速检查点
 - [GetPlayerRaceCheckpoint](GetPlayerRaceCheckpoint): 获取当前竞速检查点位置
-- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否处于竞速检查点内
-- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): 检测玩家当前是否有可见的竞速检查点
+- [IsPlayerInRaceCheckpoint](IsPlayerInRaceCheckpoint): 检测玩家是否在竞速检查点内
+- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): 检查玩家当前是否显示竞速检查点
 
 ## 相关回调
 
-- [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint): 玩家进入检查点时触发
-- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): 玩家离开检查点时触发
-- [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint): 玩家进入竞速检查点时触发
-- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): 玩家离开竞速检查点时触发
+- [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint): 当玩家进入检查点时触发
+- [OnPlayerLeaveCheckpoint](../callbacks/OnPlayerLeaveCheckpoint): 当玩家离开检查点时触发
+- [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint): 当玩家进入竞速检查点时触发
+- [OnPlayerLeaveRaceCheckpoint](../callbacks/OnPlayerLeaveRaceCheckpoint): 当玩家离开竞速检查点时触发
 
 ## 相关资源
 

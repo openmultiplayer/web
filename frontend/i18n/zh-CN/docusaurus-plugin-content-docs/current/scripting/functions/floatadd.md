@@ -2,7 +2,7 @@
 title: floatadd
 sidebar_label: floatadd
 description: 对两个浮点数进行加法运算。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; // 声明两个浮点数 Number1(2) 和 Number2(3)

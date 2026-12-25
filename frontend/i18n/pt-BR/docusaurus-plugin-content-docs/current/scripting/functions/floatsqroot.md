@@ -8,7 +8,7 @@ tags: ["math", "floating-point"]
 
 ## Descrição
 
-Calcula a raiz quadrada de determinado valor.
+Calcula a [raiz quadrada](https://en.wikipedia.org/wiki/Square_root) de determinado valor.
 
 | Nome        | Descrição                                 |
 | ----------- | ----------------------------------------- |
@@ -20,10 +20,10 @@ A raiz quadrada do valor de entrada, como um ponto flutuante.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // Retorna 5.0, porque 5x5 = 25
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -34,4 +34,4 @@ Esta função gera um erro de “domínio” se o valor de entrada for negativo.
 ## Funções Relacionadas
 
 - [floatpower](floatpower): Aumenta o valor fornecido para uma potência de expoente.
-- [floatlog](floatlog): Obtenha o logaritmo do valor flutuante.
+- [floatlog](floatlog): Obtenha o logaritmo do valor float.

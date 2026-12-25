@@ -13,7 +13,7 @@ This function was added in SA-MP 0.3.7 R1 and will not work in earlier versions!
 
 ## คำอธิบาย
 
-Get memory handle for an SQLite database that was opened with db_open.
+Get **memory handle** for an SQLite database that was opened with db_open.
 
 | Name  | Description                                                 |
 | ----- | ----------------------------------------------------------- |
@@ -25,7 +25,7 @@ Returns the memory handle for a specified database.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -70,7 +70,7 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

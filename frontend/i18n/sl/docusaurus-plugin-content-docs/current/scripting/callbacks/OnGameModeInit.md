@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Ta callback se aktivira, ko se zažene "gamemode".
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Opis
@@ -15,15 +15,15 @@ Ta "callback" se ne obdeluje (return).
 
 ## Primeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
-    print(""Gamemode" začela!");
+    print("Gamemode začela!");
     return 1;
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::tip
 

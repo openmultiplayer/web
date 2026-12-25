@@ -16,11 +16,11 @@ Funkcija se koristi za izvršavanje SQL upita na otvorenoj bazi podataka SQLite.
 
 ## Returns
 
-Indeks rezultata querya (počinje sa 1) ako je uspješno, uostalom 0.
+Indeks rezultata querya (**počinje sa 1**) ako je uspješno, uostalom 0.
 
 ## Primjeri
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -39,7 +39,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>
@@ -88,11 +88,11 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Uvijek oslobađajte setove rezultata sa [db_free_result](db_free_result)!
+**Uvijek** oslobađajte setove rezultata sa [db_free_result](db_free_result)!
 
 :::
 

@@ -29,7 +29,7 @@ It is always called first in filterscripts so returning 1 there blocks other fil
 
 ## Examples
 
-```c
+```pawn
 public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     // Only notify players tracking this NPC
@@ -56,7 +56,7 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is called before the damage is actually applied to the NPC
 - Returning `false` will NOT prevent the damage from being applied

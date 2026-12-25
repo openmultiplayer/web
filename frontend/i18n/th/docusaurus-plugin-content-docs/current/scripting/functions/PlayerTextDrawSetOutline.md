@@ -21,8 +21,8 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
-MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0,"Example TextDraw");
+```pawn
+MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Example TextDraw");
 PlayerTextDrawSetOutline(playerid, MyTextDraw, 1);
 ```
 

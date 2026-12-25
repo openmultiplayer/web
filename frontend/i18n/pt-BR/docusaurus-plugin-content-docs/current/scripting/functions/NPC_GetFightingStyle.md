@@ -22,7 +22,7 @@ Retorna o estilo de luta ID do NPC.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkfightingstyle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os estilos de luta afetam as animações e os danos do combate corpo a corpo
 - Cada estilo tem diferentes animações de socos e chutes

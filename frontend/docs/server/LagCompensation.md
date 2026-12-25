@@ -2,6 +2,7 @@
 title: "Lag Compensation"
 sidebar_label: "Lag Compensation"
 description: Lag compensation explanation.
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 Lag compensation for fired bullets is enabled by default on SA-MP servers.

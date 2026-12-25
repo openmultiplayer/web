@@ -2,7 +2,7 @@
 title: fwrite
 sidebar_label: fwrite
 description: Write text into a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The length of the written string as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,7 +42,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -55,7 +55,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Set the file pointer to the first byte
     fseek(handle, _, seek_begin);
@@ -73,7 +73,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -95,17 +95,17 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-This functions writes to the file in UTF-8, which does not support some localized language symbols.
+This functions writes to the file in [UTF-8](https://en.wikipedia.org/wiki/UTF-8), which does not support some localized language symbols.
 
 :::
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

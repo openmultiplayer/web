@@ -2,7 +2,7 @@
 title: fseek
 sidebar_label: fseek
 description: Promijenite trenutni položaj u datoteci.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Promijenite trenutni položaj u datoteci. Kroz datoteku možete tražiti unaprij
 
 | Ime          | Deskripcija                                                                                                        |
 | ------------ | ------------------------------------------------------------------------------------------------------------------ |
-| handle       | Upravitelj datoteke za upotrebu, otvorila je fopen ()                                                              |
+| handle       | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).                                                       |
 | position     | Nova pozicija u datoteci, u odnosu na parametar odakle (vidi dolje).                                               |
 | whence       | Početni položaj na koji se odnosi položaj parametra.                                                               |
 | seek_start   | Postavite položaj datoteke u odnosu na početak datoteke (parametar položaja mora biti pozitivan).                  |
@@ -24,7 +24,7 @@ Nova pozicija; u odnosu na početak datoteke.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read);
 
@@ -52,11 +52,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

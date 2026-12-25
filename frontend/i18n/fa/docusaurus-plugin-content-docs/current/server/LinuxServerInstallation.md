@@ -2,6 +2,7 @@
 title: "راه اندازی سرور بر روی لینوکس"
 sidebar_label: "اجرای سرور روی لینوکس"
 description: "راه اندازی سرور بر روی لینوکس"
+tags: ["server", "installation", "linux"]
 ---
 
 **این راهنما شامل راهنمای جامعی برای نصب سرور open.mp در اوبونتو یا لینوکس مبتنی بر Debian دیگر است.
@@ -48,49 +49,49 @@ description: "راه اندازی سرور بر روی لینوکس"
 2. بروزرسانی Linux Instance شما:
    - قبل از ادامه، بیایید اطمینان حاصل کنیم که سیستم شما به‌روز است با اجرای:
 
-   ```
+   ```bash
    sudo apt update
    ```
 
-   ```
+   ```bash
    sudo apt upgrade
    ```
 
 3. ایجاد حساب سرویس امن:
    - به دلایل امنیتی، باید حساب سرویس اختصاصی بدون دایرکتوری خانه ایجاد کنیم:
 
-   ```
+   ```bash
    sudo useradd -M svc-omp-server
    ```
 
 4. قفل کردن حساب سرویس:
    - بیایید از استفاده حساب سرویس برای ورود جلوگیری کنیم:
 
-   ```
+   ```bash
    sudo usermod -L svc-omp-server
    ```
 
 5. ایجاد دایرکتوری برای فایل‌های سرور:
    - ما از دایرکتوری /opt استفاده خواهیم کرد، این مکان استاندارد برای برنامه‌های شخص ثالث است:
 
-   ```
+   ```bash
    sudo mkdir /opt/omp-server
    ```
 
 6. تنظیم مجوزها برای دایرکتوری:
    - تغییر گروه دایرکتوری برای تطبیق با حساب سرویس:
 
-   ```
+   ```bash
    sudo chgrp svc-omp-server /opt/omp-server
    ```
 
    - تنظیم فلگ g+s تا فایل‌های جدید گروه صحیح را به ارث ببرند و حذف دسترسی برای دیگران:
 
-   ```
+   ```bash
    sudo chmod g+s /opt/omp-server
    ```
 
-   ```
+   ```bash
    sudo chmod o-rwx /opt/omp-server
    ```
 
@@ -101,14 +102,14 @@ description: "راه اندازی سرور بر روی لینوکس"
 7. بیایید به دایرکتوری سرور برویم:
    - باید به دایرکتوری /opt/omp-server که سرور در آن ذخیره خواهد شد برویم:
 
-   ```
+   ```bash
    cd /opt/omp-server
    ```
 
 8. دانلود فایل‌های سرور open.mp:
    - آخرین نسخه سرور open.mp را دانلود کنید:
 
-   ```
+   ```bash
    sudo -u svc-omp-server wget https://github.com/openmultiplayer/open.mp/releases/download/vX.X.X.XXXX/open.mp-linux-x86.tar.gz
    ```
 
@@ -122,7 +123,7 @@ description: "راه اندازی سرور بر روی لینوکس"
 9. استخراج فایل‌های سرور:
    - پس از دانلود، فایل‌ها را استخراج کنید:
 
-   ```
+   ```bash
    sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
    ```
 
@@ -133,26 +134,26 @@ description: "راه اندازی سرور بر روی لینوکس"
 10. نصب کتابخانه‌های x86 مورد نیاز:
     - از آنجا که سرور به عنوان برنامه 32-bit اجرا می‌شود، باید پشتیبانی معماری 32-bit را فعال کنید:
 
-    ```
+    ```bash
     sudo dpkg --add-architecture i386
     ```
 
-    ```
+    ```bash
     sudo apt update
     ```
 
-    ```
+    ```bash
     sudo apt install libatomic1 libatomic1:i386 libc6:i386
     ```
 
 11. قابل اجرا کردن سرور:
     - مجوزها را تغییر دهید تا سرور قابل اجرا باشد (فقط یک بار لازم!):
 
-    ```
+    ```bash
     cd /opt/omp-server/Server/
     ```
 
-    ```
+    ```bash
     sudo chmod +x omp-server
     ```
 
@@ -172,7 +173,7 @@ description: "راه اندازی سرور بر روی لینوکس"
 13. متوقف کردن سرور:
     - برای متوقف کردن سرور، از PID از گام 12 استفاده کنید و اجرا کنید:
 
-    ```
+    ```bash
     sudo kill <PID>
     ```
 

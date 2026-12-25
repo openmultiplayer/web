@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Beschrijving
 
-Deze callback wordt aangeroepen wanneer een speler van staat verandert. Bijvoorbeeld, wanneer een speler verandert van bestuurder van een voertuig naar lopend.
+Deze callback wordt aangeroepen wanneer een speler van [staat](../resources/playerstates) verandert. Bijvoorbeeld, wanneer een speler verandert van bestuurder van een voertuig naar lopend.
 
 | Naam                  | Beschrijving                                   |
 | --------------------- | ---------------------------------------------- |
@@ -15,15 +15,13 @@ Deze callback wordt aangeroepen wanneer een speler van staat verandert. Bijvoorb
 | PLAYER_STATE:newstate | De nieuwe staat van de speler.                 |
 | PLAYER_STATE:oldstate | De vorige staat van de speler.                 |
 
-Zie [Player States](../resources/playerstates) voor een lijst van alle beschikbare spelerstaten.
-
 ## Returns
 
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Speler ging een voertuig in als bestuurder
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

@@ -17,13 +17,13 @@ tags: ["camera"]
 
 ## مقدار برگشتی
 
-1: تابع با موفقیت اجرا شد.
+**1**: تابع با موفقیت اجرا شد.
 
-0: تابع در اجرا ناموفق بود. object مشخص شده وجود نداره.
+**0**: تابع در اجرا ناموفق بود. object مشخص شده وجود نداره.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -36,7 +36,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

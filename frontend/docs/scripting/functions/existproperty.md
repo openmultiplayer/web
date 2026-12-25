@@ -9,11 +9,11 @@ tags: ["core", "property"]
 
 Check if a property exist.
 
-| Name   | Description                                                                                         |
-| ------ | --------------------------------------------------------------------------------------------------- |
-| id     | The virtual machine to use, you should keep this zero. _(optional=0)_                               |
-| name[] | The property's name, you should keep this "".                                                       |
-| value  | The property's unique ID. Use the hash-function to calculate it from a string. _(optional=cellmin)_ |
+| Name   | Description                                                                                                            |
+| ------ | ---------------------------------------------------------------------------------------------------------------------- |
+| id     | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. _(optional=0)_ |
+| name[] | The property's name, you should keep this "".                                                                          |
+| value  | The property's unique ID. Use the hash-function to calculate it from a string. _(optional=cellmin)_                    |
 
 ## Returns
 
@@ -21,18 +21,18 @@ True if the property exists and false otherwise.
 
 ## Examples
 
-```c
+```pawn
 if (existproperty(0, "", 123984334))
 {
     //the property exists, do something
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-It is recommended to use the PVars/SVars or GVar plugin instead of these natives for being very slow.
+It is recommended to use the [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) or [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) instead of these natives for being very slow.
 
 :::
 

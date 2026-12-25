@@ -22,7 +22,7 @@ Retorna 1 se o jogador estiver usando o cliente oficial, caso contrário, 0.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerUsingOfficialClient(playerid) == 0)

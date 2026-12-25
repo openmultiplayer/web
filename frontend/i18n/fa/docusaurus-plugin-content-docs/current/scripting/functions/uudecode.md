@@ -21,7 +21,7 @@ tags: ["string", "encryption"]
 
 ## مثال‌ها
 
-```c
+```pawn
 uudecode(normalString, encodedString);
 ```
 

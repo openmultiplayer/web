@@ -2,12 +2,12 @@
 title: Ban
 sidebar_label: Ban
 description: Sunucuda olan birini yasaklama.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Açıklama
 
-Sunucuda aktif olan birisini yasaklayın. Yasaklanan kişi bir daha sunucuya giremez. Yasaklanan kişi IP tabanlı yasaklanır ve sunucu dizininde bulunan **bans.json** dosyasına yasaklama kaydı oluşturulur. Özel bir neden göstemrek için BanEx kullanılabilir. IP yasaklamalarını kaldırmak/eklemek için RCON gişirinizden sonra banip ve unbanip komutlar kullanılabilir.
+Sunucuda aktif olan birisini yasaklayın. Yasaklanan kişi bir daha sunucuya giremez. Yasaklanan kişi IP tabanlı yasaklanır ve sunucu dizininde bulunan **bans.json** dosyasına yasaklama kaydı oluşturulur. Özel bir neden göstemrek için [BanEx](BanEx) kullanılabilir. IP yasaklamalarını kaldırmak/eklemek için [RCON](../../server/RemoteConsole) gişirinizden sonra `banip` ve `unbanip` komutlar kullanılabilir.
 
 | Parametre | Açıklama                      |
 | --------- | ----------------------------- |
@@ -19,7 +19,7 @@ Bu fonksiyon herhangi bir değer döndürmez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Oyuncuyu yasaklamadan önce bir mesaj (örn. yasaklanma açıklaması) göndermek için
 // bir zamanlayıcı (timer) oluşturmanız gerekir. Bu zamanlayıcının bir kaç milisaniye olması yeterlidir,
 // ancak alt taraftaki örnekte güvenli olması açısından tam bir saniye kullanılmıştır.
@@ -59,11 +59,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 
-Ban() fonksiyonu kullanılmadan önce giden mesaj (örn. SendClientMessage) veya başka bir fonksiyon oyuncuya ulaşmayacaktır. Mesajın veya bir başka fonksiyonun oyuncuya ulaşması için zamanlayıcı (timer) kullanılmalıdır.
+Ban fonksiyonu kullanılmadan önce giden mesaj (örn. SendClientMessage) veya başka bir fonksiyon oyuncuya ulaşmayacaktır. Mesajın veya bir başka fonksiyonun oyuncuya ulaşması için zamanlayıcı (timer) kullanılmalıdır.
 
 :::
 

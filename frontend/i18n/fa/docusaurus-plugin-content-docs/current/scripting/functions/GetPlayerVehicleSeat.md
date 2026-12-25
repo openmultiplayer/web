@@ -21,7 +21,7 @@ ID صندلی‌ای که بازیکن در آن است.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/myseat", true) == 0)

@@ -20,13 +20,13 @@ tags: ["vehicle"]
 
 ## Returns
 
-يتم إستدعائه أولا في ال(الغيم مود²) إذا يرجع 0 و يقوم أيضا بتعطيل بقية الفيلترسكريبتات من رأيته
+يتم إستدعائه أولا في ال(الغيم مود²) إذا يرجع **0** و يقوم أيضا بتعطيل بقية الفيلترسكريبتات من رأيته
 
 ## أمثلة
 
 </div>
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -38,12 +38,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 :::note
 
-هذا الكالب باك لا يتم إستدعائه من قبل (ChangeVehicleColor) بشكل مضلل.
-هذا الكالباك لا يتم إستدعائه من قبل (إدفع و رش¹)
+- هذا الكالب باك لا يتم إستدعائه من قبل (ChangeVehicleColor).
+- بشكل مضلل، هذا الكالباك لا يتم إستدعائه من قبل (إدفع و رش¹)
 
 الإصلاح هنا: https://pastebin.com/G81da7N1
 
@@ -51,7 +51,7 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 
 :::warning
 
-الأخطاء المعروفة : معاينة أحد المكونات في مرآب التعديل قد يستدعي هذا الكال باك
+**الأخطاء المعروفة :** معاينة أحد المكونات في مرآب التعديل قد يستدعي هذا الكال باك
 
 :::
 

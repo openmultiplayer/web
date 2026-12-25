@@ -2,6 +2,7 @@
 title: Weapon States
 sidebar_label: Weapon States
 description: Weapon State Constants
+tags: ["weapon"]
 ---
 
 | ID  | Definition               | Description                          |

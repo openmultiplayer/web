@@ -2,12 +2,12 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Ta funkcja jest dokładnie taka sama, jak funkcja AddPlayerClass, z wyjątkiem dodatkowego parametru na drużynę.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Opis
 
-Ta funkcja jest dokładnie taka sama, jak funkcja AddPlayerClass, z wyjątkiem dodatkowego parametru na drużynę.
+Ta funkcja jest dokładnie taka sama, jak funkcja [AddPlayerClass](AddPlayerClass), z wyjątkiem dodatkowego parametru na drużynę.
 
 | Nazwa         | Opis                                                        |
 | ------------- | ----------------------------------------------------------- |
@@ -26,13 +26,13 @@ Ta funkcja jest dokładnie taka sama, jak funkcja AddPlayerClass, z wyjątkiem d
 
 ## Zwracane wartości
 
-ID klasy, która właśnie została dodana.
+**ID klasy**, która właśnie została dodana.
 
-319, jeżeli limit klas (320) został osiągnięty. Najwyższe możliwe ID klasy to 319.
+**319**, jeżeli limit klas (320) został osiągnięty. Najwyższe możliwe ID klasy to 319.
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Gracze mogą się zespawnować:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

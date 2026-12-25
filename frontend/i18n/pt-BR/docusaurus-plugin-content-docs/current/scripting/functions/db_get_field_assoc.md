@@ -22,7 +22,7 @@ Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disp
 
 ## Exemplos
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -54,7 +54,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -105,11 +105,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um handle inválido diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
 
 :::
 

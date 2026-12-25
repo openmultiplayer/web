@@ -2,7 +2,7 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: Postavi virtualni svijet za aktora.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -15,20 +15,20 @@ Ova funkcija je dodana u SA-MP 0.3.7 i ne radi u nižim verzijama!
 
 Postavi virtualni svijet za aktora. Samo igrači u istom virtualnom svijetu će ga vidjeti.
 
-| Ime     | Deskripcija                                                                 |
-| ------- | --------------------------------------------------------------------------- |
-| actorid | ID aktora (returnovan/vraćen od CreateActor) za postaviti virtualni svijet. |
-| vworld  | Virtualni svijet za ubaciti aktora.                                         |
+| Ime     | Deskripcija                                                                                |
+| ------- | ------------------------------------------------------------------------------------------ |
+| actorid | ID aktora (returnovan/vraćen od [CreateActor](CreateActor)) za postaviti virtualni svijet. |
+| vworld  | Virtualni svijet za ubaciti aktora.                                                        |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni aktor ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni aktor ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

@@ -18,11 +18,11 @@ Obtém o estado da arma de um NPC.
 
 ## Retornos
 
-Retorna o estado da arma ID.
+Retorna o ID do estado da arma.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponstate", true))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (!NPC_IsValid(npcid))
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
-        new WEAPONSTATE:state = WEAPONSTATE:NPC_GetWeaponState(npcid);
+        new WEAPONSTATE:weaponState = WEAPONSTATE:NPC_GetWeaponState(npcid);
 
         static weaponStates[5][64] =
         {
@@ -45,13 +45,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
             "Reloading"
         };
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d weapon state: %s (%d)", npcid, weaponStates[state], _:state);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d weapon state: %s (%d)", npcid, weaponStates[weaponState], _:weaponState);
         return 1;
     }
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os estados da arma incluem recarregar, disparar, ficar sem munição, etc.
 - Use isto para verificar o status atual da arma do NPC
@@ -62,7 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual de NPC
 - [NPC_IsReloading](NPC_IsReloading): Verifique se NPC está recarregando
 - [NPC_IsShooting](NPC_IsShooting): Verifique se NPC está disparando
-- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no clipe
+- [NPC_GetAmmoInClip](NPC_GetAmmoInClip): Obtenha munição no pente
 
 ## Callbacks Relacionadas
 

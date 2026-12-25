@@ -21,7 +21,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerRaceCheckpointActive(playerid))

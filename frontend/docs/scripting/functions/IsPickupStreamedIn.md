@@ -22,7 +22,7 @@ This function returns **true** if the pickup is streamed in for the player, or *
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()
@@ -58,4 +58,3 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Gets the virtual world ID of a pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Shows a pickup for a specific player.
 - [HidePickupForPlayer](HidePickupForPlayer): Hides a pickup for a specific player.
-- [SetPickupForPlayer](SetPickupForPlayer): Adjusts the pickup model, type, and position for a specific player.

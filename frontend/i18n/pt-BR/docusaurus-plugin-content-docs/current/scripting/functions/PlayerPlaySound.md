@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Reproduz o som especificado para um jogador.
+Reproduz o [som](../resources/sound-ids) especificado para um jogador.
 
 Para uma biblioteca que lista todos os sons, confira [isto](https://github.com/WoutProvost/samp-sound-array).
 
@@ -28,15 +28,15 @@ Para uma biblioteca que lista todos os sons, confira [isto](https://github.com/W
 
 ## Exemplos
 
-```c
+```pawn
 // Som de soco do jogador (adequado também para comandos como /slap). O som será baixo, pois a fonte está, na verdade, 10 metros acima do jogador.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-Use as coordenadas apenas se quiser que o som seja reproduzido em uma determinada posição. Defina todas as coordenadas como 0.0 para apenas reproduzir o som.
+Use as coordenadas apenas se quiser que o som seja reproduzido em uma determinada posição. Defina todas as coordenadas como **0.0** para apenas reproduzir o som.
 
 :::
 

@@ -26,7 +26,7 @@ This function adds a 'static' pickup to the game. These pickups support weapons,
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Create a pickup for armor
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-This function doesn't return a pickup ID that you can use in, for example, OnPlayerPickUpPickup. Use [CreatePickup](CreatePickup) if you'd like to assign IDs.
+This function doesn't return a pickup ID that you can use in, for example, [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup). Use [CreatePickup](CreatePickup) if you'd like to assign IDs.
 
 :::
 

@@ -21,7 +21,7 @@ Este callback no controla devoluciones.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "Descargas finalizadas.");
@@ -29,7 +29,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

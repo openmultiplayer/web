@@ -15,13 +15,13 @@ Shows a textdraw for all players.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the textdraw specified does not exist.
+**0**: The function failed to execute. This means the textdraw specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:textid = TextDrawCreate(100.0, 100.0, "Hello!");
 TextDrawShowForAll(textid);
 ```

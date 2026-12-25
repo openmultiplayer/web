@@ -13,7 +13,7 @@ Cette callback est appelée **seulement** quand un véhicule **re**spawn ! [Crea
 
 ## Paramètres
 
-description: Cette callback est appelée lorsqu'un véhicule respawn _(réapparaît)_.
+description: Cette callback est appelée lorsqu'un véhicule **re**spawn _(réapparaît)_.
 
 | Nom             | Description                    |
 | --------------- | ------------------------------ |
@@ -25,10 +25,10 @@ Cette fonction ne retourne pas de valeur spécifique.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehicle %i spawn!",vehicleid);
+    printf("Vehicle %i spawn!", vehicleid);
     return 1;
 }
 ```

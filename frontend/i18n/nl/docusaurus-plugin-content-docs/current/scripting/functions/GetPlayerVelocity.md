@@ -22,7 +22,7 @@ De componenten worden in de variabelen opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/velocity", true))

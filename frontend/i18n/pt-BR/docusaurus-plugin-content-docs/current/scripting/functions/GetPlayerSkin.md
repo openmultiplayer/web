@@ -16,13 +16,11 @@ Retorna a classe da skin dos jogadores
 
 ## Retornos
 
-O [id da capa](../resources/skins).
-
-**0** se for inválido.
+O [id da capa](../resources/skins). **0** se for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -37,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -52,4 +50,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Recursos relacionados
 
-- [Pele IDs](../resources/skins)
+- [IDs de skins](../resources/skins)

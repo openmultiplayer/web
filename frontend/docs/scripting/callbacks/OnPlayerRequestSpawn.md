@@ -15,13 +15,13 @@ This callback is called when a player attempts to spawn via class selection eith
 
 ## Returns
 
-Returning 0 in this callback will prevent the player from spawning.
+Returning **0** in this callback will prevent the player from spawning.
 
 It is always called first in filterscripts so returning 0 there also blocks other scripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -33,13 +33,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 
 :::tip
 
-To prevent players from spawning with certain classes, the last viewed class must be saved in a variable in OnPlayerRequestClass.
+To prevent players from spawning with certain classes, the last viewed class must be saved in a variable in [OnPlayerRequestClass](OnPlayerRequestClass).
 
 :::
 

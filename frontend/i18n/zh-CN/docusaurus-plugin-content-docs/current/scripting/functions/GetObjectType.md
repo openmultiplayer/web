@@ -2,10 +2,10 @@
 title: GetObjectType
 sidebar_label: GetObjectType
 description: 获取物体的类型（全局物体或玩家物体）
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -26,7 +26,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new objectid = CreateObject(985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 
 new objectType = GetObjectType(playerid, objectid);
@@ -35,7 +35,7 @@ new objectType = GetObjectType(playerid, objectid);
 
 另一个示例：
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 19174, 978.88757, -986.34918, 40.95220,   0.00000, 0.00000, 228.00000);
 
 new objectType = GetObjectType(playerid, playerobjectid);
@@ -44,5 +44,5 @@ new objectType = GetObjectType(playerid, playerobjectid);
 
 ## 相关函数
 
-- [CreateObject](CreateObject): 创建全局物体
-- [CreatePlayerObject](CreatePlayerObject): 创建玩家专属物体
+- [CreateObject](CreateObject): 创建物体
+- [CreatePlayerObject](CreatePlayerObject): 创建玩家物体

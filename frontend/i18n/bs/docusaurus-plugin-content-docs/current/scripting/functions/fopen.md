@@ -2,7 +2,7 @@
 title: fopen
 sidebar_label: fopen
 description: Otvorite datoteku (za čitanje ili pisanje).
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -16,11 +16,11 @@ Otvorite datoteku (za čitanje ili pisanje).
 
 ## Returns
 
-Vraća upravitelj datoteke. Ovaj upravitelj se koristi za čitanje i pisanje. 0 ako nije uspjelo otvoriti datoteku.
+Vraća upravitelj datoteke. Ovaj upravitelj se koristi za čitanje i pisanje. **0** ako nije uspjelo otvoriti datoteku.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -33,7 +33,7 @@ if (handle)
     // Uspješno
 
     // Čitajte cijelu datoteku
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Zatvori fajl/datoteku
     fclose(handle);
@@ -45,7 +45,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 
@@ -67,7 +67,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -80,7 +80,7 @@ if (handle)
     // Uspješno
 
     // Čitajte cijelu datoteku
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Postavite pokazivač datoteke na prvi bajt
     fseek(handle, _, seek_begin);
@@ -98,7 +98,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -127,11 +127,11 @@ io_readwrite  Čita datoteku ili je kreira ako već ne postoji.
 io_append     Dodaje (dodaje) u datoteku, samo za pisanje. Ako datoteka ne postoji, ona se kreira.
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Ako koristite io_read, a datoteka ne postoji, vratit će NULL referencu. Korištenje nevažećih referenci na funkcijama datoteka srušit će vaš server!
+Ako koristite io_read, a datoteka ne postoji, vratit će _NULL_ referencu. Korištenje **nevažećih referenci** na funkcijama datoteka **srušit** će vaš server!
 
 :::
 

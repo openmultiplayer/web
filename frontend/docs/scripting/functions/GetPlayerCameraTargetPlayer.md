@@ -21,7 +21,7 @@ The ID of the player the playerid is looking at
 
 ## Examples
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,12 +30,12 @@ if (IsPlayerAdmin(playerTarget))
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
 - This function is disabled by default to save bandwidth. Use [EnablePlayerCameraTarget](EnablePlayerCameraTarget) to enable it for each player.
-- Do not confuse this function with GetPlayerTargetPlayer. GetPlayerTargetPlayer returns the ID of the player playerid is aiming at (with a weapon). GetPlayerCameraTargetPlayer returns the ID of the player playerid is looking at (reference point is the center of the screen).
+- Do not confuse this function with [GetPlayerTargetPlayer](GetPlayerTargetPlayer). GetPlayerTargetPlayer returns the ID of the player playerid is **aiming** at (with a weapon). GetPlayerCameraTargetPlayer returns the ID of the player playerid is **looking** at (reference point is the center of the screen).
 
 :::
 

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Creates an explosion that is only visible to a single player. This can be used to isolate explosions from other players or to make them only appear in specific virtual worlds.
+Creates an explosion that is only visible to a single player. This can be used to isolate explosions from other players or to make them only appear in specific [virtual worlds](SetPlayerVirtualWorld).
 
 | Name         | Description                                              |
 | ------------ | -------------------------------------------------------- |
@@ -24,7 +24,7 @@ This function always returns **true**, even if the function failed to excute (pl
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/burnme", true) == 0)
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,26 +2,26 @@
 title: fclose
 sidebar_label: fclose
 description: Zatvara fajl/datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Zatvara fajl/datoteku. Fajlove/Datoteke treba uvijek zatvoriti kada ih skripta više ne treba (nakon čitanja / pisanja).
 
-| Ime         | Deskripcija                                                   |
-| ----------- | ------------------------------------------------------------- |
-| File:handle | Upravitelj datoteke za zatvoriti. Returnovan/vraćen od fopen. |
+| Ime         | Deskripcija                                                            |
+| ----------- | ---------------------------------------------------------------------- |
+| File:handle | Upravitelj datoteke za zatvoriti. Returnovan/vraćen od [fopen](fopen). |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Datoteka/fajl se ne može zatvoriti. Možda je već zatvorena.
+**0**: Funkcija neuspješno izvršena. Datoteka/fajl se ne može zatvoriti. Možda je već zatvorena.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "append only" načinu (samo dodavanje)
 new File:handle = fopen("file.txt", io_append);
 
@@ -43,11 +43,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: Izbacuje igrača sa servera.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Deskripcija
@@ -15,19 +15,19 @@ Izbacuje igrača sa servera. Morati će napustiti igru i ponovno se konektovati 
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1, bilo da funckija ne uspije da se izvrši (navedeni igrač ne postoji).
+Ova funkcija uvijek returna (vraća) **1**, bilo da funckija ne uspije da se izvrši (navedeni igrač ne postoji).
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Bilo koja radnja poduzeta neposredno prije Kicka() (poput slanja poruke pomoću SendClientMessage) neće doći do igrača. Za odgodu udarca mora se koristiti tajmer.
+Bilo koja radnja poduzeta neposredno prije Kicka() (poput slanja poruke pomoću [SendClientMessage](SendClientMessage)) neće doći do igrača. Za odgodu udarca mora se koristiti tajmer.
 
 :::
 
 ## Primjeri
 
-```c
+```pawn
 // Da bi se prikazala poruka (npr. Razlog) za uređaj prije nego što se veza prekine
 // morate koristiti tajmer za stvaranje kašnjenja. Ovo kašnjenje treba biti samo nekoliko milisekundi,
 // ali ovaj primjer koristi punu sekundu samo da bi bio na sigurnoj strani.

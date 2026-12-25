@@ -7,7 +7,7 @@ tags: ["player", "checkpoint"]
 
 ## Deskripcija
 
-Postavi checkpoint (crveni cilindar) za igrača. Također prikazuje crvenu bljeskalicu na radaru/mapi. Kada igrač uđe u checkpoint, poziva se OnPlayerEnterCheckpoint i određene akcije se mogu izvršiti.
+Postavi checkpoint (crveni cilindar) za igrača. Također prikazuje crvenu bljeskalicu na radaru/mapi. Kada igrač uđe u checkpoint, poziva se [OnPlayerEnterCheckpoint](../callbacks/OnPlayerEnterCheckpoint) i određene akcije se mogu izvršiti.
 
 | Ime        | Deskripcija                          |
 | ---------- | ------------------------------------ |
@@ -19,13 +19,13 @@ Postavi checkpoint (crveni cilindar) za igrača. Također prikazuje crvenu bljes
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 // U ovom primjeru igračev checkpoint će se postaviti kada se igrač spawnuje.
 // Prilikom ulaska u checkpoint dobiti će $1000 i checkpoint će se ugasiti.
 
@@ -50,11 +50,11 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Checkpointi su asinhroni, što znači da se odjednom može prikazivati ​​samo jedan. Za 'streamanje' checkpointa (pokažite ih samo kada su igrači dovoljno blizu), upotrijebite streamer za provjeru checkpointa.
+Checkpointi su asinhroni, što znači da se odjednom može prikazivati samo jedan. Za 'streamanje' checkpointa (pokažite ih samo kada su igrači dovoljno blizu), upotrijebite streamer za provjeru checkpointa.
 
 :::
 

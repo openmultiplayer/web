@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: Visszavonja a szerkesztési módot a játékos számára.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Leírás
@@ -19,7 +19,7 @@ Ez a függvény nem ad vissza konkrét értékeket.
 
 ## Példák
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopedit", true))

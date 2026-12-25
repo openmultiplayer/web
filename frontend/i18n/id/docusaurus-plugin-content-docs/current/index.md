@@ -1,17 +1,25 @@
-# Wiki SA-MP dan Dokumentasi open.mp
+---
+tags: ["getting started"]
+---
 
-Selamat Datang di Wiki SA-MP, dikelola oleh tim open.mp dan komunitas SA-MP terbesar!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Situs ini bertujuan untuk memberi akses yang mudah, mudah untuk berkontribusi untuk dokumentasi SA-MP mula mula dan, tentu saja termasuk, open.mp.
+# Dokumentasi open.mp
 
-## Wiki SA-MP sudah tiada
+Semua yang kamu perlukan untuk menjalankan server, menulis script Pawn, dan bermain di open.mp, termasuk seluruh wiki SA-MP, yang terus diperbarui oleh tim open.mp dan komunitas.
 
-Sayangnya, wiki SA-MP telah offline september lalu - beberapa konten website nya dapat ditemukan di public internet archive.
+<DocsIntroCards />
 
-Pada intinya, kami butuh bantuan komunitas untuk memindahkan wiki yang lama ke rumah barunya, disini!
+## Pindah dari SA-MP?
 
-Jika kamu berminat, cek [halaman ini](/docs/meta/Contributing) untuk info lebih lanjut.
+open.mp kompatibel dengan SA-MP: gamemode, filterscript, dan klien pemainmu tetap berjalan. [Panduan instalasi](/docs/server/Installation) menjelaskan cara memindahkan server SA-MP, dan [fungsi open.mp](/docs/server/omp-functions) mencantumkan apa saja yang baru.
 
-Jika kamu tidak mengerti menggunakan GitHub atau mengkonversi HTML, jangan khawatir! Kamu dapat membantu kami dengan memberi tahu kami tentang issue (melalui [Discord](https://discord.gg/samp), [forum](https://forum.open.mp) atau social media) dan yang paling penting: _sebarkan!_ Jadi pastikan untuk bookmark situs ini dan bagikan kepada semua yang sedang mencari kemana Wiki SA-MP pergi.
+Mencari sesuatu? Tekan <kbd>Ctrl</kbd> + <kbd>K</kbd> untuk mencari di semua halaman.
 
-Kami menerima kontribusi untuk memperbaiki dokumentasi dan juga tutorial dan panduan untuk membuat sesuatu yang simpel seperti membuat gamemodes yang simpel dan cara menggunakan libraries dan plugins. Jika kamu berminat dalam berkontribusi maka silahkan ke [GitHub page](https://github.com/openmultiplayer/wiki) ini.
+## Ke mana wiki SA-MP
+
+Wiki SA-MP asli ditutup pada September 2020 dan hanya kembali sebagai arsip yang tidak bisa disunting. Isinya kini ada di sini, dipindahkan oleh komunitas, dan terus diperbaiki serta dikembangkan.
+
+## Bantu tingkatkan dokumentasi ini
+
+Setiap halaman bisa disunting. Lihat [Berkontribusi](/docs/meta/Contributing) untuk memulai, atau gunakan **Sunting di GitHub** di halaman mana pun. Tidak memakai GitHub? Melaporkan kesalahan di [Discord](https://discord.gg/samp) atau [forum](https://forum.open.mp) juga sangat membantu. Panduan dan tutorial untuk tugas umum sangat diterima.

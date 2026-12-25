@@ -2,7 +2,7 @@
 title: acos
 sidebar_label: acos
 description: Radyanlardaki bir ark kosininin ters değerini alın.
-tags: []
+tags: ["math"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Radyanlardaki bir ark kosininin ters değerini alın.
 
 ## Örnek
 
-```c
+```pawn
 //0.500000'in ark kosinüsü 60.000000 derecedir.
 
 public OnGameModeInit()

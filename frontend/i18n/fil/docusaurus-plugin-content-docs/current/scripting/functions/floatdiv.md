@@ -20,7 +20,7 @@ Ang quotient ng dalawang binigay na floats.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 8.05, Float:Number2 = 3.5; //Nagdedeklara ng dalawang float, Number1 (8.05) at Number2 (3.5)

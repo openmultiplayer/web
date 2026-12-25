@@ -17,13 +17,13 @@ Dajte igraču oružje sa određenom količinom streljiva.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 GivePlayerWeapon(playerid, 26, 64); // Dajte igraču sačmaricu sa 64 streljiva
 ```
 

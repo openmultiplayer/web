@@ -20,7 +20,7 @@ tags: ["player", "textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
@@ -60,7 +60,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

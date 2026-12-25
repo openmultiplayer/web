@@ -16,16 +16,16 @@ Este callback se llama cuando un vehículo es tuneado.
 
 ## Devoluciones
 
-0 - Prevendrá a filterscripts de recibir este callback.
+**0** - Prevendrá a filterscripts de recibir este callback.
 
 Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("El vehículo %d fue modificado por ID %d con el id de componente %d",vehicleid, playerid,componentid);
+    printf("El vehículo %d fue modificado por ID %d con el id de componente %d", vehicleid, playerid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Hack de tuning"); // script Anti-tuning hacks
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

@@ -15,7 +15,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode démarré !");
@@ -23,11 +23,11 @@ public OnGameModeInit()
 }
 ```
 
-## Astuce
+## Bon à savoir
 
 :::tip
 
-Cette fonction peut aussi être utilisée dans un filterscript pour détecter si le gamemode a changé avec des commandes RCON comme changemode ou gmx, puisque changer de gamemode ne recharge pas les filterscripts.
+Cette fonction peut aussi être utilisée dans un filterscript pour détecter si le gamemode a changé avec des [commandes RCON](../../server/ControllingServer#commandes-rcon) comme changemode ou gmx, puisque changer de gamemode ne recharge pas les filterscripts.
 
 :::
 

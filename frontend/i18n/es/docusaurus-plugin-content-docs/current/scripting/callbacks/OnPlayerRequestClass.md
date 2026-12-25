@@ -1,7 +1,7 @@
 ---
 title: OnPlayerRequestClass
 description: Se llama cuando un jugador cambia de clase en la selección de clase (y cuando la selección de clase aparece por primera vez).
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descripción
@@ -15,16 +15,16 @@ Se llama cuando un jugador cambia de clase en la selección de clase (y cuando l
 
 ## Devoluciones
 
-Retornar 0 en este callback evitará que el jugador spawnee. Se puede forzar al jugador a spawnear usando la función [SpawnPlayer](../functions/SpawnPlayer).
+Retornar **0** en este callback evitará que el jugador spawnee. Se puede forzar al jugador a spawnear usando la función [SpawnPlayer](../functions/SpawnPlayer).
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
-    if (classid == 3 && !IsPlayerAdmin(playerid))
+    if (classid == 3 && !IsPlayerAdmin(playerid))
     {
         SendClientMessage(playerid, COLOR_RED, "Este skin es solo para administradores!");
         return 0;
@@ -33,11 +33,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 
-Este callback también se llama cuando un jugador presiona F4.
+Este callback también se llama cuando un jugador presiona **F4**.
 
 :::
 

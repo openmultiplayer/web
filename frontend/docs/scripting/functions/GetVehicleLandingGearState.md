@@ -19,8 +19,8 @@ Gets the current vehicle [landing gear state](../resources/landinggearstate) fro
 
 ## Examples
 
-```c
-new LANDING_GEAR_STATE:state = GetVehicleLandingGearState(vehicleid);
+```pawn
+new LANDING_GEAR_STATE:landingGearState = GetVehicleLandingGearState(vehicleid);
 ```
 
 ## Related Functions

@@ -2,10 +2,10 @@
 title: NPC_GetWeaponShootTime
 sidebar_label: NPC_GetWeaponShootTime
 description: 获取 NPC 武器的射击时间。
-tags: ["npc", "武器"]
+tags: ["npc", "weapon"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["npc", "武器"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponshoottime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 射击时间影响射击之间的延迟
 - 数值越低意味着射击速率越快
@@ -59,4 +59,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关回调
 
-- [../callbacks/OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用
+- [OnNPCWeaponShot](../callbacks/OnNPCWeaponShot): NPC 开火时调用

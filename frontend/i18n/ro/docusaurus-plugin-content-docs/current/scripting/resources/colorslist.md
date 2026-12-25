@@ -2,6 +2,7 @@
 title: Lista de culori
 sidebar_label: Lista de culori
 description: Culorile sunt pretutindeni în SA-MP - vehicule, nume de jucători și clipuri, extrase de text, gametext, chat, texte 3D și dialoguri (ca încorporare a culorilor)!
+tags: ["color"]
 ---
 
 ## Chat text and player color
@@ -20,7 +21,7 @@ Următoarele imagini afișează efectul valorilor de transparență utilizate cu
 
 Deoarece culorile sunt doar numere, este posibil să se calculeze cu ele, deși este posibil să nu aibă întotdeauna sens. De exemplu, este posibil să reglați vizibilitatea marcatorului radar al jucătorului (a se vedea mai sus) păstrând în același timp culoarea actuală, indiferent de ceea ce este.
 
-```c
+```pawn
 SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 {
     new oldcolor, newcolor;
@@ -37,7 +38,7 @@ SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 
 Deoarece culorile sunt doar numere, trebuie să le convertiți uneori dintr-un șir de intrare "RRGGBBAA" în numărul său. Acest lucru se poate face folosind sscanf sau următoarea funcție:
 
-```c
+```pawn
 stock HexToInt(string[])
 {
     if (!string[0])
@@ -74,7 +75,7 @@ Acest tip de încorporare a culorilor nu funcționează în desenele text. Vezi 
 
 #### Exemplu
 
-```c
+```pawn
 {FFFFFF}Hello this is {00FF00}green {FFFFFF}and this is {FF0000}red
 ```
 
@@ -87,13 +88,13 @@ Salut, acesta este verde și acesta este roșu
 ![Image:Cembed.png](https://assets.open.mp/assets/images/colorList/Cembed.png)  
 Codul pentru linia de chat de mai sus arată astfel:
 
-```c
+```pawn
 SendClientMessage(playerid, COLOR_WHITE, "Welcome to {00FF00}M{FFFFFF}a{FF0000}r{FFFFFF}c{00FF00}o{FFFFFF}'{FF0000}s {FFFFFF}B{00FF00}i{FFFFFF}s{FF0000}t{FFFFFF}r{00FF00}o{FFFFFF}!");
 ```
 
 Puteți defini culorile de utilizat astfel:
 
-```c
+```pawn
 #define COLOR_RED_EMBED "{FF0000}"
 
 SendClientMessage(playerid, -1, "This is white and "COLOR_RED_EMBED"this is red.");
@@ -101,7 +102,7 @@ SendClientMessage(playerid, -1, "This is white and "COLOR_RED_EMBED"this is red.
 
 Sau
 
-```c
+```pawn
 #define COLOR_RED_EMBED "FF0000"
 
 SendClientMessage(playerid, -1, "This is white and {"COLOR_RED_EMBED"}this is red.");
@@ -113,7 +114,7 @@ Al doilea exemplu ar fi mai bun, deoarece este mai clar că se folosește încor
 
 Pentru a utiliza culoarea unui jucător ca culoare încorporată, trebuie mai întâi să eliminați valoarea alfa. Pentru a face acest lucru, efectuați o schimbare logică la dreapta.
 
-```c
+```pawn
 new msg[128];
 format(msg, sizeof(msg), "{ffffff}This is white and {%06x}this is the player's color!", GetPlayerColor(playerid) >>> 8);
 SendClientMessage(playerid, 0xffffffff, msg);
@@ -134,7 +135,7 @@ Culorile folosite la încorporarea culorilor nu sunt asemănătoare culorilor he
 
 Pentru culorile GameText puteți utiliza etichete speciale pentru a seta textul următor la o anumită culoare.
 
-```c
+```pawn
 ~r~    red
 ~g~    green
 ~b~    blue
@@ -147,7 +148,7 @@ Pentru culorile GameText puteți utiliza etichete speciale pentru a seta textul 
 
 Etichetele de culoare ale textului jocului pot fi folosite pentru a forma cu ușurință diferite culori. Culorile de mai jos nu sunt exact aceeași culoare cu etichetele de mai sus.
 
-```c
+```pawn
 ~y~                yellow
 ~r~~h~             light red
 ~r~~h~~h~          red pink
@@ -167,7 +168,7 @@ Etichetele de culoare ale textului jocului pot fi folosite pentru a forma cu uș
 
 ### Exemplu
 
-```c
+```pawn
 ~w~Hello this is ~b~blue ~w~and this is ~r~red
 ```
 
@@ -175,7 +176,7 @@ Etichetele de culoare ale textului jocului pot fi folosite pentru a forma cu uș
 
 Acum aceste culori sunt destul de întunecate. Le puteți face mai luminoase folosind **`~h~`** după codul de culoare:
 
-```c
+```pawn
 ~w~Hello this is ~b~~h~blue ~w~and this is ~r~~h~red
 ```
 

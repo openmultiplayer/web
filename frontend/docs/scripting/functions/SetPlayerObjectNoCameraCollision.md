@@ -24,7 +24,7 @@ Toggles a player object camera collision.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -37,7 +37,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -23,7 +23,7 @@ Retorna a linha de visão do rótulo de texto 3D do jogador como booleano (false
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new bool:testLOS;

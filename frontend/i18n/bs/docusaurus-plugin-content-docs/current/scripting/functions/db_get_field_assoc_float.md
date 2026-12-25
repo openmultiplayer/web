@@ -20,7 +20,7 @@ Dohvaćena vrijednost kao float broj.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -55,7 +55,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -106,11 +106,11 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Upotreba nevaljanog upravitelja databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
 
 :::
 

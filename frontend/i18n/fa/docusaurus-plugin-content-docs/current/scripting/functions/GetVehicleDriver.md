@@ -25,7 +25,7 @@ ID راننده (player ID) رو برمی‌گردونه.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new driverid = GetVehicleDriver(vehicleid);

@@ -15,11 +15,11 @@ A função é usada para abrir uma conexão com um arquivo de banco de dados SQL
 
 ## Retorno
 
-Retorna o índice (começando em 1) da conexão com o banco de dados.
+Retorna o índice (**começando em 1**) da conexão com o banco de dados.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -30,7 +30,7 @@ public OnGameModeInit()
     gDBConnectionHandle = db_open("exemplo.db");
 
     // Se a conexão com o banco de dados existir
-    if(gDBConnectionHandle)
+    if (gDBConnectionHandle)
     {
         // Envia uma mensagem no console dizendo que uma conexão com o banco de dados foi criada com sucesso
         print("Conexão com o banco de dados \"exemplo.db\" criada com sucesso.");
@@ -46,7 +46,7 @@ public OnGameModeInit()
 public OnGameModeExit()
 {
     // Feche a conexão com o banco de dados se a conexão estiver aberta
-    if(db_close(gDBConnectionHandle))
+    if (db_close(gDBConnectionHandle))
     {
         // Limpeza extra
         gDBConnectionHandle = DB:0;
@@ -57,12 +57,12 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
 - Ele criará um novo arquivo de banco de dados SQLite, se não houver nenhum arquivo de banco de dados SQLite com o mesmo nome de arquivo disponível.
-- Feche sua conexão com o banco de dados SQLite com [db_close](db_close)!
+- **Feche** sua conexão com o banco de dados SQLite com [db_close](db_close)!
 
 :::
 

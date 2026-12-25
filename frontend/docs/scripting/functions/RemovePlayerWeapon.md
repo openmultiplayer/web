@@ -24,7 +24,7 @@ Remove a specified weapon from a player.
 
 ## Examples
 
-```c
+```pawn
 RemovePlayerWeapon(playerid, WEAPON_DEAGLE); // Remove the Desert-Eagle from the player
 ```
 

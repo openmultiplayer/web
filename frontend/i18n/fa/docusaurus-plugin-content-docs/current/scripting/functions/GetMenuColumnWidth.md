@@ -27,7 +27,7 @@ tags: ["menu"]
 
 </div>
 
-```c
+```pawn
 new Float:column1Width, Float:column2Width;
 GetMenuColumnWidth(menuid, column1Width, column2Width);
 

@@ -19,7 +19,7 @@ tags: ["menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new WeaponMenu;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

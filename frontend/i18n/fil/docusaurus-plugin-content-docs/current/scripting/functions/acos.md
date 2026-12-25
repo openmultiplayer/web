@@ -19,7 +19,7 @@ Ang anggulo sa degrees, sa pagitan [0.0,180.0].
 
 ## Examples
 
-```c
+```pawn
 //Ang arc cosine ng 0.500000 ay 60.000000 degrees.
 
 public OnGameModeInit()

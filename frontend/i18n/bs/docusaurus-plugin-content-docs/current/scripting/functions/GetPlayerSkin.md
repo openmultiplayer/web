@@ -19,16 +19,16 @@ ID skina (0 ako je nevažeći)
 
 ## Primjeri
 
-```c
+```pawn
 playerskin = GetPlayerSkin(playerid);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-- Vraća novi skin nakon što se pozove SetSpawnInfo, ali prije nego što se igrač stvarno ponovo pokrene da bi dobio novi skin.
-- Vraća stari skin ako je igrač stvoren putem funkcije SpawnPlayer.
+- Vraća novi skin nakon što se pozove [SetSpawnInfo](SetSpawnInfo), ali prije nego što se igrač stvarno ponovo pokrene da bi dobio novi skin.
+- Vraća stari skin ako je igrač stvoren putem funkcije [SpawnPlayer](SpawnPlayer).
 
 :::
 

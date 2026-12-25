@@ -18,7 +18,7 @@ This callback is called when an NPC finishes moving along a predefined path.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCFinishMovePath(npcid, pathid)
 {
     // Find all players tracking this NPC
@@ -37,7 +37,7 @@ public OnNPCFinishMovePath(npcid, pathid)
 
 ```
 
-## Notes
+## Good to know
 
 - This callback is triggered when an NPC reaches the final point of a path
 - The NPC stops moving automatically when this callback is called

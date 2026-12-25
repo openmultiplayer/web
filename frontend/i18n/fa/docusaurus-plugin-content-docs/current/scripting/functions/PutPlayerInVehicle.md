@@ -23,7 +23,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 | 3     | مسافر عقب راست                  |
 | 4+    | صندلی‌های مسافر (اتوبوس و غیره) |
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

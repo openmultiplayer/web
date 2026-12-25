@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 DetachTrailerFromVehicle(vehicleid);
 ```
 

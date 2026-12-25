@@ -2,6 +2,7 @@
 title: Sound IDs
 sidebar_label: Sound IDs
 description: A list of sound IDs used by PlayerPlaySound.
+tags: ["sound"]
 ---
 
 Here you can find all of the sound IDs used by [PlayerPlaySound](../functions/PlayerPlaySound) function.

@@ -19,7 +19,7 @@ Returns the index of any running applied animations.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

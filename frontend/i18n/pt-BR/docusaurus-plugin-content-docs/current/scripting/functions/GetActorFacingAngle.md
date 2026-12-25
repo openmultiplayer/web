@@ -27,7 +27,7 @@ O ângulo de visão do ator é armazenado na variável especificada.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:facingAngle;
 GetActorFacingAngle(actorid, facingAngle);
 ```

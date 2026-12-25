@@ -18,7 +18,7 @@ Retorna o número de caminhos existentes no servidor.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathcount", true))
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Conta todos os caminhos, tenham pontos ou não
 - Caminhos vazios (sem waypoints) ainda são contados

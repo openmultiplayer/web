@@ -2,6 +2,7 @@
 title: TextDraw Sprites
 sidebar_label: TextDraw Sprites
 description: "Uma lista de sprites textdraw para uso com TextDrawFont 4."
+tags: ["textdraw"]
 ---
 
 

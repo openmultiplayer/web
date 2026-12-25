@@ -16,21 +16,21 @@ This function allows to set players special action.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player is not connected.
+**0**: The function failed to execute. This means the player is not connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmd, "/handsup", true) == 0)
 {
-    SetPlayerSpecialAction(playerid,SPECIAL_ACTION_HANDSUP);
+    SetPlayerSpecialAction(playerid, SPECIAL_ACTION_HANDSUP);
     return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

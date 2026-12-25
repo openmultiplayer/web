@@ -2,12 +2,12 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: مقدار boolean یه متغیر سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً GetConsoleVarAsBool رو ببین
+این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً [GetConsoleVarAsBool](GetConsoleVarAsBool) رو ببین
 
 :::
 
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetServerVarAsBool("query");
@@ -37,7 +37,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

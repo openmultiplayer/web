@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: Callback ini dipanggil ketika objek pemain dipindahkan setelah MovePlayerObject (ketika berhenti bergerak).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripsi
@@ -20,7 +20,7 @@ Selalu terpanggil pertama di filterscript.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Player object moved: objectid: %d playerid: %d", objectid, playerid);
@@ -28,7 +28,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

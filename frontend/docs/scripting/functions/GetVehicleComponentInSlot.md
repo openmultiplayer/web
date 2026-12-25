@@ -16,13 +16,13 @@ Retrieves the installed component ID (modshop mod(ification)) on a vehicle in a 
 
 ## Returns
 
-The ID of the component installed in the specified slot.
+The ID of the [component](../resources/carcomponentid) installed in the specified slot.
 
 Returns **0** if no component in specified vehicle's specified slot, or if vehicle doesn't exist.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/myspoiler", cmdtext, true))
@@ -45,16 +45,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Known Bug(s):
+**Known Bug(s):**
 
-- Doesn't work for CARMODTYPE_STEREO.
-- Both front bull bars and front bumper components are saved in the CARMODTYPE_FRONT_BUMPER slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
-- Both rear bull bars and rear bumper components are saved in the CARMODTYPE_REAR_BUMPER slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
-- Both left side skirt and right side skirt are saved in the CARMODTYPE_SIDESKIRT slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
+- Doesn't work for `CARMODTYPE_STEREO`.
+- Both front bull bars and front bumper components are saved in the `CARMODTYPE_FRONT_BUMPER` slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
+- Both rear bull bars and rear bumper components are saved in the `CARMODTYPE_REAR_BUMPER` slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
+- Both left side skirt and right side skirt are saved in the `CARMODTYPE_SIDESKIRT` slot. If a vehicle has both of them installed, this function will only return the one which was installed last.
 
 :::
 

@@ -21,7 +21,7 @@ The ID of the moving object the player is surfing. If the player isn't surfing a
 
 ## Examples
 
-```c
+```pawn
 /* when the player types 'objectsurfing' in to the chat box, they'll see this.*/
 public OnPlayerText(playerid, text[])
 {

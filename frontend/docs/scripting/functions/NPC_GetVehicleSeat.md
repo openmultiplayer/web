@@ -21,7 +21,7 @@ Returns the seat ID, or -1 if not in a vehicle.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicleseat", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | Back-right passenger         |
 | 4+  | Passenger seats (coach etc.) |
 
-## Notes
+## Good to know
 
 - Returns -1 if the NPC is not in any vehicle
 - Seat 0 is always the driver seat

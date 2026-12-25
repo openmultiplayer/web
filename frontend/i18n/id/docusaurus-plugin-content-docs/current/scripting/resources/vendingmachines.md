@@ -2,6 +2,7 @@
 id: vendingmachines
 title: Mesin Penjual Otomatis
 description: Daftar semua lokasi mesin penjual otomatis, pemain menggunakannya dengan jarak 2 unik.
+tags: ["world"]
 ---
 
 Eksterior:

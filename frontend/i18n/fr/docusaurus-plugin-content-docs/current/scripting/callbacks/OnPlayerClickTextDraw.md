@@ -9,10 +9,10 @@ tags: ["player", "textdraw"]
 
 Cette callback est appelée quand un joueur clique sur un textdraw ou le quitte avec la touche ECHAP.
 
-| Nom            | Description                                                         |
-| -------------- | ------------------------------------------------------------------- |
-| `int` playerid | ID du joueur qui clique sur le textdraw.                            |
-| `int`clickedid | ID du textdraw cliqué. INVALID_TEXT_DRAW si le textdraw est quitté. |
+| Nom             | Description                                                         |
+| --------------- | ------------------------------------------------------------------- |
+| `int` playerid  | ID du joueur qui clique sur le textdraw.                            |
+| `int` clickedid | ID du textdraw cliqué. INVALID_TEXT_DRAW si le textdraw est quitté. |
 
 ## Valeur de retour
 
@@ -20,20 +20,20 @@ La callback est toujours appelée en premier dans les filterscripts, donc return
 
 ## Exemple
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
 {
     gTextDraw = TextDrawCreate(10.000000, 141.000000, "TextDraw");
-    TextDrawTextSize(gTextDraw,60.000000, 20.000000);
-    TextDrawAlignment(gTextDraw,0);
-    TextDrawBackgroundColor(gTextDraw,0x000000ff);
-    TextDrawFont(gTextDraw,1);
-    TextDrawLetterSize(gTextDraw,0.250000, 1.000000);
-    TextDrawColor(gTextDraw,0xffffffff);
-    TextDrawSetProportional(gTextDraw,1);
-    TextDrawSetShadow(gTextDraw,1);
+    TextDrawTextSize(gTextDraw, 60.000000, 20.000000);
+    TextDrawAlignment(gTextDraw, 0);
+    TextDrawBackgroundColor(gTextDraw, 0x000000ff);
+    TextDrawFont(gTextDraw, 1);
+    TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
+    TextDrawColor(gTextDraw, 0xffffffff);
+    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetShadow(gTextDraw, 1);
     TextDrawSetSelectable(gTextDraw, 1);
     return 1;
 }
@@ -60,13 +60,12 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 
-La zone cliquable est définie par TextDrawTextSize. Les paramètres x et y ne doivent pas retourner une valeur de 0 ou une valeur négative.
-
-N'utilisez pas CancelSelectTextDraw sans condition dans cette callback. Il en résulterait une loop infinie.
+- La zone cliquable est définie par TextDrawTextSize. Les paramètres x et y ne doivent pas retourner une valeur de 0 ou une valeur négative.
+- N'utilisez pas CancelSelectTextDraw sans condition dans cette callback. Il en résulterait une loop infinie.
 
 :::
 

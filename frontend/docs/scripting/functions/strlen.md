@@ -19,7 +19,7 @@ The length of the string as an integer.
 
 ## Examples
 
-```c
+```pawn
 new stringLength = strlen("This is an example string."); // stringLength is now set to 26
 ```
 

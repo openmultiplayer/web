@@ -2,21 +2,21 @@
 title: RemoveBuildingForPlayer
 sidebar_label: RemoveBuildingForPlayer
 description: 为单个玩家在指定范围内移除圣安地列斯的标准模型。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
 为单个玩家在指定范围内移除圣安地列斯的标准模型。
 
-| 参数          | 说明                                           |
-| ------------- | ---------------------------------------------- |
-| playerid      | 需要移除物体的玩家 ID                          |
-| modelid       | 要移除的模型 ID                                |
-| Float:centerX | 移除物体范围的 X 轴中心坐标                    |
-| Float:centerY | 移除物体范围的 Y 轴中心坐标                    |
-| Float:centerZ | 移除物体范围的 Z 轴中心坐标                    |
-| Float:radius  | 以指定坐标为中心，移除该模型物体的球形半径范围 |
+| 参数          | 说明                                                   |
+| ------------- | ------------------------------------------------------ |
+| playerid      | 需要移除物体的玩家 ID                                  |
+| modelid       | 要移除的[模型 ID](https://models.open.mp/?cat=objects) |
+| Float:centerX | 移除物体范围的 X 轴中心坐标                            |
+| Float:centerY | 移除物体范围的 Y 轴中心坐标                            |
+| Float:centerZ | 移除物体范围的 Z 轴中心坐标                            |
+| Float:radius  | 以指定坐标为中心，移除该模型物体的球形半径范围         |
 
 ## 返回值
 
@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 当玩家连接时，在圣安地列斯中心坐标(0.0, 0.0, 0.0)200.0半径范围内移除615号模型物体
@@ -33,7 +33,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 当玩家连接时，移除6000.0半径范围内的所有地图物体
@@ -42,7 +42,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## 注意要点
+## 值得了解
 
 :::tip
 
@@ -60,5 +60,5 @@ public OnPlayerConnect(playerid)
 ## 相关函数
 
 - [GetPlayerBuildingsRemoved](GetPlayerBuildingsRemoved): 获取玩家已移除的建筑数量
-- [DestroyObject](DestroyObject): 销毁一个全局物体
-- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家专属物体
+- [DestroyObject](DestroyObject): 销毁物体
+- [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体

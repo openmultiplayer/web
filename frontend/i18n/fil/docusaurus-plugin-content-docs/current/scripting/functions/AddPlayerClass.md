@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Nagdaragdag ng klase sa pagpili ng klase.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
@@ -25,13 +25,13 @@ Nagdaragdag ng klase sa pagpili ng klase. Ginagamit ang mga klase upang ang mga 
 
 ## Returns
 
-Ang ID ng klase na kakadagdag lang.
+Ang **ID ng klase** na kakadagdag lang.
 
-319 kung naabot ang limitasyon ng klase (320). Ang pinakamataas na posibleng class ID ay 319.
+**319** kung naabot ang limitasyon ng klase (320). Ang pinakamataas na posibleng class ID ay 319.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Maaaring mag-spawn ang mga manlalaro gamit ang CJ skin (0) o The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

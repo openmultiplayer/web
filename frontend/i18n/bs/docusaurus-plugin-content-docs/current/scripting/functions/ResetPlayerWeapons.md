@@ -15,13 +15,13 @@ Uklanja sva oružja od igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Ukloni oružja ubice
@@ -30,11 +30,11 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Da biste uklonili pojedinačno oružje sa igrača, postavite njegovu municiju na 0 pomoću SetPlayerAmmo.
+Da biste uklonili pojedinačno oružje sa igrača, postavite njegovu municiju na 0 pomoću [SetPlayerAmmo](SetPlayerAmmo).
 
 :::
 

@@ -17,13 +17,13 @@ Aracın birincil ve ikincil rengini değiştirme.
 
 ## Çalşınca Vereceği Sonuçlar
 
-1: Fonksiyon başarılı, aracın rengi değiştirildi.
+**1**: Fonksiyon başarılı, aracın rengi değiştirildi.
 
-0: Fonksiyon başarısız, geçersiz araç ID'si.
+**0**: Fonksiyon başarısız, geçersiz araç ID'si.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Oyuncu herhangi bir araca bindiğinde, aracın birincil rengi siyah ikincil rengi ise beyaz olacaktır.
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

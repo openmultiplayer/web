@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: Postavi float server varijablu.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -15,20 +15,20 @@ Ova funkcija je dodana u SA-MP 0.3.7 R2 i ne radi u nižim verzijama!
 
 Postavi float server varijablu.
 
-| Ime         | Deskripcija           |
-| ----------- | --------------------- |
-| varname[]   | Ime server varijable. |
-| float_value | Float za postaviti.   |
+| Ime               | Deskripcija           |
+| ----------------- | --------------------- |
+| varname[]         | Ime server varijable. |
+| Float:float_value | Float za postaviti.   |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ime varijable je prazno ili je preko 40 karaktera.
+**0**: Funkcija neuspješno izvršena. Ime varijable je prazno ili je preko 40 karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarFloat("Version", 0.37);
 // ispisati će verziju koju server ima

@@ -14,11 +14,12 @@ As animações ausentes em algumas versões estão habilitadas?
 ## Retorno
 
 true: Habilitado.
+
 false: Desabilitado.
 
 ## Exemplos
 
-```c
+```pawn
 if (AreAllAnimationsEnabled())
 {
     // Fazer algo

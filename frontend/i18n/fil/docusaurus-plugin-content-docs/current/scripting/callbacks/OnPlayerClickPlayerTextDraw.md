@@ -20,7 +20,7 @@ Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay iblobloc
 
 ## Mga Halimbawa
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -28,8 +28,8 @@ public OnPlayerConnect(playerid)
     // Paggawa ng textdraw
     gPlayerTextDraw[playerid] = CreatePlayerTextDraw(playerid, 10.000000, 141.000000, "MyTextDraw");
     PlayerTextDrawTextSize(playerid, gPlayerTextDraw[playerid], 60.000000, 20.000000);
-    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid],0);
-    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid],0x000000ff);
+    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid], 0);
+    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid], 0x000000ff);
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
@@ -65,11 +65,11 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Mga dapat tandaan
+## Mabuting malaman
 
 :::warning
 
-Kapag ang player ay pinindot ang ESC para i cancel ang textdraw, OnPlayerClickTextDraw ay matatawag kasama ang ID na `INVALID_TEXT_DRAW`. OnPlayerClickPlayerTextDraw ay hindi rin matatawag.
+Kapag ang player ay pinindot ang ESC para i cancel ang textdraw, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) ay matatawag kasama ang ID na `INVALID_TEXT_DRAW`. OnPlayerClickPlayerTextDraw ay hindi rin matatawag.
 
 :::
 

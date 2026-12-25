@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Use esta função para obter a rotação atual do objeto. A rotação é salva por referência em três variáveis ​​de rotaçãoX/rotaçãoY/rotaçãoZ.
+Use esta função para obter a rotação atual do objeto. A rotação é salva por referência em três variáveis de rotaçãoX/rotaçãoY/rotaçãoZ.
 
 | Nome | Descrição |
 | ---------------- | ------------------------------------------------------------- |
@@ -24,7 +24,7 @@ A rotação do objeto é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

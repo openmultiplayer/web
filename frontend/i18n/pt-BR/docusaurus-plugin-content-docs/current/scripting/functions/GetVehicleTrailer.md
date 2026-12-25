@@ -16,16 +16,16 @@ Obtenha o ID do trailer acoplado a um veículo.
 
 ## Retornos
 
-O veículo ID do reboque ou 0 se nenhum reboque estiver acoplado.
+O ID do reboque ou 0 se nenhum reboque estiver acoplado.
 
 ## Exemplos
 
-```c
+```pawn
 new
 	trailerId = GetVehicleTrailer(vehicleid);
 DetachTrailerFromVehicle(trailerId);
 ```
-## Notas
+## Bom saber
 
 :::warning
 

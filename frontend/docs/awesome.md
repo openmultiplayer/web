@@ -2,6 +2,7 @@
 title: Awesome
 sidebar_label: Awesome
 description: A curated list of useful tools, libraries, gamemodes, filterscripts and plugins for SA-MP/open.mp development.
+tags: ["community", "resources"]
 ---
 
 ## Tools
@@ -134,10 +135,12 @@ Now you can make your scripts in languages other than pawn without any plugin us
 
 - **[sampsdk](https://github.com/maddinat0r/samp-plugin-sdk)** - This is the bare minimum that you need to develop plugins.
 - **[sampgdk](https://github.com/Foundation-PAWN/sampgdk-backup)** - C/C++ Language Support for writing a gamemode for SA:MP
-- **[SampSharp](https://github.com/ikkentim/SampSharp)** - C# Language Support for writing a gamemode for SA:MP
+- **[SampSharp](https://github.com/ikkentim/SampSharp)** - C# Language Support for writing a gamemode for open.mp and SA:MP
 - **[.NET Plugin](https://github.com/Seregamil/.NET-plugin)** - C# Language Support for writing a plugin for SA:MP
 - **[sampgo](https://github.com/sampgo/sampgo)** - Go Language Support for writing a gamemode/plugins for SA:MP
 - **[ompgo](https://github.com/ompgo-dev/ompgo)** - Go Language Support for writing a gamemode/components for open.mp
+- **[omprs](https://github.com/Sreyas-Sreelal/omprs)** - Rust Language Support for writing a gamemode for open.mp
+- **[omp-node](https://github.com/AmyrAhmady/omp-node)** - Javascript/Typescript Language Support for writing a gamemode for open.mp
 - **[samp-node](https://github.com/AmyrAhmady/samp-node)** - Javascript/Typescript Language Support for writing a gamemode for SA:MP
 - **[Shoebill Project](https://github.com/Shoebill/ShoebillPlugin)** - Java Language Support for writing a gamemode for SA:MP
 - **[pySAMP](https://github.com/habecker/PySAMP)** - Python Language Support for writing a gamemode for SA:MP

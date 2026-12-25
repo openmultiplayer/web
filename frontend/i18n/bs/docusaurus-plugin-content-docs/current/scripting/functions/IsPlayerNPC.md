@@ -15,13 +15,13 @@ Provjerava ako je igrač pravi igrač ili NPC.
 
 ## Returns
 
-1: Igrač je NPC.
+**1**: Igrač je NPC.
 
-0: Igrač nije NPC (pravi je igrač).
+**0**: Igrač nije NPC (pravi je igrač).
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

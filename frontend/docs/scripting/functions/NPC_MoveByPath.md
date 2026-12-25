@@ -11,13 +11,13 @@ tags: ["npc", "movement", "path"]
 
 Makes an NPC follow a predefined path with various movement options.
 
-| Name      | Description                                        |
-| --------- | -------------------------------------------------- |
-| npcid     | The ID of the NPC                                  |
-| pathid    | The ID of the path to follow                       |
-| moveType  | The movement type (default: NPC_MOVE_TYPE_JOG)     |
-| moveSpeed | Movement speed (default: NPC_MOVE_SPEED_AUTO)      |
-| reversed  | Whether to follow path in reverse (default: false) |
+| Name            | Description                                        |
+| --------------- | -------------------------------------------------- |
+| npcid           | The ID of the NPC                                  |
+| pathid          | The ID of the path to follow                       |
+| moveType        | The movement type (default: NPC_MOVE_TYPE_JOG)     |
+| Float:moveSpeed | Movement speed (default: NPC_MOVE_SPEED_AUTO)      |
+| bool:reversed   | Whether to follow path in reverse (default: false) |
 
 ## Returns
 
@@ -25,7 +25,7 @@ Returns `true` if the NPC started following the path, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startpatrol", true))
@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Path must be created with `NPC_CreatePath` and contain at least one point before calling this function
 - Use `NPC_AddPointToPath` to build the route and `NPC_ClearPath` if you need to reset it

@@ -20,7 +20,7 @@ Esse callback é chamado quando um NPC atinge um ponto específico durante a nav
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCFinishNodePoint(npcid, nodeid, pointid)
 {
     // Notifique os jogadores que estão rastreando este NPC
@@ -37,7 +37,7 @@ public OnNPCFinishNodePoint(npcid, nodeid, pointid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback só é chamado quando NPCs está usando navegação baseada em nó via `NPC_PlayNode`
 - É chamado cada vez que NPC atinge um waypoint dentro do nó

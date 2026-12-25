@@ -17,11 +17,11 @@ Aplica uma animação específica a um NPC usando biblioteca e nome de animaçã
 | npcid | O ID do NPC |
 | animlib[] | O nome da biblioteca de animação |
 | animname[] | O nome da animação na biblioteca |
-| delta | A velocidade da animação (normalmente 4.1) |
-| loop | Se a animação deve repetir |
-| lockX | Bloquear movimento no eixo X |
-| lockY | Bloquear movimento no eixo Y |
-| freeze | Congelar NPC no final da animação |
+| Float:delta | A velocidade da animação (normalmente 4.1) |
+| bool:loop | Se a animação deve repetir |
+| bool:lockX | Bloquear movimento no eixo X |
+| bool:lockY | Bloquear movimento no eixo Y |
+| bool:freeze | Congelar NPC no final da animação |
 | time | Tempo em milissegundos para reproduzir a animação |
 
 ## Retornos
@@ -30,7 +30,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/applydance", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Use o parâmetro `time` para definir a duração da animação
 - Os parâmetros de bloqueio impedem o movimento em eixos específicos durante a animação

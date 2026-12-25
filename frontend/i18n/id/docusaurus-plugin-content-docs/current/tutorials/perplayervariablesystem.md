@@ -2,9 +2,10 @@
 title: Per-player variable system
 sidebar_label: Per-player variable system
 description: Sistem per-player variable (atau pendeknya, PVar) adalah cara baru untuk membuat variabel player dalam bentuk yang efisien membuat method secara global.
+tags: ["tutorial", "player variable", "pvar"]
 ---
 
-Sistem per-player variable (atau pendeknya, PVar) adalah cara baru untuk membuat variabel player dalam bentuk yang efisien membuat method secara global, artinya mereka dapan menggunakan gamemode server dan filterscripts secara bersamaan.
+**Sistem per-player variable** (atau pendeknya, **PVar**) adalah cara baru untuk membuat variabel player dalam bentuk yang efisien membuat method secara global, artinya mereka dapan menggunakan gamemode server dan filterscripts secara bersamaan.
 
 Hal ini mirip dengan [SVars](servervariablesystem), namun dalam basis per-player. Lihat 2 post terakhir di dalam thread ini untuk mempelajari lebih lanjut perbedaan antara pawn properties dan PVars.
 
@@ -44,7 +45,7 @@ Berikut adalah Functions untuk mengatur dan menerima player variable:
 - [GetPVarFloat](../scripting/functions/GetPVarFloat): Mengambil nilai float sebelumnya dari sebuah player variable.
 - [DeletePVar](../scripting/functions/DeletePVar): Menghapus sebuah player variable.
 
-```c
+```pawn
 #define PLAYER_VARTYPE_NONE   (0)
 #define PLAYER_VARTYPE_INT    (1)
 #define PLAYER_VARTYPE_STRING (2)

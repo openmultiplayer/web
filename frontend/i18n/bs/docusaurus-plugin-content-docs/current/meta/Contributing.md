@@ -2,6 +2,7 @@
 title: Doprinos
 sidebar_label: Doprinos
 description: Kako doprinijeti SA-MP Wiki i open.mp dokumentaciji.
+tags: ["contributing", "documentation"]
 ---
 
 Ovaj izvor dokumentacije otvoren je za sve za doprinos promjenama! Sve što trebate je [GitHub](https://github.com) nalog i malo slobodnog vremena. Čak ne morate da znate Git, sve to možete uraditi preko web sučelja!

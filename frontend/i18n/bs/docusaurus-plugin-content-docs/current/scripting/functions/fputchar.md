@@ -2,7 +2,7 @@
 title: fputchar
 sidebar_label: fputchar
 description: Napišite jedan znak u datoteku.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Napišite jedan znak u datoteku.
 
 | Ime    | Deskripcija                                                      |
 | ------ | ---------------------------------------------------------------- |
-| handle | Upravitelj datoteke za upotrebu, otvorila je fopen ()            |
+| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).     |
 | value  | Ovaj parametar nema koristi, samo ga ostavite na "0".            |
 | utf8   | Ako je tačno, čitajte znak kao UTF-8, inače kao prošireni ASCII. |
 
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvorite "file.txt" u "write only" načinu (samo pisanje)
 new File:handle = fopen("file.txt", io_write);
 if (handle)
@@ -41,11 +41,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

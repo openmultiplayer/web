@@ -25,7 +25,7 @@ tags: ["server variable", "svar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // "Version" ro set kon
 SetSVarString("Version", "0.3.7");
 

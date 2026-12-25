@@ -2,7 +2,7 @@
 title: GetPlayerScore
 sidebar_label: GetPlayerScore
 description: 获取玩家通过SetPlayerScore设置的分数
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -19,8 +19,8 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))
     {

@@ -2,19 +2,19 @@
 title: NPC_SetArmour
 sidebar_label: NPC_SetArmour
 description: 设置 NPC 的护甲等级。
-tags: ["npc", "护甲值", "生命值"]
+tags: ["npc", "armour", "health"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 设置 NPC 的护甲等级。
 
-| 参数   | 说明                  |
-| ------ | --------------------- |
-| npcid  | NPC 的 ID             |
-| armour | 护甲数量（0.0-100.0） |
+| 参数         | 说明                  |
+| ------------ | --------------------- |
+| npcid        | NPC 的 ID             |
+| Float:armour | 护甲数量（0.0-100.0） |
 
 ## 返回值
 
@@ -22,7 +22,7 @@ tags: ["npc", "护甲值", "生命值"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setarmour ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 护甲值范围从 0.0（无护甲）到 100.0（满护甲）
 - 护甲在生命值受影响前吸收伤害
@@ -55,8 +55,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetArmour](NPC_GetArmour): 获取 NPC 护甲等级
-- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 生命值
+- [NPC_GetArmour](NPC_GetArmour): 获取 NPC 护甲
+- [NPC_SetHealth](NPC_SetHealth): 设置 NPC 的生命值
 - [NPC_GetHealth](NPC_GetHealth): 获取 NPC 生命值
 - [NPC_IsDead](NPC_IsDead): 检查 NPC 是否死亡
 

@@ -2,12 +2,12 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: Dobij string vrijednost server varijable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-This function, as of 0.3.7 R2, is deprecated. Please see GetConsoleVarAsString
+This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsString](GetConsoleVarAsString)
 
 :::
 
@@ -27,7 +27,7 @@ Dužina returnovanog/vraćenog stringa. 0 ako navedena varijabla servera nije st
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,11 +36,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Kad su filterskripte ili plugini navedeni kao ime var, ova funkcija vraća samo ime prve navedene filterskripte ili plugina. Ovo je bug.
+Kad su _filterscripts_ ili _plugins_ navedeni kao ime var, ova funkcija vraća samo ime prve navedene filterskripte ili plugina. Ovo je bug.
 
 :::
 
@@ -52,7 +52,7 @@ Napiši 'varlist' u server konzoli da prikažeš listu dostupnih server varijabl
 
 :::warning
 
-Korištenje ove funkcije na bilo čemu osim stringa (cijeli broj, bool ili float) ili nepostojeće varijable servera srušit će vaš server! Ovo je bug.
+Korištenje ove funkcije na bilo čemu osim **stringa** (cijeli broj, bool ili float) ili **nepostojeće** varijable servera **srušit** će vaš server! Ovo je bug.
 
 :::
 

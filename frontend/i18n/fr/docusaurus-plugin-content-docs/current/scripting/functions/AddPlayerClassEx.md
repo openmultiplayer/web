@@ -2,12 +2,12 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Cette fonction est exactement la même que la fonction AddPlayerClass, avec l'ajout d'un paramètre d'équipe.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
 
-Cette fonction est exactement la même que la fonction AddPlayerClass, avec l'ajout d'un paramètre d'équipe.
+Cette fonction est exactement la même que la fonction [AddPlayerClass](AddPlayerClass), avec l'ajout d'un paramètre d'équipe.
 
 | Nom           | Description                                                   |
 | ------------- | ------------------------------------------------------------- |
@@ -26,13 +26,13 @@ Cette fonction est exactement la même que la fonction AddPlayerClass, avec l'aj
 
 ## Retour
 
-L'ID de la classe qui vient d'être ajoutée.
+L'**ID de la classe** qui vient d'être ajoutée.
 
-319 si la limite de classe (320) a été atteinte. L'ID de classe le plus élevé possible est 319.
+**319** si la limite de classe (320) a été atteinte. L'ID de classe le plus élevé possible est 319.
 
 ## Exemples
 
-```c
+```pawn
 public OnGameModeInit()
 {
      // Les joueurs peuvent apparaître soit :
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::note
 

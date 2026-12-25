@@ -2,6 +2,7 @@
 title: Textdraws
 sidebar_label: Textdraws
 description: "Como o nome indica, um textdraw é um texto desenhado na tela de um jogador."
+tags: ["textdraw"]
 ---
 
 
@@ -20,7 +21,7 @@ Esta ferramenta de 'editor de textdraw' pode tornar o design de textdraws muito 
 
 Textdraws globais podem ser criados e mostrados a todos os jogadores. Porém, existe um [limite](limits) de quantos podem ser criados. Isso significa que se você tiver um servidor com 500 jogadores, não será possível criar mais de 4 textdraws por jogador. É aí que entra o **player**-textdraws. Veja mais abaixo. Aqui está uma lista de todas as funções relacionadas ao **global** textdraws:
 
-- [TextDrawCreate](../functions/TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](../functions/TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](../functions/TextDrawDestroy): Destrua um textdraw.
 - [TextDrawColor](../functions/TextDrawColor): Defina a cor do texto em um textdraw.
 - [TextDrawBoxColor](../functions/TextDrawBoxColor): Defina a cor da caixa em um textdraw.
@@ -28,10 +29,10 @@ Textdraws globais podem ser criados e mostrados a todos os jogadores. Porém, ex
 - [TextDrawAlignment](../functions/TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](../functions/TextDrawFont): Defina a fonte de um textdraw.
 - [TextDrawLetterSize](../functions/TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](../functions/TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](../functions/TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](../functions/TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](../functions/TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](../functions/TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](../functions/TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](../functions/TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](../functions/TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](../functions/TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.
@@ -49,7 +50,7 @@ Textdraws globais podem ser criados e mostrados a todos os jogadores. Porém, ex
 - [TextDrawGetOutline](../functions/TextDrawGetOutline): Obtém a espessura do contorno do texto de um textdraw.
 - [TextDrawGetPos](../functions/TextDrawGetPos): Obtém a posição de um textdraw.
 - [TextDrawGetPreviewModel](../functions/TextDrawGetPreviewModel): Obtém o modelo de visualização de um textdraw de visualização 3D.
-- [TextDrawGetPreviewRot](../functions/TextDrawGetPreviewRot): Obtém a rotação e o zoom de um desenho de texto de visualização de modelo 3D.
+- [TextDrawGetPreviewRot](../functions/TextDrawGetPreviewRot): Obtém a rotação e o zoom de um textdraw com visualização de modelo 3D.
 - [TextDrawGetPreviewVehCol](../functions/TextDrawGetPreviewVehCol): Obtém as cores do veículo de visualização de um textdraw de visualização 3D.
 - [TextDrawGetPreviewVehicleColours](../functions/TextDrawGetPreviewVehicleColours): Obtém as cores do veículo de visualização de um textdraw de visualização 3D.
 - [TextDrawGetShadow](../functions/TextDrawGetShadow): Obtém o tamanho da sombra do texto de um textdraw.
@@ -75,13 +76,13 @@ Player-textdraws são criados apenas para um jogador específico. Até 256 textd
 - [PlayerTextDrawAlignment](../functions/PlayerTextDrawAlignment): Define o alinhamento de um player-textdraw.
 - [PlayerTextDrawFont](../functions/PlayerTextDrawFont): Defina a fonte de um player-textdraw.
 - [PlayerTextDrawLetterSize](../functions/PlayerTextDrawLetterSize): Defina o tamanho da letra do texto em um player-textdraw.
-- [PlayerTextDrawTextSize](../functions/PlayerTextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto do jogador (ou área clicável para [PlayerTextDrawSetSelectable](../functions/PlayerTextDrawSetSelectable)).
+- [PlayerTextDrawTextSize](../functions/PlayerTextDrawTextSize): Defina o tamanho de uma caixa de player-textdraw (ou área clicável para [PlayerTextDrawSetSelectable](../functions/PlayerTextDrawSetSelectable)).
 - [PlayerTextDrawSetOutline](../functions/PlayerTextDrawSetOutline): Alterna o contorno em um player-textdraw.
 - [PlayerTextDrawSetShadow](../functions/PlayerTextDrawSetShadow): Defina a sombra em um player-textdraw.
-- [PlayerTextDrawSetProportional](../functions/PlayerTextDrawSetProportional): Dimensione o espaçamento do texto em um player-textdraw para uma proporção proporcional.
+- [PlayerTextDrawSetProportional](../functions/PlayerTextDrawSetProportional): Define se o espaçamento do texto de um player-textdraw é proporcional.
 - [PlayerTextDrawUseBox](../functions/PlayerTextDrawUseBox): Ative a caixa em um player-textdraw.
 - [PlayerTextDrawSetString](../functions/PlayerTextDrawSetString): Define o texto de um player-textdraw.
-- [PlayerTextDrawShow](../functions/PlayerTextDrawShow): Mostra um desenho de texto do jogador.
+- [PlayerTextDrawShow](../functions/PlayerTextDrawShow): Mostra um player-textdraw.
 - [PlayerTextDrawHide](../functions/PlayerTextDrawHide): Ocultar um player-textdraw.
 - [IsPlayerTextDrawVisible](../functions/IsPlayerTextDrawVisible): Verifica se um player-textdraw é mostrado para o jogador.
 - [IsValidPlayerTextDraw](../functions/IsValidPlayerTextDraw): Verifica se um player-textdraw é válido.
@@ -118,7 +119,7 @@ Ao criar um textdraw, você deve sempre decidir se o textdraw que você vai cria
 
 Um textdraw global é o mais fácil de criar e requer apenas uma variável. Esta variável é necessária para modificar o textdraw e mostrá-lo aos jogadores posteriormente. A declaração para tal textdraw precisa ser uma variável global na maioria dos casos. A variável textdraw também precisa ser prefixada com a tag _Text:_ e deve ser inicializada com o valor _Text:INVALID_TEXT_DRAW_. Se você omitir a inicialização, o textdraw poderá entrar em conflito com outros à medida que você adicionar mais textdraws.
 
-```c
+```pawn
 new Text:gMyText = Text:INVALID_TEXT_DRAW;
 ```
 ### Textdraw por jogador
@@ -131,7 +132,7 @@ Isso pode ser usado para evitar ultrapassar o limite global de textdraws, já qu
 
 Eles também são mais fáceis de gerenciar, pois se destroem automaticamente quando o jogador se desconecta.
 
-```c
+```pawn
 new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 ```
 :::info
@@ -154,7 +155,7 @@ Note que esta função apenas cria o textdraw, outras funções são usadas para
 
 **Parâmetros:**
 
-TextDrawCreate(Float:x, Float:y, text[])
+`TextDrawCreate(Float:x, Float:y, text[])`
 
 | Nome   | Descrição                             |
 | ------ | ------------------------------------- |
@@ -168,7 +169,7 @@ O ID do textdraw criado
 
 Vamos prosseguir com a criação do textdraw:
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 240.0, "Hello World!");
@@ -204,7 +205,7 @@ Para mostrar um textdraw para um único jogador, a função [TextDrawShowForPlay
 
 **Parâmetros:**
 
-TextDrawShowForPlayer(playerid, Text:text)
+`TextDrawShowForPlayer(playerid, Text:text)`
 
 | Nome     | Descrição                                    |
 | -------- | -------------------------------------------- |
@@ -215,9 +216,9 @@ TextDrawShowForPlayer(playerid, Text:text)
 
 Esta função não retorna nenhum valor específico.
 
-O playerid é passado por OnPlayerConnect e o desenho de texto ID é armazenado na variável 'gMyText'.
+O playerid é passado por OnPlayerConnect e o ID do textdraw é armazenado na variável 'gMyText'.
 
-```c
+```pawn
 public OnGameModeInit()
 {
     gMyText = TextDrawCreate(320.0, 320.0, "Hello World!");

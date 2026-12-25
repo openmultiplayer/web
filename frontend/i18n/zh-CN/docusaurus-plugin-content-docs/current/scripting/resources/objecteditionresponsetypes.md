@@ -1,6 +1,7 @@
 ---
 title: 物体编辑响应类型
 sidebar_label: 物体编辑响应类型
+tags: ["object"]
 ---
 
 :::info

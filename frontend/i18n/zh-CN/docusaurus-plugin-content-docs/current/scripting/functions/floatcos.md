@@ -2,12 +2,12 @@
 title: floatcos
 sidebar_label: floatcos
 description: 获取指定角度的余弦值
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
 
-获取指定角度的余弦值。输入角度可使用弧度、角度或梯度单位。
+获取指定角度的[余弦值](https://en.wikipedia.org/wiki/Sine_and_cosine)。输入角度可使用弧度、度数或百分度单位。
 
 | 参数           | 说明                                                                          |
 | -------------- | ----------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("90°的余弦值为 %.0f", floatcos(90.0, degrees));
@@ -29,11 +29,12 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-在大多数情况下，GTA/SA-MP 使用角度制表示方向，例如[GetPlayerFacingAngle](GetPlayerFacingAngle)。因此建议优先使用'degrees'角度模式而非弧度制。同时注意 GTA 的角度系统采用逆时针方向：270° 为东方，90° 为西方，南方仍为 180°，北方仍为 0°/360°。
+- 在大多数情况下，GTA/SA-MP 使用**角度制**表示方向，例如[GetPlayerFacingAngle](GetPlayerFacingAngle)。因此建议优先使用'**degrees**'角度模式而*非*弧度制。
+- 同时注意 GTA 的角度系统采用逆时针方向：270° 为东方，90° 为西方，南方仍为 180°，北方仍为 0°/360°。
 
 :::
 

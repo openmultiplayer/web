@@ -1,6 +1,7 @@
 ---
 title: "ID Kostiju"
 sidebar_label: "ID Kostiju"
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

@@ -23,7 +23,7 @@ Returns `true` if the NPC was put in the vehicle successfully, `false` otherwise
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcputinvehicle", true))
@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3   | Back-right passenger         |
 | 4+  | Passenger seats (coach etc.) |
 
-## Notes
+## Good to know
 
 - NPC will instantly appear in the vehicle without enter animation
 - Use NPC_GetVehicleID to check which vehicle an NPC is in

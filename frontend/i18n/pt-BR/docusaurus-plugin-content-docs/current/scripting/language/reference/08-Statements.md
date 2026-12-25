@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Instruções
 
 ---
@@ -199,7 +203,7 @@ state gps:handshake
 
 ---
 
-```c
+```pawn
 
 switch (weekday(12,31,1999))
 {

@@ -16,22 +16,22 @@ Sets the drunk level of a player which makes the player's camera sway and vehicl
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player is not connected.
+**0**: The function failed to execute. This means the player is not connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/drunk", true) == 0)
 {
-    SetPlayerDrunkLevel (playerid, 4000);
+    SetPlayerDrunkLevel(playerid, 4000);
     SendClientMessage(playerid, 0xFFFFFFAA, "You are now drunk; don't drink and drive!");
     return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

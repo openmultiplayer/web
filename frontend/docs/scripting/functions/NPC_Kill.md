@@ -23,7 +23,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npckill", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Use `INVALID_PLAYER_ID` for killerid if there is no killer
 - The reason parameter uses weapon IDs (WEAPON enum)

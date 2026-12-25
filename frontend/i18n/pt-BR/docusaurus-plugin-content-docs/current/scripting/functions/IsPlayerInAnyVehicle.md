@@ -21,7 +21,7 @@ Verifica se um jogador está dentro de qualquer veículo (como motorista ou pass
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/invehicle", true) == 0)

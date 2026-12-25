@@ -2,19 +2,19 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: 设置演员的朝向角度。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
 设置演员的朝向角度。
 
-| 参数        | 说明                                             |
-| ----------- | ------------------------------------------------ |
-| actorid     | 要设置朝向角度的演员 ID，由 CreateActor 函数返回 |
-| Float:angle | 要设置的朝向角度值（单位：度）                   |
+| 参数        | 说明                                                            |
+| ----------- | --------------------------------------------------------------- |
+| actorid     | 要设置朝向角度的演员 ID，由 [CreateActor](CreateActor) 函数返回 |
+| Float:angle | 要设置的朝向角度值（单位：度）                                  |
 
 ## 返回值
 
@@ -24,7 +24,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -54,4 +54,4 @@ SetActorFacingAngle(MyActor, 180.0);
 ## 相关函数
 
 - [GetActorFacingAngle](GetActorFacingAngle): 获取演员的朝向角度
-- [SetActorPos](SetActorPos): 设置演员的坐标位置
+- [SetActorPos](SetActorPos): 设置演员的位置

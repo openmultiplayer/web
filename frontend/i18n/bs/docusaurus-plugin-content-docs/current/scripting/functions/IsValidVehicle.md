@@ -2,12 +2,12 @@
 title: IsValidVehicle
 sidebar_label: IsValidVehicle
 description: Provjerava da li je vozilo kreirano.
-tags: []
+tags: ["vehicle"]
 ---
 
 :::note
 
-Ova funkcija nije prisutna u starim bibliotekama/library-ima pakiranim sa SA-MP serverom, međutim [najnovije verzije održavanih biblioteka/library-a](https://github.com/pawn-lang/samp-stdlib) sadrže ovu i druge deklaracije koje su ranije nedostajale .
+Ova funkcija nije prisutna u starim bibliotekama/library-ima pakiranim sa SA-MP serverom, međutim [najnovije verzije održavanih biblioteka/library-a](https://github.com/pawn-lang/samp-stdlib) sadrže ovu i druge deklaracije koje su ranije nedostajale.
 
 :::
 
@@ -27,21 +27,21 @@ Provjerava da li je vozilo kreirano.
 
 ## Primjer upotrebe
 
-```c
+```pawn
 #if !defined IsValidVehicle
     native IsValidVehicle(vehicleid);
 #endif
 
 // Count vehicles
-public OnPlayerCommandText(playerid,cmdtext[])
+public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strcmp(cmdtext,"/countvehicles",true))
+    if (!strcmp(cmdtext, "/countvehicles", true))
     {
         new
             count,
             msg[60];
 
-        for(new i; i < MAX_VEHICLES; i++)
+        for (new i; i < MAX_VEHICLES; i++)
         {
             if (IsValidVehicle(i)) count++;
         }

@@ -25,7 +25,7 @@ Ativa o callback quando um jogador entra/sai desta zona.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneID = INVALID_GANG_ZONE;
 
 public OnGameModeInit()

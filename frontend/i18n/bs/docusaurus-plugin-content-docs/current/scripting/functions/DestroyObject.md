@@ -2,16 +2,16 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: Uništava (briše) objekat koji je kreiran sa CreateObject.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
 
-Uništava (briše) objekat koji je kreiran sa CreateObject.
+Uništava (briše) objekat koji je kreiran sa [CreateObject](CreateObject).
 
-| Ime      | Deskripcija                                          |
-| -------- | ---------------------------------------------------- |
-| objectid | ID objekta koji se uništava. Kreiran sa CreateObject |
+| Ime      | Deskripcija                                                          |
+| -------- | -------------------------------------------------------------------- |
+| objectid | ID objekta koji se uništava. Kreiran sa [CreateObject](CreateObject) |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

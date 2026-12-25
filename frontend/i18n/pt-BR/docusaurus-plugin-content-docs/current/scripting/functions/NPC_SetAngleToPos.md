@@ -25,7 +25,7 @@ Retorna `true` se NPC foi girado com sucesso, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/lookatpos", true))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

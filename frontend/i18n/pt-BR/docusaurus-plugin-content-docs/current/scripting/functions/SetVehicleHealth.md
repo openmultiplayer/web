@@ -9,20 +9,20 @@ tags: ["vehicle"]
 
 Define a vida de um veículo. Quando a vida do veículo diminui, o motor irá fazer fumaça, até que arde quando diminuir para menos de 250 (25%).
 
-| Nome         | Descrição                         |
-| ------------ | --------------------------------- |
-| vehicleid    | O ID do veículo a definir a vida. |
-| Float:health | A vida, em valor float.           |
+| Nome         | Descrição                                             |
+| ------------ | ----------------------------------------------------- |
+| vehicleid    | O ID do veículo a definir a vida.                     |
+| Float:health | A [vida](../resources/vehiclehealth), em valor float. |
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. Isso significa que o veículo não existe.
+**0**: A função falhou ao ser executada. Isso significa que o veículo não existe.
 
 ## Exemplos
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new
@@ -34,11 +34,11 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-A vida máxima do veículo é 1000. Valores maiores são possíveis. Para mais informações sobre os valores de vida dos veículos , veja [esta](../resources/vehiclehealth) página.
+A vida máxima do veículo é **1000**. Valores maiores são possíveis. Para mais informações sobre os valores de vida dos veículos , veja [esta](../resources/vehiclehealth) página.
 
 :::
 

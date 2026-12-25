@@ -22,7 +22,7 @@ Bu geri çağırma herhangi bir geri döndürülen değer içermemekte.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "İndirme tamamlandı.");
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

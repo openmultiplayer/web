@@ -2,7 +2,7 @@
 title: ShowPlayerDialog
 sidebar_label: ShowPlayerDialog
 description: Mostra um dialog (janela) asíncrono (um único por vez).
-tags: ["player"]
+tags: ["player", "dialog"]
 ---
 
 ## Descrição
@@ -21,13 +21,13 @@ Mostra um dialog (janela) asíncrono (um único por vez).
 
 ## Retorno
 
-1: A função foi executada corretamente.
+**1**: A função foi executada corretamente.
 
-0: A função falhou ao executar. Isto significa que o jogador não está conectado.
+**0**: A função falhou ao executar. Isto significa que o jogador não está conectado.
 
 ## Exemplos
 
-```c
+```pawn
 // Define os dialogid dentro de uma enum
 enum
 {
@@ -62,12 +62,13 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST, "Buy Weapon", "
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy Weapon", "Weapon\tPrice\tAmmo\nDeagle\t$5000\t100\nSawnoff\t$5000\t100\nPistol\t$1000\t50", "Select", "Cancel");
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 
 - É recomendado usar enumerações (enums - veja abaixo) ou constantes (#define) para determinar quais dialogid's estão sendo usados, para evitar confusões no futuro. Você nunca deve usar números direto, porque isso gera confusões.
-- Use cores embutidas para múltiplas cores no texto. Usando -1 como dialogid fecha todos os dialogs abertos na tela do cliente (jogador).
+- Use [cores embutidas](../resources/colorslist#color-embedding) para múltiplas cores no texto.
+- Usando **-1** como `dialogid` fecha todos os dialogs abertos na tela do cliente (jogador).
 
 :::
 

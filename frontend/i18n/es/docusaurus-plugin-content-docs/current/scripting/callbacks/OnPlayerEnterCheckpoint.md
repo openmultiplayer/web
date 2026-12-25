@@ -18,7 +18,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 //En este ejemplo, un checkpoint se crea al jugador cuando spawnea,
 //el cual crea un vehículo y desactiva el checkpoint.
 public OnPlayerSpawn(playerid)
@@ -35,7 +35,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

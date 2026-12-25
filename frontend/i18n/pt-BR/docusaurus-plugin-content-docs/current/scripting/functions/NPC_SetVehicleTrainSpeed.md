@@ -15,7 +15,7 @@ Define a velocidade do veículo ferroviário de um NPC.
 | Nome | Descrição |
 | ----- | ---------------------- |
 | npcid | O ID do NPC |
-| speed | A velocidade do trem a ser definida |
+| Float:speed | A velocidade do trem a ser definida |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/settrainspeed ", true, 15))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Funciona apenas com veículos ferroviários (modelos 537, 538)
 - Use NPC_GetVehicleTrainSpeed para verificar a velocidade atual

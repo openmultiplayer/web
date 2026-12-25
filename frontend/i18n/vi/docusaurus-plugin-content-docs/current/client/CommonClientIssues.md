@@ -1,6 +1,7 @@
 ---
 title: Common Client Issues
 sidebar_label: Common Client Issues
+tags: ["client", "troubleshooting"]
 ---
 
 ### Tôi nhận được lỗi "San Andreas cannot be found"

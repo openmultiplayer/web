@@ -23,7 +23,7 @@ Alterna se um jogador pode controlar seu personagem ou não. O jogador também n
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      // Congela um jogador quando ele digita /freezeme

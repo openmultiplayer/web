@@ -18,11 +18,11 @@ Obtém a arma atual que um NPC está segurando.
 
 ## Retornos
 
-Retorna a arma ID que NPC está segurando atualmente.
+Retorna o ID da arma que NPC está segurando atualmente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweapon", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna 0 se o NPC não tiver arma (punhos)
 - A arma IDs é igual à arma do jogador IDs
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_SetWeapon](NPC_SetWeapon): Definir arma NPC
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição NPC
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição de um NPC
 
 ## Callbacks Relacionadas
 

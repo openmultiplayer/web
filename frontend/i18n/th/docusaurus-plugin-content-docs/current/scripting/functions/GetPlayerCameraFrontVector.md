@@ -2,7 +2,7 @@
 title: GetPlayerCameraFrontVector
 sidebar_label: GetPlayerCameraFrontVector
 description: This function will return the current direction of player's aiming in 3-D space, the coords are relative to the camera position, see GetPlayerCameraPos.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -12,9 +12,9 @@ This function will return the current direction of player's aiming in 3-D space,
 | Name     | Description                                                        |
 | -------- | ------------------------------------------------------------------ |
 | playerid | The ID of the player you want to obtain the camera front vector of |
-| Float:x  | A float to store the X coordinate, passed by reference.            |
-| Float:y  | A float to store the Y coordinate, passed by reference.            |
-| Float:z  | A float to store the Z coordinate, passed by reference.            |
+| &Float:x | A float to store the X coordinate, passed by reference.            |
+| &Float:y | A float to store the Y coordinate, passed by reference.            |
+| &Float:z | A float to store the Z coordinate, passed by reference.            |
 
 ## ส่งคืน
 
@@ -22,7 +22,7 @@ The position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // A simple command to manipulate this vector using the
 // positions from GetPlayerCameraPos. This command will create
 // a hydra missile in the direction of where the player is looking.
@@ -56,11 +56,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-In 0.3a the camera front vector is only obtainable when player is inside a rhino, S.W.A.T tank, fire truck, or on foot. Since 0.3b the camera data can be obtained when the player is in any vehicle or on foot.
+In **0.3a** the camera front vector is only obtainable when player is inside a rhino, S.W.A.T tank, fire truck, or on foot. Since **0.3b** the camera data can be obtained when the player is in any vehicle or on foot.
 
 :::
 

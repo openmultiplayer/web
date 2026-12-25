@@ -21,19 +21,19 @@ O valor arredondado como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 new value = floatround(3.3, floatround_ceil);
 printf("3.3 rounded to %d", value); // 3.3 arredondado para 4
 ```
 <br />
 
-```c
+```pawn
 new value = floatround(50.996229);
 printf("50.996229 rounded to %d", value); // 50.996229 arredondado para 51
 ```
 <br />
 
-```c
+```pawn
 new value = floatround(270.0034);
 printf("270.0034 rounded to %d", value); // 270.0034 arredondado para 270
 ```

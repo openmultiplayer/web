@@ -2,10 +2,10 @@
 title: GetPlayerObjectMovingTargetRot
 sidebar_label: GetPlayerObjectMovingTargetRot
 description: 获取玩家物体的移动目标旋转
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -27,7 +27,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 968, 1023.79541, -943.75879, 42.31450,   0.00000, 0.00000, 10.00000);
 MovePlayerObject(playerid, playerobjectid, 1023.79541, -943.75879, 42.31450,  0.8,   0.00000, -90.00000, 10.00000);
 
@@ -45,4 +45,4 @@ GetPlayerObjectMovingTargetRot(playerid, playerobjectid, rotationX, rotationY, r
 ## 相关函数
 
 - [GetPlayerObjectMovingTargetPos](GetPlayerObjectMovingTargetPos): 获取玩家物体的移动目标位置
-- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取全局物体的移动目标旋转
+- [GetObjectMovingTargetRot](GetObjectMovingTargetRot): 获取物体的移动目标旋转参数

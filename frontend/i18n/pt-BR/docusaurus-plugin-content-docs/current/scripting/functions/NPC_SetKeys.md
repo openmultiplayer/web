@@ -25,7 +25,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setkeys ", true, 9))
@@ -72,7 +72,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - As chaves afetam o comportamento do NPC em veículos e a pé
 - Use NPC_GetKeys para verificar os estados principais atuais

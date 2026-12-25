@@ -1,6 +1,7 @@
 ---
-title: 爆炸类型列表
-sidebar_label: 爆炸类型列表
+title: 爆炸列表
+sidebar_label: 爆炸列表
+tags: ["explosion"]
 ---
 
 :::info

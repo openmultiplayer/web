@@ -2,18 +2,18 @@
 title: SetPlayerSkillLevel
 sidebar_label: SetPlayerSkillLevel
 description: 设置玩家特定武器类型的技能等级。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
 设置玩家特定武器类型的技能等级。
 
-| 参数              | 说明                                              |
-| ----------------- | ------------------------------------------------- |
-| playerid          | 要设置武器技能的玩家 ID                           |
-| WEAPONSKILL:skill | 要设置的[武器技能类型](../resources/weaponskills) |
-| level             | 技能等级值（0-999），超出范围的数值会自动取极值   |
+| 参数              | 说明                                                                                    |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| playerid          | 要设置武器技能的玩家 ID                                                                 |
+| WEAPONSKILL:skill | 要设置的[武器技能类型](../resources/weaponskills)                                       |
+| level             | [技能等级值](../resources/weaponskills#技能等级)（0-999），超出范围的数值会被设为最大值 |
 
 ## 返回值
 
@@ -21,7 +21,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // 使玩家使用单手持短管霰弹枪
@@ -30,18 +30,18 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 重要说明
+## 值得了解
 
 :::warning
 
-skill 参数不是武器 ID，而是技能类型。[点击此处](../resources/weaponskills)查看技能类型列表。
+**skill** 参数不是武器 ID，而是技能类型。[点击此处](../resources/weaponskills)查看技能类型列表。
 
 :::
 
 ## 相关函数
 
 - [GetPlayerSkillLevel](GetPlayerSkillLevel): 获取玩家武器技能等级
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家手持武器
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家当前手持武器
 - [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 
 ## 相关信息

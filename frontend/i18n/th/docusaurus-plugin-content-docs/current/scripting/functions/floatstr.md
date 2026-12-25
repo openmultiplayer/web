@@ -2,7 +2,7 @@
 title: floatstr
 sidebar_label: floatstr
 description: Converts a string to a float.
-tags: []
+tags: ["string", "floating-point"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The requested float value.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new before[4] = "6.9"; // A STRING holding a FLOAT.
 SetPlayerPos(playerid, 0, 0, floatstr(before));
 ```

@@ -2,16 +2,16 @@
 title: ShowNameTags
 sidebar_label: ShowNameTags
 description: Toggle the drawing of nametags, health bars and armor bars above players.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## คำอธิบาย
 
 Toggle the drawing of nametags, health bars and armor bars above players.
 
-| Name    | Description                                     |
-| ------- | ----------------------------------------------- |
-| enabled | 0 to disable, 1 to enable (enabled by default). |
+| Name    | Description                                             |
+| ------- | ------------------------------------------------------- |
+| enabled | **0** to disable, **1** to enable (enabled by default). |
 
 ## ส่งคืน
 
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // This will fully disable all player nametags
@@ -28,11 +28,11 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-This function can only be used in OnGameModeInit. For other times, see ShowPlayerNameTagForPlayer.
+This function can only be used in [OnGameModeInit](../callbacks/OnGameModeInit). For other times, see ShowPlayerNameTagForPlayer.
 
 :::
 

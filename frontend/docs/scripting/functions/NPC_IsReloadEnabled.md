@@ -21,7 +21,7 @@ Returns `true` if auto-reload is enabled, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkreloadenabled", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Auto-reload makes NPCs automatically reload when their clip is empty
 - NPCs without auto-reload will stop shooting when their clip runs out

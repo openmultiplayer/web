@@ -11,7 +11,7 @@ Retorna a quantidade de memória disponível para heap/stack em bytes.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Heapspace: %i kilobytes", heapspace() / 1024);

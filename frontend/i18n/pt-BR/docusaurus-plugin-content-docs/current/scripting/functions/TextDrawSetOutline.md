@@ -8,7 +8,7 @@ tags: ["textdraw"]
 
 ## Descrição
 
-Define a espessura do contorno do texto de um textdraw. TextDrawBackgroundColor pode ser usado para alterar a cor.
+Define a espessura do contorno do texto de um textdraw. [TextDrawBackgroundColor](TextDrawBackgroundColor) pode ser usado para alterar a cor.
 
 | Nome | Descrição |
 | ----------- | -------------------------------------------------------------- |
@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
@@ -41,7 +41,7 @@ Se você quiser alterar o contorno de um textdraw que já foi mostrado, não ser
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawGetOutline](TextDrawGetOutline): Obtém a espessura do contorno do texto de um textdraw.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -50,9 +50,9 @@ Se você quiser alterar o contorno de um textdraw que já foi mostrado, não ser
 - [TextDrawAlignment](TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

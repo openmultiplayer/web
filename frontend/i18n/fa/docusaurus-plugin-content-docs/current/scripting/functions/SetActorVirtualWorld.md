@@ -11,10 +11,10 @@ tags: ["actor"]
 
 virtual world ای actor رو تنظیم می‌کنه. فقط بازیکنایی که در همون world هستن actor رو می‌بینن.
 
-| نام          | توضیحات                                                                           |
-| ------------ | --------------------------------------------------------------------------------- |
-| actorid      | ID actor (که از CreateActor برمی‌گرده) که virtual world ش رو می‌خوایم تنظیم کنیم. |
-| virtualWorld | virtual world که actor باید توش قرار بگیره.                                       |
+| نام          | توضیحات                                                                                        |
+| ------------ | ---------------------------------------------------------------------------------------------- |
+| actorid      | ID actor (که از [CreateActor](CreateActor) برمی‌گرده) که virtual world ش رو می‌خوایم تنظیم کنیم. |
+| virtualWorld | virtual world که actor باید توش قرار بگیره.                                                    |
 
 ## مقدار برگشتی
 
@@ -24,7 +24,7 @@ virtual world ای actor رو تنظیم می‌کنه. فقط بازیکنای�
 
 ## مثال‌ها
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

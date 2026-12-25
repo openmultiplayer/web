@@ -2,7 +2,7 @@
 title: SetSVarInt
 sidebar_label: SetSVarInt
 description: Postavlja cjelobrojnu server varijablu.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -22,13 +22,13 @@ Postavlja cjelobrojnu server varijablu.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ime varijable je prazno ili je preko 40 karaktera.
+**0**: Funkcija neuspješno izvršena. Ime varijable je prazno ili je preko 40 karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarInt("Version", 37);
 // ispisati će verziju koju server ima

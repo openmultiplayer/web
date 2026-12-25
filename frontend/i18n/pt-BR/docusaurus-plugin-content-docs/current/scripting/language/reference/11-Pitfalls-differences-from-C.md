@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Armadilhas: diferenças do C
 
 ---

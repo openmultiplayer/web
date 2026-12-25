@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Descriere
 
-Acest callback este apelat atunci când un jucător dă clic pe un player-textdraw. Nu este apelat atunci când jucătorul anulează modul de selectare (ESC) - cu toate acestea, OnPlayerClickTextDraw este.
+Acest callback este apelat atunci când un jucător dă clic pe un player-textdraw. Nu este apelat atunci când jucătorul anulează modul de selectare (ESC) - cu toate acestea, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) este.
 
 | Nume         | Descriere                                             |
 | ------------ | ----------------------------------------------------- |
@@ -20,7 +20,7 @@ Este întotdeauna numit primul în filterscripts, așa că returnarea 1 acolo bl
 
 ## Exemple
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -28,8 +28,8 @@ public OnPlayerConnect(playerid)
     // Creați textdraw-ul
     gPlayerTextDraw[playerid] = CreatePlayerTextDraw(playerid, 10.000000, 141.000000, "TextDraw-ul meu");
     PlayerTextDrawTextSize(playerid, gPlayerTextDraw[playerid], 60.000000, 20.000000);
-    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid],0);
-    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid],0x000000ff);
+    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid], 0);
+    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid], 0x000000ff);
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
@@ -65,11 +65,11 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 
-Când un jucător apasă ESC pentru a anula selectarea unui textdraw, OnPlayerClickTextDraw este apelat cu un ID textdraw „INVALID_TEXT_DRAW”. De asemenea, OnPlayerClickPlayerTextDraw nu va fi numit.
+Când un jucător apasă ESC pentru a anula selectarea unui textdraw, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) este apelat cu un ID textdraw „INVALID_TEXT_DRAW”. De asemenea, OnPlayerClickPlayerTextDraw nu va fi numit.
 
 :::
 

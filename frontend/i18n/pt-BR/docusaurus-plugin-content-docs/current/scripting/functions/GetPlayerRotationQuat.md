@@ -15,10 +15,10 @@ Retorna a rotação de um jogador em todos os eixos como um quatérnio.
 | Nome | Descrição |
 | -------- | ------------------------------------------------------------------------------------ |
 | playerid | O ID do jogador do qual obter a rotação.                                         |
-| &Float:w | Uma variável flutuante na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
-| &Float:x | Uma variável flutuante na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
-| &Float:z | Uma variável flutuante na qual armazenar o ângulo do quarto quaternion, passado por referência. |
+| &Float:w | Uma variável float na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
+| &Float:x | Uma variável float na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
+| &Float:y | Uma variável float na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
+| &Float:z | Uma variável float na qual armazenar o ângulo do quarto quaternion, passado por referência. |
 
 ## Retornos
 
@@ -26,11 +26,11 @@ Retorna a rotação de um jogador em todos os eixos como um quatérnio.
 
 **false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
-A rotação do jogador é armazenada nas variáveis ​​especificadas.
+A rotação do jogador é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -39,7 +39,7 @@ new
 
 GetPlayerRotationQuat(playerid, w, x, y, z);
 ```
-## Notas
+## Bom saber
 
 :::note
 

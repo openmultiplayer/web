@@ -23,20 +23,20 @@ Se a função não existe, retorna 0.
 
 ## Especificadores de Formato
 
-| **Placeholder** | **Significado**                                                                                                                                                                                                                                                                                                  |
-| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `a`             | Passa um array (o próximo placeholder deve ser d ou i para o tamanho do array, para que a função esteja ciente disso).<br/><br/>**NOTA**: Aceita apenas uma dimensão, então um truque como sizeof (array) + sizeof (array) \* sizeof (array[]) para o tamanho do array seria necessário para passar um array 2D. |
-| `c`             | Passa um único caractere.                                                                                                                                                                                                                                                                                        |
-| `d`,`i`         | Passa um número inteiro (número inteiro).                                                                                                                                                                                                                                                                        |
-| `x`             | Passa um número em notação hexadecimal.                                                                                                                                                                                                                                                                          |
-| `f`             | Passa um número de ponto flutuante.                                                                                                                                                                                                                                                                              |
-| `s`             | Passa uma string.                                                                                                                                                                                                                                                                                                |
+| **Placeholder** | **Significado**                                                                                                                                                                                                                                                                                                          |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `a`             | Passa um array (o próximo placeholder deve ser **d** ou **i** para o tamanho do array, para que a função esteja ciente disso).<br/><br/>**NOTA**: Aceita apenas uma dimensão, então um truque como sizeof (array) + sizeof (array) \* sizeof (array[]) para o tamanho do array seria necessário para passar um array 2D. |
+| `c`             | Passa um único caractere.                                                                                                                                                                                                                                                                                                |
+| `d`,`i`         | Passa um número inteiro (número inteiro).                                                                                                                                                                                                                                                                                |
+| `x`             | Passa um número em notação hexadecimal.                                                                                                                                                                                                                                                                                  |
+| `f`             | Passa um número de ponto flutuante.                                                                                                                                                                                                                                                                                      |
+| `s`             | Passa uma string.                                                                                                                                                                                                                                                                                                        |
 
 Os valores dos placeholders seguem exatamente a mesma ordem dos parâmetros na chamada.
 
 ## Exemplos
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -47,7 +47,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

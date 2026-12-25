@@ -19,8 +19,8 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
-new LANDING_GEAR_STATE:state = GetVehicleLandingGearState(vehicleid);
+```pawn
+new LANDING_GEAR_STATE:landingGearState = GetVehicleLandingGearState(vehicleid);
 ```
 
 ## توابع مرتبط

@@ -12,15 +12,15 @@ Ikonekta ang isang NPC sa server.
 | Name     | Description                                                                                                                       |
 | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | name[]   | Ang pangalan na dapat ikonekta ng NPC bilang. Dapat sundin ang parehong mga patakaran tulad ng mga karaniwang pangalan ng player. |
-| script[] | Ang pangalan ng script ng NPC na matatagpuan sa folder ng npcmodes (nang walang extension na .amx).                               |
+| script[] | Ang pangalan ng script ng NPC na matatagpuan sa folder ng **npcmodes** (nang walang extension na .amx).                           |
 
 ## Returns
 
-Ang function na ito ay palaging nag rereturn ng 1.
+Ang function na ito ay palaging nag rereturn ng **1**.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -28,11 +28,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 
-Ang mga NPC ay walang mga nametag. Maaaring i-script ang mga ito gamit ang Attach3DTextLabelToPlayer.
+Ang mga NPC ay walang mga nametag. Maaaring i-script ang mga ito gamit ang [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer).
 
 :::
 

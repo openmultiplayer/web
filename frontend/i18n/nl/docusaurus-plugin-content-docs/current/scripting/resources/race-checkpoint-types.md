@@ -2,6 +2,7 @@
 title: "Racetoets‑types"
 sidebar_label: "Racetoets‑types"
 description: Definities voor race‑checkpoints.
+tags: ["checkpoint", "racecheckpoint"]
 ---
 
 :::note

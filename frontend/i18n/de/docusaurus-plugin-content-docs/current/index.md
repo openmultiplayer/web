@@ -1,17 +1,25 @@
-# SA-MP Wiki und open.mp Dokumentation
+---
+tags: ["getting started"]
+---
 
-Willkommen im SA-MP/open.mp Wiki, das vom open.mp Team und weiten teilen der Commounity gepflegt wird!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Ziel dieser Webseite ist es, eine leicht zugängliche und einfach beizutragende Dokumentation für SA-MP und open.mp bereitzustellen.
+# open.mp-Dokumentation
 
-## Das SA-MP Wiki existiert nicht mehr
+Alles zum Betreiben eines Servers, zum Scripten in Pawn und zum Spielen auf open.mp, einschließlich des kompletten SA-MP-Wikis, aktuell gehalten vom open.mp-Team und der Community.
 
-Unglücklicherweise wurde das SA-MP Wiki im späten September 2020 offline genommen und später als nicht bearbeitbares Archiv wiederhergestellt.
+<DocsIntroCards />
 
-Kurz gesagt: Wir brauchen die Hilfe der Community, um die Inhalte des alten Wikis hierher zurück zu ihrem neuen Zuhause zu bringen.
+## Du kommst von SA-MP?
 
-Wenn du interessiert bist, schau dir [Diese Seite](/docs/meta/Contributing) für mehr Informationen an.
+open.mp ist abwärtskompatibel zu SA-MP: Dein Gamemode, deine Filterscripts und die Clients deiner Spieler funktionieren weiter. Die [Installationsanleitung](/docs/server/Installation) zeigt, wie du einen SA-MP-Server umziehst, und die [open.mp-Funktionen](/docs/server/omp-functions) zeigen, was danach neu ist.
 
-Wenn du keine Erfahrungen mit GitHub oder dem Konvertieren von HTML hast, keine Sorge! Du kannst uns helfen, indem du uns über alle möglichen Probleme hinweist (via [Discord](https://discord.gg/samp), [Forum](https://forum.open.mp) oder Soziale Medien), und das Wichtigste ist: _Verbreite die Botschaft!_ Also stelle sicher, das du diese Seite in deinen Lesezeichen hast und teile es mit jedem der sich darüber wundert wo das SA-MP Wiki hin ist.
+Suchst du etwas Bestimmtes? Drücke <kbd>Ctrl</kbd> + <kbd>K</kbd>, um alle Seiten zu durchsuchen.
 
-Wir heißen jede Mitwirkung bei der Verbesserung der Dokumentation sowie bei Tutorials und Guides für gängige Aufgaben wie das Erstellen von einfachen Gamemodes und die Nutzung üblicher Bibliotheken und Plugins willkommen. Wenn du interessiert bist mitzuhelfen, geh einfach zur [GitHub Seite](https://github.com/openmultiplayer/web).
+## Wo das SA-MP-Wiki geblieben ist
+
+Das ursprüngliche SA-MP-Wiki ging im September 2020 offline und kam nur als schreibgeschütztes Archiv zurück. Sein Inhalt lebt jetzt hier, von der Community übertragen, wo er weiter korrigiert und erweitert werden kann.
+
+## Hilf mit, die Dokumentation zu verbessern
+
+Jede Seite hier kann bearbeitet werden. Unter [Mitwirken](/docs/meta/Contributing) erfährst du, wie es geht, oder nutze **Auf GitHub bearbeiten** auf jeder Seite. Kein GitHub? Fehler auf [Discord](https://discord.gg/samp) oder im [Forum](https://forum.open.mp) zu melden, hilft genauso. Anleitungen und Tutorials für häufige Aufgaben sind besonders willkommen.

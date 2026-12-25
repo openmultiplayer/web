@@ -24,19 +24,17 @@ Set a vehicle's position
 
 ## Examples
 
-```c
+```pawn
 // Put the player's vehicle at the coordinates 0.0, 0.0, 3.0 (center of SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0.0, 0.0, 3.0);
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Known Bug(s):
-
-- An empty vehicle will not fall after being teleported into the air!
+**Known Bug(s):** An empty vehicle will not fall after being teleported into the air!
 
 :::
 

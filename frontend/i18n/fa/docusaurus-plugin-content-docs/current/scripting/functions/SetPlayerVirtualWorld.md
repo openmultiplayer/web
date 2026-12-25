@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/world3", true) == 0)
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-دنیای مجازی پیش‌فرض ۰ است.
+دنیای مجازی پیش‌فرض **۰** است.
 
 :::
 

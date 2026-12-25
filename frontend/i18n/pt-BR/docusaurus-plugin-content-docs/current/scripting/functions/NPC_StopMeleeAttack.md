@@ -22,7 +22,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcstopmelee", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 
 ```
-## Notas
+## Bom saber
 
 - Isso interrompe imediatamente qualquer animação de ataque corpo a corpo em andamento
 - O NPC retornará à sua posição normal

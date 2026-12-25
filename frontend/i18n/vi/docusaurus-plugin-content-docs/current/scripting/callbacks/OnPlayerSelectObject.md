@@ -21,15 +21,15 @@ Callback này được gọi khi người chơi chọn một đối tượng sau
 
 ## Giá trị trả về
 
-1 - Sẽ ngăn các script khác nhận callback này.
+**1** - Sẽ ngăn các script khác nhận callback này.
 
-0 - Cho biết callback này sẽ được truyền cho script tiếp theo.
+**0** - Cho biết callback này sẽ được truyền cho script tiếp theo.
 
 Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

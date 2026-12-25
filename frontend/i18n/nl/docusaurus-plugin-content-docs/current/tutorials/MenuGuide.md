@@ -1,6 +1,7 @@
 ---
 title: Menu Guide
 sidebar_label: Menu Guide
+tags: ["tutorial", "menu"]
 ---
 
 Een korte guide over het menu-systeem van de game. Dit systeem verschilt van SA-MP-dialogs en sluit beter aan bij de traditionele UI van de originele game.
@@ -64,7 +65,7 @@ Uitleg [AddMenuItem](../scripting/functions/AddMenuItem):
 
 ## Actie bij selectie
 
-Wanneer een speler een item kiest, wordt [OnPlayerSelectedMenuRow](../scripting/callbacks/OnPlayerSelectedMenuRow) aangeroepen. Gebruik `GetPlayerMenu` om te controleren of het ons menu is, en `switch(row)` voor de keuze.
+Wanneer een speler een item kiest, wordt [OnPlayerSelectedMenuRow](../scripting/callbacks/OnPlayerSelectedMenuRow) aangeroepen. Gebruik `GetPlayerMenu` om te controleren of het ons menu is, en `switch` voor de keuze.
 
 ```pawn
 public OnPlayerSelectedMenuRow(playerid, row)

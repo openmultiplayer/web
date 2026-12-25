@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: Bu fonksiyonu, bir oyuncuya kamera yerleştirmek için kullanabilirsiniz.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Açıklama
@@ -20,7 +20,7 @@ Bu fonksiyon, herhangi bir return döndürmez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

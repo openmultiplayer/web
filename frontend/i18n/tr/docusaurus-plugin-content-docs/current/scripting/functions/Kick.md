@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: Oyuncuyu sunucudan atma.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -15,19 +15,19 @@ Oyuncuyu sunucudan atma. Oynamaya devam etmek istiyorsa oyundan çıkıp tekrar 
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon, fonksiyonun yürütülmesi başarısız olsa bile her zaman 1 döndürür. (belirtilen ID oyunda olmasa bile).
+Bu fonksiyon, fonksiyonun yürütülmesi başarısız olsa bile her zaman **1** döndürür. (belirtilen ID oyunda olmasa bile).
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 
-Kick() fonksiyonu kullanılmadan önce giden mesaj (örn. SendClientMessage) veya başka bir fonksiyon oyuncuya ulaşmayacaktır. Mesajın veya bir başka fonksiyonun oyuncuya ulaşması için zamanlayıcı (timer) kullanılmalıdır.
+Kick fonksiyonu kullanılmadan önce giden mesaj (örn. SendClientMessage) veya başka bir fonksiyon oyuncuya ulaşmayacaktır. Mesajın veya bir başka fonksiyonun oyuncuya ulaşması için zamanlayıcı (timer) kullanılmalıdır.
 
 :::
 
 ## Örnekler
 
-```c
+```pawn
 // Oyuncuyu sunucudan atmadan önce bir mesaj (örn. sunucudan atılma açıklaması) göndermek için
 // bir zamanlayıcı (timer) oluşturmanız gerekir. Bu zamanlayıcının bir kaç milisaniye olması yeterlidir,
 // ancak alt taraftaki örnekte güvenli olması açısından tam bir saniye kullanılmıştır.

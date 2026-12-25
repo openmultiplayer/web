@@ -1,6 +1,7 @@
 ---
 title: Body parts
 sidebar_label: Body parts
+tags: ["player", "damage"]
 ---
 
 :::info

@@ -17,13 +17,13 @@ Stavlja igrača u vozilo.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Igrač ili vozilo ne postoje.
+**0**: Funkcija neuspješno izvršena. Igrač ili vozilo ne postoje.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,11 +39,11 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 4+ - Putnička sjedala (kauč i sl.)
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Možete koristiti GetPlayerVehicleSeat u petlji kako biste provjerili da li neko mjesto zauzima bilo koji igrač.
+Možete koristiti [GetPlayerVehicleSeat](GetPlayerVehicleSeat) u petlji kako biste provjerili da li neko mjesto zauzima bilo koji igrač.
 
 :::
 

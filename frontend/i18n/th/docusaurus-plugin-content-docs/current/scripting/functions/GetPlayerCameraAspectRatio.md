@@ -2,12 +2,12 @@
 title: GetPlayerCameraAspectRatio
 sidebar_label: GetPlayerCameraAspectRatio
 description: Retrieves the aspect ratio of a player's camera.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
 
-Retrieves the aspect ratio of a player's camera.
+Retrieves the [aspect ratio](https://en.wikipedia.org/wiki/Aspect_ratio_(image)) of a player's camera.
 
 | Name     | Description                                             |
 | -------- | ------------------------------------------------------- |
@@ -19,13 +19,13 @@ The aspect ratio of the player's camera, as a float. The aspect ratio can be one
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new szString[144];
 format(szString, sizeof(szString), "Your aspect ratio: %f", GetPlayerCameraAspectRatio(playerid));
 SendClientMessage(playerid, -1, szString);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

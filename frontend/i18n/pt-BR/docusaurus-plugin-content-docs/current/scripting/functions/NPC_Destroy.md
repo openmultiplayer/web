@@ -22,7 +22,7 @@ Retorna `true` se NPC foi destruído com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/destroynpc", true))
@@ -50,18 +50,18 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- Isso removerá completamente o NPC do servidor e o ID se tornará inválido após a destruição.
+Isso removerá completamente o NPC do servidor e o ID se tornará inválido após a destruição.
 
 :::
 
 ## Funções Relacionadas
 
 - [NPC_Create](NPC_Create): Cria um novo NPC.
-- [NPC_IsValid](NPC_IsValid): Verifica se um NPC ID é válido.
+- [NPC_IsValid](NPC_IsValid): Verifica se um ID de NPC é válido.
 
 ## Callbacks Relacionadas
 

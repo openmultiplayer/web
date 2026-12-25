@@ -1,3 +1,4 @@
+import Head from "@docusaurus/Head";
 import Link from "@docusaurus/Link";
 import Translate, { translate } from "@docusaurus/Translate";
 import type { Props } from "@theme/NotFound/Content";
@@ -9,8 +10,11 @@ import styles from "./styles.module.css";
 export default function NotFoundContent({ className }: Props): ReactNode {
   return (
     <main className={clsx(styles.notFound, className)}>
+      <Head>
+        <meta name="omp-not-found" />
+      </Head>
       <section className={styles.content}>
-        <h1 className={styles.title}>
+        <h1 className="omp-page-title">
           <Translate id="notFound.title" description="404 page title">
             Page Not Found
           </Translate>
@@ -26,7 +30,7 @@ export default function NotFoundContent({ className }: Props): ReactNode {
         />
         <div className={styles.actions}>
           <Link
-            className={clsx("button button--primary button--lg", styles.button)}
+            className={"button button--primary"}
             to="/"
           >
             <Translate id="notFound.home" description="404 page home button">
@@ -34,7 +38,7 @@ export default function NotFoundContent({ className }: Props): ReactNode {
             </Translate>
           </Link>
           <Link
-            className={clsx("button button--secondary button--lg", styles.button)}
+            className={"button button--secondary"}
             to="/docs"
           >
             <Translate id="notFound.docs" description="404 page documentation button">
@@ -42,7 +46,7 @@ export default function NotFoundContent({ className }: Props): ReactNode {
             </Translate>
           </Link>
           <Link
-            className={clsx("button button--secondary button--lg", styles.button)}
+            className={"button button--secondary"}
             to="/servers"
           >
             <Translate id="notFound.servers" description="404 page servers button">

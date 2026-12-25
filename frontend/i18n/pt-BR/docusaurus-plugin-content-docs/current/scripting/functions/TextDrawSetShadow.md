@@ -10,10 +10,10 @@ tags: ["textdraw"]
 
 Define o tamanho da sombra do texto de um textdraw.
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------------------------------------------------------------------- |
-| Text:textid | O ID do textdraw para definir o tamanho da sombra.                                                       |
-| shadowSize | O tamanho da sombra. 1 é geralmente usado para um tamanho de sombra normal. 0 desativa a sombra completamente. |
+| Nome        | Descrição                                                                                                              |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Text:textid | O ID do textdraw para definir o tamanho da sombra.                                                                     |
+| shadowSize  | O tamanho da sombra. **1** é geralmente usado para um tamanho de sombra normal. **0** desativa a sombra completamente. |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Define o tamanho da sombra do texto de um textdraw.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -49,7 +49,7 @@ Se você quiser alterar a sombra de um textdraw que já está sendo mostrado, n�
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawGetShadow](TextDrawGetShadow): Obtém o tamanho da sombra do texto de um textdraw.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -58,9 +58,9 @@ Se você quiser alterar a sombra de um textdraw que já está sendo mostrado, n�
 - [TextDrawAlignment](TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

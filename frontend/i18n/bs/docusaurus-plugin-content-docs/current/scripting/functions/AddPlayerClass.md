@@ -2,36 +2,36 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Dodaje klasu na listu selekcije klasa.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Deskripcija
 
 Dodaje klasu na listu selekcije klasa. Klase se koriste da se igrači spawnaju sa skinom njihovog odabira.
 
-| Ime           | Deskripcija                                                |
-| ------------- | ---------------------------------------------------------- |
-| modelid       | Skin sa kojim će se igrač spawnovati/stvoriti.             |
-| Float:spawn_x | X kordinata spawnpointa ove klase.                         |
-| Float:spawn_y | Y kordinata spawnpointa ove klase.                         |
-| Float:spawn_z | Z kordinata spawnpointa ove klase.                         |
-| Float:z_angle | Smjer u koji će igrač gledati nakon spawnovanja/stvaranja. |
-| weapon1       | Prvo spawn-oružje za igrača.                               |
-| weapon1_ammo  | Količina municije za primarno spawn oružje.                |
-| weapon2       | Drugo spawn-oružje za igrača.                              |
-| weapon2_ammo  | Količina municije za sekundarno spawn oružje.              |
-| weapon3       | Treće spawn-oružje za igrača.                              |
-| weapon3_ammo  | Količina municije za treće spawn oružje.                   |
+| Ime                           | Deskripcija                                                |
+| ----------------------------- | ---------------------------------------------------------- |
+| [modelid](../resources/skins) | Skin sa kojim će se igrač spawnovati/stvoriti.             |
+| Float:spawn_x                 | X kordinata spawnpointa ove klase.                         |
+| Float:spawn_y                 | Y kordinata spawnpointa ove klase.                         |
+| Float:spawn_z                 | Z kordinata spawnpointa ove klase.                         |
+| Float:z_angle                 | Smjer u koji će igrač gledati nakon spawnovanja/stvaranja. |
+| weapon1                       | Prvo spawn-oružje za igrača.                               |
+| weapon1_ammo                  | Količina municije za primarno spawn oružje.                |
+| weapon2                       | Drugo spawn-oružje za igrača.                              |
+| weapon2_ammo                  | Količina municije za sekundarno spawn oružje.              |
+| weapon3                       | Treće spawn-oružje za igrača.                              |
+| weapon3_ammo                  | Količina municije za treće spawn oružje.                   |
 
 ## Returns
 
-ID klase koja je upravo dodana.
+**ID klase** koja je upravo dodana.
 
-319 ako je limit klasa (320) dostignut. Najveći mogući ID klase je 319.
+**319** ako je limit klasa (320) dostignut. Najveći mogući ID klase je 319.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Igrači mogu da se spawnaju i sa CJ (0) ili Truth (1) skinom.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

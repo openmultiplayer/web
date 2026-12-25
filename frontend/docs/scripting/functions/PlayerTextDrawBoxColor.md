@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Description
 
-Sets the color of a textdraw's box (PlayerTextDrawUseBox).
+Sets the color of a textdraw's box ([PlayerTextDrawUseBox](PlayerTextDrawUseBox)).
 
 | Name              | Description                                                  |
 | ----------------- | ------------------------------------------------------------ |
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

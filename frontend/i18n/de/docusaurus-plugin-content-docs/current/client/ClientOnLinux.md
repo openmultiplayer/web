@@ -2,6 +2,7 @@
 title: "open.mp Client unter Linux"
 sidebar_label: "open.mp Client unter Linux"
 description: Anleitung zum Ausführen des open.mp Clients unter Linux.
+tags: ["client", "linux", "installation"]
 ---
 
 # Anleitung zum Ausführen des open.mp Clients unter Linux

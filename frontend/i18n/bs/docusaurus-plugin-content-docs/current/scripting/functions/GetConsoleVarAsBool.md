@@ -2,7 +2,7 @@
 title: GetConsoleVarAsBool
 sidebar_label: GetConsoleVarAsBool
 description: Dobij bool(ean) vrijednost varijable iz konzole.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Vrijednost navedene console varijable. 0 ako navedena console varijabla nije boo
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetConsoleVarAsBool("query");
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

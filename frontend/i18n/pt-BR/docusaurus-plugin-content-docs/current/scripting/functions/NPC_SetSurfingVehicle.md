@@ -1,7 +1,7 @@
 ---
 title: NPC_SetSurfingVehicle
 sidebar_label: NPC_SetSurfingVehicle
-description: "Define o veículo em que um NPC está navegando."
+description: "Define o veículo em que um NPC está surfando."
 tags: ["npc", "surfing", "vehicle"]
 ---
 
@@ -10,12 +10,12 @@ tags: ["npc", "surfing", "vehicle"]
 
 ## Descrição
 
-Define o veículo em que um NPC está navegando.
+Define o veículo em que um NPC está surfando.
 
 | Nome      | Descrição    |
 | --------- | ------------ |
 | npcid     | O ID do NPC  |
-| vehicleid | O veículo ID |
+| vehicleid | O ID do veículo |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingvehicle ", true, 19))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Esta função permite que NPCs "surfe" nos veículos, o que significa que eles se moverão junto com o veículo enquanto mantêm sua posição em relação a ele
 - O NPC seguirá o movimento, rotação e mudanças de posição do veículo
@@ -54,11 +54,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Funções Relacionadas
 
-- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está navegando
-- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está navegando
-- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): Define o objeto do jogador em que um NPC está navegando
-- [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): Define o deslocamento de navegação para um NPC
-- [NPC_ResetSurfingData](NPC_ResetSurfingData): redefine todos os dados de navegação para um NPC
+- [NPC_GetSurfingVehicle](NPC_GetSurfingVehicle): Obtém o veículo em que um NPC está surfando
+- [NPC_SetSurfingObject](NPC_SetSurfingObject): Define o objeto em que um NPC está surfando
+- [NPC_SetSurfingPlayerObject](NPC_SetSurfingPlayerObject): Define o objeto do jogador em que um NPC está surfando
+- [NPC_SetSurfingOffsets](NPC_SetSurfingOffsets): Define o deslocamento de surf para um NPC
+- [NPC_ResetSurfingData](NPC_ResetSurfingData): redefine todos os dados de surf para um NPC
 
 ## Callbacks Relacionadas
 

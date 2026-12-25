@@ -16,11 +16,11 @@ This function is used to execute an SQL query on an opened SQLite database.
 
 ## ส่งคืน
 
-The query result index (starting at 1).
+The query result index (**starting at 1**).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new DB:db_handle;
 // ...
 public OnGameModeInit()
@@ -54,7 +54,7 @@ public OnGameModeExit()
 public OnPlayerSpawn(playerid)
 {
     // Declare "query" and "p_name"
-    static query[98], p_name[MAX_PLAYER_NAME+1];
+    static query[98], p_name[MAX_PLAYER_NAME + 1];
 
     // Stores the name of the player to "p_name"
     GetPlayerName(playerid, p_name, sizeof p_name);
@@ -72,7 +72,7 @@ public OnPlayerSpawn(playerid)
 GetNameBySpawnID(spawn_id)
 {
     // Declare "p_name"
-    new p_name[MAX_PLAYER_NAME+1];
+    new p_name[MAX_PLAYER_NAME + 1];
 
     // Declare "query" and "db_result"
     static query[60], DBResult:db_result;
@@ -98,11 +98,11 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Always free the result by using db_free_result!
+**Always** free the result by using db_free_result!
 
 :::
 

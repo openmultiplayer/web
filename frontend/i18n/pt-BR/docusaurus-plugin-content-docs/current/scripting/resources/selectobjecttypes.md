@@ -1,6 +1,7 @@
 ---
 title: Tipos de Seleção de Objeto
 sidebar_label: Tipos de Seleção de Objeto
+tags: ["object"]
 ---
 
 :::info

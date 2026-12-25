@@ -13,11 +13,11 @@ This function is deprecated. Please see [DB_GetRowCount](DB_GetRowCount).
 
 ## Description
 
-Returns the number of rows from a db_query
+Returns the number of rows from a [db_query](db_query).
 
-| Name              | Description            |
-| ----------------- | ---------------------- |
-| DBResult:dbresult | The result of db_query |
+| Name              | Description                        |
+| ----------------- | ---------------------------------- |
+| DBResult:dbresult | The result of [db_query](db_query) |
 
 ## Returns
 
@@ -25,7 +25,7 @@ The number of rows in the result.
 
 ## Examples
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -57,7 +57,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -108,11 +108,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
 
 :::
 

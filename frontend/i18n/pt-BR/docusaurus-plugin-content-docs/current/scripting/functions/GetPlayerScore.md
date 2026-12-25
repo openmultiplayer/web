@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Esta função retorna a pontuação de um jogador conforme foi definida usando SetPlayerScore
+Esta função retorna a pontuação de um jogador conforme foi definida usando [SetPlayerScore](SetPlayerScore).
 
 | Nome | Descrição |
 | -------- | ------------------------------- |
@@ -20,8 +20,8 @@ A pontuação do jogador.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))
     {

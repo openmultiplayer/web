@@ -10,10 +10,10 @@ tags: ["file management"]
 
 Escreva texto em um arquivo.
 
-| Nome | Descrição |
-| -------------- | ------------------------------------------------------- |
-| File:handle | O identificador do arquivo no qual gravar (retornado por fopen). |
-| const string[] | A sequência de texto a ser gravada no arquivo.             |
+| Nome           | Descrição                                                                 |
+| -------------- | ------------------------------------------------------------------------- |
+| File:handle    | O identificador do arquivo no qual gravar (retornado por [fopen](fopen)). |
+| const string[] | A sequência de texto a ser gravada no arquivo.                            |
 
 ## Retornos
 
@@ -21,7 +21,7 @@ O comprimento da string escrita como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente escrita"
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 new File:handle = fopen("file.txt");
 
@@ -57,7 +57,7 @@ if (handle)
     // Sucesso
 
     // Leia o arquivo inteiro
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -79,7 +79,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 
@@ -100,17 +100,17 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Esta função grava no arquivo em UTF-8, que não suporta alguns símbolos de idioma localizados.
+Esta função grava no arquivo em [UTF-8](https://en.wikipedia.org/wiki/UTF-8), que não suporta alguns símbolos de idioma localizados.
 
 :::
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

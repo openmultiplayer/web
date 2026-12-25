@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Descrição
 
-Este evento é chamado quando um spawna. (Após chamada da função SpawnPlayer)
+Este evento é chamado quando um spawna. (Após chamada da função [SpawnPlayer](../functions/SpawnPlayer))
 
 | Nome     | Descrição                  |
 | -------- | -------------------------- |
@@ -15,15 +15,15 @@ Este evento é chamado quando um spawna. (Após chamada da função SpawnPlayer)
 
 ## Retorno
 
-0 - Impedirá que outros filterscripts recebam este retorno de chamada.
+**0** - Impedirá que outros filterscripts recebam este retorno de chamada.
 
-1 - Indica que este retorno de chamada será passado para o próximo filterscript.
+**1** - Indica que este retorno de chamada será passado para o próximo filterscript.
 
 É sempre chamado primeiro nos filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

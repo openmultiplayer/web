@@ -2,12 +2,12 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Ovaj callback je pozvan kada igrač selektuje objekat nakon što je SelectObject funkcija iskorištena.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač selektuje objekat nakon što je SelectObject funkcija iskorištena.
+Ovaj callback je pozvan kada igrač selektuje objekat nakon što je [SelectObject](../functions/SelectObject) funkcija iskorištena.
 
 | Ime      | Deskripcija                                     |
 | -------- | ----------------------------------------------- |
@@ -21,15 +21,15 @@ Ovaj callback je pozvan kada igrač selektuje objekat nakon što je SelectObject
 
 ## Returns
 
-1 - Spriječiti će da druge skripte primaju ovaj callback.
+**1** - Spriječiti će da druge skripte primaju ovaj callback.
 
-0 - Govori da će ovaj callback biti proslijeđen do naredne skripte.
+**0** - Govori da će ovaj callback biti proslijeđen do naredne skripte.
 
 Uvijek je pozvan prvi u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

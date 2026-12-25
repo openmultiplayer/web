@@ -22,7 +22,7 @@ Retorna `true` se NPC for gerado, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkspawned", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - É diferente de [NPC_IsValid](NPC_IsValid), que verifica se NPC existe
 

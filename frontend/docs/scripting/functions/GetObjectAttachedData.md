@@ -26,7 +26,7 @@ Get the attachment data of an object.
 
 ## Examples
 
-```c
+```pawn
 new
     parentVehicle,
     parentObject,

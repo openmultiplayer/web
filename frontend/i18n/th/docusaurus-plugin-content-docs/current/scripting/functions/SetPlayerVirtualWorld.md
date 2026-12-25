@@ -16,13 +16,13 @@ Set the virtual world of a player. They can only see other players or vehicles t
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player is not connected.
+**0**: The function failed to execute. This means the player is not connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp(cmdtext, "/world3", true) == 0)
 {
     SetPlayerVirtualWorld(playerid, 3);
@@ -30,11 +30,11 @@ if (strcmp(cmdtext, "/world3", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-The default virtual world is 0.
+The default virtual world is **0**.
 
 :::
 

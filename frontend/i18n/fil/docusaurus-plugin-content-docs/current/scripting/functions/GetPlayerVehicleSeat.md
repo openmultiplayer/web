@@ -19,7 +19,7 @@ Alamin kung nasaang upuan nakaupo ang manlalaro.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 if (strcmp(cmdtext, "/myseat", true) == 0)
 {
     new

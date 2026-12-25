@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Mô Tả
 
-Callback này được gọi khi một người chơi bắt đầu thoát khỏi một phương tiện.
+Callback này được gọi khi một người chơi **bắt đầu** thoát khỏi một phương tiện.
 
 | Tên       | Mô Tả                                             |
 | --------- | ------------------------------------------------- |
@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::warning
 
-Không được gọi nếu người chơi bị rơi khỏi xe đạp hoặc bị loại khỏi phương tiện bằng các phương pháp khác như sử dụng [SetPlayerPos](../functions/SetPlayerPos). Bạn cần sử dụng [OnPlayerStateChange](OnPlayerStateChange) và kiểm tra xem trạng thái cũ của họ là `PLAYER_STATE_DRIVER` hoặc `PLAYER_STATE_PASSENGER` và trạng thái mới của họ là `PLAYER_STATE_ONFOOT`.
+- Không được gọi nếu người chơi bị rơi khỏi xe đạp hoặc bị loại khỏi phương tiện bằng các phương pháp khác như sử dụng [SetPlayerPos](../functions/SetPlayerPos).
+- Bạn cần sử dụng [OnPlayerStateChange](OnPlayerStateChange) và kiểm tra xem trạng thái cũ của họ là `PLAYER_STATE_DRIVER` hoặc `PLAYER_STATE_PASSENGER` và trạng thái mới của họ là `PLAYER_STATE_ONFOOT`.
 
 :::
 

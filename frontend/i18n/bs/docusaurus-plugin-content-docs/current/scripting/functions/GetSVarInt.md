@@ -2,7 +2,7 @@
 title: GetSVarInt
 sidebar_label: GetSVarInt
 description: Dobija cjelobrojnu vrijednost server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -15,17 +15,17 @@ Ova funkcija je dodana u SA-MP 0.3.7 R2 i ne radi u nižim verzijama!
 
 Dobija cjelobrojnu vrijednost server varijable.
 
-| Ime     | Deskripcija                                                                         |
-| ------- | ----------------------------------------------------------------------------------- |
-| varname | Ime server varijable (osjetljivo na mala i velika slova). Dodijeljeno u SetSVarInt. |
+| Ime     | Deskripcija                                                                                       |
+| ------- | ------------------------------------------------------------------------------------------------- |
+| varname | Ime server varijable (osjetljivo na mala i velika slova). Dodijeljeno u [SetSVarInt](SetSVarInt). |
 
 ## Returns
 
-Cijelobrojna vrijednost navedene varijable servera. I dalje će vraćati 0 ako varijabla nije postavljena.
+Cijelobrojna vrijednost navedene varijable servera. I dalje će vraćati **0** ako varijabla nije postavljena.
 
 ## Primjeri
 
-```c
+```pawn
 // postavi "Version"
 SetSVarInt("Version", 37);
 // ispisati će verziju koju server ima

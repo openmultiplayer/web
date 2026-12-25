@@ -2,16 +2,16 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: This callback is called when a filterscript is initialized (loaded).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Description
 
-This callback is called when a filterscript is initialized (loaded). It is only called inside the filterscript which is starting.
+This callback is called when a filterscript is **init**ialized (loaded). It is only called inside the filterscript which is starting.
 
 ## Examples
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

@@ -2,23 +2,28 @@
 title: Introductie
 sidebar_label: Introductie
 description: Documentatie voor open.mp en SA-MP-modificaties
-sidebar_position: 1
+sidebar_position: 0
+tags: ["getting started"]
 ---
 
-# SA-MP Wiki en open.mp Documentatie
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Welkom bij de SA-MP/open.mp wiki, onderhouden door het open.mp-team en de bredere SA-MP-community!
+# open.mp-documentatie
 
-Deze site heeft als doel een gemakkelijk toegankelijke en eenvoudig bij te dragen documentatiebron te bieden voor SA-MP en open.mp.
+Alles voor het draaien van een server, scripten in Pawn en spelen op open.mp, inclusief de volledige SA-MP-wiki, bijgehouden door het open.mp-team en de community.
 
-## De SA-MP wiki is verdwenen
+<DocsIntroCards />
 
-Helaas werd de SA-MP wiki eind september 2020 offline gehaald en later hersteld als een niet-bewerkbaar archief.
+## Kom je van SA-MP?
 
-We hebben de hulp van de community nodig om de inhoud van de oude wiki over te zetten naar het nieuwe thuis hier!
+open.mp is achterwaarts compatibel met SA-MP: je gamemode, filterscripts en de clients van je spelers blijven werken. De [installatiegids](/docs/server/Installation) laat zien hoe je een SA-MP-server overzet, en de [open.mp-functies](/docs/server/omp-functions) tonen wat er nieuw is.
 
-Als je geïnteresseerd bent, bekijk dan [deze pagina](/docs/meta/Contributing) voor meer informatie.
+Zoek je iets specifieks? Druk op <kbd>Ctrl</kbd> + <kbd>K</kbd> om alle pagina's te doorzoeken.
 
-Als je niet ervaren bent met GitHub of het converteren van HTML, maak je geen zorgen! Je kunt helpen door problemen te melden (via [Discord](https://discord.gg/samp), [forum](https://forum.open.mp) of sociale media) en het belangrijkste: _het woord verspreiden!_ Voeg deze site toe aan je favorieten en deel haar met iedereen die zich afvraagt waar de SA-MP Wiki is gebleven.
+## Waar de SA-MP-wiki is gebleven
 
-We verwelkomen bijdragen voor verbeteringen aan de documentatie, evenals tutorials en gidsen voor veelvoorkomende taken zoals het bouwen van eenvoudige gamemodes en het gebruiken van veelgebruikte libraries en plugins. Als je wilt bijdragen, ga dan naar de [GitHub-pagina](https://github.com/openmultiplayer/web).
+De oorspronkelijke SA-MP-wiki ging in september 2020 offline en kwam alleen terug als alleen-lezenarchief. De inhoud staat nu hier, overgezet door de community, waar hij verder verbeterd en uitgebreid kan worden.
+
+## Help de documentatie te verbeteren
+
+Elke pagina kan bewerkt worden. Bekijk [Bijdragen](/docs/meta/Contributing) om te beginnen, of gebruik **Bewerken op GitHub** op elke pagina. Geen GitHub? Fouten melden op [Discord](https://discord.gg/samp) of het [forum](https://forum.open.mp) helpt net zo goed. Handleidingen en tutorials voor veelvoorkomende taken zijn extra welkom.

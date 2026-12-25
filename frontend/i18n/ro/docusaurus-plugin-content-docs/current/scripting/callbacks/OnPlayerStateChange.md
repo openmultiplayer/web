@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Descriere
 
-Acest callback este apelat atunci când un jucător își schimbă starea.
+Acest callback este apelat atunci când un jucător își schimbă [starea](../resources/playerstates).
 
 | Nume     | Descriere                                    |
 | -------- | -------------------------------------------- |
@@ -15,15 +15,13 @@ Acest callback este apelat atunci când un jucător își schimbă starea.
 | newstate | Noua stare a jucătorului.                    |
 | oldstate | Starea anterioară a jucătorului.             |
 
-Consultați [Starile jucătorului](../resources/playerstates) pentru o listă a tuturor stărilor de jucător disponibile.
-
 ## Returnări
 
 It is always called first in filterscripts.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Jucătorul a intrat într-un vehicul ca șofer
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

@@ -19,7 +19,7 @@ Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("%i ID'li oyuncu kontrol noktasından çıkış yaptı!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

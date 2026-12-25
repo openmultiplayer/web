@@ -24,7 +24,7 @@ Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerClickGangZone(playerid, zoneid)
 {
     new string[128];

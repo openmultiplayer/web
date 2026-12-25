@@ -9,17 +9,17 @@ tags: ["custom model", "simple model"]
 
 ## توضیحات
 
-مدل object ساده سفارشی جدیدی برای دانلود اضافه می‌کند. فایل‌های مدل در Documents\GTA San Andreas User Files\SAMP\cache بازیکن در پوشه IP و Port سرور با نام فایل به شکل CRC ذخیره خواهند شد.
+مدل object ساده سفارشی جدیدی برای دانلود اضافه می‌کند. فایل‌های مدل در `Documents\GTA San Andreas User Files\SAMP\cache` بازیکن در پوشه IP و Port سرور با نام فایل به شکل [CRC](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) ذخیره خواهند شد.
 
-| نام                    | توضیحات                                                                                                            |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| virtualWorld           | ID دنیای مجازی برای در دسترس قرار دادن مدل. از -1 برای همه دنیاها استفاده کنید.                                    |
-| baseid                 | ID مدل object پایه برای استفاده (object اصلی برای استفاده زمانی که دانلود شکست بخورد).                             |
-| newid                  | ID مدل object جدید در محدوده -1000 تا -30000 (29000 slot) برای استفاده بعدی با CreateObject یا CreatePlayerObject. |
-| const dff[]            | نام فایل کالیژن مدل .dff که به طور پیش‌فرض در پوشه models سرور قرار دارد (تنظیمات artpath).                        |
-| const textureLibrary[] | نام فایل texture مدل .txd که به طور پیش‌فرض در پوشه models سرور قرار دارد (تنظیمات artpath).                       |
-| timeOn                 | زمان بازی دنیا (ساعت) که این object ظاهر خواهد شد                                                                  |
-| timeOff                | زمان بازی دنیا (ساعت) که این object ناپدید خواهد شد                                                                |
+| نام                    | توضیحات                                                                                                                                                  |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| virtualWorld           | ID دنیای مجازی برای در دسترس قرار دادن مدل. از -1 برای همه دنیاها استفاده کنید.                                                                          |
+| baseid                 | [ID مدل object پایه](https://models.open.mp/?cat=objects) برای استفاده (object اصلی برای استفاده زمانی که دانلود شکست بخورد).                            |
+| newid                  | ID مدل object جدید در محدوده -1000 تا -30000 (29000 slot) برای استفاده بعدی با [CreateObject](CreateObject) یا [CreatePlayerObject](CreatePlayerObject). |
+| const dff[]            | نام فایل کالیژن مدل **.dff** که به طور پیش‌فرض در پوشه `models` سرور قرار دارد (تنظیمات [artpath](../../server/server.cfg#مدلهای-سفارشی)).                |
+| const textureLibrary[] | نام فایل texture مدل **.txd** که به طور پیش‌فرض در پوشه `models` سرور قرار دارد (تنظیمات [artpath](../../server/server.cfg#مدلهای-سفارشی)).               |
+| timeOn                 | زمان بازی دنیا ([ساعت](SetWorldTime)) که این object ظاهر خواهد شد                                                                                        |
+| timeOff                | زمان بازی دنیا ([ساعت](SetWorldTime)) که این object ناپدید خواهد شد                                                                                      |
 
 ## مقدار بازگشتی
 
@@ -29,7 +29,7 @@ tags: ["custom model", "simple model"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AddSimpleModelTimed(-1, 19379, -2000, "wallzzz.dff", "wallzzz.txd", 9, 18); // این دیوار فقط از 9:00 صبح تا 6:00 عصر render می‌شود
@@ -37,12 +37,12 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-- ابتدا باید **useartwork** یا **artwork.enable** در تنظیمات سرور فعال شود تا این کار کند.
-- وقتی virtualworld تنظیم شود، مدل‌ها یک بار دانلود خواهند شد که بازیکن وارد دنیای خاص شود.
+- ابتدا باید **useartwork** یا **artwork.enable** در [تنظیمات سرور](../../server/server.cfg#مدلهای-سفارشی) فعال شود تا این کار کند.
+- وقتی `virtualWorld` تنظیم شود، مدل‌ها یک بار دانلود خواهند شد که بازیکن وارد دنیای خاص شود.
 
 :::
 

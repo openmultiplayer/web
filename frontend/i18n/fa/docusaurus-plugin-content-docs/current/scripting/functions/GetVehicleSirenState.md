@@ -23,7 +23,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new bool:sirenState = GetVehicleSirenState(vehicleid);

@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, true);

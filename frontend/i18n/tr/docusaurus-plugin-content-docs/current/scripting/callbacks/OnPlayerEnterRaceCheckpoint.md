@@ -19,7 +19,7 @@ Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("%d ID'li oyuncu bir yarış checkpointine girdi!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerEnterRaceCheckpoint(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

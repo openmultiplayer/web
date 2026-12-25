@@ -15,7 +15,7 @@ The free space on the heap in bytes. The stack and the heap occupy a shared memo
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Heapspace: %i kilobytes", heapspace() / 1024);

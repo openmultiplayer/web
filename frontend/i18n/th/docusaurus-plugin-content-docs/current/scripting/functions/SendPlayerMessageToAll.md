@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     // format a message to contain the player's id in front of it
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -13,7 +13,7 @@ tags: ["sqlite"]
 
 ## مثال ها
 
-```c
+```pawn
 printf("Database result set count: %d", DB_GetDatabaseResultSetCount());
 ```
 

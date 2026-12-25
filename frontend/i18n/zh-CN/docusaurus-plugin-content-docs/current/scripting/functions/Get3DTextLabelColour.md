@@ -2,10 +2,10 @@
 title: Get3DTextLabelColour
 sidebar_label: Get3DTextLabelColour
 description: 获取3D文本标签颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -21,7 +21,7 @@ tags: ["3D文本标签"]
 
 ## 示例
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
@@ -32,4 +32,4 @@ new colour = Get3DTextLabelColour(gMyLabel);
 
 ## 相关函数
 
-- [GetPlayer3DTextLabelColour](GetPlayer3DTextLabelColour): 获取玩家专属 3D 文本标签颜色
+- [GetPlayer3DTextLabelColour](GetPlayer3DTextLabelColour): 获取玩家 3D 文本标签的颜色值

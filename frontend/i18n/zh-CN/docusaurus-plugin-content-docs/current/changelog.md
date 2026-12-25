@@ -2,6 +2,7 @@
 title: 更新日志
 sidebar_label: 更新日志
 description: open.mp开发进度与更新日志。
+tags: ["changelog"]
 ---
 
 ## **[v1.5.8.3079](https://github.com/openmultiplayer/open.mp/releases/tag/v1.5.8.3079) (最新版)**
@@ -26,7 +27,7 @@ description: open.mp开发进度与更新日志。
 
 **平台与兼容性：**
 
-- 将 OpenSSL 从 1.1.1 升级至 3.0.13，正式终止对旧版 Linux 发行版的支持，确保对现代系统的完整兼容。
+- 将 OpenSSL 从 1.1.1 升级至 3.0.13，正式弃用旧版 Linux 发行版，确保对现代系统的完整兼容。
 - 为 config.json 新增环境变量支持，使容器化部署、CI/CD 流程及生产环境配置更加简便灵活。
 
 **NPC 与游戏性改进：**
@@ -88,12 +89,12 @@ description: open.mp开发进度与更新日志。
 
 - 修复移动端玩家设置皮肤的小问题
 - 修正 Windows 系统 GetTickCount 返回值
-- 修复特定事件和 Pawn 回调中销毁车辆导致的崩溃
+- 修复特定事件和 Pawn 回调中销毁载具导致的崩溃
 - 修正 GetVehicleLandingGearState 返回值反转问题
 - 修复玩家退出后启动器列表残留问题
 - 增强拖车和拖车同步的校验机制
 - 修复移动物体相关的崩溃问题
-- 修正 OnPlayerDeath 回调前玩家车辆数据重置问题
+- 修正 OnPlayerDeath 回调前玩家载具数据重置问题
 
 </details>
 

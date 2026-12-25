@@ -20,7 +20,7 @@ Ini akan selalu terpanggil pertama di filterscripts
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerStreamIn(playerid, forplayerid)
 {
     new string[40];
@@ -30,7 +30,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

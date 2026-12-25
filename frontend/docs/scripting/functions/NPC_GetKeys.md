@@ -24,7 +24,7 @@ Returns `true` if the keys were retrieved successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -36,8 +36,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (!NPC_IsValid(npcid))
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
-        new keys, updown, leftright;
-        NPC_GetKeys(npcid, keys, updown, leftright);
+        new updown, leftright, keys;
+        NPC_GetKeys(npcid, updown, leftright, keys);
 
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d keys: %d, updown: %d, leftright: %d", npcid, keys, updown, leftright);
         return 1;
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - All parameters except npcid are passed by reference and will be modified
 - Key states are stored as bit flags

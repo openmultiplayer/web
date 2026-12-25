@@ -22,7 +22,7 @@ Retorna o ID do mundo virtual do rótulo de texto 3D.
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new worldid;
 

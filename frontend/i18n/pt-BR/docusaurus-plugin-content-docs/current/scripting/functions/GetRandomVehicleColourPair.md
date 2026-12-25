@@ -24,7 +24,7 @@ Obtenha índices de cores aleatórios válidos para um determinado modelo de ve�
 
 ## Exemplos
 
-```c
+```pawn
 new
 	colour1,
 	colour2;

@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     DisablePlayerRaceCheckpoint(playerid);

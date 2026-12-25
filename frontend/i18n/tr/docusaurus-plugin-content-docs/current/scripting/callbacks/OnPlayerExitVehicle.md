@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Açıklama
 
-Bu geri çağırma, araçta bulunan bir oyuncu bir araçtan inmeye başladığında çağırılır.
+Bu geri çağırma, araçta bulunan bir oyuncu bir araçtan inmeye **başladığında** çağırılır.
 
 | Parametre | Açıklama                               |
 | --------- | -------------------------------------- |
@@ -20,7 +20,7 @@ Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 
-Bu geri çağırma, oyuncu motordan düştüğünde veya SetPlayerPos gibi fonksiyonlar kullanılarak araçtan başka bir şekilde çıkartıldığında çağırılmaz. Bunu sağlamak için OnPlayerStateChange'de eski durumlarının PLAYER_STATE_DRIVER veya PLAYER_STATE_PASSENGER ve yeni durumlarının PLAYER_STATE_ONFOOT olup olmadığına bakmalısınız.
+- Bu geri çağırma, oyuncu motordan düştüğünde veya SetPlayerPos gibi fonksiyonlar kullanılarak araçtan başka bir şekilde çıkartıldığında çağırılmaz.
+- Bunu sağlamak için [OnPlayerStateChange](OnPlayerStateChange)'de eski durumlarının PLAYER_STATE_DRIVER veya PLAYER_STATE_PASSENGER ve yeni durumlarının PLAYER_STATE_ONFOOT olup olmadığına bakmalısınız.
 
 :::
 

@@ -2,10 +2,10 @@
 title: IsPlayerCuffed
 sidebar_label: IsPlayerCuffed
 description: 检查玩家是否被手铐铐住
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 SetPlayerSpecialAction(playerid, SPECIAL_ACTION_CUFFED);
 
 if (IsPlayerCuffed(playerid))

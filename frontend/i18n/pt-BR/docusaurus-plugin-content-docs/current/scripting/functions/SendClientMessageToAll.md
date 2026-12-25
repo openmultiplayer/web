@@ -2,7 +2,7 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: "Exibe uma mensagem no chat para todos os jogadores."
-tags: []
+tags: ["player", "chat"]
 ---
 
 
@@ -10,11 +10,11 @@ tags: []
 
 Exibe uma mensagem no chat para todos os jogadores. Este é um equivalente multijogador de [SendClientMessage](SendClientMessage).
 
-| Nome | Descrição |
-| ---------------- | ------------------------------------------------- |
-| colour | A cor da mensagem (formato hexadecimal 0xRRGGBBAA). |
-| const format[] | A mensagem a ser exibida (máximo de 144 caracteres).         |
-| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.        |
+| Nome             | Descrição                                                |
+| ---------------- | -------------------------------------------------------- |
+| colour           | A cor da mensagem (formato hexadecimal 0xRRGGBBAA).      |
+| const format[]   | A mensagem a ser exibida **(máximo de 144 caracteres)**. |
+| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.         |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ Esta função sempre retorna **true (1)**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

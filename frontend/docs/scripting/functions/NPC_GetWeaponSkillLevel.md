@@ -22,7 +22,7 @@ Returns the weapon skill level (0-999), or `UNKNOWN_WEAPONSKILL` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponskill", true))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Weapon skill affects accuracy and shooting behavior
 - Skill level ranges from 0 (poor) to 999 (hitman)

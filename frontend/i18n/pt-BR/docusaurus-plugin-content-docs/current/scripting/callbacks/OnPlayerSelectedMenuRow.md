@@ -7,7 +7,7 @@ tags: ["player", "menu"]
 
 ## Descrição
 
-Esta callback é chamada quano um jogador seleciona um item de um menu (ShowMenuForPlayer).
+Esta callback é chamada quano um jogador seleciona um item de um menu ([ShowMenuForPlayer](../functions/ShowMenuForPlayer)).
 
 | Nome     | Descrição                                                        |
 | -------- | ---------------------------------------------------------------- |
@@ -20,7 +20,7 @@ Sempre é chamada primeiro na Gamemode.
 
 ## Exemplo
 
-```c
+```pawn
 new Menu:MeuMenu;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 {
     if (GetPlayerMenu(playerid) == MeuMenu)
     {
-        switch(row)
+        switch (row)
         {
             case 0: print("Item 1 Selecionado");
             case 1: print("Item 2 Selecionado");
@@ -45,11 +45,11 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-O ID do menu não é passado através da callback, portanto, GetPlayerMenu deve ser utilizado para determinar em qual menu o jogador selecionou o item.
+O ID do menu não é passado através da callback, portanto, [GetPlayerMenu](../functions/GetPlayerMenu) deve ser utilizado para determinar em qual menu o jogador selecionou o item.
 
 :::
 

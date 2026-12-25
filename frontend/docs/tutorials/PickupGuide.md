@@ -1,6 +1,7 @@
 ---
 title: Pickup Guide
 sidebar_label: Pickup Guide
+tags: ["tutorial", "pickup"]
 ---
 
 A short tutorial that describes how to use pickups.
@@ -23,7 +24,7 @@ There are two ways to create pickups. [CreatePickup](../scripting/functions/Crea
 
 | Name         | Description                                                                                               |
 | ------------ | --------------------------------------------------------------------------------------------------------- |
-| model        | The model you'd like to use for the pickup.                                                               |
+| model        | The [model](../scripting/resources/pickupids) you'd like to use for the pickup.                           |
 | type         | The pickup spawn type, see further down this page.                                                        |
 | Float:X      | The X-coordinate for the pickup to show.                                                                  |
 | Float:Y      | The Y-coordinate for the pickup to show.                                                                  |
@@ -56,7 +57,7 @@ When a player picks up our new pickup, we want to give them $100, to do this fir
 public OnPlayerPickUpPickup(playerid, pickupid)
 {
     // Check that the pickup ID of the pickup they picked up is gMyPickup
-    if(pickupid == gMyPickup)
+    if (pickupid == gMyPickup)
     {
         // Message the player
         SendClientMessage(playerid, 0xFFFFFFFF, "You received $100!");

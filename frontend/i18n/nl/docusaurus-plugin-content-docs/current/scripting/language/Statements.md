@@ -1,13 +1,14 @@
 ---
 title: "Trefwoorden: Statements"
 sidebar_label: "Trefwoorden: Statements"
+tags: ["pawn", "language"]
 ---
 
 ## `assert`
 
 Stopt de uitvoering met een runtime-fout als de expressie logisch onwaar is. Werkt doorgaans alleen in `main()`. Gebruik `assert` voor programmeerfouten, niet voor runtime-gebruikersfouten.
 
-```c
+```pawn
 main()
 {
     assert (MAX_PLAYERS == GetMaxPlayers());
@@ -18,7 +19,7 @@ main()
 
 Breekt direct uit de huidige lus (alleen de bovenste luslaag).
 
-```c
+```pawn
 for (new i = 0; i < 10; i++)
 {
     if (i == 5)
@@ -45,7 +46,7 @@ Afhandeling in `switch` als geen enkele `case` matcht.
 
 Wordt gebruikt met `while` voor een lus die altijd minstens één keer draait:
 
-```c
+```pawn
 new
     i = 10;
 do
@@ -64,7 +65,7 @@ Wordt uitgevoerd als de voorafgaande `if` faalt. Kan gecombineerd worden tot `el
 
 Beëindigt het huidige programma direct.
 
-```c
+```pawn
 main()
 {
     exit;
@@ -75,7 +76,7 @@ main()
 
 Lus met drie delen: initialisatie; vergelijking; update. De vergelijking bepaalt of de lus doorgaat.
 
-```c
+```pawn
 for (new i = 0; i < MAX_PLAYERS; i++)
 {
     printf("%d", i);
@@ -86,7 +87,7 @@ for (new i = 0; i < MAX_PLAYERS; i++)
 
 Springt naar een label. Wordt doorgaans afgeraden ten gunste van heldere structuur.
 
-```c
+```pawn
 goto my_label;
 printf("Dit wordt niet geprint");
 my_label:
@@ -105,7 +106,7 @@ Verlaat een functie en kan een waarde teruggeven. Je mag niet mixen tussen "niet
 
 Pseudo-functie die de uitvoering pauzeert voor een aantal milliseconden. Werkt alleen in `main()`.
 
-```c
+```pawn
 printf("Time 0s");
 sleep(1000);
 printf("Time 1s");
@@ -119,7 +120,7 @@ Onderdeel van PAWN’s state-machine/autonoma; buiten scope van deze pagina.
 
 Gestructureerd alternatief voor if/else-if/else:
 
-```c
+```pawn
 switch (someVar)
 {
     case 1: { printf("one"); }

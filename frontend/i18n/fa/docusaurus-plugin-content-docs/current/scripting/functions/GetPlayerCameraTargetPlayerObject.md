@@ -23,7 +23,7 @@ tags: ["player", "camera", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

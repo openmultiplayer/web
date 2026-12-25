@@ -26,11 +26,11 @@ Recupera a posição inicial e final (acerto) da última bala que um jogador dis
 
 **false** - Falha na execução da função. O jogador especificado não existe.
 
-A posição do último marcador é armazenada nas variáveis ​​especificadas.
+A posição do último marcador é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/lastshot", true) == 0)
@@ -48,11 +48,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-- Esta função só funcionará quando a compensação de atraso estiver habilitada.
+- Esta função só funcionará quando a [compensação de atraso](../../server/LagCompensation) estiver **habilitada**.
 - Se o jogador não acertar nada, as posições de acerto serão 0. Isso significa que atualmente você não pode calcular a distância que uma bala percorre no ar livre.
 
 :::

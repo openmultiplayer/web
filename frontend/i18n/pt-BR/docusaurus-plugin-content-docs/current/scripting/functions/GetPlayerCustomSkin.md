@@ -18,11 +18,11 @@ Retorna a classe do skin personalizado do jogador baixado do servidor.
 
 ## Retornos
 
-O ID de skin personalizado especificado em [AddCharModel](AddCharModel) newid.
+O ID de skin personalizado especificado em [AddCharModel](AddCharModel) **newid**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/customskin", true))

@@ -2,7 +2,7 @@
 title: DisableNameTagLOS
 sidebar_label: DisableNameTagLOS
 description: Desativa a verificação de linha de visão (Line-Of-Sight) para nametags, permitindo que os jogadores vejam os nomes através de objetos.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## Descrição
@@ -15,7 +15,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableNameTagLOS();
@@ -23,7 +23,7 @@ public OnGameModeInit()
 }
 ```
 
-## Observações
+## Bom saber
 
 :::warning
 

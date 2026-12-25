@@ -19,7 +19,7 @@ Checks if the given string is packed.
 
 ## Examples
 
-```c
+```pawn
 // Create a packed string
 new string[24 char];
 

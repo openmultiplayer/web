@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Опис
 
-Ова повратна функција се позива када играч промени стање. На пример, када играч прелази из стања возача возила у стање ходања.
+Ова повратна функција се позива када играч промени [стање](../resources/playerstates). На пример, када играч прелази из стања возача возила у стање ходања.
 
 | Име                   | Опис                       |
 | --------------------- | -------------------------- |
@@ -15,15 +15,13 @@ tags: ["player"]
 | PLAYER_STATE:newstate | Старо стање играча.        |
 | PLAYER_STATE:oldstate | Ново стање играча.         |
 
-[Листа](../resources/playerstates) свих могућих стања играча.
-
 ## Враћа
 
 Позива се прво у филтерскриптама.
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Играч који управља возилом
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

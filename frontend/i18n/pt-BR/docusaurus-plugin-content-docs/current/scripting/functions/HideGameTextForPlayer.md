@@ -21,7 +21,7 @@ Essa função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     HideGameTextForPlayer(playerid, 3);

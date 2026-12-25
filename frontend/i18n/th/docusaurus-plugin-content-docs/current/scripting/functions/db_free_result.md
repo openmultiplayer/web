@@ -15,16 +15,16 @@ Frees result memory allocated from db_query.
 
 ## ส่งคืน
 
-If DBResult:dbhandle is a valid handle, it returns 1, otherwise 0 if DBResult:dbhandle is a NULL reference.
+If **DBResult:dbhandle** is a valid handle, it returns 1, otherwise 0 if **DBResult:dbhandle** is a _NULL_ reference.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {
     // Declare "p_name"
-    new p_name[MAX_PLAYER_NAME+1];
+    new p_name[MAX_PLAYER_NAME + 1];
 
     // Declare "query" and "db_result"
     static query[60], DBResult:db_result;

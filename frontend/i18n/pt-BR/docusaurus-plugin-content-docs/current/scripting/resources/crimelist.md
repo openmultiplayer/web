@@ -2,6 +2,7 @@
 title: Lista de Crimes
 sidebar_label: Lista de Crimes
 description: Lista de crimes usada pela função PlayCrimeReportForPlayer.
+tags: ["player", "sound"]
 ---
 
 :::info

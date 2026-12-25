@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 
-Callback này cũng được gọi khi người chơi nhấn F4.
+Callback này cũng được gọi khi người chơi nhấn **F4**.
 
 :::
 

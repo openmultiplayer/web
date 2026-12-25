@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Description
 
-Returns a vehicle's rotation on all axes as a quaternion.
+Returns a vehicle's rotation on all axes as a [quaternion](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation).
 
 | Name      | Description                                                                          |
 | --------- | ------------------------------------------------------------------------------------ |
@@ -27,7 +27,7 @@ The vehicle's rotation is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -37,11 +37,11 @@ new
 GetVehicleRotationQuat(vehicleid, w, x, y, z);
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-There is no 'set' variation of this function; you can not SET a vehicle's rotation (apart from the Z angle)
+There is no 'set' variation of this function; you can not SET a vehicle's rotation (apart from the [Z angle](SetVehicleZAngle))
 
 :::
 

@@ -16,26 +16,25 @@ Checks if a player is streamed in another player's client.
 
 ## ส่งคืน
 
-1: The player is streamed in.
+**1**: The player _is_ streamed in.
 
-0: The player is not streamed in.
+**0**: The player is _not_ streamed in.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
 	SendClientMessage(playerid, -1, "ID 0 can see you.");
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-**SA-MP server:** Players stream out if they are more than 200.0 meters away (see server.cfg - stream_distance)
-
-**open.mp server:** Players stream out if they are more than 200.0 meters away (see config.json - network.stream_radius)
+- **SA-MP server:** Players stream out if they are more than 200.0 meters away (see server.cfg - stream_distance)
+- **open.mp server:** Players stream out if they are more than 200.0 meters away (see config.json - network.stream_radius)
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: OnActorStreamIn
 description: Este callback se llama cuando un actor es cargado (se hace visible) por el cliente de un jugador.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnES name='callback' version='SA-MP 0.3.7' />
@@ -21,7 +21,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[40];
@@ -31,7 +31,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

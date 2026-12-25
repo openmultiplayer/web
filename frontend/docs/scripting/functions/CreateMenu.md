@@ -25,7 +25,7 @@ The ID of the new menu or **-1** on failure.
 
 ## Examples
 
-```c
+```pawn
 new Menu:exampleMenu;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

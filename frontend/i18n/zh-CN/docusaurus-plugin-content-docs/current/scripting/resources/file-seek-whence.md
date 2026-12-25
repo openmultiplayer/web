@@ -2,6 +2,7 @@
 title: 文件定位基准
 sidebar_label: 文件定位基准
 description: 文件定位基准定义（用于fseek函数）
+tags: ["file management"]
 ---
 
 :::note

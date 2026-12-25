@@ -20,7 +20,7 @@ This callback is called when a player is streamed by some other player's client.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerStreamIn(playerid, forplayerid)
 {
     new string[40];
@@ -30,7 +30,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

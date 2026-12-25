@@ -2,12 +2,12 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: This function allows to turn on zone / area names such as the "Vinewood" or "Doherty" text at the bottom-right of the screen as they enter the area.
-tags: []
+tags: ["zone"]
 ---
 
 ## คำอธิบาย
 
-This function allows to turn on zone / area names such as the "Vinewood" or "Doherty" text at the bottom-right of the screen as they enter the area. This is a gamemode option and should be set in the callback OnGameModeInit.
+This function allows to turn on zone / area names such as the "Vinewood" or "Doherty" text at the bottom-right of the screen as they enter the area. This is a gamemode option and should be set in the callback [OnGameModeInit](../callbacks/OnGameModeInit).
 
 | Name   | Description                                                                               |
 | ------ | ----------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(1);
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

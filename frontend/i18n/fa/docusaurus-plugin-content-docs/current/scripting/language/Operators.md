@@ -1,25 +1,26 @@
 ---
 title: "کلمات کلیدی: عملگرها"
 sidebar_label: "کلمات کلیدی: عملگرها"
+tags: ["pawn", "language"]
 ---
 
 ## `char`
 
 char تعداد سلول‌های لازم برای نگه داشتن تعداد داده شده کاراکترها در یک رشته packed برمی‌گرداند. یعنی تعداد سلول‌های 4-بایتی لازم برای نگه داشتن تعداد داده شده بایت‌ها. برای مثال:
 
-```c
+```pawn
 4 char
 ```
 
 برمی‌گرداند 1.
 
-```c
+```pawn
 3 char
 ```
 
 برمی‌گرداند 1 (نمی‌توانید 3/4 متغیر داشته باشید).
 
-```c
+```pawn
 256 char
 ```
 
@@ -27,7 +28,7 @@ char تعداد سلول‌های لازم برای نگه داشتن تعداد
 
 این عموماً در اعلان متغیرها استفاده می‌شود.
 
-```c
+```pawn
 new
     someVar[40 char];
 ```
@@ -40,7 +41,7 @@ new
 
 بررسی می‌کند که آیا نمادی وجود دارد. عموماً در دستورات #if استفاده می‌شود:
 
-```c
+```pawn
 new
     someVar = 5;
 #if defined someVar
@@ -52,7 +53,7 @@ new
 
 بیشتر برای بررسی اینکه آیا define تعریف شده و تولید کد مطابق با آن استفاده می‌شود:
 
-```c
+```pawn
 #define FILTERSCRIPT
 
 #if defined FILTERSCRIPT
@@ -76,7 +77,7 @@ public OnGameModeInit()
 
 اندازه آرایه را در عناصر برمی‌گرداند:
 
-```c
+```pawn
 new
     someVar[10];
 printf("%d", sizeof (someVar));
@@ -84,13 +85,13 @@ printf("%d", sizeof (someVar));
 
 خروجی:
 
-```c
+```pawn
 10
 ```
 
 و:
 
-```c
+```pawn
 new
     someVar[2][10];
 printf("%d %d", sizeof (someVar), sizeof (someVar[]));
@@ -98,7 +99,7 @@ printf("%d %d", sizeof (someVar), sizeof (someVar[]));
 
 می‌دهد:
 
-```c
+```pawn
 2 10
 ```
 
@@ -110,7 +111,7 @@ printf("%d %d", sizeof (someVar), sizeof (someVar[]));
 
 این عددی برمی‌گرداند که نمایانگر تگ یک متغیر است:
 
-```c
+```pawn
 new
     someVar,
     Float:someFloat;
@@ -119,19 +120,19 @@ printf("%d %d", tagof (someVar), tagof (someFloat));
 
 می‌دهد:
 
-```c
+```pawn
 -./,),(-*,( -1073741820
 ```
 
 که یک باگ جزئی است اما اساساً به معنای:
 
-```c
+```pawn
 0x80000000 0xC0000004
 ```
 
 برای بررسی، برای مثال، اینکه آیا متغیر float است (با تگ 'Float:'):
 
-```c
+```pawn
 new Float: fValue = 6.9;
 
 new tag = tagof (fValue);

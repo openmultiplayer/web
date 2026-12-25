@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Plays the specified sound for a player.
+Plays the specified [sound](../resources/sound-ids) for a player.
 
 For a library that lists all sounds, check out [this](https://github.com/WoutProvost/samp-sound-array).
 
@@ -27,16 +27,16 @@ For a library that lists all sounds, check out [this](https://github.com/WoutPro
 
 ## Examples
 
-```c
+```pawn
 // player punching sound (fits for commands such as /slap well). The sound will be quiet, as the source is actually 10 meters above the player.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-Only use the coordinates if you want the sound to be played at a certain position. Set coordinates all to 0.0 to just play the sound.
+Only use the coordinates if you want the sound to be played at a certain position. Set coordinates all to **0.0** to just play the sound.
 
 :::
 

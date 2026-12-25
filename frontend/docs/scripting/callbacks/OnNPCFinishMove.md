@@ -17,7 +17,7 @@ This callback is called when an NPC finishes moving to its target destination.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCFinishMove(npcid)
 {
     // Find all players tracking this NPC
@@ -37,7 +37,7 @@ public OnNPCFinishMove(npcid)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is called for all types of NPC movement (walk, run, sprint, drive)
 - It is called when the NPC reaches the target position set by movement functions

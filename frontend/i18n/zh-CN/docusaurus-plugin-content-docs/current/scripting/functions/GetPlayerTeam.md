@@ -2,7 +2,7 @@
 title: GetPlayerTeam
 sidebar_label: GetPlayerTeam
 description: 获取玩家所属队伍的ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -23,7 +23,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

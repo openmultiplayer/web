@@ -24,7 +24,7 @@ tags: ["player", "gangzone", "playergangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // This variable is used to store the id of the gangzone
 // so that we can use it throught the script
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};
@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 public OnPlayerSpawn(playerid)
 {
     // Check if this gangzone exists
-    if(IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
+    if (IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
     {
         PlayerGangZoneDestroy(playerid, gGangZoneID[playerid]);
         gGangZoneID[playerid] = INVALID_GANG_ZONE;

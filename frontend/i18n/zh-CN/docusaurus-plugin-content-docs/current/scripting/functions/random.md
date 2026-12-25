@@ -2,12 +2,12 @@
 title: random
 sidebar_label: random
 description: 获取伪随机数
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
 
-获取伪随机数
+获取[伪随机数](https://en.wikipedia.org/wiki/Pseudorandom_number_generator)
 
 | 参数 | 说明                                    |
 | ---- | --------------------------------------- |
@@ -19,13 +19,15 @@ tags: ["核心"]
 
 ## 示例
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' 可能为 0, 1, 2, 3 或 4 (共5种可能值)
 ```
 
-```c
+以下是如何编写随机出生点脚本的示例：
+
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // 坐标数组 (X, Y, Z 及朝向角度)
@@ -48,7 +50,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 

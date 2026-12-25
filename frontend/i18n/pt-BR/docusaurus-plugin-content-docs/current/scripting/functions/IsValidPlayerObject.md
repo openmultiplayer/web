@@ -1,14 +1,14 @@
 ---
 title: IsValidPlayerObject
 sidebar_label: IsValidPlayerObject
-description: "Verifica se o objeto ID fornecido é válido para o jogador determinado."
+description: "Verifica se o ID do objeto fornecido é válido para o jogador determinado."
 tags: ["player", "object", "playerobject"]
 ---
 
 
 ## Descrição
 
-Verifica se o objeto ID fornecido é válido para o jogador determinado.
+Verifica se o ID do objeto fornecido é válido para o jogador determinado.
 
 | Nome | Descrição |
 | -------- | ----------------------------------------------------- |
@@ -21,7 +21,7 @@ Verifica se o objeto ID fornecido é válido para o jogador determinado.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

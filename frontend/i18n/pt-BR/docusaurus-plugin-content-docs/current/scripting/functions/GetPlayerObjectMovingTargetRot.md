@@ -16,9 +16,9 @@ Obtenha a rotação do alvo do movimento de um objeto do jogador.
 | ---------------- | --------------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                             |
 | objectid | O ID do objeto do jogador do qual obter a rotação do alvo de movimento.                   |
-| &Float:rotationX | Uma variável flutuante na qual armazenar a coordenada rotaçãoX, passada por referência. |
-| &Float:rotationY | Uma variável flutuante na qual armazenar a coordenada de rotaçãoY, passada por referência. |
-| &Float:rotationZ | Uma variável flutuante na qual armazenar a coordenada rotaçãoZ, passada por referência. |
+| &Float:rotationX | Uma variável float na qual armazenar a coordenada rotaçãoX, passada por referência. |
+| &Float:rotationY | Uma variável float na qual armazenar a coordenada de rotaçãoY, passada por referência. |
+| &Float:rotationZ | Uma variável float na qual armazenar a coordenada rotaçãoZ, passada por referência. |
 
 ## Retornos
 
@@ -28,7 +28,7 @@ Obtenha a rotação do alvo do movimento de um objeto do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 968, 1023.79541, -943.75879, 42.31450,   0.00000, 0.00000, 10.00000);
 MovePlayerObject(playerid, playerobjectid, 1023.79541, -943.75879, 42.31450,  0.8,   0.00000, -90.00000, 10.00000);
 

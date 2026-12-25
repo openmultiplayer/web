@@ -2,6 +2,7 @@
 title: Damage Status
 sidebar_label: Damage Status
 description: Information about vehicle damage status and sample code.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -16,16 +17,16 @@ For example, the tires status stores 4 bits for the 4 tires. The value is 1 if t
 
 :::note
 
-For more info on panel states, see [Panel States](panelstates).  
-For more info on door states, see [Door States](doorstates).  
-For more info on light states, see [Light States](lightstates).  
-For more info on tire states, see [Tire States](tirestates).
+- For more info on panel states, see [Panel States](panelstates).
+- For more info on door states, see [Door States](doorstates).
+- For more info on light states, see [Light States](lightstates).
+- For more info on tire states, see [Tire States](tirestates).
 
 :::
 
 To make working with these easier, there are some encoding and decoding functions below.
 
-```c
+```pawn
 //Panels
 decode_panels(panels, &front_left_panel, &front_right_panel, &rear_left_panel, &rear_right_panel, &windshield, &front_bumper, &rear_bumper)
 {

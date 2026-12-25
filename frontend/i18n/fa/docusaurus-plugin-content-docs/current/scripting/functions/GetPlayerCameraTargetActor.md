@@ -21,7 +21,7 @@ tags: ["player", "camera", "actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -49,7 +49,7 @@ public OnPlayerUpdate(playerid)
         if (!ActorHandsup[playerTargetActor] && playerWeapon >= 22 && playerWeapon <= 42 && keys & KEY_AIM)
         {
             // Apply 'hands up' animation
-            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr",4.1,0,0,0,1,0);
+            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr", 4.1, 0, 0, 0, 1, 0);
 
             // Set 'ActorHandsup' to true, so the animation won't keep being reapplied
             ActorHandsup[playerTargetActor] = true;
@@ -59,11 +59,11 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
-این تابع فقط به شما می‌گوید بازیکن به کدام اکتور (اگر وجود داشته باشد) نگاه می‌کند. برای فهمیدن اینکه آیا به آن هدف‌گیری می‌کند یا خیر، باید [GetPlayerTargetActor](GetPlayerTargetActor) را استفاده کنید.
+این تابع فقط به شما می‌گوید بازیکن به کدام اکتور (اگر وجود داشته باشد) **نگاه** می‌کند. برای فهمیدن اینکه آیا به آن **هدف‌گیری** می‌کند یا خیر، باید [GetPlayerTargetActor](GetPlayerTargetActor) را استفاده کنید.
 
 :::
 

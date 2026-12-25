@@ -15,25 +15,25 @@ Essa callback é executada quando o cliente/player faz o update do seu status pa
 
 ## Retornos
 
-0 - Update do jogador não será replicado para os outros.
+**0** - Update do jogador não será replicado para os outros.
 
-1 - Indica que o update do jogador deve ser processado e eviado para os outros jogadores.
+**1** - Indica que o update do jogador deve ser processado e eviado para os outros jogadores.
 
 É sempre executada primeiro nos filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Retorna a arma atual do jogador
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Caso o mesmo tenha trocado de arma após o último update
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Caso o mesmo tenha trocado de arma após o último update
     {
         // Vamos chamar a callback OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Atualiza a váriavel da arma
     }
-    return 1; // Envia o update para os outros jogadores.
+    return 1; // Envia o update para os outros jogadores
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -51,17 +51,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // A vida do jogador mudou desde o último update -> server, então obviamente foi atualizada.
-        // Vamos fazer uma checagem mais profunda para ver se o mesmo esta ganhando ou perdendo vida, anti-health cheat? ;)
+        // A vida do jogador mudou desde o último update -> server, então obviamente foi atualizada
+        // Vamos fazer uma checagem mais profunda para ver se o mesmo esta ganhando ou perdendo vida
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -77,7 +77,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

@@ -2,10 +2,10 @@
 title: NPC_GetKeys
 sidebar_label: NPC_GetKeys
 description: 获取 NPC 当前的按键状态。
-tags: ["npc", "按键"]
+tags: ["npc", "keys"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -24,7 +24,7 @@ tags: ["npc", "按键"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -36,8 +36,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (!NPC_IsValid(npcid))
             return SendClientMessage(playerid, 0xFF0000FF, "无效的NPC。");
 
-        new keys, updown, leftright;
-        NPC_GetKeys(npcid, keys, updown, leftright);
+        new updown, leftright, keys;
+        NPC_GetKeys(npcid, updown, leftright, keys);
 
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d 键: %d, 上下: %d, 左右: %d", npcid, keys, updown, leftright);
         return 1;
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 除 npcid 外的所有参数都通过引用传递且会被修改
 - 按键状态以位标志形式存储
@@ -55,10 +55,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_SetKeys](NPC_SetKeys): 设置 NPC 按键状态
+- [NPC_SetKeys](NPC_SetKeys): 设置 NPC 的按键状态
 - [NPC_Move](NPC_Move): 使 NPC 移动到指定位置
 - [NPC_StopMove](NPC_StopMove): 停止 NPC 移动
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用
+- [OnNPCFinishMove](../callbacks/OnNPCFinishMove): NPC 完成移动时调用

@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 GangZoneHideForAll(gangzone);

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada se igrač spawnuje (stvori). (npr. nakon korištenja SpawnPlayer funkcije)
+Ovaj callback je pozvan kada se igrač spawnuje (stvori). (npr. nakon korištenja [SpawnPlayer](../functions/SpawnPlayer) funkcije)
 
 | Ime      | Deskripcija                          |
 | -------- | ------------------------------------ |
@@ -15,15 +15,15 @@ Ovaj callback je pozvan kada se igrač spawnuje (stvori). (npr. nakon korištenj
 
 ## Returns
 
-1 - Spriječiti će da druge filterskripte primaju ovaj callback.
+**0** - Spriječiti će da druge filterskripte primaju ovaj callback.
 
-0 - Govori da će ovaj callback biti proslijeđen do naredne filterskripte.
+**1** - Govori da će ovaj callback biti proslijeđen do naredne filterskripte.
 
 Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -35,7 +35,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

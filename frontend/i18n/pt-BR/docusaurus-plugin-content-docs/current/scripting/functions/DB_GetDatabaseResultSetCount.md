@@ -13,7 +13,7 @@ A função não tem parâmetros.
 
 ## Exemplos
 
-```c
+```pawn
 printf("Contagem de conjuntos de resultados do banco de dados: %d", DB_GetDatabaseResultSetCount());
 ```
 

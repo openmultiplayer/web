@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## توضیحات
 
-ضخامت outline متن یک textdraw رو تنظیم می‌کنه. می‌تونی از TextDrawBackgroundColor برای تغییر رنگ استفاده کنی.
+ضخامت outline متن یک textdraw رو تنظیم می‌کنه. می‌تونی از [TextDrawBackgroundColor](TextDrawBackgroundColor) برای تغییر رنگ استفاده کنی.
 
 | نام         | توضیحات                                                   |
 | ----------- | --------------------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["textdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

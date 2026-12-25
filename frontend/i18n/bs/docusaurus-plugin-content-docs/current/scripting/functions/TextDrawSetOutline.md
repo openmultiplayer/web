@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## Deskripcija
 
-Postavlja debljinu outline-a od texta u textdrawu. TextDrawBackgroundColor se može koristiti kako biste promijenili boju.
+Postavlja debljinu outline-a od texta u textdrawu. [TextDrawBackgroundColor](TextDrawBackgroundColor) se može koristiti kako biste promijenili boju.
 
 | Ime  | Deskripcija                                              |
 | ---- | -------------------------------------------------------- |
@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

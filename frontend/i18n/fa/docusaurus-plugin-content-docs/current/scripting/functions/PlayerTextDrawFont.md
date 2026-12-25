@@ -27,7 +27,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 /*
     TEXT_DRAW_FONT_0
     TEXT_DRAW_FONT_1

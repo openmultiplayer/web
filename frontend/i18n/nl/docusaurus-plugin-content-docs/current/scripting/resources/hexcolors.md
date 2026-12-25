@@ -2,13 +2,14 @@
 title: "Hex-kleuren"
 sidebar_label: "Hex-kleuren"
 description: "Uitleg over hexadecimale kleurweergave in SA:MP/open.mp."
+tags: ["color"]
 ---
 
 ## Wat is hex?
 
 Het hexadecimale talstelsel (base 16) gebruikt 16 symbolen: 0–9 en A–F. `A` staat voor 10, `B` voor 11, …, `F` voor 15. Getallen worden als machten van 16 geschreven, vergelijkbaar met decimalen (machten van 10).
 
-Voorbeeld: decimaal `255` is hex `FF` omdat `15*16^1 + 15*16^0 = 240 + 15`.
+Voorbeeld: decimaal `255` is hex `FF` omdat `15 * 16^1 + 15 * 16^0 = 240 + 15`.
 
 Hex in Pawn gebruikt de prefix `0x`, zoals `0x04` (vergelijk met `0b` voor binair).
 
@@ -16,7 +17,7 @@ Hex in Pawn gebruikt de prefix `0x`, zoals `0x04` (vergelijk met `0b` voor binai
 
 Formaat:
 
-```c
+```pawn
 RR GG BB AA
 ```
 
@@ -27,7 +28,7 @@ RR GG BB AA
 
 Voorbeelden:
 
-```c
+```pawn
 0x00000000 // zwart
 0xFF0000FF // fel rood
 0x00FF00FF // fel groen

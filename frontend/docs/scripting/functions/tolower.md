@@ -19,7 +19,7 @@ The ASCII value of the character provided as lowercase.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     text[0] = tolower(text[0]);

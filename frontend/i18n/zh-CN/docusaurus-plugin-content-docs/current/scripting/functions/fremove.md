@@ -2,16 +2,16 @@
 title: fremove
 sidebar_label: fremove
 description: 删除文件。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
 
 删除指定文件。
 
-| 参数             | 说明               |
-| ---------------- | ------------------ |
-| const filename[] | 要删除的文件路径。 |
+| 参数             | 说明                   |
+| ---------------- | ---------------------- |
+| const filename[] | 要删除的文件**路径**。 |
 
 ## 返回值
 
@@ -23,7 +23,7 @@ tags: ["文件管理"]
 
 **删除文件示例：**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("文件\"example.txt\"已删除。");
@@ -36,7 +36,7 @@ else
 
 **删除目录示例：**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("目录\"logs\"已删除。");
@@ -47,11 +47,11 @@ else
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-正在使用的文件（已通过 fopen 打开）需先关闭（fclose）才能删除。
+正在使用的文件（已通过 [fopen](fopen) 打开）需先关闭（[fclose](fclose)）才能删除。
 
 :::
 
@@ -75,10 +75,10 @@ else
 - [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
-- [fstat](fstat): 获取文件状态信息
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

@@ -2,17 +2,17 @@
 title: RemovePlayerAttachedObject
 sidebar_label: RemovePlayerAttachedObject
 description: Ukloni prikvačeni objekat sa igrača.
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
 
 Ukloni prikvačeni objekat sa igrača.
 
-| Ime      | Deskripcija                                                        |
-| -------- | ------------------------------------------------------------------ |
-| playerid | ID igrača od kojeg treba ukloniti prikvačeni objekat.              |
-| index    | Index objekta za ukloniti (postavljen sa SetPlayerAttachedObject). |
+| Ime      | Deskripcija                                                                                   |
+| -------- | --------------------------------------------------------------------------------------------- |
+| playerid | ID igrača od kojeg treba ukloniti prikvačeni objekat.                                         |
+| index    | Index objekta za ukloniti (postavljen sa [SetPlayerAttachedObject](SetPlayerAttachedObject)). |
 
 ## Returns
 
@@ -20,12 +20,12 @@ Ukloni prikvačeni objekat sa igrača.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strmp(cmdtext, "/remao", true)) // Ukloni prikvačene objekte
     {
-        for(new i=0; i<MAX_PLAYER_ATTACHED_OBJECTS; i++)
+        for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
         {
             if (IsPlayerAttachedObjectSlotUsed(playerid, i)) RemovePlayerAttachedObject(playerid, i);
         }

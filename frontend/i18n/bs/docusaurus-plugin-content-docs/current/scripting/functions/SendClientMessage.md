@@ -2,28 +2,28 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: Ova funkcija šalje poruku navedenom igraču sa odabranom bojom u chatu.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## Deskripcija
 
 Ova funkcija šalje poruku navedenom igraču sa odabranom bojom u chatu. Cijela linija u chatboxu će biti u postavljenoj boji sve dok se ne koristi ugrađivanje boja u tekstu.
 
-| Ime             | Deskripcija                             |
-| --------------- | --------------------------------------- |
-| playerid        | ID igrača za prikazati poruku.          |
-| color           | Boja poruke (0xRRGGBBAA Hex format).    |
-| const message[] | Tekst za prikazati (max 144 karaktera). |
+| Ime             | Deskripcija                                 |
+| --------------- | ------------------------------------------- |
+| playerid        | ID igrača za prikazati poruku.              |
+| color           | Boja poruke (0xRRGGBBAA Hex format).        |
+| const message[] | Tekst za prikazati **(max 144 karaktera)**. |
 
 ## Returns
 
-1: Funkcija uspješno izvršena. Uspješno je prijavljeno i kada je string veći od 144 karaktera, ali poruka neće biti poslana.
+**1**: Funkcija uspješno izvršena. Uspješno je prijavljeno i kada je string veći od 144 karaktera, ali poruka neće biti poslana.
 
-0: Funkcija neuspješno izvršena. Igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -35,17 +35,19 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Ugradnju boja možete koristiti za više boja u poruci. Korištenje '-1' kao boje učinit će tekst bijelim (iz jednostavnog razloga što je -1, kada je predstavljen u heksadecimalnom zapisu, 0xFFFFFFFF).
+- Ugradnju boja možete koristiti za više boja u poruci.
+- Korištenje '-1' kao boje učinit će tekst bijelim (iz jednostavnog razloga što je -1, kada je predstavljen u heksadecimalnom zapisu, 0xFFFFFFFF).
 
 :::
 
 :::warning
 
-Ako je poruka duža od 144 znaka, neće se poslati. Skraćivanje se može koristiti da se to spriječi. Prikazivanje poruke u više redaka također će riješiti ovaj problem. Izbjegavajte upotrebu znaka postotka (ili specifikatora formata) u stvarnom tekstu poruke, a da ga pravilno ne izbjegnete (poput %%). U suprotnom će rezultirati padovima.
+- Ako je poruka duža od 144 znaka, neće se poslati. Skraćivanje se može koristiti da se to spriječi. Prikazivanje poruke u više redaka također će riješiti ovaj problem.
+- Izbjegavajte upotrebu znaka postotka (ili specifikatora formata) u stvarnom tekstu poruke, a da ga pravilno ne izbjegnete (poput %%). U suprotnom će rezultirati padovima.
 
 :::
 

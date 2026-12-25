@@ -21,7 +21,7 @@ Returns the special action ID, or `SPECIAL_ACTION_NONE` if no special action is 
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkspecialaction", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the current special action constant
 - Use this to check what action the NPC is currently performing

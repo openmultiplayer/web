@@ -14,20 +14,20 @@ Callback này được gọi khi một lệnh được gửi qua bảng điều 
 
 ## Giá trị trả về
 
-Nó luôn được gọi đầu tiên trong filterscripts, vì vậy việc trả về 1 sẽ chặn gamemode khỏi việc nhìn thấy nó.
+Nó luôn được gọi đầu tiên trong filterscripts, vì vậy việc trả về **1** sẽ chặn gamemode khỏi việc nhìn thấy nó.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     // Lưu lại tất cả các lệnh RCON vào log file
-    log("RCON command executed: %s", cmd);
+    printf("RCON command executed: %s", cmd);
     return 0;
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "broadcast", true))
@@ -40,14 +40,14 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 :::note
 
 - "/rcon " không được bao gồm trong "cmd" khi người chơi gõ lệnh.
 - Nếu bạn sử dụng hàm "print" ở đây, nó sẽ gửi thông điệp tới người chơi đã gõ lệnh trong trò chơi cũng như ghi vào log.
 - Callback này không được gọi khi người chơi chưa đăng nhập với tư cách là quản trị viên RCON.
-- Khi người chơi chưa đăng nhập với tư cách là quản trị viên RCON và sử dụng /rcon login, callback này sẽ không được gọi và thay vào đó, `OnRconLoginAttempt` sẽ được gọi. Tuy nhiên, khi người chơi đã đăng nhập với tư cách là quản trị viên RCON, việc sử dụng lệnh này sẽ gọi callback này.
+- Khi người chơi chưa đăng nhập với tư cách là quản trị viên RCON và sử dụng `/rcon login`, callback này sẽ không được gọi và thay vào đó, [OnRconLoginAttempt](OnRconLoginAttempt) sẽ được gọi. Tuy nhiên, khi người chơi đã đăng nhập với tư cách là quản trị viên RCON, việc sử dụng lệnh này sẽ gọi callback này.
 
 :::
 

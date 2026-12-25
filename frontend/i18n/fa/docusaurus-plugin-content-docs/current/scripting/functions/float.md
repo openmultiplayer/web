@@ -19,7 +19,7 @@ tags: ["floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Float:FloatValue;
 new Value = 52;
 FloatValue = float(Value);   // تبدیل Value(52) به اعشاری و ذخیره‌ش در 'FloatValue' (52.0)

@@ -20,10 +20,10 @@ tags: ["player variable", "pvar"]
 
 ## مثال‌ها
 
-```c
+```pawn
 stock PrintPVar(playerid, varname[])
 {
-    switch(GetPVarType(playerid, varname))
+    switch (GetPVarType(playerid, varname))
     {
         case PLAYER_VARTYPE_NONE:
         {

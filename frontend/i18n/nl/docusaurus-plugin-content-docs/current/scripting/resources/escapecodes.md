@@ -1,6 +1,7 @@
 ---
 title: "Escape‑codes"
 sidebar_label: "Escape‑codes"
+tags: ["string"]
 ---
 
 Bij het maken van strings zijn sommige tekens lastig te noteren; escape‑codes lossen dit op. Hieronder de codes voor Pawn.

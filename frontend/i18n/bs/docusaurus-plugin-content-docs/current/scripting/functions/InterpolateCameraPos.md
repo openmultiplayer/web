@@ -2,7 +2,7 @@
 title: InterpolateCameraPos
 sidebar_label: InterpolateCameraPos
 description: Pomjerite kameru igrača od jedne pozicije do druge, unutar postavljenog vremena.
-tags: []
+tags: ["player", "interpolate"]
 ---
 
 ## Deskripcija
@@ -27,7 +27,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/moveme", true))
@@ -41,11 +41,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Upotrijebite TogglePlayerSpectating da se objekti prikažu igraču/klijentu tokom reprodukcije kamere. Pomoću SetCameraBehindPlayer možete resetovati kameru iza igrača/klijenta.
+- Upotrijebite [TogglePlayerSpectating](TogglePlayerSpectating) da se objekti prikažu igraču/klijentu tokom reprodukcije kamere.
+- Pomoću [SetCameraBehindPlayer](SetCameraBehindPlayer) možete resetovati kameru iza igrača/klijenta.
 
 :::
 

@@ -5,7 +5,7 @@ description: 将 NPC 生成到游戏世界中。
 tags: ["npc"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -21,7 +21,7 @@ tags: ["npc"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/createnpc", true))
@@ -53,11 +53,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-- NPC 在生成前必须通过 [NPC_Create](NPC_Create) 创建。
+NPC 在生成前必须通过 [NPC_Create](NPC_Create) 创建。
 
 :::
 
@@ -65,7 +65,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_Create](NPC_Create): 创建新 NPC
 - [NPC_IsValid](NPC_IsValid): 检查 NPC ID 是否有效
-- [NPC_SetPos](NPC_SetPos): 设置 NPC 位置
+- [NPC_SetPos](NPC_SetPos): 设置 NPC 的位置
 - [NPC_Destroy](NPC_Destroy): 销毁 NPC
 
 ## 相关回调

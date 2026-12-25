@@ -19,7 +19,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Ban players if they have a jetpack

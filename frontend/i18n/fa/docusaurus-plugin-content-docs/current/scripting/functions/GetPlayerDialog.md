@@ -27,7 +27,7 @@ tags: ["player", "dialog"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new dialogID = GetPlayerDialog(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

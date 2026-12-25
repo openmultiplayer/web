@@ -19,11 +19,11 @@ tags: ["string"]
 
 ## مقدار برگشتی
 
-تعداد کاراکترهایی که در dest[] ذخیره شده
+تعداد کاراکترهایی که در `dest[]` ذخیره شده
 
 ## مثال‌ها
 
-```c
+```pawn
 new string[6];
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); // string contains "HELLO"
 // string shaamel "HELLO" hast

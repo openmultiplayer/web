@@ -2,7 +2,7 @@
 title: IsNickNameCharacterAllowed
 sidebar_label: IsNickNameCharacterAllowed
 description: Checks if a character is allowed in nickname.
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -21,7 +21,7 @@ This function returns **true** if the character is allowed, or **false** if it i
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true); // Allow char *

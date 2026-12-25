@@ -1,6 +1,7 @@
 ---
 title: Tipos de Hit
 sidebar_label: Tipos de Hit
+tags: ["weapon", "shooting"]
 ---
 
 :::info

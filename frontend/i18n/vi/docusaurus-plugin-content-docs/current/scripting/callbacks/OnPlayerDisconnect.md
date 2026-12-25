@@ -16,9 +16,9 @@ Callback này được gọi khi một người chơi rời khỏi server.
 
 ## Trả Về
 
-0 - Sẽ ngăn các filterscripts khác nhận được callback này.
+**0** - Sẽ ngăn các filterscripts khác nhận được callback này.
 
-1 - Chỉ ra rằng callback này sẽ được chuyển đến filterscript tiếp theo.
+**1** - Chỉ ra rằng callback này sẽ được chuyển đến filterscript tiếp theo.
 
 Callback này luôn được gọi đầu tiên trong filterscripts.
 
@@ -32,7 +32,7 @@ Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 :::note
 

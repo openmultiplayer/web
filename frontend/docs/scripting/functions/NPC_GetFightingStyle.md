@@ -21,7 +21,7 @@ Returns the fighting style ID of the NPC.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkfightingstyle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Fighting styles affect melee combat animations and damage
 - Each style has different punch and kick animations

@@ -22,8 +22,8 @@ The number of characters before the sub string (the sub string's start position)
 
 ## Examples
 
-```c
-if (strfind("Are you in here?", "you", true) != -1) // Returns 4, because the start of 'you' (y) is at index 4 in the string
+```pawn
+if (strfind("Are you in here?", "you", true) != -1) // Returns 4, because the start of 'you' (y) is at index 4 in the string
 {
     SendClientMessageToAll(0xFFFFFFFF, "I found you!");
 }

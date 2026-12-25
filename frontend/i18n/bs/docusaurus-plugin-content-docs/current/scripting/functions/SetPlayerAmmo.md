@@ -17,17 +17,17 @@ Postavi streljivo igračevog oružja.
 
 ## Returns
 
-1: Funkcija uspješno izvršena. Uspješno je također vraćeno i kada je navedeni slot oružja nevažeći (nije 0-12).
+**1**: Funkcija uspješno izvršena. Uspješno je također vraćeno i kada je navedeni slot oružja nevažeći (nije 0-12).
 
-0: Funkcija neuspješno izvršena. Igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Postavi streljivo za Shotgun na 100 metaka
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
@@ -37,7 +37,7 @@ Parametar 'weaponslot' je greška u kucanju u sa-mp include-u. Morate koristiti 
 
 :::tip
 
-Postavite streljivo na 0 da biste uklonili oružje iz inventara igrača. Imajte na umu da će se oružje i dalje prikazivati ​​u GetPlayerWeaponData, iako sa 0 streljiva.
+Postavite streljivo na 0 da biste uklonili oružje iz inventara igrača. Imajte na umu da će se oružje i dalje prikazivati u [GetPlayerWeaponData](GetPlayerWeaponData), iako sa 0 streljiva.
 
 :::
 

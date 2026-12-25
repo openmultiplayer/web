@@ -26,7 +26,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/heal", cmdtext, true))
@@ -47,12 +47,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
 - اگه سلامتی بازیکن رو به 0.0 یا مقدار منفی تنظیم کنی، بلافاصله می‌میره.
-- اگه سلامتی بازیکن کمتر از 10.0 یا بیشتر از 98303.0 باشه، نوار سلامتیش چشمک میزنه.
+- اگه سلامتی بازیکن کمتر از 10.0 یا بیشتر از 32768.0 باشه، نوار سلامتیش چشمک میزنه.
 
 :::
 

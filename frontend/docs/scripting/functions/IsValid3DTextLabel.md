@@ -21,7 +21,7 @@ This function returns **true** if the 3D text label is valid, or **false** if it
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

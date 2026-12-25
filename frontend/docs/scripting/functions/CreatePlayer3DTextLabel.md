@@ -25,11 +25,11 @@ Creates a 3D Text Label only for a specific player
 
 ## Returns
 
-The ID of the newly created Player 3D Text Label, or `INVALID_3DTEXT_ID` if the Player 3D Text Label limit (`MAX_3DTEXT_PLAYER`) was reached.
+The ID of the newly created **Player** 3D Text Label, or `INVALID_3DTEXT_ID` if the **Player** 3D Text Label limit (`MAX_3DTEXT_PLAYER`) was reached.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,17 +51,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-drawDistance seems to be a lot smaller when spectating.
+`drawDistance` seems to be a lot smaller when spectating.
 
 :::
 
 :::warning
 
-If text[] is empty, the server/clients next to the text might crash! (Fixed in open.mp)
+If `text[]` is empty, the server/clients next to the text might crash! (Fixed in open.mp)
 
 :::
 
@@ -76,7 +76,6 @@ If text[] is empty, the server/clients next to the text might crash! (Fixed in o
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): Gets the player's 3D text label draw distance.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): Sets the player's 3D text label draw distance.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): Gets the player's 3D text label virtual world id.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Sets the player's 3D text label virtual world id.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): Gets the player's 3D text label line-of-sight.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): Sets the player's 3D text label line-of-sight.
 - [Create3DTextLabel](Create3DTextLabel): Create a global 3D text label.

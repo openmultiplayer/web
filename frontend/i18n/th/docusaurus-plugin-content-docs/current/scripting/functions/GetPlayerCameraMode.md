@@ -2,7 +2,7 @@
 title: GetPlayerCameraMode
 sidebar_label: GetPlayerCameraMode
 description: Returns the current GTA camera mode for the requested player.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The camera mode as an integer (or -1 if player is not connected)
 
 ## ตัวอย่าง
 
-```c
+```pawn
 /* when the player types 'cameramode' in to the chat box, they'll see this. */
 public OnPlayerText(playerid, text[])
 {

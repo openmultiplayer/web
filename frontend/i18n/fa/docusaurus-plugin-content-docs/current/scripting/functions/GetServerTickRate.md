@@ -2,7 +2,7 @@
 title: GetServerTickRate
 sidebar_label: GetServerTickRate
 description: tick rate (مثل FPS) سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "network monitoring"]
 ---
 
 ## توضیحات
@@ -11,7 +11,7 @@ tick rate (مثل FPS) سرور رو دریافت می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 printf("The current server tick rate is: %i", GetServerTickRate());
 ```
 

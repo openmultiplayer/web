@@ -2,7 +2,7 @@
 title: Path Nodes
 sidebar_label: Path Nodes
 description: "Documentação do sistema do nó de caminho GTA SA"
-tags: [nodes, paths, ai, navigation, vehicles, pedestrians]
+tags: ["node", "path", "navigation", "vehicle", "pedestrians"]
 ---
 
 
@@ -102,7 +102,7 @@ A primeira seção contém os dados do nó para os caminhos. Eles são agrupados
 - **Endereço Mem**: Estes podem ter sido ponteiros para estruturas de segmento de caminho dentro do compilador de caminho do R\*. Aparentemente eles são ignorados pelo jogo e podem ser zerados.
 - **Posição**: Esta é a posição do nó nas coordenadas mundiais. Para converter as palavras sinalizadas em valores de ponto flutuante, divida-as por 8.
 - **Link ID**: o ID do primeiro nó ao qual este nó está vinculado. O intervalo de nós vinculados é _link ID ≤ x < (link ID + contagem de links)_, onde a contagem de links é dada pelos primeiros quatro bits dos sinalizadores.
-- **Área ID e Nó ID**: Dados informativos, utilizados para conectar nós via Links. A área ID é sempre igual ao número no nome do arquivo e o nó ID é usado para identificar o nó.
+- **Área ID e Nó ID**: Dados informativos, utilizados para conectar nós via Links. O ID da área é sempre igual ao número no nome do arquivo e o ID do nó é usado para identificar o nó.
 - **Largura do caminho**: Isto é usado para modificar a largura de um caminho. O valor padrão é 0 (zero). Para converter a palavra assinada em um valor de ponto flutuante, divida-a por 8.
 - **Inundação**: Inundação IDs para cálculo de rota para NPCs. Para o tráfego normal de veículos NPC, um valor de 1 é usado, 2 é para barcos e valores mais altos são alocados para segmentos de área de caminho desconectados, por exemplo, para pistas de corrida e outras aplicações de missão.
 - **Flags**: Os primeiros 4 bits definem o número de links para nós adjacentes. Os demais bits são utilizados para caracterizar o comportamento do nó, para mais informações consulte a tabela abaixo.
@@ -170,7 +170,7 @@ As seguintes _estatísticas sobre uso de sinalizadores_, agrupadas por tipo de c
 
 A segunda seção contém nós adicionais. Esses nós são _nós de navegação_ (mas são chamados neste artigo como "nós de navegação" por questões de brevidade). Cada registro tem um tamanho de **14 bytes**.
 
-Os nós Navi são usados ​​para definir informações adicionais para segmentos do caminho do veículo; eles não são usados ​​por caminhos ped. Eles geralmente são posicionados entre dois nós adjacentes do veículo em uma curva interpolada.
+Os nós Navi são usados para definir informações adicionais para segmentos do caminho do veículo; eles não são usados por caminhos ped. Eles geralmente são posicionados entre dois nós adjacentes do veículo em uma curva interpolada.
 
 Pode haver bugs se você não conectar os nós de navegação corretamente. Os links sempre vão de um nó com área/nó ID superior para outro com ID inferior, portanto, o destino é sempre o nó inferior.
 

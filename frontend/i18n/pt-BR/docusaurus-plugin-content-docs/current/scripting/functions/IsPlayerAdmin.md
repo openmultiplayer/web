@@ -22,7 +22,7 @@ Verifique se um jogador está logado como administrador RCON.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

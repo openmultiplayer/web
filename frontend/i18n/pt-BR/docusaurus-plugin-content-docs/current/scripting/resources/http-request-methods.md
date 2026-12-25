@@ -2,6 +2,7 @@
 title: Métodos de Requisição HTTP
 sidebar_label: Métodos de Requisição HTTP
 description: Tipos de requisição HTTP.
+tags: ["http"]
 ---
 
 :::note

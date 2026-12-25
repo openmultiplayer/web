@@ -7,15 +7,15 @@ tags: ["player", "3dtextlabel"]
 
 ## Description
 
-Attach a 3D text label to a player.
+Attach a [3D text label](Create3DTextLabel) to a player.
 
-| Name          | Description                                                           |
-| ------------- | --------------------------------------------------------------------- |
-| Text3D:textid | The ID of the 3D text label to attach. Returned by Create3DTextLabel. |
-| playerid      | The ID of the player to attach the label to.                          |
-| Float:offsetX | The X offset from the player.                                         |
-| Float:offsetY | The Y offset from the player.                                         |
-| Float:offsetZ | The Z offset from the player.                                         |
+| Name          | Description                                                                                |
+| ------------- | ------------------------------------------------------------------------------------------ |
+| Text3D:textid | The ID of the 3D text label to attach. Returned by [Create3DTextLabel](Create3DTextLabel). |
+| playerid      | The ID of the player to attach the label to.                                               |
+| Float:offsetX | The X offset from the player.                                                              |
+| Float:offsetY | The Y offset from the player.                                                              |
+| Float:offsetZ | The Z offset from the player.                                                              |
 
 ## Returns
 
@@ -25,7 +25,7 @@ Attach a 3D text label to a player.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

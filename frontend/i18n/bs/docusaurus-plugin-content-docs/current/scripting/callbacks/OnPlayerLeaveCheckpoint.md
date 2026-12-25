@@ -7,7 +7,7 @@ tags: ["player", "checkpoint"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač napusti checkpoint koji mu je postavljen sa SetPlayerCheckpoint. Samo jedan checkpoint može biti postavljen odjednom.
+Ovaj callback je pozvan kada igrač napusti checkpoint koji mu je postavljen sa [SetPlayerCheckpoint](../functions/SetPlayerCheckpoint). Samo jedan checkpoint može biti postavljen odjednom.
 
 | Ime      | Deskripcija                                 |
 | -------- | ------------------------------------------- |
@@ -19,7 +19,7 @@ Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Igrac %i je napustio checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

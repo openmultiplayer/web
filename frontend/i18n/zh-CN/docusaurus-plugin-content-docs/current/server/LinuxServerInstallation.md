@@ -2,6 +2,7 @@
 title: Linux 服务器安装指南
 sidebar_label: Linux 服务器安装
 description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp 服务器的完整指南。
+tags: ["server", "installation", "linux"]
 ---
 
 **本指南包含了在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp 服务器的完整教程。
@@ -9,7 +10,7 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 
 :::warning
 
-如果你正在使用 SA:MP 服务器且尚未转换到 open.mp，**[请先停止并阅读此指南](Installation)**。
+如果你正在使用 SA:MP 服务器且尚未转换到 open.mp，**[请先停在这里，并先阅读此指南](Installation)**。
 
 :::
 
@@ -48,32 +49,32 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 2. 更新你的 Linux 实例：
    - 在继续之前，确保你的系统是最新的，运行：
 
-   ```
+   ```bash
    sudo apt update
    ```
 
-   ```
+   ```bash
    sudo apt upgrade
    ```
 
 3. 创建安全的服务账户：
    - 出于安全原因，我们应该创建一个没有主目录的专用服务账户：
 
-   ```
+   ```bash
    sudo useradd -M svc-omp-server
    ```
 
 4. 锁定服务账户：
    - 防止服务账户被用于登录：
 
-   ```
+   ```bash
    sudo usermod -L svc-omp-server
    ```
 
 5. 将你的用户添加到服务组：
    - 将当前用户添加到 svc-omp-server 组，以便管理文件：
 
-   ```
+   ```bash
    sudo usermod -aG svc-omp-server $USER
    ```
 
@@ -86,32 +87,32 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 6. 创建服务器文件目录：
    - 我们将使用 /opt 目录，这是第三方应用程序的标准位置：
 
-   ```
+   ```bash
    sudo mkdir /opt/omp-server
    ```
 
 7. 设置目录权限：
    - 将目录的组更改为与服务账户匹配：
 
-   ```
+   ```bash
    sudo chgrp svc-omp-server /opt/omp-server
    ```
 
    - 赋予组读取、写入和执行权限：
 
-   ```
+   ```bash
    sudo chmod g+rwx /opt/omp-server
    ```
 
    - 设置 g+s 标志，使新文件继承正确的组：
 
-   ```
+   ```bash
    sudo chmod g+s /opt/omp-server
    ```
 
    - 移除其他人的访问权限：
 
-   ```
+   ```bash
    sudo chmod o-rwx /opt/omp-server
    ```
 
@@ -122,14 +123,14 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 8. 导航到服务器目录：
    - 我们需要移动到 /opt/omp-server 目录，服务器将存储在此处：
 
-   ```
+   ```bash
    cd /opt/omp-server
    ```
 
 9. 下载 open.mp 服务器文件：
    - 下载最新版本的 open.mp 服务器：
 
-   ```
+   ```bash
    sudo -u svc-omp-server wget https://github.com/openmultiplayer/open.mp/releases/download/vX.X.X.XXXX/open.mp-linux-x86.tar.gz
    ```
 
@@ -143,7 +144,7 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 10. 解压服务器文件：
     - 下载完成后，解压文件：
 
-    ```
+    ```bash
     sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
     ```
 
@@ -152,35 +153,35 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 ## 第三阶段：配置和启动服务器
 
 11. 安装所需软件包：
-    - 由于服务器作为 32 位应用程序运行，你需要启用 32 位架构支持并安装 screen：
+    - 由于服务器作为 32 位应用程序运行，你需要启用 32 位架构支持，并安装所需库以及 screen：
 
-    ```
+    ```bash
     sudo dpkg --add-architecture i386
     ```
 
-    ```
+    ```bash
     sudo apt update
     ```
 
-    ```
+    ```bash
     sudo apt install libatomic1 libatomic1:i386 libc6:i386 screen
     ```
 
 12. 使服务器可执行：
     - 更改权限使服务器可以执行（仅需一次！）：
 
-    ```
+    ```bash
     cd /opt/omp-server/Server/
     ```
 
-    ```
+    ```bash
     sudo chmod +x omp-server
     ```
 
 13. 启动服务器：
     - 使用 screen 以服务账户身份在可分离的会话中启动服务器：
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -dmS omp-server ./omp-server
     ```
 
@@ -197,7 +198,7 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
 14. 查看服务器控制台：
     - 附加到正在运行的服务器以查看控制台输出：
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -r omp-server
     ```
 
@@ -207,14 +208,14 @@ description: 在 Ubuntu 或其他基于 Debian 的 Linux 系统上安装 open.mp
     - 附加到 screen 会话（步骤 14），然后在控制台中输入 `/exit` 或按 `Ctrl+C` 优雅地停止服务器。
     - 或者，你可以终止 screen 会话：
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -X -S omp-server quit
     ```
 
 16. 检查服务器是否正在运行：
     - 查看所有 screen 会话：
 
-    ```
+    ```bash
     sudo -u svc-omp-server screen -ls
     ```
 

@@ -18,15 +18,15 @@ OnPlayerClickMap este apelat atunci când un jucător plasează o țintă/un pun
 
 ## Returnări
 
-1 - Va împiedica alte filterscript-uri să primească acest callback.
+**1** - Va împiedica alte filterscript-uri să primească acest callback.
 
-0 - Indică faptul că acest callback va fi transmis următorului filterscript.
+**0** - Indică faptul că acest callback va fi transmis următorului filterscript.
 
 Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,11 +34,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
-După cum spune și numele callback-ului, este apelat numai atunci când jucătorul face clic pentru a marca ținta și nu atunci când este apăsat tasta. Valoarea Z returnată va fi 0 (invalidă) dacă zona pe care se face clic pe hartă este departe de jucător; utilizați pluginul MapAndreas sau ColAndreas pentru a obține o coordonată Z mai precisă.
+- După cum spune și numele callback-ului, este apelat numai atunci când jucătorul face clic pentru a marca ținta și nu atunci când este apăsat tasta.
+- Valoarea Z returnată va fi 0 (invalidă) dacă zona pe care se face clic pe hartă este departe de jucător; utilizați pluginul [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) sau [ColAndreas](https://github.com/Pottus/ColAndreas) pentru a obține o coordonată Z mai precisă.
 
 :::
 

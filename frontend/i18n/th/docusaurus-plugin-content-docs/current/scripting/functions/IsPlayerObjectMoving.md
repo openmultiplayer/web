@@ -2,7 +2,7 @@
 title: IsPlayerObjectMoving
 sidebar_label: IsPlayerObjectMoving
 description: Checks if the given player objectid is moving.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 :::warning
@@ -22,11 +22,11 @@ Checks if the given player objectid is moving.
 
 ## ส่งคืน
 
-1 if the player object is moving, 0 if not.
+**1** if the player object is moving, **0** if not.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (IsPlayerObjectMoving(playerid, objectid))
 {
 	StopPlayerObject(playerid, objectid);

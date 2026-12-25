@@ -2,12 +2,12 @@
 title: Ban
 sidebar_label: Ban
 description: Bane um jogador que está atualmente online no servidor.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## Descrição
 
-Bane um jogador que está atualmente online no servidor. Ele não poderá mais entrar no servidor. A proibição será baseada em IP e será salva no arquivo **bans.json** no diretório raiz do servidor. O BanEx pode ser usado para justificar o banimento. Os banimentos de IP podem ser adicionados ou removidos usando os comandos RCON banip e unbanip (SendRconCommand).
+Bane um jogador que está atualmente online no servidor. Ele não poderá mais entrar no servidor. A proibição será baseada em IP e será salva no arquivo **bans.json** no diretório raiz do servidor. O [BanEx](BanEx) pode ser usado para justificar o banimento. Os banimentos de IP podem ser adicionados ou removidos usando os comandos [RCON](../../server/RemoteConsole) `banip` e `unbanip` ([SendRconCommand](SendRconCommand)).
 
 | Nome     | Descrição                     |
 | -------- | ----------------------------- |
@@ -19,10 +19,10 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if(strcmp(cmdtext, "/banme", true) == 0)
+    if (strcmp(cmdtext, "/banme", true) == 0)
     {
         // Bane o jogador que executar este comando.
         Ban(playerid);
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Para exibir uma mensagem (por exemplo, motivo) para o jogador antes que a conexão seja fechada
 // você tem que usar um cronômetro (timer) para criar um atraso. Esse atraso precisa ser de apenas alguns milissegundos,
 // mas este exemplo usa um segundo inteiro apenas por garantia.
@@ -44,7 +44,7 @@ public DelayedBan(playerid)
 
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if(strcmp(cmdtext, "/banme", true) == 0)
+    if (strcmp(cmdtext, "/banme", true) == 0)
     {
         // Bane o jogador que executar este comando.
 
@@ -59,11 +59,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Qualquer ação realizada diretamente antes do Ban() (como enviar uma mensagem com SendClientMessage) não chegará ao jogador. Um cronômetro (timer) deve ser usado para atrasar o banimento.
+Qualquer ação realizada diretamente antes do Ban (como enviar uma mensagem com [SendClientMessage](SendClientMessage)) não chegará ao jogador. Um cronômetro (timer) deve ser usado para atrasar o banimento.
 
 :::
 

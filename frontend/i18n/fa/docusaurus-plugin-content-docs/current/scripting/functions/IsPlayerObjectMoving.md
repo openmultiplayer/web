@@ -16,11 +16,11 @@ tags: ["player", "object", "playerobject"]
 
 ## مقادیر برگشتی
 
-1 اگه player object در حال حرکت باشه، 0 اگه نباشه.
+**1** اگه player object در حال حرکت باشه، **0** اگه نباشه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

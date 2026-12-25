@@ -16,13 +16,13 @@ Postavi Z rotaciju (yaw) vozila.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeno vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeno vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/flip", true) == 0)
@@ -41,7 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

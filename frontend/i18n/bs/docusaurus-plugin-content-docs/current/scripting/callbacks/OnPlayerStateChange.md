@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač promijeni stanje. Naprimjer, kada igrač promijeni stanje votača vozila u stanje da bude na nogama (on-foot) (napustio vozilo).
+Ovaj callback je pozvan kada igrač promijeni [stanje](../resources/playerstates). Naprimjer, kada igrač promijeni stanje votača vozila u stanje da bude na nogama (on-foot) (napustio vozilo).
 
 | Ime      | Deskripcija                          |
 | -------- | ------------------------------------ |
@@ -15,15 +15,13 @@ Ovaj callback je pozvan kada igrač promijeni stanje. Naprimjer, kada igrač pro
 | newstate | Igračevo novo stanje.                |
 | oldstate | Igračevo prethodno stanje.           |
 
-Pogledajte [Igračeva stanja/Player States](../resources/playerstates) za listu svih dostupnih stanja igrača.
-
 ## Returns
 
 Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Igrač ušao u vozilo kao vozač
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

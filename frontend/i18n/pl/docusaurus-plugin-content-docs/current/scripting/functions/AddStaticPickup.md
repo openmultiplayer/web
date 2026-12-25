@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Ta funkcja dodaje „statyczny” pickup do gry.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Opis
@@ -20,13 +20,13 @@ Ta funkcja dodaje „statyczny” pickup do gry. Pickupy wspierają bronie, zdro
 
 ## Zwracane wartości
 
-1: Pickup został utworzony pomyślnie.
+**1**: Pickup został utworzony pomyślnie.
 
-0: Pickup nie został utworzony.
+**0**: Pickup nie został utworzony.
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Tworzy pickup z kamizelką
@@ -39,7 +39,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

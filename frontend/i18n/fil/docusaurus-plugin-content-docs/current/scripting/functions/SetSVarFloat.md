@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: Magtakda ng server variable na float.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7 R2' />
@@ -11,20 +11,20 @@ tags: []
 
 Magtakda ng server variable na float.
 
-| Name        | Description                      |
-| ----------- | -------------------------------- |
-| varname[]   | Ang pangalan ng server variable. |
-| float_value | Ang float na itatakda.           |
+| Name              | Description                      |
+| ----------------- | -------------------------------- |
+| varname[]         | Ang pangalan ng server variable. |
+| Float:float_value | Ang float na itatakda.           |
 
 ## Returns
 
-1: Matagumpay na naisakatuparan ang function.
+**1**: Matagumpay na naisakatuparan ang function.
 
-0: Nabigo ang function na isagawa. Ang variable na pangalan ay null o higit sa 40 character.
+**0**: Nabigo ang function na isagawa. Ang variable na pangalan ay null o higit sa 40 character.
 
 ## Examples
 
-```c
+```pawn
 // itakda ang "Version"
 SetSVarFloat("Version", 0.37);
 // magpi-print ng version na mayroon ang server

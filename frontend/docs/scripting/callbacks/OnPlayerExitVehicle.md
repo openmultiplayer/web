@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Description
 
-This callback is called when a player starts to exit a vehicle.
+This callback is called when a player **starts** to exit a vehicle.
 
 | Name      | Description                                     |
 | --------- | ----------------------------------------------- |
@@ -20,7 +20,7 @@ It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Not called if the player falls off a bike or is removed from a vehicle by other means such as using [SetPlayerPos](../functions/SetPlayerPos). You must use [OnPlayerStateChange](OnPlayerStateChange) and check if their old state is `PLAYER_STATE_DRIVER` or `PLAYER_STATE_PASSENGER` and their new state is `PLAYER_STATE_ONFOOT`.
+- Not called if the player falls off a bike or is removed from a vehicle by other means such as using [SetPlayerPos](../functions/SetPlayerPos).
+- You must use [OnPlayerStateChange](OnPlayerStateChange) and check if their old state is `PLAYER_STATE_DRIVER` or `PLAYER_STATE_PASSENGER` and their new state is `PLAYER_STATE_ONFOOT`.
 
 :::
 

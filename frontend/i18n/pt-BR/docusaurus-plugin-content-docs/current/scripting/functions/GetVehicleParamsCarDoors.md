@@ -24,7 +24,7 @@ Permite recuperar o estado atual das portas de um veículo
 
 O estado das portas do veículo é armazenado nas variáveis especificadas.
 
-## Notas
+## Bom saber
 
 :::note
 

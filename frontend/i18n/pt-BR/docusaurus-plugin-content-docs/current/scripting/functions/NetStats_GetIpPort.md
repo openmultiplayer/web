@@ -8,7 +8,7 @@ tags: ["network monitoring", "ip address"]
 
 ## Descrição
 
-Obtenha o IP e a porta de um jogador.
+Obtenha o IP **e a porta** de um jogador.
 
 | Nome | Descrição |
 | ---------------------- | ---------------------------------------------------------------- |
@@ -22,7 +22,7 @@ O IP e a porta do jogador são armazenados na matriz especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ipandport"))

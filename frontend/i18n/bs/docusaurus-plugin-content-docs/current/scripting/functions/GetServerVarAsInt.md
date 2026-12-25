@@ -2,12 +2,12 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: Dobij cjelobrojnu vrijednost server varijable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-This function, as of 0.3.7 R2, is deprecated. Please see GetConsoleVarAsInt
+This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsInt](GetConsoleVarAsInt)
 
 :::
 
@@ -25,12 +25,12 @@ Vrijednost navedene server varijable. 0 ako navedena varijabla servera nije cije
 
 ## Primjeri
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

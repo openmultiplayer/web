@@ -2,20 +2,20 @@
 title: NPC_SetWeaponAccuracy
 sidebar_label: NPC_SetWeaponAccuracy
 description: 设置 NPC 特定武器的精准度。
-tags: ["npc", "武器", "精准度"]
+tags: ["npc", "weapon", "accuracy"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 设置 NPC 特定武器的精准度。
 
-| 参数     | 说明                   |
-| -------- | ---------------------- |
-| npcid    | NPC 的 ID              |
-| weaponid | 要设置精准度的武器 ID  |
-| accuracy | 精准度值（0.0 到 1.0） |
+| 参数           | 说明                   |
+| -------------- | ---------------------- |
+| npcid          | NPC 的 ID              |
+| weaponid       | 要设置精准度的武器 ID  |
+| Float:accuracy | 精准度值（0.0 到 1.0） |
 
 ## 返回值
 
@@ -23,7 +23,7 @@ tags: ["npc", "武器", "精准度"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponaccuracy ", true, 19))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 精准度值范围从 0.0（从不命中）到 1.0（总是命中）
 - 默认精准度因武器类型而异
@@ -54,9 +54,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_GetWeaponAccuracy](NPC_GetWeaponAccuracy): 获取武器精准度
-- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 武器
-- [NPC_Shoot](NPC_Shoot): 让 NPC 开火
+- [NPC_GetWeaponAccuracy](NPC_GetWeaponAccuracy): 获取武器准确度
+- [NPC_SetWeapon](NPC_SetWeapon): 设置 NPC 的武器
+- [NPC_Shoot](NPC_Shoot): 让 NPC 射击
 
 ## 相关回调
 

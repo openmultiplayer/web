@@ -12,15 +12,15 @@ Descubra que tipo de componente é um determinado ID.
 
 | Nome | Descrição |
 | --------- | -------------------------- |
-| component | O componente ID a ser verificado. |
+| component | O ID do componente a ser verificado. |
 
 ## Retornos
 
-O slot do componente ID do componente especificado ou **-1** se o componente for inválido.
+O [slot do componente](../resources/componentslots) ID do componente especificado ou **-1** se o componente for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     new

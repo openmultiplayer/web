@@ -7,7 +7,7 @@ tags: ["math", "floating-point"]
 
 ## توضیحات
 
-sine یک زاویه داده شده رو دریافت میکنه. زاویه ورودی میتونه بر حسب radian، درجه یا grade باشه.
+[sine](https://en.wikipedia.org/wiki/Sine_and_cosine) یک زاویه داده شده رو دریافت میکنه. زاویه ورودی میتونه بر حسب radian، درجه یا grade باشه.
 
 | نام            | توضیحات                                                                                          |
 | -------------- | ------------------------------------------------------------------------------------------------ |
@@ -20,7 +20,7 @@ sine مقدار وارد شده.
 
 ## مثال‌ها
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // این تابع 0 برمیگردونه اگر بازیکن متصل نباشه
@@ -37,11 +37,12 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-GTA/SA-MP از درجه برای زاویه‌ها در اکثر شرایط استفاده میکنن، مثلاً [GetPlayerFacingAngle](GetPlayerFacingAngle). بنابراین، احتمالاً میخوای از حالت زاویه 'degrees' استفاده کنی، نه radian. همچنین دقت کن که زاویه‌ها در GTA پادساعتگردن؛ 270° شرق و 90° غرب. جنوب هنوز 180° و شمال هنوز 0°/360°.
+- GTA/SA-MP از **درجه** برای زاویه‌ها در اکثر شرایط استفاده میکنن، مثلاً [GetPlayerFacingAngle](GetPlayerFacingAngle). بنابراین، احتمالاً میخوای از حالت زاویه '**degrees**' استفاده کنی، _نه_ radian.
+- همچنین دقت کن که زاویه‌ها در GTA پادساعتگردن؛ 270° شرق و 90° غرب. جنوب هنوز 180° و شمال هنوز 0°/360°.
 
 :::
 

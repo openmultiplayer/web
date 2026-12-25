@@ -2,7 +2,7 @@
 title: OnNPCSpawn
 sidebar_label: OnNPCSpawn
 description: Essa callback é executada quando o NPC é spawnado.
-tags: []
+tags: ["npc"]
 ---
 
 ## Descrição
@@ -11,11 +11,10 @@ Essa callback é executada quando o NPC é spawnado.
 
 ## Exemplos
 
-```c
-public OnNPCSpawn()
+```pawn
+public OnNPCSpawn(npcid)
 {
     print("NPC foi spawnado!");
-    SendChat("Olá mundo! Eu sou um BOT.");
     return 1;
 }
 ```

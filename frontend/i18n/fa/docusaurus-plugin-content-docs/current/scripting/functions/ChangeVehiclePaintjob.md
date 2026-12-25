@@ -20,7 +20,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new rand = random(3); // یا 0، 1 یا 2 خواهد بود (همه معتبر)
 new vehicleid = GetPlayerVehicleID(playerid);
 
@@ -28,13 +28,13 @@ ChangeVehicleColor(vehicleid, 1, 1); // مطمئن شدن که سفید است �
 ChangeVehiclePaintjob(vehicleid, rand); // طرح رنگ وسیله نقلیه فعلی بازیکن را به یکی تصادفی تغییر می‌دهد
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
 اگر رنگ وسیلع نقلیه سیاه باشد، paintjob ممکن است قابل رؤیت نباشد. بهتر است قبل از اعمال paintjob، وسیله نقلیه را سفید کنید:
 
-```c
+```pawn
 ChangeVehicleColor(vehicleid, 1, 1);
 ```
 

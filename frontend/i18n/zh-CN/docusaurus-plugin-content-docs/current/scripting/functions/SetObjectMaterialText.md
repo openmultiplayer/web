@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: 用文本替换物体的材质纹理。
-tags: ["物体"]
+tags: ["object"]
 ---
 
 ## 描述
@@ -13,13 +13,13 @@ tags: ["物体"]
 | ---------------------------------------- | ------------------------------------------------------------------ |
 | objectid                                 | 要设置材质文本的物体 ID                                            |
 | const text[]                             | 要显示的文本内容（最大 2048 字符）                                 |
-| materialIndex                            | 要替换的材质索引                                                   |
-| OBJECT_MATERIAL_SIZE:materialsize        | 材质[尺寸](../resources/materialtextsizes)                         |
-| const fontFace[]                         | 使用的字体名称                                                     |
-| fontSize                                 | 字体大小（最大 255）                                               |
-| bool:bold                                | 是否加粗（true 为加粗，false 为正常）                              |
-| fontColour                               | 文本颜色（ARGB 格式）                                              |
-| backgroundColour                         | 背景颜色（ARGB 格式）                                              |
+| materialIndex                            | 要替换的材质索引（默认 0，范围 0-15）                              |
+| OBJECT_MATERIAL_SIZE:materialsize        | 材质[尺寸](../resources/materialtextsizes)（默认 256x128）         |
+| const fontFace[]                         | 使用的字体名称（默认 Arial）                                       |
+| fontSize                                 | 字体大小（默认 24，最大 255）                                      |
+| bool:bold                                | 是否加粗（true 为加粗，false 为正常；默认 true）                   |
+| fontColour                               | 文本颜色（ARGB 格式，默认白色）                                    |
+| backgroundColour                         | 背景颜色（ARGB 格式，默认无/透明）                                 |
 | OBJECT_MATERIAL_TEXT_ALIGN:textAlignment | 文本[对齐方式](../resources/materialtextalignment)（默认：左对齐） |
 | OPEN_MP_TAGS:...                         | 可变参数（支持多种标签类型的参数）                                 |
 
@@ -31,7 +31,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/text", cmdtext, true) == 0)
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::tip
 
@@ -55,21 +55,21 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-必须使用 ARGB 颜色格式（不同于客户端消息使用的 RGBA 格式）
-同一物体最多只能应用 16 次材质文本修改
+- 必须使用 **ARGB** 颜色格式（不同于客户端消息使用的 RGBA 格式）
+- 同一物体最多只能应用 16 次材质文本修改
 
 :::
 
 ## 相关函数
 
-- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 设置玩家专属物体的材质文本
-- [SetObjectMaterial](SetObjectMaterial): 用其他模型纹理替换物体材质
+- [SetPlayerObjectMaterialText](SetPlayerObjectMaterialText): 为玩家物体设置材质文本
+- [SetObjectMaterial](SetObjectMaterial): 将物体的纹理替换为游戏中其他模型的纹理
 
 ## 进阶地图编辑器
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) 作者：Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) 作者：Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) 作者：RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) 作者：Pottus
 
 ## 相关资源
 

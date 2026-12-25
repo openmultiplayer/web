@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Postavlja vrijeme igre za igrača. Ako je sat igrača uključen (TogglePlayerClock) prikazano vrijeme će se automatski ažurirati.
+Postavlja vrijeme igre za igrača. Ako je sat igrača uključen ([TogglePlayerClock](TogglePlayerClock)) prikazano vrijeme će se automatski ažurirati.
 
 | Ime      | Deskripcija                          |
 | -------- | ------------------------------------ |
@@ -17,22 +17,22 @@ Postavlja vrijeme igre za igrača. Ako je sat igrača uključen (TogglePlayerClo
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerTime(playerid, 12, 0); // Podne
 SetPlayerTime(playerid, 0, 0); // Ponoć
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Korištenje ove funkcije unutar OnPlayerConnect neće raditi.
+Korištenje ove funkcije unutar [OnPlayerConnect](../callbacks/OnPlayerConnect) neće raditi.
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: NPC_GetVehicleSeat
 sidebar_label: NPC_GetVehicleSeat
-description: "Obtém o assento ID de um NPC em um veículo."
+description: "Obtém o ID do assento de um NPC em um veículo."
 tags: ["npc", "vehicle"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "vehicle"]
 
 ## Descrição
 
-Obtém o assento ID de um NPC em um veículo.
+Obtém o ID do assento de um NPC em um veículo.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,11 +18,11 @@ Obtém o assento ID de um NPC em um veículo.
 
 ## Retornos
 
-Retorna o assento ID ou -1 se não estiver em um veículo.
+Retorna o ID do assento ou -1 se não estiver em um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicleseat", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 | 3 | Passageiro traseiro direito |
 | 4+ | Assentos de passageiros (autocarro, etc.) |
 
-## Notas
+## Bom saber
 
 - Retorna -1 se NPC não estiver em nenhum veículo
 - O assento 0 é sempre o assento do motorista

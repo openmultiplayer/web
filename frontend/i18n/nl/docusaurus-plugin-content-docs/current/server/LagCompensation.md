@@ -2,6 +2,7 @@
 title: "Lag compensatie"
 sidebar_label: "Lag compensatie"
 description: Uitleg over lag compensatie.
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 Lag compensatie voor afgevuurde kogels staat standaard aan op SA-MP-servers.

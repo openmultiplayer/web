@@ -19,7 +19,7 @@ The amount of ammo in the player's current weapon.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 ShowPlayerAmmo(playerid)
 {
     new ammo = GetPlayerAmmo(playerid);
@@ -29,7 +29,7 @@ ShowPlayerAmmo(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

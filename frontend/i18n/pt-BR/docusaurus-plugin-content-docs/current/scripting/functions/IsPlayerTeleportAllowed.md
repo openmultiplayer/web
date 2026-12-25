@@ -24,7 +24,7 @@ Este jogador pode se teletransportar clicando com o botão direito no mapa?
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     AllowPlayerTeleport(playerid, true);

@@ -2,7 +2,7 @@
 title: "Callback‑volgorde"
 sidebar_label: "Callback‑volgorde"
 description: Overzicht van callbacks in SA-MP/open.mp en hun aanroepvolgorde.
-tags: []
+tags: ["callbacks"]
 ---
 
 Onderstaande tabel toont callbacks en of ze eerst in Filterscripts of Gamemode worden aangeroepen.
@@ -12,7 +12,6 @@ Onderstaande tabel toont callbacks en of ze eerst in Filterscripts of Gamemode w
 | [OnActorStreamIn](../callbacks/OnActorStreamIn)                         | ✅           |          |
 | [OnActorStreamOut](../callbacks/OnActorStreamOut)                       | ✅           |          |
 | [OnClientCheckResponse](../callbacks/OnClientCheckResponse)             | ✅           |          |
-| [OnClientMessage](../callbacks/OnClientMessage)                         | ✅           |          |
 | [OnDialogResponse](../callbacks/OnDialogResponse)                       | ✅           |          |
 | [OnEnterExitModShop](../callbacks/OnEnterExitModShop)                   | ✅           |          |
 | [OnFilterScriptExit](../callbacks/OnFilterScriptExit)                   | ✅           |          |
@@ -65,7 +64,6 @@ Onderstaande tabel toont callbacks en of ze eerst in Filterscripts of Gamemode w
 | [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot)                   | ✅           |          |
 | [OnRconCommand](../callbacks/OnRconCommand)                             | ✅           |          |
 | [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt)                   | ✅           |          |
-| [OnRecordingPlaybackEnd](../callbacks/OnRecordingPlaybackEnd)           | ✅           |          |
 | [OnTrailerUpdate](../callbacks/OnTrailerUpdate)                         | ✅           |          |
 | [OnUnoccupiedVehicleUpdate](../callbacks/OnUnoccupiedVehicleUpdate)     | ✅           |          |
 | [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) | ✅           |          |

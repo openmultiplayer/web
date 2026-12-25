@@ -1,8 +1,8 @@
 ---
 title: GetPlayerCameraFrontVector
 sidebar_label: GetPlayerCameraFrontVector
-description: 此函数将返回玩家当前在三维空间中的瞄准方向坐标，该坐标相对于视角位置，具体位置信息请参见[GetPlayerCameraPos](GetPlayerCameraPos)。
-tags: ["玩家", "视角"]
+description: 此函数将返回玩家当前在三维空间中的瞄准方向坐标，该坐标相对于视角位置，具体位置信息请参见 GetPlayerCameraPos。
+tags: ["player", "camera"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 // 一个利用该向量的简单命令，使用GetPlayerCameraPos获取的位置数据。该命令将在玩家视线方向生成九头蛇导弹
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -54,14 +54,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-无论玩家处于车辆中还是步行状态，都可以获取视角数据
+无论玩家处于载具中还是步行状态，都可以获取视角数据
 
 :::
 
 ## 相关函数
 
-- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角位置
+- [GetPlayerCameraPos](GetPlayerCameraPos): 获取玩家视角的位置

@@ -25,7 +25,7 @@ Altera as cores primária e secundária de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Altera a cor primária para preto e a cor secundária para branco
@@ -36,7 +36,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## Snippets
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] =
 {
     // As cores existentes do San Andreas
@@ -70,7 +70,7 @@ new VehicleColoursTableRGBA[256] =
 };
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

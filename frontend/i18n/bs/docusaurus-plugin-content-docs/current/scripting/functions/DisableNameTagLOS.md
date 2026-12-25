@@ -2,7 +2,7 @@
 title: DisableNameTagLOS
 sidebar_label: DisableNameTagLOS
 description: Onemogućava provjeru linije naziva vidljivosti kako bi igrači mogli vidjeti oznake imena kroz objekte.
-tags: []
+tags: ["player", "nametag"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ DOnemogućava provjeru linije naziva vidljivosti kako bi igrači mogli vidjeti o
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableNameTagLOS();
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

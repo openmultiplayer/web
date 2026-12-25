@@ -2,12 +2,12 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: 在指定坐标位置创建爆炸效果。
-tags: []
+tags: ["explosion"]
 ---
 
 ## 描述
 
-在三维空间指定坐标生成爆炸特效。
+在指定坐标创建爆炸。
 
 | 参数         | 说明                                       |
 | ------------ | ------------------------------------------ |
@@ -19,25 +19,25 @@ tags: []
 
 ## 返回值
 
-此函数始终返回 1，即使爆炸类型或半径参数值无效。
+此函数始终返回 **1**，即使爆炸类型或半径参数值无效。
 
 ## 应用示例
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // 获取玩家当前位置坐标
     new Float:x, Float:y, Float:z;
     GetPlayerPos(playerid, x, y, z);
 
-    // 在玩家位置创建中型爆炸
+    // 在玩家位置创建爆炸
     CreateExplosion(x, y, z, 12, 10.0);
 
     return 1;
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -45,10 +45,10 @@ public OnPlayerEnterCheckpoint(playerid)
 
 :::
 
-## 关联函数
+## 相关函数
 
 - [CreateExplosionForPlayer](CreateExplosionForPlayer): 为指定玩家单独创建爆炸效果
 
 ## 扩展阅读
 
-- [爆炸类型列表](../resources/explosionlist): 所有可用爆炸效果类型对照表
+- [爆炸列表](../resources/explosionlist): 所有可用爆炸效果类型对照表

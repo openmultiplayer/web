@@ -2,7 +2,7 @@
 title: CreateActor
 sidebar_label: CreateActor
 description: Create a static 'actor' in the world.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -15,13 +15,13 @@ tags: []
 
 Create a static 'actor' in the world. These 'actors' are like NPCs, however they have limited functionality. They do not take up server player slots.
 
-| Name     | Description                                        |
-| -------- | -------------------------------------------------- |
-| modelid  | The model ID (skin ID) the actor should have.      |
-| x        | The X coordinate to create the actor at.           |
-| y        | The Y coordinate to create the actor at.           |
-| z        | The Z coordinate to create the actor at.           |
-| Rotation | The facing angle (rotation) for the actor to have. |
+| Name           | Description                                        |
+| -------------- | -------------------------------------------------- |
+| modelid        | The model ID (skin ID) the actor should have.      |
+| Float:x        | The X coordinate to create the actor at.           |
+| Float:y        | The Y coordinate to create the actor at.           |
+| Float:z        | The Z coordinate to create the actor at.           |
+| Float:Rotation | The facing angle (rotation) for the actor to have. |
 
 ## ส่งคืน
 
@@ -31,7 +31,7 @@ INVALID_ACTOR_ID (65535) If the actor limit (1000) is reached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new ActorCJ;
 
 public OnGameModeInit()
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
@@ -52,7 +52,8 @@ public OnGameModeInit()
 
 :::warning
 
-- Actors are completely separate from NPCs. They do NOT use player IDs/slots on the server and CANNOT be handled like NPCs. Actors are limited to 1000 (MAX_ACTORS).
+- Actors are completely separate from NPCs. They do NOT use player IDs/slots on the server and CANNOT be handled like NPCs.
+- Actors are limited to 1000 (MAX_ACTORS).
 - Actors can be pushed by vehicles, use a timer to put them back at their positions.
 
 :::

@@ -22,7 +22,7 @@ Retorna o número de pontos no nó ou 0 se o nó for inválido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointcount ", true, 21))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna 0 se o nó for inválido ou não estiver aberto
 - A contagem de pontos representa waypoints de navegação dentro do nó

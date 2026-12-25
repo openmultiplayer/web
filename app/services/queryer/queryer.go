@@ -10,6 +10,8 @@ import (
 
 type Queryer interface {
 	Query(ctx context.Context, address string) (sampquery.Server, error)
+	// ExtraInfo asks an open.mp server for its Discord link, banners and logo.
+	ExtraInfo(ctx context.Context, address string) (ExtraInfo, error)
 }
 
 type SAMPQueryer struct{}
@@ -22,6 +24,10 @@ func (q *SAMPQueryer) Query(ctx context.Context, address string) (sampquery.Serv
 	ctx, cf := context.WithTimeout(ctx, time.Second*10)
 	defer cf()
 	return sampquery.GetServerInfo(ctx, address, true)
+}
+
+func (q *SAMPQueryer) ExtraInfo(ctx context.Context, address string) (ExtraInfo, error) {
+	return QueryExtraInfo(ctx, address)
 }
 
 // Mock for testing
@@ -65,4 +71,8 @@ func (q *MockQueryer) Query(ctx context.Context, address string) (sampquery.Serv
 		}, nil
 	}
 	return sampquery.Server{}, errors.New("not found")
+}
+
+func (q *MockQueryer) ExtraInfo(ctx context.Context, address string) (ExtraInfo, error) {
+	return ExtraInfo{}, errors.New("not found")
 }

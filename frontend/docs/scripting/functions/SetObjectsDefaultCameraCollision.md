@@ -17,13 +17,13 @@ Allows camera collisions with newly created objects to be disabled by default.
 
 ## Returns
 
-Note
+**true** - The function was executed successfully.
 
-This function only affects the camera collision of objects created AFTER its use - it does not toggle existing objects' camera collisions.
+**false** - The function failed to execute.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Disable camera collision
@@ -54,7 +54,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -7,11 +7,11 @@ tags: ["pickup"]
 
 ## Deskripsi
 
-Menghancurkan item yang dibuat dengan CreatePickup.
+Menghancurkan item yang dibuat dengan [CreatePickup](CreatePickup).
 
-| Nama   | Deskripsi                                                              |
-| ------ | ---------------------------------------------------------------------- |
-| pickup | ID dari pickup yang akan dihancurkan (dikembalikan oleh CreatePickup). |
+| Nama   | Deskripsi                                                                              |
+| ------ | -------------------------------------------------------------------------------------- |
+| pickup | ID dari pickup yang akan dihancurkan (dikembalikan oleh [CreatePickup](CreatePickup)). |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Menghancurkan item yang dibuat dengan CreatePickup.
 
 ## Contoh
 
-```c
+```pawn
 new g_PickupArmour;
 
 // Buat item untuk armor.

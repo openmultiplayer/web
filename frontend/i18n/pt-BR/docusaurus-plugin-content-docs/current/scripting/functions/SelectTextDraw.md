@@ -1,7 +1,7 @@
 ---
 title: SelectTextDraw
 sidebar_label: SelectTextDraw
-description: "Exiba o cursor e permita que o jogador selecione um desenho de texto."
+description: "Exiba o cursor e permita que o jogador selecione um textdraw."
 tags: ["textdraw"]
 ---
 
@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/tdselect", true))
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

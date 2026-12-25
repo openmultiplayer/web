@@ -2,12 +2,12 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Bu işlev, bir takım parametresi eklenmesiyle birlikte AddPlayerClass işleviyle tamamen aynıdır.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklamalar
 
-Bu işlev, bir takım parametresi eklenmesiyle birlikte AddPlayerClass işleviyle tamamen aynıdır.
+Bu işlev, bir takım parametresi eklenmesiyle birlikte [AddPlayerClass](AddPlayerClass) işleviyle tamamen aynıdır.
 
 | İsim          | Açıklama                                |
 | ------------- | --------------------------------------- |
@@ -26,13 +26,13 @@ Bu işlev, bir takım parametresi eklenmesiyle birlikte AddPlayerClass işleviyl
 
 ## Çalışınca Vereceği Sonuçlar
 
-Yeni eklenen sınıfın kimliği.
+Yeni eklenen **sınıfın kimliği**.
 
-319 sınıf sınırına (320) ulaşıldıysa. Mümkün olan en yüksek sınıf kimliği 319'dir.
+**319** sınıf sınırına (320) ulaşıldıysa. Mümkün olan en yüksek sınıf kimliği 319'dir.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuncular iki farklı şekilde doğabilir:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

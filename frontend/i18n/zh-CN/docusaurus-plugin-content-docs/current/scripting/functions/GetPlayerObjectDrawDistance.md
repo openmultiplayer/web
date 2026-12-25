@@ -2,10 +2,10 @@
 title: GetPlayerObjectDrawDistance
 sidebar_label: GetPlayerObjectDrawDistance
 description: 获取玩家物体的绘制距离
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 3335, 672.53485, -656.11023, 15.26560,  3.00000, 0.00000, 0.00000,  100.0);
 
 new Float:drawDistance = GetPlayerObjectDrawDistance(playerid, playerobjectid);

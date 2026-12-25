@@ -22,21 +22,21 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
 {
-    gMyTextdraw = TextDrawCreate(100.0, 33.0,"Example TextDraw");
+    gMyTextdraw = TextDrawCreate(100.0, 33.0, "Example TextDraw");
     TextDrawLetterSize(gMyTextdraw, 3.2, 5.1);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-- Ao usar esta função apenas para afetar a caixa TextDraw, multiplique 'Y' por 0.135 para converter para medições semelhantes a TextDrawTextSize. Dica: é mais fácil e extremamente preciso usar o sprite **LD_SPAC:white** para desenhos de texto somente em caixa, TextDrawTextSize terá deslocamentos regulares.
+- Ao usar esta função apenas para afetar a caixa TextDraw, multiplique 'Y' por 0.135 para converter para medições semelhantes a [TextDrawTextSize](TextDrawTextSize). **Dica**: é mais fácil e extremamente preciso usar o sprite **LD_SPAC:white** para textdraws somente em caixa, TextDrawTextSize terá deslocamentos regulares.
 - Se quiser alterar o tamanho da letra de um textdraw que já está mostrado, não é necessário recriá-lo. Basta usar [TextDrawShowForPlayer](TextDrawShowForPlayer)/[TextDrawShowForAll](TextDrawShowForAll) após modificar o textdraw e a alteração ficará visível.
 - As fontes parecem ter melhor aparência com uma proporção de X para Y de 1 para 4 (por exemplo, se x for 0.5, y deverá ser 2).
 
@@ -44,7 +44,7 @@ public OnGameModeInit()
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawGetLetterSize](TextDrawGetLetterSize): Obtém a largura e altura das letras.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -52,10 +52,10 @@ public OnGameModeInit()
 - [TextDrawBackgroundColor](TextDrawBackgroundColor): Defina a cor de fundo de um textdraw.
 - [TextDrawAlignment](TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
-- [TextDrawSetProportional](TextDrawSetProportional): Dimensione o espaçamento do texto em um textdraw para uma proporção proporcional.
+- [TextDrawSetProportional](TextDrawSetProportional): Define se o espaçamento do texto de um textdraw é proporcional.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.
 - [TextDrawSetString](TextDrawSetString): Defina o texto em um textdraw existente.
 - [TextDrawShowForPlayer](TextDrawShowForPlayer): Mostra um textdraw para um determinado jogador.

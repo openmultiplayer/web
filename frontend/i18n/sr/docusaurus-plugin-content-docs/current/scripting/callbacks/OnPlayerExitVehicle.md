@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Опис
 
-Ова функција се позива када играч почне да излази из возила.
+Ова функција се позива када играч **почне** да излази из возила.
 
 | Име       | Опис                             |
 | --------- | -------------------------------- |
@@ -20,7 +20,7 @@ tags: ["player", "vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 
-Не позива се ако играч падне са бицикла или буде уклоњен из возила другим средствима као што је коришћење [SetPlayerPos](../functions/SetPlayerPos). Треба користити [OnPlayerStateChange](OnPlayerStateChange) и проверити да ли је њихово старо стање `PLAYER_STATE_DRIVER` или `PLAYER_STATE_PASSENGER` и њихово ново стање `PLAYER_STATE_ONFOOT`.
+- Не позива се ако играч падне са бицикла или буде уклоњен из возила другим средствима као што је коришћење [SetPlayerPos](../functions/SetPlayerPos).
+- Треба користити [OnPlayerStateChange](OnPlayerStateChange) и проверити да ли је њихово старо стање `PLAYER_STATE_DRIVER` или `PLAYER_STATE_PASSENGER` и њихово ново стање `PLAYER_STATE_ONFOOT`.
 
 :::
 

@@ -21,7 +21,7 @@ tags: ["rule"]
 
 ## مثال‌ها
 
-```c
+```pawn
 RemoveServerRule("rule");
 ```
 

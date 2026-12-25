@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Delete a file.
 
-| Name             | Description                     |
-| ---------------- | ------------------------------- |
-| const filename[] | The path of the file to delete. |
+| Name             | Description                         |
+| ---------------- | ----------------------------------- |
+| const filename[] | The **path** of the file to delete. |
 
 ## Returns
 
@@ -23,7 +23,7 @@ Delete a file.
 
 **Delete a file:**
 
-```c
+```pawn
 if (fremove("example.txt"))
 {
     print("The file \"example.txt\" removed.");
@@ -36,7 +36,7 @@ else
 
 **Delete a directory:**
 
-```c
+```pawn
 if (fremove("logs"))
 {
     print("The directory \"logs\" removed.");
@@ -47,11 +47,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-Files that are currently open (fopen) must be closed first (fclose) to be deleted.
+Files that are currently open ([fopen](fopen)) must be closed first ([fclose](fclose)) to be deleted.
 
 :::
 

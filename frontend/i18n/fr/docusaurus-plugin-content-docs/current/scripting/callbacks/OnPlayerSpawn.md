@@ -19,13 +19,13 @@ Retournez **0** pour forcer le joueur à retourner à la sélection de classe au
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
         string[40];
 
-    GetPlayerName(playerid, PlayerName, sizeof(PlayerName
+    GetPlayerName(playerid, PlayerName, sizeof(PlayerName));
 
     format(string, sizeof(string), "[ ! ] %s a spawn.", PlayerName);
     SendClientMessageToAll(0xFFFFFFFF, string);
@@ -34,7 +34,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

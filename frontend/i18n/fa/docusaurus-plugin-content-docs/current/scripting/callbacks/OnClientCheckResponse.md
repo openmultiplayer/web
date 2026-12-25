@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: این کالبک زمانی فرا خوانده می‌شود که یک درخواست SendClientCheck تکمیل شود.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -26,7 +26,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -45,13 +45,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 
-**سرور SA:MP**: این کالبک فقط زمانی فرا خوانده می‌شود که در یک فیلتر اسکریپت باشد.
-
-**سرور Open Multiplayer**: این کالبک به طور عادی در داخل gamemode / فیلتر اسکریپت کار می‌کند.
+- **سرور SA-MP**: این کالبک فقط زمانی فرا خوانده می‌شود که در یک فیلتر اسکریپت باشد.
+- **سرور open.mp**: این کالبک به طور عادی در داخل gamemode / فیلتر اسکریپت کار می‌کند.
 
 :::
 

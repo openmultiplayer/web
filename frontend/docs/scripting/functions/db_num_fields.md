@@ -25,7 +25,7 @@ The number of fields in the result.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -100,7 +100,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -151,11 +151,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
 
 :::
 

@@ -2,7 +2,7 @@
 title: IsValidActor
 sidebar_label: IsValidActor
 description: Provjerava ako je ID aktora važeći.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -21,13 +21,13 @@ Provjerava ako je ID aktora važeći.
 
 ## Returns
 
-1 - Aktor je važeći.
+**1** - Aktor je važeći.
 
-0 - Aktor je nevažeći.
+**0** - Aktor je nevažeći.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

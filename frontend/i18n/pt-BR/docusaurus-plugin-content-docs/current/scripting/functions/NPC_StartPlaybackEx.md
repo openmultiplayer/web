@@ -16,13 +16,13 @@ Inicia a reprodução de um NPC usando uma gravação pré-carregada ID com opç
 | ---------- | ---------------------------------------------- |
 | npcid | O ID do NPC |
 | recordId | A gravação pré-carregada ID |
-| autoUnload | Se deseja descarregar automaticamente após a reprodução |
-| startX | Deslocamento X da posição de gravação |
-| startY | Deslocamento Y da posição de gravação |
-| startZ | Deslocamento Z da posição de gravação |
-| rotX | Deslocamento da rotação X |
-| rotY | Deslocamento de rotação Y |
-| rotZ | Deslocamento da rotação Z |
+| bool:autoUnload | Se deseja descarregar automaticamente após a reprodução |
+| Float:startX | Deslocamento X da posição de gravação |
+| Float:startY | Deslocamento Y da posição de gravação |
+| Float:startZ | Deslocamento Z da posição de gravação |
+| Float:rotX | Deslocamento da rotação X |
+| Float:rotY | Deslocamento de rotação Y |
+| Float:rotZ | Deslocamento da rotação Z |
 
 ## Retornos
 
@@ -30,7 +30,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplaybackex ", true, 17))
@@ -59,7 +59,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - A gravação deve ser pré-carregada com `NPC_LoadRecord`
 - O descarregamento automático economiza memória quando a reprodução é concluída

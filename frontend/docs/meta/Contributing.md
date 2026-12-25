@@ -1,165 +1,197 @@
 ---
 title: Contributing
 sidebar_label: Contributing
-description: How to contribute to the SA-MP Wiki and open.mp documentation.
+description: How to fix, add and translate pages in the open.mp documentation.
+tags: ["contributing", "documentation"]
 ---
 
-This documentation source is open for anyone to contribute changes to! All you need is a [GitHub](https://github.com) account and some spare time. You don't even need to know Git, you can do it all from the web interface!
+Anyone can improve these docs. All you need is a [GitHub](https://github.com) account: small fixes can be made entirely in the browser, without knowing Git.
 
-If you want to help maintain a specific language, open a PR against the [`CODEOWNERS`](https://github.com/openmultiplayer/web/blob/master/CODEOWNERS) file and add a line for your language directory with your username.
+Not into GitHub? Reporting a mistake on [Discord](https://discord.gg/samp) or the [forum](https://forum.open.mp) helps just as much.
 
-## Editing Content
+## Fixing a page
 
-On the bottom of each page, there's a button that takes you to the GitHub page for editing:
+Every page has an **Edit on GitHub** link: in the right-hand column on desktop, and under the page content on phones. It opens the page's file in GitHub's editor (you'll need to be signed in).
 
-![Edit this page link present on each wiki page](https://assets.open.mp/assets/images/contributing/edit-this-page.png)
+For example, on [SetVehicleAngularVelocity](../scripting/functions/SetVehicleAngularVelocity) it opens [this file](https://github.com/openmultiplayer/web/edit/master/frontend/docs/scripting/functions/SetVehicleAngularVelocity.md).
 
-For example, clicking this on [SetVehicleAngularVelocity](../scripting/functions/SetVehicleAngularVelocity) takes you to [this page](https://github.com/openmultiplayer/web/edit/master/frontend/docs/scripting/functions/SetVehicleAngularVelocity.md) which presents you with a text editor to make changes to the file (assuming you're logged in to GitHub).
+Make your change and propose it as a **pull request**. Maintainers and other community members review it, may suggest changes, and then merge it.
 
-Make your edit and submit a "Pull Request" this means the Wiki maintainers and other community members can review your change, discuss whether it needs additional changes and then merge it.
+## Adding a page
 
-## Adding New Content
+### In the browser
 
-Adding new content is a little more involved. You can do it two ways:
+Open the folder the page belongs in on [GitHub](https://github.com/openmultiplayer/web/tree/master/frontend/docs), then use **Add file → Create new file** (or **Upload files** for a file you've already written).
 
-### GitHub Interface
+The file must end in `.md` and be written in Markdown ([guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)). Then choose **Propose new file** to open a pull request.
 
-When browsing a directory on GitHub, there's an Add file button on the top right corner of the file list:
+### On your computer
 
-![Add file button](https://assets.open.mp/assets/images/contributing/add-new-file.png)
-
-You can either upload a Markdown file you've written already or write it directly into the GitHub text editor.
-
-The file _must_ have a `.md` extension and contain Markdown. For more information about Markdown, check out [this guide](https://guides.github.com/features/mastering-markdown/).
-
-Once that's done, hit "Propose new file" and a Pull Request will be opened for review.
-
-### Git
-
-If you want to use Git, all you need to do is clone the Wiki repository with:
+Clone the repository and start the site locally:
 
 ```sh
 git clone https://github.com/openmultiplayer/web.git
+cd web/frontend
+npm install
+npm start
 ```
 
-Open it in your favourite editor. I recommend Visual Studio Code as it has some great tooling for editing and formatting Markdown files. As you can see, I'm writing this using Visual Studio Code!
+The site runs at `http://localhost:3000` and reloads as you save.
 
-![Visual Studio Code markdown preview](https://assets.open.mp/assets/images/contributing/vscode.png)
+Any editor works. [Visual Studio Code](https://code.visualstudio.com) with the [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) extension catches most Markdown mistakes, and [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) keeps formatting consistent.
 
-I recommend two extensions to make your experience better:
+#### Previewing a translation
 
-- [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) by David Anson - this is an extension that makes sure your Markdown is formatted correctly. It prevents some syntactical and semantic mistakes. Not all the warnings are important, but some can help improve readability. Use best judgement and if in doubt, just ask a reviewer!
-- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) by the Prettier.js Team - this is a formatter that will automatically format your Markdown files so they all use a consistent style. The Wiki repository has some settings in its `package.json` that the extension should automatically use. Be sure to enable "Format On Save" in your editor settings so your Markdown files will be automatically formatted every time you save!
+The local site shows one language at a time, English by default. To check a translation, stop it (<kbd>Ctrl</kbd> + <kbd>C</kbd>) and start it in that language, from the same `frontend` folder:
 
-## Notes, Tips and Conventions
+```sh
+npm start -- --locale pt-BR
+```
 
-### Internal Links
+It then runs at `http://localhost:3000/pt-BR/`. Use the language's folder name from `frontend/i18n/` (`pt-BR`, `de`, `zh-CN`...). The `--` passes the option on to the site; without it, npm keeps it for itself.
 
-Don't use absolute URLs for inter-site links. Use relative paths.
+While previewing, the language menu won't switch languages: other languages show "Page not found" until you restart in them. Run `npm start` again to go back to English.
 
-- ❌
+## Translating
 
-  ```md
-  To be used with [OnPlayerClickPlayer](https://www.open.mp/docs/scripting/callbacks/OnPlayerClickPlayer)
-  ```
+Each language has its own copy of the docs in `frontend/i18n/<language>/docusaurus-plugin-content-docs/current/`, with the same folders and file names as the English `frontend/docs/`. To translate a page, add or edit the file at the same path there. Pages without a translation show the English version.
 
-- ✔
+Interface text (buttons, labels, the homepage) lives in `frontend/i18n/<language>/code.json`; the [repository README](https://github.com/openmultiplayer/web/blob/master/frontend/README.md#ui-translations-codejson) explains how to update it.
 
-  ```md
-  To be used with [OnPlayerClickPlayer](../callbacks/OnPlayerClickPlayer)
-  ```
+To help maintain a language, open a pull request adding your GitHub username to its line in [`CODEOWNERS`](https://github.com/openmultiplayer/web/blob/master/CODEOWNERS), so you're asked to review changes to it.
 
-`../` means "go up one directory" so if the file you're editing is inside the `functions` directory and you're linking to `callbacks` you use `../` to go up to `scripting/` then `callbacks/` to enter the callbacks directory, then the filename (without `.md`) of the callback you want to link.
+## Conventions
 
-### Images
+To see everything a page can use (admonitions, code blocks, tables and more) rendered next to its Markdown, see [Formatting examples](Examples).
 
-Images go inside a subdirectory inside `/static/images`. Then when you link an image in a `![]()` you just use `/images/` as the base path (no need for `static` that's just for the repository).
+### Front matter
 
-If in doubt, read another page that uses images and copy how its done there.
+Every page starts with front matter:
 
-### Metadata
-
-The first thing in _any_ document here should be metadata:
-
-```mdx
+```md
 ---
-title: My Documentation
-sidebar_label: My Documentation
-description: This is a page about stuff and things and burgers, yay!
+title: SetPlayerPos
+sidebar_label: SetPlayerPos
+description: Set a player's position.
+tags: ["player"]
 ---
 ```
 
-Every page should include a title and a description.
+- `title` and `description` are required. The description is what search engines and link previews show.
+- `tags` matter for functions and callbacks: the **first tag decides which group** the page appears under in the sidebar (Player, Vehicles, NPCs, Strings, Server...). Use an existing tag; a page with an unknown first tag ends up under "Other".
+- Wrap a value in quotes if it contains a colon, or the page won't build.
 
-For a full list of what can go between the `---`, check out [the Docusaurus documentation](https://docusaurus.io/docs/markdown-features#markdown-headers).
+See the [Docusaurus documentation](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-content-docs#markdown-front-matter) for everything else that can go there.
+
+### New resource pages
+
+Pages in `scripting/resources/` are grouped in the sidebar by a list in [`src/lib/resourceGroups.ts`](https://github.com/openmultiplayer/web/blob/master/frontend/src/lib/resourceGroups.ts). When you add one, add its file name to the right group there, or it appears under "Other".
 
 ### Headings
 
-Don't create a level 1 heading (`<h1>`) with `#` as this is generated automatically. Your first heading should _always_ be `##`
+The page title is shown automatically from the front matter, so don't start with a `#` heading. Sections start at `##`:
 
-- ❌
+**Don't:**
 
-  ```md
-  # My Title
+```md
+# My Title
 
-  This is documentation for ...
+This is documentation for ...
 
-  # Sub-Section
-  ```
+# Sub-Section
+```
 
-- ✔
+**Do:**
 
-  ```md
-  This is documentation for ...
+```md
+This is documentation for ...
 
-  ## Sub-Section
-  ```
+## Sub-Section
+```
 
-### Use `Code` Snippets For Technical References
+### Internal links
 
-When writing a paragraph that contains function names, numbers, expressions or anything that's not standard written language, surround them with \`backticks\` like that. This makes it easier to separate language for describing things from references to technical elements such as function names and pieces of code.
+Link to other pages with relative paths, not full URLs, so links keep working in every language and in local previews:
 
-- ❌
+**Don't:**
 
-  > The fopen function will return a value with a tag of type File:, there is no problem on that line as the return value is being stored to a variable also with a tag of File: (note the cases are the same too). However on the next line the value 4 is added to the file handle. 4 has no tag [...]
+```md
+To be used with [OnPlayerClickPlayer](https://www.open.mp/docs/scripting/callbacks/OnPlayerClickPlayer)
+```
 
-- ✔
+**Do:**
 
-  > The `fopen` function will return a value with a tag of type `File:`, there is no problem on that line as the return value is being stored to a variable also with a tag of `File:` (note the cases are the same too). However on the next line the value `4` is added to the file handle. `4` has no tag
+```md
+To be used with [OnPlayerClickPlayer](../callbacks/OnPlayerClickPlayer)
+```
 
-In the above example, `fopen` is a function name, not an English word, so surrounding it with `code` snippet markers helps distinguish it from other content.
+`../` goes up one folder: from a page in `functions/`, `../callbacks/` reaches the callbacks folder. Leave off the `.md`.
 
-Also, if the paragraph is referring to a block of example code, this helps the reader associate the words with the example.
+### Code
+
+Mark code blocks as `pawn` (` ```pawn `) to get Pawn highlighting: tags like `Float:`, `format()` placeholders and `{FFFFFF}` colours included. Existing pages use `c`, which is highlighted the same way. Use `cpp` for C/C++ plugin code.
+
+In sentences, put function names, values and anything else that isn't plain language in \`backticks\`:
+
+**Don't:**
+
+> The fopen function returns a value with a tag of File:, and on the next line 4 is added to it.
+
+**Do:**
+
+> The `fopen` function returns a value with a tag of `File:`, and on the next line `4` is added to it.
+
+### Notes and warnings
+
+Use admonitions for things readers must not miss:
+
+```md
+:::warning
+
+This function was removed in open.mp. Use [SetPlayerPos](../functions/SetPlayerPos) instead.
+
+:::
+```
+
+Available kinds: `note`, `info`, `tip`, `warning` and `danger`. Keep them short and use them sparingly, or they stop standing out.
+
+### Version notes
+
+Functions that only exist from a certain version start with a version banner:
+
+```md
+<VersionWarn version='omp v1.1.0.2612' />
+```
+
+Use the version the function was added in, for example `omp v1.1.0.2612` or `SA-MP 0.3.7`.
 
 ### Tables
 
-If a table has headings, they go in the top part:
+Put column names in the header row, not in the first row of data:
 
-- ❌
+**Don't:**
 
-  ```md
-  |         |                                      |
-  | ------- | ------------------------------------ |
-  | Health  | Engine Status                        |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
-  | < 250   | On fire (will explode seconds later) |
-  ```
+```md
+|         |                 |
+| ------- | --------------- |
+| Health  | Engine Status   |
+| 650     | Undamaged       |
+| 650-550 | White Smoke     |
+```
 
-- ✔
+**Do:**
 
-  ```md
-  | Health  | Engine Status                        |
-  | ------- | ------------------------------------ |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
-  | < 250   | On fire (will explode seconds later) |
-  ```
+```md
+| Health  | Engine Status   |
+| ------- | --------------- |
+| 650     | Undamaged       |
+| 650-550 | White Smoke     |
+```
 
-## License Agreement
+### Images
 
-All open.mp projects have a [Contributor License Agreement](https://cla-assistant.io/openmultiplayer/homepage). This basically just means you agree to let us use your work, and put it under an open-source license. When you open a Pull Request for the first time, the CLA-Assistant bot will post a link where you can sign the agreement.
+Put images in a folder under `frontend/public/images/` and link them from `/images/`, for example `![Description](/images/your-folder/picture.png)`. When in doubt, copy how an existing page with images does it.
+
+## License agreement
+
+All open.mp projects have a [Contributor License Agreement](https://cla-assistant.io/openmultiplayer/homepage): you agree to let us use your work and publish it under an open-source license. On your first pull request, the CLA Assistant bot posts a link to sign it.

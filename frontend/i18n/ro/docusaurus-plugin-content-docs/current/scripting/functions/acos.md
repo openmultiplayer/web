@@ -2,7 +2,7 @@
 title: acos
 sidebar_label: acos
 description: Obțineți valoarea inversată a unui cosinus arc în radiani.
-tags: []
+tags: ["math"]
 ---
 
 ## Descriere
@@ -19,7 +19,7 @@ Cosinusul arcului principal al lui x, în intervalul [0, pi] radiani. Un radian 
 
 ## Exemple
 
-```c
+```pawn
 //The arc cosine of 0.500000 is 60.000000 degrees.
 
 public OnGameModeInit()

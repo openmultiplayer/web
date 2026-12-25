@@ -1,6 +1,7 @@
 ---
 title: مشکلات رایج سرور
 sidebar_label: مشکلات رایج سرور
+tags: ["server", "troubleshooting"]
 ---
 
 ## سرور بلافاصله پس از شروع کرش می‌کند

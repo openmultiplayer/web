@@ -9,23 +9,23 @@ tags: ["player", "3dtextlabel"]
 
 Prikvači 3D tekst label za igrača.
 
-| Ime           | Deskripcija                                                                            |
-| ------------- | -------------------------------------------------------------------------------------- |
-| Text3D:textid | ID 3D tekst labela kojeg želite prikvačiti. Returnovan(uzvraćen) od Create3DTextLabel. |
-| playerid      | ID igrača za kojeg želite prikvačiti label.                                            |
-| OffsetX       | X kordinata igrača.                                                                    |
-| OffsetY       | Y kordinata igrača.                                                                    |
-| OffsetZ       | Z kordinata igrača.                                                                    |
+| Ime           | Deskripcija                                                                                                 |
+| ------------- | ----------------------------------------------------------------------------------------------------------- |
+| Text3D:textid | ID 3D tekst labela kojeg želite prikvačiti. Returnovan(uzvraćen) od [Create3DTextLabel](Create3DTextLabel). |
+| playerid      | ID igrača za kojeg želite prikvačiti label.                                                                 |
+| Float:OffsetX | X kordinata igrača.                                                                                         |
+| Float:OffsetY | Y kordinata igrača.                                                                                         |
+| Float:OffsetZ | Z kordinata igrača.                                                                                         |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija nije uspjela da se izvrši. To znači da igrač i/ili label ne postoje.
+**0**: Funkcija nije uspjela da se izvrši. To znači da igrač i/ili label ne postoje.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

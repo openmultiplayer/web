@@ -22,7 +22,7 @@ The position is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 // A simple command to manipulate this vector using the
 // positions from GetPlayerCameraPos. This command will create
 // a hydra missile in the direction of where the player is looking.
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

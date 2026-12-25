@@ -9,18 +9,18 @@ tags: ["administration"]
 
 یه دستور RCON (Remote Console) ارسال می‌کنه.
 
-| نام              | توضیحات                           |
-| ---------------- | --------------------------------- |
-| const format[]   | دستور RCON که باید اجرا بشه.      |
-| OPEN_MP_TAGS:... | تعداد نامحدودی آرگومان از هر نوع. |
+| نام              | توضیحات                                                                     |
+| ---------------- | --------------------------------------------------------------------------- |
+| const format[]   | [دستور RCON](../../server/ControllingServer#دستورات-rcon) که باید اجرا بشه. |
+| OPEN_MP_TAGS:... | تعداد نامحدودی آرگومان از هر نوع.                                           |
 
 ## مقدار برگشتی
 
-این تابع همیشه 1 برمی‌گردونه.
+این تابع همیشه **1** برمی‌گردونه.
 
 ## مثال‌ها
 
-```c
+```pawn
 SendRconCommand("gmx");
 // This is a scripted version of typing "/rcon gmx" in-game.
 // GMX restarts the game mode.
@@ -35,11 +35,11 @@ SendRconCommand(szCmd);
 SendRconCommand("game.map %s", szMapName);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-- از login پشتیبانی نمی‌کنه، به دلیل نبود پارامتر 'playerid'.
+- از **login** پشتیبانی نمی‌کنه، به دلیل نبود پارامتر `playerid`.
 - 'password 0' پسورد سرور رو حذف می‌کنه اگر یکی تنظیم شده باشه.
 - این تابع باعث می‌شه [OnRconCommand](../callbacks/OnRconCommand) صدا زده بشه.
 

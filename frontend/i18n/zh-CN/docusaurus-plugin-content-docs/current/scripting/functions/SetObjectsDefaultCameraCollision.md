@@ -2,10 +2,10 @@
 title: SetObjectsDefaultCameraCollision
 sidebar_label: SetObjectsDefaultCameraCollision
 description: 设置新创建物体的默认视角碰撞状态
-tags: ["物体", "视角"]
+tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -17,17 +17,13 @@ tags: ["物体", "视角"]
 
 ## 返回值
 
-此函数没有传统意义上的返回值，但会影响后续创建的物体
+**true** - 函数执行成功
 
-:::note
-
-此设置仅影响调用函数之后新创建的物体，不会修改已存在物体的视角碰撞状态
-
-:::
+**false** - 函数执行失败
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 禁用新物体的视角碰撞
@@ -58,7 +54,13 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
+
+:::note
+
+此设置仅影响调用函数之后新创建的物体，不会修改已存在物体的视角碰撞状态
+
+:::
 
 :::warning
 
@@ -68,5 +70,5 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用指定物体的视角碰撞
-- [SetPlayerObjectNoCameraCollision](SetPlayerObjectNoCameraCollision): 禁用玩家专属物体的视角碰撞
+- [SetObjectNoCameraCollision](SetObjectNoCameraCollision): 禁用玩家视角与指定物体的碰撞检测
+- [SetPlayerObjectNoCameraCollision](SetPlayerObjectNoCameraCollision): 禁用视角与玩家物体之间的碰撞

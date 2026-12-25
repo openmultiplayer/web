@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: آمار شبکه سرور رو برمیگردونه و تو یه رشته ذخیره می‌کنه.
-tags: []
+tags: ["network monitoring"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -18,18 +18,18 @@ tags: []
 
 ## مقادیر برگشتی
 
-این تابع همیشه 1 برمیگردونه.
+این تابع همیشه **1** برمیگردونه.
 
 ## مثال‌ها
 
 </div>
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/netstats"))
     {
-        new stats[400+1];
+        new stats[400 + 1];
         GetNetworkStats(stats, sizeof(stats)); // آمار شبکه سرور رو بگیر
         ShowPlayerDialog(playerid, 0, DIALOG_STYLE_MSGBOX, "Server Network Stats", stats, "Close", "");
     }

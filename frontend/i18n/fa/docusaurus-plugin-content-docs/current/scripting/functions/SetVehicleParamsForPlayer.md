@@ -24,7 +24,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // yek zamani ghablan:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, true, false);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, false);
 ```
 
-```c
+```pawn
 // mashin khodesho baraye hame playera gholf mikone, joz playeri ke command ro zade.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         if (!IsPlayerInAnyVehicle(playerid))
         {
-            return SendClientMessage(playerid,0xFFFFFFAA,"You have to be inside a vehicle.");
+            return SendClientMessage(playerid, 0xFFFFFFAA, "You have to be inside a vehicle.");
         }
 
         for (new i = 0; i < MAX_PLAYERS; i++)
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // vehicle marker haro baraye playerayi ke stream mishan neshon mide 0.3a+
 new bool:iVehicleObjective[MAX_VEHICLES][2];
 
@@ -88,7 +88,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 //Top
 new myMarkedCar;
 
@@ -109,11 +109,11 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-ماشین‌ها باید respawn بشن تا 'objective' حذف بشه.
+ماشین‌ها باید [respawn بشن](SetVehicleToRespawn) تا 'objective' حذف بشه.
 
 :::
 

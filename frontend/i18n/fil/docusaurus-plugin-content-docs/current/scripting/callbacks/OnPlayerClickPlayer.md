@@ -17,15 +17,15 @@ Itinatawag kapag ang player ay nag-double-click sa isang player sa scoreboard. (
 
 ## Returns
 
-1 - Ay pipigilan ang ibang filterscripts na tanggapin itong callback.
+**1** - Ay pipigilan ang ibang filterscripts na tanggapin itong callback.
 
-0 - Ipinapahiwatig na ang callback na ito ay ipapasa sa susunod na filterscript.
+**0** - Ipinapahiwatig na ang callback na ito ay ipapasa sa susunod na filterscript.
 
 Ito ay palaging itinatawag una sa mga filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 

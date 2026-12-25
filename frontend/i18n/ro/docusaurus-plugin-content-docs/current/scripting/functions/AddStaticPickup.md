@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Această funcție adaugă o preluare „statică” la joc.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Descriere
@@ -20,13 +20,13 @@ Această funcție adaugă o preluare „statică” la joc. Aceste pickup-uri ac
 
 ## Se intoarce
 
-1 dacă pickup-ul este creat cu succes.
+**1** dacă pickup-ul este creat cu succes.
 
-0 dacă nu s-a putut crea.
+**0** dacă nu s-a putut crea.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Create a pickup for armor
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
-Această funcție nu returnează un ID de preluare pe care îl puteți utiliza, de exemplu, OnPlayerPickUpPickup. Utilizați CreatePickup dacă doriți să atribuiți ID-uri.
+Această funcție nu returnează un ID de preluare pe care îl puteți utiliza, de exemplu, [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup). Utilizați CreatePickup dacă doriți să atribuiți ID-uri.
 
 :::
 

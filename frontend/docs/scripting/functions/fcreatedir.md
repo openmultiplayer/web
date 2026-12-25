@@ -21,7 +21,7 @@ Create a directory.
 
 ## Examples
 
-```c
+```pawn
 if (fcreatedir("logs"))
 {
     // Success
@@ -34,7 +34,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

@@ -2,7 +2,7 @@
 title: tickcount
 sidebar_label: tickcount
 description: Returns the number of milliseconds since the start-up of the server.
-tags: []
+tags: ["time"]
 ---
 
 ## คำอธิบาย

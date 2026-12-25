@@ -22,13 +22,13 @@ Callback này được gọi khi client của người chơi cập nhật/sync v
 
 ## Trả về
 
-0 - Hủy bỏ bất kỳ cập nhật nào về vị trí xe từ những người chơi khác. Cập nhật vẫn được gửi đến người chơi đang gửi cập nhật.
+**0** - Hủy bỏ bất kỳ cập nhật nào về vị trí xe từ những người chơi khác. Cập nhật vẫn được gửi đến người chơi đang gửi cập nhật.
 
-1 - Xử lý cập nhật vị trí xe bình thường và đồng bộ hóa giữa tất cả các người chơi.
+**1** - Xử lý cập nhật vị trí xe bình thường và đồng bộ hóa giữa tất cả các người chơi.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Kiểm tra nếu xe đã di chuyển xa
@@ -42,7 +42,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::warning
 

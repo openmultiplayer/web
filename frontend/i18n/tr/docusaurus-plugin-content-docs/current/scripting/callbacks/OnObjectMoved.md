@@ -2,7 +2,7 @@
 title: OnObjectMoved
 sidebar_label: OnObjectMoved
 description: Bu geri çağırma obje hareket etmeyi (MoveObject) bıraktıktan sonra çağrılır.
-tags: []
+tags: ["object"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Her zaman öncelikle filterscriptler içerisinde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Obje id %d hareket etmeyi bıraktı.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

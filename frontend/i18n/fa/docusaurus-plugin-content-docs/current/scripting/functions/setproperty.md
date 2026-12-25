@@ -9,12 +9,12 @@ tags: ["core", "property"]
 
 یک property جدید اضافه می‌کنه یا یک property موجود رو تغییر می‌ده.
 
-| نام      | توضیحات                                                                                                                                                   |
-| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| id       | virtual machine که باید استفاده بشه، باید این رو صفر نگه داری. _(اختیاری=0)_                                                                              |
-| name[]   | همراه با value وقتی integer ذخیره می‌کنی استفاده می‌شه؛ اگر می‌خوای string ذخیره کنی از این استفاده نکن.                                                  |
-| value    | مقدار integer که باید ذخیره بشه یا ID منحصر به فرد property اگر string ذخیره می‌کنی. از تابع hash استفاده کن تا از string محاسبه کنی. _(اختیاری=cellmin)_ |
-| string[] | مقدار property، به عنوان string. اگر می‌خوای integer ذخیره کنی از این استفاده نکن.                                                                        |
+| نام      | توضیحات                                                                                                                                                      |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| id       | [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) که باید استفاده بشه، باید این رو صفر نگه داری. _(اختیاری=0)_                                |
+| name[]   | همراه با _value_ وقتی integer ذخیره می‌کنی استفاده می‌شه؛ اگر می‌خوای string ذخیره کنی از این استفاده نکن.                                                      |
+| value    | مقدار integer که باید ذخیره بشه **یا** ID منحصر به فرد property اگر string ذخیره می‌کنی. از تابع hash استفاده کن تا از string محاسبه کنی. _(اختیاری=cellmin)_ |
+| string[] | مقدار property، به عنوان string. اگر می‌خوای integer ذخیره کنی از این استفاده نکن.                                                                            |
 
 ## مقدار برگشتی
 
@@ -22,14 +22,14 @@ tags: ["core", "property"]
 
 ## مثال‌ها
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Value that was stored is: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,17 +40,17 @@ print(value);
 //should print :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // The rest is the same as above.
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
-توصیه می‌شه به جای این native ها از PVars/SVars یا پلاگین GVar استفاده کنی چون خیلی کند هستن.
+توصیه می‌شه به جای این native ها از PVars/SVars یا [پلاگین GVar](https://github.com/samp-incognito/samp-gvar-plugin) استفاده کنی چون خیلی کند هستن.
 
 :::
 

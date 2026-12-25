@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSpectateID
 sidebar_label: GetPlayerSpectateID
-description: "Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo)."
+description: "Obtém o ID do jogador ou veículo que o jogador está assistindo."
 tags: ["player"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["player"]
 
 ## Descrição
 
-Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+Obtém o ID do jogador ou veículo que o jogador está assistindo.
 
 | Nome     | Descrição        |
 | -------- | ---------------- |
@@ -22,7 +22,7 @@ Retorna o ID do jogador ou veículo.
 
 ## Exemplos
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -34,7 +34,7 @@ else if (spectateType == 2)
     new spectatePlayerId = GetPlayerSpectateID(playerid);
 }
 ```
-## Notas
+## Bom saber
 
 :::info
 

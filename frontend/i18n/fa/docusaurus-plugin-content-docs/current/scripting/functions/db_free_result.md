@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## توضیحات
 
-حافظه نتیجه تخصیص یافته از db_query را آزاد می کند.
+حافظه نتیجه تخصیص یافته از [db_query](db_query) را آزاد می کند.
 
 | نام               | توضیحات                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ tags: ["sqlite"]
 
 ## مثال ها
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -38,7 +38,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>

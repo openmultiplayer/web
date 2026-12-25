@@ -16,11 +16,11 @@ Bu geri çağırma oyuncu chat ekranında herhangi bir komut kullandığında ç
 
 ## Çalışınca Vereceği Sonuçlar
 
-Her zaman öncelikle filterscriptlerde çalışır ve 1 değerini döndürmek diğer scriptlerin çağrılmasını engeller.
+Her zaman öncelikle filterscriptlerde çalışır ve **1** değerini döndürmek diğer scriptlerin çağrılmasını engeller.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/yardim", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

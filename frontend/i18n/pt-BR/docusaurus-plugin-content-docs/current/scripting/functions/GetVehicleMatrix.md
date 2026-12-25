@@ -17,9 +17,9 @@ Obtém a matriz de rotação real do veículo.
 | Nome | Descrição |
 | ------------- | ------------------------------------------------------------------------------ |
 | vehicleid | O ID do veículo.                                                         |
-| &Float:rightX | Uma variável flutuante na qual armazenar a coordenada rightX, passada por referência. |
-| &Float:rightY | Uma variável flutuante na qual armazenar a coordenada rightY, passada por referência. |
-| &Float:rightZ | Uma variável flutuante na qual armazenar a coordenada rightZ, passada por referência. |
+| &Float:rightX | Uma variável float na qual armazenar a coordenada rightX, passada por referência. |
+| &Float:rightY | Uma variável float na qual armazenar a coordenada rightY, passada por referência. |
+| &Float:rightZ | Uma variável float na qual armazenar a coordenada rightZ, passada por referência. |
 | &Float:upX | Uma variável float na qual armazenar a coordenada upX, passada por referência.    |
 | &Float:upY | Uma variável float na qual armazenar a coordenada upY, passada por referência.    |
 | &Float:upZ | Uma variável float na qual armazenar a coordenada upZ, passada por referência.    |
@@ -33,11 +33,11 @@ Obtém a matriz de rotação real do veículo.
 
 **false** - Falha na execução da função. Isso significa que o veículo especificado não existe.
 
-A rotação do veículo é armazenada nas variáveis ​​especificadas.
+A rotação do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:rightX,
     Float:rightY,

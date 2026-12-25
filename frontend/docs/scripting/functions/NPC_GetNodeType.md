@@ -21,7 +21,7 @@ Returns the node type ID, or -1 if the node is invalid.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodetype ", true, 15))
@@ -40,7 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns -1 if the node is invalid or not opened
 - Different node types are designed for different movement types

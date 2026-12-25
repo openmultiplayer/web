@@ -18,11 +18,11 @@ Gets an integer player variable's value.
 
 The integer value of the specified player variable.
 
-It will still return 0 if the variable is not set, or the player does not exist.
+It will still return **0** if the variable is not set, or the player does not exist.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "Level", 20);
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

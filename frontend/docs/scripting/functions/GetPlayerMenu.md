@@ -7,7 +7,7 @@ tags: ["player", "menu"]
 
 ## Description
 
-Gets the ID of the menu the player is currently viewing (shown by ShowMenuForPlayer).
+Gets the ID of the menu the player is currently viewing (shown by [ShowMenuForPlayer](ShowMenuForPlayer)).
 
 | Name     | Description                                      |
 | -------- | ------------------------------------------------ |
@@ -21,11 +21,11 @@ Value returned is tagged with **Menu:**
 
 ## Examples
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // Store the player's current menu in 'CurrentMenu'
 ```
 
-## Notes
+## Good to know
 
 :::note
 

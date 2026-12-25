@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: Pročitajte jedan redak iz datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -11,18 +11,18 @@ Pročitajte jedan redak iz datoteke.
 
 | Ime    | Deskripcija                                                       |
 | ------ | ----------------------------------------------------------------- |
-| handle | Upravitelj datoteke za upotrebu, otvorila je fopen ()             |
+| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).      |
 | string | String niza za čuvanje pročitanog teksta, proslijeđen referencom. |
 | size   | Broj bajtova za čitanje.                                          |
 | pack   | Da li bi niz trebao biti spakovan? true/false.                    |
 
 ## Returns
 
-Dužina niza (pročitani tekst) kao cijeli broj.
+Dužina **niza** (pročitani tekst) kao cijeli broj.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -35,7 +35,7 @@ if (handle)
     // Uspješno
 
     // Čitajte cijelu datoteku
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Zatvori fajl/datoteku
     fclose(handle);
@@ -47,7 +47,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Otvorite "file.txt" u "read and write" načinu (čitanje i pisanje)
 new File:handle = fopen("file.txt"),
 
@@ -60,7 +60,7 @@ if (handle)
     // Uspješno
 
     // Čitajte cijelu datoteku
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Postavite pokazivač datoteke na prvi bajt
     fseek(handle, _, seek_begin);
@@ -78,11 +78,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

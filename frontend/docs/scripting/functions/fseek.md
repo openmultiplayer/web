@@ -11,7 +11,7 @@ Change the current position in the file. You can either seek forward or backward
 
 | Name                                                | Description                                                                 |
 | --------------------------------------------------- | --------------------------------------------------------------------------- |
-| File:handle                                         | The file handle to use. Returned by fopen.                                  |
+| File:handle                                         | The file handle to use. Returned by [fopen](fopen).                         |
 | position                                            | The new position in the file, relative to the parameter whence (see below). |
 | [seek_whence:whence](../resources/file-seek-whence) | The starting position to which parameter position relates.                  |
 
@@ -21,7 +21,7 @@ The new position; relative to the start of the file.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -49,11 +49,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

@@ -23,7 +23,7 @@ Retorna a rotação de sincronização do objeto player como booleano (`true`/`f
 
 ## Exemplos
 
-```c
+```pawn
 new objectid = CreatePlayerObject(...);
 new parentid = CreatePlayerObject(...);
 AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);

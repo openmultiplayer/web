@@ -2,16 +2,16 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: Destrói (remove) um objeto que foi criado usando CreateObject.
-tags: []
+tags: ["object"]
 ---
 
 ## Descrição
 
-Destrói (remove) um objeto que foi criado usando CreateObject.
+Destrói (remove) um objeto que foi criado usando [CreateObject](CreateObject).
 
-| Nome     | Descrição                                                   |
-| -------- | ----------------------------------------------------------- |
-| objectid | O ID do objeto a ser destruído. Retornado por CreateObject. |
+| Nome     | Descrição                                                                   |
+| -------- | --------------------------------------------------------------------------- |
+| objectid | O ID do objeto a ser destruído. Retornado por [CreateObject](CreateObject). |
 
 ## Retorno
 
@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

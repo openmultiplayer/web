@@ -13,7 +13,7 @@ Essa callback **só é chamada** quando um veículo **re**nasce. CreateVehicle e
 
 ## Descrição
 
-Essa callback é chamada quando um veículo renasce.
+Essa callback é chamada quando um veículo **re**nasce.
 
 | Nome      | Descrição                             |
 | --------- | ------------------------------------- |
@@ -21,18 +21,18 @@ Essa callback é chamada quando um veículo renasce.
 
 ## Retornos
 
-0 - Vai prevenir que outros Filterscripts chamem essa callback.
+**0** - Vai prevenir que outros Filterscripts chamem essa callback.
 
-1 - Indica que essa callback vai ser passada para outros Filterscripts em seguida.
+**1** - Indica que essa callback vai ser passada para outros Filterscripts em seguida.
 
 Sempre é chamada primeiro em Filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Veículo ID %d renasceu!",vehicleid);
+    printf("Veículo ID %d renasceu!", vehicleid);
     return 1;
 }
 ```

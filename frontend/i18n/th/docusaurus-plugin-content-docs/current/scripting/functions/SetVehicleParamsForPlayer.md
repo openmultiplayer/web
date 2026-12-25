@@ -9,22 +9,22 @@ tags: ["player", "vehicle"]
 
 Set the parameters of a vehicle for a player.
 
-| Name        | Description                                                                                   |
-| ----------- | --------------------------------------------------------------------------------------------- |
-| vehicle     | The ID of the vehicle to set the parameters of.                                               |
-| playerid    | The ID of the player to set the vehicle's parameters for.                                     |
-| objective   | 0 to disable the objective or 1 to show it. This is a bobbing yellow arrow above the vehicle. |
-| doorslocked | 0 to unlock the doors or 1 to lock them.                                                      |
+| Name        | Description                                                                                           |
+| ----------- | ----------------------------------------------------------------------------------------------------- |
+| vehicle     | The ID of the vehicle to set the parameters of.                                                       |
+| playerid    | The ID of the player to set the vehicle's parameters for.                                             |
+| objective   | **0** to disable the objective or **1** to show it. This is a bobbing yellow arrow above the vehicle. |
+| doorslocked | **0** to unlock the doors or **1** to lock them.                                                      |
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The player and/or vehicle specified do not exist.
+**0**: The function failed to execute. The player and/or vehicle specified do not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // sometime earlier:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, 1, 0);
 
@@ -38,17 +38,17 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, 0);
 ```
 
-```c
+```pawn
 // Locks own car for all players, except the player who used the command.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strcmp(cmdtext,"/lock",true))
+    if (!strcmp(cmdtext, "/lock", true))
     {
-        if (!IsPlayerInAnyVehicle(playerid)) return SendClientMessage(playerid,0xFFFFFFAA,"You have to be inside a vehicle.");
-        for(new i=0; i < MAX_PLAYERS; i++)
+        if (!IsPlayerInAnyVehicle(playerid)) return SendClientMessage(playerid, 0xFFFFFFAA, "You have to be inside a vehicle.");
+        for (new i = 0; i < MAX_PLAYERS; i++)
         {
             if (i == playerid) continue;
-            SetVehicleParamsForPlayer(GetPlayerVehicleID(playerid),i,0,1);
+            SetVehicleParamsForPlayer(GetPlayerVehicleID(playerid), i, 0, 1);
         }
         return 1;
     }
@@ -56,13 +56,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Will show vehicle markers for players streaming in for 0.3a+
 new iVehicleObjective[MAX_VEHICLES][2];
 
 public OnGameModeInit() //Or another callback
 {
-    new temp = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0,0, -1); //ID 1
+    new temp = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); //ID 1
     iVehicleObjective[temp][0] = 1; //Marker
     iVehicleObjective[temp][1] = 0; //Door Lock
     return 1;
@@ -81,13 +81,13 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-```c
+```pawn
 //Top
 new myMarkedCar;
 
 public OnGameModeInit() //Or another callback
 {
-    myMarkedCar = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0,0, -1); //For example: Black Landstalker near Blueberry Acres
+    myMarkedCar = AddStaticVehicleEx(400, 0.0, 0.0, 5.0, 0.0, 0, 0, -1); //For example: Black Landstalker near Blueberry Acres
     return 1;
 }
 
@@ -102,7 +102,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

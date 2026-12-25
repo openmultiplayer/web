@@ -2,6 +2,7 @@
 title: Estado dos Painéis do Veículo
 sidebar_label: Estado dos Painéis do Veículo
 description: Definições de estado dos painéis do veículo.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

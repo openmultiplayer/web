@@ -21,7 +21,7 @@ Provera da li je igrac pravi igrac ili NPC.
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

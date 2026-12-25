@@ -7,7 +7,7 @@ tags: ["math"]
 
 ## Beschrijving
 
-Geef de arc‑tangens (inverse van tangens) in graden. Door tekenambiguïteit kan de kwadrant niet eenduidig bepaald worden; zie [atan2](../functions/atan2) voor een alternatief met y/x.
+Geef de arc‑[tangens](https://en.wikipedia.org/wiki/Trigonometric_functions) (inverse van tangens) in graden. Door tekenambiguïteit kan de kwadrant niet eenduidig bepaald worden; zie [atan2](../functions/atan2) voor een alternatief met y/x.
 
 | Naam        | Beschrijving                                  |
 | ----------- | --------------------------------------------- |
@@ -19,7 +19,7 @@ De hoek in graden, in het interval [-90.0, +90.0].
 
 ## Voorbeeld
 
-```c
+```pawn
 //De arc‑tangens van 1.000000 is 45.000000 graden.
 public OnGameModeInit()
 {

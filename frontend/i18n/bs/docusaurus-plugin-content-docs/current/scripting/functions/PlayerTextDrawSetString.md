@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new pVehicleHealthTimer[MAX_PLAYERS];
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 
@@ -58,11 +58,11 @@ NOTE: Ovaj primjer je isključivo u demonstracijske svrhe i nije zajamčeno da �
 */
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Ne morate ponovo prikazivati ​​TextDraw da biste primijenili promjene.
+Ne morate ponovo prikazivati TextDraw da biste primijenili promjene.
 
 :::
 

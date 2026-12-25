@@ -22,7 +22,7 @@ Acest callback nu se ocupă de returnări.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "Descărcări finalizate.");
@@ -30,7 +30,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

@@ -22,7 +22,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerEnterPlayerGangZone(playerid, zoneid)
 {
     new string[128];

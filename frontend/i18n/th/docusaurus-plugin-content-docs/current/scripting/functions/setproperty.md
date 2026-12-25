@@ -2,19 +2,19 @@
 title: setproperty
 sidebar_label: setproperty
 description: Add a new property or change an existing property.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
 
 Add a new property or change an existing property.
 
-| Name     | Description                                                                                                                      |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| id       | The virtual machine to use, you should keep this zero.                                                                           |
-| name[]   | Used in combination with value when storing integers; don't use this if you want to store a string.                              |
-| value    | The integer value to store or the property's unique ID if storing a string. Use the hash-function to calculate it from a string. |
-| string[] | The value of the property, as a string. Don't use this if you want to store an integer.                                          |
+| Name     | Description                                                                                                                          |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| id       | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero.                              |
+| name[]   | Used in combination with _value_ when storing integers; don't use this if you want to store a string.                                |
+| value    | The integer value to store **or** the property's unique ID if storing a string. Use the hash-function to calculate it from a string. |
+| string[] | The value of the property, as a string. Don't use this if you want to store an integer.                                              |
 
 ## ส่งคืน
 
@@ -22,14 +22,14 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Value that was stored is: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,7 +40,7 @@ print(value);
 //should print :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // The rest is the same as above.

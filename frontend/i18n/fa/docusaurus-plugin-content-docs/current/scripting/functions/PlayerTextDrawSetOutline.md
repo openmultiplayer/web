@@ -21,7 +21,7 @@ outline یک player-textdraw رو تنظیم می‌کنه. رنگ outline قا�
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

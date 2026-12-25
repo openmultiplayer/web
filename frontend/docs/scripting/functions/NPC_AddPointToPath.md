@@ -11,13 +11,13 @@ tags: ["npc", "path"]
 
 Adds a waypoint to an NPC path.
 
-| Name      | Description                                             |
-| --------- | ------------------------------------------------------- |
-| pathid    | The ID of the path to add the point to                  |
-| x         | The X coordinate of the waypoint                        |
-| y         | The Y coordinate of the waypoint                        |
-| z         | The Z coordinate of the waypoint                        |
-| stopRange | The distance from point at which to consider it reached |
+| Name            | Description                                             |
+| --------------- | ------------------------------------------------------- |
+| pathid          | The ID of the path to add the point to                  |
+| Float:x         | The X coordinate of the waypoint                        |
+| Float:y         | The Y coordinate of the waypoint                        |
+| Float:z         | The Z coordinate of the waypoint                        |
+| Float:stopRange | The distance from point at which to consider it reached |
 
 ## Returns
 
@@ -25,7 +25,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/addpatrolpos", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ```
 
-## Notes
+## Good to know
 
 - Points are added sequentially to form the path route
 - The `stopRange` parameter defines how close the NPC needs to get before moving to the next point

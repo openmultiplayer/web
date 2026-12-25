@@ -2,19 +2,19 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: 设置演员的虚拟世界。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
 设置演员的虚拟世界。只有处于相同虚拟世界的玩家才能看到该演员。
 
-| 参数         | 说明                                               |
-| ------------ | -------------------------------------------------- |
-| actorid      | 要设置虚拟世界的演员 ID（由 CreateActor 函数返回） |
-| virtualWorld | 演员所属的虚拟世界 ID                              |
+| 参数         | 说明                                                              |
+| ------------ | ----------------------------------------------------------------- |
+| actorid      | 要设置虚拟世界的演员 ID（由 [CreateActor](CreateActor) 函数返回） |
+| virtualWorld | 演员所属的虚拟世界 ID                                             |
 
 ## 返回值
 
@@ -24,7 +24,7 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

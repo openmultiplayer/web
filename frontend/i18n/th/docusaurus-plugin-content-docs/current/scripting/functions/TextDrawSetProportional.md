@@ -12,7 +12,7 @@ Appears to scale text spacing to a proportional ratio. Useful when using TextDra
 | Name | Description                                          |
 | ---- | ---------------------------------------------------- |
 | text | The ID of the textdraw to set the proportionality of |
-| set  | 1 to enable proportionality, 0 to disable.           |
+| set  | **1** to enable proportionality, **0** to disable.   |
 
 ## ส่งคืน
 
@@ -20,22 +20,23 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextdraw;
 
 public OnGameModeInit()
 {
-    MyTextDraw = TextDrawCreate(100.0, 33.0,"Example TextDraw");
-    TextDrawSetProportional(MyTextDraw,1);
+    MyTextDraw = TextDrawCreate(100.0, 33.0, "Example TextDraw");
+    TextDrawSetProportional(MyTextDraw, 1);
     return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-Proportionality is set to 1 by default, you might skip this function if you don't want to disable it. If you want to change the proportionality of a textdraw that is already shown, you don't have to recreate it. Simply use TextDrawShowForPlayer/TextDrawShowForAll after modifying the textdraw and the change will be visible.
+- Proportionality is set to 1 by default, you might skip this function if you don't want to disable it.
+- If you want to change the proportionality of a textdraw that is already shown, you don't have to recreate it. Simply use TextDrawShowForPlayer/TextDrawShowForAll after modifying the textdraw and the change will be visible.
 
 :::
 

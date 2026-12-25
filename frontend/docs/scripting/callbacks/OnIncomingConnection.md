@@ -2,12 +2,12 @@
 title: OnIncomingConnection
 sidebar_label: OnIncomingConnection
 description: This callback is called when an IP address attempts a connection to the server.
-tags: []
+tags: ["player", "network monitoring", "ip address"]
 ---
 
 ## Description
 
-This callback is called when an IP address attempts a connection to the server. To block incoming connections, use BlockIpAddress.
+This callback is called when an IP address attempts a connection to the server. To block incoming connections, use [BlockIpAddress](../functions/BlockIpAddress).
 
 | Name         | Description                                        |
 | ------------ | -------------------------------------------------- |
@@ -17,15 +17,15 @@ This callback is called when an IP address attempts a connection to the server. 
 
 ## Returns
 
-1 - Will prevent other filterscripts from receiving this callback.
+**1** - Will prevent other filterscripts from receiving this callback.
 
-0 - Indicates that this callback will be passed to the next filterscript.
+**0** - Indicates that this callback will be passed to the next filterscript.
 
 It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnIncomingConnection(playerid, ip_address[], port)
 {
     printf("Incoming connection for player ID %i [IP/port: %s:%i]", playerid, ip_address, port);

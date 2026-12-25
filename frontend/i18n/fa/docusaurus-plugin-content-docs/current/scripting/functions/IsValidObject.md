@@ -21,7 +21,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new objectid;
 
 public OnGameModeInit()
@@ -40,7 +40,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

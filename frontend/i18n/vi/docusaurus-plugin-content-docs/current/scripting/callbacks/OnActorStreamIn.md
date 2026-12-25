@@ -21,7 +21,7 @@ Nó luôn được gọi đầu tiên trong các filterscripts.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[48];
@@ -31,7 +31,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

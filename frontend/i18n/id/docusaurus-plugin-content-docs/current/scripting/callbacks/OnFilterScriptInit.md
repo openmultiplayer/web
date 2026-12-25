@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: Callback ini akan terpanggil ketika gamemode sedang diinialisasi (dimuat).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Deskripsi
@@ -11,7 +11,7 @@ Callback ini akan terpanggil ketika filterscript sedang diinialisasi (dimuat). I
 
 ## Contoh
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

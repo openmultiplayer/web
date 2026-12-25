@@ -2,6 +2,7 @@
 title: Berkontribusi
 sidebar_label: Berkontribusi
 description: Cara berkontribusi untuk wiki SA-MP dan dokumentasi open.mp.
+tags: ["contributing", "documentation"]
 ---
 
 Sumber dokumentasi ini terbuka bagi siapa saja untuk memberi kontribusi perubahan! Yang Anda butuhkan adalah sebuah akun [GitHub](https://github.com) dan waktu luang. Anda tidak diharuskan mengerti Git, Anda dapat melakukan semuanya dari _Web UI_ (antarmuka web).

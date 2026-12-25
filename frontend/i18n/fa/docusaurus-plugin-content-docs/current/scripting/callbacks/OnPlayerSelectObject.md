@@ -21,15 +21,15 @@ tags: ["player", "object"]
 
 ## مقادیر برگشتی
 
-1 - از دریافت این کالبک توسط سایر اسکریپت‌ها جلوگیری می‌کند.
+**1** - از دریافت این کالبک توسط سایر اسکریپت‌ها جلوگیری می‌کند.
 
-0 - نشان می‌دهد که این کالبک به اسکریپت بعدی منتقل خواهد شد.
+**0** - نشان می‌دهد که این کالبک به اسکریپت بعدی منتقل خواهد شد.
 
 همیشه اول در filterscript ها فراخوانده می‌شود.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

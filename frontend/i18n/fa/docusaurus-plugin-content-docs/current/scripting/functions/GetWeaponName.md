@@ -2,7 +2,7 @@
 title: GetWeaponName
 sidebar_label: GetWeaponName
 description: اسم یه اسلحه رو دریافت می‌کنه.
-tags: []
+tags: ["weapon"]
 ---
 
 ## توضیحات
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Variable declarations, with killerName having the default value of "World".

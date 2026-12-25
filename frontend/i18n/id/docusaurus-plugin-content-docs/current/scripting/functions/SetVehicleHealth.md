@@ -9,20 +9,20 @@ tags: ["vehicle"]
 
 Mengatur Health kendaraan. Ketika kendaraan menurun, mesin kendaraan akan mengeluarkan asap, dan akhirnya api ketika menurun health kendaraan berkurang menjadi 250 (%25)
 
-| Nama         | Deskripsi                              |
-| ------------ | -------------------------------------- |
-| vehicleid    | ID Kendaraan untuk set health kendaran |
-| Float:health | Health, diberikan sebagai nilai Float  |
+| Nama         | Deskripsi                                                           |
+| ------------ | ------------------------------------------------------------------- |
+| vehicleid    | ID Kendaraan untuk set health kendaran                              |
+| Float:health | [Health](../resources/vehiclehealth), diberikan sebagai nilai Float |
 
 ## Returns
 
-1: Fungsi berhasil dijalankan.
+**1**: Fungsi berhasil dijalankan.
 
-0: Fungsi gagal dijalankan. Ini berarti kendaraan tidak ada.
+**0**: Fungsi gagal dijalankan. Ini berarti kendaraan tidak ada.
 
 ## Contoh
 
-```c
+```pawn
 if (strcmp("/fixengine", cmdtext, true) == 0)
 {
     new
@@ -34,11 +34,11 @@ if (strcmp("/fixengine", cmdtext, true) == 0)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-Full health kendaraan adalah 1000. Nilai yang lebih tinggi dimungkinkan. Untuk informasi lebih lanjut tentang health values, lihat [ini.](../resources/vehiclehealth)
+Full health kendaraan adalah **1000**. Nilai yang lebih tinggi dimungkinkan. Untuk informasi lebih lanjut tentang health values, lihat [ini.](../resources/vehiclehealth)
 
 :::
 

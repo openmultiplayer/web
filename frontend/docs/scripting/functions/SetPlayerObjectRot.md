@@ -25,7 +25,7 @@ Set the rotation of an object on the X, Y and Z axis.
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

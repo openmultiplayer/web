@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Description
 
-Enable friendly fire for team vehicles. Players will be unable to damage teammates' vehicles (SetPlayerTeam must be used!).
+Enable friendly fire for team vehicles. Players will be unable to damage teammates' vehicles ([SetPlayerTeam](SetPlayerTeam) must be used!).
 
 ## Returns
 
@@ -15,7 +15,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

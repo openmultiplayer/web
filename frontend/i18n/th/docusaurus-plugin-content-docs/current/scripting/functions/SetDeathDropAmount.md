@@ -2,7 +2,7 @@
 title: SetDeathDropAmount
 sidebar_label: SetDeathDropAmount
 description: .
-tags: []
+tags: ["player", "death", "money"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetDeathDropAmount(5000);
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

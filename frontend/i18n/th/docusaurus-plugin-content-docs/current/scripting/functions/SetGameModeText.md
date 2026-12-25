@@ -2,7 +2,7 @@
 title: SetGameModeText
 sidebar_label: SetGameModeText
 description: Set the name of the game mode, which appears in the server browser.
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     SetGameModeText("Team Deathmatch");

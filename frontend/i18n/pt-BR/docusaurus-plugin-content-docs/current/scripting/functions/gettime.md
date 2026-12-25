@@ -2,26 +2,26 @@
 title: gettime
 sidebar_label: gettime
 description: Retorna o horário atual do servidor, aonde será guardado nas variáveis &hora, &minuto e &segundo.
-tags: []
+tags: ["time"]
 ---
 
 ## Descrição
 
 Retorna o horário atual do servidor, aonde será guardado nas variáveis &hora, &minuto e &segundo.
 
-| Name       | Descrição                                                      |
-| ---------- | -------------------------------------------------------------- |
-| &hora=0    | A variável para armazenar a hora, passada por referência.      |
-| &minuto=0  | A variável para armazenar o minuto, passada por referência.    |
-| &segundo=0 | A variável para armazenar os segundos, passada por referência. |
+| Name      | Descrição                                                      |
+| --------- | -------------------------------------------------------------- |
+| &hour=0   | A variável para armazenar a hora, passada por referência.      |
+| &minute=0 | A variável para armazenar o minuto, passada por referência.    |
+| &second=0 | A variável para armazenar os segundos, passada por referência. |
 
 ## Retorno
 
-A própria função se retorna em Unix Timestamp.
+A própria função se retorna em [Unix Timestamp](https://en.wikipedia.org/wiki/Unix_time).
 
 ## Exemplos
 
-```c
+```pawn
 new
   horas,
   minutos,
@@ -33,7 +33,7 @@ printf("%02d:%02d:%02d", horas, minutos, segundos);
 printf("Segundos desde meia noite de 1º de Janeiro de 1970: %d", timestamp);
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

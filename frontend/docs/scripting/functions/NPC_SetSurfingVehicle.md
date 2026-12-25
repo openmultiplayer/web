@@ -22,7 +22,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setsurfingvehicle ", true, 19))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This function allows NPCs to "surf" on vehicles, meaning they will move along with the vehicle while maintaining their position relative to it
 - The NPC will follow the vehicle's movement, rotation, and position changes

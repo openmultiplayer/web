@@ -1,7 +1,7 @@
 ---
 title: NPC_IsValidPath
 sidebar_label: NPC_IsValidPath
-description: "Verifica se um caminho ID é válido e existe."
+description: "Verifica se um ID de caminho é válido e existe."
 tags: ["npc", "path", "validation"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "path", "validation"]
 
 ## Descrição
 
-Verifica se um caminho ID é válido e existe.
+Verifica se um ID de caminho é válido e existe.
 
 | Nome   | Descrição       |
 | ------ | --------------- |
@@ -22,7 +22,7 @@ Retorna `true` se o caminho for válido, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvalidpath ", true, 16))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Sempre verifique se um caminho é válido antes de usá-lo com NPCs
 - Caminhos inválidos podem ter sido destruídos ou nunca criados corretamente

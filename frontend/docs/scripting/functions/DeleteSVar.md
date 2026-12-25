@@ -21,7 +21,7 @@ Deletes a previously set server variable.
 
 ## Examples
 
-```c
+```pawn
 SetSVarInt("SomeVarName", 69);
 
 // Later on, when the variable is no longer needed...
@@ -29,11 +29,11 @@ SetSVarInt("SomeVarName", 69);
 DeleteSVar("SomeVarName");
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-Once a variable is deleted, attempts to retrieve the value will return 0 for integers and 0.0 for floats and NULL for strings.
+Once a variable is deleted, attempts to retrieve the value will return **0** for integers and 0.0 for floats and **NULL** for strings.
 
 :::
 

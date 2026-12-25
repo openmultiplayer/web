@@ -21,7 +21,7 @@ Returns the virtual world id of the 3D text label.
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new worldid;
 

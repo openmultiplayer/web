@@ -22,10 +22,10 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new streamedVehicleCount;
 
-for(new i = 1; i < MAX_VEHICLES; i++)
+for (new i = 1; i < MAX_VEHICLES; i++)
 {
     if (IsVehicleStreamedIn(i, playerid))
     {

@@ -1,17 +1,17 @@
 ---
 title: GangZoneStopFlashForAll
 sidebar_label: GangZoneStopFlashForAll
-description: 停止所有玩家的帮派区域闪烁。
-tags: ["帮派区域"]
+description: 停止帮派区域对所有玩家的闪烁。
+tags: ["gangzone"]
 ---
 
 ## 描述
 
 停止指定帮派区域对所有玩家的闪烁效果。
 
-| 参数   | 说明                                              |
-| ------ | ------------------------------------------------- |
-| zoneid | 要停止闪烁的区域 ID（由 GangZoneCreate 创建返回） |
+| 参数   | 说明                                                                |
+| ------ | ------------------------------------------------------------------- |
+| zoneid | 要停止闪烁的区域 ID（由 [GangZoneCreate](GangZoneCreate) 创建返回） |
 
 ## 返回值
 
@@ -21,7 +21,7 @@ tags: ["帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

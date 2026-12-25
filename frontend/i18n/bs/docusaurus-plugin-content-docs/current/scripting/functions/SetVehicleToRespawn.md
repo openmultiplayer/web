@@ -15,16 +15,16 @@ Postavlja vozila nazad na poziciju gdje je kreirano.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 // Respawnuje prvo vozilo.
 SetVehicleToRespawn(1);
-for(new i = GetVehiclePoolSize(); i > 0; i--)
+for (new i = GetVehiclePoolSize(); i > 0; i--)
 {
     SetVehicleToRespawn(i);
 }

@@ -21,7 +21,7 @@ Returns `true` on success, `false` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/deletepatrol", true))
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The path ID becomes invalid after destruction
 - NPCs currently following this path will stop moving since all points in the path are removed

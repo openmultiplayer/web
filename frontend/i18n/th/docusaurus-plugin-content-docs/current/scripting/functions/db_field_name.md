@@ -18,11 +18,11 @@ Returns the name of a field at a particular index.
 
 ## ส่งคืน
 
-Returns 1, if the function was successful, otherwise 0 if DBResult:dbresult is a NULL reference or the column index not available.
+Returns **1**, if the function was successful, otherwise **0** if **DBResult:dbresult** is a _NULL_ reference or the column index not available.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Callback
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         new DBResult:db_result = db_query(db_handle, "SELECT * FROM `join_log`"), i, columns = db_num_fields(db_result), info[30];
 
         // Iterate from 0 to "columns-1"
-        for(; i < columns; i++)
+        for (; i < columns; i++)
         {
             // Store the name of the i indexed column name into "info"
             db_field_name(db_result, i, info, sizeof info);
@@ -54,11 +54,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

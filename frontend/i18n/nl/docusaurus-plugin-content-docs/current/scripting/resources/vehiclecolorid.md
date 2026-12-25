@@ -1,6 +1,7 @@
 ---
 title: "Voertuigkleur‑ID's"
 sidebar_label: "Voertuigkleur‑ID's"
+tags: ["vehicle", "color"]
 ---
 
 :::danger

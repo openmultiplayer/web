@@ -2,7 +2,7 @@
 title: GetSVarType
 sidebar_label: GetSVarType
 description: Dobija tip (cijeli broj, float or string) server varijable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 ## Deskripcija
@@ -19,10 +19,10 @@ Returna/vraća tip SVar-a. Pogledaj tabelu ispod.
 
 ## Primjeri
 
-```c
+```pawn
 stock PrintSVar(varname[])
 {
-    switch(GetSVarType(varname))
+    switch (GetSVarType(varname))
     {
         case SERVER_VARTYPE_NONE:
         {

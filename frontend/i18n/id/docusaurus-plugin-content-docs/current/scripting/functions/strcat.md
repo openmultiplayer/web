@@ -7,13 +7,13 @@ tags: ["string"]
 
 ## Deskripsi
 
-Fungsi ini menggabungkan dua buah string menjadi sebuah string.
+Fungsi ini [menggabungkan](https://en.wikipedia.org/wiki/Concatenation) dua buah string menjadi sebuah string.
 
 | Nama                  | Deskripsi                                 |
 | --------------------- | ----------------------------------------- |
 | dest[]                | Hasil dari string yang akan digabungkan.  |
 | const source[]        | String awal.                              |
-| maxlength=sizeof dest | Panjang maksimum dari hasil penggabungan. |
+| maxlength = sizeof dest | Panjang maksimum dari hasil penggabungan. |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Panjang dari Hasil string yang telah digabungkan.
 
 ## Contoh
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

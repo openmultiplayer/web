@@ -16,30 +16,30 @@ Esta callback é chamada quando um jogador clica em uma textdraw ou cancela a se
 
 ## Retorno
 
-Retornando 1/true nesta callback irá impedi-la de ser chamada em outros scripts. Isso deve ser usado para sinalizar que a TextDraw em que foi clicada foi 'encontrada' e nenhum processamento adicional é necessário. Você deve retornar 0/false se a TextDraw em que clicou não foi encontrada, assim como em [OnPlayerCommandText](OnPlayerCommandText).
+Retornando **1** nesta callback irá impedi-la de ser chamada em outros scripts. Isso deve ser usado para sinalizar que a TextDraw em que foi clicada foi 'encontrada' e nenhum processamento adicional é necessário. Você deve retornar **0** se a TextDraw em que clicou não foi encontrada, assim como em [OnPlayerCommandText](OnPlayerCommandText).
 
-1 - Irá previnir que outro filterscript receba esta callback.
+**1** - Irá previnir que outro filterscript receba esta callback.
 
-0 - Indica que esta callback será passada para o próximo filterscript.
+**0** - Indica que esta callback será passada para o próximo filterscript.
 
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
 {
     gTextDraw = TextDrawCreate(10.000000, 141.000000, "MinhaTXD");
-    TextDrawTextSize(gTextDraw,60.000000, 20.000000);
-    TextDrawAlignment(gTextDraw,0);
-    TextDrawBackgroundColor(gTextDraw,0x000000ff);
-    TextDrawFont(gTextDraw,1);
-    TextDrawLetterSize(gTextDraw,0.250000, 1.000000);
-    TextDrawColor(gTextDraw,0xffffffff);
-    TextDrawSetProportional(gTextDraw,1);
-    TextDrawSetShadow(gTextDraw,1);
+    TextDrawTextSize(gTextDraw, 60.000000, 20.000000);
+    TextDrawAlignment(gTextDraw, 0);
+    TextDrawBackgroundColor(gTextDraw, 0x000000ff);
+    TextDrawFont(gTextDraw, 1);
+    TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
+    TextDrawColor(gTextDraw, 0xffffffff);
+    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetShadow(gTextDraw, 1);
     TextDrawSetSelectable(gTextDraw, 1);
     return 1;
 }
@@ -66,11 +66,12 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-A área 'clicável' é definida pelo TextDrawTextSize. Os parâmetros de X e Y passados pela função não devem ser "0" ou negativo. Não utilize CancelSelectTextDraw incondicionalmente dentro desta callback. Isso resultaria em um loop infinito.
+- A área 'clicável' é definida pelo [TextDrawTextSize](../functions/TextDrawTextSize). Os parâmetros de X e Y passados pela função não devem ser "0" ou negativo.
+- Não utilize [CancelSelectTextDraw](../functions/CancelSelectTextDraw) incondicionalmente dentro desta callback. Isso resultaria em um loop infinito.
 
 :::
 

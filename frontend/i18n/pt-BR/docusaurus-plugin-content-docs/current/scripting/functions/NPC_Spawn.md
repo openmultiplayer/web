@@ -22,7 +22,7 @@ Retorna `true` se NPC foi gerado com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/createnpc", true))
@@ -53,11 +53,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- O NPC deve ser criado com [NPC_Create](NPC_Create) antes do spawn.
+O NPC deve ser criado com [NPC_Create](NPC_Create) antes do spawn.
 
 :::
 

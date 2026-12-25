@@ -21,7 +21,7 @@ true برمی‌گردونه اگه بازیکن cuffed باشه، وگرنه fa
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerSpecialAction(playerid, SPECIAL_ACTION_CUFFED);
 
 if (IsPlayerCuffed(playerid))

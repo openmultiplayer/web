@@ -2,7 +2,7 @@
 title: NetStats_BytesReceived
 sidebar_label: NetStats_BytesReceived
 description: Gets the amount of data (in bytes) that the server has received from the player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -15,12 +15,12 @@ Gets the amount of data (in bytes) that the server has received from the player.
 
 ## Returns
 
-This function returns the number of bytes the server has received from the player. 0 is returned if the Igrač nije konektovan.
+This function returns the number of bytes the server has received from the player. **0** is returned if the Igrač nije konektovan.
 
 ## Primjeri
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytesreceived"))
     {

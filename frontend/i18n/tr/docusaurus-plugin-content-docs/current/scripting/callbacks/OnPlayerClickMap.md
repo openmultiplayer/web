@@ -18,15 +18,15 @@ Bu geri çağırma oyuncu haritada bir yer işaretlediğinde çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
-1 - Diğer filterscriptlerin bu geri çağırma çalıştırmasını engeller.
+**1** - Diğer filterscriptlerin bu geri çağırma çalıştırmasını engeller.
 
-0 - Diğer filterscriptler içinde aranması için pas geçilir.
+**0** - Diğer filterscriptler içinde aranması için pas geçilir.
 
 Her zaman öncelikle oyun modunda çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,11 +34,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Bu geri çağırma sadece haritada bir yer işaretlemek için tıkladığında çağrılır, tuşa basarak işaretlediğinde çağrılmaz. Eğer oyuncu işaretlediği yerden uzaksa Z koordinatı 0 (geçersiz) olarak döndürülür, bunu çözmek için ColAndreas veya MapAndreas pluginini kullanın.
+- Bu geri çağırma sadece haritada bir yer işaretlemek için tıkladığında çağrılır, tuşa basarak işaretlediğinde çağrılmaz.
+- Eğer oyuncu işaretlediği yerden uzaksa Z koordinatı 0 (geçersiz) olarak döndürülür, bunu çözmek için [ColAndreas](https://github.com/Pottus/ColAndreas) veya [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) pluginini kullanın.
 
 :::
 

@@ -2,7 +2,7 @@
 title: SetPlayerArmedWeapon
 sidebar_label: SetPlayerArmedWeapon
 description: 设置玩家当前手持的武器（必须是玩家已拥有的武器）
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     SetPlayerArmedWeapon(playerid, WEAPON_FIST); // 禁用武器
@@ -30,7 +30,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-```c
+```pawn
 // SMG driveby by [03]Garsino
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -47,11 +47,11 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-此函数仅切换玩家已持有的武器，不会给予新武器。具体给予武器功能请参考 GivePlayerWeapon
+此函数仅*切换*玩家**已持有**的武器，不会*给予*新武器。具体给予武器功能请参考 [GivePlayerWeapon](GivePlayerWeapon)
 
 :::
 
@@ -59,8 +59,5 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 - [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 - [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
-
-## 相关资源
-
 - [武器 ID](../resources/weaponids)
 - [武器槽位](../resources/weaponslots)

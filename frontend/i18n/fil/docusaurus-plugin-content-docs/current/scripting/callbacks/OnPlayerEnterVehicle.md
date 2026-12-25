@@ -2,7 +2,7 @@
 title: OnPlayerEnterVehicle
 sidebar_label: OnPlayerEnterVehicle
 description: This callback is called when a player starts to enter a vehicle, meaning the player is not in vehicle yet at the time this callback is called.
-tags: []
+tags: ["player", "vehicle"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -25,7 +25,7 @@ Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -35,11 +35,11 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::note
 
-- Ang callback na ito ay tinatawag kapag ang isang manlalaro ay NAGSIMULA na pumasok sa isang sasakyan, hindi kapag napasok na nila ito.
+- Ang callback na ito ay tinatawag kapag ang isang manlalaro ay **NAGSIMULA** na pumasok sa isang sasakyan, hindi kapag napasok na nila ito.
 - Ang callback na ito ay tinatawag pa rin kung ang player ay tinanggihan sa pagpasok sa sasakyan (hal. ito ay naka-lock o puno).
 
 :::

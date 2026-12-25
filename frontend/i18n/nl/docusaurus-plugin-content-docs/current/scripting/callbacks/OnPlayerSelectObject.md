@@ -21,15 +21,15 @@ Deze callback wordt aangeroepen wanneer een speler een object selecteert na het 
 
 ## Returns
 
-1 - Voorkomt dat andere scripts deze callback ontvangen.
+**1** - Voorkomt dat andere scripts deze callback ontvangen.
 
-0 - Geeft aan dat deze callback wordt doorgegeven aan het volgende script.
+**0** - Geeft aan dat deze callback wordt doorgegeven aan het volgende script.
 
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Player %d selected object %d", playerid, objectid);

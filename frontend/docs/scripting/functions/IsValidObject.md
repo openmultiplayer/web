@@ -21,7 +21,7 @@ Checks if an object with the ID provided exists.
 
 ## Examples
 
-```c
+```pawn
 new objectid;
 
 public OnGameModeInit()
@@ -40,7 +40,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

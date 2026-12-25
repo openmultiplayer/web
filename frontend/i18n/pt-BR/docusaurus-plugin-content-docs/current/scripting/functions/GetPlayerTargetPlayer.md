@@ -20,7 +20,7 @@ O ID do jogador alvo ou `INVALID_PLAYER_ID` se não houver nenhum.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Armazene o ID
@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
     }
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

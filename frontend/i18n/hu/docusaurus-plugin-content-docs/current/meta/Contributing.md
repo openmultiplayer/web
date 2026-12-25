@@ -2,6 +2,7 @@
 title: Hozzájárulás
 sidebar_label: Hozzájárulás
 description: Hogyan járulhatok hozzá az SA-MP Wiki és az open.mp dokumentációhoz.
+tags: ["contributing", "documentation"]
 ---
 
 Ez a dokumentációs forrás bárki számára elérhető, azért hogy hozzá tudjon járulni a változtatásokhoz! Amire szükséged van az egy [GitHub](https://github.com) fiók és egy kevés szabadidő. Valamint ajánlott egy [Notepad++](https://notepad-plus-plus.org/downloads/)-t is beszerezni, de nem kötelező. Nem kell ismerned hozzá a Git-et, mindezt megteheted a webes felületről!
@@ -212,7 +213,7 @@ https://jmalarcon.github.io/markdowntables/
 
 ### Takarítás
 
-Az átalakítás valószínűleg nem lesz tökéletes. Tehát egy kis kézi tisztítást kell végezni. A fent felsorolt ​​formázó kiterjesztések segítenek ebben, de előfordulhat, hogy csak egy kis időt kell töltenie a kézi munkával.
+Az átalakítás valószínűleg nem lesz tökéletes. Tehát egy kis kézi tisztítást kell végezni. A fent felsorolt formázó kiterjesztések segítenek ebben, de előfordulhat, hogy csak egy kis időt kell töltenie a kézi munkával.
 
 Ha nincs időd, ne aggódj! Küld be a befejezetlen vázlatot, és valaki más folytathatja, ahol abbahagytad!
 

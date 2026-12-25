@@ -2,7 +2,7 @@
 title: GivePlayerWeapon
 sidebar_label: GivePlayerWeapon
 description: 给予玩家指定武器及弹药。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -23,14 +23,14 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 GivePlayerWeapon(playerid, WEAPON_SAWEDOFF, 64); // 给予玩家短管霰弹枪及64发弹药
 ```
 
 ## 相关函数
 
 - [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家当前手持武器
-- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前持有的武器
+- [GetPlayerWeapon](GetPlayerWeapon): 获取玩家当前手持武器
 - [ResetPlayerWeapons](ResetPlayerWeapons): 移除玩家所有武器
 - [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家指定武器
 

@@ -2,10 +2,10 @@
 title: GetPlayerObjectModel
 sidebar_label: GetPlayerObjectModel
 description: 获取玩家物体的模型ID
-tags: ["玩家", "物体", "玩家物体"]
+tags: ["player", "object", "playerobject"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -20,11 +20,11 @@ tags: ["玩家", "物体", "玩家物体"]
 
 玩家物体的模型 ID
 
-若玩家或物体不存在，返回**-1**或**0**
+若玩家或物体不存在，返回 **-1** 或 **0**
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new objectid = CreatePlayerObject(playerid, 19609, 666.57239, 1750.79749, 4.95627,   0.00000, 0.00000, -156.00000);

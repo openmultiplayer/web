@@ -27,15 +27,15 @@ Allows you to retrieve the current state of a vehicle's doors
 
 The vehicle's doors state is stored in the specified variables.
 
-## บันทึก
+## ควรรู้
 
 :::note
 
 The values returned in each variable are as follows:
 
-- -1: Door state not set
-- 1: Open
-- 0: Closed
+- **-1**: Door state not set
+- **1**: Open
+- **0**: Closed
 
 :::
 

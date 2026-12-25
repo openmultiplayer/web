@@ -27,7 +27,7 @@ Retorna `true` se NPC começou a reproduzir o nó, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcplaynode ", true, 13))
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os nós são pontos de navegação predefinidos dos arquivos de nós do jogo (IDs 0-63)
 - O nó deve ser aberto com `NPC_OpenNode` antes de poder ser usado

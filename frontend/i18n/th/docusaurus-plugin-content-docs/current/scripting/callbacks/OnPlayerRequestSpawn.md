@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Called when a player attempts to spawn via class selection either by pressing SHIFT or clicking the 'Spawn' button.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## คำอธิบาย
@@ -15,13 +15,13 @@ Called when a player attempts to spawn via class selection either by pressing SH
 
 ## ส่งคืน
 
-Returning 0 in this callback will prevent the player from spawning.
+Returning **0** in this callback will prevent the player from spawning.
 
 It is always called first in filterscripts so returning 0 there also blocks other scripts from seeing it.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -33,7 +33,7 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

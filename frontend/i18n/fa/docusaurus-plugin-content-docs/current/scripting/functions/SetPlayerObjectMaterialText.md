@@ -30,7 +30,7 @@ texture یک player object رو با متن جایگزین می‌کنه.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/text", cmdtext, true) == 0)
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
@@ -59,6 +59,6 @@ Color embedding می‌تونه برای چندین رنگ توی متن است�
 
 ## ویرایش کننده‌های پیشرفته نقشه
 
-- [Texture Studio](https://github.com/Pottus/Texture-Studio) توسط Pottus
 - [Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator) توسط Nexius
 - [Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3) توسط RedFusion
+- [Texture Studio](https://github.com/Pottus/Texture-Studio) توسط Pottus

@@ -2,7 +2,7 @@
 title: GetPVarType
 sidebar_label: GetPVarType
 description: Dobija tip (cijli broj, float ili string) igračeve varijable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -20,10 +20,10 @@ Returna/vraća tip PVar-a. Pogledaj tabelu ispod.
 
 ## Primjeri
 
-```c
+```pawn
 stock PrintPVar(playerid, varname[])
 {
-    switch(GetPVarType(playerid, varname))
+    switch (GetPVarType(playerid, varname))
     {
         case PLAYER_VARTYPE_NONE:
         {

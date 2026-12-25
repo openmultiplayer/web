@@ -2,18 +2,18 @@
 title: GetTickCount
 sidebar_label: GetTickCount
 description: 返回一个每毫秒递增的数值。
-tags: ["时间"]
+tags: ["time"]
 ---
 
 ## 描述
 
-返回一个每毫秒递增的数值，仅用于比较两个时间点的间隔。
+返回一个每毫秒递增的数值，应当用于比较两个时间点。
 
 ## 示例
 
 限制玩家每 10 秒（10000 毫秒）只能使用一次指令：
 
-```c
+```pawn
 static gLastCommandUse[MAX_PLAYERS];
 
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -36,13 +36,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-`GetTickCount` 的有效差值范围约为 25 天（2147483647 毫秒）。只要事件间隔在此范围内，此函数能完美工作，但需注意整数溢出的情况：
+`GetTickCount` 的有效差值上限略低于 25 天（2147483647 毫秒）。只要事件间隔在此范围内，此函数能完美工作，但需注意整数溢出的情况：
 
-```c
+```pawn
 new start = GetTickCount();
 // 长时间代码
 new end = GetTickCount();
@@ -54,7 +54,7 @@ if (start + 2000 > end)
 
 当`start`接近最大值时，计算可能产生溢出导致错误判断。建议改用以下安全方式：
 
-```c
+```pawn
 new start = GetTickCount();
 // 长时间代码
 new end = GetTickCount();
@@ -64,7 +64,7 @@ if (end - start < 2000)
 }
 ```
 
-通过调整比较顺序，可完全避免溢出问题。两种写法在模运算中等效，但后者更安全。
+只需重新排列比较式，使 `start` 和 `end` 位于同一侧，即可彻底解决该问题。两种写法在数学上完全等价，但在模运算中后者才是更正确的写法。
 
 :::
 

@@ -2,7 +2,7 @@
 title: SetSVarString
 sidebar_label: SetSVarString
 description: Set a string server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -28,7 +28,7 @@ Set a string server variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarString("Version", "0.3.7");
 // will print version that server has

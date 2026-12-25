@@ -23,7 +23,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Menu:gTestMenu;
 
 // Existem duas linhas neste menu
@@ -35,7 +35,7 @@ SetMenuColumnHeader(gTestMenu, 1, "Row 2");
 AddMenuItem(gTestMenu, 0, "Row1 Item1");
 AddMenuItem(gTestMenu, 1, "Row2 Item1");
 ```
-## Notas
+## Bom saber
 
 :::warning
 

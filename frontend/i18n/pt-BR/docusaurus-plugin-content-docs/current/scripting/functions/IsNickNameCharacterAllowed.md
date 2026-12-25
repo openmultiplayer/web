@@ -2,7 +2,7 @@
 title: IsNickNameCharacterAllowed
 sidebar_label: IsNickNameCharacterAllowed
 description: "Verifica se um caractere é permitido no apelido."
-tags: []
+tags: ["player", "name"]
 ---
 
 
@@ -22,7 +22,7 @@ Esta função retorna **true** se o caractere for permitido ou **false** se não
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true); // Permitir caractere *

@@ -2,10 +2,10 @@
 title: GetActors
 sidebar_label: GetActors
 description: 获取服务器上已创建的演员ID数组。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -31,5 +31,5 @@ GetActors(actors, sizeof(actors));
 
 ## 相关函数
 
-- [GetPlayers](GetPlayers): 获取当前在线玩家 ID 数组
-- [GetVehicles](GetVehicles): 获取已创建车辆 ID 数组
+- [GetPlayers](GetPlayers): 获取当前在线玩家的 ID 数组
+- [GetVehicles](GetVehicles): 获取已创建载具的 ID 数组

@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Schrijf tekst naar een bestand.
 
-| Naam           | Beschrijving                        |
-| -------------- | ----------------------------------- |
-| File:handle    | Handle van het bestand (van fopen). |
-| const string[] | De te schrijven tekst.              |
+| Naam           | Beschrijving                                 |
+| -------------- | -------------------------------------------- |
+| File:handle    | Handle van het bestand (van [fopen](fopen)). |
+| const string[] | De te schrijven tekst.                       |
 
 ## Retourneert
 
@@ -20,7 +20,7 @@ De lengte van de geschreven string (integer).
 
 ## Voorbeeld
 
-```c
+```pawn
 new File:handle = fopen("file.txt", io_append);
 if (handle)
 {

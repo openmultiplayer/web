@@ -7,7 +7,7 @@ tags: ["player", "camera"]
 
 ## توضیحات
 
-دوربین یک بازیکن را به یک شی‌ء بازیکن متصل می‌کند. بازیکن قادر است دوربین خود را حین اتصال به شی‌ء حرکت دهد. می‌تواند با MovePlayerObject و AttachPlayerObjectToVehicle استفاده شود.
+دوربین یک بازیکن را به یک شی‌ء بازیکن متصل می‌کند. بازیکن قادر است دوربین خود را حین اتصال به شی‌ء حرکت دهد. می‌تواند با [MovePlayerObject](MovePlayerObject) و [AttachPlayerObjectToVehicle](AttachPlayerObjectToVehicle) استفاده شود.
 
 | نام            | توضیحات                                                |
 | -------------- | ------------------------------------------------------ |
@@ -20,7 +20,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-شی‌ء بازیکن باید قبل از تلاش برای اتصال دوربین بازیکن به آن ایجاد شود.
+شی‌ء بازیکن باید قبل از تلاش برای اتصال دوربین بازیکن به آن [ایجاد](CreatePlayerObject) شود.
 
 :::
 

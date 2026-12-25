@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
@@ -32,11 +32,11 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-خودت نمی‌تونی chat bubble های خودت رو ببینی. همین موضوع برای attached 3D text label ها هم صدق می‌کنه.
+خودت نمی‌تونی chat bubble های خودت رو ببینی. همین موضوع برای attached [3D text label ها](Attach3DTextLabelToPlayer) هم صدق می‌کنه.
 
 :::
 

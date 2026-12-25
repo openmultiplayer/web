@@ -18,11 +18,11 @@ Obtém a velocidade do trem para um NPC dirigindo um trem.
 
 ## Retornos
 
-Retorna a velocidade do trem como um valor flutuante ou 0.0 se não estiver em um trem.
+Retorna a velocidade do trem como um valor float ou 0.0 se não estiver em um trem.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicletrainspeed", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Funciona apenas quando o NPC está dirigindo um veículo ferroviário
 - Retorna 0.0 se NPC não estiver no trem ou não for o maquinista

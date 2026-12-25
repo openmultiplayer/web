@@ -13,7 +13,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 FreezeAll()
 {
     // note that we assign the return value to a new variable (j) to avoid calling the function with each iteration

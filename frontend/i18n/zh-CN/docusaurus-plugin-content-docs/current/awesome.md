@@ -2,6 +2,7 @@
 title: 推荐清单
 sidebar_label: 推荐清单
 description: 精心整理的实用工具、库、游戏模式、滤镜脚本和插件列表，用于SA-MP/open.mp开发。
+tags: ["community", "resources"]
 ---
 
 ## 工具
@@ -11,7 +12,7 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 - **[Plugin Runner](https://github.com/Y-Less/samp-plugin-runner)** - 直接从命令行运行轻量级服务器版本的工具（无需server.cfg），用于测试插件。
 - **[samp-plugin-boilerplate](https://github.com/Southclaws/samp-plugin-boilerplate)** - 通过模板快速创建插件。
 - **[SA:MP Plugin Template Library](https://github.com/katursis/samp-ptl)** - 使用此模板库快速轻松地创建自定义插件。
-- **[Pawn Playground](https://pg.open.mp)** - 由 open.mp 官方提供的在线 Pawn 代码运行平台。
+- **[Pawn 演练场](https://pg.open.mp)** - 由 open.mp 官方提供的在线 Pawn 代码运行平台。
 - **[Pawn Syntax (Sublime Text)](https://packagecontrol.io/packages/Pawn%20syntax)** - Sublime Text的Pawn自动补全插件。
 - **[Pawn Syntax (Visual Studio Code)](https://marketplace.visualstudio.com/items?itemName=southclaws.vscode-pawn)** - Visual Studio Code的Pawn自动补全插件。
 - **[SA-MP 区域编辑器 (Zone Editor)](https://bitbucket.org/Grimrandomer/samp-zone-editor/downloads)** - 用于创建区域和其他内容的区域编辑器。
@@ -25,17 +26,17 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 - **[samp-stdlib](https://github.com/pawn-lang/samp-stdlib)** - 更新版默认包含文件，包含`const`修正、完整文档和功能。
 - **[fixes.inc](https://github.com/pawn-lang/sa-mp-fixes)** - 针对大量SA:MP服务器bug的高度优化修复方案，即插即用。
 - **[YSI-Includes](https://github.com/pawn-lang/YSI-Includes)** - 最古老、最庞大、测试最充分的SA-MP/pawn库，提供大量新游戏和语言功能。
-- **[foreach (独立版)](https://github.com/Open-GTO/foreach)** - 独立版foreach包含文件（非y_iterate版本）。
+- **[foreach](https://github.com/Open-GTO/foreach)** - 独立版foreach包含文件（非y_iterate版本）。
 - **[amx_assembly](https://github.com/pawn-lang/amx_assembly)** - 提供对pawn脚本底层的访问。
 - **[md-sort](https://github.com/oscar-broman/md-sort)** - 在Pawn中排序多维数组。通过修改数组内部指针实现，避免数据复制。
 - **[indirection](https://github.com/Y-Less/indirection)** - 通过抽象方法自定义调用的指针传递和间接函数调用系统。
 - **[code-parse.inc](https://github.com/Y-Less/code-parse.inc)** - 在编译时解析和自定义pawn代码。
-- **[Extended Vehicle Information](https://github.com/Vince0789/sa-mp-extended-vehicle-information)** - 将单机版大量车辆标志导入SQLite数据库。
+- **[Extended Vehicle Information](https://github.com/Vince0789/sa-mp-extended-vehicle-information)** - 将单机版大量载具标志导入SQLite数据库。
 - **[sqlitei](https://github.com/oscar-broman/sqlitei)** - SA-MP SQLite函数的高级API。
 - **[weapon-config](https://github.com/oscar-broman/samp-weapon-config)** - 更稳定、响应更快的伤害系统，包含多项新特性。
 - **[samp-geoip](https://github.com/Southclaws/SAMP-geoip)** - 基于IP地址的地理信息查询。
-- **[progress2](https://github.com/Southclaws/progress2)** - 以进度条形式显示时间、生命值、车辆燃油等信息。
-- **[GameText+](https://github.com/itsneufox/GameText-Plus)** - 一款同时兼容 SA-MP 与 open.mp 的插件，旨在提升原生游戏文本的显示效果。
+- **[progress2](https://github.com/Southclaws/progress2)** - 以进度条形式显示时间、生命值、载具燃油等信息。
+- **[GameText+](https://github.com/itsneufox/GameText-Plus)** - 一款同时兼容 SA-MP 与 open.mp 的包含文件，旨在提升原生游戏文本的显示效果。
 - **[weapon-data](https://github.com/Southclaws/samp-weapon-data)** - 精细调整、可自定义的武器数据。
 - **[MV_Youtube](https://github.com/MichaelBelgium/MV_Youtube)** - 音频流的Youtube转换API。
 - **[MySQL Prepared Statements](https://github.com/PatrickGTR/MySQL-Prepared-Statements)** - 为PAWN MySQL插件模拟预处理语句。
@@ -49,7 +50,7 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 - **[Model Sizes Plus](https://github.com/Crayder/Model-Sizes-Plus)** - 更新版modelsizes包含文件，更精确的模型尺寸数据。
 - **[physics.inc](https://github.com/uPeppe/physics.inc)** - 模拟2D和3D物理效果（真实运动、碰撞等）。
 - **[samp-async-dialogs](https://github.com/AGraber/samp-async-dialogs)** - 通过PawnPlus任务实现异步对话框处理。
-- **[speedcap.inc](https://github.com/openmultiplayer/archive/blob/master/includes/speedcap.inc)** - 控制车辆速度的包含文件。
+- **[speedcap.inc](https://github.com/openmultiplayer/archive/blob/master/includes/speedcap.inc)** - 控制载具速度的包含文件。
 - **[SA:MP Command Guess](https://github.com/Kirima2nd/samp-command-guess)** - 使用Levenshtein距离函数实现的SA-MP指令猜测器。
 - **[vending](https://github.com/wuzi/vending)** - SA-MP服务端自动售货机系统。
 - **[strlib](https://github.com/oscar-broman/strlib)** - 实用字符串函数集合。
@@ -86,7 +87,7 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 - **[PawnPlus](https://github.com/IllidanS4/PawnPlus)** - 通过新结构、数据类型和编程技术扩展Pawn语言。
 - **[PAWN memory access](https://github.com/BigETI/pawn-memory)** - 允许在PAWN中分配和释放堆内存。
 - **[Native Fallback](https://github.com/IllidanS4/NativeFallback)** - 为未注册原生函数提供回退实现。
-- **[YSF](https://github.com/IllidanS4/YSF)** - 通过内存编辑和钩子实现服务器功能扩展（部分功能已集成至open.mp）。
+- **[YSF](https://github.com/IllidanS4/YSF)** - 通过内存编辑和钩子最大限度地挖掘服务器功能。其许多功能现已集成到 open.mp 中；功能列表见[此 GitHub issue](https://github.com/openmultiplayer/open.mp/issues/189)。
 - **[SKY](https://github.com/oscar-broman/SKY)** - 提供底层功能实现强大脚本操作。
 - **[Pawn.Regex](https://github.com/katursis/Pawn.Regex)** - 为Pawn添加正则表达式支持。
 - **[pawn-scraper](https://github.com/Sreyas-Sreelal/pawn-scraper)** - 支持HTML解析和CSS选择器的强大爬虫插件。
@@ -114,7 +115,7 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 ## 客户端-服务器插件
 
 - **[SA-MP+](https://github.com/Hual/SA-MP-Plus)** - 通过插件SDK与服务器交互并添加新特性的客户端模组。
-- **[CHandling](https://github.com/dotSILENT/chandling)** - 为单个车辆分配独立操控数据的功能。
+- **[CHandling](https://github.com/dotSILENT/chandling)** - 为单个载具分配独立操控数据的功能。
 - **[SAMPVOICE](https://github.com/CyberMor/sampvoice)** - 为SA:MP服务器实现语音通信系统。
 - **[KeyListener](https://github.com/CyberMor/keylistener)** - 追踪任意按键操作的客户端-服务器插件。
 - **[SAMP CEF](https://github.com/ZOTTCE/samp-cef)** - 嵌入CEF的客户端和服务器插件。
@@ -133,10 +134,12 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 
 - **[sampsdk](https://github.com/maddinat0r/samp-plugin-sdk)** - 插件开发基础SDK。
 - **[sampgdk](https://github.com/Foundation-PAWN/sampgdk-backup)** - C/C++语言支持（编写SA-MP游戏模式）
-- **[SampSharp](https://github.com/ikkentim/SampSharp)** - C#语言支持（编写SA-MP游戏模式）
+- **[SampSharp](https://github.com/ikkentim/SampSharp)** - C#语言支持（编写open.mp与SA-MP游戏模式）
 - **[.NET Plugin](https://github.com/Seregamil/.NET-plugin)** - C#语言支持（编写SA-MP插件）
 - **[sampgo](https://github.com/sampgo/sampgo)** - Go语言支持（编写SA-MP游戏模式/插件）
 - **[ompgo](https://github.com/ompgo-dev/ompgo)** - Go语言支持（编写open.mp游戏模式/组件）
+- **[omprs](https://github.com/Sreyas-Sreelal/omprs)** - Rust语言支持（编写open.mp游戏模式）
+- **[omp-node](https://github.com/AmyrAhmady/omp-node)** - JavaScript/TypeScript语言支持（编写open.mp游戏模式）
 - **[samp-node](https://github.com/AmyrAhmady/samp-node)** - JavaScript/TypeScript语言支持（编写SA-MP游戏模式）
 - **[Shoebill Project](https://github.com/Shoebill/ShoebillPlugin)** - Java语言支持（编写SA-MP游戏模式）
 - **[pySAMP](https://github.com/habecker/PySAMP)** - Python语言支持（编写SA-MP游戏模式）
@@ -164,4 +167,4 @@ description: 精心整理的实用工具、库、游戏模式、滤镜脚本和�
 - **[Nexor's Textdraw Editor](https://github.com/nexquery/samp-textdraw-editor)** - 该编辑器为你提供诸多功能，如：分组、恢复被删内容、撤销操作更改，从文件导入文本绘图。
 - **[Ultimate Creator](https://github.com/NexiusTailer/Ultimate-Creator)** - 具备多项功能的先进地图编辑器。
 - **[Fusez's Map Editor](https://github.com/fusez/Map-Editor-V3)** - 游戏内地图编辑器。
-- **[Texture Studio](https://github.com/Pottus/Texture-Studio)** - 支持16种材质索引和颜色设置的室内地图编辑器。
+- **[Texture Studio](https://github.com/Pottus/Texture-Studio)** - 游戏内地图编辑器，可为物体设置最多 16 种材质（材质索引 0–15），并为对应材质设置颜色。

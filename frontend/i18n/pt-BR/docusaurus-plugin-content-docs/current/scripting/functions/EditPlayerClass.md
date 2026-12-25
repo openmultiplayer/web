@@ -29,7 +29,7 @@ Edita os dados de uma classe existente.
 
 ## Exemplos
 
-```c
+```pawn
 // Edita a classe de ID 10
 EditPlayerClass(10, TEAM_NONE, 299, -253.8291, 2602.9312, 62.8527, -90.0000, WEAPON_FACA, 1, WEAPON_MP5, 100, WEAPON_COLT45, 20);
 ```

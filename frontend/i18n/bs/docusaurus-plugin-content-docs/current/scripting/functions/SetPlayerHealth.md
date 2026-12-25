@@ -16,13 +16,13 @@ Postavi healthe (zdravlje) igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi igraču healthe na potpuno (full)
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -40,11 +40,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ako je health/zdravlje igrača postavljeno na 0 ili minus vrijednost, oni će odmah umrijeti. Ako je zdravstveno stanje igrača ispod 10 ili više od 98303, traka zdravlja će treptati.
+- Ako je health/zdravlje igrača postavljeno na 0 ili minus vrijednost, oni će odmah umrijeti.
+- Ako je zdravstveno stanje igrača ispod 10 ili više od 32768, traka zdravlja će treptati.
 
 :::
 

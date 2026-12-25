@@ -13,7 +13,7 @@ Função usada para comparar os valores.
 | Nome | Descrição |
 | ------ | ----------------------- |
 | value1 | Valor 1 (a) para comparar. |
-| value1 | Valor 2 (b) para comparar. |
+| value2 | Valor 2 (b) para comparar. |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Se ambos forem equivalentes, `value1` será retornado.
 
 ## Exemplos
 
-```c
+```pawn
 
 public OnGameModeInit()
 {

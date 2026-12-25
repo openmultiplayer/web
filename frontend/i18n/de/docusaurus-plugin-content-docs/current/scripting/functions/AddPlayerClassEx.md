@@ -2,12 +2,12 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Beschreibung
 
-Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu. Genau wie "AddPlayerClass" nur mit einem team Parameter.
+Fügt eine Klasse zur Klassen-Auswahl (class-selection) hinzu. Genau wie [AddPlayerClass](AddPlayerClass) nur mit einem team Parameter.
 
 | Name          | Beschreibung                                 |
 | ------------- | -------------------------------------------- |
@@ -26,13 +26,13 @@ Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu. Genau wie "AddPlay
 
 ## Rückgabe(return value)
 
-Die ID der Klasse die erstellt wurde.
+Die **ID der Klasse** die erstellt wurde.
 
-319 wenn das Class-Limit (320) erreicht ist. Höchstmögliche Class ID: 319.
+**319** wenn das Class-Limit (320) erreicht ist. Höchstmögliche Class ID: 319.
 
 ## Beispiele
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Spieler können wie folgt spawnen:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::note
 

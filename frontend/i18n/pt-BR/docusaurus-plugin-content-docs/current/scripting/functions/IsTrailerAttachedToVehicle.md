@@ -8,7 +8,7 @@ tags: ["vehicle"]
 
 ## Descrição
 
-Verifica se um veículo possui um trailer acoplado. Use GetVehicleTrailer para obter o veículo ID do trailer (se houver).
+Verifica se um veículo possui um trailer acoplado. Use [GetVehicleTrailer](GetVehicleTrailer) para obter o ID do veículo do trailer (se houver).
 
 | Nome | Descrição |
 | --------- | -------------------------------------------- |
@@ -22,7 +22,7 @@ Verifica se um veículo possui um trailer acoplado. Use GetVehicleTrailer para o
 
 ## Exemplos
 
-```c
+```pawn
 if (IsTrailerAttachedToVehicle(vehicleid))
 {
     printf("Vehicle %i has a trailer!", vehicleid);

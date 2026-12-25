@@ -2,6 +2,7 @@
 title: Changelog
 sidebar_label: Changelog
 description: Tiến trình phát triển open.mp và nhật ký thay đổi.
+tags: ["changelog"]
 ---
 
 ## **[v1.3.1.2748](https://github.com/openmultiplayer/open.mp/releases/tag/v1.3.1.2748) (Mới nhất)**

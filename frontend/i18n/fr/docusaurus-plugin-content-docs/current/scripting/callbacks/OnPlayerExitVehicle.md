@@ -1,13 +1,13 @@
 ---
-title: OnPlayerEnterVehicle
-sidebar_label: OnPlayerEnterVehicle
+title: OnPlayerExitVehicle
+sidebar_label: OnPlayerExitVehicle
 description: Cette callback est appelée quand un joueur commence à sortir d'un véhicule.
 tags: ["player", "vehicle"]
 ---
 
 ## Paramètres
 
-Cette callback est appelée quand un joueur commence à sortir d'un véhicule.
+Cette callback est appelée quand un joueur **commence** à sortir d'un véhicule.
 
 | Nom             | Description                          |
 | --------------- | ------------------------------------ |
@@ -20,7 +20,7 @@ Cette callback ne retourne rien, mais doit retourner quelque chose. Autrement di
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[128];
@@ -30,13 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 
-Cette callback n'est pas appelée en cas de chute d'une moto ou si le joueur est sorti du véhicule par un autre moyen que la touche F, par exemple avec SetPlayerPos.
-
-Il faudra utiliser [OnPlayerStateChange](OnPlayerStateChange) et vérifier si l'ancien état du joueur est `PLAYER_STATE_DRIVER` ou `PLAYER_STATE_PASSENGER` et que son nouvel état est `PLAYER_STATE_ONFOOT`.
+- Cette callback n'est pas appelée en cas de chute d'une moto ou si le joueur est sorti du véhicule par un autre moyen que la touche F, par exemple avec SetPlayerPos.
+- Il faudra utiliser [OnPlayerStateChange](OnPlayerStateChange) et vérifier si l'ancien état du joueur est `PLAYER_STATE_DRIVER` ou `PLAYER_STATE_PASSENGER` et que son nouvel état est `PLAYER_STATE_ONFOOT`.
 
 :::
 

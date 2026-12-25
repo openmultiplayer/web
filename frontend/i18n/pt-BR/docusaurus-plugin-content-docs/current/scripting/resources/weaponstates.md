@@ -2,6 +2,7 @@
 title: Estados de Arma
 sidebar_label: Estados de Arma
 description: Constantes de estado de arma.
+tags: ["weapon"]
 ---
 
 Os seguintes estados de arma estão disponíveis e são usados pela função [GetPlayerWeaponState](../functions/GetPlayerWeaponState):

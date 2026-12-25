@@ -25,7 +25,7 @@ The ID of the targeted actor, or INVALID_ACTOR_ID if none.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new actorid = GetPlayerTargetActor(playerid);
@@ -37,11 +37,12 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Does not work for joypads/controllers, and after a certain distance. Does not work for the sniper rifle, as it doesn't lock on to anything and as such can't and won't return a player.
+- Does not work for joypads/controllers, and after a certain distance.
+- Does not work for the sniper rifle, as it doesn't lock on to anything and as such can't and won't return a player.
 
 :::
 

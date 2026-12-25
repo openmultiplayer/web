@@ -9,12 +9,12 @@ tags: ["core", "property"]
 
 Get a specific property from the memory, the string is returned as a packed string!
 
-| Name     | Description                                                                                         |
-| -------- | --------------------------------------------------------------------------------------------------- |
-| id       | The virtual machine to use, you should keep this zero. _(optional=0)_                               |
-| name[]   | The property's name, you should keep this "".                                                       |
-| value    | The property's unique ID, Use the hash-function to calculate it from a string. _(optional=cellmin)_ |
-| string[] | The variable to store the result in, passed by reference.                                           |
+| Name     | Description                                                                                                            |
+| -------- | ---------------------------------------------------------------------------------------------------------------------- |
+| id       | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. _(optional=0)_ |
+| name[]   | The property's name, you should keep this "".                                                                          |
+| value    | The property's unique ID, Use the hash-function to calculate it from a string. _(optional=cellmin)_                    |
+| string[] | The variable to store the result in, passed by reference.                                                              |
 
 ## Returns
 
@@ -22,7 +22,7 @@ The value of a property when the name is passed in; fills in the string argument
 
 ## Examples
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);
@@ -32,11 +32,11 @@ strunpack(value, value, sizeof(value));
 print(value);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-It is recommended to use the PVars/SVars or GVar plugin instead of these natives for being very slow.
+It is recommended to use the [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) or [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) instead of these natives for being very slow.
 
 :::
 

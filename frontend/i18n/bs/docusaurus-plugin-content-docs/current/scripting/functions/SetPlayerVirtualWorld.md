@@ -16,13 +16,13 @@ Postavite virtualni svijet igrača. Mogu vidjeti samo one igrače i vozila koji 
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/world3", true) == 0)
 {
     SetPlayerVirtualWorld(playerid, 3);
@@ -30,11 +30,11 @@ if (strcmp(cmdtext, "/world3", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Zadani virtualni svijet je 0.
+Zadani virtualni svijet je **0**.
 
 :::
 

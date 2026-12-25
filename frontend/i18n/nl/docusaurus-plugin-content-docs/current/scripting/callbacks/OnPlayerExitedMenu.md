@@ -19,7 +19,7 @@ Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, true); // speler weer unfreezen bij verlaten menu

@@ -2,6 +2,7 @@
 title: Сјајно
 sidebar_label: Сјајно
 description: Информна листа корисних алата, библиотека и плугина за SA-MP развој.
+tags: ["community", "resources"]
 ---
 
 ## Алатке

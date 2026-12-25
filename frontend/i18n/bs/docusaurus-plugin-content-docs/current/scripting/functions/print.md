@@ -2,7 +2,7 @@
 title: print
 sidebar_label: print
 description: Ispisuje formatirani niz na konzoli (ne chat u igri) i logovima (log.txt).
-tags: []
+tags: ["console"]
 ---
 
 ## Deskripcija
@@ -30,8 +30,8 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
-public OnGameModeInit( )
+```pawn
+public OnGameModeInit()
 {
     print("Gamemode se pokrenuo.");
     return 1;

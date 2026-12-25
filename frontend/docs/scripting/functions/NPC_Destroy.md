@@ -21,7 +21,7 @@ Returns `true` if the NPC was destroyed successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/destroynpc", true))
@@ -50,11 +50,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- This will remove the NPC from the server completely and the ID becomes invalid after destruction.
+This will remove the NPC from the server completely and the ID becomes invalid after destruction.
 
 :::
 

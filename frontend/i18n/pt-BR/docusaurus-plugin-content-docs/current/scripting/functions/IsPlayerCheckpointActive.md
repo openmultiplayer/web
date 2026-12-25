@@ -18,11 +18,11 @@ Verifique se o jogador tem um ponto de controle visível no momento.
 
 ## Valores de retorno
 
-Retorna **false** se não houver nenhum ponto de verificação mostrado atualmente, caso contrário, retorna **true**
+Retorna **false** se não houver nenhum checkpoint mostrado atualmente, caso contrário, retorna **true**
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCheckpointActive(playerid))
@@ -33,6 +33,6 @@ public OnPlayerSpawn(playerid)
 ```
 ## Funções Relacionadas
 
-- [SetPlayerCheckpoint](SetPlayerCheckpoint): Crie um ponto de verificação para um jogador.
+- [SetPlayerCheckpoint](SetPlayerCheckpoint): Crie um checkpoint para um jogador.
 - [IsPlayerInCheckpoint](IsPlayerInCheckpoint): Verifica se um jogador está em um checkpoint.
-- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): Verifique se o jogador tem atualmente um ponto de verificação de corrida visível.
+- [IsPlayerRaceCheckpointActive](IsPlayerRaceCheckpointActive): Verifique se o jogador tem atualmente um checkpoint de corrida visível.

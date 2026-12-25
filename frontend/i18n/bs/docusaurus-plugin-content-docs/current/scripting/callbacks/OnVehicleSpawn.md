@@ -13,7 +13,7 @@ Ovaj callback je pozvan **samo** kada se vozilo **re**spawnuje! CreateVehicle i 
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada se vozilo respawnuje/ponovo stvori.
+Ovaj callback je pozvan kada se vozilo **re**spawnuje/ponovo stvori.
 
 | Ime       | Deskripcija                            |
 | --------- | -------------------------------------- |
@@ -21,18 +21,18 @@ Ovaj callback je pozvan kada se vozilo respawnuje/ponovo stvori.
 
 ## Returns
 
-1 - Spriječiti će da ostale filterskripte primaju ovaj callback.
+**0** - Spriječiti će da ostale filterskripte primaju ovaj callback.
 
-0 - Ukazuje da će ovaj callback biti proslijeđen do naredne filterskripte.
+**1** - Ukazuje da će ovaj callback biti proslijeđen do naredne filterskripte.
 
 Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vozilo %i se spawnovalo!",vehicleid);
+    printf("Vozilo %i se spawnovalo!", vehicleid);
     return 1;
 }
 ```

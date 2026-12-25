@@ -2,12 +2,12 @@
 title: SetPlayerCameraLookAt
 sidebar_label: SetPlayerCameraLookAt
 description: Postavi smjer u kojem će gledati kamera igrača.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## Deskripcija
 
-Postavi smjer u kojem će gledati kamera igrača. Generalno namijenjeno korištenju u kombinaciji s SetPlayerCameraPos.
+Postavi smjer u kojem će gledati kamera igrača. Generalno namijenjeno korištenju u kombinaciji s [SetPlayerCameraPos](SetPlayerCameraPos).
 
 | Ime      | Deskripcija                                                                                                                                          |
 | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,22 +19,22 @@ Postavi smjer u kojem će gledati kamera igrača. Generalno namijenjeno korište
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetPlayerCameraPos(playerid, 320.0, 50.0, 170.0);
 SetPlayerCameraLookAt(playerid, 324.34, 54.122, 173.35);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje funkcija kamere izravno nakon omogućavanja režima spectatora ne radi.
+Korištenje funkcija kamere izravno nakon [omogućavanja režima spectatora](TogglePlayerSpectating) ne radi.
 
 :::
 

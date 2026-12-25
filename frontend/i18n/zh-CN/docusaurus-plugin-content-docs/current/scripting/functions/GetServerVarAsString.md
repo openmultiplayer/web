@@ -2,12 +2,12 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: 获取服务器变量的字符串值。
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-此函数自 0.3.7 R2 版本起已弃用，请使用 GetConsoleVarAsString
+此函数自 0.3.7 R2 版本起已弃用，请使用 [GetConsoleVarAsString](GetConsoleVarAsString)
 
 :::
 
@@ -27,7 +27,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,11 +36,11 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-当变量名为 filterscripts 或 plugins 时，此函数仅返回第一个滤镜脚本或插件的名称。这是一个已知缺陷。
+当变量名为 _filterscripts_ 或 _plugins_ 时，此函数仅返回第一个滤镜脚本或插件的名称。这是一个已知缺陷。
 
 :::
 
@@ -52,7 +52,7 @@ public OnGameModeInit()
 
 :::warning
 
-在非字符串类型变量（整型/布尔型/浮点型）或不存在变量上使用此函数将导致服务器崩溃！这是一个已知缺陷。
+在非**字符串**类型变量（整型/布尔型/浮点型）或**不存在**变量上使用此函数将导致服务器**崩溃**！这是一个已知缺陷。（open.mp 已修复）
 
 :::
 

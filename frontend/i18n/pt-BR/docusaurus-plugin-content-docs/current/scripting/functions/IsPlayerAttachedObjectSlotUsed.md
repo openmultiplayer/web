@@ -23,7 +23,7 @@ Verifique se um jogador possui um objeto anexado no índice (slot) especificado.
 
 ## Exemplos
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

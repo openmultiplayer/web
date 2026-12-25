@@ -18,11 +18,11 @@ Essa callback é chamada quando um jogador sai de uma Garagem de Personalizaçã
 
 ## Retornos
 
-Sempre é chamada primeiro no Gamemode então retornar 0 lá bloqueia Filterscripts de chamarem ela.
+Sempre é chamada primeiro no Gamemode então retornar **0** lá bloqueia Filterscripts de chamarem ela.
 
 ## Exemplos
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,11 +32,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Essa callback não é chamada ao usar ChangeVehicleColor. Estranhamente, não é chamada também ao ir em uma Oficina de Pintura (só Garagens de Personalização).
+- Essa callback não é chamada ao usar [ChangeVehicleColor](../functions/ChangeVehicleColor).
+- Estranhamente, não é chamada também ao ir em uma Oficina de Pintura (só Garagens de Personalização).
 
 Código para conserto: https://pastebin.com/G81da7N1
 
@@ -44,7 +45,7 @@ Código para conserto: https://pastebin.com/G81da7N1
 
 :::warning
 
-Bug(s) Notados: Visualizar certos componentes dentro da Garagem de Personalização podem chamar essa callback sem querer.
+**Bug(s) Notados:** Visualizar certos componentes dentro da Garagem de Personalização podem chamar essa callback sem querer.
 
 :::
 

@@ -21,7 +21,7 @@ Oyunncunun baktığı aktörün ID'si.
 
 ## Örnekler
 
-```c
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -49,7 +49,7 @@ public OnPlayerUpdate(playerid)
         if (!ActorHandsup[playerTargetActor] && playerWeapon >= 22 && playerWeapon <= 42 && keys & KEY_AIM)
         {
             // Aktör ellerini kaldırma animasyonunu uygular.
-            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr",4.1,0,0,0,1,0);
+            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr", 4.1, 0, 0, 0, 1, 0);
 
             // Hedef alınan aktör'ün ellerini kaldırma değişkeni true yani aktif/doğru hale gelir.
             ActorHandsup[playerTargetActor] = true;
@@ -59,12 +59,12 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 
-Bu fonksiyon oyuncunun aktöre bakıp bakmadığı kontrol eder.
-Eğer tam anlamıyla oyuncunun nişan alıp almadığını kontrol etmek için GetPlayerTargetActor fonksiyonunu kullanmanız gerekir.
+Bu fonksiyon oyuncunun aktöre **bakıp** bakmadığı kontrol eder.
+Eğer tam anlamıyla oyuncunun **nişan alıp almadığını** kontrol etmek için GetPlayerTargetActor fonksiyonunu kullanmanız gerekir.
 
 :::
 

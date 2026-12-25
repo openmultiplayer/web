@@ -22,7 +22,7 @@ Retorna `true` se NPC foi interrompido com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcstopnode", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O NPC irá parar em sua posição atual no nó
 - Se NPC não estiver reproduzindo um nó, esta função retorna `false`

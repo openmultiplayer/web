@@ -19,7 +19,7 @@ The amount of money the player has.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
    new string[32];

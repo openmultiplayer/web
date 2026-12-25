@@ -2,7 +2,7 @@
 title: BanEx
 sidebar_label: BanEx
 description: 封禁玩家并指定原因。
-tags: ["玩家", "管理"]
+tags: ["player", "administration"]
 ---
 
 ## 描述
@@ -18,18 +18,18 @@ tags: ["玩家", "管理"]
 
 此函数不返回特定值。
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-在 BanEx()之前立即执行的操作（如使用[SendClientMessage](SendClientMessage)发送消息）将无法送达玩家。必须使用定时器延迟封禁操作。
+在 BanEx之前立即执行的操作（如使用[SendClientMessage](SendClientMessage)发送消息）将无法送达玩家。必须使用定时器延迟封禁操作。
 
 :::
 
 ## 示例
 
-```c
-public OnPlayerCommandText( playerid, cmdtext[] )
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
     {
@@ -42,7 +42,9 @@ public OnPlayerCommandText( playerid, cmdtext[] )
 
 <br />
 
-```c
+以下代码片段展示了在玩家被封禁前向其显示消息的一种方法：
+
+```pawn
 // 为了在连接关闭前显示消息（如封禁原因）
 // 必须使用定时器延迟操作。延迟仅需数毫秒，
 // 本示例使用1秒确保可靠性
@@ -74,5 +76,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [Ban](Ban): 永久封禁玩家
+- [Ban](Ban): 封禁指定玩家
 - [Kick](Kick): 踢出服务器

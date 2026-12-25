@@ -23,7 +23,7 @@ This function always returns true.
 
 ## Examples
 
-```c
+```pawn
 new Float:x, Float:y;
 GetMenuPos(menuid, x, y);
 ```

@@ -2,12 +2,12 @@
 title: SetPlayerInterior
 sidebar_label: SetPlayerInterior
 description: 设置玩家的室内场景。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-设置玩家的室内场景。当前已知室内场景及其坐标的完整列表可在此处查看。
+设置玩家的室内场景。当前已知室内场景及其坐标的完整列表可在[此处](../resources/interiorids)查看。
 
 | 参数       | 说明                                        |
 | ---------- | ------------------------------------------- |
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 // 将玩家设为默认室内场景（室外）
 SetPlayerInterior(playerid, 0);
 ```
@@ -30,9 +30,9 @@ SetPlayerInterior(playerid, 0);
 ## 相关函数
 
 - [GetPlayerInterior](GetPlayerInterior): 获取玩家当前室内场景
-- [LinkVehicleToInterior](LinkVehicleToInterior): 设置车辆关联的室内场景
-- [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): 玩家切换室内场景时触发
+- [LinkVehicleToInterior](LinkVehicleToInterior): 更改载具显示所在的室内场景
+- [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): 当玩家切换室内场景时触发
 
 ## 相关资源
 
-- [场景 ID 列表](../resources/interiorids)
+- [室内ID](../resources/interiorids)

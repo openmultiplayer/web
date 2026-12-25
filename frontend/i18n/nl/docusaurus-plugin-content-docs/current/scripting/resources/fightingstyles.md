@@ -1,6 +1,7 @@
 ---
 title: "Vechtstijlen"
 sidebar_label: "Vechtstijlen"
+tags: ["player", "fighting"]
 ---
 
 :::info

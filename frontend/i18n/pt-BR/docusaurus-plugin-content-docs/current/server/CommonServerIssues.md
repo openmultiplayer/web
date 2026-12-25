@@ -1,6 +1,7 @@
 ---
 title: Problemas Comuns do Servidor
 sidebar_label: Problemas Comuns do Servidor
+tags: ["server", "troubleshooting"]
 ---
 
 ## Servidor trava instantaneamente ao ser iniciado

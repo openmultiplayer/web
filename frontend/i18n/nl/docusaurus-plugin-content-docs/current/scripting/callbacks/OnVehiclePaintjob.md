@@ -21,7 +21,7 @@ Wordt altijd als eerste aangeroepen in gamemode; return 0 blokkeert andere filte
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
-Deze callback wordt niet aangeroepen door ChangeVehiclePaintjob. Je kunt OnVehicleChangePaintjob van vSync gebruiken om te weten wanneer de speler de paintjob koopt.
+- Deze callback wordt niet aangeroepen door ChangeVehiclePaintjob.
+- Je kunt OnVehicleChangePaintjob van [vSync](https://github.com/Vasily-X/vSync) gebruiken om te weten wanneer de speler de paintjob **koopt**.
 
 :::
 

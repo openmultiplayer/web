@@ -2,7 +2,7 @@
 title: strval
 sidebar_label: strval
 description: Pretvori string u cijeli broj.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -15,11 +15,11 @@ Pretvori string u cijeli broj.
 
 ## Returns
 
-Cjelobrojna vrijednost stringa. '0 ako string nije numerički.
+Cjelobrojna vrijednost stringa. **0** ako string nije numerički.
 
 ## Primjeri
 
-```c
+```pawn
 new string[4] = "250";
 new iValue = strval(string); // iValue je sada '250'
 ```

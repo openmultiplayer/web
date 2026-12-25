@@ -2,7 +2,7 @@
 title: floatmul
 sidebar_label: floatmul
 description: 将两个浮点数相乘。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2.3, Float:Number2 = 3.5; // 声明两个浮点数 Number1(2.3) 和 Number2(3.5)
@@ -30,11 +30,11 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-此函数功能与乘法运算符(\*)重复，建议直接使用运算符。
+此函数功能与乘法运算符(\*)重复，二者并无区别。
 
 :::
 

@@ -18,7 +18,7 @@ Este callback é chamado quando um NPC reaparece.
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCRespawn(npcid)
 {
     printf("[NPC] NPC %d has respawned", npcid);
@@ -37,7 +37,7 @@ public OnNPCRespawn(npcid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado depois que NPC foi respawnado usando `NPC_Respawn`
 - A saúde e a armadura do NPC são restauradas automaticamente durante o reaparecimento

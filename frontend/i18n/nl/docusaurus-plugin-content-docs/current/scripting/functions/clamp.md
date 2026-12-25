@@ -21,7 +21,7 @@ Dwing een waarde binnen een bereik te vallen.
 
 ## Voorbeeld
 
-```c
+```pawn
 printf("The value is: %d", clamp(3, 5, 10)); // 5
 printf("The value is: %d", clamp(7, 5, 10)); // 7
 printf("The value is: %d", clamp(100, 5, 10)); // 10

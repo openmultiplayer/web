@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: This callback is called when a filterscript is unloaded.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Description
@@ -11,7 +11,7 @@ Ang callback na ito ay natatawag kapag ang filterscript ay in-unload sa server.
 
 ## Examples
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

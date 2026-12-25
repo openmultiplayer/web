@@ -9,10 +9,10 @@ tags: ["player", "vehicle"]
 
 Checks if a player is in a specific vehicle.
 
-| Name      | Description                               |
-| --------- | ----------------------------------------- |
-| playerid  | ID of the player.                         |
-| vehicleid | ID of the vehicle. Note: NOT the modelid! |
+| Name      | Description                                   |
+| --------- | --------------------------------------------- |
+| playerid  | ID of the player.                             |
+| vehicleid | ID of the vehicle. **Note:** NOT the modelid! |
 
 ## Returns
 
@@ -22,7 +22,7 @@ Checks if a player is in a specific vehicle.
 
 ## Examples
 
-```c
+```pawn
 new gSpecialCar;
 
 public OnGameModeInit()

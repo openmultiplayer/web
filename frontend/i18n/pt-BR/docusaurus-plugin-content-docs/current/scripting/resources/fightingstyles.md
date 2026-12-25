@@ -1,6 +1,7 @@
 ---
 title: Estilos de Luta
 sidebar_label: Estilos de Luta
+tags: ["player", "fighting"]
 ---
 
 :::info

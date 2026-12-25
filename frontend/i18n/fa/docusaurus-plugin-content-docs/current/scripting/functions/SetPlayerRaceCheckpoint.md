@@ -7,7 +7,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## توضیحات
 
-یک race checkpoint می‌سازه. وقتی پلیر وارد اون می‌شه، callback OnPlayerEnterRaceCheckpoint فراخوانی می‌شه.
+یک race checkpoint می‌سازه. وقتی پلیر وارد اون می‌شه، callback [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint) فراخوانی می‌شه.
 
 | نام           | توضیحات                                                   |
 | ------------- | --------------------------------------------------------- |
@@ -29,13 +29,13 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
 
 مثال دیگه:
 
-```c
+```pawn
 //az race filterscript e Yagu, (c) tosse Yagu
 public SetRaceCheckpoint(playerid, Airrace, target, next)
 {
@@ -58,7 +58,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

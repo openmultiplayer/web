@@ -7,7 +7,7 @@ tags: ["3dtextlabel"]
 
 ## Deskripcija
 
-Obriši 3D text label (kreiran sa Create3DTextLabel).
+Obriši 3D text label (kreiran sa [Create3DTextLabel](Create3DTextLabel)).
 
 | Ime           | Deskripcija                    |
 | ------------- | ------------------------------ |
@@ -15,11 +15,11 @@ Obriši 3D text label (kreiran sa Create3DTextLabel).
 
 ## Returns
 
-1 ako je 3D text label obrisan, uostalom 0.
+**1** ako je 3D text label obrisan, uostalom **0**.
 
 ## Primjeri
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel(...);

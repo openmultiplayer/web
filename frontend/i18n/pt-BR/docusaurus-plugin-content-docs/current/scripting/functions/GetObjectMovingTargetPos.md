@@ -15,9 +15,9 @@ Obtenha a posição alvo do movimento de um objeto.
 | Nome | Descrição |
 | -------------- | ------------------------------------------------------------------------------- |
 | objectid | O ID do objeto do qual obter a posição de destino da movimentação.                        |
-| &Float:targetX | Uma variável flutuante na qual armazenar a coordenada targetX, passada por referência. |
-| &Float:targetY | Uma variável flutuante na qual armazenar a coordenada targetY, passada por referência. |
-| &Float:targetZ | Uma variável flutuante na qual armazenar a coordenada targetZ, passada por referência. |
+| &Float:targetX | Uma variável float na qual armazenar a coordenada targetX, passada por referência. |
+| &Float:targetY | Uma variável float na qual armazenar a coordenada targetY, passada por referência. |
+| &Float:targetZ | Uma variável float na qual armazenar a coordenada targetZ, passada por referência. |
 
 ## Retornos
 
@@ -27,7 +27,7 @@ Obtenha a posição alvo do movimento de um objeto.
 
 ## Exemplos
 
-```c
+```pawn
 new objectid = CreateObject(985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 MoveObject(objectid, 1003.3915, -643.3342, 114.5122,  0.8);
 

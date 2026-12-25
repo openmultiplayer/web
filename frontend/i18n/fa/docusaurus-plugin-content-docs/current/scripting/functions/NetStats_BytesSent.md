@@ -21,8 +21,8 @@ tags: ["network monitoring"]
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/bytes_sent"))
     {

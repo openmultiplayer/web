@@ -21,7 +21,7 @@ The index of the row this item was added to.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -33,7 +33,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
@@ -43,7 +43,10 @@ Crashes when passed an invalid menu ID. (Fixed in open.mp)
 
 :::note
 
-You can only have 12 items per menu (13th goes to the right side of the header of column name (colored), 14th and higher not display at all). You can only use 2 columns (0 and 1). You can only add 8 color codes per one item (`~r~`, `~g~` etc.). Maximum length of menu item is 31 symbols.
+- You can only have 12 items per menu (13th goes to the right side of the header of column name (colored), 14th and higher not display at all).
+- You can only use 2 columns (0 and 1).
+- You can only add 8 color codes per one item (`~r~`, `~g~` etc.).
+- Maximum length of menu item is 31 symbols.
 
 :::
 

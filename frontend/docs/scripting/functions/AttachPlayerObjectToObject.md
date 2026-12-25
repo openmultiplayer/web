@@ -32,14 +32,14 @@ You can use this function to attach player-objects to other player-objects. The 
 
 ## Examples
 
-```c
+```pawn
 new objectid = CreatePlayerObject(...);
 new parentid = CreatePlayerObject(...);
 
 AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

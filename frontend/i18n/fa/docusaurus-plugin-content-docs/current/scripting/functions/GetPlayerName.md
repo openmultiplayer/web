@@ -27,7 +27,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // اسم بازیکنی که وصل شده رو بگیر و پیام join رو برای بقیه بازیکنا نمایش بده
@@ -45,7 +45,7 @@ public OnPlayerConnect(playerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

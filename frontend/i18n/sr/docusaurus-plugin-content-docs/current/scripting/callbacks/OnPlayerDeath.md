@@ -25,7 +25,7 @@ tags: ["player"]
 
 ## Пример
 
-```c
+```pawn
 new PlayerDeaths[MAX_PLAYERS];
 new PlayerKills[MAX_PLAYERS];
 
@@ -34,7 +34,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     SendDeathMessage(killerid, playerid, reason); // Приказује убиство у фееду за убиства.
 
     // Проверите да ли је killerid валидан пре него што било шта урадите са њим.
-    if (killerid != INVALID_PLAYER_ID)
+    if (killerid != INVALID_PLAYER_ID)
     {
         PlayerKills[killerid] ++;
     }
@@ -45,20 +45,20 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 
 - Разлог ће враћати 37 (пламен метак) од било којих извора ватре (нпр. молотов, 18).
 - Разлог ће враћати 51 од било ког оружја које ствара експлозију (нпр. RPG, граната).
-- Не морате да проверавате да ли је killerid валидан пре него што га користите у [SendDeathMessage](../functions/SendDeathMessage). INVALID_PLAYER_ID је валидан killerid ID параметар у тој функцији.
-- Само playerid може да позове ову функцију (добро је знати за анти-фејк смрт).
+- Не морате да проверавате да ли је `killerid` валидан пре него што га користите у [SendDeathMessage](../functions/SendDeathMessage). INVALID_PLAYER_ID је валидан killerid ID параметар у тој функцији.
+- Само `playerid` може да позове ову функцију (добро је знати за анти-фејк смрт).
 
 :::
 
 :::warning
 
-Морате проверити да ли је 'killerid' валидан (не INVALID_PLAYER_ID) пре него што га користите у низу (или било где другде), јер ће то узроковати пад скрипте OnPlayerDeath (не целокупне скрипте). То је зато што је INVALID_PLAYER_ID дефинисан као 65535, а ако низ има само 'MAX_PLAYERS' елемената, нпр. 500, покушавате да приступите индексу који је изнад 499, што је ван опсега.
+Морате проверити да ли је `killerid` валидан (не INVALID_PLAYER_ID) пре него што га користите у низу (или било где другде), јер ће то узроковати пад скрипте OnPlayerDeath (не целокупне скрипте). То је зато што је INVALID_PLAYER_ID дефинисан као 65535, а ако низ има само 'MAX_PLAYERS' елемената, нпр. 500, покушавате да приступите индексу који је изнад 499, што је ван опсега.
 
 :::
 

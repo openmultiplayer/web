@@ -1,13 +1,13 @@
 ---
 title: OnPlayerClickPlayer
 sidebar_label: OnPlayerClickPlayer
-description: 当玩家在记分牌上双击其他玩家时触发此回调
-tags: ["玩家"]
+description: 当玩家在记分牌上双击某个玩家时触发此回调
+tags: ["player"]
 ---
 
 ## 描述
 
-当玩家在记分牌上双击其他玩家时触发此回调。
+当玩家在记分牌上双击某个玩家时触发此回调。
 
 | 参数                | 说明                                                      |
 | ------------------- | --------------------------------------------------------- |
@@ -17,14 +17,14 @@ tags: ["玩家"]
 
 ## 返回值
 
-1 - 阻止其他滤镜脚本接收此回调  
-0 - 允许传递给后续滤镜脚本
+**1** - 阻止其他滤镜脚本接收此回调  
+**0** - 允许传递给后续滤镜脚本
 
 此回调在滤镜脚本中总是优先触发。
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new string[32];
@@ -34,7 +34,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## 注意
+## 值得了解
 
 :::note
 
@@ -45,7 +45,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 
 ## 相关回调
 
-以下回调可能与当前回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerClickTextDraw](OnPlayerClickTextDraw)：当玩家点击文本绘图时触发
 

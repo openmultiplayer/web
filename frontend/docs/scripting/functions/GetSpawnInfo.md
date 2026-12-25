@@ -35,7 +35,7 @@ Return the current spawn data for a player, where they will spawn next.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     SetSpawnInfo(playerid, NO_TEAM, 293, 1139.4786, -1761.3989, 13.5844, 0.0000, WEAPON_SAWEDOFF, 36, WEAPON_UZI, 150, WEAPON_FIST, 0);

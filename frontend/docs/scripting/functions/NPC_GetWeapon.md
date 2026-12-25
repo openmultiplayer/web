@@ -21,7 +21,7 @@ Returns the weapon ID that the NPC is currently holding.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweapon", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns 0 if the NPC has no weapon (fists)
 - Weapon IDs are the same as player weapon IDs

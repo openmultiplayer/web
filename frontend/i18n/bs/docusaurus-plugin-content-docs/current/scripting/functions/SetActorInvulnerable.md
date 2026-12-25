@@ -2,7 +2,7 @@
 title: SetActorInvulnerable
 sidebar_label: SetActorInvulnerable
 description: Uključite/isključite aktorovu neranjivost.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -22,13 +22,13 @@ Uključite/isključite aktorovu neranjivost.
 
 ## Returns
 
-1 - uspješno
+**1** - uspješno
 
-0 - greška (Aktor nije kreiran).
+**0** - greška (Aktor nije kreiran).
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-- Jednom postavljen za neranjivog, aktor ne poziva OnPlayerGiveDamageActor.
+- Jednom postavljen za neranjivog, aktor ne poziva [OnPlayerGiveDamageActor](../callbacks/OnPlayerGiveDamageActor).
 - Igračima će se stanje aktorove neranjivosti promijeniti samo kad im se to ponovno učita.
 
 :::

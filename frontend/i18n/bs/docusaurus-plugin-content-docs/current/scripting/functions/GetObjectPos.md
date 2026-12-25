@@ -2,7 +2,7 @@
 title: GetObjectPos
 sidebar_label: GetObjectPos
 description: Dobij poziciju objekta.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
@@ -18,13 +18,13 @@ Dobij poziciju objekta.
 
 ## Returns
 
-1: Funkcija je uspješno izvršena.
+**1**: Funkcija je uspješno izvršena.
 
-0: Funkcija nije uspjela da se izvrši. Navedeni objekt ne postoji.
+**0**: Funkcija nije uspjela da se izvrši. Navedeni objekt ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetObjectPos(objectid, x, y, z);
 ```

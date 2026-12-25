@@ -19,7 +19,7 @@ Virutalni svijet u kojem se vozilo nalazi.
 
 ## Primjeri
 
-```c
+```pawn
 new
     vehicleWorld = GetVehicleVirtualWorld(vehicleid);
 SetPlayerVirtualWorld(playerid, vehicleWorld);

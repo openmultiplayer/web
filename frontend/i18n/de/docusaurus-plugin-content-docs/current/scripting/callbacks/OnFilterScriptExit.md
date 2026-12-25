@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Wird aufgerufen wenn ein Filterscript deaktiviert wird.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Beschreibung
@@ -11,7 +11,7 @@ Wird aufgerufen wenn ein Filterscript deaktiviert wird. Wird nur im entsprechend
 
 ## Beispiele
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

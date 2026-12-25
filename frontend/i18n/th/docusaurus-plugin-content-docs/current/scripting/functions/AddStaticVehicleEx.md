@@ -25,15 +25,15 @@ Adds a 'static' vehicle (models are pre-loaded for players)to the gamemode. Diff
 
 The vehicle ID of the vehicle created (1 - MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) if vehicle was not created (vehicle limit reached or invalid vehicle model ID passed).
+**INVALID_VEHICLE_ID (65535)** if vehicle was not created (vehicle limit reached or invalid vehicle model ID passed).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Add a Hydra (520) to the game that will respawn 15 seconds after being left
-    AddStaticVehicleEx (520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
+    AddStaticVehicleEx(520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
 
     return 1;
 }

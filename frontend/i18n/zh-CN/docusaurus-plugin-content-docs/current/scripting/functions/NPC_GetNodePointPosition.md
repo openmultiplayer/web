@@ -2,21 +2,21 @@
 title: NPC_GetNodePointPosition
 sidebar_label: NPC_GetNodePointPosition
 description: 获取 NPC 节点中当前点的位置。
-tags: ["npc", "节点", "导航", "位置"]
+tags: ["npc", "node", "navigation", "position"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 获取 NPC 节点中当前点的位置。
 
-| 参数   | 说明                  |
-| ------ | --------------------- |
-| nodeid | 节点的 ID             |
-| &x     | 用于存储 X 坐标的变量 |
-| &y     | 用于存储 Y 坐标的变量 |
-| &z     | 用于存储 Z 坐标的变量 |
+| 参数     | 说明                  |
+| -------- | --------------------- |
+| nodeid   | 节点的 ID             |
+| &Float:x | 用于存储 X 坐标的变量 |
+| &Float:y | 用于存储 Y 坐标的变量 |
+| &Float:z | 用于存储 Z 坐标的变量 |
 
 ## 返回值
 
@@ -24,7 +24,7 @@ tags: ["npc", "节点", "导航", "位置"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checknodepointpos ", true, 19))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 必须首先使用 `NPC_OpenNode` 打开节点
 - 在获取位置前必须使用 `NPC_SetNodePoint` 设置一个点
@@ -55,11 +55,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_OpenNode](NPC_OpenNode): 打开节点以供使用
+- [NPC_OpenNode](NPC_OpenNode): 打开节点供使用
 - [NPC_SetNodePoint](NPC_SetNodePoint): 设置当前节点点
 - [NPC_GetNodePointCount](NPC_GetNodePointCount): 获取点的数量
-- [NPC_PlayNode](NPC_PlayNode): 使 NPC 播放节点
+- [NPC_PlayNode](NPC_PlayNode): 让 NPC 播放节点
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): NPC 完成节点点时调用
+- [OnNPCFinishNodePoint](../callbacks/OnNPCFinishNodePoint): 当 NPC 到达节点中的特定点时调用

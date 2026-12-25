@@ -19,17 +19,17 @@ Vraća rotaciju vozila na svim osama kao kvaternion.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeno vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeno vozilo ne postoji.
 
 Rotacija vozila pohranjena je u navedenim varijablama.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ne postoji 'set' varijacija ove funkcije; ne možete podesiti rotaciju vozila (osim Z ugla).
+Ne postoji 'set' varijacija ove funkcije; ne možete podesiti rotaciju vozila (osim [Z ugla](SetVehicleZAngle)).
 
 :::
 

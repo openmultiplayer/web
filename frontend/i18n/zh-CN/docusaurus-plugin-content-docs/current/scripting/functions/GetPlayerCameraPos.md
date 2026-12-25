@@ -2,7 +2,7 @@
 title: GetPlayerCameraPos
 sidebar_label: GetPlayerCameraPos
 description: 获取玩家视角的三维坐标位置
-tags: ["玩家", "视角"]
+tags: ["player", "camera"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["玩家", "视角"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -33,17 +33,17 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-玩家视角坐标每秒仅更新一次（瞄准状态除外）。如需依赖视角坐标进行操作，建议设置 1 秒间隔的定时器
+玩家视角坐标每秒仅更新一次（**瞄准状态除外**）。如需依赖视角坐标进行操作，建议设置 1 秒间隔的定时器
 
 :::
 
 ## 相关函数
 
-- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角位置
+- [SetPlayerCameraPos](SetPlayerCameraPos): 设置玩家视角的位置
 - [GetPlayerCameraZoom](GetPlayerCameraZoom): 获取玩家视角缩放级别
 - [GetPlayerCameraAspectRatio](GetPlayerCameraAspectRatio): 获取玩家视角宽高比
 - [GetPlayerCameraMode](GetPlayerCameraMode): 获取玩家视角模式

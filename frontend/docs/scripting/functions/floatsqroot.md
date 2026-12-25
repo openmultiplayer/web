@@ -7,7 +7,7 @@ tags: ["math", "floating-point"]
 
 ## Description
 
-Calculates the square root of given value.
+Calculates the [square root](https://en.wikipedia.org/wiki/Square_root) of given value.
 
 | Name        | Description                                |
 | ----------- | ------------------------------------------ |
@@ -19,11 +19,11 @@ The square root of the input value, as a float.
 
 ## Examples
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // Returns 5.0, because 5x5 = 25
 ```
 
-## Notes
+## Good to know
 
 :::note
 

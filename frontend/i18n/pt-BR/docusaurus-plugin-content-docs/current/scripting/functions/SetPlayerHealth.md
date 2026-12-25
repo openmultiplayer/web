@@ -23,7 +23,7 @@ Defina a saúde de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/heal", cmdtext, true))
@@ -41,12 +41,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
 - Se a saúde de um jogador estiver definida como 0.0 ou um valor negativo, ele morrerá instantaneamente.
-- Se a saúde de um jogador estiver abaixo de 10.0 ou acima de 98303.0, sua barra de saúde piscará.
+- Se a saúde de um jogador estiver abaixo de 10.0 ou acima de 32768.0, sua barra de saúde piscará.
 
 :::
 

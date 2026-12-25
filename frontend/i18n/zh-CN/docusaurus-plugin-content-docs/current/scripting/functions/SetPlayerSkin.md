@@ -2,7 +2,7 @@
 title: SetPlayerSkin
 sidebar_label: SetPlayerSkin
 description: 设置玩家的皮肤（角色模型）。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/fireman", true) == 0)
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 SetPlayerSkinFix(playerid, skinid)
 {
     if (!IsPlayerConnected(playerid))
@@ -76,7 +76,7 @@ SetPlayerSkinFix(playerid, skinid)
         SetPlayerFacingAngle(playerid, tmpPos[3]);
         TogglePlayerControllable(playerid, true); // 必须解除控制，防止上下车动画导致冻结
         tmp = SetPlayerSkin(playerid, skinid);
-        PutPlayerInVehicle(playerid, vehicleid, (seatid == 128) ? 0 : seatid);
+        PutPlayerInVehicle(playerid, vehicleid, (seatid == 128) ? 0 : seatid);
         return tmp;
     }
     else
@@ -86,23 +86,23 @@ SetPlayerSkinFix(playerid, skinid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-已知问题：
+**已知问题**：
 
-- 当玩家处于下蹲、车辆内或特定动画状态时切换皮肤会导致角色冻结/异常，可通过[TogglePlayerControllable](TogglePlayerControllable)解除使用[GetPlayerSpecialAction](GetPlayerSpecialAction)检测 SPECIAL_ACTION_DUCK 状态可判断玩家是否下蹲
-- 玩家在车辆内切换皮肤可能导致周围玩家客户端崩溃
-- 玩家死亡时切换皮肤可能引发周围玩家崩溃
+- 当玩家处于下蹲、[载具内](IsPlayerInAnyVehicle)或[特定动画状态](GetPlayerAnimationIndex)时切换皮肤会导致角色冻结/异常，可通过[TogglePlayerControllable](TogglePlayerControllable)解除使用[GetPlayerSpecialAction](GetPlayerSpecialAction)检测 SPECIAL_ACTION_DUCK 状态可判断玩家是否下蹲
+- 玩家在载具内，或正在进入/离开载具时切换皮肤，可能导致周围玩家崩溃。
+- 玩家[死亡](../callbacks/OnPlayerDeath)时切换皮肤可能引发周围玩家崩溃
 - 会中断自行车乘坐状态
 
 :::
 
 ## 相关函数
 
-- [GetPlayerSkin](GetPlayerSkin): 获取玩家当前皮肤
-- [SetSpawnInfo](SetSpawnInfo): 设置玩家重生信息
+- [GetPlayerSkin](GetPlayerSkin): 获取玩家当前皮肤 ID
+- [SetSpawnInfo](SetSpawnInfo): 设置玩家生成信息
 
 ## 相关资源
 

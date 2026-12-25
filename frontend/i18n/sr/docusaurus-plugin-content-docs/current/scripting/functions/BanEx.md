@@ -18,19 +18,19 @@ tags: ["player", "administration"]
 
 Ова функција не враћа никакву специфичну вредност.
 
-## Белешке
+## Добро је знати
 
 :::warning
 
-Свака акција одмах пре BanEx(), као што је слање порука са [SendClientMessage](SendClientMessage), неће доћи до играча. Мора се поставити
+Свака акција одмах пре BanEx, као што је слање порука са [SendClientMessage](SendClientMessage), неће доћи до играча. Мора се поставити
 тајмер да би се направио временски размак бан-у.
 
 :::
 
 ## Примери
 
-```c
-public OnPlayerCommandText( playerid, cmdtext[] )
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/banme", true))
     {
@@ -41,7 +41,7 @@ public OnPlayerCommandText( playerid, cmdtext[] )
 }
 ```
 
-```c
+```pawn
 // Да би приказали поруку ( разлог ) играчу пре него што га избаци са сервера
 // морамо користити тајмер да би направили размак. Овај размак мора бити само пар милисекунди,
 // али овај пример користи пуну секунду чисто да би били сигурни.

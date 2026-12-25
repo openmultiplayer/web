@@ -10,12 +10,12 @@ tags: ["core", "property"]
 
 Obtenha uma propriedade específica da memória, a string é retornada como uma string compactada!
 
-| Nome | Descrição |
-| -------- | --------------------------------------------------------------------------------------------------- |
-| id | A máquina virtual a ser usada, você deve manter este zero. _(opcional=0)_ |
-| name[] | O nome da propriedade, você deve manter este "".                                                       |
-| valor | O ID exclusivo da propriedade. Use a função hash para calculá-lo a partir de uma string. _(opcional=célulamin)_ |
-| string[] | A variável para armazenar o resultado, passada por referência.                                           |
+| Nome     | Descrição                                                                                                                  |
+| -------- | -------------------------------------------------------------------------------------------------------------------------- |
+| id       | A [máquina virtual](https://en.wikipedia.org/wiki/Virtual_machine) a ser usada, você deve manter este zero. _(opcional=0)_ |
+| name[]   | O nome da propriedade, você deve manter este "".                                                                           |
+| value    | O ID exclusivo da propriedade. Use a função hash para calculá-lo a partir de uma string. _(opcional=cellmin)_              |
+| string[] | A variável para armazenar o resultado, passada por referência.                                                             |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ O valor de uma propriedade quando o nome é passado; preenche o argumento string
 
 ## Exemplos
 
-```c
+```pawn
 new value[16];
 
 getproperty(0, "", 123984334, value);
@@ -32,11 +32,11 @@ strunpack(value, value, sizeof(value));
 
 print(value);
 ```
-## Notas
+## Bom saber
 
 :::tip
 
-Recomenda-se utilizar o plugin PVars/SVars ou GVar no lugar desses nativos por serem muito lentos.
+Recomenda-se utilizar PVars/SVars ou o [plugin GVar](https://github.com/samp-incognito/samp-gvar-plugin) no lugar desses nativos por serem muito lentos.
 
 :::
 

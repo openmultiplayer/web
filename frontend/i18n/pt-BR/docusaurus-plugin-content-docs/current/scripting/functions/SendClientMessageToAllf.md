@@ -2,7 +2,7 @@
 title: SendClientMessageToAllf
 sidebar_label: SendClientMessageToAllf
 description: "Exibe uma mensagem formatada no chat para todos os jogadores."
-tags: []
+tags: ["player", "chat"]
 ---
 
 
@@ -32,7 +32,7 @@ Esta função sempre retorna true (1).
 
 ## Exemplos
 
-```c
+```pawn
 #define HELLO_WORLD "Hello World"
 
 public OnPlayerCommandText(playerid, cmdtext[])

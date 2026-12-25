@@ -35,7 +35,7 @@ Always returns true.
 
 ## Examples
 
-```c
+```pawn
 new
 	modelid,
 	bone,

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Retrieves a player's current special action.
+Retrieves a player's current [special action](../resources/specialactions).
 
 | Name     | Description                                        |
 | -------- | -------------------------------------------------- |
@@ -19,7 +19,7 @@ The special action of the player (see: [Special Actions](../resources/specialact
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Ban players if they have a jetpack

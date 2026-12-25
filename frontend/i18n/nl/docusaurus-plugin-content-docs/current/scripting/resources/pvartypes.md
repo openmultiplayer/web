@@ -1,6 +1,7 @@
 ---
 title: "PVar‑typen"
 sidebar_label: "PVar‑typen"
+tags: ["player variable", "pvar"]
 ---
 
 :::info

@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // تنظیم بازیکن به داخلی پیش‌فرض (بیرون)
 SetPlayerInterior(playerid, 0);
 ```

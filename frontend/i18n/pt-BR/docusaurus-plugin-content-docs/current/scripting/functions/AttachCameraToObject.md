@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: Você pode usar esta função para anexar a câmera do jogador a objetos.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Descrição
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Você precisa criar o objeto primeiro, antes de tentar conectar uma câmera do jogador.
+Você precisa [criar](CreateObject) o objeto primeiro, antes de tentar conectar uma câmera do jogador.
 
 :::
 

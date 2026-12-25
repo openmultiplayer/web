@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: Bu geri çağırma bir filterscript çalıştırıldığında tetiklenir (yüklendiğinde).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Açıklama
@@ -11,7 +11,7 @@ Bu geri çağırma bir filterscript çalıştırıldığında tetiklenir (yükle
 
 ## Örnek
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

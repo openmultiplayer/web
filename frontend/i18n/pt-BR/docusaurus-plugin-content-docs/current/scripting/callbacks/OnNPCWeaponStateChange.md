@@ -20,7 +20,7 @@ Este callback é chamado quando o estado da arma de um NPC muda (por exemplo, re
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCWeaponStateChange(npcid, newState, oldState)
 {
     static weaponStates[5][64] = {
@@ -46,7 +46,7 @@ public OnNPCWeaponStateChange(npcid, newState, oldState)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é acionado automaticamente com base na contagem de munição e nas ações da arma de NPC
 - Os estados da arma incluem: sem balas, recarregando, mais balas, última bala, desconhecido
@@ -58,7 +58,7 @@ As funções a seguir podem ser úteis, pois estão relacionadas a esse callback
 - [NPC_GetWeaponState](../functions/NPC_GetWeaponState): Obtenha o estado atual da arma de NPC
 - [NPC_GetAmmo](../functions/NPC_GetAmmo): Obtenha a contagem de munição de NPC
 - [NPC_SetAmmo](../functions/NPC_SetAmmo): Defina a contagem de munição de NPC
-- [NPC_GetAmmoInClip](../functions/NPC_GetAmmoInClip): Obtenha munição no clipe atual
+- [NPC_GetAmmoInClip](../functions/NPC_GetAmmoInClip): Obtenha munição no pente atual
 - [NPC_EnableReloading](../functions/NPC_EnableReloading): Ativar/desativar recarga automática
 
 ## Callbacks Relacionadas

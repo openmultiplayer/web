@@ -2,7 +2,7 @@
 title: ToggleChatTextReplacement
 sidebar_label: ToggleChatTextReplacement
 description: Toggles the chat input filter.
-tags: []
+tags: ["chat"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -23,7 +23,7 @@ This function does not return any specific value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ToggleChatTextReplacement(false);
@@ -31,7 +31,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

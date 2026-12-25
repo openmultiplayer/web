@@ -2,7 +2,7 @@
 title: "Netwerkstatistieken"
 sidebar_label: "Netwerkstatistieken"
 description: Info zichtbaar met F5 wanneer je verbonden bent met een server.
-tags: []
+tags: ["network monitoring"]
 ---
 
 | Gegeven                           | Omschrijving                                                                              |

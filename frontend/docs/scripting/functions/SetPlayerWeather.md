@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Set a player's weather.
+Set a player's [weather](../resources/weatherid).
 
 | Name     | Description                                   |
 | -------- | --------------------------------------------- |
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/storm", true))
@@ -32,12 +32,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
 - If [TogglePlayerClock](TogglePlayerClock) is enabled, weather will slowly change over time, instead of changing instantly.
-- There are only valid 21 weather IDs in the game (0 - 20), however the game does not have any form of range check.
+- There are only valid 23 weather IDs in the game (0 - 22), however the game does not have any form of range check.
 
 :::
 

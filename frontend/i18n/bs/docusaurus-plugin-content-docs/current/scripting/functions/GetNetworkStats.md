@@ -2,7 +2,7 @@
 title: GetNetworkStats
 sidebar_label: GetNetworkStats
 description: Funkcija koja dobiva mrežne statistike servera i pohranjuje ih u string (niz).
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -16,16 +16,16 @@ Funkcija koja dobiva mrežne statistike servera i pohranjuje ih u string (niz).
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1.
+Ova funkcija uvijek returna (vraća) **1**.
 
 ## Primjeri
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/netstats"))
     {
-        new stats[400+1];
+        new stats[400 + 1];
         GetNetworkStats(stats, sizeof(stats)); // funkcija pomoću koje dobivamo mrežne statistike servera
         ShowPlayerDialog(playerid, 0, DIALOG_STYLE_MSGBOX, "Server Network Stats", stats, "Close", "");
     }

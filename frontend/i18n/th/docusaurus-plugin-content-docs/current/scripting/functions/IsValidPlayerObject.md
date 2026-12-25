@@ -2,7 +2,7 @@
 title: IsValidPlayerObject
 sidebar_label: IsValidPlayerObject
 description: Checks if the given object ID is valid for the given player.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -16,11 +16,11 @@ Checks if the given object ID is valid for the given player.
 
 ## ส่งคืน
 
-1 if the object exists, 0 if not.
+**1** if the object exists, **0** if not.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Check if an object is valid (exists) before we delete it
 if (IsValidPlayerObject(playerid, objectid))
 {

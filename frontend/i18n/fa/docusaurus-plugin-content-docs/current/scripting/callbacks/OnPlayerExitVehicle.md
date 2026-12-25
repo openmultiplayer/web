@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## توضیحات
 
-این کالبک زمانی فراخوانده می‌شود که یک بازیکن شروع به خروج از وسیله نقلیه کند.
+این کالبک زمانی فراخوانده می‌شود که یک بازیکن **شروع** به خروج از وسیله نقلیه کند.
 
 | نام       | توضیحات                                           |
 | --------- | ------------------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[64];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 
-اگر بازیکن از موتورسیکلت بیفتد یا به وسایل دیگری مثل استفاده از [SetPlayerPos](../functions/SetPlayerPos) از وسیله نقلیه حذف شود، فراخوانده نمی‌شود. باید از [OnPlayerStateChange](OnPlayerStateChange) استفاده کنید و بررسی کنید که آیا وضعیت قبلی آن‌ها `PLAYER_STATE_DRIVER` یا `PLAYER_STATE_PASSENGER` و وضعیت جدید آن‌ها `PLAYER_STATE_ONFOOT` است.
+- اگر بازیکن از موتورسیکلت بیفتد یا به وسایل دیگری مثل استفاده از [SetPlayerPos](../functions/SetPlayerPos) از وسیله نقلیه حذف شود، فراخوانده نمی‌شود.
+- باید از [OnPlayerStateChange](OnPlayerStateChange) استفاده کنید و بررسی کنید که آیا وضعیت قبلی آن‌ها `PLAYER_STATE_DRIVER` یا `PLAYER_STATE_PASSENGER` و وضعیت جدید آن‌ها `PLAYER_STATE_ONFOOT` است.
 
 :::
 

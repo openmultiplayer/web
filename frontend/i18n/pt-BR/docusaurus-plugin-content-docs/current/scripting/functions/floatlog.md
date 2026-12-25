@@ -1,14 +1,14 @@
 ---
 title: floatlog
 sidebar_label: floatlog
-description: "Esta função permite obter o logaritmo de um valor flutuante."
+description: "Esta função permite obter o logaritmo de um valor float."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-Esta função permite obter o logaritmo de um valor flutuante.
+Esta função permite obter o [logaritmo](https://en.wikipedia.org/wiki/Logarithm) de um valor float.
 
 | Nome        | Descrição                          |
 | ----------- | ---------------------------------- |
@@ -17,11 +17,11 @@ Esta função permite obter o logaritmo de um valor flutuante.
 
 ## Retornos
 
-O logaritmo como um valor flutuante.
+O logaritmo como um valor float.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("The logarithm of 15.0 with the base 10.0 is %.1f", floatlog(15.0, 10.0));

@@ -14,19 +14,19 @@ Este callback se llama cada vez que un cliente/jugador actualiza su estado con e
 
 ## Devoluciones
 
-0 - El nuevo estado del jugador, no sera transmitido al resto de los jugadores.
+**0** - El nuevo estado del jugador, no sera transmitido al resto de los jugadores.
 
-1 - El nuevo estado del jugador, sera transmitido normalmente al resto de los jugadores.
+**1** - El nuevo estado del jugador, sera transmitido normalmente al resto de los jugadores.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Devuelve el arma en mano actual del jugador
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Si cambió de arma desde la última actualización
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Si cambió de arma desde la última actualización
     {
         // Vamos a llamar un callback nombrado OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
@@ -50,17 +50,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // La salud del jugador cambió desde la última actualización con el servidor, así que obviamente eso es lo actualizado.
-        // Hagamos mas comprobaciones para ver si aumentó o disminuyó de salud, anti-health cheat? ;)
+        // La salud del jugador cambió desde la última actualización con el servidor, así que obviamente eso es lo actualizado
+        // Hagamos mas comprobaciones para ver si aumentó o disminuyó de salud
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -76,7 +76,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notes
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

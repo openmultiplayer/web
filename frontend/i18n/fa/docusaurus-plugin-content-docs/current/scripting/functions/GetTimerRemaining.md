@@ -23,7 +23,7 @@ interval باقی‌مونده timer رو به millisecond برمی‌گردون
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

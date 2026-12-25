@@ -1,27 +1,27 @@
 ---
 title: GetVehicleNumberPlate
 sidebar_label: GetVehicleNumberPlate
-description: 获取车辆的牌照号码。
-tags: ["车辆"]
+description: 获取载具的牌照号码。
+tags: ["vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-获取车辆的牌照号码。
+获取载具的牌照号码。
 
 ## 参数
 
 | 参数                 | 说明                                 |
 | -------------------- | ------------------------------------ |
-| vehicleid            | 车辆 ID                              |
+| vehicleid            | 载具 ID                              |
 | plate[]              | 用于存储车牌号的数组，通过引用传递。 |
 | len = sizeof (plate) | 应当存储的车牌字符长度。             |
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new vehicleid = CreateVehicle(560, 2096.1917, -1328.5150, 25.1059, 0.0000, 6, 0, 100);
@@ -36,4 +36,4 @@ public OnGameModeInit()
 
 ## 相关函数
 
-- [SetVehicleNumberPlate](SetVehicleNumberPlate): 设置车辆牌照
+- [SetVehicleNumberPlate](SetVehicleNumberPlate): 设置载具牌照

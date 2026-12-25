@@ -1,7 +1,7 @@
 ---
 title: OnPlayerRequestSpawn
 description: Se llama cuando un jugador intenta spawnear vía selección de clase ya sea presionando SHIFT o clickeando el botón 'Spawn'.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descripción
@@ -24,7 +24,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -36,13 +36,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 
 :::tip
 
-Para prevenir a los jugadores de spawnear con ciertas clases, la última clase vista debe ser guardada en una variable en OnPlayerRequestClass.
+Para prevenir a los jugadores de spawnear con ciertas clases, la última clase vista debe ser guardada en una variable en [OnPlayerRequestClass](OnPlayerRequestClass).
 
 :::
 

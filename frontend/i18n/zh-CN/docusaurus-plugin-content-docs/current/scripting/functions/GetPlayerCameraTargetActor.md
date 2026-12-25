@@ -2,10 +2,10 @@
 title: GetPlayerCameraTargetActor
 sidebar_label: GetPlayerCameraTargetActor
 description: 允许你获取玩家当前正在注视的演员（若有）的ID。
-tags: ["玩家", "视角", "演员"]
+tags: ["player", "camera", "actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -17,11 +17,13 @@ tags: ["玩家", "视角", "演员"]
 
 ## 返回值
 
-玩家正在注视的演员 ID（若无可视演员则返回 INVALID_ACTOR_ID）
+玩家正在注视的演员 ID
 
 ## 示例代码
 
-```c
+演员被瞄准时会播放「举手」动画：
+
+```pawn
 new bool:ActorHandsup[MAX_ACTORS];
 
 public OnPlayerConnect(playerid)
@@ -35,7 +37,7 @@ public OnPlayerUpdate(playerid)
     // 检测玩家当前注视的演员（若有）
     new playerTargetActor = GetPlayerCameraTargetActor(playerid);
 
-    if (playerTargetActor != INVALID_ACTOR_ID)
+    if (playerTargetActor != INVALID_ACTOR_ID)
     {
         // 获取玩家当前武器以检测是否持械
         new playerWeapon = GetPlayerWeapon(playerid);
@@ -48,7 +50,7 @@ public OnPlayerUpdate(playerid)
         if (!ActorHandsup[playerTargetActor] && playerWeapon >= 22 && playerWeapon <= 42 && keys & KEY_AIM)
         {
             // 应用举手动画
-            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr",4.1,0,0,0,1,0);
+            ApplyActorAnimation(playerTargetActor, "SHOP", "SHP_HandsUp_Scr", 4.1, 0, 0, 0, 1, 0);
 
             // 标记演员已举手状态
             ActorHandsup[playerTargetActor] = true;
@@ -58,11 +60,11 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::tip
 
-此函数仅返回玩家视角方向上的演员 ID，如需检测玩家是否正在瞄准该演员，请使用[GetPlayerTargetActor](GetPlayerTargetActor)
+此函数仅返回玩家**视角方向**上的演员 ID，如需检测玩家是否正在**瞄准**该演员，请使用[GetPlayerTargetActor](GetPlayerTargetActor)
 
 :::
 
@@ -76,6 +78,6 @@ public OnPlayerUpdate(playerid)
 
 - [GetPlayerTargetActor](GetPlayerTargetActor): 获取指定玩家正在瞄准的演员 ID
 - [GetPlayerCameraTargetPlayer](GetPlayerCameraTargetPlayer): 获取玩家当前注视的玩家 ID
-- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的车辆 ID
+- [GetPlayerCameraTargetVehicle](GetPlayerCameraTargetVehicle): 获取玩家当前注视的载具 ID
 - [GetPlayerCameraTargetObject](GetPlayerCameraTargetObject): 获取玩家当前注视的物体 ID
 - [GetPlayerCameraFrontVector](GetPlayerCameraFrontVector): 获取玩家视角前向向量

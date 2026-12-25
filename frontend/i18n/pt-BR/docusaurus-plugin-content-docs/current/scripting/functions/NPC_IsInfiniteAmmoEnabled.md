@@ -22,7 +22,7 @@ Retorna `true` se a munição infinita estiver habilitada, caso contrário, `fal
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkinfiniteammo", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Munição infinita evita que o NPC fique sem munição
 - A contagem de munição ainda pode diminuir, mas a funcionalidade da arma permanece
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_EnableInfiniteAmmo](NPC_EnableInfiniteAmmo): Ativar/desativar munição infinita
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha munição NPC
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição NPC
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição de um NPC
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma NPC
 
 ## Callbacks Relacionadas

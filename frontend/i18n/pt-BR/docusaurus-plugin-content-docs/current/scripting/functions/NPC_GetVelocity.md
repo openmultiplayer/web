@@ -25,7 +25,7 @@ Retorna `true` em caso de sucesso, `false` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvelocity", true))
@@ -46,11 +46,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- Todos os parâmetros de velocidade são passados por referência e serão modificados
+Todos os parâmetros de velocidade são passados por referência e serão modificados
 
 :::
 

@@ -22,7 +22,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:pVehicleHealthTD[MAX_PLAYERS];
 new pVehicleHealthTimer[MAX_PLAYERS];
 
@@ -67,7 +67,7 @@ NOTE: This example is purely for demonstration purposes, it is not guaranteed to
 */
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

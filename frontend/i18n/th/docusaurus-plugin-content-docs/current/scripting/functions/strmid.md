@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: Extract a range of characters from a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -15,15 +15,15 @@ Extract a range of characters from a string.
 | const source[]        | The string from which to extract characters.                         |
 | start                 | The position of the first character.                                 |
 | end                   | The position of the last character.                                  |
-| maxlength=sizeof dest | The length of the destination. (Will be the size of dest by default) |
+| maxlength = sizeof dest | The length of the destination. (Will be the size of dest by default) |
 
 ## ส่งคืน
 
-The number of characters stored in dest[]
+The number of characters stored in `dest[]`
 
 ## ตัวอย่าง
 
-```c
+```pawn
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); //string contains "HELLO"
 ```
 

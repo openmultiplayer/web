@@ -2,6 +2,7 @@
 title: Bijdragen
 sidebar_label: Bijdragen
 description: Hoe je kunt bijdragen aan de SA-MP Wiki en open.mp-documentatie.
+tags: ["contributing", "documentation"]
 ---
 
 Deze documentatiebron staat open voor iedereen om wijzigingen aan bij te dragen! Het enige wat je nodig hebt is een [GitHub](https://github.com)-account en wat vrije tijd. Je hoeft Git niet eens te kennen; het kan allemaal via de webinterface!

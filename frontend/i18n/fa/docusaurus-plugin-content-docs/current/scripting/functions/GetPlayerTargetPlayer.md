@@ -19,7 +19,7 @@ ID بازیکن هدف گرفته شده، یا `INVALID_PLAYER_ID` اگر هی�
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Store the ID
@@ -31,7 +31,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

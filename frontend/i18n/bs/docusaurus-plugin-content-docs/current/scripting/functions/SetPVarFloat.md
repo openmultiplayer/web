@@ -2,28 +2,28 @@
 title: SetPVarFloat
 sidebar_label: SetPVarFloat
 description: Postavi float vrijednost player (igračeve) varijable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
 
 Postavi float vrijednost player (igračeve) varijable.
 
-| Ime         | Deskripcija                                          |
-| ----------- | ---------------------------------------------------- |
-| playerid    | ID igrača čija će player varijabla biti postavljena. |
-| varname     | Ime player varijable.                                |
-| float_value | Float za pohraniti u player varijablu.               |
+| Ime               | Deskripcija                                          |
+| ----------------- | ---------------------------------------------------- |
+| playerid          | ID igrača čija će player varijabla biti postavljena. |
+| varname           | Ime player varijable.                                |
+| Float:float_value | Float za pohraniti u player varijablu.               |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno ili preko 40 karaktera.
+**0**: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno ili preko 40 karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 forward SavePos(playerid);
 public SavePos(playerid)
 {
@@ -38,11 +38,11 @@ public SavePos(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Varijable se resetiraju tek nakon što se pozove OnPlayerDisconnect, tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
+Varijable se resetiraju tek nakon što se pozove [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect), tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
 
 :::
 

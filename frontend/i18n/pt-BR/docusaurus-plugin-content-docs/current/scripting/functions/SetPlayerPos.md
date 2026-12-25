@@ -25,8 +25,8 @@ Defina a posição de um jogador.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/middle", true))
     {
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -47,7 +47,7 @@ Usar esta função em um jogador em um veículo irá removê-lo instantaneamente
 
 :::tip
 
-Ao definir a posição de um jogador para um interior, o seu interior também deve ser definido.
+Ao definir a posição de um jogador para um interior, [o seu interior](SetPlayerInterior) também deve ser definido.
 
 :::
 

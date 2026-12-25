@@ -2,7 +2,7 @@
 title: AllowNickNameCharacter
 sidebar_label: AllowNickNameCharacter
 description: اجازه استفاده از یک کاراکتر در نام کاربری را می‌دهد.
-tags: []
+tags: ["player", "name"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -22,7 +22,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     AllowNickNameCharacter('*', true); // اجازه دادن به کاراکتر *

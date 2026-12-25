@@ -2,13 +2,13 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: "Obtenha o valor da string de uma variável de servidor."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
 :::warning
 
-Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte GetConsoleVarAsString
+Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte [GetConsoleVarAsString](GetConsoleVarAsString)
 
 :::
 
@@ -28,7 +28,7 @@ O comprimento da string retornada. 0 se a variável de servidor especificada nã
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,11 +36,11 @@ public OnGameModeInit()
     printf("Hostname: %s", hostname);
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Quando filterscripts ou plugins são especificados como varname, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
+Quando _filterscripts_ ou _plugins_ são especificados como varname, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
 
 :::
 
@@ -52,7 +52,7 @@ Digite 'varlist' no console do servidor para exibir uma lista de variáveis de s
 
 :::warning
 
-Usar esta função em qualquer coisa que não seja uma string (int, bool ou float) ou uma variável de servidor inexistente irá travar seu servidor! Isso é um bug.
+Usar esta função em qualquer coisa que não seja uma **string** (int, bool ou float) ou uma variável de servidor **inexistente** irá **travar** seu servidor! Isso é um bug. (Corrigido em open.mp)
 
 :::
 

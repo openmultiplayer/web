@@ -24,7 +24,7 @@ Get the weapon and ammo in a specific player's weapon slot (e.g. the weapon in t
 
 ## Examples
 
-```c
+```pawn
 // Common use: get all weapons and store info in an array containing 13 slots
 // The first value is the weapon ID, and second is the ammo
 
@@ -38,7 +38,7 @@ for (new i = 0; i <= 12; i++)
 
 Another example:
 
-```c
+```pawn
 new
     weaponid,
     ammo;
@@ -47,7 +47,7 @@ new
 GetPlayerWeaponData(playerid, WEAPON_SLOT_PISTOL, weaponid, ammo);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

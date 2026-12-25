@@ -1,6 +1,7 @@
 ---
 title: Slotovi komponenti
 sidebar_label: Slotovi komponenti
+tags: ["vehicle", "component"]
 ---
 
 :::info

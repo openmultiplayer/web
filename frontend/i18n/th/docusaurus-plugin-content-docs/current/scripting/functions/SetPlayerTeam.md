@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Set a player's team to 4 when they spawn
@@ -29,7 +29,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

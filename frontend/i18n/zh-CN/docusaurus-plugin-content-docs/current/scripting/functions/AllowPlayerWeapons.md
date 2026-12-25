@@ -2,10 +2,10 @@
 title: AllowPlayerWeapons
 sidebar_label: AllowPlayerWeapons
 description: 启用/禁用玩家的武器使用权限
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     AllowPlayerWeapons(playerid, true); // 允许该玩家使用武器

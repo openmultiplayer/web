@@ -15,11 +15,11 @@ Gets the model ID of a vehicle.
 
 ## ส่งคืน
 
-The vehicle's model ID, or 0 if the vehicle doesn't exist.
+The vehicle's model ID, or **0** if the vehicle doesn't exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     if (GetVehicleModel(vehicleid) == 411) // 411 is the Infernus model

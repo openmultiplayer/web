@@ -2,7 +2,7 @@
 title: AttachObjectToVehicle
 sidebar_label: AttachObjectToVehicle
 description: Attach an object to a vehicle.
-tags: ["vehicle"]
+tags: ["object", "vehicle"]
 ---
 
 ## คำอธิบาย
@@ -26,13 +26,13 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new vehicleid = GetPlayerVehicleID(playerid);
 AttachObjectToVehicle(objectid, vehicleid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

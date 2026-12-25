@@ -18,7 +18,7 @@ Prikaži player-textdraw igraču za kojeg je kreiran.
 
 Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

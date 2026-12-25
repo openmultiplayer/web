@@ -2,7 +2,7 @@
 title: setarg
 sidebar_label: setarg
 description: 设置传递给函数的参数。
-tags: ["核心", "参数"]
+tags: ["core", "arguments", "args"]
 ---
 
 ## 描述
@@ -22,4 +22,4 @@ tags: ["核心", "参数"]
 ## 相关函数
 
 - [getarg](getarg): 从可变参数列表中获取参数
-- [numargs](numargs): 返回参数数量
+- [numargs](numargs): 获取参数数量

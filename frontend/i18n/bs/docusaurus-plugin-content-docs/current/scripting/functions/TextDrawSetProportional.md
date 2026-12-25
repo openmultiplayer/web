@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Prilagođava razmak između teksta proporcionalnom omjeru. Korisno kada se koristi TextDrawLetterSize kako bi se osiguralo da tekst ima ravnomjeran razmak između znakova.
 
-| Ime  | Deskripcija                                        |
-| ---- | -------------------------------------------------- |
-| text | ID textdrawa za postaviti proporcionalnost.        |
-| set  | 1 za omogućiti proporcionalnost, 0 za onemogućiti. |
+| Ime  | Deskripcija                                                |
+| ---- | ---------------------------------------------------------- |
+| text | ID textdrawa za postaviti proporcionalnost.                |
+| set  | **1** za omogućiti proporcionalnost, **0** za onemogućiti. |
 
 ## Returns
 
@@ -20,22 +20,23 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
 {
-    gMyTextdraw = TextDrawCreate(100.0, 33.0,"Primjer Textdrawa");
+    gMyTextdraw = TextDrawCreate(100.0, 33.0, "Primjer Textdrawa");
     TextDrawSetProportional(gMyTextdraw, 1);
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Proporcionalnost je po zadanim postavkama postavljena na 1, mogli biste preskočiti ovu funkciju ako ne želite da je onemogućite. Ukoliko želite promijeniti proporcionalnost textdrawa koji je već prikazan, ne morate ga ponovno kreirati. Prosto koristite TextDrawShowForPlayer/TextDrawShowForAll nakon uređivanja i promjena će biti vidljiva.
+- Proporcionalnost je po zadanim postavkama postavljena na 1, mogli biste preskočiti ovu funkciju ako ne želite da je onemogućite.
+- Ukoliko želite promijeniti proporcionalnost textdrawa koji je već prikazan, ne morate ga ponovno kreirati. Prosto koristite TextDrawShowForPlayer/TextDrawShowForAll nakon uređivanja i promjena će biti vidljiva.
 
 :::
 

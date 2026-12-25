@@ -27,7 +27,7 @@ Or **INVALID_DIALOG_ID** if the player is not connected or has no dialog open.
 
 ## Examples
 
-```c
+```pawn
 new dialogID = GetPlayerDialog(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

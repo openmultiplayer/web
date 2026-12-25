@@ -2,7 +2,7 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: Display the cursor and allow the player to select an object.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/select", true))

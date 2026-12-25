@@ -25,7 +25,7 @@ Postavi brzinu kretanja player-objekta.
 
 ## Primjeri
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 MovePlayerObject(playerid, playerobjectid, 1003.3915, -643.3342, 114.5122,  0.8);
 

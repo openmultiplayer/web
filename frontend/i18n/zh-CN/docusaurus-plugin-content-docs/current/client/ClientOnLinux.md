@@ -2,6 +2,7 @@
 title: "在 Linux 上运行 open.mp 客户端"
 sidebar_label: "在 Linux 上运行 open.mp 客户端"
 description: 在 Linux 上运行 open.mp 客户端的指南。
+tags: ["client", "linux", "installation"]
 ---
 
 # 在 Linux 上运行 open.mp 客户端的指南

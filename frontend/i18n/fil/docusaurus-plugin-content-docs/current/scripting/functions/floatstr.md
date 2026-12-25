@@ -19,7 +19,7 @@ Ang hiniling na value ng float.
 
 ## Examples
 
-```c
+```pawn
 new before[4] = "6.9"; // ISANG STRING na may hawak na FLOAT.
 SetPlayerPos(playerid, 0, 0, floatstr(before));
 ```

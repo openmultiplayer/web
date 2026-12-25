@@ -24,7 +24,7 @@ Oluşturulan menünün ID'si veya oluşturulamama durumunda -1.
 
 ## Örnekler
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -34,11 +34,13 @@ public OnGameModeInit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Bu fonksiyon menüyü sadece OLUŞTURUR. - Oyuncuya gösterilmesi için ShowMenuForPlayer kullanılmalıdır. Yalnıza iki sütun oluşturulabilir. (0 ve 1). Başlığın uzunluğu 32 karaktere eşit veya daha fazlaysa başlık 30 karaktere kısaltılır.
+- Bu fonksiyon menüyü sadece OLUŞTURUR. Oyuncuya gösterilmesi için ShowMenuForPlayer kullanılmalıdır.
+- Yalnıza iki sütun oluşturulabilir. (0 ve 1).
+- Başlığın uzunluğu 32 karaktere eşit veya daha fazlaysa başlık 30 karaktere kısaltılır.
 
 :::
 

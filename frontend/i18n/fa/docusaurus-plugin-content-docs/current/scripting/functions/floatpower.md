@@ -20,7 +20,7 @@ tags: ["math", "floating-point"]
 
 ## مثال‌ها
 
-```c
+```pawn
 printf("2 to the power of 8 is %.1f", floatpower(2.0, 8.0));
 // نتیجه: 256.0
 ```

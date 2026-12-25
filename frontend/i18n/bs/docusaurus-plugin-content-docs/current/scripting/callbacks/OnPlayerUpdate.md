@@ -15,19 +15,19 @@ Ovaj callback je pozvan svaki put kada klijent/igrač ažurira server sa svojim 
 
 ## Returns
 
-0 - Ažuriranje od ovog igrača neće biti replicirano drugim klijentima.
+**0** - Ažuriranje od ovog igrača neće biti replicirano drugim klijentima.
 
-1 - Označava da će ovo ažuriranje biti obrađeno normalno i poslano ostalim igračima.
+**1** - Označava da će ovo ažuriranje biti obrađeno normalno i poslano ostalim igračima.
 
 Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // return-uje igračevo trenutno oružje
-    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // ako je promijenio oružje nakon posljednjeg ažuriranja
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // ako je promijenio oružje nakon posljednjeg ažuriranja
     {
         // pozovimo callback OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
@@ -51,17 +51,17 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 
-    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+    if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Zdravlje igrača se promijenilo od zadnjeg ažuriranja -> servera, pa je očito da je to stvar ažurirano.
-        // Dalje provjeravamo je li izgubio ili stekao zdravlje, anti-health cheat? ;)
+        // Zdravlje igrača se promijenilo od zadnjeg ažuriranja -> servera, pa je očito da je to stvar ažurirano
+        // Dalje provjeravamo je li izgubio ili stekao zdravlje
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -77,7 +77,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

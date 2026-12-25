@@ -16,11 +16,11 @@ tags: ["player"]
 
 ## Враћа
 
-Увек се прво позива у филтерскриптима, тако да враћање 1 блокира друге скрипте од примања овог позива.
+Увек се прво позива у филтерскриптима, тако да враћање **1** блокира друге скрипте од примања овог позива.
 
 ## Пример
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

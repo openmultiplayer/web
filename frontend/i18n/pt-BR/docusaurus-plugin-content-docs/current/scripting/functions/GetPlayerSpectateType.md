@@ -22,7 +22,7 @@ Retorna o [tipo de espectador](../resources/spectatetypes) do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new spectateType = GetPlayerSpectateType(playerid);
 
 if (spectateType == 1)
@@ -39,7 +39,7 @@ else if (spectateType == 2)
 - [PlayerSpectatePlayer](PlayerSpectatePlayer): Espectar um jogador.
 - [PlayerSpectateVehicle](PlayerSpectateVehicle): Visualize um veículo.
 - [TogglePlayerSpectating](TogglePlayerSpectating): Iniciar ou parar de assistir.
-- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo.
 
 ## Recursos relacionados
 

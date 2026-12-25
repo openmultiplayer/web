@@ -10,11 +10,11 @@ tags: ["textdraw"]
 
 Se um modelo de veículo for usado em um textdraw de visualização 3D, isso definirá os dois valores de cores para esse veículo.
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------------------------------ |
+| Nome        | Descrição                                                                       |
+| ----------- | ------------------------------------------------------------------------------- |
 | Text:textid | O ID do textdraw definido para exibir uma visualização do modelo de veículo 3D. |
-| colour1 | A cor primária ID para definir o veículo.                        |
-| colour2 | A cor secundária ID para definir o veículo.                      |
+| colour1     | A [cor primária ID](../resources/vehiclecolorid) para definir o veículo.        |
+| colour2     | A [cor secundária ID](../resources/vehiclecolorid) para definir o veículo.      |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -39,18 +39,18 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-O textdraw MUST utiliza o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
+O textdraw DEVE utilizar o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` para que esta função tenha efeito.
 
 :::
 
 ## Funções Relacionadas
 
 - [TextDrawSetPreviewModel](TextDrawSetPreviewModel): Defina o modelo de visualização 3D de um textdraw.
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 
 ## Callbacks Relacionadas

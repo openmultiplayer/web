@@ -15,17 +15,17 @@ Este callback se llama cuando un jugador ingresa un comando dentro de la ventana
 
 ## Devoluciones
 
-Retornando 0 este callback será ejecutado en otro script o mostrará `SERVER: Unknown command.` si no hay scripts para pasarle este callback.
+Retornando **0** este callback será ejecutado en otro script o mostrará `SERVER: Unknown command.` si no hay scripts para pasarle este callback.
 
-1 - Prevendrá a otros filterscripts de recibir este callback.
+**1** - Prevendrá a otros filterscripts de recibir este callback.
 
-0 - Indica que este callback será pasado al siguiente filterscript.
+**0** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/ayuda", true))
@@ -38,11 +38,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
     // Devolviendo 0 informa al servidor que el comando no fue procesado por este script.
     // OnPlayerCommandText va a ser llamado en otros scripts hasta que uno devuelva 1.
-    // Si ningún script devuelve 1, el mensaje 'SERVER: Unkown Command' va a ser mostrado al jugador.
+    // Si ningún script devuelve 1, el mensaje 'SERVER: Unknown Command' va a ser mostrado al jugador.
 }
 ```
 
-## Notas
+## Conviene saber
 
 <NoteNPCCallbacksES />
 

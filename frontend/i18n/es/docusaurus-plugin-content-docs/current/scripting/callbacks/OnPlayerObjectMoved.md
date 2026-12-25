@@ -1,7 +1,7 @@
 ---
 title: OnPlayerObjectMoved
 description: Este callback se llama cuando un objeto de jugador es movido después de MovePlayerObject (cuando este termina de moverse).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descripción
@@ -19,7 +19,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     printf("Objeto de jugador movido: ID de objeto: %d ID del jugador: %d", objectid, playerid);
@@ -27,7 +27,7 @@ public OnPlayerObjectMoved(playerid, objectid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

@@ -21,7 +21,7 @@ Check if a player is an actual player or an NPC.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsPlayerNPC(playerid))

@@ -19,7 +19,7 @@ Número de campos no resultado.
 
 ## exemplo
 
-```c
+```pawn
 // examples.inc
 
 static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
@@ -68,7 +68,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <examples>
@@ -102,11 +102,11 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 :::warning
 
-Usando um identificador inválido seu servidor irá crashar! Pegue um identificador válido usando [db_query](db_query). Mas é protegido contra referências nulas.
+Usando um **identificador inválido** seu servidor irá crashar! Pegue um **identificador válido** usando [db_query](db_query). Mas é protegido contra referências **nulas**.
 
 :::
 

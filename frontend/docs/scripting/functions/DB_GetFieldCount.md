@@ -19,7 +19,7 @@ The number of fields in the result.
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -94,7 +94,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -145,7 +145,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

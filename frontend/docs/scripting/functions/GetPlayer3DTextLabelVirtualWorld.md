@@ -22,7 +22,7 @@ Returns the virtual world id of the player's 3D text label.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new worldid;
@@ -33,7 +33,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 worldid = GetPlayer3DTextLabelVirtualWorld(playerid, playerTextId);
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

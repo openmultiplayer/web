@@ -21,7 +21,7 @@ O valor do argumento.
 
 ## Exemplos
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));

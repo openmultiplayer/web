@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: 允许玩家通过图形界面（GUI）编辑物体的位置和旋转。
-tags: []
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,11 +42,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::tip
 
-编辑过程中按住空格键（车内按 W 键）并移动鼠标可调整视角
+编辑过程中按住**空格键**（车内按 **W** 键）并移动鼠标可调整视角
 
 :::
 
@@ -54,8 +54,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [CreateObject](CreateObject): 创建物体
 - [DestroyObject](DestroyObject): 销毁物体
-- [MoveObject](MoveObject): 移动物体
-- [EditPlayerObject](EditPlayerObject): 编辑玩家专属物体
+- [MoveObject](MoveObject): 以指定速度将物体移动到新位置
+- [EditPlayerObject](EditPlayerObject): 编辑玩家物体
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
 - [SelectObject](SelectObject): 选择物体
 - [CancelEdit](CancelEdit): 取消编辑操作

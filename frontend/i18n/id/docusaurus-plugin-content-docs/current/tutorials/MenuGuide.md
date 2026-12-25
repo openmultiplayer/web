@@ -1,6 +1,7 @@
 ---
 title: Menu Guide
 sidebar_label: Menu Guide
+tags: ["tutorial", "menu"]
 ---
 
 Sebuah tutorial pendek yang menjelaskan bagaimana cara menggunakan sistem menu pada game. Sistem menu ini sangat berbeda dengan SA-MP dialog dan lebih mencerminkan UI tradisional dari gim aslinya.
@@ -13,13 +14,13 @@ Menu kelihatannya sangat rumit dan susah dibuat scriptnya untuk kebanyakan pengg
 
 Pertama kita harus membuat sebuah menu. Prefix sebelumnya adalah `Menu:` ini adalah variable [tag](../scripting/language/Tags) yang benar. Terdapat beberapa tipe dari beberapa penggunaan seperti `Float:` `bool:` `Text3D:` dan lain-lain. Buatlah kodenya diposisi paling atas di kode kalian:
 
-```c
+```pawn
 new Menu:teleportmenu;
 ```
 
 Oke, kita sudah membuat variable untuk menaruh menu. Sekarang kita membuat menu dan menetapkan variable yang sudah dibuat ke menu. Ketik ini pada `OnGameModeInit`:
 
-```c
+```pawn
 teleportmenu = CreateMenu("Teleportmenu", 2, 200.0, 100.0, 150.0, 150.0);
 ```
 
@@ -40,7 +41,7 @@ Sedikit penjelasan tentang argumen [CreateMenu](../scripting/functions/CreateMen
 
 Ok, sekarang kita sudah dapat Menu nya, tapi sekarang kita butuh beberapa item, yang dimana dapat dipilih di dalam menu. Kalian dapat menambahkannya di bawah `CreateMenu` yang sebelumnya kita buat.
 
-```c
+```pawn
 AddMenuItem(teleportmenu, 0, "LS");
 AddMenuItem(teleportmenu, 0, "LS");
 AddMenuItem(teleportmenu, 0, "SF");
@@ -68,7 +69,7 @@ Penjelasan mengenai [AddMenuItem](../scripting/functions/AddMenuItem):
 
 Oke, sekarang kita sudah membuat menu lengkap dengan terdapat item, apa yang harus terjadi jika kalian memilih item? Dalam contoh kami, kami ingin membuat teleportmenu, jadi seharusnya kita bisa teleport ke posisi yang kita pilih. Ketika player memilih sebuah item pada menu, script akan memanggil callback [OnPlayerSelectedMenuRow](../scripting/callbacks/OnPlayerSelectedMenuRow). Cara yang paling bagus untuk dilakukan adalah menggunakan switch, ini seperti beberapa statement if untuk memastikan jika sebuah variable sangat bernilai untuk value tertentu. Tapi pertama kita hanya ingin membuat efek untuk menu yang kita ingin, jadi kita harus membuat variable yang menampung menu ketika menu dilihat oleh player, ini dilakukan dengan `GetPlayerMenu`:
 
-```c
+```pawn
 new Menu:CurrentMenu = GetPlayerMenu(playerid);
 ```
 
@@ -76,7 +77,7 @@ Sekarang, ketika seseorang memilih sesuatu di dalam menu, menuid mereka akan dis
 
 Sekarang kita harus memeriksa apakah menu yang mereka pilih adalah menu yang kita inginkan:
 
-```c
+```pawn
 public OnPlayerSelectedMenuRow(playerid, row)
 {
     new Menu:CurrentMenu = GetPlayerMenu(playerid);
@@ -90,10 +91,10 @@ public OnPlayerSelectedMenuRow(playerid, row)
 
 Sekarang diantara braket ini adalah tempat `switch` berada, ini memastikan item apa yang pemain pilih atau `row` bisa digunakan dengan statement `if` untuk memeriksa apa benar itu `row`, tapi `switch` adalah cara yang jauh lebih sederhana untuk menulisnya.
 
-```c
-if(CurrentMenu == teleportmenu)
+```pawn
+if (CurrentMenu == teleportmenu)
 {
-    switch(row)
+    switch (row)
     {
         case 0: //Grove Street
         {
@@ -139,10 +140,10 @@ if(CurrentMenu == teleportmenu)
 
 Sekarang kita membutuhkan perintah untuk menampilkan menu. Ini adalah cara yang paling mudah. Dibandingkan dengan `strcmp` dan `ShowMenuForPlayer`. Ini bisa dilakukan dengan `OnPlayerCommandText`. Atau, jika kalian sudah memiliki command processor, gunakanlah itu sebagai ganti dari `ShowMenuForPlayer`.
 
-```c
-if(strcmp(cmdtext, "/teleport", true) == 0)
+```pawn
+if (strcmp(cmdtext, "/teleport", true) == 0)
 {
-    ShowMenuForPlayer(teleportmenu,playerid);
+    ShowMenuForPlayer(teleportmenu, playerid);
     return 1;
 }
 ```
@@ -153,6 +154,6 @@ Sangat mudah, bukan?
 
 Oke, setelah kalian membaca ini dan memahaminya, cobalah untuk membuat menu kalian sendiri. Seperti yang kalian lihat, ini tidaklah sulit, tapi ini akan membuat pemain di dalam server kamu sangat terkesan. Dan kalian dapat membuatnya lebih keren daripada ini. Ini sangatlah berguna bagi general store dan supermarket untuk membeli sesuatu. Lalu kalian dapat mengurangi uang sebagai efek dan harga yang ditampilkan di kolom lain pada menu. Tapi sekarang, buatlah sesuai kebutuhan kalian.
 
-Kalian dapat menambahkan [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) dengan `false` setelah `ShowPlayerMenu` dan [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) dengan `true` pada akhir `OnPlayerSelectedMenuRow`, jadi pemain tidak dapat berpindah ketika memilih sesuatu di dalam menu.
+Kalian dapat menambahkan [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) dengan `false` setelah `ShowMenuForPlayer` dan [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) dengan `true` pada akhir `OnPlayerSelectedMenuRow`, jadi pemain tidak dapat berpindah ketika memilih sesuatu di dalam menu.
 
 Saya harap kalian dapat mempelajari sesuatu dari tutorial ini. Jika kamu memiliki pertanyaan, silahkan bertanya di forum/discord.

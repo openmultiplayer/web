@@ -17,11 +17,11 @@ Force a value to be inside a range.
 
 ## Returns
 
-value, if it is in the range min–max, min, if value is lower than min or max, if value is higher than max.
+**value**, if it is in the range min–max, **min**, if value is lower than min or **max**, if value is higher than max.
 
 ## Examples
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

@@ -22,7 +22,7 @@ Returns `true` if the point was set successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcsetnodepoint ", true, 17))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Node must be opened before setting points
 - Point indices typically start from 0

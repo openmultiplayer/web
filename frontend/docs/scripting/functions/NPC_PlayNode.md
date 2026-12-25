@@ -26,7 +26,7 @@ Returns `true` if the NPC started playing the node, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcplaynode ", true, 13))
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Nodes are predefined navigation points from the game's node files (IDs 0-63)
 - The node must be opened with `NPC_OpenNode` before it can be used

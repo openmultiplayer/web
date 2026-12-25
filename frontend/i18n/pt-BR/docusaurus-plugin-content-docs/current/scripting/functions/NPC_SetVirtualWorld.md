@@ -15,7 +15,7 @@ Define o mundo virtual de um NPC, controlando quais jogadores podem ver e intera
 | Nome | Descrição |
 | ----- | ---------------------------- |
 | npcid | O ID do NPC.           |
-| vw | O mundo virtual ID para definir. |
+| vw | O ID do mundo virtual para definir. |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setvirtualworld ", true, 16))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

@@ -18,15 +18,15 @@ OnPlayerClickMap je pozvan kada igrač postavi metu(target/waypoint) na pause me
 
 ## Returns
 
-1 - Spriječiti će da druge filterskripte primaju ovaj callback.
+**1** - Spriječiti će da druge filterskripte primaju ovaj callback.
 
-0 - Označava da će ovaj callback biti proslijeđen do sljedeće filterskripte.
+**0** - Označava da će ovaj callback biti proslijeđen do sljedeće filterskripte.
 
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,11 +34,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Kako samo ime callback-a kaže, poziva se samo kada igrač klikne da označi metu(waypoint) a ne kada pritisne tipku. Return-ovana vrijednost Z če biti 0 (netačno) ako je mjesto gdje je igrač kliknuo mnogo daleko od igrača; Koristi MapAndreas ili ColAndreas plugin kako bi dobio precizniju Z kordinatu.
+- Kako samo ime callback-a kaže, poziva se samo kada igrač klikne da označi metu(waypoint) a ne kada pritisne tipku.
+- Return-ovana vrijednost Z če biti 0 (netačno) ako je mjesto gdje je igrač kliknuo mnogo daleko od igrača; Koristi [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) ili [ColAndreas](https://github.com/Pottus/ColAndreas) plugin kako bi dobio precizniju Z kordinatu.
 
 :::
 

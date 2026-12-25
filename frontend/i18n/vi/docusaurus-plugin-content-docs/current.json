@@ -28,5 +28,137 @@
   },
   "sidebar.docsSidebar.category.Meta": {
     "message": "Meta"
+  },
+  "sidebar.docsSidebar.category.resources.ids": {
+    "message": "ID và model",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.player": {
+    "message": "Người chơi",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.vehicles": {
+    "message": "Phương tiện",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.world": {
+    "message": "Vật thể và thế giới",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.text": {
+    "message": "Văn bản và màu sắc",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.server": {
+    "message": "Máy chủ và script",
+    "description": "The label for a group of Scripting → Resources pages in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.player": {
+    "message": "Người chơi",
+    "description": "The label for the Player group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.npcs": {
+    "message": "NPC",
+    "description": "The label for the NPCs group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.vehicles": {
+    "message": "Phương tiện",
+    "description": "The label for the Vehicles group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.actors": {
+    "message": "Diễn viên (Actor)",
+    "description": "The label for the Actors group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.objects": {
+    "message": "Vật thể",
+    "description": "The label for the Objects group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.textdraws": {
+    "message": "Textdraw và menu",
+    "description": "The label for the Textdraws and menus group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.world": {
+    "message": "Thế giới",
+    "description": "The label for the World group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.server": {
+    "message": "Máy chủ",
+    "description": "The label for the Server group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.strings": {
+    "message": "Chuỗi",
+    "description": "The label for the Strings group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.files": {
+    "message": "Tệp và cơ sở dữ liệu",
+    "description": "The label for the Files and databases group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.other": {
+    "message": "Khác",
+    "description": "The label for the Other group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.player": {
+    "message": "Người chơi",
+    "description": "The label for the Player group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.npcs": {
+    "message": "NPC",
+    "description": "The label for the NPCs group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.vehicles": {
+    "message": "Phương tiện",
+    "description": "The label for the Vehicles group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.actors": {
+    "message": "Diễn viên (Actor)",
+    "description": "The label for the Actors group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.objects": {
+    "message": "Vật thể",
+    "description": "The label for the Objects group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.textdraws": {
+    "message": "Textdraw và menu",
+    "description": "The label for the Textdraws and menus group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.world": {
+    "message": "Thế giới",
+    "description": "The label for the World group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.server": {
+    "message": "Máy chủ",
+    "description": "The label for the Server group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.strings": {
+    "message": "Chuỗi",
+    "description": "The label for the Strings group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.files": {
+    "message": "Tệp và cơ sở dữ liệu",
+    "description": "The label for the Files and databases group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.other": {
+    "message": "Khác",
+    "description": "The label for the Other group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.resources.other": {
+    "message": "Khác",
+    "description": "The label for the Other group of Scripting → Resources in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.maths": {
+    "message": "Toán học",
+    "description": "The label for the Maths group of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.maths": {
+    "message": "Toán học",
+    "description": "The label for the Maths group of Scripting → Callbacks in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.functions.core": {
+    "message": "Cốt lõi",
+    "description": "The label for the Core group (Pawn built-ins) of Scripting → Functions in the docs sidebar"
+  },
+  "sidebar.docsSidebar.category.callbacks.core": {
+    "message": "Cốt lõi",
+    "description": "The label for the Core group (Pawn built-ins) of Scripting → Callbacks in the docs sidebar"
   }
 }

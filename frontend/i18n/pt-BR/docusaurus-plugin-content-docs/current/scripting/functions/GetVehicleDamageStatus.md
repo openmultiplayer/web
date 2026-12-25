@@ -32,7 +32,7 @@ Recuperar os status de danos de um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

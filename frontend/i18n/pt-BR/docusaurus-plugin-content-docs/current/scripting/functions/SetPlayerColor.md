@@ -1,19 +1,19 @@
 ---
 title: SetPlayerColor
 sidebar_label: SetPlayerColor
-description: "Defina a cor do crachá e do marcador de um jogador (ponto de radar)."
+description: "Defina a cor do name tag e do marcador de um jogador (ponto de radar)."
 tags: ["player"]
 ---
 
 
 ## Descrição
 
-Defina a cor do crachá e do marcador de um jogador (ponto de radar).
+Defina a cor do name tag e do marcador de um jogador (ponto de radar).
 
-| Nome | Descrição |
-| -------- | ---------------------------------------- |
-| playerid | O ID do jogador cuja cor será definida. |
-| colour | A cor a ser definida. Suporta valores alfa. |
+| Nome     | Descrição                                                                                          |
+| -------- | -------------------------------------------------------------------------------------------------- |
+| playerid | O ID do jogador cuja cor será definida.                                                            |
+| colour   | A cor a ser definida. Suporta [valores alfa](../resources/colorslist#valores-alpha-transparência). |
 
 ## Retornos
 
@@ -21,19 +21,19 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Vermelho, usando notação hexadecimal:
 SetPlayerColor(playerid, 0xFF0000FF);
 
 // Vermelho, usando notação decimal:
 SetPlayerColor(playerid, 4278190335);
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- Esta função mudará a cor do jogador para todos, mesmo que a cor do jogador tenha sido alterada com SetPlayerMarkerForPlayer para qualquer outro jogador.
-- Se usado em OnPlayerConnect, o jogador afetado não verá a cor no menu TAB.
+- Esta função mudará a cor do jogador para todos, mesmo que a cor do jogador tenha sido alterada com [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer) para qualquer outro jogador.
+- Se usado em [OnPlayerConnect](../callbacks/OnPlayerConnect), o jogador afetado não verá a cor no menu TAB.
 
 :::
 

@@ -19,7 +19,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 DetachTrailerFromVehicle(vehicleid);
 ```
 

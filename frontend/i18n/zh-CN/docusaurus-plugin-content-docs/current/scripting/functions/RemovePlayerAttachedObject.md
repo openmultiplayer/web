@@ -2,7 +2,7 @@
 title: RemovePlayerAttachedObject
 sidebar_label: RemovePlayerAttachedObject
 description: 移除玩家身上的附加物体。
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家", "物体", "附加"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/remove", true)) // 移除所有附加物体
@@ -40,5 +40,5 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [SetPlayerAttachedObject](SetPlayerAttachedObject): 给玩家附加物体
+- [SetPlayerAttachedObject](SetPlayerAttachedObject): 为玩家附加物体
 - [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): 检查玩家是否在指定索引使用了附加物体

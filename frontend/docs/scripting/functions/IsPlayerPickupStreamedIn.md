@@ -22,7 +22,7 @@ This function returns **true** if the player-pickup is streamed in for the playe
 
 ## Examples
 
-```c
+```pawn
 new PlayerPickup[MAX_PLAYERS]; // Create a variable to store the player-pickup ID in
 
 public OnPlayerConnect(playerid)

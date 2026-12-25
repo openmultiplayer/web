@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Callback ini akan terpanggil ketika pemain merespon kepada dialog yang muncul menggunakan ShowPlayerDialog.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Deskripsi
@@ -13,7 +13,7 @@ Callback ini akan terpanggil ketika pemain merespon kepada dialog yang muncul me
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | ID dari pemain yang merespon dialog.                                                                                                  |
 | dialogid    | ID dari dialog yang pemain respond sebagaimana ditetapkan di ShowPlayerDialog.                                                        |
-| response    | 1 Untuk tombol kiri dan 0 untuk tombol kanan (Jika hanya satu tombol yang ada, maka hanya 1)                                          |
+| response    | **1** Untuk tombol kiri dan **0** untuk tombol kanan (Jika hanya satu tombol yang ada, maka hanya 1).                                 |
 | listitem    | ID dari list item yang dipilih oleh player (dimulai dari 0) (hanya ketika menggunakan list style dialog, sebaliknya akan menjadi -1). |
 | inputtext[] | Sebuah text yang dimasukkan kedalam input box dari player atau text dari list item yang terpilih.                                     |
 
@@ -25,7 +25,7 @@ Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai 1 a
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Define dialog ID agar nantinya kita bisa mengelola responses
 #define DIALOG_RULES 1
 
@@ -34,9 +34,9 @@ ShowPlayerDialog(playerid, DIALOG_RULES, DIALOG_STYLE_MSGBOX, "Server Rules", "-
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_RULES)
+    if (dialogid == DIALOG_RULES)
     {
-        if(response) // Jika mereka mengklik tombol 'Ya' atau menekan enter
+        if (response) // Jika mereka mengklik tombol 'Ya' atau menekan enter
         {
             SendClientMessage(playerid, COLOR_GREEN, "Terimakasih telah menyetujui persyaratannya!");
         }
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // Di sebuah perintah
@@ -61,15 +61,15 @@ ShowPlayerDialog(playerid, DIALOG_LOGIN, DIALOG_STYLE_INPUT, "Login", "Masukkan 
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_LOGIN)
+    if (dialogid == DIALOG_LOGIN)
     {
-        if(!response) // Jika dia mengklik tombol 'Quit' atau menekan ESC
+        if (!response) // Jika dia mengklik tombol 'Quit' atau menekan ESC
         {
             Kick(playerid);
         }
         else // Menekan ENTER atau mengklik tombol 'Login'
         {
-            if(CheckPassword(playerid, inputtext))
+            if (CheckPassword(playerid, inputtext))
             {
                 SendClientMessage(playerid, COLOR_RED, "You are now logged in!");
             }
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -98,12 +98,12 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_LIST, "Weapons", "Desert
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_WEAPONS)
+    if (dialogid == DIALOG_WEAPONS)
     {
-        if(response) // Jika mereka mengklik 'Pilih' atau mengklik dua kali senjata yang dipilih
+        if (response) // Jika mereka mengklik 'Pilih' atau mengklik dua kali senjata yang dipilih
         {
             // Berikan mereka senjata yang mereka mau
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Berikan mereka sebuah desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Berikan mereka sebuah AK-47
@@ -119,7 +119,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -132,11 +132,13 @@ AK-47\t120\t400",
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_WEAPONS)
+    if (dialogid == DIALOG_WEAPONS)
     {
-        if(response) // Jika mereka mengklik 'Pilih' atau mengklik dua kali senjata yang dipilih
+        if (response) // Jika mereka mengklik 'Pilih' atau mengklik dua kali senjata yang dipilih
         {
             // Berikan mereka senjata yang mereka mau
+            switch (listitem)
+            {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Berikan mereka sebuah M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Berikan mereka sebuah MP5
                 case 2: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Berikan mereka sebuah AK-47
@@ -149,7 +151,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notes
+## Perlu diketahui
 
 :::note
 

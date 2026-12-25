@@ -2,18 +2,18 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: This callback is called when a player enters or exits a mod shop.
-tags: []
+tags: ["player"]
 ---
 
 ## Deskripsyon
 
 Ang callback na ito ay na cacall kapag ang player ay pumasok o umalis mula sa mod shop.
 
-| Pangalan   | Deskripsyong                                                                 |
-| ---------- | ---------------------------------------------------------------------------- |
-| playerid   | Ang ID ng player na pumasok o umalis ng mod shop                             |
-| enterexit  | 1 kapag ang player ay pumasok o 0 kapag ang player ay umalis mula sa modshop |
-| interiorid | Ang Interior ID ng modshop na pinasukan ng player (0 kapag umaalis)          |
+| Pangalan   | Deskripsyong                                                                         |
+| ---------- | ------------------------------------------------------------------------------------ |
+| playerid   | Ang ID ng player na pumasok o umalis ng mod shop                                     |
+| enterexit  | **1** kapag ang player ay pumasok o **0** kapag ang player ay umalis mula sa modshop |
+| interiorid | Ang Interior ID ng modshop na pinasukan ng player (0 kapag umaalis)                  |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Lagi itong na cacall una sa mga filterscript.
 
 ## Mga Halimbawa
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // if enterexit == 0 kapag umaalis mula sa mod shop.
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::warning
 
-Mga Kadalasang Bugs: Nag bubungguan ang mga players kapag parehas na pumasok sa mod shop.
+**Mga Kadalasang Bugs:** Nag bubungguan ang mga players kapag parehas na pumasok sa mod shop.
 
 :::
 

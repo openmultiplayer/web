@@ -28,7 +28,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // age yek parameter ro set mikoni, bayad parameteraaye felio begiri ta hame change nashe
 new
     bool:engine, bool:lights, bool:alarm, bool:doors, bool:bonnet, bool:boot, bool:objective;
@@ -38,7 +38,7 @@ GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, object
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // faghat engine param be VEHICLE_PARAMS_ON (1) taghir yaft
 ```
 
-```c
+```pawn
 // balaaye script, yek global variable declare mikonim
 new
     gVehicleAlarmTimer[MAX_VEHICLES] = {0, ...};
@@ -79,7 +79,7 @@ public DisableVehicleAlarm(vehicleid)
 - `VEHICLE_PARAMS_OFF` (0)
 - `VEHICLE_PARAMS_ON` (1)
 
-## نکات
+## خوب است بدانید
 
 :::note
 

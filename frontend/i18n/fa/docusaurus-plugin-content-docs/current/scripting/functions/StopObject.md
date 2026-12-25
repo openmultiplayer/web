@@ -19,7 +19,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gAirportGate;
 
 public OnGameModeInit()

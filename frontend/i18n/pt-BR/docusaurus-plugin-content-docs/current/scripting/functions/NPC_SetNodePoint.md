@@ -23,7 +23,7 @@ Retorna `true` se o ponto foi definido com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcsetnodepoint ", true, 17))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - O nó deve ser aberto antes de definir pontos
 - Os índices de pontos normalmente começam em 0

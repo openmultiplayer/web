@@ -21,23 +21,23 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
 {
-    gMyTextdraw = TextDrawCreate(100.0, 33.0,"Primjer Textdrawa");
+    gMyTextdraw = TextDrawCreate(100.0, 33.0, "Primjer Textdrawa");
     TextDrawLetterSize(gMyTextdraw, 3.2, 5.1);
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-- Kada ovu funkciju koristite čisto da biste utjecali na box TextDrawa, pomnožite 'Y' s 0.135 da biste pretvorili u mjerenja nalik TextDrawTextSize. Savjet: Lakše je i izuzetno precizno koristiti LD_SPAC:white sprit za samo crtanje boxa, TextDrawTextSize će imati redovite pomake.
 - Ukoliko želite promijeniti veličinu slova textdrawa koji je već prikazan, ne morate ga ponovno kreirati. Prosto koristite TextDrawShowForPlayer/TextDrawShowForAll nakon uređivanja i promjena će biti vidljiva.
+- Kada ovu funkciju koristite čisto da biste utjecali na box TextDrawa, pomnožite 'Y' s 0.135 da biste pretvorili u mjerenja nalik [TextDrawTextSize](TextDrawTextSize). **Savjet**: Lakše je i izuzetno precizno koristiti **LD_SPAC:white** sprit za samo crtanje boxa, TextDrawTextSize će imati redovite pomake.
 - Fontovi izgledaju najbolje sa X naprema Y rastojanju od 1 do 4 (npr. ako je x 0.5 onda bi y trebao biti 2).
 
 :::

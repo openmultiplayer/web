@@ -2,18 +2,18 @@
 title: SetPlayerAmmo
 sidebar_label: SetPlayerAmmo
 description: 设置玩家武器的弹药量。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
 设置玩家武器的弹药量。
 
-| 参数            | 说明                                                |
-| --------------- | --------------------------------------------------- |
-| playerid        | 要设置武器弹药的玩家 ID                             |
-| WEAPON:weaponid | 要设置弹药的武器 ID（非 SAMP 头文件中的武器槽编号） |
-| ammo            | 要设置的弹药数量                                    |
+| 参数            | 说明                                                                          |
+| --------------- | ----------------------------------------------------------------------------- |
+| playerid        | 要设置武器弹药的玩家 ID                                                       |
+| WEAPON:weaponid | 要设置弹药的[武器 ID](../resources/weaponids)（非 SAMP 头文件中的武器槽编号） |
+| ammo            | 要设置的弹药数量                                                              |
 
 ## 返回值
 
@@ -23,11 +23,11 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // 将霰弹枪弹药设为100发
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -43,6 +43,6 @@ SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // 将霰弹枪弹药设为100发
 
 ## 相关函数
 
-- [GetPlayerAmmo](GetPlayerAmmo): 获取玩家指定武器槽的弹药量
+- [GetPlayerAmmo](GetPlayerAmmo): 获取玩家在指定武器槽中的弹药量
 - [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
 - [SetPlayerArmedWeapon](SetPlayerArmedWeapon): 设置玩家当前手持武器

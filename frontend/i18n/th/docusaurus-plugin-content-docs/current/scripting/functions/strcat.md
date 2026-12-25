@@ -2,18 +2,18 @@
 title: strcat
 sidebar_label: strcat
 description: This function concatenates (joins together) two strings into the destination string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
 
-This function concatenates (joins together) two strings into the destination string.
+This function [concatenates](https://en.wikipedia.org/wiki/Concatenation) (joins together) two strings into the destination string.
 
 | Name                  | Description                                          |
 | --------------------- | ---------------------------------------------------- |
 | dest[]                | The string to store the two concatenated strings in. |
 | const source[]        | The source string.                                   |
-| maxlength=sizeof dest | The maximum length of the destination.               |
+| maxlength = sizeof dest | The maximum length of the destination.               |
 
 ## ส่งคืน
 
@@ -21,7 +21,7 @@ The length of the new destination string.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

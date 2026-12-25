@@ -2,35 +2,11 @@
   "feature.fullyBackwardsCompatible.title": {
     "message": "Totalmente retrocompatível com scripts e clientes existentes"
   },
-  "feature.fullyBackwardsCompatible.description": {
-    "message": "Tem um AMX antigo por aí? Carregue-o no servidor open.mp diretamente e junte-se aos seus amigos jogando no cliente SA:MP. Então, quando quiser melhorar seu código, consulte nossa documentação."
-  },
   "feature.fullyBackwardsCompatible.linkText": {
     "message": "Primeiros Passos"
   },
-  "feature.newScriptingSystem.title": {
-    "message": "Novo e melhorado sistema de scripting"
-  },
-  "feature.newScriptingSystem.description": {
-    "message": "open.mp suporta todos os scripts e plugins SA-MP existentes. Mas também fornece uma nova API moderna e atualizada para escrever modos melhores. Estruturas de dados, rotinas de E/S assíncronas e muito mais!"
-  },
-  "feature.newScriptingSystem.linkText": {
-    "message": "Saiba Mais"
-  },
-  "feature.developerFriendly.title": {
-    "message": "Amigável ao desenvolvedor"
-  },
-  "feature.developerFriendly.description": {
-    "message": "Estamos escrevendo open.mp com a experiência do desenvolvedor em mente. Isso significa uma API consistente, documentação atualizada, uma comunidade útil e código-fonte totalmente aberto! Contribuições são sempre bem-vindas."
-  },
-  "feature.developerFriendly.linkText": {
-    "message": "Contribuir"
-  },
   "feature.scriptingSystem.title": {
     "message": "Novo e melhorado sistema de scripting"
-  },
-  "feature.scriptingSystem.description": {
-    "message": "Continuamos com pawn, mas com um novo compilador projetado para tornar seu código mais robusto, e mais funções para manipular o servidor e o cliente."
   },
   "feature.scriptingSystem.linkText": {
     "message": "Saiba sobre as melhorias"
@@ -38,17 +14,11 @@
   "feature.communityDevelopment.title": {
     "message": "Desenvolvimento impulsionado pela comunidade"
   },
-  "feature.communityDevelopment.description": {
-    "message": "O servidor é totalmente open source, e recebemos todas as contribuições, grandes ou pequenas. Ajude a escrever a próxima versão, ou apenas poste sobre qualquer problema que encontrar, apesar de nossas tentativas de ter um código perfeito, bugs acontecem e seu feedback é valioso."
-  },
   "feature.communityDevelopment.linkText": {
     "message": "Visite a organização GitHub"
   },
   "feature.cppApi.title": {
     "message": "API C++ extensível"
-  },
-  "feature.cppApi.description": {
-    "message": "Tenha acesso a todos os recursos do servidor disponíveis em pawn, além do universo de bibliotecas e frameworks C++. Depois de dominar isso, por que não ajudar a melhorar o servidor através de nosso processo de contribuição aberto no GitHub."
   },
   "feature.cppApi.linkText": {
     "message": "Confira o repositório do SDK"
@@ -71,18 +41,9 @@
   "partners.note.title": {
     "message": "Programa de parcerias"
   },
-  "partners.note.dismiss": {
-    "message": "Fechar aviso"
-  },
   "partners.note.dismissAria": {
     "message": "Fechar aviso de parceria",
     "description": "Accessible label for dismissing the partner note"
-  },
-  "announcement.title": {
-    "message": "Uma nova versão do servidor e launcher open.mp está disponível agora!"
-  },
-  "announcement.link": {
-    "message": "Leia mais sobre isso aqui"
   },
   "theme.ErrorPageContent.title": {
     "message": "Esta página travou.",
@@ -149,56 +110,8 @@
     "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.tags.tagsPageTitle": {
-    "message": "Tags",
+    "message": "Etiquetas",
     "description": "The title of the tag list page"
-  },
-  "announcement.serverVersion": {
-    "message": "A versão {version} do servidor open.mp está disponível com muitas correções, melhorias de desempenho e novos recursos!"
-  },
-  "announcement.serverReleaseSummary": {
-    "message": "Esta versão adiciona controles para veículos NPC, melhora o movimento deles e corrige problemas de rede e scripts."
-  },
-  "announcement.changelog": {
-    "message": "Registro de alterações do servidor"
-  },
-  "announcement.download": {
-    "message": "Baixar servidor"
-  },
-  "announcement.launcherUpdate": {
-    "message": "O launcher também recebeu uma atualização!"
-  },
-  "announcement.launcherReleaseSummary": {
-    "message": "O launcher melhora a sobreposição no jogo, o suporte a mods gráficos e a estabilidade da conexão."
-  },
-  "announcement.launcherReleaseTitle": {
-    "message": "open.mp Launcher {version} já está disponível!"
-  },
-  "announcement.serverReleaseTitle": {
-    "message": "A nova versão {version} do servidor open.mp está disponível!"
-  },
-  "announcement.bothReleaseTitle": {
-    "message": "Novas versões disponíveis: servidor open.mp {serverVersion} e Launcher {launcherVersion}!"
-  },
-  "announcement.seeWhatsNew": {
-    "message": "Novidades do Launcher"
-  },
-  "announcement.dismiss": {
-    "message": "Dispensar esta mensagem"
-  },
-  "homepage.heroDescription": {
-    "message": "Um novo mod multiplayer para Grand Theft Auto: San Andreas que é {compatibility} com {samp}."
-  },
-  "homepage.heroDescription.compatibility": {
-    "message": "totalmente retrocompatível"
-  },
-  "homepage.downloadLauncher": {
-    "message": "Baixar Launcher 🎮"
-  },
-  "homepage.downloadServer": {
-    "message": "Baixar Servidor 🖥️"
-  },
-  "homepage.documentation": {
-    "message": "Documentação 📜"
   },
   "animations.title": {
     "message": "Visualizador de Animações open.mp"
@@ -272,17 +185,8 @@
   "serverInfo.backToServers": {
     "message": "← Voltar aos Servidores"
   },
-  "serverInfo.quickJoin": {
-    "message": "Entrar Rapidamente"
-  },
-  "serverInfo.noDescription": {
-    "message": "Este servidor não tem descrição"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Jogadores Online"
-  },
-  "serverInfo.modVersion": {
-    "message": "Versão do Mod"
+  "serverInfo.backToPartners": {
+    "message": "← Voltar aos Servidores Parceiros"
   },
   "serverInfo.language": {
     "message": "Idioma"
@@ -295,6 +199,9 @@
   },
   "serverInfo.lastUpdated": {
     "message": "Atualizado há {time}"
+  },
+  "serverInfo.notFound": {
+    "message": "Este servidor não foi encontrado. Ele pode estar offline ou não estar mais na lista."
   },
   "downloads.server.pageTitle": {
     "message": "Servidor open.mp"
@@ -340,72 +247,6 @@
   },
   "downloads.release.dynSslNote": {
     "message": "* A versão DynSSL requer que o libssl esteja instalado na sua distribuição Linux."
-  },
-  "theme.footer.title.Documentations": {
-    "message": "Documentação"
-  },
-  "theme.footer.title.Community": {
-    "message": "Comunidade"
-  },
-  "theme.footer.title.More": {
-    "message": "Mais"
-  },
-  "theme.footer.link.Introduction": {
-    "message": "Introdução"
-  },
-  "theme.footer.link.open.mp Migration": {
-    "message": "Migração para open.mp"
-  },
-  "theme.footer.link.Discord": {
-    "message": "Discord"
-  },
-  "theme.footer.link.GitHub": {
-    "message": "GitHub"
-  },
-  "theme.footer.link.Donate": {
-    "message": "Doar"
-  },
-  "theme.footer.link.YouTube": {
-    "message": "YouTube"
-  },
-  "theme.footer.link.X": {
-    "message": "X"
-  },
-  "theme.footer.link.Servers": {
-    "message": "Servidores"
-  },
-  "theme.footer.link.Blog": {
-    "message": "Blog"
-  },
-  "theme.footer.link.Animations": {
-    "message": "Animações"
-  },
-  "theme.footer.link.UID Generator": {
-    "message": "Gerador de UID"
-  },
-  "theme.footer.link.SA-MP": {
-    "message": "SA-MP"
-  },
-  "theme.footer.copyright": {
-    "message": "Copyright © {year} open.mp. Feito com Docusaurus."
-  },
-  "navbar.item.Docs": {
-    "message": "Documentação"
-  },
-  "navbar.item.Blog": {
-    "message": "Blog"
-  },
-  "navbar.item.Forums": {
-    "message": "Fóruns"
-  },
-  "navbar.item.Servers": {
-    "message": "Servidores"
-  },
-  "navbar.item.Partners": {
-    "message": "Parceiros"
-  },
-  "navbar.item.Donate": {
-    "message": "Doar"
   },
   "versionWarn.name.function": {
     "message": "função",
@@ -499,17 +340,9 @@
     "message": "Somente open.mp",
     "description": "Checkbox label to show only open.mp servers"
   },
-  "servers.filter.showPartnersOnly": {
-    "message": "Parceiros",
-    "description": "Checkbox label to show only partner servers"
-  },
   "servers.add.modalTitle": {
     "message": "Adicionar servidor",
     "description": "Add server modal title"
-  },
-  "servers.add.closeModal": {
-    "message": "Fechar modal de adicionar servidor",
-    "description": "Accessible label for closing the add server modal"
   },
   "servers.add.addressLabel": {
     "message": "Endereço do servidor",
@@ -590,18 +423,6 @@
   "homepage.social.youtube": {
     "message": "Ícone do YouTube",
     "description": "Accessible label and image alt text for homepage social link"
-  },
-  "announcement.dismissAria": {
-    "message": "Dispensar anúncio",
-    "description": "Accessible label for dismissing the homepage announcement"
-  },
-  "homepage.downloadLauncherTitle": {
-    "message": "Baixar o launcher open.mp",
-    "description": "Title attribute for the launcher download button"
-  },
-  "homepage.downloadServerTitle": {
-    "message": "open.mp foi lançado!",
-    "description": "Title attribute for the server download button"
   },
   "homepage.layoutDescription": {
     "message": "Um mod multiplayer para Grand Theft Auto: San Andreas totalmente retrocompatível com San Andreas Multiplayer",
@@ -690,5 +511,1139 @@
   "notFound.servers": {
     "message": "Servidores",
     "description": "404 page servers button"
+  },
+  "serverInfo.gameMode": {
+    "message": "Modo de Jogo",
+    "description": "Game mode label"
+  },
+  "launcherSim.join.connect": {
+    "message": "Conectar",
+    "description": "Launcher connect button"
+  },
+  "launcherSim.join.bannerText": {
+    "message": "Seu Servidor",
+    "description": "Sample server banner text"
+  },
+  "launcherSim.join.server": {
+    "message": "Servidor",
+    "description": "Launcher preview join dialog"
+  },
+  "launcherSim.join.address": {
+    "message": "Endereço",
+    "description": "Launcher preview join dialog"
+  },
+  "launcherSim.column.players": {
+    "message": "Jogadores",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.join.nickname": {
+    "message": "Apelido",
+    "description": "Launcher join dialog nickname label"
+  },
+  "launcherSim.join.version": {
+    "message": "Versão do SA-MP",
+    "description": "Launcher join dialog SA-MP version label"
+  },
+  "launcherSim.tab.favorites": {
+    "message": "Favoritos",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.internet": {
+    "message": "Internet",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.partners": {
+    "message": "Parceiros",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.recent": {
+    "message": "Jogados Recentemente",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.nicknamePlaceholder": {
+    "message": "Apelido...",
+    "description": "Launcher preview nickname placeholder"
+  },
+  "launcherSim.searchPlaceholder": {
+    "message": "Buscar por nome do servidor/modo",
+    "description": "Launcher preview search placeholder"
+  },
+  "launcherSim.column.name": {
+    "message": "Nome",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.ping": {
+    "message": "Ping",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.mode": {
+    "message": "Modo",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.menu.connect": {
+    "message": "Conectar",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.addToFavorites": {
+    "message": "Adicionar aos Favoritos",
+    "description": "Launcher preview button"
+  },
+  "launcherSim.menu.copy": {
+    "message": "Copiar Informações do Servidor",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.column.rule": {
+    "message": "Regra",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.value": {
+    "message": "Valor",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.filter.title": {
+    "message": "Filtros:",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.omp": {
+    "message": "Somente servidores open.mp",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.nonEmpty": {
+    "message": "Servidores Não Vazios",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.unpassworded": {
+    "message": "Servidores Sem Senha",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.language": {
+    "message": "Idioma:",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.notification.favorited": {
+    "message": "Adicionado aos Favoritos!",
+    "description": "Launcher preview: notification"
+  },
+  "launcherSim.ariaLabel": {
+    "message": "O launcher open.mp mostrando uma lista de servidores de exemplo",
+    "description": "Accessible label for the launcher picture"
+  },
+  "launcherSim.column.player": {
+    "message": "Jogador",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.score": {
+    "message": "Pontuação",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.copy": {
+    "message": "COPIAR",
+    "description": "Launcher preview: copy address"
+  },
+  "servers.pages.label": {
+    "message": "Páginas da lista de servidores",
+    "description": "Accessible label for the server list pagination"
+  },
+  "servers.pages.previous": {
+    "message": "Página anterior",
+    "description": "Server list previous page button"
+  },
+  "servers.pages.next": {
+    "message": "Próxima página",
+    "description": "Server list next page button"
+  },
+  "carousel.previous": {
+    "message": "Anterior",
+    "description": "Carousel previous button"
+  },
+  "carousel.next": {
+    "message": "Próximo",
+    "description": "Carousel next button"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Navegação da página de publicação do blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Publicação mais recente",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Publicação mais antiga",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas as etiquetas",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo do sistema",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo escuro",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Mudar entre modo claro e escuro ({mode} está ativo)",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Trilha",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Páginas de documento",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Anterior",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Próxima",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Um documento marcado|{count} documentos marcados",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} com \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versão: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Esta é uma documentação não lançada da versão {versionLabel} para {siteTitle}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Esta é a documentação para {siteTitle} {versionLabel}, que não é mais mantida ativamente.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Para a documentação atualizada, consulte a {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "versão mais recente",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar esta página",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Link direto para {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " em {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " por {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Última atualização{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versões",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiquetas:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fechar",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navegação das publicações recentes do blog",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.admonition.warning": {
+    "message": "aviso",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Expandir a categoria '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Recolher a categoria '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navegação principal",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(abre em uma nova aba)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Línguas",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Nesta página",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Ler mais",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Ler mais sobre {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copiar",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copiado",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copiar código para a área de transferência",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Alternar quebra de linha",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Página Inicial",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Recolher painel lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Recolher painel lateral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Painel lateral de documentos",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fechar painel de navegação",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Voltar para o menu principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Alternar painel de navegação",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Expandir a seleção",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Recolher a seleção",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Expandir painel lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Expandir painel lateral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os {count} resultados"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Um documento encontrado|{count} documentos encontrados",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultado da pesquisa por \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Pesquisa da documentação",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "Digite sua pesquisa aqui",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "Procurar",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "Desenvolvido por Algolia",
+    "description": "The description label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nenhum resultado foi encontrado",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "Trazendo novos resultados...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.SearchBar.label": {
+    "message": "Procurar",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "Limpar a pesquisa",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "Cancelar",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.searchBox.placeholderText": {
+    "message": "Procurar na documentação",
+    "description": "The placeholder text for the main search input field"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAi": {
+    "message": "Pergunte outra coisa...",
+    "description": "The placeholder text when in AI question mode"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAiStreaming": {
+    "message": "Respondendo...",
+    "description": "The placeholder text for search box when AI is streaming an answer"
+  },
+  "theme.SearchModal.searchBox.enterKeyHint": {
+    "message": "procurar",
+    "description": "The hint for the search box enter key text"
+  },
+  "theme.SearchModal.searchBox.enterKeyHintAskAi": {
+    "message": "enter",
+    "description": "The hint for the Ask AI search box enter key text"
+  },
+  "theme.SearchModal.searchBox.searchInputLabel": {
+    "message": "Procurar",
+    "description": "The ARIA label for search input"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonText": {
+    "message": "Voltar para a pesquisa por palavra-chave",
+    "description": "The text for back to keyword search button"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonAriaLabel": {
+    "message": "Voltar para a pesquisa por palavra-chave",
+    "description": "The ARIA label for back to keyword search button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "Recente",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "Nenhuma pesquisa recente",
+    "description": "The text when there are no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "Salvar esta pesquisa",
+    "description": "The title for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "Remover esta pesquisa do histórico",
+    "description": "The title for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "Favorito",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "Remover esta pesquisa dos favoritos",
+    "description": "The title for remove favorite search button"
+  },
+  "theme.SearchModal.startScreen.recentConversationsTitle": {
+    "message": "Conversas recentes",
+    "description": "The title for recent conversations"
+  },
+  "theme.SearchModal.startScreen.removeRecentConversationButtonTitle": {
+    "message": "Remover esta conversa do histórico",
+    "description": "The title for remove recent conversation button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "Não foi possível obter resultados",
+    "description": "The title for error screen"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "Talvez você deva verificar sua conexão de rede.",
+    "description": "The help text for error screen"
+  },
+  "theme.SearchModal.resultsScreen.askAiPlaceholder": {
+    "message": "Pergunte para a IA: ",
+    "description": "The placeholder text for Ask AI input"
+  },
+  "theme.SearchModal.askAiScreen.disclaimerText": {
+    "message": "Respostas geradas por IA podem cometer erros. Verifique.",
+    "description": "The disclaimer text for AI answers"
+  },
+  "theme.SearchModal.askAiScreen.relatedSourcesText": {
+    "message": "Resultados relacionados",
+    "description": "The text for related sources"
+  },
+  "theme.SearchModal.askAiScreen.thinkingText": {
+    "message": "Pensando...",
+    "description": "The text when AI is thinking"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonText": {
+    "message": "Copiar",
+    "description": "The text for copy button"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonCopiedText": {
+    "message": "Copiado!",
+    "description": "The text for copy button when copied"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonTitle": {
+    "message": "Copiar",
+    "description": "The title for copy button"
+  },
+  "theme.SearchModal.askAiScreen.likeButtonTitle": {
+    "message": "Gostei",
+    "description": "The title for like button"
+  },
+  "theme.SearchModal.askAiScreen.dislikeButtonTitle": {
+    "message": "Não gostei",
+    "description": "The title for dislike button"
+  },
+  "theme.SearchModal.askAiScreen.thanksForFeedbackText": {
+    "message": "Obrigado pelo seu feedback!",
+    "description": "The text for thanks for feedback"
+  },
+  "theme.SearchModal.askAiScreen.preToolCallText": {
+    "message": "Procurando...",
+    "description": "The text before tool call"
+  },
+  "theme.SearchModal.askAiScreen.duringToolCallText": {
+    "message": "Procurando por ",
+    "description": "The text during tool call"
+  },
+  "theme.SearchModal.askAiScreen.afterToolCallText": {
+    "message": "Procurou por",
+    "description": "The text after tool call"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "selecionar",
+    "description": "The select text for footer"
+  },
+  "theme.SearchModal.footer.submitQuestionText": {
+    "message": "Enviar pergunta",
+    "description": "The submit question text for footer"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "Tecla Enter",
+    "description": "The ARIA label for select key in footer"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "navegar",
+    "description": "The navigate text for footer"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "Seta para cima",
+    "description": "The ARIA label for navigate up key in footer"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "Seta para baixo",
+    "description": "The ARIA label for navigate down key in footer"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "fechar",
+    "description": "The close text for footer"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "Tecla Esc",
+    "description": "The ARIA label for close key in footer"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "Esta pesquisa utiliza",
+    "description": "The 'Powered by' text for footer"
+  },
+  "theme.SearchModal.footer.backToSearchText": {
+    "message": "Voltar para pesquisa",
+    "description": "The back to search text for footer"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "Nenhum resultado para",
+    "description": "The text when there are no results"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "Tente procurar por",
+    "description": "The text for suggested query"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "Você acha que esta pesquisa deveria retornar resultados?",
+    "description": "The text for reporting missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "Nos avise.",
+    "description": "The link text for reporting missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "Procurar documentos",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Uma publicação|{count} publicações",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} com a etiqueta \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autores",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Ver todos os autores",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Este autor ainda não escreveu nenhuma publicação.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Página não listada",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Esta página não está listada. Mecanismos de busca não irão indexá-la, e somente usuários que possuam o link direto poderão acessá-la",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Página de rascunho",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Esta página é um rascunho. Ela estará visível apenas no desenvolvimento e será excluída da compilação de produção.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count} itens",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Tentar novamente",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Pular para o conteúdo principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.docs.sidebar.filterPlaceholder": {
+    "message": "Filtrar documentação",
+    "description": "Placeholder for the docs sidebar filter input"
+  },
+  "theme.docs.sidebar.clearFilter": {
+    "message": "Limpar filtro",
+    "description": "ARIA label for clearing the docs sidebar filter"
+  },
+  "theme.docs.sidebar.filterNoResults": {
+    "message": "Nenhum documento correspondente",
+    "description": "Title shown when the docs sidebar filter has no matches"
+  },
+  "theme.docs.sidebar.filterNoResultsHint": {
+    "message": "Tente outro termo de pesquisa.",
+    "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Fechar",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Entrar",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "Divirta-se!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "launcher open.mp",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "Saindo do open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Este link foi adicionado por {server}. Ele leva a um site que o open.mp não administra nem verifica.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Para qualquer assunto deste servidor, como inscrições, facções ou banimentos, fale com a equipe do próprio servidor. O open.mp não pode ajudar com isso.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Voltar",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Visitar site",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "{server} no open.mp: jogadores online, modo de jogo, regras e o endereço para entrar.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Parceiro",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Com senha",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} jogadores",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Mostrar o ID do clima",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Site",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Idioma",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Ordenar por",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Anterior",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Próximo",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Servidor anterior: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Próximo servidor: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Outros servidores",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Reproduzir apresentação",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Pausar apresentação",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Launcher mobile",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Buscar servidores",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "Cliente em breve",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "Mais recente",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "Novidades, lançamentos e bastidores da equipe open.mp.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "Feed RSS",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Publicações anteriores",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Voltar ao blog",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Esta página",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "Editar no GitHub",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Ver como Markdown",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Copiar link",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Link copiado",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Rodar um servidor",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Instale o servidor, traga seu gamemode do SA-MP e configure tudo.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Instalação e migração",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Servidor Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Problemas comuns do servidor",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "A linguagem Pawn e todas as funções, callbacks e listas de IDs que você vai usar.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Linguagem Pawn",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callbacks, a partir do OnGameModeInit",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "O que o open.mp adiciona",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "IDs: veículos, skins, armas...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "Cliente e jogo",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "Comandos, configurações e soluções para jogar em servidores open.mp e SA-MP.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "Comandos do cliente",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Problemas comuns do cliente",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Jogar no Linux",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Tutoriais",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Guias passo a passo, de redirecionamento de portas a criação de plugins.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Redirecionamento de portas",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "Manipulação de strings",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Desenvolvimento de plugins",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} funções · {callbacks} callbacks · {resources} listas de recursos",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedãs",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Industriais",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Veículos únicos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Esportivos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Serviço público",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Off-road",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motos e bikes",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Reboques",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Aviões",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Barcos",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helicópteros",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowriders",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "Veículos RC",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Peruas",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Conversíveis",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "Copiar ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Copiado",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Nome do modelo",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Busque por nome, ID ou nome do modelo",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Buscar veículos",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Limpar busca",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} de {total} veículos",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Categorias",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Todos",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Nenhum veículo encontrado. Tente outro nome ou mostre todas as categorias.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} assento|{count} assentos|{count} assentos",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Ver no visualizador de modelos",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Masculino",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Feminino",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Busque por nome, ID, modelo ou local",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Buscar skins",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} de {total} skins",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Gênero",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Nenhuma skin encontrada. Tente outro nome ou mostre os dois gêneros.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "Adicionada no SA-MP 0.3.7 RC3; clientes mais antigos não a têm",
+    "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.copied": {
+    "message": "Copiado",
+    "description": "Shown after an ID or code was copied"
+  },
+  "idBrowser.copyId": {
+    "message": "Copiar ID",
+    "description": "Tooltip on an ID button in the ID browsers"
+  },
+  "idBrowser.copyCode": {
+    "message": "Copiar código",
+    "description": "Tooltip on a line of code in the ID browsers"
+  },
+  "idBrowser.none": {
+    "message": "Nada encontrado. Tente outras palavras ou mostre todas as categorias.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
+  },
+  "idBrowser.weapons.slot": {
+    "message": "Slot {slot}",
+    "description": "Weapon slot number. {slot} is a number."
+  },
+  "idBrowser.weapons.model": {
+    "message": "Modelo {model}",
+    "description": "Weapon object model. {model} is a number."
+  },
+  "idBrowser.weapons.clip": {
+    "message": "Pente {clip}",
+    "description": "Weapon clip size. {clip} is a number or text."
+  },
+  "idBrowser.weapons.deathIcon": {
+    "message": "Ícone de morte",
+    "description": "Alt text of a weapon's kill feed icon"
+  },
+  "idBrowser.weapons.search": {
+    "message": "Busque por nome, ID ou constante WEAPON_",
+    "description": "Placeholder of the weapon search box"
+  },
+  "idBrowser.weapons.label": {
+    "message": "Buscar armas",
+    "description": "Accessible label of the weapon search box"
+  },
+  "idBrowser.weapons.count": {
+    "message": "{shown} de {total} armas e razões de morte",
+    "description": "How many weapons the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.interiors.search": {
+    "message": "Busque por nome ou ID do interior",
+    "description": "Placeholder of the interior search box"
+  },
+  "idBrowser.interiors.label": {
+    "message": "Buscar interiores",
+    "description": "Accessible label of the interior search box"
+  },
+  "idBrowser.interiors.count": {
+    "message": "{shown} de {total} interiores",
+    "description": "How many interiors the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.mapIcons.crash": {
+    "message": "Trava o jogo quando o mapa é visto com as legendas ativadas",
+    "description": "Warning on map icons that crash the game when the map legend is shown"
+  },
+  "idBrowser.mapIcons.search": {
+    "message": "Busque por nome ou ID",
+    "description": "Placeholder of the map icon search box"
+  },
+  "idBrowser.mapIcons.label": {
+    "message": "Buscar ícones do mapa",
+    "description": "Accessible label of the map icon search box"
+  },
+  "idBrowser.mapIcons.count": {
+    "message": "{shown} de {total} ícones do mapa",
+    "description": "How many map icons the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.pickups.search": {
+    "message": "Busque por nome ou ID do modelo",
+    "description": "Placeholder of the pickup search box"
+  },
+  "idBrowser.pickups.label": {
+    "message": "Buscar pickups",
+    "description": "Accessible label of the pickup search box"
+  },
+  "idBrowser.pickups.count": {
+    "message": "{shown} de {total} modelos de pickup",
+    "description": "How many pickup models the filters show. {shown} and {total} are numbers."
+  },
+  "idBrowser.animations.preview": {
+    "message": "Ver uma prévia",
+    "description": "Tooltip on an animation's name, which opens its video preview"
+  },
+  "idBrowser.animations.allLibraries": {
+    "message": "Todas as bibliotecas",
+    "description": "Dropdown option that shows animations of every library"
+  },
+  "idBrowser.animations.search": {
+    "message": "Busque por biblioteca, nome, descrição ou índice",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.label": {
+    "message": "Buscar animações",
+    "description": "Accessible label of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} de {total} animações",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
   }
 }

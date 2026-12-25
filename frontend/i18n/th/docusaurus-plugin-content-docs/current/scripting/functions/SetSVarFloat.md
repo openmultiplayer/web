@@ -2,7 +2,7 @@
 title: SetSVarFloat
 sidebar_label: SetSVarFloat
 description: Set a float server variable.
-tags: []
+tags: ["server variable", "svar"]
 ---
 
 :::warning
@@ -15,20 +15,20 @@ This function was added in SA-MP 0.3.7 R2 and will not work in earlier versions!
 
 Set a float server variable.
 
-| Name        | Description                      |
-| ----------- | -------------------------------- |
-| varname[]   | The name of the server variable. |
-| float_value | The float to be set.             |
+| Name              | Description                      |
+| ----------------- | -------------------------------- |
+| varname[]         | The name of the server variable. |
+| Float:float_value | The float to be set.             |
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The variable name is null or over 40 characters.
+**0**: The function failed to execute. The variable name is null or over 40 characters.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // set "Version"
 SetSVarFloat("Version", 0.37);
 // will print version that server has

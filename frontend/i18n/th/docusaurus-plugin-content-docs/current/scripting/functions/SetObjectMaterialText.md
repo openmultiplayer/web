@@ -2,7 +2,7 @@
 title: SetObjectMaterialText
 sidebar_label: SetObjectMaterialText
 description: Replace the texture of an object with text.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -24,13 +24,13 @@ Replace the texture of an object with text.
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute.
+**0**: The function failed to execute.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 if (strcmp("/text", cmdtext, true) == 0)
 {
     new objectid = CreateObject(19353, 0, 0, 10, 0.0, 0.0, 90.0); //create the object
@@ -41,7 +41,7 @@ if (strcmp("/text", cmdtext, true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
@@ -51,7 +51,7 @@ Color embedding can be used for multiple colors in the text.
 
 :::warning
 
-You MUST use ARGB color format, not RGBA like used in client messages etc.
+You MUST use **ARGB** color format, not RGBA like used in client messages etc.
 
 :::
 

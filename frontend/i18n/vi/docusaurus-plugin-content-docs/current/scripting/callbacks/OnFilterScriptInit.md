@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: Callback này được gọi khi một filterscript được khởi tạo (tải).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Mô Tả
@@ -11,7 +11,7 @@ Callback này được gọi khi một filterscript được khởi tạo (tải
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

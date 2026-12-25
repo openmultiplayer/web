@@ -21,7 +21,7 @@ Sets a vehicle back to the position at where it was created.
 
 ## Examples
 
-```c
+```pawn
 // Respawns the all vehicles
 for (new i = 1; i < MAX_VEHICLES; i++)
 {

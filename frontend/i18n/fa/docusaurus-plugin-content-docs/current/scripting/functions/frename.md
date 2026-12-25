@@ -22,7 +22,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (frename("example.txt", "file.txt"))
 {
     // موفق بود

@@ -2,7 +2,7 @@
 title: AttachPlayerObjectToVehicle
 sidebar_label: AttachPlayerObjectToVehicle
 description: Prikvači player objekat za vozilo.
-tags: ["player", "vehicle"]
+tags: ["player", "object", "playerobject", "vehicle"]
 ---
 
 ## Deskripcija
@@ -27,7 +27,7 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (newstate == PLAYER_STATE_DRIVER) // Ako igrač uđe u vozilo
@@ -40,7 +40,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

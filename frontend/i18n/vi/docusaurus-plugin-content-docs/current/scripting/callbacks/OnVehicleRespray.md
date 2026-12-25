@@ -22,7 +22,7 @@ Luôn được gọi đầu tiên trong gamemode.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,11 +32,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Lưu ý
+## Cần biết
 
 :::note
 
-Callback này không được gọi bởi ChangeVehicleColor. Tên của callback này có thể gây hiểu lầm, và nó không được gọi cho các cửa hàng Pay 'n' Spray (chỉ các cửa hàng tùy chỉnh).
+- Callback này không được gọi bởi ChangeVehicleColor.
+- Tên của callback này có thể gây hiểu lầm, và nó không được gọi cho các cửa hàng Pay 'n' Spray (chỉ các cửa hàng tùy chỉnh).
 
 Fix ở đây: https://pastebin.com/G81da7N1
 
@@ -44,7 +45,7 @@ Fix ở đây: https://pastebin.com/G81da7N1
 
 :::warning
 
-Lỗi đã biết: Xem trước một thành phần bên trong cửa hàng tùy chỉnh có thể gọi callback này.
+**Lỗi đã biết:** Xem trước một thành phần bên trong cửa hàng tùy chỉnh có thể gọi callback này.
 
 :::
 

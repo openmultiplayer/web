@@ -2,7 +2,7 @@
 title: fopen
 sidebar_label: fopen
 description: Open a file (to read from or write to).
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -16,11 +16,11 @@ Open a file (to read from or write to).
 
 ## ส่งคืน
 
-Returns the file handle. This handle is used for reading and writing. 0 if failed to open file.
+Returns the file handle. This handle is used for reading and writing. **0** if failed to open file.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read),
 
@@ -33,7 +33,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Close the file
     fclose(handle);
@@ -45,7 +45,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -67,7 +67,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -80,7 +80,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Set the file pointer to the first byte
     fseek(handle, _, seek_begin);
@@ -98,7 +98,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -127,11 +127,11 @@ io_readwrite Reads the file or creates it if it doesn't already exist.
 io_append    Appends (adds) to file, write-only. If the file does not exist, it is created.
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-If you use io_read and the file doesn't exist, it will return a NULL reference. Using invalid references on file functions will crash your server!
+If you use io_read and the file doesn't exist, it will return a _NULL_ reference. Using **invalid references** on file functions will **crash** your server!
 
 :::
 

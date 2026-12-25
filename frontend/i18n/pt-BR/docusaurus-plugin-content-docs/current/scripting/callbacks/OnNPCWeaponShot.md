@@ -15,7 +15,7 @@ Este callback é chamado quando um NPC dispara uma arma.
 | Nome | Descrição |
 | ----------------------- | ------------------------------------------ |
 | npcid | O ID do NPC que disparou a arma |
-| WEAPON:weaponid | A arma ID que foi disparada |
+| WEAPON:weaponid | O ID da arma que foi disparada |
 | BULLET_HIT_TYPE:hittype | O tipo de entidade atingida (se houver) |
 | hitid | O ID da entidade que foi atingida (se houver) |
 | Float:fX | A coordenada X onde a bala atingiu |
@@ -28,7 +28,7 @@ Retorne `false` para evitar que o disparo seja processado ou `true` para permiti
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, Float:fX, Float:fY, Float:fZ)
 {
     // Notifique apenas os jogadores que estão rastreando este NPC
@@ -54,7 +54,7 @@ public OnNPCWeaponShot(npcid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hitid, F
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado para cada tiro disparado pelo NPC
 - O parâmetro `hittype` indica o que foi atingido (nenhum, jogador, veículo, objeto, etc.)

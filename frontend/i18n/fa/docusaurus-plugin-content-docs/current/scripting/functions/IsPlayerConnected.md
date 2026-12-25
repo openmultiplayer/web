@@ -25,7 +25,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 KillPlayer(playerid)
 {
     if (!IsPlayerConnected(playerid))
@@ -41,7 +41,7 @@ KillPlayer(playerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

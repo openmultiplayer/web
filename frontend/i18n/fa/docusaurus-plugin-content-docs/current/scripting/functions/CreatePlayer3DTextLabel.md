@@ -25,11 +25,11 @@ tags: ["player", "3dtextlabel"]
 
 ## مقادیر بازگشتی
 
-ID برچسب متنی سه‌بعدی بازیکن جدید، یا `INVALID_3DTEXT_ID` اگر به حداکثر برچسب متنی سه‌بعدی بازیکن (`MAX_3DTEXT_PLAYER`) رسیده باشد.
+ID برچسب متنی سه‌بعدی **بازیکن** جدید، یا `INVALID_3DTEXT_ID` اگر به حداکثر برچسب متنی سه‌بعدی **بازیکن** (`MAX_3DTEXT_PLAYER`) رسیده باشد.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
@@ -76,7 +76,6 @@ drawDistance زمانی که در حال تماشا هستید به نظر خی�
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): دریافت فاصله نمایش برچسب متنی سه‌بعدی بازیکن.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): تنظیم فاصله نمایش برچسب متنی سه‌بعدی بازیکن.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): دریافت ID دنیای مجازی برچسب متنی سه‌بعدی بازیکن.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): تنظیم ID دنیای مجازی برچسب متنی سه‌بعدی بازیکن.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): دریافت خط دید برچسب متنی سه‌بعدی بازیکن.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): تنظیم خط دید برچسب متنی سه‌بعدی بازیکن.
 - [Create3DTextLabel](Create3DTextLabel): ایجاد یک برچسب متنی سه‌بعدی عمومی.

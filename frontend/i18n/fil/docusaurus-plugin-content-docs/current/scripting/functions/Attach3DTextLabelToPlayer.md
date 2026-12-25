@@ -13,19 +13,19 @@ Mag-attach ng 3D text label sa isang player.
 | ------------- | ------------------------------------------------------------------ |
 | Text3D:textid | Ang ID ng 3D text label na isasama. Ibinalik ng Create3DTextLabel. |
 | playerid      | Ang ID ng player kung saan kalakip ang label.                      |
-| OffsetX       | Ang X offset mula sa player.                                       |
-| OffsetY       | Ang Y offset mula sa player.                                       |
-| OffsetZ       | Ang Z offset mula sa player.                                       |
+| Float:OffsetX | Ang X offset mula sa player.                                       |
+| Float:OffsetY | Ang Y offset mula sa player.                                       |
+| Float:OffsetZ | Ang Z offset mula sa player.                                       |
 
 ## Returns
 
-1: Matagumpay na naisakatuparan ang function.
+**1**: Matagumpay na naisakatuparan ang function.
 
-0: Nabigo ang function na isagawa. Nangangahulugan ito na ang player at/o label ay wala.
+**0**: Nabigo ang function na isagawa. Nangangahulugan ito na ang player at/o label ay wala.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

@@ -2,6 +2,7 @@
 title: "Pawn Style Guide"
 sidebar_label: "Pawn Style Guide"
 description: A short guide on the generally accepted naming conventions and other aspects of Pawn source code.
+tags: ["pawn", "language"]
 ---
 
 This document is a short guide on the generally accepted naming conventions and other aspects of Pawn source code to aid easier communication of intent and streamline debugging and sharing of code.
@@ -17,19 +18,19 @@ See also:
 
 A statement is a piece of code that imperatively tells the host program to do something. A statement is a valid piece of code that yields some result.
 
-```c
+```pawn
 a = b + c;
 ```
 
 This is a statement composed of a variable being assigned the result of an [Expression](#expression).
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 This is a statement telling the program to call a function with some arguments.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +40,7 @@ This is _not_ a statement as the result is not used anywhere, this is just an [E
 
 A compound statement is a collection of statements surrounded by braces.
 
-```c
+```pawn
 {
     new message[] = "hi!";
     print(message);
@@ -48,7 +49,7 @@ A compound statement is a collection of statements surrounded by braces.
 
 This is a compound statement composed of two statements.
 
-```c
+```pawn
 if (a == b)
 {
     print("hello!");
@@ -57,7 +58,7 @@ if (a == b)
 
 This is a compound statement with an `if` condition, this is usually referred to as an "if statement".
 
-```c
+```pawn
 return Function1(), Function2(), Function3();
 ```
 
@@ -69,7 +70,7 @@ An expression is a piece of syntax that yields a value, it's not a valid stateme
 
 Expressions are often composed to form statements.
 
-```c
+```pawn
 a + b
 ```
 

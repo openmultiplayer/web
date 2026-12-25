@@ -10,11 +10,11 @@ tags: ["file management"]
 
 Lê um único caractere de um arquivo.
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------------------------------------------------ |
-| File:handle | O identificador de arquivo a ser usado; retornado por fopen.                                           |
-| valor | Este parâmetro não tem utilidade, basta mantê-lo em “0”.                                         |
-| bool:utf8 | Se for `true`, leia um caractere como UTF-8, caso contrário, como ASCII estendido. (padrão: `true`) |
+| Nome        | Descrição                                                                                           |
+| ----------- | --------------------------------------------------------------------------------------------------- |
+| File:handle | O identificador de arquivo a ser usado; retornado por [fopen](fopen).                               |
+| valor       | Este parâmetro não tem utilidade, basta mantê-lo em “0”.                                            |
+| bool:utf8   | Se for `true`, leia um caractere como UTF-8, caso contrário, como ASCII estendido. (padrão: `true`) |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ Se for bem-sucedido, ele retornará o valor ASCII ou UTF-8 estendido do caracter
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -33,7 +33,7 @@ new g_char;
 if (handle)
 {
     // Leia todos os caracteres, ignorando UTF-8.
-    while((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, 0, false)) != EOF)
     {
         // Imprima o caractere
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -48,11 +48,11 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

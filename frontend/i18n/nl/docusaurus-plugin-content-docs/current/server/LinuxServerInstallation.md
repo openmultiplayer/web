@@ -1,3 +1,7 @@
+---
+tags: ["server", "installation", "linux"]
+---
+
 **Deze guide laat stap-voor-stap zien hoe je een open.mp-server installeert op Ubuntu of een andere Debian-gebaseerde Linux.
 Of je nu beginner bent of je kennis wilt opfrissen, hier vind je vast iets nuttigs!**
 
@@ -42,49 +46,49 @@ Zoek een online handleiding of de documentatie van je hosting als je niet zeker 
 2. Je Linux-instance updaten:
    - Zorg eerst dat je systeem up-to-date is:
 
-   ```
+   ```bash
    sudo apt update
    ```
 
-   ```
+   ```bash
    sudo apt upgrade
    ```
 
 3. Een veilig serviceaccount aanmaken:
    - Voor de veiligheid maken we een dedicated serviceaccount zonder home directory aan:
 
-   ```
+   ```bash
    sudo useradd -M svc-omp-server
    ```
 
 4. Het serviceaccount locken:
    - Voorkom login met het serviceaccount:
 
-   ```
+   ```bash
    sudo usermod -L svc-omp-server
    ```
 
 5. Een map voor de serverbestanden maken:
    - We gebruiken `/opt`; dit is de standaardlocatie voor third-party apps:
 
-   ```
+   ```bash
    sudo mkdir /opt/omp-server
    ```
 
 6. Permissies instellen voor de map:
    - Zet de group van de map op het serviceaccount:
 
-   ```
+   ```bash
    sudo chgrp svc-omp-server /opt/omp-server
    ```
 
    - Zet de g+s-flag zodat nieuwe bestanden de juiste group erven en haal rechten voor others weg:
 
-   ```
+   ```bash
    sudo chmod g+s /opt/omp-server
    ```
 
-   ```
+   ```bash
    sudo chmod o-rwx /opt/omp-server
    ```
 
@@ -95,14 +99,14 @@ Zoek een online handleiding of de documentatie van je hosting als je niet zeker 
 7. Ga naar de servermap:
    - Navigeer naar `/opt/omp-server`, waar de server komt te staan:
 
-   ```
+   ```bash
    cd /opt/omp-server
    ```
 
 8. open.mp-serverbestanden downloaden:
    - Download de laatste release van de open.mp-server:
 
-   ```
+   ```bash
    sudo -u svc-omp-server wget https://github.com/openmultiplayer/open.mp/releases/download/vX.X.X.XXXX/open.mp-linux-x86.tar.gz
    ```
 
@@ -116,7 +120,7 @@ Zoek een online handleiding of de documentatie van je hosting als je niet zeker 
 9. Serverbestanden uitpakken:
    - Na het downloaden, pak de bestanden uit:
 
-   ```
+   ```bash
    sudo -u svc-omp-server tar -xzf open.mp-linux-x86.tar.gz
    ```
 
@@ -127,26 +131,26 @@ Zoek een online handleiding of de documentatie van je hosting als je niet zeker 
 10. Vereiste x86-libraries installeren:
     - De server draait als 32-bit-applicatie, dus schakel 32-bit-architectuur in:
 
-    ```
+    ```bash
     sudo dpkg --add-architecture i386
     ```
 
-    ```
+    ```bash
     sudo apt update
     ```
 
-    ```
+    ```bash
     sudo apt install libatomic1 libatomic1:i386 libc6:i386
     ```
 
 11. Server uitvoerbaar maken:
     - Pas de rechten aan zodat de server kan starten (eenmalig):
 
-    ```
+    ```bash
     cd /opt/omp-server/Server/
     ```
 
-    ```
+    ```bash
     sudo chmod +x omp-server
     ```
 
@@ -166,7 +170,7 @@ Zoek een online handleiding of de documentatie van je hosting als je niet zeker 
 13. Server stoppen:
     - Stop de server met de PID uit stap 12:
 
-    ```
+    ```bash
     sudo kill <PID>
     ```
 

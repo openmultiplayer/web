@@ -2,12 +2,12 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: Ang function na ito ay eksaktong kapareho ng AddPlayerClass function, kasama ang pagdaragdag ng isang parameter ng koponan.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
 
-Ang function na ito ay eksaktong kapareho ng AddPlayerClass function, kasama ang pagdaragdag ng isang parameter ng koponan.
+Ang function na ito ay eksaktong kapareho ng [AddPlayerClass](AddPlayerClass) function, kasama ang pagdaragdag ng isang parameter ng koponan.
 
 | Name          | Description                                                                 |
 | ------------- | --------------------------------------------------------------------------- |
@@ -26,13 +26,13 @@ Ang function na ito ay eksaktong kapareho ng AddPlayerClass function, kasama ang
 
 ## Returns
 
-Ang ID ng klase na kakadagdag lang.
+Ang **ID ng klase** na kakadagdag lang.
 
-319 kung naabot ang limitasyon ng klase (320). Ang pinakamataas na posibleng class ID ay 319.
+**319** kung naabot ang limitasyon ng klase (320). Ang pinakamataas na posibleng class ID ay 319.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Ang mga manlalaro ay maaaring mag-spawn bilang alinman sa:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

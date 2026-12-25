@@ -22,9 +22,9 @@ O número de caracteres compactados.
 
 ## Exemplos
 
-```c
+```pawn
 new string[17];
-new pstring[17 char] = !"Hi, how are you?";
+new pstring[17 char] = !"Hi, how are you?";
 strunpack(string, pstring);
 ```
 ## Funções Relacionadas

@@ -19,7 +19,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitPlayerMarkerRadius(100.0);

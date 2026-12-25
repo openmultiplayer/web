@@ -7,7 +7,7 @@ tags: ["player", "menu"]
 
 ## توضیحات
 
-دریافت ID منویی که بازیکن در حال حاضر آن را مشاهده می‌کند (با ShowMenuForPlayer نمایش داده شده).
+دریافت ID منویی که بازیکن در حال حاضر آن را مشاهده می‌کند (با [ShowMenuForPlayer](ShowMenuForPlayer) نمایش داده شده).
 
 | نام      | توضیحات                             |
 | -------- | ----------------------------------- |
@@ -21,11 +21,11 @@ ID منوی نمایش داده شده فعلی بازیکن، یا `INVALID_MEN
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:currentMenu = GetPlayerMenu(playerid); // Store the player's current menu in 'CurrentMenu'
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

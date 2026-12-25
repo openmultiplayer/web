@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: This callback is called when a player sent a trailer update.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## คำอธิบาย
@@ -16,15 +16,15 @@ This callback is called when a player sent a trailer update.
 
 ## ส่งคืน
 
-0 - Cancels any trailer updates from being sent to other players. Update is still sent to the updating player.
+**0** - Cancels any trailer updates from being sent to other players. Update is still sent to the updating player.
 
-1 - Processes the trailer update as normal and synchronizes it between all players.
+**1** - Processes the trailer update as normal and synchronizes it between all players.
 
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

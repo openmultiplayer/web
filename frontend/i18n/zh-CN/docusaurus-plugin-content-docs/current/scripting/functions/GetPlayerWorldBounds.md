@@ -2,10 +2,10 @@
 title: GetPlayerWorldBounds
 sidebar_label: GetPlayerWorldBounds
 description: 获取玩家的世界边界范围
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, -1212.0, -1420.0, 2628.5, 2430.5);
@@ -48,4 +48,4 @@ public OnPlayerSpawn(playerid)
 ## 相关函数
 
 - [SetPlayerWorldBounds](SetPlayerWorldBounds): 设置玩家的世界边界（越界时会被推回）
-- [ClearPlayerWorldBounds](ClearPlayerWorldBounds): 重置玩家的世界边界为默认范围
+- [ClearPlayerWorldBounds](ClearPlayerWorldBounds): 重置玩家的世界边界至默认值

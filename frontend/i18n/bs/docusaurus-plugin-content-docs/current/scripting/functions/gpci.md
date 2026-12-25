@@ -2,7 +2,7 @@
 title: gpci
 sidebar_label: gpci
 description: Dohvatite CI (računarska/klijentska identifikacija) korisnika, ovo je povezano s njihovim SAMP/GTA-om na njegovom računaru.
-tags: []
+tags: ["player", "administration"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Dohvatite CI (računarska/klijentska identifikacija) korisnika, ovo je povezano 
 
 :::warning
 
-CI igrač NIJE JEDINSTVEN, neki igrači mogu imati sličan ili isti CI, nemojte banovati ​​samo zbog toga pto im je isti CI.
+CI igrač NIJE JEDINSTVEN, neki igrači mogu imati sličan ili isti CI, nemojte banovati samo zbog toga pto im je isti CI.
 
 :::
 
@@ -35,7 +35,7 @@ Morate dodati 'native gpci(playerid, serial [], len);' na vrhu vaše skripte pri
 
 ## Primjer upotrebe
 
-```c
+```pawn
 #if !defined gpci
     native gpci(playerid, serial[], len);
 #endif
@@ -52,7 +52,7 @@ Ova funkcija može vam dobro doći da biste lako dobili nečiji CI.
 
 :::
 
-```c
+```pawn
 ReturnCI(iPlayerID)
 {
     new

@@ -20,7 +20,7 @@ O ID do mundo virtual em que o jogador está atualmente.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/world", true))
@@ -33,11 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Os mundos virtuais não são iguais aos interiores.
+Os mundos virtuais não são iguais aos [interiores](GetPlayerInterior).
 
 :::
 

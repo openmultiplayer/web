@@ -27,7 +27,7 @@ INVALID_ACTOR_ID (65535) se o limite de atores (1000) for atingido.
 
 ## Exemplos
 
-```c
+```pawn
 new gActorCJ;
 
 public OnGameModeInit()
@@ -43,18 +43,19 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
 - Atores são projetados para apenas ficar em algum lugar, por exemplo caixas e bartenders. Eles podem executar animações (uma vez ou em loop) usando [ApplyActorAnimation](ApplyActorAnimation).
-- Atores são invulneráveis por padrão.
+- Atores são [invulneráveis](SetActorInvulnerable) por padrão.
 
 :::
 
 :::warning
 
-- Atores são completamente separados dos NPCs. Eles NÃO usam IDs/slots de jogadores no servidor e NÃO PODEM ser manipulados como NPCs. Atores são limitados a 1000 (MAX_ACTORS).
+- Atores são completamente separados dos NPCs. Eles NÃO usam IDs/slots de jogadores no servidor e NÃO PODEM ser manipulados como NPCs.
+- Atores são limitados a 1000 (MAX_ACTORS).
 - Atores podem ser empurrados por veículos, use um timer para colocá-los de volta em suas posições.
 
 :::

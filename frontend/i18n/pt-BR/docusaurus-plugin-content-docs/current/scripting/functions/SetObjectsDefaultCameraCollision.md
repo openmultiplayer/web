@@ -18,13 +18,13 @@ Permite que as colisões de câmeras com objetos recém-criados sejam desabilita
 
 ## Retornos
 
-Nota
+**true** – A função foi executada com sucesso.
 
-Esta função afeta apenas a colisão de câmeras de objetos criados AFTER seu uso - ela não alterna as colisões de câmeras de objetos existentes.
+**false** - Falha na execução da função.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Desativar colisão de câmera
@@ -54,17 +54,17 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Esta função afeta apenas a colisão de câmeras de objetos criados AFTER seu uso - ela não alterna as colisões de câmeras de objetos existentes.
+Esta função afeta apenas a colisão de câmeras de objetos criados DEPOIS do seu uso - ela não alterna as colisões de câmeras de objetos existentes.
 
 :::
 
 :::warning
 
-Esta função ONLY funciona fora dos limites normais do mapa SA (últimas 3.000 unidades).
+Esta função SÓ funciona fora dos limites normais do mapa SA (últimas 3.000 unidades).
 
 :::
 

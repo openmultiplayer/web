@@ -17,13 +17,13 @@ Este callback se llama cuando un jugador sale de un taller de modificación, sin
 
 ## Devoluciones
 
-0 - Prevendrá a filterscripts de recibir este callback.
+**0** - Prevendrá a filterscripts de recibir este callback.
 
 Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -33,11 +33,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 
-Este callback no es llamado por ChangeVehicleColor. Engañosamente, este callback no se llama por pay 'n' spray (solo tiendas de modificación).
+- Este callback no es llamado por ChangeVehicleColor.
+- Engañosamente, este callback no se llama por pay 'n' spray (solo tiendas de modificación).
 
 Solución acá: https://pastebin.com/G81da7N1
 
@@ -45,7 +46,7 @@ Solución acá: https://pastebin.com/G81da7N1
 
 :::warning
 
-Bugs Conocidos: La vista previa de un componente dentro de una tienda de modificación podría llamar a este callback.
+**Bugs Conocidos:** La vista previa de un componente dentro de una tienda de modificación podría llamar a este callback.
 
 :::
 

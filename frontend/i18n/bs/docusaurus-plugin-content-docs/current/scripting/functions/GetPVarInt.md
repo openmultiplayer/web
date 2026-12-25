@@ -2,26 +2,26 @@
 title: GetPVarInt
 sidebar_label: GetPVarInt
 description: Dobiva vrijednost cijelog broja varijable igrača.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
 
 Dobiva vrijednost cijelog broja varijable igrača.
 
-| Ime      | Deskripcija                                                                           |
-| -------- | ------------------------------------------------------------------------------------- |
-| playerid | ID igrača za dobiti igračevu varijablu.                                               |
-| varname  | Ime igračeve varijable (osjetljivo na velika i mala slova). Dodijeljeno u SetPVarInt. |
+| Ime      | Deskripcija                                                                                         |
+| -------- | --------------------------------------------------------------------------------------------------- |
+| playerid | ID igrača za dobiti igračevu varijablu.                                                             |
+| varname  | Ime igračeve varijable (osjetljivo na velika i mala slova). Dodijeljeno u [SetPVarInt](SetPVarInt). |
 
 ## Returns
 
-Cjelobrojna vrijednost navedene varijable igrača. I dalje će vraćati 0 ako varijabla nije postavljena ili igrač ne postoji.
+Cjelobrojna vrijednost navedene varijable igrača. I dalje će vraćati **0** ako varijabla nije postavljena ili igrač ne postoji.
 
 ## Primjeri
 
-```c
-public OnPlayerDisconnect(playerid,reason)
+```pawn
+public OnPlayerDisconnect(playerid, reason)
 {
     printf("money: %d", GetPVarInt(playerid, "money")); // dobij sačuvanu vrijednost ('money')
     // ispisati će 'money: amount'
@@ -29,11 +29,11 @@ public OnPlayerDisconnect(playerid,reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Varijable se resetiraju tek nakon što se pozove OnPlayerDisconnect, tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
+Varijable se resetiraju tek nakon što se pozove [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect), tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
 
 :::
 

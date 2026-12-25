@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver reproduzindo uma reprodução, caso contrário, `f
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkplayingplayback", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true quando NPC está reproduzindo ativamente uma gravação
 

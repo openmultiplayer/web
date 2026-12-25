@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: I-kick ang isang manlalaro mula sa server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
@@ -15,19 +15,19 @@ I-kick ang isang manlalaro mula sa server. Kakailanganin nilang umalis sa laro a
 
 ## Returns
 
-Ang function na ito ay palaging nagbabalik ng 1, kahit na ang function ay nabigong isagawa (ang tinukoy ng player ay hindi umiiral).
+Ang function na ito ay palaging nagbabalik ng **1**, kahit na ang function ay nabigong isagawa (ang tinukoy ng player ay hindi umiiral).
 
-## Notes
+## Mabuting malaman
 
 :::warning
 
-Ang anumang aksyon na direktang ginawa bago ang Kick() (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pag-kick.
+Ang anumang aksyon na direktang ginawa bago ang Kick (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pag-kick.
 
 :::
 
 ## Examples
 
-```c
+```pawn
 // Upang magpakita ng mensahe (hal. dahilan) para sa player bago isara ang koneksyon
 // kailangan mong gumamit ng timer para gumawa ng pagkaantala. Ang pagkaantala na ito ay kailangan lang ng ilang millisecond ang haba,
 // ngunit ang halimbawang ito ay gumagamit ng isang buong segundo para lamang maging ligtas.

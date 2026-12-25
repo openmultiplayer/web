@@ -21,7 +21,7 @@ Esta função não retorna valores específicos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
 // Habilita todas as animações ao iniciar o modo de jogo
@@ -30,7 +30,7 @@ return 1;
 }
 ```
 
-## Observações
+## Bom saber
 
 :::tip
 

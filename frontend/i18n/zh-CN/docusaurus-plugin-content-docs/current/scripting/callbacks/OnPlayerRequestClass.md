@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: 当玩家在职业选择界面切换职业类别（或首次进入选择界面）时触发此回调函数。
-tags: ["玩家", "职业"]
+tags: ["player", "class"]
 ---
 
 ## 描述
@@ -16,11 +16,13 @@ tags: ["玩家", "职业"]
 
 ## 返回值
 
+在此回调中返回 **0** 会阻止玩家生成。使用 [SpawnPlayer](../functions/SpawnPlayer) 可以强制玩家生成。
+
 此回调始终在滤镜脚本中优先触发
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // 若选择第3号职业且非管理员，则禁止选择
@@ -33,24 +35,22 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-当玩家按下 F4 键时也会触发此回调
+当玩家按下 **F4** 键时也会触发此回调
 
 :::
 
 ## 相关回调
 
-以下回调函数可能与此回调相关：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
 - [OnPlayerRequestSpawn](OnPlayerRequestSpawn): 当玩家尝试通过职业选择界面生成时触发
 
 ## 相关函数
 
-以下函数可能与此回调函数相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
 - [AddPlayerClass](../functions/AddPlayerClass): 添加职业类别
-- [SetSpawnInfo](../functions/SetSpawnInfo): 设置玩家生成信息
-- [SetPlayerTeam](../functions/SetPlayerTeam): 设置玩家队伍（影响职业选择）

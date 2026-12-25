@@ -23,7 +23,7 @@ A posição é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 // Um comando simples para manipular este vetor usando o
 // posições de GetPlayerCameraPos. Este comando criará
 // um míssil hidra na direção para onde o jogador está olhando.
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

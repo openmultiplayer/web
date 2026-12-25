@@ -2,7 +2,7 @@
 title: BlockIpAddress
 sidebar_label: BlockIpAddress
 description: Bina-block ang isang IP address mula sa karagdagang komunikasyon sa server para sa isang nakatakdang tagal ng oras (na may pinapayagang mga wildcard).
-tags: []
+tags: ["ip address"]
 ---
 
 ## Description
@@ -20,7 +20,7 @@ Ang function na ito ay hindi nagbabalik ng anumang value.
 
 ## Examples
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // kung nagbigay sila ng masamang password
@@ -31,11 +31,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::tip
 
-Maaaring gamitin ang mga wildcard sa function na ito, halimbawa, ang pagharang sa IP '6.9._._' ay haharangan ang lahat ng IP kung saan ang unang dalawang octet ay 6 at 9 ayon sa pagkakabanggit. Anumang numero ay maaaring maging kapalit ng isang asterisk.
+Maaaring gamitin ang mga wildcard sa function na ito, halimbawa, ang pagharang sa IP `6.9.*.*` ay haharangan ang lahat ng IP kung saan ang unang dalawang octet ay **6** at **9** ayon sa pagkakabanggit. Anumang numero ay maaaring maging kapalit ng isang asterisk.
 
 :::
 

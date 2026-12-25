@@ -22,7 +22,7 @@ Returns the sync rotation of the player-object as boolean (`true`/`false`).
 
 ## Examples
 
-```c
+```pawn
 new objectid = CreatePlayerObject(...);
 new parentid = CreatePlayerObject(...);
 AttachPlayerObjectToObject(playerid, objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);

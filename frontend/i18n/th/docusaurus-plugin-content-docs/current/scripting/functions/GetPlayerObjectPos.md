@@ -2,7 +2,7 @@
 title: GetPlayerObjectPos
 sidebar_label: GetPlayerObjectPos
 description: Get the position of a player object (CreatePlayerObject).
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -19,15 +19,15 @@ Get the position of a player object (CreatePlayerObject).
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The player and/or the object don't exist.
+**0**: The function failed to execute. The player and/or the object don't exist.
 
 The object's position is stored in the specified variables.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetPlayerObjectPos(playerid, objectid, x, y, z);
 ```

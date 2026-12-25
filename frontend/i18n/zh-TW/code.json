@@ -1,0 +1,1450 @@
+{
+  "feature.fullyBackwardsCompatible.title": {
+    "message": "與既有指令碼和用戶端完全向下相容"
+  },
+  "feature.fullyBackwardsCompatible.linkText": {
+    "message": "新手指南"
+  },
+  "feature.scriptingSystem.title": {
+    "message": "全新升級的指令碼系統"
+  },
+  "feature.scriptingSystem.linkText": {
+    "message": "了解有哪些改進"
+  },
+  "feature.communityDevelopment.title": {
+    "message": "由社群共同開發"
+  },
+  "feature.communityDevelopment.linkText": {
+    "message": "造訪 GitHub 組織頁面"
+  },
+  "feature.cppApi.title": {
+    "message": "可擴充的 C++ API"
+  },
+  "feature.cppApi.linkText": {
+    "message": "查看 SDK 原始碼儲存庫"
+  },
+  "partners.server.stats": {
+    "message": "{servers} 臺伺服器共有 {players} 位玩家，平均每臺 {average} 位。"
+  },
+  "servers.sort.relevance": {
+    "message": "相關度"
+  },
+  "servers.sort.players": {
+    "message": "玩家數量"
+  },
+  "servers.search.placeholder": {
+    "message": "依 IP 位址或名稱搜尋"
+  },
+  "partners.note": {
+    "message": "如先前公告，合作夥伴計畫目前暫停接受申請。已預留名額的伺服器仍可加入。如有其他問題，歡迎到 Discord 詢問。"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "頁面加載異常",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到頁面",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "未能搜尋到目標內容",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "請聯絡引薦你造訪此連結的網站管理員，告知該連結已失效",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.admonition.note": {
+    "message": "備註",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "技巧",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.danger": {
+    "message": "危險",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "資訊",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.caution": {
+    "message": "注意",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "返回頂部",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "封存",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "封存",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "部落格清單分頁導航",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "更新的文章",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "更早的文章",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "閱讀時間約{readingTime}分鐘",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "標籤",
+    "description": "The title of the tag list page"
+  },
+  "animations.title": {
+    "message": "open.mp 動畫檢視器"
+  },
+  "animations.library": {
+    "message": "動畫庫："
+  },
+  "animations.selectLibrary": {
+    "message": "選擇動畫庫..."
+  },
+  "animations.animation": {
+    "message": "動畫："
+  },
+  "animations.selectAnimation": {
+    "message": "選擇動畫..."
+  },
+  "animations.index": {
+    "message": "索引："
+  },
+  "animations.frames": {
+    "message": "影格數："
+  },
+  "animations.duration": {
+    "message": "持續時間："
+  },
+  "animations.seconds": {
+    "message": "秒"
+  },
+  "animations.description": {
+    "message": "描述："
+  },
+  "animations.notes": {
+    "message": "備註："
+  },
+  "animations.videoCredits": {
+    "message": "影片致謝："
+  },
+  "animations.usageExamples": {
+    "message": "使用範例："
+  },
+  "animations.selectAnimationPrompt": {
+    "message": "從上方下拉選單選擇動畫即可預覽"
+  },
+  "animations.browsePrompt": {
+    "message": "瀏覽查看所有可用動畫"
+  },
+  "animations.usedByFunctions": {
+    "message": "ApplyAnimation 和 ApplyActorAnimation 函式會使用這些動畫。"
+  },
+  "loadingBanner.followingTrain": {
+    "message": "正在追趕那輛該死的火車..."
+  },
+  "serverRow.copied": {
+    "message": "已複製"
+  },
+  "serverRow.copy": {
+    "message": "複製"
+  },
+  "serverRow.partnerTitle": {
+    "message": "合作認證！"
+  },
+  "serverRow.ompTitle": {
+    "message": "open.mp伺服器"
+  },
+  "serverRow.players": {
+    "message": "玩家數量"
+  },
+  "serverInfo.backToServers": {
+    "message": "← 返回伺服器清單"
+  },
+  "serverInfo.backToPartners": {
+    "message": "← 返回合作夥伴伺服器"
+  },
+  "serverInfo.language": {
+    "message": "語言"
+  },
+  "serverInfo.rule": {
+    "message": "規則"
+  },
+  "serverInfo.value": {
+    "message": "數值"
+  },
+  "serverInfo.lastUpdated": {
+    "message": "上次更新於 {time} 前"
+  },
+  "serverInfo.notFound": {
+    "message": "找不到該伺服器，它可能已離線或不再列出。"
+  },
+  "serverInfo.copied": {
+    "message": "已複製",
+    "description": "Copied server address state"
+  },
+  "serverInfo.copy": {
+    "message": "複製",
+    "description": "Copy server address state"
+  },
+  "serverInfo.gameMode": {
+    "message": "遊戲模式",
+    "description": "Game mode label"
+  },
+  "toast.close": {
+    "message": "關閉通知",
+    "description": "Accessible label for closing a toast notification"
+  },
+  "animations.layoutTitle": {
+    "message": "動畫",
+    "description": "Animations page browser title"
+  },
+  "animations.layoutDescription": {
+    "message": "互動式 open.mp（SA-MP）動畫檢視器，提供影片預覽",
+    "description": "Animations page meta description"
+  },
+  "animations.videoUnavailable": {
+    "message": "無法播放影片",
+    "description": "Fallback message when an animation video fails to load"
+  },
+  "animations.code.forPlayers": {
+    "message": "// 適用於玩家",
+    "description": "Comment in animation usage example for player animations"
+  },
+  "animations.code.forActors": {
+    "message": "// 適用於演員",
+    "description": "Comment in animation usage example for actor animations"
+  },
+  "homepage.layoutDescription": {
+    "message": "《俠盜獵車手：聖安地列斯》的多人模組，與 San Andreas Multiplayer 完全向下相容。",
+    "description": "Homepage meta description"
+  },
+  "partners.note.dismissAria": {
+    "message": "關閉合作夥伴通知",
+    "description": "Accessible label for dismissing the partner note"
+  },
+  "partners.page.title": {
+    "message": "合作夥伴伺服器",
+    "description": "Partner servers page title"
+  },
+  "partners.page.description": {
+    "message": "使用 open.mp 或 SA-MP 的聖安地列斯伺服器清單",
+    "description": "Partner servers page description"
+  },
+  "uid.toast.copiedTitle": {
+    "message": "已複製",
+    "description": "UID copy success toast title"
+  },
+  "uid.toast.copiedMessage": {
+    "message": "UID 巨集已複製到剪貼簿。",
+    "description": "UID copy success toast message"
+  },
+  "uid.page.title": {
+    "message": "UID 產生器",
+    "description": "UID generator page title"
+  },
+  "uid.page.description": {
+    "message": "產生 UID，作為 IComponent 或 IExtension 的唯一識別碼",
+    "description": "UID generator page description"
+  },
+  "launcherSim.join.connect": {
+    "message": "連線",
+    "description": "Launcher connect button"
+  },
+  "launcherSim.join.bannerText": {
+    "message": "你的伺服器",
+    "description": "Sample server banner text"
+  },
+  "launcherSim.join.server": {
+    "message": "伺服器",
+    "description": "Launcher preview join dialog"
+  },
+  "launcherSim.join.address": {
+    "message": "位址",
+    "description": "Launcher preview join dialog"
+  },
+  "launcherSim.column.players": {
+    "message": "玩家數量",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.join.nickname": {
+    "message": "暱稱",
+    "description": "Launcher join dialog nickname label"
+  },
+  "launcherSim.join.version": {
+    "message": "SA-MP 版本",
+    "description": "Launcher join dialog SA-MP version label"
+  },
+  "launcherSim.tab.favorites": {
+    "message": "最愛",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.internet": {
+    "message": "網際網路",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.partners": {
+    "message": "合作夥伴",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.recent": {
+    "message": "最近加入",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.nicknamePlaceholder": {
+    "message": "暱稱...",
+    "description": "Launcher preview nickname placeholder"
+  },
+  "launcherSim.searchPlaceholder": {
+    "message": "搜尋伺服器名稱/模式",
+    "description": "Launcher preview search placeholder"
+  },
+  "launcherSim.column.name": {
+    "message": "名稱",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.ping": {
+    "message": "延遲",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.mode": {
+    "message": "遊戲模式",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.menu.connect": {
+    "message": "連線",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.addToFavorites": {
+    "message": "新增到最愛",
+    "description": "Launcher preview button"
+  },
+  "launcherSim.menu.copy": {
+    "message": "複製伺服器資訊",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.column.rule": {
+    "message": "規則",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.value": {
+    "message": "數值",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.filter.title": {
+    "message": "篩選：",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.omp": {
+    "message": "僅 open.mp 伺服器",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.nonEmpty": {
+    "message": "有玩家的伺服器",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.unpassworded": {
+    "message": "無密碼伺服器",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.language": {
+    "message": "語言：",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.notification.favorited": {
+    "message": "已新增到最愛！",
+    "description": "Launcher preview: notification"
+  },
+  "launcherSim.ariaLabel": {
+    "message": "顯示範例伺服器清單的 open.mp 啟動器",
+    "description": "Accessible label for the launcher picture"
+  },
+  "launcherSim.column.player": {
+    "message": "玩家",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.score": {
+    "message": "分數",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.copy": {
+    "message": "複製",
+    "description": "Launcher preview: copy address"
+  },
+  "npcCallbacksNote.message": {
+    "message": "NPC 也可以呼叫這個回呼函式。",
+    "description": "Note shown on callback docs pages when NPCs can also call the callback"
+  },
+  "versionWarn.name.function": {
+    "message": "函式",
+    "description": "Default item name in a version warning"
+  },
+  "versionWarn.name.callback": {
+    "message": "回呼函式",
+    "description": "Callback item name in a version warning"
+  },
+  "versionWarn.message": {
+    "message": "此{name}於 {version} 版本中新增，在更早的版本中無法使用！",
+    "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
+  },
+  "servers.add.successMessage": {
+    "message": "{serverName} 已新增到我們的待審核清單中。如果最多 48 小時後仍未顯示，你可以到 Discord 聯絡我們！",
+    "description": "Toast message shown after submitting a server to the pending list"
+  },
+  "servers.add.successTitle": {
+    "message": "伺服器已提交！",
+    "description": "Toast title shown after a server submission succeeds"
+  },
+  "servers.add.failureMessage": {
+    "message": "狀態碼 {status}：{error}",
+    "description": "Toast message shown after a server submission fails"
+  },
+  "servers.add.failureTitle": {
+    "message": "提交失敗！",
+    "description": "Toast title shown after a server submission fails"
+  },
+  "servers.add.errorMessage": {
+    "message": "提交伺服器時發生錯誤",
+    "description": "Toast message shown after an unexpected server submission error"
+  },
+  "servers.add.errorTitle": {
+    "message": "錯誤",
+    "description": "Generic toast error title"
+  },
+  "servers.add.addressPlaceholder": {
+    "message": "play.example.com:7777",
+    "description": "Add server address input placeholder"
+  },
+  "servers.pages.label": {
+    "message": "伺服器清單分頁",
+    "description": "Accessible label for the server list pagination"
+  },
+  "servers.pages.previous": {
+    "message": "上一頁",
+    "description": "Server list previous page button"
+  },
+  "servers.pages.next": {
+    "message": "下一頁",
+    "description": "Server list next page button"
+  },
+  "servers.sort.name": {
+    "message": "名稱",
+    "description": "Sort by server name"
+  },
+  "servers.sort.mode": {
+    "message": "遊戲模式",
+    "description": "Sort by game mode"
+  },
+  "servers.sort.language": {
+    "message": "語言",
+    "description": "Sort by language"
+  },
+  "servers.language.all": {
+    "message": "所有語言",
+    "description": "All languages filter option"
+  },
+  "carousel.previous": {
+    "message": "上一個",
+    "description": "Carousel previous button"
+  },
+  "carousel.next": {
+    "message": "下一個",
+    "description": "Carousel next button"
+  },
+  "downloads.launcher.pageTitle": {
+    "message": "open.mp 啟動器",
+    "description": "Launcher downloads page title"
+  },
+  "downloads.launcher.layoutDescription": {
+    "message": "下載 open.mp 啟動器版本",
+    "description": "Launcher downloads page meta description"
+  },
+  "downloads.launcher.pageSubtitle": {
+    "message": "在 open.mp 和 SA-MP 伺服器上遊玩《俠盜獵車手：聖安地列斯》多人連線。",
+    "description": "Launcher downloads page subtitle"
+  },
+  "downloads.server.pageTitle": {
+    "message": "open.mp 伺服器",
+    "description": "Server downloads page title"
+  },
+  "downloads.server.layoutDescription": {
+    "message": "下載 open.mp 伺服器端版本",
+    "description": "Server downloads page meta description"
+  },
+  "downloads.server.pageSubtitle": {
+    "message": "架設自己的《俠盜獵車手：聖安地列斯》多人伺服器。",
+    "description": "Server downloads page subtitle"
+  },
+  "servers.page.title": {
+    "message": "伺服器",
+    "description": "Servers page title"
+  },
+  "servers.page.description": {
+    "message": "使用 open.mp 和 SA-MP 的聖安地列斯伺服器清單",
+    "description": "Servers page description"
+  },
+  "downloads.latestBadge": {
+    "message": "最新",
+    "description": "Badge for latest release"
+  },
+  "downloads.releaseDate": {
+    "message": "發布於 {date}",
+    "description": "Release date label"
+  },
+  "downloads.release.highlights": {
+    "message": "重點更新",
+    "description": "Release highlights heading"
+  },
+  "downloads.release.viewChangelog": {
+    "message": "查看完整更新記錄",
+    "description": "Expandable changelog summary"
+  },
+  "downloads.release.viewOnGitHub": {
+    "message": "在 GitHub 上查看發布",
+    "description": "Fallback button per release"
+  },
+  "downloads.release.githubTitle": {
+    "message": "在 GitHub 上查看發布",
+    "description": "Title attribute for the GitHub release link"
+  },
+  "downloads.release.github": {
+    "message": "GitHub",
+    "description": "Link to release page on GitHub"
+  },
+  "downloads.release.dynSslNote": {
+    "message": "* DynSSL 版本要求你的 Linux 發行版中已安裝 libssl。",
+    "description": "Note about DynSSL version requiring libssl"
+  },
+  "downloads.hideOlderReleases": {
+    "message": "隱藏較舊版本",
+    "description": "Button to hide older releases"
+  },
+  "downloads.showOlderReleases": {
+    "message": "查看 {count} 個較舊版本",
+    "description": "Button to show older releases"
+  },
+  "downloads.opensourceTrust": {
+    "message": "每個版本都開放原始碼。你可以自行編譯，或直接從 GitHub 下載。",
+    "description": "Open source trust message for downloads pages"
+  },
+  "downloads.downloadFromGithub": {
+    "message": "從 GitHub 下載",
+    "description": "Button label to open GitHub releases page"
+  },
+  "notFound.title": {
+    "message": "找不到頁面",
+    "description": "404 page title"
+  },
+  "notFound.imageAlt": {
+    "message": "GTA 火車任務的螢幕截圖",
+    "description": "Alt text for the 404 page image"
+  },
+  "notFound.home": {
+    "message": "首頁",
+    "description": "404 page home button"
+  },
+  "notFound.docs": {
+    "message": "文件",
+    "description": "404 page documentation button"
+  },
+  "notFound.servers": {
+    "message": "伺服器",
+    "description": "404 page servers button"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "文章分頁導航",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "較新一篇",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "較舊一篇",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "查看所有標籤",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "系統模式",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "淺色模式",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "暗黑模式",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切換淺色/暗黑模式（當前為{mode}）",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "頁面路徑",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文件分頁",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一個",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一個",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文件帶有標籤",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged}「{tagName}」",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "此為 {siteTitle} {versionLabel} 版尚未發行的文件。",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "此為 {siteTitle} {versionLabel} 版的文件，現已不再積極維護。",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新的文件請參閱 {latestVersionLink} ({versionLabel})。",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "編輯此頁",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading}的直接連結",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "於 {date} ",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "由 {user} ",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最後{byUser}{atDate}更新",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "選擇版本",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "標籤：",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "關閉",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.admonition.warning": {
+    "message": "注意",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近文章導航",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展開側邊欄分類 '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "折疊側邊欄分類 '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（在新分頁開啟）",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主導航",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "選擇語言",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本頁總覽",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "閱讀更多",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "閱讀 {title} 的全文",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "複製",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "已複製",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "複製程式碼到剪貼簿",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切換自動換行",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "主頁面",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收起側邊欄",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收起側邊欄",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "文件側邊欄",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "關閉導航欄",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 回到主選單",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "切換導航欄",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "展開下拉式選單",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "收合下拉式選單",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展開側邊欄",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展開側邊欄",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看全部 {count} 個結果"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜尋",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "清除查詢",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "取消",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.searchBox.placeholderText": {
+    "message": "搜尋文件",
+    "description": "The placeholder text for the main search input field"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAi": {
+    "message": "提出其他問題...",
+    "description": "The placeholder text when in AI question mode"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAiStreaming": {
+    "message": "正在回答...",
+    "description": "The placeholder text for search box when AI is streaming an answer"
+  },
+  "theme.SearchModal.searchBox.enterKeyHint": {
+    "message": "搜尋",
+    "description": "The hint for the search box enter key text"
+  },
+  "theme.SearchModal.searchBox.enterKeyHintAskAi": {
+    "message": "發送",
+    "description": "The hint for the Ask AI search box enter key text"
+  },
+  "theme.SearchModal.searchBox.searchInputLabel": {
+    "message": "搜尋",
+    "description": "The ARIA label for search input"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonText": {
+    "message": "返回關鍵詞搜尋",
+    "description": "The text for back to keyword search button"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonAriaLabel": {
+    "message": "返回關鍵詞搜尋",
+    "description": "The ARIA label for back to keyword search button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "最近搜尋",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "沒有最近搜尋",
+    "description": "The text when there are no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "保存這個搜尋",
+    "description": "The title for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "從歷史記錄中刪除這個搜尋",
+    "description": "The title for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "最愛",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "從最愛清單中刪除這個搜尋",
+    "description": "The title for remove favorite search button"
+  },
+  "theme.SearchModal.startScreen.recentConversationsTitle": {
+    "message": "最近的對話",
+    "description": "The title for recent conversations"
+  },
+  "theme.SearchModal.startScreen.removeRecentConversationButtonTitle": {
+    "message": "從歷史記錄中刪除此對話",
+    "description": "The title for remove recent conversation button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "無法獲取結果",
+    "description": "The title for error screen"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "你可能需要檢查網路連接。",
+    "description": "The help text for error screen"
+  },
+  "theme.SearchModal.resultsScreen.askAiPlaceholder": {
+    "message": "詢問 AI：",
+    "description": "The placeholder text for Ask AI input"
+  },
+  "theme.SearchModal.askAiScreen.disclaimerText": {
+    "message": "回答由 AI 生成，可能存在錯誤，請覈實內容。",
+    "description": "The disclaimer text for AI answers"
+  },
+  "theme.SearchModal.askAiScreen.relatedSourcesText": {
+    "message": "相關來源",
+    "description": "The text for related sources"
+  },
+  "theme.SearchModal.askAiScreen.thinkingText": {
+    "message": "思考中...",
+    "description": "The text when AI is thinking"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonText": {
+    "message": "複製",
+    "description": "The text for copy button"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonCopiedText": {
+    "message": "已複製！",
+    "description": "The text for copy button when copied"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonTitle": {
+    "message": "複製",
+    "description": "The title for copy button"
+  },
+  "theme.SearchModal.askAiScreen.likeButtonTitle": {
+    "message": "贊",
+    "description": "The title for like button"
+  },
+  "theme.SearchModal.askAiScreen.dislikeButtonTitle": {
+    "message": "踩",
+    "description": "The title for dislike button"
+  },
+  "theme.SearchModal.askAiScreen.thanksForFeedbackText": {
+    "message": "感謝你的意見回饋！",
+    "description": "The text for thanks for feedback"
+  },
+  "theme.SearchModal.askAiScreen.preToolCallText": {
+    "message": "搜尋中...",
+    "description": "The text before tool call"
+  },
+  "theme.SearchModal.askAiScreen.duringToolCallText": {
+    "message": "正在搜尋 ",
+    "description": "The text during tool call"
+  },
+  "theme.SearchModal.askAiScreen.afterToolCallText": {
+    "message": "已搜尋",
+    "description": "The text after tool call"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "選中",
+    "description": "The select text for footer"
+  },
+  "theme.SearchModal.footer.submitQuestionText": {
+    "message": "提交問題",
+    "description": "The submit question text for footer"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "Enter 鍵",
+    "description": "The ARIA label for select key in footer"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "導航",
+    "description": "The navigate text for footer"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "向上鍵",
+    "description": "The ARIA label for navigate up key in footer"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "向下鍵",
+    "description": "The ARIA label for navigate down key in footer"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "關閉",
+    "description": "The close text for footer"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "Esc 鍵",
+    "description": "The ARIA label for close key in footer"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "搜尋提供",
+    "description": "The 'Powered by' text for footer"
+  },
+  "theme.SearchModal.footer.backToSearchText": {
+    "message": "返回搜尋",
+    "description": "The back to search text for footer"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "沒有結果：",
+    "description": "The text when there are no results"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "試試搜尋",
+    "description": "The text for suggested query"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "認為這個查詢應該有結果？",
+    "description": "The text for reporting missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "請告知我們。",
+    "description": "The link text for reporting missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "搜尋文件",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 份文件",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」的搜尋結果",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "在文件中搜尋",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "在此輸入搜尋詞",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "搜尋",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "由 Algolia 提供",
+    "description": "The description label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "未找到結果",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "正在獲取新的搜尋結果...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇文章",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} 含有標籤「{tagName}」",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "作者",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "查看所有作者",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "該作者尚未撰寫任何文章。",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出頁",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "此頁面未列出。搜尋引擎不會對其索引，只有擁有直接連結的用戶才能造訪。",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "草稿頁",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "此頁面是草稿，僅在開發環境中可見，不會包含在正式版本中。",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 個項目",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重試",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳到主要內容",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.docs.sidebar.filterPlaceholder": {
+    "message": "篩選文件",
+    "description": "Placeholder for the docs sidebar filter input"
+  },
+  "theme.docs.sidebar.clearFilter": {
+    "message": "清除篩選條件",
+    "description": "ARIA label for clearing the docs sidebar filter"
+  },
+  "theme.docs.sidebar.filterNoResults": {
+    "message": "沒有相符的文件",
+    "description": "Title shown when the docs sidebar filter has no matches"
+  },
+  "theme.docs.sidebar.filterNoResultsHint": {
+    "message": "請試試其他搜尋字詞。",
+    "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "關閉",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "加入",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "玩得開心！",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp 啟動器",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "即將離開 open.mp",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "此連結由 {server} 新增，指向一個不由 open.mp 營運或審核的網站。",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "關於此伺服器的任何事務，例如申請、幫派或封鎖，請詢問該伺服器自己的管理團隊。open.mp 無法處理這些問題。",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "返回",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "前往網站",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp 上的 {server}：線上玩家、遊戲模式、規則以及加入位址。",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "合作夥伴",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "有密碼",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} 名玩家",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "顯示天氣 ID",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "網站",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "語言",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "排序方式",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "上一個",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "下一個",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "上一個伺服器：{server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "下一個伺服器：{server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "其他伺服器",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "播放投影片",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "暫停投影片",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "行動啟動器",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "搜尋伺服器",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "用戶端即將推出",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "最新",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "來自 open.mp 團隊的新聞、版本發布與幕後故事。",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS 訂閱",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "較早的文章",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← 返回部落格",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "本頁",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "在 GitHub 上編輯",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "以 Markdown 檢視",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "複製連結",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "連結已複製",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "架設伺服器",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "安裝伺服器、遷移 SA-MP 遊戲模式並完成設定。",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "安裝與遷移",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux 伺服器",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "常見伺服器問題",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "腳本撰寫",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Pawn 語言，以及撰寫腳本會用到的所有函式、回呼和 ID 清單。",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Pawn 語言",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "回呼，從 OnGameModeInit 開始",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "open.mp 新增內容",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID：載具、外觀、武器……",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "用戶端與遊玩",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "在 open.mp 和 SA-MP 伺服器上遊玩的指令、設定與問題排解。",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "用戶端指令",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "常見用戶端問題",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "在 Linux 上遊玩",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "教學",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "從連接埠轉送到撰寫外掛的逐步指南。",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "連接埠轉送",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "字串處理",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "外掛開發",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions}個函式 · {callbacks}個回呼 · {resources}個資源清單",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "轎車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "工業",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "特殊載具",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "跑車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "公共服務",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "越野",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "機車與自行車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "拖車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "飛機",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "船隻",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "直升機",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "低底盤車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "遙控載具",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "旅行車",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "敞篷車",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "複製 ID",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "已複製",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "模型名稱",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "依名稱、ID 或模型名稱搜尋",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "搜尋載具",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "清除搜尋",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{shown} / {total} 輛載具",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "分類",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "全部",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "沒有符合的載具。換個名稱試試，或顯示全部分類。",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} 個座位",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "在模型檢視器中檢視",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "男性",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "女性",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "依名稱、ID、模型或地點搜尋",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "搜尋外觀",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{shown} / {total} 個外觀",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "性別",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "沒有符合的外觀。換個名稱試試，或顯示兩種性別。",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "於 SA-MP 0.3.7 RC3 新增，舊版用戶端沒有",
+    "description": "Tooltip on the badge of skins 300 to 311"
+  }
+}

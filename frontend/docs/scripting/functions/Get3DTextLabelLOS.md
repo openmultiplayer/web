@@ -21,7 +21,7 @@ Returns the line-of-sight of the 3D text label as boolean (`false`/`true`).
 
 ## Examples
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new bool:testLOS;
 

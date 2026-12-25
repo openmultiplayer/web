@@ -2,7 +2,7 @@
 title: fgetchar
 sidebar_label: fgetchar
 description: Reads a single character from a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ If succeed, it returns the extended ASCII or UTF-8 value of the character at the
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read),
 
@@ -32,7 +32,7 @@ new File:handle = fopen("file.txt", io_read),
 if (handle)
 {
     // Read all characters, while ignoring UTF-8.
-    while((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, 0, false)) != EOF)
     {
         // Print the character
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -48,11 +48,11 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

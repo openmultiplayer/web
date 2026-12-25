@@ -16,9 +16,9 @@ Obtenha o ponto de desova inicial do ator.
 | ----------------- | -------------------------------------------------------------------------- |
 | actorid           | O ID do ator para obter o ponto de desova de                               |
 | &skin             | Uma variável na qual armazenar o skin, passada por referência.             |
-| &Float:spawnX     | Uma variável flutuante na qual armazenar o spawnX, passada por referência. |
+| &Float:spawnX     | Uma variável float na qual armazenar o spawnX, passada por referência. |
 | &Float:spawnY     | Uma variável float na qual armazenar o spawnY, passada por referência.     |
-| &Float:spawnZ     | Uma variável flutuante na qual armazenar o spawnZ, passada por referência. |
+| &Float:spawnZ     | Uma variável float na qual armazenar o spawnZ, passada por referência. |
 | &Float:spawnAngle | Uma variável float na qual armazenar o spawnAngle, passada por referência. |
 
 ## Valores de retorno
@@ -27,7 +27,7 @@ Retorna **true** se o ator for válido, caso contrário, retorna **false**.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -49,5 +49,5 @@ public OnGameModeInit()
 - [CreateActor](CreateActor): Crie um ator (estático NPC).
 - [GetActorPos](GetActorPos): Obtenha a posição de um ator.
 - [SetActorPos](SetActorPos): Define a posição de um ator.
-- [GetActorSkin](GetActorSkin): Obtenha a pele do ator.
+- [GetActorSkin](GetActorSkin): Obtenha a skin do ator.
 - [SetActorSkin](SetActorSkin): Defina a skin do ator.

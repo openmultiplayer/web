@@ -7,7 +7,7 @@ tags: ["string"]
 
 ## Descrição
 
-Esta função concatena (junta) duas strings numa string de destino.
+Esta função [concatena](https://en.wikipedia.org/wiki/Concatenation) (junta) duas strings numa string de destino.
 
 | Nome                      | Descrição                                                     |
 | ------------------------- | ------------------------------------------------------------- |
@@ -21,7 +21,7 @@ O comprimento da nova string de destino.
 
 ## Exemplos
 
-```c
+```pawn
 new string[40] = "Hello";
 strcat(string, " World!");
 

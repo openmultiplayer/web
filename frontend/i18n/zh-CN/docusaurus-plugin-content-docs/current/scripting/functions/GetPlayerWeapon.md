@@ -2,7 +2,7 @@
 title: GetPlayerWeapon
 sidebar_label: GetPlayerWeapon
 description: 获取玩家当前持有的武器ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -15,11 +15,11 @@ tags: ["玩家"]
 
 ## 返回值
 
-玩家当前持有的武器 ID。若指定玩家不存在，返回 **-1**
+玩家当前持有的[武器](../resources/weaponids) ID。若指定玩家不存在，返回 **-1**
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 检测杀手是否为有效玩家
@@ -36,11 +36,11 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-当玩家处于驾驶状态(`PLAYER_STATE_DRIVER`)或乘客状态(`PLAYER_STATE_PASSENGER`)时，此函数返回玩家进入车辆前持有的武器。若通过作弊手段在车辆内生成武器，此函数无法检测。
+当玩家处于驾驶状态(`PLAYER_STATE_DRIVER`)或乘客状态(`PLAYER_STATE_PASSENGER`)时，此函数返回玩家进入载具前持有的武器。若通过作弊手段在载具内生成武器，此函数无法检测。
 
 :::
 
@@ -52,10 +52,10 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 ## 相关函数
 
-- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家武器库详细信息
-- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家指定武器
-- [ResetPlayerWeapons](ResetPlayerWeapons): 清空玩家所有武器
-- [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家特定武器
+- [GetPlayerWeaponData](GetPlayerWeaponData): 获取玩家所持武器的相关信息
+- [GivePlayerWeapon](GivePlayerWeapon): 给予玩家武器
+- [ResetPlayerWeapons](ResetPlayerWeapons): 移除玩家所有武器
+- [RemovePlayerWeapon](RemovePlayerWeapon): 移除玩家指定武器
 
 ## 相关资源
 

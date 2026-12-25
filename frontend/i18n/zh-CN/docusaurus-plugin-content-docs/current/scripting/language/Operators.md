@@ -1,25 +1,26 @@
 ---
 title: "关键字：操作符"
 sidebar_label: "关键字：操作符"
+tags: ["pawn", "language"]
 ---
 
 ## `char`
 
 `char` 返回存储指定数量字符（打包字符串）所需的内存单元数。即存储给定字节数所需的 4 字节内存单元数量。例如：
 
-```c
+```pawn
 4 char
 ```
 
 返回 1。
 
-```c
+```pawn
 3 char
 ```
 
 返回 1（无法存在 3/4 个变量单元）。
 
-```c
+```pawn
 256 char
 ```
 
@@ -27,7 +28,7 @@ sidebar_label: "关键字：操作符"
 
 通常用于变量声明：
 
-```c
+```pawn
 new
     someVar[40 char];
 ```
@@ -40,7 +41,7 @@ new
 
 检查符号是否已定义，主要用于预处理指令 `#if`：
 
-```c
+```pawn
 new
     someVar = 5;
 #if defined someVar
@@ -52,7 +53,7 @@ new
 
 常见用途是根据宏定义生成不同代码：
 
-```c
+```pawn
 #define FILTERSCRIPT
 
 #if defined FILTERSCRIPT
@@ -76,7 +77,7 @@ public OnGameModeInit()
 
 返回数组的 元素数量：
 
-```c
+```pawn
 new
     someVar[10];
 printf("%d", sizeof (someVar));
@@ -84,13 +85,13 @@ printf("%d", sizeof (someVar));
 
 输出：
 
-```c
+```pawn
 10
 ```
 
 多维数组示例：
 
-```c
+```pawn
 new
     someVar[2][10];
 printf("%d %d", sizeof (someVar), sizeof (someVar[]));
@@ -98,7 +99,7 @@ printf("%d %d", sizeof (someVar), sizeof (someVar[]));
 
 输出：
 
-```c
+```pawn
 2 10
 ```
 
@@ -110,28 +111,28 @@ printf("%d %d", sizeof (someVar), sizeof (someVar[]));
 
 返回表示变量标签的数值：
 
-```c
+```pawn
 new
     someVar,
     Float:someFloat;
 printf("%d %d", tagof (someVar), tagof (someFloat));
 ```
 
-输出可能显示为乱码：
+结果为：
 
-```c
+```pawn
 -./,),(-*,( -1073741820
 ```
 
-实际对应十六进制值：
+这是一个小 bug，但基本上表示：
 
-```c
+```pawn
 0x80000000 0xC0000004
 ```
 
 检查变量是否为浮点类型（带 `Float:` 标签）：
 
-```c
+```pawn
 new Float: fValue = 6.9;
 
 new tag = tagof (fValue);

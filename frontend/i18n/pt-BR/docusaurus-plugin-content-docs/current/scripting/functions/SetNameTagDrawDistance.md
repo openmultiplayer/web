@@ -2,7 +2,7 @@
 title: SetNameTagDrawDistance
 sidebar_label: SetNameTagDrawDistance
 description: "Defina a distância máxima para exibir os nomes dos jogadores."
-tags: []
+tags: ["player", "nametag"]
 ---
 
 
@@ -20,10 +20,10 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 SetNameTagDrawDistance(20.0);
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -35,4 +35,4 @@ A distância padrão é 70.0 unidades SA
 
 - [LimitGlobalChatRadius](LimitGlobalChatRadius): Limite a distância necessária entre os jogadores para ver o chat.
 - [ShowNameTags](ShowNameTags): Ativa ou desativa etiquetas de nome.
-- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o crachá de um determinado jogador.
+- [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Mostra ou oculta o name tag de um determinado jogador.

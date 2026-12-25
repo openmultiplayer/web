@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Bir filterscript unload edildiğinde tetiklenir.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Açıklama
@@ -11,7 +11,7 @@ Bu geri çağırma bir filterscript unload edildiğinde tetiklenir. Sadece unloa
 
 ## Örnek
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

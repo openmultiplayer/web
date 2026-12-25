@@ -2,6 +2,7 @@
 title: 字符串操作
 sidebar_label: 字符串操作
 description: 关于所有字符串操作的初学者友好教程
+tags: ["tutorial", "string"]
 ---
 
 ## 简介
@@ -279,9 +280,9 @@ text_1[0] = '\0';
 
 ## 字符串操作功能
 
-在处理多文本块时，_pawn_ 可以满足你的需求，它提供了一些非常基本的功能，可以高效地完成工作.
+在处理多文本块时，_pawn_ 可以满足你的需求，它提供了一些非常基本的功能，可以高效地完成工作，无需自己编写，因为原生支持能保证速度和优化。
 
-以下是一些本地支持的函数 (_摘自 string.inc_);
+以下是一些原生支持的函数 (_摘自 string.inc_);
 
 ```cpp
 native strlen(const string[]);
@@ -309,7 +310,7 @@ native memcpy(dest[], const source[], index=0, numbytes, maxlength=sizeof dest);
 
   ```cpp
   new str_dest[12] = "Hello", str_source[7] = " World";
-  strcat(str_dest,str_source);
+  strcat(str_dest, str_source);
   ```
 
 如果我们输出 `str_dest`，它将显示 **Hello World**，这两个字符串被添加到一起，结果存储在 `str_dest` 中，_“Hello” + “ World” = “Hello World”_，注意我们在第二个字符串中包含了一个空格，是的，空格本身也是一个字符，根据 _ASCII_ 表，它的值是 `32`。如果我们没有添加空格，结果字符串将是 **HelloWorld**。
@@ -387,7 +388,7 @@ format(formatMsg, sizeof(formatMsg), "This is "#THIS_YEAR", not"NEW_YEAR);
 ```cpp
 new formatMsg[29];
 
-// 一组单引号
+// 一组双引号
 format(formatMsg, sizeof(formatMsg), "This is reality...or is it?!");
 
 // 多组双引号
@@ -404,7 +405,7 @@ format(formatMsg, sizeof(formatMsg), "This is reality""...""or is it?!");
 
 ```cpp
 new badString[100];
-badString ="Hello :)";
+badString = "Hello :)";
 ```
 
 我们声明了一个包含 _100 个单元格_ 的字符串，_1 个单元格_ 占用 _4 字节_，让我们做一些基本的数学运算，_100 \* 4 = 400_ 字节，这大约是 _0.0004 兆字节_，对于今天的标准来说，这确实不算什么，但假设在一个庞大的脚本中，你显然会使用多个字符串，_60_，_70_，甚至 _100_ 个字符串？（_可能更多_），这些微小的数字会叠加在一起，导致一个更大的总数，并且可能会给你带来严重的问题。我敢保证，当你与那些大小是五倍以上的字符串相比时，我们声明的字符串还远远算不上愚蠢。
@@ -415,7 +416,7 @@ badString ="Hello :)";
 
 ```cpp
 new goodString[12];
-goodString="Good string";
+goodString = "Good string";
 ```
 
 看看我们如何节省了内存？仅仅 **48** 字节，没有额外的负担，避免了后续可能出现的问题，感觉好多了。
@@ -446,7 +447,7 @@ pkString_1 = !#pawn;
 | 字节   | 0 . 1 . 2 . 3        | 0 . 1 . 2 . 3        | 0 . 1 . 2 . 3        | 0 . 1 . 2 . 3        | 0 . 1 . 2 . 3     |
 | 字符   | \0 . \0 . \0 . **p** | \0 . \0 . \0 . **a** | \0 . \0 . \0 . **w** | \0 . \0 . \0 . **n** | \0 . \0 . \0 . \0 |
 
-And this is what `pkString_1` would be like in the second example;
+在第二个示例中，`pkString_1` 的样子如下；
 
 | 单元格 | 0                             | 1                 |
 | ------ | ----------------------------- | ----------------- |
@@ -460,8 +461,8 @@ new pkString_2[5 char];
 
 pkString_2{0} = 'p';
 pkString_2{1} = 97; // 字符 "a" 的 ASCII 码。
-pkString_2{2} = 0b1110111; // 二进制的 199 转换为十进制为字符 "w"。
-pkString_2{3} = 0x6E; // 十六进制的 110 转换为十进制为字符 "n"。
+pkString_2{2} = 0b1110111; // 十进制数 199 的二进制表示，对应字符 "w"。
+pkString_2{3} = 0x6E; // 十进制数 110 的十六进制表示，对应字符 "n"。
 pkString_2{4} = EOS; // EOS（字符串结尾），值为 0，即 \0（NUL）的 ASCII 码，空字符。
 ```
 
@@ -513,7 +514,7 @@ What about you?
 
 注意我们在这里使用了与 `format` 函数相同的方式使用井号 `#`，如果值是整数，你需要在前面加上 `#`，这样它就会被视为字符串。
 
-还要记住，`print` 函数确实支持压缩字符串，但只接受字符串类型的变量（_字符数组_），传递任何不是数组的内容或字符串（_无论是双引号中的字符串还是由井号符号前缀的字符串_）都会导致编译错误，因此，以下操作都无法实现：
+还要记住，`print` 函数确实支持打包字符串，但只接受字符串类型的变量（_字符数组_），传递任何不是数组的内容或字符串（_无论是双引号中的字符串还是由井号符号前缀的字符串_）都会导致编译错误，因此，以下操作都无法实现：
 
 ```cpp
 // 情况 1
@@ -562,7 +563,7 @@ print("A");
 
 这是 “_打印格式化(print formatted)_”, 简单来说，这是前一个 `print` 函数的扩展版本，更具体地说，它像是 `format` 函数和 `print` 函数的组合，这意味着它也在服务器控制台上打印字符，但具有格式化输出文本的好处.
 
-与 `print` 不同，`printf` 接受多个参数，并且可以是不同的类型，但它不支持压缩字符串。为了扩展其功能，我们使用这些称为“_格式说明符(format specifiers)_”的序列，稍后会详细介绍。输出超过 **1024** 个字符会<u>导致服务器崩溃</u>，请注意这一点
+与 `print` 不同，`printf` 接受多个参数，并且可以是不同的类型，但它不支持打包字符串。为了扩展其功能，我们使用这些称为“_格式说明符_”的序列，稍后会详细介绍。输出超过 **1024** 个字符会<u>导致服务器崩溃</u>，请注意这一点
 
 ```cpp
 #define RANDOM_STRING "Vsauce"
@@ -606,7 +607,7 @@ SendClientMessage(1, -1, "Hello there!");
 new mornMsg[] = "Hello!";
 
 SendClientMessage(0, -1, mornMsg);
-SendClientMessage(0, -1, "How are you ",STRING_MSG#?);
+SendClientMessage(0, -1, "How are you ", STRING_MSG#?);
 ```
 
 正如你在上面的示例中看到的，这将向 ID _0_ 的玩家发送两条白色的信息，第一条信息将显示“_Hello!_”，第二条信息将显示“_How are you today?_”，这与其他函数的工作方式非常相似。请记住，预定义的常量整数必须以 `#` 号作为前缀.
@@ -682,7 +683,7 @@ SendClientMessageToAll(0xFFFFFFFF, "Hello everyone!");
 SendClientMessageToAll(0x00FF00FF, "I'm green{000000}, and {FF0000}I'm red");
 ```
 
-这将向所有人发送以下消息（_I'm green, and I'm red_）：
+这将向所有人发送以下消息（_而且我可不是意大利人_）：
 
 <span style={{color: '#00ff00ff'}}>我为绿色</span><span style={{color: '#ffffff'}}>, 并且 </span><span style={{color: '#ff0000'}}>我为红色</span>
 
@@ -702,25 +703,25 @@ SendClientMessageToAll(COLOR_GREEN, "我是绿色的文本");
 SendClientMessageToAll(COLOR_BLUE, "我是蓝色的文本");
 ```
 
-The latter can be done on embedded colors too;
+后一种方式同样适用于嵌入颜色；
 
 ```cpp
 #define COL_RED "{FF0000}"
-#define COL_GREEN {00FF4A}
+#define COL_GREEN "00FF4A"
 #define COL_BLUE "{0058FF}"
 
 SendClientMessageToAll(-1, ""COL_RED"我是红色的文本");
-SendClientMessageToAll(-1, "{"COL_GREEN}"我是绿色"COL_BLUE"和蓝色");
+SendClientMessageToAll(-1, "{"COL_GREEN"}我是绿色"COL_BLUE"和蓝色");
 ShowPlayerDialog(playerid, 0, DIALOG_STYLE_MSGBOX, "注意", "{"COL_GREEN"}你好! "COL_RED"近况如何?", "关闭", "");
 ```
 
 在编译时，所有预定义的常量将被替换为它们的值，因此，`"COL_RED"我是红色的文本` 变成了 `"{FF0000}"我是红色的文本`，注意我们使用了两种预定义颜色的方法，`RRGGBB` 和 `{RRGGBB}`，选择哪种方法取决于个人偏好，个人来说，我觉得定义为 `RRGGBB` 更清晰，因为使用了大括号，这使得我们可以明显看出我们在嵌入颜色。
 
-这就是对话框和客户端消息字符串中颜色嵌入的总体方法，在客户端消息、对话框、3D 文本标签、物体材质文本和车辆号牌中使用颜色是可能的，但 SA-MP 也有文本绘图（textdraws）和游戏文本（gametexts）功能，然而这些不支持 RGB 表示法，因此添加颜色的方式有所不同。
+这就是对话框和客户端消息字符串中颜色嵌入的总体方法，在客户端消息、对话框、3D 文本标签、物体材质文本和载具号牌中使用颜色是可能的，但 SA-MP 也有文本绘图（textdraws）和游戏文本（gametexts）功能，然而这些不支持 RGB 表示法，因此添加颜色的方式有所不同。
 
 #### 文本绘图（Textdraws）和游戏文本（Gametexts）
 
-如上所述，**RGB** 表示法不被支持，但幸运的是，我们有其他方法来解决这个问题，对于文本绘图，你可以使用本地函数 [TextDrawColor](../scripting/functions/TextDrawColor) 来更改文本绘图的颜色，但这与文本绘图的 **RGBA** 颜色空间对于客户端消息和对话框是一样的，颜色不能被嵌入。为此，我们使用特殊的字符组合来引用颜色和其他一些符号，你可以在 [这里](../scripting/resources/gametextstyles) 查看它们。
+如上所述，**RGB** 表示法不被支持，但幸运的是，我们有其他方法来解决这个问题，对于文本绘图，你可以使用原生函数 [TextDrawColor](../scripting/functions/TextDrawColor) 来更改文本绘图的颜色，但这与文本绘图的 **RGBA** 颜色空间对于客户端消息和对话框是一样的，颜色不能被嵌入。为此，我们使用特殊的字符组合来引用颜色和其他一些符号，你可以在 [这里](../scripting/resources/gametextstyles) 查看它们。
 
 | 代码           | 颜色 |
 | -------------- | ---- |
@@ -827,7 +828,7 @@ Hello 2018
 print("Hello 2018\b9");
 ```
 
-如果你猜对了，没错，这将打印 ** 你好，2019**，那么，让我们来看看它是如何工作的：机器将逐个字符地处理字符串，直到它抵达退格转义序列的位置，然后它将向后移动一个位置，这将选择那里的任何字符，在本例中是 8，然后，它将在其位置上插入 9.
+如果你猜对了，没错，这将打印 **Hello 2019**，那么，让我们来看看它是如何工作的：机器将逐个字符地处理字符串，直到它抵达退格转义序列的位置，然后它将向后移动一个位置，这将选择那里的任何字符，在本例中是 8，然后，它将在其位置上插入 9.
 
 ```
 Hello 2019
@@ -965,7 +966,7 @@ Hello                    World
 
 在早期打字机时代，这个转义序列更为流行，它用于垂直移动到下一行，但现在已经不再使用，它在现代打印机和编程语言中没有明显的用途，pawn 也不例外。
 
-- **“反斜杠” 转义序列 - `\*`**
+- **“反斜杠” 转义序列 - `\\`**
 
 正如我们所见，反斜杠被视为转义字符，因此每当程序遇到它时，它会将其视为某些转义序列的起始点，而不是独立的字符，因此，要么会导致编译错误（_如果没有后续有效字符_），要么不会打印它。在 pawn 的情况下，编译器将引发错误（_错误 027：无效的字符常量_）。幸运的是，我们可以通过转义反斜杠来解决这个问题，方法是在其前面加上另一个反斜杠：
 
@@ -1011,7 +1012,7 @@ print("这是负责制表的转义序列: \\t");
 
 - **“单引号” 转义序列 - `\'`**
 
-在其他语言中，单引号之间的文本被视为一个字符串，这一点在其他语言中得到了很好的应用，以减少单引号之间嵌套时产生的混乱;
+在编写 pawn 代码时几乎不会用到它，我自己在任何编码场合都没有用过；在其他将单引号之间的文本视为字符串的语言中，它被大量使用，以减少单引号相互嵌套时的混乱；而在 pawn 中它其实没有任何区别。下面是一个简单的例子；
 
 ```cpp
 print("单引号 '");
@@ -1034,7 +1035,7 @@ new chr = ''';
 这是因为编译器会将第一对单引号视为一个实体，而将第二对单引号视为一个未封闭的引号序列，因此要解决这个问题，我们必须转义中间的单引号;
 
 ```cpp
-new chr = ''\';
+new chr = '\'';
 ```
 
 - **“双引号” 转义序列 - `\"`**
@@ -1127,14 +1128,14 @@ Hello
 
 这一部分与转义序列完全无关，但它用于格式化文本绘图和游戏文本，放在这里比放在其他地方更合适；
 
-| 代码  | 功能说明                                                                                        |
-| ----- | ----------------------------------------------------------------------------------------------- |
-| `~u~` | 向上箭头（灰色）                                                                                |
-| `~d~` | 向下箭头（灰色）                                                                                |
-| `~<~` | 向左箭头（灰色）                                                                                |
-| `~>~` | 向右箭头（灰色）                                                                                |
-| `]`   | 显示一个 `*` 符号（仅在文本样式 3、4 和 5 中）                                                  |
-| `~k~` | 键盘键映射（例如 `~k~~VEHICLE_TURRETLEFT~` 和 `~k~~PED_FIREWEAPON~`）。查找按键列表请点击此处。 |
+| 代码  | 功能说明                                                                                                               |
+| ----- | ---------------------------------------------------------------------------------------------------------------------- |
+| `~u~` | 向上箭头（灰色）                                                                                                       |
+| `~d~` | 向下箭头（灰色）                                                                                                       |
+| `~<~` | 向左箭头（灰色）                                                                                                       |
+| `~>~` | 向右箭头（灰色）                                                                                                       |
+| `]`   | 显示一个 `*` 符号（仅在文本样式 3、4 和 5 中）                                                                         |
+| `~k~` | 键盘键映射（例如 `~k~~VEHICLE_TURRETLEFT~` 和 `~k~~PED_FIREWEAPON~`）。请参阅[按键列表](../scripting/resources/keys)。 |
 
 ### 格式说明符
 
@@ -1259,7 +1260,7 @@ H
 
 ```cpp
 #define NAME "Max"
-new message[] = “Hello there!”;
+new message[] = "Hello there!";
 
 printf("His name is %s", NAME);
 printf("Hey, %s", message);
@@ -1572,7 +1573,7 @@ Lua
 但在现实世界中，大多数人不喜欢看终端，它们对普通用户来说太可怕、复杂，正如你们所知道的，_客户端消息_ 会显示在游戏屏幕上，而不是控制台，然而，这些不能动态格式化，更像是 `print` 函数的行为，为了绕过这个限制，我们使用另一个非常有效的函数，称为 `format`，我们不会深入其定义，因为我们已经在早期部分解释过了，（参考 [this](../scripting/functions/format)），但这里是其语法的提醒：
 
 ```cpp
-format(output[], len, const format[], \{Float, _}: ...}
+format(output[], len, const format[], {Float, _}: ...)
 ```
 
 让我们看这些示例；
@@ -1584,7 +1585,8 @@ format(output[], len, const format[], \{Float, _}: ...}
 new playerName[MAX_PLAYER_NAME + 1], output[128], playerid = 9;
 
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);
-format(output, sizeof(output), "[信息]: ID 为 %d 的玩家名为 {EE11CC}%s.", playerid, playerName);SendClientMessageToAll(0, output);
+format(output, sizeof(output), "[信息]: ID 为 %d 的玩家名为 {EE11CC}%s.", playerid, playerName);
+SendClientMessageToAll(0, output);
 ```
 
 > [信息]: ID 为 9 的玩家名为 <span style={{color: '#ee11cc'}}>Player1</span>。
@@ -1637,7 +1639,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 假设 `playerid` 为 `0` 的玩家杀死了 `playerid` 为 `6` 的玩家，格式化消息应该显示为 “**\{FF0000\}Compton \{000000\} 杀害了 > \{0000FF\}Bartolomew**”，这将向服务器上的每个人发送以下客户端消息：
 
-> <span style={{color: 'red'}}>Compton</span> ­ <span style={{color: '#000000'}}>杀害了</span> ­ <span style={{color: 'blue'}}>Bartolomew</span>
+> <span style={{color: 'red'}}>Compton</span> <span style={{color: '#000000'}}>杀害了</span> <span style={{color: 'blue'}}>Bartolomew</span>
 
 我为使用 [按位逻辑移位](https://en.wikipedia.org/wiki/Logical_shift) 而可能让你感到困惑感到抱歉，它仅用于将 `GetPlayerColor` 函数返回的十进制数字转换为代表颜色的十六进制数字，移位本身用于省略 -alpha- 空间，更多信息我强烈建议你查看 **Kyosaur** 的 [这个教程](Binary)。
 

@@ -17,14 +17,14 @@ Bu fonksiyon, herhangi bir araca modifiye uygulandığında çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Oyun modunda her zaman ilk olarak çağrılır, bu nedenle 0 döndürülürse, diğer filterscriptleri görmesi engellenir.
+Oyun modunda her zaman ilk olarak çağrılır, bu nedenle **0** döndürülürse, diğer filterscriptleri görmesi engellenir.
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("%d ID'li oyuncu %d ID'li araca %d numaralı bileşeni ekledi.", playerid, vehicleid,componentid);
+    printf("%d ID'li oyuncu %d ID'li araca %d numaralı bileşeni ekledi.", playerid, vehicleid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Tuning Hacks"); // Anti modifiye hilesi.
@@ -35,11 +35,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Bu fonksiyon AddVehicleComponent tarafından ÇAĞRILMAZ.
+Bu fonksiyon [AddVehicleComponent](../functions/AddVehicleComponent) tarafından ÇAĞRILMAZ.
 
 :::
 

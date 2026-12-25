@@ -25,7 +25,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gMyTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -42,19 +42,19 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-O textdraw MUST utiliza o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` e já possui um modelo definido para que esta função tenha efeito.
+O textdraw DEVE utilizar o tipo de fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` e já possuir um modelo definido para que esta função tenha efeito.
 
 :::
 
 ## Funções Relacionadas
 
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto 3D.
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o modelo ID de uma visualização de desenho de texto do jogador 3D.
-- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização de desenho de texto do jogador 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um textdraw.
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o ID do modelo de uma visualização 3D de um player-textdraw.
+- [PlayerTextDrawSetPreviewVehCol](PlayerTextDrawSetPreviewVehCol): Defina as cores de um veículo em uma visualização 3D de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Defina a fonte de um player-textdraw.
 
 ## Callbacks Relacionadas

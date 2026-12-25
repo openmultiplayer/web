@@ -15,11 +15,11 @@ Get a player's current state.
 
 ## ส่งคืน
 
-The player's current state as an integer (see: [Player States](../resources/playerstates)).
+The player's current **state** as an integer (see: [Player States](../resources/playerstates)).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     new playerState = GetPlayerState(killerid); // Get the killer's state

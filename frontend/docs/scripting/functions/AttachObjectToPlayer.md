@@ -26,7 +26,7 @@ This function always returns **false**.
 
 ## Examples
 
-```c
+```pawn
 new gMyObject;
 gMyObject = CreateObject(19341, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
 AttachObjectToPlayer(gMyObject, playerid, 1.5, 0.5, 0.0, 0.0, 1.5, 2);

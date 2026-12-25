@@ -2,7 +2,7 @@
 title: 回调函数序列
 sidebar_label: 回调函数序列
 description: SA-MP/open.mp中可用的回调函数列表及其调用顺序
-tags: []
+tags: ["callbacks"]
 ---
 
 以下是 SA-MP/open.mp 中可用的回调函数列表及其调用顺序。勾选框表示优先调用。
@@ -12,7 +12,6 @@ tags: []
 | [OnActorStreamIn](../callbacks/OnActorStreamIn)                         | ✅       |          |
 | [OnActorStreamOut](../callbacks/OnActorStreamOut)                       | ✅       |          |
 | [OnClientCheckResponse](../callbacks/OnClientCheckResponse)             | ✅       |          |
-| [OnClientMessage](../callbacks/OnClientMessage)                         | ✅       |          |
 | [OnDialogResponse](../callbacks/OnDialogResponse)                       | ✅       |          |
 | [OnEnterExitModShop](../callbacks/OnEnterExitModShop)                   | ✅       |          |
 | [OnFilterScriptExit](../callbacks/OnFilterScriptExit)                   | ✅       |          |
@@ -65,7 +64,6 @@ tags: []
 | [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot)                   | ✅       |          |
 | [OnRconCommand](../callbacks/OnRconCommand)                             | ✅       |          |
 | [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt)                   | ✅       |          |
-| [OnRecordingPlaybackEnd](../callbacks/OnRecordingPlaybackEnd)           | ✅       |          |
 | [OnTrailerUpdate](../callbacks/OnTrailerUpdate)                         | ✅       |          |
 | [OnUnoccupiedVehicleUpdate](../callbacks/OnUnoccupiedVehicleUpdate)     | ✅       |          |
 | [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) | ✅       |          |

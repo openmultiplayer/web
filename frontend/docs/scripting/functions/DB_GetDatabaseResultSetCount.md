@@ -13,7 +13,7 @@ The function has no parameters.
 
 ## Examples
 
-```c
+```pawn
 printf("Database result set count: %d", DB_GetDatabaseResultSetCount());
 ```
 

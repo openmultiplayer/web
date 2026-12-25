@@ -19,7 +19,7 @@ Returns **true** if result set handle is valid, otherwise **false**.
 
 ## Examples
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -38,7 +38,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>

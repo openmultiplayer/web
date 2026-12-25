@@ -12,12 +12,12 @@ tags: ["actor"]
 
 Obtenha a posição de um ator.
 
-| Nome | Descrição |
-| -------- | --------------------------------------------------------------------------------------- |
-| actorid | O ID do ator para obter a posição. Retornado por CreateActor.                    |
-| &Float:x | Uma variável flutuante, passada por referência, na qual armazena a coordenada X do ator. |
-| &Float:y | Uma variável flutuante, passada por referência, na qual armazenar a coordenada Y do ator. |
-| &Float:z | Uma variável flutuante, passada por referência, na qual armazena a coordenada Z do ator. |
+| Nome     | Descrição                                                                                 |
+| -------- | ----------------------------------------------------------------------------------------- |
+| actorid  | O ID do ator para obter a posição. Retornado por [CreateActor](CreateActor).              |
+| &Float:x | Uma variável float, passada por referência, na qual armazena a coordenada X do ator.  |
+| &Float:y | Uma variável float, passada por referência, na qual armazenar a coordenada Y do ator. |
+| &Float:z | Uma variável float, passada por referência, na qual armazena a coordenada Z do ator.  |
 
 ## Retornos
 
@@ -25,11 +25,11 @@ Obtenha a posição de um ator.
 
 **false** - Falha na execução da função. O ator especificado não existe.
 
-A posição do ator é armazenada nas variáveis ​​especificadas.
+A posição do ator é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:x, Float:y, Float:z;
 GetActorPos(actorid, x, y, z);
 ```

@@ -1,7 +1,7 @@
 ---
 title: GetPlayerObjectModel
 sidebar_label: GetPlayerObjectModel
-description: "Recupere o modelo ID de um objeto de jogador."
+description: "Recupere o ID do modelo de um objeto de jogador."
 tags: ["player", "object", "playerobject"]
 ---
 
@@ -10,22 +10,22 @@ tags: ["player", "object", "playerobject"]
 
 ## Descrição
 
-Recupere o modelo ID de um objeto de jogador.
+Recupere o ID do modelo de um objeto de jogador.
 
 | Nome     | Descrição                                                    |
 | -------- | ------------------------------------------------------------ |
 | playerid | O ID do jogador cujo objeto de jogador deseja obter o modelo |
-| objectid | O ID do objeto player do qual recuperar o modelo ID          |
+| objectid | O ID do objeto player do qual recuperar o ID do modelo          |
 
 ## Retornos
 
-O modelo ID do objeto player.
+O ID do modelo do objeto player.
 
 Se o jogador ou objeto não existir, retornará **-1** ou **0** se o jogador ou objeto não existir.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new objectid = CreatePlayerObject(playerid, 19609, 666.57239, 1750.79749, 4.95627,   0.00000, 0.00000, -156.00000);
@@ -37,4 +37,4 @@ public OnPlayerConnect(playerid)
 ```
 ## Funções Relacionadas
 
-- [GetObjectModel](GetObjectModel): Obtenha o modelo ID de um objeto.
+- [GetObjectModel](GetObjectModel): Obtenha o ID do modelo de um objeto.

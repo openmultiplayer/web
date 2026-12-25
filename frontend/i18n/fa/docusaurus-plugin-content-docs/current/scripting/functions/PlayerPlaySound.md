@@ -27,16 +27,16 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Sedaye moshtzan player (baraye dastorat mesl /slap khoob hast). Seda aromiesh khahed bud, chon manba 10 meter balatar az player hast.
 PlayerPlaySound(playerid, 1130, 0.0, 0.0, 10.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
-فقط در صورتی از مختصات استفاده کن که می‌خوای صدا در یک موقعیت مشخص پخش بشه. همه مختصات رو 0.0 قرار بده تا صدا به طور معمولی پخش بشه.
+فقط در صورتی از مختصات استفاده کن که می‌خوای صدا در یک موقعیت مشخص پخش بشه. همه مختصات رو **0.0** قرار بده تا صدا به طور معمولی پخش بشه.
 
 :::
 

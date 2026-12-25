@@ -12,7 +12,7 @@ Este callback se llama **solo** cuando el vehículo **re**aparece! CreateVehicle
 
 ## Descripción
 
-Este callback se llama cuando un vehículo reaparece.
+Este callback se llama cuando un vehículo **re**aparece.
 
 | Name      | Description                     |
 | --------- | ------------------------------- |
@@ -20,18 +20,18 @@ Este callback se llama cuando un vehículo reaparece.
 
 ## Devoluciones
 
-0 - Prevendrá a otros filterscripts de recibir este callback.
+**0** - Prevendrá a otros filterscripts de recibir este callback.
 
-1 - Indica que este callback será pasado al siguiente filterscript.
+**1** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("El vehículo %i spawneó!",vehicleid);
+    printf("El vehículo %i spawneó!", vehicleid);
     return 1;
 }
 ```

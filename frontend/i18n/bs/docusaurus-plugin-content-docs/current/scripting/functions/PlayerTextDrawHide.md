@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     PlayerTextDrawHide(playerid, gWelcomeText[playerid]);

@@ -2,24 +2,24 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: Kunin ang kasalukuyang naka set na gravity.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Description
 
-Kunin ang kasalukuyang naka set na gravity.
+Kunin ang kasalukuyang naka set na [gravity](SetGravity).
 
 ## Examples
 
-```c
-#if !defined GetGravity
+```pawn
+#if !defined GetGravity
     native Float:GetGravity();
 #endif
 
 printf("Current gravity: %f", GetGravity());
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

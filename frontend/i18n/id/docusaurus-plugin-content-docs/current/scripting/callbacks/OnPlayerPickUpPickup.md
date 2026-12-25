@@ -7,12 +7,12 @@ tags: ["player"]
 
 ## Deskripsi
 
-Callback ini dipanggil ketika pemain mengambil pickup yang dibuat dengan CreatePickup.
+Callback ini dipanggil ketika pemain mengambil pickup yang dibuat dengan [CreatePickup](../functions/CreatePickup).
 
-| Nama     | Deskripsi                                  |
-| -------- | ------------------------------------------ |
-| playerid | ID pemain yang mengambil pickup.           |
-| pickupid | ID pickup, dikembalikan oleh CreatePickup. |
+| Nama     | Deskripsi                                                               |
+| -------- | ----------------------------------------------------------------------- |
+| playerid | ID pemain yang mengambil pickup.                                        |
+| pickupid | ID pickup, dikembalikan oleh [CreatePickup](../functions/CreatePickup). |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Selalu terpanggil pertama di gamemode.
 
 ## Contoh
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

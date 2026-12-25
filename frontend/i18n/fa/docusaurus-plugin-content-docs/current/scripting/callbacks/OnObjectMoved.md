@@ -7,7 +7,7 @@ tags: ["object"]
 
 ## توضیحات
 
-این کالبک پس از حرکت یک شی با MoveObject فراخوانده می‌شود (زمانی که حرکت متوقف می‌شود).
+این کالبک پس از حرکت یک شی با [MoveObject](../functions/MoveObject) فراخوانده می‌شود (زمانی که حرکت متوقف می‌شود).
 
 | نام      | توضیحات                   |
 | -------- | ------------------------- |
@@ -19,7 +19,7 @@ tags: ["object"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("Object %d finished moving.", objectid);
@@ -27,7 +27,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

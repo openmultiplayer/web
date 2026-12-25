@@ -16,19 +16,23 @@ Change a vehicle's paintjob (for plain colors see ChangeVehicleColor).
 
 ## Returns
 
-Ang function na ito ay palaging nagbabalik ng 1 (tagumpay), kahit na ang sasakyang dumaan ay hindi nilikha.
+Ang function na ito ay palaging nagbabalik ng **1** (tagumpay), kahit na ang sasakyang dumaan ay hindi nilikha.
 
 :::warning
 
-Kung itim ang kulay ng sasakyan , maaaring hindi makita ang paintjob. Mas mainam na gawing puti ang sasakyan bago ilapat ang painjob sa pamamagitan ng paggamit ng ChangeVehicleColor(vehicleid,1,1);
+Kung itim ang kulay ng sasakyan, maaaring hindi makita ang paintjob. Mas mainam na gawing puti ang sasakyan bago ilapat ang paintjob sa pamamagitan ng paggamit ng:
+
+```pawn
+ChangeVehicleColor(vehicleid, 1, 1);
+```
 
 :::
 
 ## Examples
 
-```c
+```pawn
 new rand = random(3); // Magiging 0 1 o 2 (lahat ay valid)
-ChangeVehicleColor(GetPlayerVehicleID(playerid),1,1); // siguraduhing puti ito para sa mas magandang resulta
+ChangeVehicleColor(GetPlayerVehicleID(playerid), 1, 1); // siguraduhing puti ito para sa mas magandang resulta
 ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // binabago ang paintjob ng kasalukuyang sasakyan ng player sa isang random
 ```
 

@@ -15,7 +15,7 @@ Define o modelo de skin de um NPC para alterar sua aparência.
 | Nome | Descrição |
 | ----- | ------------------------ |
 | npcid | O ID do NPC |
-| model | O modelo de pele ID para definir |
+| model | O ID do modelo de skin para definir |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a capa foi definida com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setskin ", true, 9))
@@ -47,9 +47,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
-- Pele inválida IDs pode causar falhas visuais
+- IDs de skin inválidos podem causar falhas visuais
 
 ## Funções Relacionadas
 

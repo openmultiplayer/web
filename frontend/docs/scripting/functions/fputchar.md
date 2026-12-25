@@ -11,7 +11,7 @@ Write one character to a file.
 
 | Name        | Description                                                                   |
 | ----------- | ----------------------------------------------------------------------------- |
-| File:handle | The File handle to use, earlier opened by fopen().                            |
+| File:handle | The File handle to use, earlier opened by [fopen](fopen).                     |
 | value       | The character to write into the file.                                         |
 | bool:utf8   | If `true`, write in UTF8 mode, otherwise in extended ASCII. (default: `true`) |
 
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -42,11 +42,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

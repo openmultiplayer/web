@@ -2,7 +2,7 @@
 title: SetPVarInt
 sidebar_label: SetPVarInt
 description: Postavi cjelobrojnu player (igračevu) varijablu.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -17,24 +17,24 @@ Postavi cjelobrojnu player (igračevu) varijablu.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno ili preko 40 karaktera.
+**0**: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno ili preko 40 karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi GetPlayerMoney vrijednost player varijable nazvane "Money"
 SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 // ispisati će da igrač ima
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Varijable se resetiraju tek nakon što se pozove OnPlayerDisconnect, tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
+Varijable se resetiraju tek nakon što se pozove [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect), tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
 
 :::
 

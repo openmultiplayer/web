@@ -2,16 +2,16 @@
 title: GetPlayerFightingStyle
 sidebar_label: GetPlayerFightingStyle
 description: 获取玩家当前使用的战斗风格
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-获取玩家当前使用的近战战斗风格类型
+获取玩家当前使用的近战[战斗风格](../resources/fightingstyles)类型
 
-| 参数名   | 说明                      |
-| -------- | ------------------------- |
-| playerid | 需要获取战斗风格的玩家 ID |
+| 参数名   | 说明                                                     |
+| -------- | -------------------------------------------------------- |
+| playerid | 需要获取[战斗风格](../resources/fightingstyles)的玩家 ID |
 
 ## 返回值
 
@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/fightstyle", true))

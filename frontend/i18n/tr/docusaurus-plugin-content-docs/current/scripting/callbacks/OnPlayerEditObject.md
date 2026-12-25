@@ -2,7 +2,7 @@
 title: OnPlayerEditObject
 sidebar_label: OnPlayerEditObject
 description: Bu geri çağırma bir oyuncu obje düzenlemeyi bitirdiğinde çağırılır (EditObject/EditPlayerObject).
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Açıklama
@@ -12,7 +12,7 @@ Bu geri çağırma bir oyuncu obje düzenlemeyi bitirdiğinde çağırılır (Ed
 | Parametre              | Açıklama                                                               |
 | ---------------------- | ---------------------------------------------------------------------- |
 | playerid               | Düzenlemeyi yapan oyuncunun ID'si.                                     |
-| playerobject           | Genel bir obje ise 0 olur, oyuncu objesi ise 1 olur.                   |
+| playerobject           | Genel bir obje ise **0** olur, oyuncu objesi ise **1** olur.           |
 | objectid               | Düzenlenen objenin ID'si.                                              |
 | EDIT_RESPONSE:response | Verilen cevabın tipi. [tıkla](../resources/objecteditionresponsetypes) |
 | Float:fX               | Düzenlenen objenin X yönündeki koordinatı.                             |
@@ -24,15 +24,15 @@ Bu geri çağırma bir oyuncu obje düzenlemeyi bitirdiğinde çağırılır (Ed
 
 ## Çalışınca Vereceği Sonuçlar
 
-1 - Diğer scriptlerin bu geri çağırmaya ulaşmasını engeller.
+**1** - Diğer scriptlerin bu geri çağırmaya ulaşmasını engeller.
 
-0 - Bu script bittikten sonra geri çağırma diğer scriptlerde işlenir.
+**0** - Bu script bittikten sonra geri çağırma diğer scriptlerde işlenir.
 
 Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:response, Float:fX, Float:fY, Float:fZ, Float:fRotX, Float:fRotY, Float:fRotZ)
 {
     new
@@ -82,7 +82,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::warning
 

@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Descriere
 
-Acest callback este apelat atunci când un jucător începe să părăsească un vehicul.
+Acest callback este apelat atunci când un jucător **începe** să părăsească un vehicul.
 
 | Nume      | Descriere                                     |
 | --------- | --------------------------------------------- |
@@ -20,7 +20,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 
-Nu este apelat dacă jucătorul cade de pe bicicletă sau este scos dintr-un vehicul prin alte mijloace, cum ar fi utilizarea SetPlayerPos. Trebuie să utilizați OnPlayerStateChange și să verificați dacă starea lor veche este PLAYER_STATE_DRIVER sau PLAYER_STATE_PASSENGER și dacă noua lor stare este PLAYER_STATE_ONFOOT.
+- Nu este apelat dacă jucătorul cade de pe bicicletă sau este scos dintr-un vehicul prin alte mijloace, cum ar fi utilizarea SetPlayerPos.
+- Trebuie să utilizați [OnPlayerStateChange](OnPlayerStateChange) și să verificați dacă starea lor veche este PLAYER_STATE_DRIVER sau PLAYER_STATE_PASSENGER și dacă noua lor stare este PLAYER_STATE_ONFOOT.
 
 :::
 

@@ -9,11 +9,11 @@ tags: ["player"]
 
 Deze callback wordt aangeroepen wanneer een speler een modshop binnenkomt of verlaat.
 
-| Naam       | Beschrijving                                                                |
-| ---------- | --------------------------------------------------------------------------- |
-| playerid   | Het ID van de speler die de modshop binnenkwam of verliet                   |
-| enterexit  | 1 als de speler binnenkwam of 0 als ze verlieten                            |
-| interiorid | Het interior ID van de modshop die de speler binnenkomt (of 0 als verlaten) |
+| Naam       | Beschrijving                                                                                            |
+| ---------- | ------------------------------------------------------------------------------------------------------- |
+| playerid   | Het ID van de speler die de modshop binnenkwam of verliet                                               |
+| enterexit  | **1** als de speler binnenkwam of **0** als ze verlieten                                                |
+| interiorid | Het [interior ID](../resources/interiorids) van de modshop die de speler binnenkomt (of 0 als verlaten) |
 
 ## Returns
 
@@ -21,7 +21,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Als enterexit 0 is, betekent dit dat ze verlaten
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::warning
 
-Bekende Bug(s): Spelers botsen wanneer ze in dezelfde modshop komen.
+**Bekende Bug(s):** Spelers botsen wanneer ze in dezelfde modshop komen.
 
 :::
 

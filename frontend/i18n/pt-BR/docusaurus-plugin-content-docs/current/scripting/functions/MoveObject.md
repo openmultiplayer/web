@@ -7,7 +7,7 @@ tags: ["object"]
 
 ## Descrição
 
-Mova um objeto para uma nova posição com uma velocidade definida. Jogadores/veículos irão ‘surfar’ no objeto enquanto ele se move.
+Mova um [objeto](CreateObject) para uma nova posição com uma velocidade definida. Jogadores/veículos irão ‘surfar’ no objeto enquanto ele se move.
 
 | Nome            | Descrição                                                   |
 | --------------- | ----------------------------------------------------------- |
@@ -26,7 +26,7 @@ O tempo que o objeto levará para se mover em milissegundos.
 
 ## Exemplos
 
-```c
+```pawn
 new gAirportGate; // Em algum lugar no topo do seu script
 
 public OnGameModeInit()
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

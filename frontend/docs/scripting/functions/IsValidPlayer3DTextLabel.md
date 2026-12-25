@@ -22,7 +22,7 @@ This function returns **true** if the player's 3D text label is valid, or **fals
 
 ## Examples
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 

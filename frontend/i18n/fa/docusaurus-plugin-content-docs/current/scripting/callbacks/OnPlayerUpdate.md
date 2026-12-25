@@ -15,9 +15,9 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-0 - به‌روزرسانی از این بازیکن به کلاینت‌های دیگر تکرار نخواهد شد.
+**0** - به‌روزرسانی از این بازیکن به کلاینت‌های دیگر تکرار نخواهد شد.
 
-1 - نشان می‌دهد که این به‌روزرسانی می‌تواند به طور معمول پردازش شده و به بازیکنان دیگر ارسال شود.
+**1** - نشان می‌دهد که این به‌روزرسانی می‌تواند به طور معمول پردازش شده و به بازیکنان دیگر ارسال شود.
 
 همیشه ابتدا در فیلتراسکریپت‌ها فراخوانده می‌شود.
 
@@ -25,7 +25,7 @@ tags: ["player"]
 
 **مثال 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Update the weapon variable
     }
-    return 1; // Send this update to other players.
+    return 1; // Send this update to other players
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **مثال 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -67,8 +67,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Player health has changed since the last update -> server, so obviously thats the thing updated.
-        // Lets do further checks see if he's lost or gained health, anti-health cheat? ;)
+        // Player health has changed since the last update -> server, so obviously thats the thing updated
+        // Lets do further checks see if he's lost or gained health
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -85,7 +85,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

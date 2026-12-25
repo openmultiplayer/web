@@ -15,15 +15,15 @@ Dobij ID tima u kojem je igrač.
 
 ## Returns
 
-0-254: Tim igrača. (0 je važeći tim)
+**0-254**: Tim igrača. (0 je važeći tim)
 
-255: Definisano kao NO_TEAM. Igrač nije u timu.
+**255**: Definisano kao NO_TEAM. Igrač nije u timu.
 
--1: Funkcija neuspješno izvršena. Igrač nije konektovan.
+**-1**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

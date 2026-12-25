@@ -2,7 +2,7 @@
 title: ConnectNPC
 sidebar_label: ConnectNPC
 description: 连接一个NPC到服务器
-tags: ["NPC"]
+tags: ["npc"]
 ---
 
 :::warning
@@ -13,20 +13,20 @@ tags: ["NPC"]
 
 ## 描述
 
-在服务器中创建一个 NPC 角色
+将 NPC 连接到服务器。
 
-| 参数           | 说明                                                         |
-| -------------- | ------------------------------------------------------------ |
-| const name[]   | NPC 连接时使用的名称，必须符合普通玩家命名规则               |
-| const script[] | 位于 npcmodes 文件夹中的 NPC 脚本名称（无需添加.amx 扩展名） |
+| 参数           | 说明                                                             |
+| -------------- | ---------------------------------------------------------------- |
+| const name[]   | NPC 连接时使用的名称，必须符合普通玩家命名规则                   |
+| const script[] | 位于 **npcmodes** 文件夹中的 NPC 脚本名称（无需添加.amx 扩展名） |
 
 ## 返回值
 
-此函数始终返回 1
+此函数始终返回 **1**
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot"); // 连接名为[BOT]Pilot的NPC，使用pilot脚本
@@ -34,7 +34,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 

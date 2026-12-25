@@ -13,19 +13,19 @@ Przyczepia tekst 3D do gracza.
 | ------------- | ---------------------------------------------------------------- |
 | Text3D:textid | ID tekstu 3D do przyczepienia. Zwracane przez Create3DTextLabel. |
 | playerid      | ID gracza, do którego tekst 3D ma zostać przyczepiony.           |
-| OffsetX       | Offset X gracza.                                                 |
-| OffsetY       | Offset Y gracza.                                                 |
-| OffsetZ       | Offset Z gracza.                                                 |
+| Float:OffsetX | Offset X gracza.                                                 |
+| Float:OffsetY | Offset Y gracza.                                                 |
+| Float:OffsetZ | Offset Z gracza.                                                 |
 
 ## Zwracane wartości
 
-1: Funkcja wykonała się prawidłowo.
+**1**: Funkcja wykonała się prawidłowo.
 
-0: Funkcja nie wykonała się prawidłowo. Oznacza to, że gracz i/lub tekst 3D nie istnieją.
+**0**: Funkcja nie wykonała się prawidłowo. Oznacza to, że gracz i/lub tekst 3D nie istnieją.
 
 ## Przykłady
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Hej, jestem tu nowy!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

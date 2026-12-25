@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Description
 
-Creates a textdraw for a single player. This can be used as a way around the global text-draw limit.
+Creates a textdraw for a single player. This can be used as a way around the [global text-draw](TextDrawCreate) limit.
 
 | Name             | Description                                     |
 | ---------------- | ----------------------------------------------- |
@@ -23,7 +23,7 @@ The ID of the created textdraw
 
 ## Examples
 
-```c
+```pawn
 // This variable is used to store the id of the textdraw
 // so that we can use it throught the script
 new PlayerText:welcomeText[MAX_PLAYERS];
@@ -39,11 +39,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- The `x, y` coordinate is the top left coordinate for the text draw area based on a 640x480 "canvas" (irrespective of screen resolution). If you plan on using [PlayerTextDrawAlignment](PlayerTextDrawAlignment) with alignment 3 (`TEXT_DRAW_ALIGN_RIGHT`), the `x, y` coordinate is the top right coordinate for the text draw.
+- The `x`, `y` coordinate is the top left coordinate for the text draw area based on a 640x480 "canvas" (irrespective of screen resolution). If you plan on using [PlayerTextDrawAlignment](PlayerTextDrawAlignment) with alignment 3 (`TEXT_DRAW_ALIGN_RIGHT`), the `x`, `y` coordinate is the top right coordinate for the text draw.
 - This function merely CREATES the textdraw, you must use [PlayerTextDrawShow](PlayerTextDrawShow) to show it to a player.
 - Player-textdraws are automatically destroyed when a player disconnects.
 

@@ -16,13 +16,13 @@ This callback is called when a player sends a message in chat.
 
 ## Returns
 
-Returning 0 in this callback will stop the text from being sent to all players.
+Returning **0** in this callback will stop the text from being sent to all players.
 
 It is always called first in filterscripts so returning 0 on it blocks other scripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notes
+## Good to know
 
 <NoteNPCCallbacks />
 

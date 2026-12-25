@@ -2,7 +2,7 @@
 title: SetModeRestartTime
 sidebar_label: SetModeRestartTime
 description: "Define o atraso entre o carregamento dos scripts principais, em segundos."
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 
@@ -26,7 +26,7 @@ Define o atraso entre o carregamento dos scripts principais, em segundos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/restart", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

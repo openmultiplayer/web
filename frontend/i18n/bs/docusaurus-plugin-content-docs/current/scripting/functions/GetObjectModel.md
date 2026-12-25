@@ -2,14 +2,14 @@
 title: GetObjectModel
 sidebar_label: GetObjectModel
 description: Dobij ID modela određenog objekta (CreateObject).
-tags: []
+tags: ["object"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
 
 ## Deskripcija
 
-Dobij ID modela određenog objekta (CreateObject).
+Dobij ID modela određenog objekta ([CreateObject](CreateObject)).
 
 | Ime      | Deskripcija                    |
 | -------- | ------------------------------ |
@@ -17,11 +17,11 @@ Dobij ID modela određenog objekta (CreateObject).
 
 ## Returns
 
-Model ID određenog objekta. -1 ako objekt ne postoji.
+Model ID određenog objekta. **-1** ako objekt ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new objectid = CreateObject(1234, 0, 0, 0, 0, 0, 0);
 new modelid = GetObjectModel(objectid);
 ```

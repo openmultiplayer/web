@@ -22,7 +22,7 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_PlayerPickupHealth[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -2,7 +2,7 @@
 title: OnPlayerRequestClass
 sidebar_label: OnPlayerRequestClass
 description: Appelée lorsqu'un joueur change de classe dans la sélection de classe.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Paramètres
@@ -20,10 +20,10 @@ Retourner **0** va empêcher le joueur de changer de classe.
 
 ## Exemple
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
-    if (classid == 3 && !IsPlayerAdmin(playerid))
+    if (classid == 3 && !IsPlayerAdmin(playerid))
     {
         SendClientMessage(playerid, COLOR_RED, "Ce  skin est seulement pour les admins !");
         return 0;
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 
-Cette callback est aussi appelée quand un joueur presse F4.
+Cette callback est aussi appelée quand un joueur presse **F4**.
 
 :::
 

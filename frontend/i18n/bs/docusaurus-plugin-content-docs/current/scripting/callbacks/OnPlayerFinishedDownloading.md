@@ -26,7 +26,7 @@ This callback does not handle returns.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "Downloads finished.");
@@ -34,7 +34,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

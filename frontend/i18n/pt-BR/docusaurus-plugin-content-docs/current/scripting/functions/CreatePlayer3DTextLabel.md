@@ -25,11 +25,11 @@ Cria um rótulo de texto 3D apenas para um jogador específico
 
 ## Retorno
 
-O ID do rótulo de texto 3D do jogador recém-criado, ou `INVALID_3DTEXT_ID` se o limite de rótulos de texto 3D do jogador (`MAX_3DTEXT_PLAYER`) foi atingido.
+O ID do rótulo de texto 3D do **jogador** recém-criado, ou `INVALID_3DTEXT_ID` se o limite de rótulos de texto 3D do **jogador** (`MAX_3DTEXT_PLAYER`) foi atingido.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/playerlabel", true))
@@ -51,17 +51,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-drawDistance parece ser muito menor quando especta.
+`drawDistance` parece ser muito menor quando especta.
 
 :::
 
 :::warning
 
-Se text[] estiver vazio, o servidor/clientes próximos ao texto podem crashar! (Corrigido no open.mp)
+Se `text[]` estiver vazio, o servidor/clientes próximos ao texto podem crashar! (Corrigido no open.mp)
 
 :::
 
@@ -76,7 +76,6 @@ Se text[] estiver vazio, o servidor/clientes próximos ao texto podem crashar! (
 - [GetPlayer3DTextLabelDrawDistance](GetPlayer3DTextLabelDrawDistance): Obtém a distância de desenho do rótulo de texto 3D do jogador.
 - [SetPlayer3DTextLabelDrawDistance](SetPlayer3DTextLabelDrawDistance): Define a distância de desenho do rótulo de texto 3D do jogador.
 - [GetPlayer3DTextLabelVirtualWorld](GetPlayer3DTextLabelVirtualWorld): Obtém o ID do mundo virtual do rótulo de texto 3D do jogador.
-- [SetPlayer3DTextLabelVirtualWorld](SetPlayer3DTextLabelVirtualWorld): Define o ID do mundo virtual do rótulo de texto 3D do jogador.
 - [GetPlayer3DTextLabelLOS](GetPlayer3DTextLabelLOS): Obtém a linha de visão do rótulo de texto 3D do jogador.
 - [SetPlayer3DTextLabelLOS](SetPlayer3DTextLabelLOS): Define a linha de visão do rótulo de texto 3D do jogador.
 - [Create3DTextLabel](Create3DTextLabel): Cria um rótulo de texto 3D global.

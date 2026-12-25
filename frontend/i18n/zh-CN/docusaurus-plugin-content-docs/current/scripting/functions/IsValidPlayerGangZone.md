@@ -2,10 +2,10 @@
 title: IsValidPlayerGangZone
 sidebar_label: IsValidPlayerGangZone
 description: 检测玩家帮派区域有效性
-tags: ["玩家", "帮派区域", "玩家帮派区域"]
+tags: ["player", "gangzone", "playergangzone"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -24,20 +24,20 @@ tags: ["玩家", "帮派区域", "玩家帮派区域"]
 
 ## 示例代码
 
-```c
+```pawn
 // 用于存储帮派区域ID的变量
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};
 
 public OnPlayerConnect(playerid)
 {
-    // 创建玩家专属帮派区域
+    // 创建玩家帮派区域
     gGangZoneID[playerid] = CreatePlayerGangZone(playerid, 2236.1475, 2424.7266, 2319.1636, 2502.4348);
 }
 
 public OnPlayerSpawn(playerid)
 {
     // 检测帮派区域有效性
-    if(IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
+    if (IsValidPlayerGangZone(playerid, gGangZoneID[playerid]))
     {
         PlayerGangZoneDestroy(playerid, gGangZoneID[playerid]);
         gGangZoneID[playerid] = INVALID_GANG_ZONE;
@@ -47,16 +47,16 @@ public OnPlayerSpawn(playerid)
 
 ## 相关函数
 
-- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家专属帮派区域
+- [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家帮派区域
 - [PlayerGangZoneDestroy](PlayerGangZoneDestroy): 销毁玩家帮派区域
 - [PlayerGangZoneShow](PlayerGangZoneShow): 显示玩家帮派区域
-- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏玩家帮派区域
-- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动帮派区域闪烁
-- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止帮派区域闪烁
+- [PlayerGangZoneHide](PlayerGangZoneHide): 隐藏帮派区域
+- [PlayerGangZoneFlash](PlayerGangZoneFlash): 启动闪烁效果
+- [PlayerGangZoneStopFlash](PlayerGangZoneStopFlash): 停止闪烁
 - [PlayerGangZoneGetFlashColour](PlayerGangZoneGetFlashColour): 获取闪烁颜色值
-- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取基础颜色值
-- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取区域坐标范围
-- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域中
+- [PlayerGangZoneGetColour](PlayerGangZoneGetColour): 获取玩家帮派区域的颜色
+- [PlayerGangZoneGetPos](PlayerGangZoneGetPos): 获取帮派区域的位置（由 minX、minY、maxX、maxY 坐标表示）
+- [IsPlayerInPlayerGangZone](IsPlayerInPlayerGangZone): 检测玩家是否在区域内
 - [IsPlayerGangZoneVisible](IsPlayerGangZoneVisible): 检测区域可见性
-- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测闪烁状态
-- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用区域进出检测回调
+- [IsPlayerGangZoneFlashing](IsPlayerGangZoneFlashing): 检测区域闪烁状态
+- [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck): 启用区域进出回调检测

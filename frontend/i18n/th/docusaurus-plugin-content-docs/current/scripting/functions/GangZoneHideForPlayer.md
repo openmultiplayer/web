@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnPlayerSpawn(playerid)
 
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    GangZoneHideForPlayer(playerid,gangzone);
+    GangZoneHideForPlayer(playerid, gangzone);
     return 1;
 }
 ```

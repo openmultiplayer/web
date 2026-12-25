@@ -2,7 +2,7 @@
 title: GetPlayerSkin
 sidebar_label: GetPlayerSkin
 description: 获取玩家的皮肤ID
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -15,13 +15,11 @@ tags: ["玩家"]
 
 ## 返回值
 
-返回玩家的[皮肤 ID](../resources/skins)
-
-**0** 表示获取失败（玩家无效）
+返回玩家的[皮肤 ID](../resources/skins)。**0** 表示玩家无效。
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -37,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -50,6 +48,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SetPlayerSkin](SetPlayerSkin): 设置玩家皮肤
 
-## 扩展资源
+## 相关资源
 
 - [皮肤 ID 列表](../resources/skins)

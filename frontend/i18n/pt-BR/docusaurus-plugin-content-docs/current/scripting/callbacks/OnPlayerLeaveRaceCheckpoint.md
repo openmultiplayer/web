@@ -19,7 +19,7 @@ Esta callback é chamada quando um jogador sai de um checkpoint de corrida
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)
 {
     printf("Player %d left a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 }
 ```
 
-## Notes
+## Bom saber
 
 <NoteNPCCallbacks />
 

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Gets the color of the player's name and radar marker. Only works after SetPlayerColor.
+Gets the color of the player's name and radar marker. Only works after [SetPlayerColor](SetPlayerColor).
 
 | Name     | Description                               |
 | -------- | ----------------------------------------- |
@@ -19,7 +19,7 @@ The player's color. 0 if no color set or player not connected.
 
 ## Examples
 
-```c
+```pawn
 SendClientMessage(playerid, GetPlayerColor(playerid), "This message is in your color :)");
 
 new output[144];
@@ -28,11 +28,11 @@ SendClientMessage(playerid, -1, output);
 // will output the message in white, with ''color embedding'' in the player's color
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-GetPlayerColor will return nothing (0) unless SetPlayerColor has been used first. Click [HERE](../../tutorials/colorfix) for a fix.
+GetPlayerColor will return nothing (0) unless [SetPlayerColor](SetPlayerColor) has been used first. Click [HERE](../../tutorials/colorfix) for a fix.
 
 :::
 

@@ -9,12 +9,12 @@ tags: ["core", "property"]
 
 Add a new property or change an existing property.
 
-| Name     | Description                                                                                                                                           |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| id       | The virtual machine to use, you should keep this zero. _(optional=0)_                                                                                 |
-| name[]   | Used in combination with value when storing integers; don't use this if you want to store a string.                                                   |
-| value    | The integer value to store or the property's unique ID if storing a string. Use the hash-function to calculate it from a string. _(optional=cellmin)_ |
-| string[] | The value of the property, as a string. Don't use this if you want to store an integer.                                                               |
+| Name     | Description                                                                                                                                               |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| id       | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. _(optional=0)_                                    |
+| name[]   | Used in combination with _value_ when storing integers; don't use this if you want to store a string.                                                     |
+| value    | The integer value to store **or** the property's unique ID if storing a string. Use the hash-function to calculate it from a string. _(optional=cellmin)_ |
+| string[] | The value of the property, as a string. Don't use this if you want to store an integer.                                                                   |
 
 ## Returns
 
@@ -24,7 +24,7 @@ This function does not return any specific values.
 
 **Storing Integers**
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
@@ -33,7 +33,7 @@ printf("Value that was stored is: %d", value);
 
 **Storing Strings**
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -46,17 +46,17 @@ print(value);
 
 Or... seeing as _all_ the parameters are optional, a piece of code like this similar:
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // The rest is the same as above.
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-It is recommended to use the PVars/SVars or GVar plugin instead of these natives for being very slow.
+It is recommended to use the [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) or [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) instead of these natives for being very slow.
 
 :::
 

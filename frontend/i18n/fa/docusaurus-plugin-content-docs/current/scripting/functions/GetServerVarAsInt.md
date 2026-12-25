@@ -2,12 +2,12 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: مقدار integer یه متغیر سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً GetConsoleVarAsInt رو ببین
+این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً [GetConsoleVarAsInt](GetConsoleVarAsInt) رو ببین
 
 :::
 
@@ -25,12 +25,12 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

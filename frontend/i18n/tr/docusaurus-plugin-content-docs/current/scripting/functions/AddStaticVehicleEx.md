@@ -2,12 +2,12 @@
 title: AddStaticVehicleEx
 sidebar_label: AddStaticVehicleEx
 description: Ekstra parametre(ler) girerek statik araç oluşturmanızı sağlar.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Açıklama
 
-Oyun modunda oyuncular için modeli daha önceden yüklenmiş olan statik araç oluşturmanızı sağlar. AddStaticVehicle fonksiyonundan tek farkı vardır: sürücü aracı boş bıraktıktan sonra girdiğiniz parametre sayesinde aracın ne kadar süre sonra respawn olacağını ayarlayabilirsiniz.
+Oyun modunda oyuncular için modeli daha önceden yüklenmiş olan statik araç oluşturmanızı sağlar. [AddStaticVehicle](AddStaticVehicle) fonksiyonundan tek farkı vardır: sürücü aracı boş bıraktıktan sonra girdiğiniz parametre sayesinde aracın ne kadar süre sonra respawn olacağını ayarlayabilirsiniz.
 
 | İsim                 | Açıklama                                                                |
 | -------------------- | ----------------------------------------------------------------------- |
@@ -25,15 +25,15 @@ Oyun modunda oyuncular için modeli daha önceden yüklenmiş olan statik araç 
 
 Oluşturulan aracın ID'si: (1 - MAX_VEHICLES) araç oluşturuldu.
 
-Geçersiz araç ID'si (65535): araç oluşturulamadı. (hatalı model ya da araç limiti aşıldığı için).
+**INVALID_VEHICLE_ID (65535)**: araç oluşturulamadı. (hatalı model ya da araç limiti aşıldığı için).
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuna boş bırakıldıktan 15 saniye sonra re-spawn olacak bir hydra ekle (520 model)
-    AddStaticVehicleEx (520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
+    AddStaticVehicleEx(520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
 
     return 1;
 }

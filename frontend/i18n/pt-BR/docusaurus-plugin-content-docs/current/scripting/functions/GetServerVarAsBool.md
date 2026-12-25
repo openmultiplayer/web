@@ -2,13 +2,13 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: "Obtenha o valor booleano de uma variável de servidor."
-tags: []
+tags: ["server", "console variable"]
 ---
 
 
 :::warning
 
-Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte GetConsoleVarAsBool
+Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte [GetConsoleVarAsBool](GetConsoleVarAsBool)
 
 :::
 
@@ -26,7 +26,7 @@ O valor da variável de servidor especificada. 0 se a variável de servidor espe
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new queryEnabled = GetServerVarAsBool("query");
@@ -37,7 +37,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

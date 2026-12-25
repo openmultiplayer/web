@@ -1,17 +1,17 @@
 ---
 title: UsePlayerPedAnims
 sidebar_label: UsePlayerPedAnims
-description: Koristi standardnu ​​animaciju hodanja igrača (animacija CJ kože) umjesto prilagođenih animacija za svaku kožu (npr. Klizanje za kože klizača).
+description: Koristi standardnu animaciju hodanja igrača (animacija CJ kože) umjesto prilagođenih animacija za svaku kožu (npr. Klizanje za kože klizača).
 tags: ["player"]
 ---
 
 ## Deskripcija
 
-Koristi standardnu ​​animaciju hodanja igrača (animacija CJ kože) umjesto prilagođenih animacija za svaku kožu (npr. Klizanje za kože klizača).
+Koristi standardnu animaciju hodanja igrača (animacija CJ kože) umjesto prilagođenih animacija za svaku kožu (npr. Klizanje za kože klizača).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UsePlayerPedAnims();
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

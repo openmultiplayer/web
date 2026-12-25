@@ -7,7 +7,7 @@ tags: ["math", "floating-point"]
 
 ## Description
 
-Binibigyang-daan ka ng function na ito na makuha ang logarithm ng isang float value.
+Binibigyang-daan ka ng function na ito na makuha ang [logarithm](https://en.wikipedia.org/wiki/Logarithm) ng isang float value.
 
 | Name        | Description                                 |
 | ----------- | ------------------------------------------- |
@@ -20,10 +20,10 @@ Ang logarithm bilang isang float value.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
-    printf("The logarithm of 15.0 with the base 10.0 is %f", floatlog( 15.0, 10.0 ));
+    printf("The logarithm of 15.0 with the base 10.0 is %f", floatlog(15.0, 10.0));
     return 1;
 }
 ```

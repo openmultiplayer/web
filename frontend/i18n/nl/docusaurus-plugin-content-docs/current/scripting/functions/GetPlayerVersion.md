@@ -21,7 +21,7 @@ De versie wordt in de array opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new version[24];
@@ -33,7 +33,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 - Versie kan tot 24 tekens lang zijn; anders wordt de verbinding geweigerd. Normaal 5–9 tekens.
 - De string is leeg voor NPCs.

@@ -2,24 +2,24 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: Dobij trenutno postavljenu gravitaciju servera.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Deskripcija
 
-Dobij trenutno postavljenu gravitaciju servera.
+Dobij trenutno postavljenu [gravitaciju](SetGravity) servera.
 
 ## Primjeri
 
-```c
-#if !defined GetGravity
+```pawn
+#if !defined GetGravity
     native Float:GetGravity();
 #endif
 
 printf("Treutna gravitacija servera: %f", GetGravity());
 ```
 
-## Bilješke
+## Dobro je znati
 
 :::warning
 

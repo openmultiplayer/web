@@ -22,11 +22,11 @@ The function is used to execute an SQL query on an opened SQLite database.
 
 ## Returns
 
-The query result index (starting at 1) if successful, otherwise 0.
+The query result index (**starting at 1**) if successful, otherwise 0.
 
 ## Examples
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -45,7 +45,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>
@@ -94,11 +94,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Always free results by using [db_free_result](db_free_result)!
+**Always** free results by using [db_free_result](db_free_result)!
 
 :::
 

@@ -20,8 +20,8 @@ tags: ["player", "class"]
 
 ## Примери
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
     {
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 
-Ова повратна функција се такође позива када играч притисне F4.
+Ова повратна функција се такође позива када играч притисне **F4**.
 
 :::
 

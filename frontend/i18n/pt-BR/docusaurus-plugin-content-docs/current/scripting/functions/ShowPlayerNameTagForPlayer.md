@@ -1,14 +1,14 @@
 ---
 title: ShowPlayerNameTagForPlayer
 sidebar_label: ShowPlayerNameTagForPlayer
-description: "Esta função permite que você alterne o desenho dos crachás dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças."
+description: "Esta função permite que você alterne o desenho dos name tags dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças."
 tags: ["player"]
 ---
 
 
 ## Descrição
 
-Esta função permite que você alterne o desenho dos crachás dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças. Para uso de uma função semelhante como esta em nível global, função [ShowNameTags](ShowNameTags).
+Esta função permite que você alterne o desenho dos name tags dos jogadores, barras de saúde e barras de armadura que são exibidas acima de suas cabeças. Para uso de uma função semelhante como esta em nível global, função [ShowNameTags](ShowNameTags).
 
 | Nome | Descrição |
 | --------- | ---------------------------------------------------- |
@@ -24,13 +24,13 @@ Esta função permite que você alterne o desenho dos crachás dos jogadores, ba
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // O jogador que digitou /nameoff não poderá ver o crachá de nenhum outro jogador.
     if (strcmp("/nameoff", cmdtext, true) == 0)
     {
-        for (new i = 0; i < MAX_PLAYERS; i++)
+        for (new i = 0; i < MAX_PLAYERS; i++)
         {
             ShowPlayerNameTagForPlayer(playerid, i, false);
         }
@@ -40,16 +40,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-[ShowNameTags](ShowNameTags) deve ser definido como 'true' para poder mostrar tags de nome com ShowPlayerNameTagForPlayer, isso significa que para ser eficaz você precisa ShowPlayerNameTagForPlayer(forplayerid, playerid, 0) com antecedência ([OnPlayerStreamIn](../callbacks/OnPlayerStreamIn) é um bom local).
+[ShowNameTags](ShowNameTags) deve ser definido como 'true' para poder mostrar tags de nome com ShowPlayerNameTagForPlayer, isso significa que para ser eficaz você precisa `ShowPlayerNameTagForPlayer(forplayerid, playerid, 0)` com antecedência ([OnPlayerStreamIn](../callbacks/OnPlayerStreamIn) é um bom local).
 
 :::
 
 ## Funções Relacionadas
 
 - [ShowNameTags](ShowNameTags): ativa ou desativa etiquetas de nome.
-- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do crachá.
+- [DisableNameTagLOS](DisableNameTagLOS): Desativa a verificação de linha de visão do name tag.
 - [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer): Define o marcador de um jogador.

@@ -2,10 +2,10 @@
 title: GetPlayer3DTextLabelLOS
 sidebar_label: GetPlayer3DTextLabelLOS
 description: 获取玩家3D文本标签的视线检测状态
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -22,7 +22,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new bool:testLOS;

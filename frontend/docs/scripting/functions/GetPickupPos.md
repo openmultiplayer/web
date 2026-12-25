@@ -26,7 +26,7 @@ Gets the coordinates of a pickup.
 
 ## Examples
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()
@@ -63,4 +63,3 @@ public OnGameModeInit()
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Gets the virtual world ID of a pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Shows a pickup for a specific player.
 - [HidePickupForPlayer](HidePickupForPlayer): Hides a pickup for a specific player.
-- [SetPickupForPlayer](SetPickupForPlayer): Adjusts the pickup model, type, and position for a specific player.

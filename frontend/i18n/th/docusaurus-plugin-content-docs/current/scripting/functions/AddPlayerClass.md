@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Adds a class to class selection.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## คำอธิบาย
@@ -25,13 +25,13 @@ Adds a class to class selection. Classes are used so players may spawn with a sk
 
 ## ส่งคืน
 
-The ID of the class which was just added.
+The **ID of the class** which was just added.
 
-319 if the class limit (320) was reached. The highest possible class ID is 319.
+**319** if the class limit (320) was reached. The highest possible class ID is 319.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn with either the CJ skin (0) or The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

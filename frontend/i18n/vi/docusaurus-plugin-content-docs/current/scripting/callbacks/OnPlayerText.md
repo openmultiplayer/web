@@ -16,11 +16,11 @@ Callback này được gọi khi một người chơi gửi tin nhắn trò chuy
 
 ## Giá trị trả về
 
-Nó luôn được gọi đầu tiên trong filterscripts nên trả về 0 sẽ chặn các script khác không thấy được nó.
+Nó luôn được gọi đầu tiên trong filterscripts nên trả về **0** sẽ chặn các script khác không thấy được nó.
 
 ## Ví dụ
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -30,7 +30,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

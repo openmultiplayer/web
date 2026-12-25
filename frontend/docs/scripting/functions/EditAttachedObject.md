@@ -20,7 +20,7 @@ Enter edition mode for an attached object.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
@@ -48,13 +48,13 @@ There are 7 clickable buttons in edition mode. The three single icons that have 
 
 :::tip
 
-You can move the camera while editing by pressing and holding the spacebar (or W in vehicle) and moving your mouse.
+You can move the camera while editing by pressing and holding the **spacebar** (or **W** in vehicle) and moving your mouse.
 
 :::
 
 :::warning
 
-Players will be able to scale objects up to a very large or negative value size. Limits should be put in place using OnPlayerEditAttachedObject to abort the edit or clip the scale values.
+Players will be able to scale objects up to a very large or negative value size. Limits should be put in place using [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject) to abort the edit or clip the scale values.
 
 :::
 

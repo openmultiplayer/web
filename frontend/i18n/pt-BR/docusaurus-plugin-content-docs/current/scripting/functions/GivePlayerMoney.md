@@ -16,13 +16,13 @@ Dá ou tira dinheiro para/de um jogador.
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. Isso significa que o jogador não está conectado.
+**0**: A função falhou ao ser executada. Isso significa que o jogador não está conectado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     if (killerid != INVALID_PLAYER_ID)

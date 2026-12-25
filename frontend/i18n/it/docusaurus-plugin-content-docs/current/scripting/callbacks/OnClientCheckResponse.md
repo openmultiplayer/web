@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Questo callback viene chiamato quando una richiesta di SendClientCheck è completata.
-tags: ["client"]
+tags: ["player", "anti-cheat"]
 ---
 
 # OnClientCheckResponse
@@ -42,13 +42,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Note
+## Buono a sapersi
 
 :::warning
 
-**Server SA:MP**: Questo callback viene chiamato solo se è presente in un filterscript.
-
-**Server open.mp**: Questo callback funziona normalmente sia all'interno di un gamemode che di un filterscript.
+- **Server SA-MP**: Questo callback viene chiamato solo se è presente in un filterscript.
+- **Server open.mp**: Questo callback funziona normalmente sia all'interno di un gamemode che di un filterscript.
 
 :::
 

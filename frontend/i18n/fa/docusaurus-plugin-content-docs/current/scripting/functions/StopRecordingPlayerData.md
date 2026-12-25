@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-تمام ضبط‌هایی که با StartRecordingPlayerData برای یک بازیکن خاص شروع شده‌اند را متوقف می‌کند.
+تمام ضبط‌هایی که با [StartRecordingPlayerData](StartRecordingPlayerData) برای یک بازیکن خاص شروع شده‌اند را متوقف می‌کند.
 
 | نام      | توضیحات                                        |
 | -------- | ---------------------------------------------- |
@@ -19,7 +19,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/stoprecording", cmdtext))

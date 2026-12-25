@@ -2,6 +2,7 @@
 title: "TextDraw‑sprites"
 sidebar_label: "TextDraw‑sprites"
 description: Lijst met sprites (textures) voor TextDrawFont 4.
+tags: ["textdraw"]
 ---
 
 :::info

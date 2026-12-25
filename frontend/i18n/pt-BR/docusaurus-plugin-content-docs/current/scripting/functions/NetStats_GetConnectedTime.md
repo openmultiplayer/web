@@ -18,12 +18,12 @@ Obtém a quantidade de tempo (em milissegundos) durante a qual um jogador esteve
 
 Esta função retorna a quantidade de tempo (em milissegundos) que um jogador esteve conectado ao servidor.
 
-0 é retornado se o jogador não estiver conectado.
+**0** é retornado se o jogador não estiver conectado.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
     {
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid,cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-O valor de retorno não é zerado após alterar o modo de jogo (usando o comando RCON "gmx").
+O valor de retorno não é zerado após alterar o modo de jogo (usando o comando RCON "[gmx](../../server/ControllingServer#comandos-do-rcon)").
 
 :::
 

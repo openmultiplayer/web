@@ -15,7 +15,7 @@ Define o intervalo de disparo para uma arma específica de um NPC.
 | Nome | Descrição |
 | -------- | ------------------------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para definir o tempo de disparo |
+| weaponid | O ID da arma para definir o tempo de disparo |
 | time | O intervalo de disparo em milissegundos |
 
 ## Retornos
@@ -24,7 +24,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweaponshoottime ", true, 20))
@@ -46,14 +46,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
-- O tempo de filmagem é medido em milissegundos entre os disparos
-- Use NPC_GetWeaponShootTime para verificar o tempo de filmagem atual
+- O tempo de disparo é medido em milissegundos entre os disparos
+- Use NPC_GetWeaponShootTime para verificar o tempo de disparo atual
 
 ## Funções Relacionadas
 
-- [NPC_GetWeaponShootTime](NPC_GetWeaponShootTime): Obtenha o tempo de filmagem
+- [NPC_GetWeaponShootTime](NPC_GetWeaponShootTime): Obtenha o tempo de disparo
 - [NPC_IsShooting](NPC_IsShooting): Verifique se está fotografando
 - [NPC_Shoot](NPC_Shoot): Faça NPC disparar
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual

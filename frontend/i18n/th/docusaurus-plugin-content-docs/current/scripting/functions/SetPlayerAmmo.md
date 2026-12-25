@@ -17,17 +17,17 @@ Set the ammo of a player's weapon.
 
 ## ส่งคืน
 
-1: The function was executed successfully. Success is also returned when the weapon slot specified is invalid (not 0-12).
+**1**: The function was executed successfully. Success is also returned when the weapon slot specified is invalid (not 0-12).
 
-0: The function failed to execute. The player isn't connected.
+**0**: The function failed to execute. The player isn't connected.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Set ammo of Shotgun to 100 bullets
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

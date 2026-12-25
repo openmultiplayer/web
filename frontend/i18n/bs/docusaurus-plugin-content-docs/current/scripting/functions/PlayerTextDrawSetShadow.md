@@ -17,18 +17,18 @@ Dodaje sjenku na donju desnu stranu teksta u player-textdrawu. Font sjene odgova
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da player-textdraw ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da player-textdraw ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new Text:MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Primjer Teksta");
 PlayerTextDrawSetShadow(playerid, MyTextDraw, 1);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

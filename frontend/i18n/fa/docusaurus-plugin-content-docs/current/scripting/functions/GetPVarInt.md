@@ -18,11 +18,11 @@ tags: ["player variable", "pvar"]
 
 مقدار integer متغیر بازیکن مشخص شده.
 
-هنوز 0 برمی‌گردونه اگه متغیر تنظیم نشده باشه، یا بازیکن وجود نداشته باشه.
+هنوز **0** برمی‌گردونه اگه متغیر تنظیم نشده باشه، یا بازیکن وجود نداشته باشه.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "Level", 20);
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

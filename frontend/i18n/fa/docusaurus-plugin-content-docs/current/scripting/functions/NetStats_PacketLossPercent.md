@@ -15,12 +15,12 @@ tags: ["network monitoring"]
 
 ## مقدار بازگشتی
 
-درصد packet loss به عنوان float. 0 اگر بازیکن متصل نباشد.
+درصد packet loss به عنوان float. **0** اگر بازیکن متصل نباشد.
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
     {
@@ -32,29 +32,29 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
 این تابع فعلاً غیرقابل اعتماد یافت شده و خروجی آن طبق انتظار نیست در مقایسه با کلاینت. بنابراین این تابع نباید به عنوان packet loss kicker استفاده شود. یک تابع packetloss دقیق‌تر:
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* Returns the packetloss percentage of the given playerid - Made by Fusez */
 
-    if(!IsPlayerConnected(playerid))
+    if (!IsPlayerConnected(playerid))
     {
         return 0;
     }
 
-    new nstats[400+1], nstats_loss[20], start, end;
+    new nstats[400 + 1], nstats_loss[20], start, end;
     GetPlayerNetworkStats(playerid, nstats, sizeof (nstats));
 
     start = strfind(nstats, "packetloss", true);
     end = strfind(nstats, "%", true, start);
 
-    strmid(nstats_loss, nstats, start+12, end, sizeof (nstats_loss));
+    strmid(nstats_loss, nstats, start + 12, end, sizeof (nstats_loss));
     packetLoss = floatstr(nstats_loss);
     return 1;
 }

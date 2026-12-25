@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Tinatawag ang callback na ito kapag nakumpleto ang request sa SendClientCheck
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Description
@@ -22,7 +22,7 @@ Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -31,7 +31,7 @@ public OnPlayerConnect(playerid)
 
 public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 {
-    if(actionid == 0x48) // or 72
+    if (actionid == 0x48) // or 72
     {
         print("The player is connecting using the PC client.");
     }
@@ -39,13 +39,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 
-**SA:MP Server**: Ang callback na ito ay tinatawag lamang kapag ito ay nasa isang filterscript.
-
-**Open Multiplayer Server**: Ang callback na ito ay normal na gumagana sa loob ng isang gamemode / filterscript.
+- **SA-MP server**: Ang callback na ito ay tinatawag lamang kapag ito ay nasa isang filterscript.
+- **open.mp server**: Ang callback na ito ay normal na gumagana sa loob ng isang gamemode / filterscript.
 
 :::
 

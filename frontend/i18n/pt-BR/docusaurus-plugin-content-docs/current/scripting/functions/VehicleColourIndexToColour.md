@@ -21,7 +21,7 @@ Converta um índice de cores de carro em uma cor HEX (RGBA).
 
 ## Exemplos
 
-```c
+```pawn
 new colour = VehicleColourIndexToColour(3, 0xFF);
 ```
 ## Funções Relacionadas

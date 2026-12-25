@@ -1,6 +1,7 @@
 ---
 title: Sloturi pentru componente
 sidebar_label: Sloturi pentru componente
+tags: ["vehicle", "component"]
 ---
 
 :::info

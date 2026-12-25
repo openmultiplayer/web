@@ -2,6 +2,7 @@
 title: Lista de Cores
 sidebar_label: Lista de Cores
 description: Cores estão em toda parte no SA-MP - veículos, nomes de jogadores e blips, textdraws, gametext, chat, textos 3D e dialogs (as color embedding)!
+tags: ["color"]
 ---
 
 ## Texto do chat e cor do jogador
@@ -22,7 +23,7 @@ As seguintes imagens mostram o efeito dos valores de transparência usados com u
 
 Como as cores são apenas números, é possivel calcular com elas, embora nem sempre faça sentido. Por exemplo, é possivel ajustar a visibilidade do radar do jogador (veja acima) mantendo a mesma cor atual, independemente da cor que seja.
 
-```c
+```pawn
 SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 {
     new oldcolor, newcolor;
@@ -39,7 +40,7 @@ SetPlayerMarkerVisibility(playerid, alpha = 0xFF)
 
 Since the colors are just numbers you have to convert them sometimes from an input string "RRGGBBAA" to its number. This can be done using sscanf or the following function:
 
-```c
+```pawn
 stock HexToInt(string[])
 {
     if (!string[0])
@@ -76,7 +77,7 @@ This type of color embedding does not work in textdraws. See [GameTextStyle](gam
 
 #### Example
 
-```c
+```pawn
 {FFFFFF}Hello this is {00FF00}green {FFFFFF}and this is {FF0000}red
 ```
 
@@ -89,13 +90,13 @@ Hello this is green and this is red
 ![Image:Cembed.png](https://assets.open.mp/assets/images/colorList/Cembed.png)  
 The code for the above chat line looks like this:
 
-```c
+```pawn
 SendClientMessage(playerid, COLOR_WHITE, "Welcome to {00FF00}M{FFFFFF}a{FF0000}r{FFFFFF}c{00FF00}o{FFFFFF}'{FF0000}s {FFFFFF}B{00FF00}i{FFFFFF}s{FF0000}t{FFFFFF}r{00FF00}o{FFFFFF}!");
 ```
 
 You can define colors to use like so:
 
-```c
+```pawn
 #define COLOR_RED_EMBED "{FF0000}"
 
 SendClientMessage(playerid, -1, "This is white and "COLOR_RED_EMBED"this is red.");
@@ -103,7 +104,7 @@ SendClientMessage(playerid, -1, "This is white and "COLOR_RED_EMBED"this is red.
 
 Or
 
-```c
+```pawn
 #define COLOR_RED_EMBED "FF0000"
 
 SendClientMessage(playerid, -1, "This is white and {"COLOR_RED_EMBED"}this is red.");
@@ -115,7 +116,7 @@ The second example would be better as it is clearer that embedding is used.
 
 To use a player's color as an embedded color, you must first remove the alpha value. To do this, perform a logical right shift.
 
-```c
+```pawn
 new msg[128];
 format(msg, sizeof(msg), "{ffffff}This is white and {%06x}this is the player's color!", GetPlayerColor(playerid) >>> 8);
 SendClientMessage(playerid, 0xffffffff, msg);
@@ -136,7 +137,7 @@ The colors used in color embedding are not like normal hex colors in Pawn. There
 
 For GameText colors you can use special tags to set the following text to a specific color.
 
-```c
+```pawn
 ~r~    red
 ~g~    green
 ~b~    blue
@@ -149,7 +150,7 @@ For GameText colors you can use special tags to set the following text to a spec
 
 Game text colour tags can be used to form different colours easily. The below colours are not exactly the same colour as above tags.
 
-```c
+```pawn
 ~y~                yellow
 ~r~~h~             light red
 ~r~~h~~h~          red pink
@@ -169,7 +170,7 @@ Game text colour tags can be used to form different colours easily. The below co
 
 ### Example
 
-```c
+```pawn
 ~w~Hello this is ~b~blue ~w~and this is ~r~red
 ```
 
@@ -177,7 +178,7 @@ Game text colour tags can be used to form different colours easily. The below co
 
 Now these colors are pretty dark. You can make them brighter by using **`~h~`** after the color code:
 
-```c
+```pawn
 ~w~Hello this is ~b~~h~blue ~w~and this is ~r~~h~red
 ```
 

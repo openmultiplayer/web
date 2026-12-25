@@ -19,7 +19,7 @@ Número de linhas no resultado.
 
 ## exemplo
 
-```c
+```pawn
 // examples.inc
 
 Examples_ListNames(DB:dbConnectionHandle)
@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <examples>
@@ -75,11 +75,11 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 :::warning
 
-Usando um identificador inválido seu servidor irá crashar! Pegue um identificador válido usando [db_query](db_query). Mas é protegido contra referências nulas.
+Usando um **identificador inválido** seu servidor irá crashar! Pegue um **identificador válido** usando [db_query](db_query). Mas é protegido contra referências **nulas**.
 
 :::
 

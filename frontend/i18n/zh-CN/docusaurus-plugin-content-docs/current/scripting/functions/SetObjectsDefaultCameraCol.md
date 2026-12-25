@@ -2,32 +2,28 @@
 title: SetObjectsDefaultCameraCol
 sidebar_label: SetObjectsDefaultCameraCol
 description: 设置新创建物体的默认视角碰撞状态
-tags: ["物体", "视角"]
+tags: ["object", "camera"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
 设置新创建物体的默认视角碰撞状态（是否禁用）。
 
-| 参数    | 说明                                                   |
-| ------- | ------------------------------------------------------ |
-| disable | 1 表示禁用新创建物体的视角碰撞，0 表示启用（默认启用） |
+| 参数    | 说明                                                             |
+| ------- | ---------------------------------------------------------------- |
+| disable | **1** 表示禁用*新创建物体*的视角碰撞，**0** 表示启用（默认启用） |
 
 ## 返回值
 
-此函数没有传统意义上的返回值，但会影响后续创建的物体
+**true** - 函数执行成功
 
-:::note
-
-此设置仅影响调用函数之后新创建的物体，不会修改已存在物体的视角碰撞状态
-
-:::
+**false** - 函数执行失败
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 禁用新物体的视角碰撞
@@ -58,7 +54,13 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
+
+:::note
+
+此设置仅影响调用函数之后新创建的物体，不会修改已存在物体的视角碰撞状态
+
+:::
 
 :::warning
 
@@ -69,4 +71,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [SetObjectNoCameraCol](SetObjectNoCameraCol): 禁用指定物体的视角碰撞
-- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家专属物体的视角碰撞
+- [SetPlayerObjectNoCameraCol](SetPlayerObjectNoCameraCol): 禁用玩家物体的视角碰撞

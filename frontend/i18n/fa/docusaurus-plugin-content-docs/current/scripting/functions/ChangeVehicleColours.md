@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // رنگ اصلی را به سیاه و رنگ فرعی را به سفید تغییر دهد
@@ -36,7 +36,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 
 ## Snippets
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] =
 {
     // The existing colours from San Andreas
@@ -70,7 +70,7 @@ new VehicleColoursTableRGBA[256] =
 };
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

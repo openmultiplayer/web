@@ -23,7 +23,7 @@ tags: ["string"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);
 

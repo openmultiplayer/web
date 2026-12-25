@@ -9,7 +9,7 @@ tags: ["player"]
 
 ## Description
 
-Returns the class of the players custom skin downloaded from the server.
+Returns the class of the players custom skin [downloaded from the server](AddCharModel).
 
 | Name     | Description                              |
 | -------- | ---------------------------------------- |
@@ -17,11 +17,11 @@ Returns the class of the players custom skin downloaded from the server.
 
 ## Returns
 
-The custom skin id that was specified in [AddCharModel](AddCharModel) newid.
+The custom skin id that was specified in [AddCharModel](AddCharModel) **newid**.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/customskin", true))

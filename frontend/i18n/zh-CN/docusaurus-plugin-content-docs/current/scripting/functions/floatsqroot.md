@@ -2,16 +2,16 @@
 title: floatsqroot
 sidebar_label: floatsqroot
 description: 计算指定浮点数的平方根。
-tags: ["数学", "浮点数"]
+tags: ["math", "floating-point"]
 ---
 
 ## 描述
 
-计算指定浮点数的平方根。
+计算指定浮点数的[平方根](https://en.wikipedia.org/wiki/Square_root)。
 
-| 参数       | 说明                     |
-| ---------- | ------------------------ |
-| Float:数值 | 需要计算平方根的浮点数值 |
+| 参数        | 说明                     |
+| ----------- | ------------------------ |
+| Float:value | 需要计算平方根的浮点数值 |
 
 ## 返回值
 
@@ -19,11 +19,11 @@ tags: ["数学", "浮点数"]
 
 ## 示例
 
-```c
+```pawn
 new Float:sqroot = floatsqroot(25.0); // 返回5.0，因为5x5=25
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
@@ -35,4 +35,3 @@ new Float:sqroot = floatsqroot(25.0); // 返回5.0，因为5x5=25
 
 - [floatpower](floatpower): 对指定数值进行幂运算
 - [floatlog](floatlog): 计算浮点数的对数
-- [floatabs](floatabs): 获取浮点数的绝对值

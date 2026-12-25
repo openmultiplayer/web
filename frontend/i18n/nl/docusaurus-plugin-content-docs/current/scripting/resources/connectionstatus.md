@@ -2,6 +2,7 @@
 title: "Verbindingsstatus"
 sidebar_label: "Verbindingsstatus"
 description: Statussen gebruikt door NetStats_ConnectionStatus.
+tags: ["network monitoring"]
 ---
 
 ## Beschrijving

@@ -9,10 +9,10 @@ tags: ["gangzone"]
 
 GangZoneFlashForAll flashes a gangzone for all players.
 
-| Name       | Description                                                                                                |
-| ---------- | ---------------------------------------------------------------------------------------------------------- |
-| zone       | The zone to flash.                                                                                         |
-| flashcolor | The color to flash the gang zone, as an integer or hex in RGBA color format. Alpha transparency supported. |
+| Name       | Description                                                                                                    |
+| ---------- | -------------------------------------------------------------------------------------------------------------- |
+| zone       | The zone to flash.                                                                                             |
+| flashcolor | The color to flash the gang zone, as an integer or hex in **RGBA** color format. Alpha transparency supported. |
 
 ## ส่งคืน
 
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
 
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    GangZoneFlashForAll(gangzone,COLOR_RED);
+    GangZoneFlashForAll(gangzone, COLOR_RED);
     return 1;
 }
 ```

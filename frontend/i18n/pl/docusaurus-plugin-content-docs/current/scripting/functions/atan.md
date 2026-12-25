@@ -2,7 +2,7 @@
 title: atan
 sidebar_label: atan
 description: Podaje odwróconą wartość arcus tangensa w radianach.
-tags: []
+tags: ["math"]
 ---
 
 ## Opis
@@ -19,7 +19,7 @@ Odwrócona wartość arcus tangensa w radianach.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:param, Float:result;

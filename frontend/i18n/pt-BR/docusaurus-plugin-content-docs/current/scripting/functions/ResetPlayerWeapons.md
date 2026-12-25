@@ -22,7 +22,7 @@ Remove todas as armas de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Remova as armas do assassino
@@ -30,7 +30,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

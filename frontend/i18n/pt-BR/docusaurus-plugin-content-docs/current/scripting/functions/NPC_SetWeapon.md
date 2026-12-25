@@ -15,7 +15,7 @@ Define a arma atual de um NPC para uma arma específica ID.
 | Nome | Descrição |
 | ------ | -------------------- |
 | npcid | O ID do NPC |
-| weapon | A arma ID para definir |
+| weapon | O ID da arma para definir |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a arma foi armada com sucesso, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setweapon ", true, 11))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Definir uma arma equipará o NPC com essa arma
 - Use NPC_SetAmmo para fornecer munição para a arma
@@ -56,7 +56,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Funções Relacionadas
 
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual de NPC
-- [NPC_SetAmmo](NPC_SetAmmo): Conjunto de munição para a arma de NPC
+- [NPC_SetAmmo](NPC_SetAmmo): Define a munição da arma de um NPC
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha a contagem atual de munição de NPC
 
 ## Callbacks Relacionadas

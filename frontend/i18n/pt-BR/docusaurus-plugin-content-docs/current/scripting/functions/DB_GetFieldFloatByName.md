@@ -20,7 +20,7 @@ Valor recuperado como um número de ponto flutuante.
 
 ## Exemplo
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -55,7 +55,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -106,7 +106,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 ## Funções Relacionadas
 

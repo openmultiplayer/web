@@ -22,7 +22,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Remove Nitro from player vehicle
 new vehicleid = GetPlayerVehicleID(playerid);
 RemoveVehicleComponent(vehicleid, 1010);

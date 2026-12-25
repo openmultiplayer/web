@@ -17,11 +17,11 @@ tags: ["vehicle"]
 
 ## Враћа
 
-Увек се прво позива у гаме моде, па враћање 0 тамо такође блокира друге филтерскрипте да је виде.
+Увек се прво позива у гаме моде, па враћање **0** тамо такође блокира друге филтерскрипте да је виде.
 
 ## Пример
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -36,7 +36,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 

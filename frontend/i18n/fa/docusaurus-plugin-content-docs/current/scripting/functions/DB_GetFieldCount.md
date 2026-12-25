@@ -19,7 +19,7 @@ tags: ["sqlite"]
 
 ## مثال
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -94,7 +94,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -145,7 +145,7 @@ public OnGameModeExit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

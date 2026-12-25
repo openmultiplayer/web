@@ -20,7 +20,7 @@ Sets the position (in-screen x & y) of a player-textdraw.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

@@ -16,11 +16,11 @@ This callback is called when a player enters a command into the client chat wind
 
 ## ส่งคืน
 
-It is always called first in filterscripts so returning 1 there blocks other scripts from seeing it.
+It is always called first in filterscripts so returning **1** there blocks other scripts from seeing it.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

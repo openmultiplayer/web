@@ -11,7 +11,7 @@ tags: ["core", "arguments", "args"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SomeFunction(...)
 {
     printf("numargs(): %i", numargs());

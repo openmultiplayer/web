@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: Omogućuje igraču da uređuje objekt (položaj i rotaciju) pomoću miša na GUI (grafičko korisničko sučelje / Graphical User Interface).
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Deskripcija
@@ -16,13 +16,13 @@ Omogućuje igraču da uređuje objekt (položaj i rotaciju) pomoću miša na GUI
 
 ## Returns
 
-1: Funkcija uspješno izvršena. Uspjeh se izvještava i kada se navede nepostojeći objekt, ali ništa se neće dogoditi.
+**1**: Funkcija uspješno izvršena. Uspjeh se izvještava i kada se navede nepostojeći objekt, ali ništa se neće dogoditi.
 
-0: Funkcija neuspješno izvršena. Igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,11 +42,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Kameru možete pomicati tijekom uređivanja pritiskom i držanjem razmaknice (ili W u vozilu) i pomicanjem miša.
+Kameru možete pomicati tijekom uređivanja pritiskom i držanjem **razmaknice** (ili **W** u vozilu) i pomicanjem miša.
 
 :::
 

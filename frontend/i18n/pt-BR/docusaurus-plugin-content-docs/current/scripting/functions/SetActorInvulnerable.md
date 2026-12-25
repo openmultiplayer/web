@@ -25,7 +25,7 @@ Alterne a invulnerabilidade de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

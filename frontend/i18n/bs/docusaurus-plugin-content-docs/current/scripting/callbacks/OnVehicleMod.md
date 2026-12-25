@@ -17,14 +17,14 @@ Ovaj callback je pozvan kada vozilo biva modirano/uređeno.
 
 ## Returns
 
-Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje 0 ovdje blokirati ostale skripte da ga vide.
+Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje **0** ovdje blokirati ostale skripte da ga vide.
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("Vehicle %d was modded by ID %d with the componentid %d",vehicleid, playerid,componentid);
+    printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Tuning Hacks"); // Anti-tuning hacks skripta
@@ -35,11 +35,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ovaj callback neće biti pozvan od strane `AddVehicleComponent`.
+Ovaj callback neće biti pozvan od strane [AddVehicleComponent](../functions/AddVehicleComponent).
 
 :::
 

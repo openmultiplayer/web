@@ -2,12 +2,12 @@
 title: tickcount
 sidebar_label: tickcount
 description: 返回服务器启动至今经过的毫秒数。
-tags: ["时间"]
+tags: ["time"]
 ---
 
 ## 描述
 
-此函数可作为 GetTickCount 的替代方案，返回服务器启动至今经过的毫秒数。
+此函数可作为 [GetTickCount](GetTickCount) 的替代方案，返回服务器启动至今经过的毫秒数。
 
 | 参数           | 说明                                                                             |
 | -------------- | -------------------------------------------------------------------------------- |
@@ -19,4 +19,4 @@ tags: ["时间"]
 
 ## 相关函数
 
-- [GetTickCount](GetTickCount): 返回一个每毫秒递增的时间戳数值
+- [GetTickCount](GetTickCount): 获取服务器的运行时长。

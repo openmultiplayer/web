@@ -22,7 +22,7 @@ Retorna a direção do propulsor (0 = para frente, 1 = vertical) ou -1 se não e
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehiclehydra", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Funciona apenas com veículos Hydra (modelo 520)
 - Retorna -1 se NPC não estiver em uma Hydra ou em um veículo

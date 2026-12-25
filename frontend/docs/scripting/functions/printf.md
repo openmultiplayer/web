@@ -40,7 +40,7 @@ You can also specify a variable field width or precision by using an asterisk (`
 
 ## Examples
 
-```c
+```pawn
 new number = 42;
 printf("The number is %d.", number);  // The number is 42.
 
@@ -51,11 +51,11 @@ new character = 64;
 printf("I'm %c home", character); // I'm @ home
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-The format string or its output should not exceed 1024 characters. Anything beyond that length can lead to a server to crash.
+The format string or its output should not exceed 1024 characters. Anything beyond that length can lead to a server to crash. (Fixed in open.mp)
 
 :::
 

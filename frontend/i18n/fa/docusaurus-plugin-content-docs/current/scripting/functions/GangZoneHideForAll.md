@@ -19,7 +19,7 @@ GangZoneHideForAll یه gangzone رو از همه بازیکن‌ها مخفی �
 
 ## مثال‌ها
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

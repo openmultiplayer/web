@@ -2,7 +2,7 @@
 title: EnableTirePopping
 sidebar_label: EnableTirePopping
 description: "Com esta função você pode ativar ou desativar o estouro de pneus."
-tags: []
+tags: ["vehicle"]
 ---
 
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Isso desativará o estouro de pneus no seu gamemode.
@@ -28,7 +28,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

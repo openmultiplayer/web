@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-یک شیء بازیکن در حال حرکت را پس از استفاده از MovePlayerObject متوقف می‌کند.
+یک شیء بازیکن در حال حرکت را پس از استفاده از [MovePlayerObject](MovePlayerObject) متوقف می‌کند.
 
 | نام      | توضیحات                                 |
 | -------- | --------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

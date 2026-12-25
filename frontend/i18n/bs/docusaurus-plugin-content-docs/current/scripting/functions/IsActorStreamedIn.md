@@ -2,7 +2,7 @@
 title: IsActorStreamedIn
 sidebar_label: IsActorStreamedIn
 description: Provjerava da li je aktor učitan kod igrača.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -22,11 +22,11 @@ Provjerava da li je aktor učitan kod igrača.
 
 ## Returns
 
-Ova funkcija vraća 1 ako je aktor učitan kod igrača ili 0 ako nije.
+Ova funkcija vraća **1** ako je aktor učitan kod igrača ili **0** ako nije.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

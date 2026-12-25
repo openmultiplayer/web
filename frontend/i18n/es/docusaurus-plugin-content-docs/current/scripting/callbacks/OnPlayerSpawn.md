@@ -14,15 +14,15 @@ Este callback se llama cuando un jugador spawnea. (ej. después de llamar la fun
 
 ## Devoluciones
 
-0 - Prevendrá a otros filterscripts de recibir este callback.
+**0** - Prevendrá a otros filterscripts de recibir este callback.
 
-1 - Indica que este callback será pasado al siguiente filterscript.
+**1** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     new PlayerName[MAX_PLAYER_NAME],
@@ -34,7 +34,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

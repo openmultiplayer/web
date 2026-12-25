@@ -20,7 +20,7 @@ Obtém as cores do veículo de visualização de um textdraw de visualização 3
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeInit()
 ## Funções Relacionadas
 
 - [TextDrawSetPreviewModel](TextDrawSetPreviewModel): Defina o modelo de visualização 3D de um textdraw.
-- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto 3D.
+- [TextDrawSetPreviewRot](TextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 
 ## Callbacks Relacionadas

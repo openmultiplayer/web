@@ -2,17 +2,17 @@
 title: floatmul
 sidebar_label: floatmul
 description: Multiplies two floats with each other.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
 
 Multiplies two floats with each other.
 
-| Name  | Description                                       |
-| ----- | ------------------------------------------------- |
-| oper1 | First Float.                                      |
-| oper2 | Second Float, the first one gets multiplied with. |
+| Name        | Description                                       |
+| ----------- | ------------------------------------------------- |
+| Float:oper1 | First Float.                                      |
+| Float:oper2 | Second Float, the first one gets multiplied with. |
 
 ## ส่งคืน
 
@@ -20,7 +20,7 @@ The product of the two given floats
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2.3, Float:Number2 = 3.5; //Declares two floats, Number1 (2.3) and Number2 (3.5)
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

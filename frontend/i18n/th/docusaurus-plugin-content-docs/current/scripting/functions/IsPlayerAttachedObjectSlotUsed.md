@@ -2,7 +2,7 @@
 title: IsPlayerAttachedObjectSlotUsed
 sidebar_label: IsPlayerAttachedObjectSlotUsed
 description: Check if a player has an object attached in the specified index (slot).
-tags: ["player"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -16,17 +16,17 @@ Check if a player has an object attached in the specified index (slot).
 
 ## ส่งคืน
 
-1: The specified slot is used for an attached object.
+**1**: The specified slot is used for an attached object.
 
-0: The specified slot is not in use for an attached object.
+**0**: The specified slot is not in use for an attached object.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;
-    for(new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
+    for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
     {
         if (IsPlayerAttachedObjectSlotUsed(playerid, i))
         {

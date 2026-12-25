@@ -11,17 +11,17 @@ tags: ["npc", "recording", "playback"]
 
 Starts playing a recording file for an NPC by filename.
 
-| Name         | Description                                   |
-| ------------ | --------------------------------------------- |
-| npcid        | The ID of the NPC                             |
-| recordName[] | The filename of the recording to play         |
-| autoUnload   | Whether to unload the recording when finished |
-| startX       | Starting X coordinate                         |
-| startY       | Starting Y coordinate                         |
-| startZ       | Starting Z coordinate                         |
-| rotX         | Starting X rotation                           |
-| rotY         | Starting Y rotation                           |
-| rotZ         | Starting Z rotation                           |
+| Name            | Description                                   |
+| --------------- | --------------------------------------------- |
+| npcid           | The ID of the NPC                             |
+| recordName[]    | The filename of the recording to play         |
+| bool:autoUnload | Whether to unload the recording when finished |
+| Float:startX    | Starting X coordinate                         |
+| Float:startY    | Starting Y coordinate                         |
+| Float:startZ    | Starting Z coordinate                         |
+| Float:rotX      | Starting X rotation                           |
+| Float:rotY      | Starting Y rotation                           |
+| Float:rotZ      | Starting Z rotation                           |
 
 ## Returns
 
@@ -29,7 +29,7 @@ Returns `true` if the playback was started successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/startplayback ", true, 15))
@@ -64,7 +64,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The recording file must exist in the `npcmodes\recordings` directory
 - If autoUnload is true, the recording is unloaded when playback ends

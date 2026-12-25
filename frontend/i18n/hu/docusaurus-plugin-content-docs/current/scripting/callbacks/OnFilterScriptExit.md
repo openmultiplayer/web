@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Ez a visszahívás egy filterszkript leállása során kerül meghívásra.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Leírás
@@ -11,7 +11,7 @@ Ez a visszahívás egy filterszkript leállása során kerül meghívásra. Csak
 
 ## Példák
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

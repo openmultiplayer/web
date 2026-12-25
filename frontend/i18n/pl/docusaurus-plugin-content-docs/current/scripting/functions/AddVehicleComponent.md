@@ -16,13 +16,13 @@ Dodaje „komponent” (część tuningową) do pojazdu. Listę komponentów zna
 
 ## Zwracane wartości
 
-0 - Komponent nie został zamontowany, ponieważ pojazd nie istnieje.
+**0** - Komponent nie został zamontowany, ponieważ pojazd nie istnieje.
 
-1 - Komponent został pomyślnie zamontowany w pojeździe.
+**1** - Komponent został pomyślnie zamontowany w pojeździe.
 
 ## Przykłady
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

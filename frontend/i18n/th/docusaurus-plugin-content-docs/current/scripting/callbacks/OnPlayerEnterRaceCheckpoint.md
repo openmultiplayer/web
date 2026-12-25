@@ -19,7 +19,7 @@ This callback is called when a player enters a race checkpoint.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterRaceCheckpoint(playerid)
 {
     printf("Player %d entered a race checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerEnterRaceCheckpoint(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

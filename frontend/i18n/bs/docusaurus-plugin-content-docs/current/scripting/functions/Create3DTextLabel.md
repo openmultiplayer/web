@@ -15,16 +15,16 @@ Ova funkcija je dodana u SA-MP 0.3a i ne radi u nižim verzijama!
 
 Kreira 3D Text Label na određenoj lokaciji u svijetu.
 
-| Ime          | Deskripcija                                                                |
-| ------------ | -------------------------------------------------------------------------- |
-| text[]       | Početni tekstualni niz.                                                    |
-| color        | Boja texta, kao cjelobrojni ili hexadcimalni u RGBA formatu                |
-| x            | X-Kordinata                                                                |
-| y            | Y-Kordinata                                                                |
-| z            | Z-Kordinata                                                                |
-| DrawDistance | Udaljenost od mjesta na kojem možete vidjeti 3D text Label                 |
-| VirtualWorld | Virtualni svijet u kojem je moguće vidjeti 3d Text                         |
-| testLOS      | 0/1 Testirajte vidokrug tako da se ovaj tekst ne može vidjeti kroz objekte |
+| Ime                | Deskripcija                                                                |
+| ------------------ | -------------------------------------------------------------------------- |
+| text[]             | Početni tekstualni niz.                                                    |
+| color              | Boja texta, kao cjelobrojni ili hexadcimalni u **RGBA** formatu            |
+| Float:x            | X-Kordinata                                                                |
+| Float:y            | Y-Kordinata                                                                |
+| Float:z            | Z-Kordinata                                                                |
+| Float:DrawDistance | Udaljenost od mjesta na kojem možete vidjeti 3D text Label                 |
+| VirtualWorld       | Virtualni svijet u kojem je moguće vidjeti 3d Text                         |
+| bool:testLOS       | 0/1 Testirajte vidokrug tako da se ovaj tekst ne može vidjeti kroz objekte |
 
 ## Returns
 
@@ -32,7 +32,7 @@ ID novokreiranog 3D Text Labela, ili INVALID_3DTEXT_ID ako je dostignut 3D Text 
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("Ja sam na kordinatama:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
@@ -40,11 +40,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-drawdistance se čini da je mnogo manja prilikom spectateanja
+`DrawDistance` se čini da je mnogo manja prilikom spectateanja
 
 :::
 
@@ -56,7 +56,8 @@ Upotrijebite ugrađivanje boja za više boja u tekstu.
 
 :::warning
 
-Ako je text[] prazan, server/clients pored teksta če možda crashati! Ako je virtualworld postavljen na -1 tekst se neće pojaviti.
+- Ako je `text[]` prazan, server/clients pored teksta če možda crashati!
+- Ako je `VirtualWorld` postavljen na -1 tekst se neće pojaviti.
 
 :::
 

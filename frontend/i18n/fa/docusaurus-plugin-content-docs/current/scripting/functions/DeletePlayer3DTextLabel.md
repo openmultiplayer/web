@@ -7,7 +7,7 @@ tags: ["player", "3dtextlabel"]
 
 ## توضیحات
 
-برچسب متن سه‌بعدی ایجاد شده با CreatePlayer3DTextLabel را نابود می‌کند.
+برچسب متن سه‌بعدی ایجاد شده با [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel) را نابود می‌کند.
 
 | نام                 | توضیحات                                             |
 | ------------------- | --------------------------------------------------- |
@@ -22,7 +22,7 @@ tags: ["player", "3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText3D:playerTextId[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)

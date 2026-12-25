@@ -24,7 +24,7 @@ Retorna o estado da sirene do veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new bool:sirenState = GetVehicleSirenState(vehicleid);

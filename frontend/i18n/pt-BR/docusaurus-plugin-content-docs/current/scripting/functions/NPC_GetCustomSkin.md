@@ -22,7 +22,7 @@ Retorna a capa personalizada ID do NPC ou -1 se o NPC não tiver capa personaliz
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkcustomskin", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

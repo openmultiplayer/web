@@ -2,6 +2,7 @@
 title: "Pawn Stijlgids"
 sidebar_label: "Pawn Stijlgids"
 description: Een korte gids met gangbare naamgevingsconventies en andere aspecten van Pawn-broncode voor duidelijkheid, eenvoudiger debugging en delen van code.
+tags: ["pawn", "language"]
 ---
 
 Dit document is een korte gids met gangbare naamgevingsconventies en andere aspecten van Pawn-broncode om intentie beter over te brengen en debugging en het delen van code te stroomlijnen.
@@ -17,19 +18,19 @@ Zie ook:
 
 Een statement is code die het programma imperatief iets laat doen en een resultaat oplevert.
 
-```c
+```pawn
 a = b + c;
 ```
 
 Dit is een statement waarin een variabele het resultaat van een [Expressie](#expressie) krijgt.
 
-```c
+```pawn
 SetPlayerColor(playerid, 0xFF4700FF);
 ```
 
 Dit is een statement dat een functie met argumenten aanroept.
 
-```c
+```pawn
 x + 8
 ```
 
@@ -39,7 +40,7 @@ Dit is géén statement; het resultaat wordt nergens gebruikt. Dit is alleen een
 
 Een compound statement is een verzameling statements omgeven door accolades.
 
-```c
+```pawn
 {
     new message[] = "hi!";
     print(message);
@@ -50,7 +51,7 @@ Een compound statement is een verzameling statements omgeven door accolades.
 
 Een expressie levert een waarde op, maar is geen geldig statement tenzij de waarde gebruikt wordt.
 
-```c
+```pawn
 a + b
 ```
 

@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: Kopirajte bajtove s jedne lokacije na drugu.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -15,7 +15,7 @@ Kopirajte bajtove s jedne lokacije na drugu.
 | const source[]        | Izvorni niz.                                                                |
 | index                 | Početni indeks u bajtovima u odredišnom nizu u koji treba kopirati podatke. |
 | numbytes              | Broj bajtova (ne ćelija) za kopiranje.                                      |
-| maxlength=sizeof dest | Maksimalan broj ćelija koje se uklapaju u odredišni međuspremnik.           |
+| maxlength = sizeof dest | Maksimalan broj ćelija koje se uklapaju u odredišni međuspremnik.           |
 
 ## Returns
 
@@ -23,7 +23,7 @@ True/tačno pri uspješnom, false/netačno pri grešci.
 
 ## Primjeri
 
-```c
+```pawn
 //Spojite dva stinga s memcpy
 new
     destination[64] = "Ovo je ",

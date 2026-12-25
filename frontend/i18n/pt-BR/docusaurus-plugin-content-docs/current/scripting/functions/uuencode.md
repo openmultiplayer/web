@@ -23,7 +23,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 uuencode(encodedString, normalString, 45);
 ```
 ## Funções Relacionadas

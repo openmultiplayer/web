@@ -22,7 +22,7 @@ O ID do objeto que o playerid está olhando. Se INVALID_OBJECT_ID (65535) for re
 
 ## Exemplos
 
-```c
+```pawn
 new globalObjectID;
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

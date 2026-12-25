@@ -17,12 +17,12 @@ Gets the amount of time (in milliseconds) that a player has been connected to th
 
 This function returns the amount of time (in milliseconds) that a player has been connected to the server for.
 
-0 is returned if the player is not connected.
+**0** is returned if the player is not connected.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
     {
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-The return value is not reset to zero after changing the game mode (using the RCON command "gmx").
+The return value is not reset to zero after changing the game mode (using the RCON command "[gmx](../../server/ControllingServer#rcon-commands)").
 
 :::
 

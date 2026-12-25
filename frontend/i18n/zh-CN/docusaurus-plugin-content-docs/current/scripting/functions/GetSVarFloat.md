@@ -2,10 +2,10 @@
 title: GetSVarFloat
 sidebar_label: GetSVarFloat
 description: 获取浮点型服务器变量的值。
-tags: ["服务器变量"]
+tags: ["server variable", "svar"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7 R2' />
+<VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## 描述
 
@@ -19,11 +19,11 @@ tags: ["服务器变量"]
 
 返回指定服务器变量的浮点值。
 
-即使变量未设置仍会返回 0.0。
+即使变量未设置仍会返回 **0.0**。
 
 ## 示例
 
-```c
+```pawn
 // 设置版本号
 SetSVarFloat("Version", 0.37);
 

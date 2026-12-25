@@ -2,7 +2,7 @@
 title: DeletePVar
 sidebar_label: DeletePVar
 description: Deletes a previously set player variable.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -16,13 +16,13 @@ Deletes a previously set player variable.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. Either the player specified isn't connected or there is no variable set with the given name.
+**0**: The function failed to execute. Either the player specified isn't connected or there is no variable set with the given name.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SetPVarInt(playerid, "SomeVarName", 69);
 
 // Later on, when the variable is no longer needed...
@@ -30,11 +30,11 @@ SetPVarInt(playerid, "SomeVarName", 69);
 DeletePVar(playerid, "SomeVarName");
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-Once a variable is deleted, attempts to retrieve the value will return 0 (for integers and floats and NULL for strings.
+Once a variable is deleted, attempts to retrieve the value will return **0** (for integers and floats and **NULL** for strings.
 
 :::
 

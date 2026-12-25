@@ -24,7 +24,7 @@ The ID of the new menu or -1 on failure.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Menu:examplemenu;
 
 public OnGameModeInit()
@@ -34,11 +34,13 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-This function merely CREATES the menu - ShowMenuForPlayer must be used to show it. You can only create and access 2 columns (0 & 1). If the title's length is equal to or greater than 32 chars the title is truncated to 30 characters.
+- This function merely CREATES the menu - ShowMenuForPlayer must be used to show it.
+- You can only create and access 2 columns (0 & 1).
+- If the title's length is equal to or greater than 32 chars the title is truncated to 30 characters.
 
 :::
 

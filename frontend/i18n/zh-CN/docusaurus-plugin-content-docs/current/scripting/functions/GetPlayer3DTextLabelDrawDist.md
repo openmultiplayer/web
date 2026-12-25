@@ -2,7 +2,7 @@
 title: GetPlayer3DTextLabelDrawDist
 sidebar_label: GetPlayer3DTextLabelDrawDist
 description: 获取玩家3D文本标签的绘制距离
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 :::warning
@@ -26,7 +26,7 @@ tags: ["玩家", "3D文本标签"]
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new Float:drawDistance;
@@ -38,7 +38,7 @@ drawDistance = GetPlayer3DTextLabelDrawDist(playerid, playerTextId);
 // drawDistance = 40.0
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 

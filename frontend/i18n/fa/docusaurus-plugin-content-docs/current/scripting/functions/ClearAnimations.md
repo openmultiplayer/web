@@ -20,7 +20,7 @@ tags: ["player", "animation"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,11 +32,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-- ClearAnimations زمانی که انیمیشن تمام می‌شود کاری انجام نمی‌دهد اگر ما 'true' را برای پارامتر freeze در ApplyAnimation پاس دهیم.
+- ClearAnimations زمانی که انیمیشن تمام می‌شود کاری انجام نمی‌دهد اگر ما 'true' را برای پارامتر freeze در [ApplyAnimation](ApplyAnimation) پاس دهیم.
 - برخلاف برخی روش‌های دیگر برای بیرون کردن بازیکن از وسیله نقلیه، این همچنین سرعت وسیله نقلیه را به صفر ریست می‌کند و بلافاصله ماشین را متوقف می‌کند. بازیکن در بالای وسیله نقلیه با همان مکانی که در صندلی ماشین بود ظاهر می‌شود.
 
 :::

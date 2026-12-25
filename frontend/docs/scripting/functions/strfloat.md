@@ -21,7 +21,7 @@ The requested float value.
 
 ## Examples
 
-```c
+```pawn
 new string[4] = "6.9"; // A STRING holding a FLOAT.
 
 new Float:value = strfloat(string);
@@ -29,7 +29,7 @@ new Float:value = strfloat(string);
 SetPlayerPos(playerid, 0.0, 0.0, value);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,7 +2,7 @@
 title: format
 sidebar_label: format
 description: 格式化字符串以嵌入变量及其他字符串。
-tags: ["字符串处理"]
+tags: ["string"]
 ---
 
 ## 描述
@@ -38,12 +38,13 @@ tags: ["字符串处理"]
 
 可选字段控制：
 
-- 在 `%` 和格式符之间添加数字指定字段宽度（如 `%10d`）
+- 在 `%` 和格式符之间添加数字指定字段宽度（如 `%10d`）；若参数长度小于字段宽度，则以空格填充
 - 对浮点数使用 `%.2f` 形式控制小数位数（保留两位小数）
+- 也可用 * 代替数字指定可变宽度或精度（如 %*d、%.*f），此时宽度或精度取自紧邻该值之前传入的额外参数
 
 ## 示例
 
-```c
+```pawn
 new result[128];
 new number = 42;
 format(result, sizeof(result), "数值为 %i。", number); // 数值为 42
@@ -55,7 +56,7 @@ format(result, sizeof(result), "这是%s，包含数值%i。", string, number);
 
 <br />
 
-```c
+```pawn
 new string[64];
 format(string, sizeof(string), "你的得分：%d", GetPlayerScore(playerid));
 SendClientMessage(playerid, 0xFF8000FF, string); // 发送橙色消息给玩家
@@ -63,7 +64,7 @@ SendClientMessage(playerid, 0xFF8000FF, string); // 发送橙色消息给玩家
 
 <br />
 
-```c
+```pawn
 new string[32];
 new hour, minute, second;
 gettime(hour, minute, second);
@@ -73,21 +74,23 @@ format(string, sizeof(string), "当前时间：%02d:%02d:%02d", hour, minute, se
 
 <br />
 
-```c
+插入字面百分号（%）的一种简单方法如下：
+
+```pawn
 new string[32];
 format(string, sizeof(string), "43%s的衬衫是黑色。", "%%");
 SendClientMessage(playerid, 0xFF8000FF, string); // 显示"43%的衬衫是黑色"
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-- 此函数不支持压缩字符串(packed strings)
+此函数不支持压缩字符串([packed](strpack) strings)
 
 :::
 
 ## 相关函数
 
-- [print](print): 在服务器日志和控制台中输出基础信息
-- [printf](printf): 在服务器日志和控制台中输出格式化信息
+- [print](print): 向服务器日志和控制台输出基础信息
+- [printf](printf): 向服务器日志和控制台输出格式化信息

@@ -18,11 +18,11 @@ Obtém o valor de integridade de um NPC.
 
 ## Retornos
 
-Retorna a integridade do NPC como um valor flutuante.
+Retorna a integridade do NPC como um valor float.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkhealth", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os valores de saúde normalmente variam de 0.0 a 100.0
 - Um NPC com 0.0 de saúde é considerado morto

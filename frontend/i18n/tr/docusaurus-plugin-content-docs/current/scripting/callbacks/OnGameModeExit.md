@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Bu geri çağırma oyun modu sonlandığında, gmx komutu kullanıldığında, sunucu ani kapatıldığında veya GameModeExit kullanıldığında tetiklenir.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Açıklama
@@ -17,7 +17,7 @@ Her zaman ilk olarak gamemode'da çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode ended.");
@@ -25,11 +25,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 
-- Bu geri çağırma aynı zamanda filterscript içinde changemode veya gmx gibi RCON komutlarıyla yapılan oyun modu değişimini algılamak için kullanılabilir.
+- Bu geri çağırma aynı zamanda filterscript içinde changemode veya gmx gibi [RCON komutlarıyla](../../server/ControllingServer#rcon-komutları) yapılan oyun modu değişimini algılamak için kullanılabilir.
 - OnGameModeExit 'rcon gmx' konsol komutu ile tetiklendiğinde potansiyel istemci hataları oluşabileceğini unutmayın. Örneğin oyun modunda kullanılan RemoveBuildingForPlayer aşırılığı istemcinin hatalı sonlanmasına neden olabilir.
 - Eğer istemci hatalı sonlanırsa bu geri çağırma tetiklenmez, Linux kill komutu işlemlerinde olduğu gibi.
 

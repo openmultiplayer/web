@@ -16,13 +16,13 @@ Nagdaragdag ng 'bahagi' (madalas na tinutukoy bilang 'mod' (pagbabago)) sa isang
 
 ## Returns
 
-0 - Hindi naidagdag ang component dahil wala ang sasakyan.
+**0** - Hindi naidagdag ang component dahil wala ang sasakyan.
 
-1 - Ang bahagi ay matagumpay na naidagdag sa sasakyan.
+**1** - Ang bahagi ay matagumpay na naidagdag sa sasakyan.
 
 ## Examples
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 

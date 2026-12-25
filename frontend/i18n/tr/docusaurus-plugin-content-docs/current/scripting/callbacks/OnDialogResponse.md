@@ -2,7 +2,7 @@
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
 description: Bu geri çağırma, bir oyuncu ShowPlayerDialog kullanılarak gösterilen bir dialoga yanıt verdiğinde tetiklenir.
-tags: []
+tags: ["dialog"]
 ---
 
 ## Açıklama
@@ -13,7 +13,7 @@ Bu geri çağırma, bir oyuncu ShowPlayerDialog kullanılarak gösterilen bir di
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | Dialog'u tetikleyen oyuncunun id'si.                                                                                                                           |
 | dialogid    | Tetiklenen dialog id'si.                                                                                                                                       |
-| response    | Yapılan işlemin sonucu. (sol düğme sonucu 1, sağ düğme sonucu 0 eğer yalnızca bir düğme varsa her zaman 1)                                                     |
+| response    | Yapılan işlemin sonucu. (sol düğme sonucu **1**, sağ düğme sonucu **0** eğer yalnızca bir düğme varsa her zaman 1).                                            |
 | listitem    | Oyuncu tarafından seçilen liste id'si (0'dan başlar) (yalnızca liste stili dialoglar içerisinde kullanılıyorsa doğru sonuç verir, aksi takdirde -1 olacaktır). |
 | inputtext[] | Oyuncu tarafından veya liste stili dialoglarda metin girişine girilen metin.                                                                                   |
 
@@ -25,7 +25,7 @@ Filterscriptler içerisinde 1 olarak döndürmek diğer filterscripts'lerin bunu
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Dialog ID'sini tanımlayalım.
 #define DIALOG_RULES 1
 
@@ -34,9 +34,9 @@ ShowPlayerDialog(playerid, DIALOG_RULES, DIALOG_STYLE_MSGBOX, "Sunucu Kuralları
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_RULES)
+    if (dialogid == DIALOG_RULES)
     {
-        if(response) // Eğer Evet'e tıklarsa çalışacak işlem.
+        if (response) // Eğer Evet'e tıklarsa çalışacak işlem.
         {
             SendClientMessage(playerid, COLOR_GREEN, "Kuralları kabul ettiğiniz için teşekkürler.");
         }
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // Tekrar dialog ID'sini tanımlıyoruz.
 #define DIALOG_LOGIN 2
 
@@ -62,15 +62,15 @@ ShowPlayerDialog(playerid, DIALOG_LOGIN, DIALOG_STYLE_INPUT, "Giriş", "Şifreni
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_LOGIN)
+    if (dialogid == DIALOG_LOGIN)
     {
-        if(!response) // Cancel tuşuna basarsa çalışacak işlem.
+        if (!response) // Cancel tuşuna basarsa çalışacak işlem.
         {
             Kick(playerid);
         }
         else // Eğer Cancel dışında bir işleme tıklarsa gerçekleşecek işlem.
         {
-            if(CheckPassword(playerid, inputtext))
+            if (CheckPassword(playerid, inputtext))
             {
                 SendClientMessage(playerid, COLOR_RED, "Giriş yaptın.");
             }
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Herhangi bir komutun veya eventin içerisine yerleştirelim.
@@ -99,12 +99,12 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_LIST, "Silahlar", "Deser
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_WEAPONS)
+    if (dialogid == DIALOG_WEAPONS)
     {
-        if(response) // Select'e tıklandığında çalışacak işlem.
+        if (response) // Select'e tıklandığında çalışacak işlem.
         {
             // Oyuncuya seçtiği liste id'sine göre silah veriliyor.
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Desert Eagle veriliyor.
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // AK-47 veriliyor.
@@ -120,7 +120,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // Herhangi bir komutun veya eventin içerisine yerleştirelim.
@@ -133,12 +133,12 @@ AK-47\t120\t400",
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
-    if(dialogid == DIALOG_WEAPONS)
+    if (dialogid == DIALOG_WEAPONS)
     {
-        if(response) // Select butonuna tıklandığında çalışır.
+        if (response) // Select butonuna tıklandığında çalışır.
         {
             // Give them the weapon
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Give them an M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Give them an MP5
@@ -152,7 +152,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsVehicleDead(vehicleid))
 {
     // Vehicle is dead
@@ -35,7 +35,3 @@ else
     // Vehicle is not dead
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleDead](SetVehicleDead): تنظیم ماشین به حالت مرده.

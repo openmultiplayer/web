@@ -2,7 +2,7 @@
 title: BlockIpAddress
 sidebar_label: BlockIpAddress
 description: IP adresini sunucu üzerinden bloklama.
-tags: []
+tags: ["ip address"]
 ---
 
 ## Açıklama
@@ -20,7 +20,7 @@ Bu fonksiyon herhangi bir değer döndürmez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // Oyuncu eğer RCON girişi sırasında hatalı RCON parolası girerse...
@@ -31,11 +31,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::tip
 
-Joker karakterler bu fonksiyonla kullanılabilir, örneğin '6.9 ._._' IP'sinin engellenmesi, ilk iki sekizlinin sırasıyla 6 ve 9 olduğu tüm IP'leri engeller. Yıldız işareti yerine herhangi bir sayı olabilir.
+Joker karakterler bu fonksiyonla kullanılabilir, örneğin `6.9.*.*` IP'sinin engellenmesi, ilk iki sekizlinin sırasıyla **6** ve **9** olduğu tüm IP'leri engeller. Yıldız işareti yerine herhangi bir sayı olabilir.
 
 :::
 

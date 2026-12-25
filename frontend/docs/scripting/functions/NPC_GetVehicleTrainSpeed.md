@@ -21,7 +21,7 @@ Returns the train speed as a float, or 0.0 if not in a train.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicletrainspeed", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Only works when the NPC is driving a train vehicle
 - Returns 0.0 if the NPC is not in a train or not the driver

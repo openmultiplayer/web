@@ -16,15 +16,15 @@ This function stores the armour of a player into a variable.
 
 ## ส่งคืน
 
-1 - success
+**1** - success
 
-0 - failure (i.e. player not connected).
+**0** - failure (i.e. player not connected).
 
 The player's armour is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Float:armour;
 GetPlayerArmour(playerid, armour);
 new s[40];
@@ -32,11 +32,12 @@ format(s, sizeof(s), "SERVER: Your armour is %0.f percent", armour);
 SendClientMessage(playerid, 0xFFFFFFAA, s);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Even though the armour can be set to near infinite values on the server side, the individual clients will only report values up to 255. Anything higher will wrap around; 256 becomes 0, 257 becomes 1, etc. Armour is obtained rounded to integers: set 50.15, but get 50.0
+- Even though the armour can be set to near infinite values on the server side, the individual clients will only report values up to 255. Anything higher will wrap around; 256 becomes 0, 257 becomes 1, etc.
+- Armour is obtained rounded to integers: set 50.15, but get 50.0
 
 :::
 

@@ -12,12 +12,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Defina a cor de um veículo em uma visualização do modelo player-textdraw (se um veículo for mostrado).
 
-| Nome              | Descrição                                           |
-| ----------------- | --------------------------------------------------- |
-| playerid          | O ID do jogador cujo player-textdraw será alterado. |
-| PlayerText:textid | O ID do player-textdraw do jogador a ser alterado.  |
-| colour1           | A cor para definir a cor primária do veículo.       |
-| colour2           | A cor para definir a cor secundária do veículo.     |
+| Nome              | Descrição                                                                      |
+| ----------------- | ------------------------------------------------------------------------------ |
+| playerid          | O ID do jogador cujo player-textdraw será alterado.                            |
+| PlayerText:textid | O ID do player-textdraw do jogador a ser alterado.                             |
+| colour1           | A [cor](../resources/vehiclecolorid) para definir a cor primária do veículo.   |
+| colour2           | A [cor](../resources/vehiclecolorid) para definir a cor secundária do veículo. |
 
 ## Retornos
 
@@ -25,7 +25,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText:gTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -43,18 +43,18 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-O textdraw MUST utiliza a fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` e mostra um veículo para que esta função tenha efeito.
+O textdraw DEVE utilizar a fonte `TEXT_DRAW_FONT_MODEL_PREVIEW` e mostrar um veículo para que esta função tenha efeito.
 
 :::
 
 ## Funções Relacionadas
 
-- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o modelo ID de uma visualização de desenho de texto do jogador 3D.
-- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização de desenho de texto do jogador 3D.
+- [PlayerTextDrawSetPreviewModel](PlayerTextDrawSetPreviewModel): Defina o ID do modelo de uma visualização 3D de um player-textdraw.
+- [PlayerTextDrawSetPreviewRot](PlayerTextDrawSetPreviewRot): Defina a rotação de uma visualização 3D de um player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Defina a fonte de um player-textdraw.
 
 ## Callbacks Relacionadas

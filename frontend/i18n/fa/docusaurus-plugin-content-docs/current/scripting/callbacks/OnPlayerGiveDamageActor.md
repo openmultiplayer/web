@@ -21,15 +21,15 @@ tags: ["player", "actor"]
 
 ## مقادیر برگشتی
 
-1 - کالبک در filterscript های دیگر فراخوانده نخواهد شد.
+**1** - کالبک در filterscript های دیگر فراخوانده نخواهد شد.
 
-0 - اجازه می‌دهد این کالبک در filterscript های دیگر فراخوانده شود.
+**0** - اجازه می‌دهد این کالبک در filterscript های دیگر فراخوانده شود.
 
 همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن 1 در آنجا سایر filterscript ها را از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

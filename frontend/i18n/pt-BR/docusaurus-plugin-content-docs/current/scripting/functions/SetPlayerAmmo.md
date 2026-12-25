@@ -10,11 +10,11 @@ tags: ["player"]
 
 Defina a munição da arma de um jogador.
 
-| Nome            | Descrição                                                                      |
-| --------------- | ------------------------------------------------------------------------------ |
-| playerid        | O ID do jogador para definir a munição da arma.                                |
-| WEAPON:weaponid | O ID da arma para definir a munição. (não o slot de armas como no samp inclui) |
-| ammo            | A quantidade de munição a ser definida.                                        |
+| Nome            | Descrição                                                                                                |
+| --------------- | -------------------------------------------------------------------------------------------------------- |
+| playerid        | O ID do jogador para definir a munição da arma.                                                          |
+| WEAPON:weaponid | O [ID da arma](../resources/weaponids) para definir a munição. (não o slot de armas como no samp inclui) |
+| ammo            | A quantidade de munição a ser definida.                                                                  |
 
 ## Retornos
 
@@ -24,14 +24,14 @@ Defina a munição da arma de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Defina munição de espingarda para balas 100
 ```
-## Notas
+## Bom saber
 
 :::note
 
-O parâmetro 'weaponslot' é um erro de digitação no sa-mp include. Você deve usar a arma ID e não o slot da arma cuja munição deseja definir.
+O parâmetro 'weaponslot' é um erro de digitação no sa-mp include. Você deve usar o ID da arma e não o slot da arma cuja munição deseja definir.
 
 :::
 
@@ -45,4 +45,4 @@ Defina a munição como 0 para remover uma arma do inventário de um jogador. Ob
 
 - [GetPlayerAmmo](GetPlayerAmmo): Verifique quanta munição um jogador tem no slot especificado.
 - [GivePlayerWeapon](GivePlayerWeapon): Dê uma arma ao jogador.
-- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define a arma armada de um jogador.
+- [SetPlayerArmedWeapon](SetPlayerArmedWeapon): Define qual arma o jogador está empunhando.

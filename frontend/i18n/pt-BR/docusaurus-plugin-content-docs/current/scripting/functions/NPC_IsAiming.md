@@ -22,7 +22,7 @@ Retorna `true` se NPC estiver mirando, `false` caso contrário.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkaiming", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna true quando o NPC está mirando ativamente em um alvo
 - Use isto para verificar se um NPC está em modo de combate

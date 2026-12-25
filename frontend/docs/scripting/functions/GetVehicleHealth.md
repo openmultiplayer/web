@@ -24,7 +24,7 @@ The vehicle's health is stored in the referenced variable, not in the return val
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/repair", true) == 0)
@@ -48,11 +48,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- Full vehicle health is 1000, however higher values are possible and increase the health of the vehicle. For more information on health values, see [here](../resources/vehiclehealth).
+- Full vehicle health is **1000**, however higher values are possible and increase the health of the vehicle. For more information on health values, see [here](../resources/vehiclehealth).
 - A vehicle catches on fire when its health is below 250. It will explode a few seconds later.
 
 :::

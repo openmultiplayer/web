@@ -13,19 +13,19 @@ Poziva se kada igrač dva puta klikne na igrača na scoreboard-u (TAB).
 | --------------- | ---------------------------------------------------- |
 | playerid        | ID igrača koji je kliknuo na igrača na scoreboard-u. |
 | clickedplayerid | ID igrača koji je kliknut.                           |
-| source          | Izvor igračevog klika.                               |
+| source          | [Izvor](../resources/clicksources) igračevog klika.  |
 
 ## Returns
 
-1 - Spriječiti će da druge filterskripte primaju ovaj callback.
+**1** - Spriječiti će da druge filterskripte primaju ovaj callback.
 
-0 - Označava da će ovaj callback biti proslijeđen do sljedeće filterskripte.
+**0** - Označava da će ovaj callback biti proslijeđen do sljedeće filterskripte.
 
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 {
     new message[32];
@@ -35,7 +35,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -22,7 +22,7 @@ O valor CRC de 32 bits do arquivo ou **0** se o arquivo não puder ser aberto.
 
 ## Exemplos
 
-```c
+```pawn
 new crc = filecrc("file.txt");
 
 if (crc)
@@ -36,7 +36,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

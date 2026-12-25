@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Pare um objeto de jogador em movimento após MovePlayerObject ter sido usado.
+Pare um objeto de jogador em movimento após [MovePlayerObject](MovePlayerObject) ter sido usado.
 
 | Nome | Descrição |
 | -------- | ------------------------------------------------- |
@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

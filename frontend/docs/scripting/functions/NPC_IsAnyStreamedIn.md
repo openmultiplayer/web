@@ -21,7 +21,7 @@ Returns `true` if the NPC is streamed in for at least one player, `false` otherw
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkanystreamedin", true))
@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - An NPC is streamed in when it's within a player's streaming range
 

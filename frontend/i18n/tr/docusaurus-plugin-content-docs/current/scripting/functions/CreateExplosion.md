@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: Patlama oluşturma.
-tags: []
+tags: ["explosion"]
 ---
 
 ## Açıklama
@@ -19,11 +19,11 @@ Girilen koordinatlarda patlama oluşturma.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Fonksiyon patlamanın türü veya yarıçapı geçersiz olsa bile her zaman 1 döndürür.
+Fonksiyon patlamanın türü veya yarıçapı geçersiz olsa bile her zaman **1** döndürür.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // Oyuncunun koordinat değerlerini çekiyoruz.
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

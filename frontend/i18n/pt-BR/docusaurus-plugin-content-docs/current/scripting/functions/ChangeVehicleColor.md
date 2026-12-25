@@ -9,21 +9,21 @@ tags: ["vehicle"]
 
 Altere a cor primária e secundária de um veículo.
 
-| Nome      | Descrição                                    |
-| --------- | -------------------------------------------- |
-| vehicleid | O ID do veículo cujas cores serão alteradas. |
-| color1    | O ID da nova cor primária do veículo.        |
-| color2    | O ID da nova cor secundária do veículo.      |
+| Nome                                  | Descrição                                    |
+| ------------------------------------- | -------------------------------------------- |
+| vehicleid                             | O ID do veículo cujas cores serão alteradas. |
+| [color1](../resources/vehiclecolorid) | O ID da nova cor primária do veículo.        |
+| [color2](../resources/vehiclecolorid) | O ID da nova cor secundária do veículo.      |
 
 ## Retorno
 
-1: A função foi executada com sucesso. A cor do veículo foi alterada com sucesso.
+**1**: A função foi executada com sucesso. A cor do veículo foi alterada com sucesso.
 
-0: A função falhou ao ser executada. O veículo não existe.
+**0**: A função falhou ao ser executada. O veículo não existe.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Muda a cor primária para preto e a cor secundária para branco.
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

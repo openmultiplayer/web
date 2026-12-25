@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Açıklama
 
-Bu fonksiyon, bir oyuncu durumunu değiştirdiğinde çağrılır. Örneğin, bir oyuncu bir aracın sürücüsündeyken yaya olarak değiştğinde çağrılır.
+Bu fonksiyon, bir oyuncu [durumunu](../resources/playerstates) değiştirdiğinde çağrılır. Örneğin, bir oyuncu bir aracın sürücüsündeyken yaya olarak değiştğinde çağrılır.
 
 | Parametre | Açıklama                             |
 | --------- | ------------------------------------ |
@@ -15,15 +15,13 @@ Bu fonksiyon, bir oyuncu durumunu değiştirdiğinde çağrılır. Örneğin, bi
 | newstate  | Oyuncunun yeni durumu.               |
 | oldstate  | Oyuncunun önceki durumu.             |
 
-Mevcut tüm oyuncu durumlarının listesi için [Oyuncu Durumları](../resources/playerstates)'na bakın.
-
 ## Çalışınca Vereceği Sonuçlar
 
 Filtercsript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Oyuncu eğer araca şoför olarak bindiyse...
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 

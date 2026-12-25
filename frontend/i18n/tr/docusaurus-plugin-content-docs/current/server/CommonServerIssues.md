@@ -1,6 +1,7 @@
 ---
 title: Yaygın Sunucu Sorunları
 sidebar_label: Yaygın Sunucu Sorunları
+tags: ["server", "troubleshooting"]
 ---
 
 ## Sunucunun hemen çökmesi

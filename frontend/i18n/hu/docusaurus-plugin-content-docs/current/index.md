@@ -1,19 +1,25 @@
-# SA-MP Wiki és open.mp dokumentáció
+---
+tags: ["getting started"]
+---
 
-Üdvözlünk a SA-MP wikiben, amelyet az open.mp csapat és szélesebb körben a SA-MP közösség tart fenn!
+import DocsIntroCards from "@site/src/components/DocsIntro";
 
-Ennek a webhelynek a célja egy könnyen hozzáférhető, és könnyen hozzájárulható dokumentációs forrás a SA-MP, illetve az open.mp számára.
+# open.mp dokumentáció
 
-## A SA-MP wiki eltűnt
+Minden, ami a szerver futtatásához, a Pawn szkripteléshez és az open.mp-n való játékhoz kell, a teljes SA-MP wikivel együtt, amit az open.mp csapat és a közösség tart naprakészen.
 
-Sajnos a SA-MP wiki 2019 szeptember végén egy időre elérhetetlenné vált, majd később visszaállították szerkeszthetetlen archívumként.
+<DocsIntroCards />
 
-Szükségünk van a közösség segítségére, hogy a régi wiki tartalmát új otthonába hozzuk át, ide!
+## SA-MP-ról jössz?
 
-Ha érdekel, nézd meg ezt az [oldal](/docs/meta/Contributing)t további információkért.
+Az open.mp visszafelé kompatibilis a SA-MP-vel: a gamemode-od, a filterscriptjeid és a játékosok kliensei továbbra is működnek. A [telepítési útmutató](/docs/server/Installation) bemutatja, hogyan költöztess át egy SA-MP szervert, az [open.mp függvények](/docs/server/omp-functions) pedig az újdonságokat sorolják fel.
 
-Ha még nem vagy jártas a GitHub használatában vagy a HTML konvertálásában, ne aggódj!
-Úgy is segíthetsz, ha csak tájékoztatsz minket a kérdésekről (a [Discord](https://discord.com/invite/samp)on, a [Fórum](https://forum.open.mp/)on vagy a közösségi médián keresztül) és a legfontosabb dologról: a szó terjesztéséről!
-Tehát feltétlenül jelöljd be könyvjelzővel ezt a weboldalt, és osszd meg bárki mással, aki ismeri vagy kíváncsi arra, hogy hova került a SA-MP Wiki.
+Valami konkrétat keresel? Nyomd meg a <kbd>Ctrl</kbd> + <kbd>K</kbd> billentyűket, hogy minden oldalon keress.
 
-Szívesen látjuk a dokumentáció fejlesztésével kapcsolatos hozzájárulásokat, valamint oktatóanyagokat és útmutatókat olyan általános feladatokhoz, mint például az egyszerű játékmódok felépítése, valamint a közös könyvtárak és beépülő modulok használata. Ha érdekel a közreműködés, akkor térj át a [GitHub oldal](https://github.com/openmultiplayer/web)ra.
+## Mi lett a SA-MP wikivel
+
+Az eredeti SA-MP wiki 2020 szeptemberében leállt, és csak írásvédett archívumként tért vissza. A tartalma most itt él, a közösség költöztette át, ahol tovább javítható és bővíthető.
+
+## Segíts jobbá tenni a dokumentációt
+
+Minden oldal szerkeszthető. Kezdésnek nézd meg a [Közreműködés](/docs/meta/Contributing) oldalt, vagy használd a **Szerkesztés a GitHubon** gombot bármelyik oldalon. Nem használsz GitHubot? A hibák jelentése a [Discordon](https://discord.gg/samp) vagy a [fórumon](https://forum.open.mp) ugyanannyit segít. A gyakori feladatokhoz írt útmutatókat különösen szívesen fogadjuk.

@@ -21,7 +21,7 @@ De lengte van de spelersnaam, of 0 als de speler niet bestaat.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new name[MAX_PLAYER_NAME + 1];
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
 Een naam kan tot 24 tekens lang zijn via [SetPlayerName](SetPlayerName). De client kan alleen joinen met 3–20 tekens; anders wordt de verbinding geweigerd.
 

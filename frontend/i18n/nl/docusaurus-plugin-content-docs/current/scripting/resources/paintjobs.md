@@ -2,6 +2,7 @@
 title: "Paintjobs"
 sidebar_label: "Paintjobs"
 description: Paintjobs toepasbaar op specifieke voertuigen.
+tags: ["vehicle", "paintjob"]
 ---
 
 :::info

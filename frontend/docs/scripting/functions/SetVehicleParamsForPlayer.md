@@ -9,12 +9,12 @@ tags: ["player", "vehicle"]
 
 Set the parameters of a vehicle for a player.
 
-| Name        | Description                                                                                                                    |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| vehicle     | The ID of the vehicle to set the parameters of.                                                                                |
-| playerid    | The ID of the player to set the vehicle's parameters for.                                                                      |
-| objective   | VEHICLE_PARAMS_OFF to disable the objective or VEHICLE_PARAMS_ON to show it. This is a bobbing yellow arrow above the vehicle. |
-| doorslocked | VEHICLE_PARAMS_OFF to unlock the doors or VEHICLE_PARAMS_ON to lock them.                                                      |
+| Name        | Description                                                                                                                            |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| vehicle     | The ID of the vehicle to set the parameters of.                                                                                        |
+| playerid    | The ID of the player to set the vehicle's parameters for.                                                                              |
+| objective   | **VEHICLE_PARAMS_OFF** to disable the objective or **VEHICLE_PARAMS_ON** to show it. This is a bobbing yellow arrow above the vehicle. |
+| doorslocked | **VEHICLE_PARAMS_OFF** to unlock the doors or **VEHICLE_PARAMS_ON** to lock them.                                                      |
 
 ## Returns
 
@@ -24,7 +24,7 @@ Set the parameters of a vehicle for a player.
 
 ## Examples
 
-```c
+```pawn
 // sometime earlier:
 SetVehicleParamsForPlayer(iPlayerVehicle, iPlayerID, VEHICLE_PARAMS_ON, VEHICLE_PARAMS_OFF);
 
@@ -38,7 +38,7 @@ GetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iB
 SetVehicleParamsEx(iPlayerVehicle, iEngine, iLights, iAlarm, iDoors, iBonnet, iBoot, VEHICLE_PARAMS_OFF);
 ```
 
-```c
+```pawn
 // Locks own car for all players, except the player who used the command.
 public OnPlayerCommandText(playerid, cmdtext[])
 {
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     {
         if (!IsPlayerInAnyVehicle(playerid))
         {
-            return SendClientMessage(playerid,0xFFFFFFAA,"You have to be inside a vehicle.");
+            return SendClientMessage(playerid, 0xFFFFFFAA, "You have to be inside a vehicle.");
         }
 
         for (new i = 0; i < MAX_PLAYERS; i++)
@@ -63,7 +63,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Will show vehicle markers for players streaming in for 0.3a+
 new iVehicleObjective[MAX_VEHICLES][2];
 
@@ -90,7 +90,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 
 Another way by theAlone
 
-```c
+```pawn
 //Top
 new myMarkedCar;
 
@@ -111,11 +111,11 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-Vehicles must be respawned for the 'objective' to be removed. This can be circumvented somewhat using [GetVehicleParamsEx](GetVehicleParamsEx)/[SetVehicleParamsEx](SetVehicleParamsEx) which do not require the vehicle to be respawned (see the first example above). It is worth noting however that the objective will be disabled on a global scale, and this is only useful if only one player has the vehicle as an objective.
+Vehicles must be [respawned](SetVehicleToRespawn) for the 'objective' to be removed. This can be circumvented somewhat using [GetVehicleParamsEx](GetVehicleParamsEx)/[SetVehicleParamsEx](SetVehicleParamsEx) which do not require the vehicle to be respawned (see the first example above). It is worth noting however that the objective will be disabled on a global scale, and this is only useful if only one player has the vehicle as an objective.
 
 :::
 

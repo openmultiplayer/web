@@ -13,7 +13,7 @@ Ang callback na ito ay tinatawag **lamang** kapag ang sasakyan ay **muling** umu
 
 ## Paglalarawan
 
-Ang callback na ito ay tinatawag kapag ang isang sasakyan ay nag respawn.
+Ang callback na ito ay tinatawag kapag ang isang sasakyan ay nag **re**spawn.
 
 | Name      | Description                        |
 | --------- | ---------------------------------- |
@@ -21,18 +21,18 @@ Ang callback na ito ay tinatawag kapag ang isang sasakyan ay nag respawn.
 
 ## Returns
 
-0 - Pipigilan ang iba pang mga filterscript mula sa pagtanggap ng callback na ito.
+**0** - Pipigilan ang iba pang mga filterscript mula sa pagtanggap ng callback na ito.
 
-1 - Isinasaad na ang callback na ito ay ipapasa sa susunod na filterscript.
+**1** - Isinasaad na ang callback na ito ay ipapasa sa susunod na filterscript.
 
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Vehicle %i spawned!",vehicleid);
+    printf("Vehicle %i spawned!", vehicleid);
     return 1;
 }
 ```

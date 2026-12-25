@@ -8,11 +8,11 @@ tags: ["player"]
 
 ## Descrição
 
-Verifique o estado da arma de um jogador.
+Verifique o [estado](../resources/weaponstates) da arma de um jogador.
 
-| Nome     | Descrição                                    |
-| -------- | -------------------------------------------- |
-| playerid | O ID do jogador para obter o estado da arma. |
+| Nome     | Descrição                                                                 |
+| -------- | ------------------------------------------------------------------------- |
+| playerid | O ID do jogador para obter o [estado da arma](../resources/weaponstates). |
 
 ## Retornos
 
@@ -22,12 +22,12 @@ O [estado da arma do jogador](../resources/weaponstates).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/wstate", true))
     {
-        new WEAPONSTATE:state = GetPlayerWeaponState(playerid);
+        new WEAPONSTATE:weaponState = GetPlayerWeaponState(playerid);
 
         static weaponStates[4][64] =
         {
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         };
 
         new string[144];
-        format(string, sizeof(string), "Your weapon state: %s", weaponStates[state]);
+        format(string, sizeof(string), "Your weapon state: %s", weaponStates[weaponState]);
         SendClientMessage(playerid, -1, string);
         return 1;
     }

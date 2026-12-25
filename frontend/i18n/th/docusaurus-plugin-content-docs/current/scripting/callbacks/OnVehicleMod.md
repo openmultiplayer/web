@@ -17,14 +17,14 @@ This callback is called when a vehicle is modded.
 
 ## ส่งคืน
 
-It is always called first in gamemode so returning 0 there also blocks other filterscripts from seeing it.
+It is always called first in gamemode so returning **0** there also blocks other filterscripts from seeing it.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("Vehicle %d was modded by ID %d with the componentid %d",vehicleid, playerid,componentid);
+    printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Tuning Hacks"); // Anti-tuning hacks script
@@ -35,7 +35,7 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

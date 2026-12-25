@@ -2,7 +2,7 @@
 title: getarg
 sidebar_label: getarg
 description: Get an argument that was passed to a function.
-tags: []
+tags: ["core", "arguments", "args"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ The value of the argument.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 SomeFunc(...)
 {
     printf("%i", getarg(3));

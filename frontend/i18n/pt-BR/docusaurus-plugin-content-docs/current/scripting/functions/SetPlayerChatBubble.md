@@ -25,25 +25,25 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     SetPlayerChatBubble(playerid, text, 0xFF0000FF, 100.0, 10000);
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Você não pode ver seus próprios balões de bate-papo. O mesmo se aplica às etiquetas de texto 3D anexadas.
+Você não pode ver seus próprios balões de bate-papo. O mesmo se aplica às [etiquetas de texto 3D](Attach3DTextLabelToPlayer) anexadas.
 
 :::
 
 :::tip
 
-- Você pode usar a incorporação de cores para várias cores na mensagem.
-- Usar '-1' como cor tornará o texto branco (pela simples razão de que -1, quando representado em notação hexadecimal, é 0xFFFFFFFF).
+- Você pode usar a [incorporação de cores](../resources/colorslist#color-embedding) para várias cores na mensagem.
+- Usar '-1' como cor tornará o texto branco (pela simples razão de que -1, quando representado em [notação hexadecimal](../resources/hexcolors), é 0xFFFFFFFF).
 
 :::
 

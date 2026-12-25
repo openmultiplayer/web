@@ -14,20 +14,20 @@ Essa callback é executada quando o cliente do jogador faz o update/sincroniza a
 | vehicleid      | ID do veículo que teve sua posição atualizada/sincronizada.                                                                                                                                                   |
 | playerid       | ID do jogador que fez o pedido para atualizar/sincronizar o veículo.                                                                                                                                          |
 | passenger_seat | ID dos assentos, caso o jogador seja um passageiro. 0=não está no veículo, 1=passageiro frontal, 2=traseiro esquerda, 3=traseiro direita, 4+ caso o veículo seja um ônibus etc. com a quantidade de assentos. |
-| new_x          | Nova coordenada X do veículo.                                                                                                                                                                                 |
-| new_y          | Nova coordenada Y do veículo.                                                                                                                                                                                 |
-| new_z          | Nova coordenada Z do veículo.                                                                                                                                                                                 |
-| vel_x          | Nova velocidade X do veículo.                                                                                                                                                                                 |
-| vel_y          | Nova velocidade Y do veículo.                                                                                                                                                                                 |
-| vel_z          | Nova velocidade Z do veículo.                                                                                                                                                                                 |
+| Float:new_x    | Nova coordenada X do veículo.                                                                                                                                                                                 |
+| Float:new_y    | Nova coordenada Y do veículo.                                                                                                                                                                                 |
+| Float:new_z    | Nova coordenada Z do veículo.                                                                                                                                                                                 |
+| Float:vel_x    | Nova velocidade X do veículo.                                                                                                                                                                                 |
+| Float:vel_y    | Nova velocidade Y do veículo.                                                                                                                                                                                 |
+| Float:vel_z    | Nova velocidade Z do veículo.                                                                                                                                                                                 |
 
 ## Retornos
 
-Sempre execurada primeiro nos filterscripts, retorne 0 para impedir que outros scripts a vejam.
+Sempre execurada primeiro nos filterscripts, retorne **0** para impedir que outros scripts a vejam.
 
 ## Exemplos
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Verifica se o veículo está se movendo para longe
@@ -41,10 +41,11 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Essa callback é executada com frequência a cada segundo, por veículo não ocupado. Você deve evitar realizar grandes operações de gravação e leitura de arquivos. A função GetVehiclePos irá retornar coordenadas antigas da posição do veículo (antes do update).
+- Essa callback é executada com frequência a cada segundo, por veículo não ocupado. Você deve evitar realizar grandes operações de gravação e leitura de arquivos.
+- A função [GetVehiclePos](../functions/GetVehiclePos) irá retornar coordenadas antigas da posição do veículo (antes do update).
 
 :::

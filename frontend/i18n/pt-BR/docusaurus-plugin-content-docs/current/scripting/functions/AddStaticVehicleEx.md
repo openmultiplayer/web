@@ -7,11 +7,11 @@ tags: ["vehicle"]
 
 ## Descrição
 
-Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao gamemode. Diferente do AddStaticVehicle numa única maneira: permite re-spawnar após um tempo, quando o veículo estiver sem condutor.
+Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao gamemode. Diferente do [AddStaticVehicle](AddStaticVehicle) numa única maneira: permite re-spawnar após um tempo, quando o veículo estiver sem condutor.
 
 | Nome                                  | Descrição                                                                                                                                                         |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| modelid                               | O modelo ID para o veículo.                                                                                                                                       |
+| [modelid](../resources/vehicleid)     | O ID do modelo para o veículo.                                                                                                                                       |
 | Float:spawn_X                         | A coordenada-X para o veículo.                                                                                                                                    |
 | Float:spawn_Y                         | A coordenada-Y para o veículo.                                                                                                                                    |
 | Float:spawn_Z                         | A coordenada-Z para o veículo.                                                                                                                                    |
@@ -25,15 +25,15 @@ Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao 
 
 O ID do veículo criado (1 - MAX_VEHICLES).
 
-INVALID_VEHICLE_ID (65535) caso o veículo não tenha sido criado (limite de veículos alcançado ou modelo inválido).
+**INVALID_VEHICLE_ID (65535)** caso o veículo não tenha sido criado (limite de veículos alcançado ou modelo inválido).
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Adiciona um Hydra (520) ao jogo, que irá re-spawnar 15 segundos após ser deixado.
-    AddStaticVehicleEx (520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
+    AddStaticVehicleEx(520, 2109.1763, 1503.0453, 32.2887, 82.2873, -1, -1, 15);
 
     return 1;
 }

@@ -19,7 +19,7 @@ tags: ["player", "checkpoint"]
 
 ## Пример
 
-```c
+```pawn
 //У овом примеру, контролни поен се креира за играча при појављивању,
 //што креира возило и онемогућава контролни поен.
 public OnPlayerSpawn(playerid)
@@ -36,7 +36,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 <NoteNPCCallbacksSR />
 

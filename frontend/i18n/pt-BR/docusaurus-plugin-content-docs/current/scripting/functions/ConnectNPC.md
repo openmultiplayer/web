@@ -12,15 +12,15 @@ Conecta um NPC ao servidor.
 | Nome           | Descrição                                                                                              |
 | -------------- | ------------------------------------------------------------------------------------------------------ |
 | const name[]   | O nome com o qual o NPC deve se conectar. Deve seguir as mesmas regras dos nomes de jogadores normais. |
-| const script[] | O nome do script do NPC que está localizado na pasta npcmodes (sem a extensão .amx).                   |
+| const script[] | O nome do script do NPC que está localizado na pasta **npcmodes** (sem a extensão .amx).               |
 
 ## Retorno
 
-Esta função sempre retorna 1.
+Esta função sempre retorna **1**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     ConnectNPC("[BOT]Pilot", "pilot");
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

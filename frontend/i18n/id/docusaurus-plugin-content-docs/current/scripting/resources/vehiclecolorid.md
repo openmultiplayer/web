@@ -2,6 +2,7 @@
 id: vehiclecolorid
 title: Vehicle Color IDs
 description: Informasi tentang ID warna kendaraan.
+tags: ["vehicle", "color"]
 ---
 
 :::danger
@@ -16,7 +17,7 @@ Mulai dari SA-MP 0.3x, informasi ini sudah usang. ID warna kendaraan dari 128 hi
 
 ![image2](https://assets.open.mp/assets/images/vehicleColorIds/Ext_vcolours_2013.jpg)
 
-```c
+```pawn
 new VehicleColoursTableRGBA[256] = {
     // Warna yang tersedia di SA-MP
     0x000000FF, 0xF5F5F5FF, 0x2A77A1FF, 0x840410FF, 0x263739FF, 0x86446EFF, 0xD78E10FF, 0x4C75B7FF, 0xBDBEC6FF, 0x5E7072FF,

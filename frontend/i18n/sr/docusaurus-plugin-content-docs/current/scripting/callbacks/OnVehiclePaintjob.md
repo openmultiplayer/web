@@ -21,7 +21,7 @@ tags: ["vehicle"]
 
 ## Пример
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::note
 
-Ова повратна функција се не позива од стране [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob). Можете користити OnVehicleChangePaintjob из vSync како бисте знали када играч купи боју.
+- Ова повратна функција се не позива од стране [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob).
+- Можете користити OnVehicleChangePaintjob из [vSync](https://github.com/Vasily-X/vSync) како бисте знали када играч **купи** боју.
 
 :::
 

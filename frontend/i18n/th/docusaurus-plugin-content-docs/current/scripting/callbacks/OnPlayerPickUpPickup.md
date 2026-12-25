@@ -20,7 +20,7 @@ Called when a player picks up a pickup created with CreatePickup.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

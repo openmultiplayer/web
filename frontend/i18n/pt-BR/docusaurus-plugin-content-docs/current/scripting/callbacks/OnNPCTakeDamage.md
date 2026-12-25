@@ -17,7 +17,7 @@ Este callback é chamado quando um NPC sofre dano de um jogador ou de outro NPC.
 | npcid | O ID do NPC que sofreu danos |
 | issuerid | O ID do jogador/NPC que causou o dano |
 | Float:amount | A quantidade de dano sofrido |
-| WEAPON:weaponid | A arma ID usada para causar o dano |
+| WEAPON:weaponid | O ID da arma usada para causar o dano |
 | bodypart | A [parte do corpo](../resources/bodyparts) que foi atingida |
 
 ## Retornos
@@ -30,7 +30,7 @@ Ele é sempre chamado primeiro em filterscripts, portanto, retornar 1 impede que
 
 ## Exemplos
 
-```c
+```pawn
 public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     // Notifique apenas os jogadores que estão rastreando este NPC
@@ -56,7 +56,7 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 - Este callback é chamado antes que o dano seja realmente aplicado ao NPC
 - Retornar `false` não impedirá que o dano seja aplicado

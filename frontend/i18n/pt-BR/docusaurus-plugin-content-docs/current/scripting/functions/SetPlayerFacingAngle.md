@@ -2,7 +2,7 @@
 title: SetPlayerFacingAngle
 sidebar_label: SetPlayerFacingAngle
 description: Define o ângulo para qual o jogador está voltado (olhando) (rotação Z).
-tags: []
+tags: ["player"]
 ---
 
 ## Descrição
@@ -16,17 +16,17 @@ Define o ângulo para qual o jogador está voltado (olhando) (rotação Z).
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: Falha ao executar a função. O jogador especificado não existe.
+**0**: Falha ao executar a função. O jogador especificado não existe.
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0); // Posiciona o jogador para o norte.
 ```
 
-```c
+```pawn
         norte (0)
            |
 (90) oeste- -east (270) (Boa maneira de lembrar: Never Eat Shredded Wheat)
@@ -34,11 +34,11 @@ SetPlayerFacingAngle(playerid, 0); // Posiciona o jogador para o norte.
         sul (180)
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Os ângulos são invertidos no GTA: SA; 90 graus seria o leste no mundo real, mas no GTA: SA 90 graus seria na verdade o oeste. Norte e Sul ainda são 0/360 e 180. Para converter isso, basta fazer 360 - ângulo.
+Os ângulos são invertidos no GTA: SA; 90 graus seria o _leste_ no mundo real, mas no GTA: SA 90 graus seria na verdade o _oeste_. Norte e Sul ainda são 0/360 e 180. Para converter isso, basta fazer **360 - ângulo**.
 
 :::
 

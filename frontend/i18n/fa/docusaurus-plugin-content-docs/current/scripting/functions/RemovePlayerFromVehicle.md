@@ -22,7 +22,7 @@ tags: ["player", "vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // Mesal - Bazikona faghat agar 10 score dashte bashan mitoonan mashin ranandegi konan.
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -34,7 +34,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

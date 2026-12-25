@@ -19,11 +19,11 @@ Verifica se um ator foi transmitido para um jogador.
 
 ## Retornos
 
-Esta função retorna 1 se o ator for transmitido para o jogador ou 0 se não for.
+Esta função retorna **1** se o ator for transmitido para o jogador ou **0** se não for.
 
 ## Exemplos
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -44,4 +44,4 @@ public OnPlayerSpawn(playerid)
 ## Funções Relacionadas
 
 - [CreateActor](CreateActor): Crie um ator (estático NPC).
-- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador está transmitindo para outro player.
+- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador foi transmitido para outro jogador.

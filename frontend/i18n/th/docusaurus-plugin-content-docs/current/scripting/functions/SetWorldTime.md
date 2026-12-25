@@ -2,7 +2,7 @@
 title: SetWorldTime
 sidebar_label: SetWorldTime
 description: Sets the world time (for all players) to a specific hour.
-tags: []
+tags: ["worldtime"]
 ---
 
 ## คำอธิบาย
@@ -19,12 +19,12 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Set the time to 12 o'clock (noon)
 SetWorldTime(12);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

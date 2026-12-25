@@ -2,11 +2,12 @@
 title: sa-mp.cfg
 sidebar_label: sa-mp.cfg
 description: فایل پیکربندی کلاینت sa-mp.
+tags: ["client", "configuration"]
 ---
 
 ## توضیحات
 
-`sa-mp.cfg` فایل پیکربندی کلاینت است که به شما اجازه تغییر تنظیمات مربوط به SA-MP را می‌دهد. این فایل در پوشه 'My Documents\\GTA San Andreas User Files\\SAMP' تحت حساب کاربری Windows شما قرار دارد. این فایل را می‌توان با ویرایشگر متنی مثل notepad ویرایش کرد.
+sa-mp.cfg فایل پیکربندی کلاینت است که به شما اجازه تغییر تنظیمات مربوط به SA-MP را می‌دهد. این فایل در پوشه `My Documents\GTA San Andreas User Files\SAMP` تحت حساب کاربری Windows شما قرار دارد. این فایل را می‌توان با ویرایشگر متنی مثل notepad ویرایش کرد.
 
 ## گزینه‌ها
 

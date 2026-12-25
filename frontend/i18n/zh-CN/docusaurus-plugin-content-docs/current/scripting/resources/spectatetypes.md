@@ -2,7 +2,7 @@
 title: 观战类型
 sidebar_label: 观战类型
 description: GetPlayerSpectateType使用的观战类型
-tags: []
+tags: ["player", "spectate"]
 ---
 
 :::info
@@ -14,5 +14,5 @@ tags: []
 | 类型 | 值  |
 | ---- | --- |
 | 无   | 0   |
-| 车辆 | 1   |
+| 载具 | 1   |
 | 玩家 | 2   |

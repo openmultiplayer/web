@@ -2,7 +2,7 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: Destroys (removes) an object that was created using CreateObject.
-tags: []
+tags: ["object"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

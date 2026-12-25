@@ -19,7 +19,7 @@ Callback này luôn được gọi đầu tiên trong filterscript.
 
 ## Ví Dụ
 
-```c
+```pawn
 public OnPlayerLeaveCheckpoint(playerid)
 {
     printf("Người chơi %i đã rời khỏi một checkpoint!", playerid);
@@ -27,7 +27,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 }
 ```
 
-## Ghi Chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

@@ -2,6 +2,7 @@
 id: pickuptypes
 title: Tipe Pickup
 description: Informasi tentang tipe pickup
+tags: ["pickup"]
 ---
 
 ### Tipe Pickup yang Tersedia

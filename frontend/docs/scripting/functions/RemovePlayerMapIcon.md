@@ -7,12 +7,12 @@ tags: ["player"]
 
 ## Description
 
-Removes a map icon that was set earlier for a player using SetPlayerMapIcon.
+Removes a map icon that was set earlier for a player using [SetPlayerMapIcon](SetPlayerMapIcon).
 
-| Name     | Description                                                                     |
-| -------- | ------------------------------------------------------------------------------- |
-| playerid | The ID of the player whose icon to remove.                                      |
-| iconid   | The ID of the icon to remove. This is the second parameter of SetPlayerMapIcon. |
+| Name     | Description                                                                                         |
+| -------- | --------------------------------------------------------------------------------------------------- |
+| playerid | The ID of the player whose icon to remove.                                                          |
+| iconid   | The ID of the icon to remove. This is the second parameter of [SetPlayerMapIcon](SetPlayerMapIcon). |
 
 ## Returns
 
@@ -22,7 +22,7 @@ Removes a map icon that was set earlier for a player using SetPlayerMapIcon.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Later on

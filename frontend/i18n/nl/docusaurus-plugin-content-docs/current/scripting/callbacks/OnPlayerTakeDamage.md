@@ -14,20 +14,20 @@ Deze callback wordt aangeroepen wanneer een speler schade ontvangt.
 | playerid        | Het ID van de speler die schade ontving.                                           |
 | issuerid        | Het ID van de speler die de schade veroorzaakte. INVALID_PLAYER_ID bij zelfschade. |
 | Float:amount    | De hoeveelheid ontvangen schade (health en armor gecombineerd).                    |
-| WEAPON:weaponid | Het ID van het wapen/de reden voor de schade.                                      |
+| WEAPON:weaponid | Het ID van het [wapen/de reden](../resources/weaponids) voor de schade.            |
 | bodypart        | Het [lichaamsdeel](../resources/bodyparts) dat geraakt werd.                       |
 
 ## Returns
 
-1 - Callback wordt niet in andere filterscripts aangeroepen.
+**1** - Callback wordt niet in andere filterscripts aangeroepen.
 
-0 - Staat toe dat deze callback in andere filterscripts wordt aangeroepen.
+**0** - Staat toe dat deze callback in andere filterscripts wordt aangeroepen.
 
 Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert verdere verwerking.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // Niet zelfschade
@@ -50,7 +50,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -62,21 +62,21 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
-- weaponid is 37 (flamethrower) voor vuurbronnen (bijv. molotov, 18).
-- weaponid is 51 voor wapens die explosies veroorzaken (bijv. RPG, granaat).
-- **playerid** is de enige die de callback kan aanroepen.
-- amount is altijd de maximale schade die weaponid kan doen, zelfs als er minder health over is (zie uitleg bij Desert Eagle 46.2).
+- `weaponid` is 37 (flamethrower) voor vuurbronnen (bijv. molotov, 18).
+- `weaponid` is 51 voor wapens die explosies veroorzaken (bijv. RPG, granaat).
+- `playerid` is de enige die de callback kan aanroepen.
+- `amount` is altijd de maximale schade die weaponid kan doen, zelfs als er minder health over is (zie uitleg bij Desert Eagle 46.2).
 
 :::
 
 :::warning
 
 - [GetPlayerHealth](../functions/GetPlayerHealth) en [GetPlayerArmour](../functions/GetPlayerArmour) geven de oude waarden terug vóór deze callback.
-- Controleer altijd of issuerid geldig is voordat je het als array-index gebruikt.
+- Controleer **altijd** of `issuerid` geldig is voordat je het als array-index gebruikt.
 
 :::
 

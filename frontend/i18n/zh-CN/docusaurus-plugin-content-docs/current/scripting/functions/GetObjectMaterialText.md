@@ -2,10 +2,10 @@
 title: GetObjectMaterialText
 sidebar_label: GetObjectMaterialText
 description: 从物体的材质索引获取文本材质数据
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -34,7 +34,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new objectid = CreateObject(19174, 986.42767, -983.14850, 40.95220,   0.00000, 0.00000, 186.00000);
 SetObjectMaterialText(objectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000, OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
@@ -61,8 +61,8 @@ GetObjectMaterialText(objectid, 0, text, sizeof(text), materialSize, fontFace, s
 
 ## 相关函数
 
-- [SetObjectMaterial](SetObjectMaterial): 用游戏内其他模型的纹理替换物体材质
+- [SetObjectMaterial](SetObjectMaterial): 将物体的纹理替换为游戏中其他模型的纹理
 - [SetObjectMaterialText](SetObjectMaterialText): 使用文本替换物体的材质纹理
 - [IsObjectMaterialSlotUsed](IsObjectMaterialSlotUsed): 检查物体材质槽位是否被使用
 - [GetObjectMaterial](GetObjectMaterial): 从物体的材质索引获取材质数据
-- [GetPlayerObjectMaterialText](GetPlayerObjectMaterialText): 从玩家物体的材质索引获取文本材质数据
+- [GetPlayerObjectMaterialText](GetPlayerObjectMaterialText): 获取玩家物体的材质文本数据

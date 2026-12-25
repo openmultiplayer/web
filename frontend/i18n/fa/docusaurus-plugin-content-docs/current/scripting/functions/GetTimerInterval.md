@@ -23,7 +23,7 @@ interval timer رو به millisecond برمی‌گردونه.
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Timer;
 
 public OnGameModeInit()

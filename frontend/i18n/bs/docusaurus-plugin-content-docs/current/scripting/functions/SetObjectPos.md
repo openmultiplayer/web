@@ -2,27 +2,27 @@
 title: SetObjectPos
 sidebar_label: SetObjectPos
 description: Promijeni poziciju objekta.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
 
-Promijeni poziciju objekta.
+Promijeni poziciju [objekta](CreateObject).
 
-| Ime      | Deskripcija                                                          |
-| -------- | -------------------------------------------------------------------- |
-| objectid | ID objekta za postaviti poziciju. Returnovan/vraćen od CreateObject. |
-| Float:X  | X kordinata za pozicionirati objekat.                                |
-| Float:Y  | Y kordinata za pozicionirati objekat.                                |
-| Float:Z  | Z kordinata za pozicionirati objekat.                                |
+| Ime      | Deskripcija                                                                          |
+| -------- | ------------------------------------------------------------------------------------ |
+| objectid | ID objekta za postaviti poziciju. Returnovan/vraćen od [CreateObject](CreateObject). |
+| Float:X  | X kordinata za pozicionirati objekat.                                                |
+| Float:Y  | Y kordinata za pozicionirati objekat.                                                |
+| Float:Z  | Z kordinata za pozicionirati objekat.                                                |
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1, even if Navedeni objekat ne postoji.
+Ova funkcija uvijek returna (vraća) **1**, even if Navedeni objekat ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
 

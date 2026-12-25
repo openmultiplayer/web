@@ -20,7 +20,7 @@ Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ
 
-```c
+```pawn
 new pickup_Cash;
 new pickup_Health;
 

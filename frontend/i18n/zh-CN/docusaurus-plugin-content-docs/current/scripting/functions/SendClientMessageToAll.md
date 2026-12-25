@@ -2,18 +2,18 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: 向所有玩家的聊天框发送消息。
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## 描述
 
 此函数向服务器内所有玩家的聊天框发送消息，功能等同于对每个玩家调用[SendClientMessage](SendClientMessage)。
 
-| 参数             | 说明                                |
-| ---------------- | ----------------------------------- |
-| colour           | 消息颜色（0xRRGGBBAA 十六进制格式） |
-| const format[]   | 要显示的文本内容（最多 144 个字符） |
-| OPEN_MP_TAGS:... | 可变参数列表（支持任意类型参数）    |
+| 参数             | 说明                                    |
+| ---------------- | --------------------------------------- |
+| colour           | 消息颜色（0xRRGGBBAA 十六进制格式）     |
+| const format[]   | 要显示的文本内容（**最多 144 个字符**） |
+| OPEN_MP_TAGS:... | 可变参数列表（支持任意类型参数）        |
 
 ## 返回值
 
@@ -21,7 +21,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意要点
+## 值得了解
 
 :::warning
 

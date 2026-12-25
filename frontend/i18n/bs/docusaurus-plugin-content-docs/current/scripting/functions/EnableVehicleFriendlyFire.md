@@ -7,11 +7,11 @@ tags: ["vehicle"]
 
 ## Deskripcija
 
-Omogućite "friendly-fire" za timska vozila. Igrači neće moći oštetiti vozila suigrača (mora se koristiti SetPlayerTeam!).
+Omogućite "friendly-fire" za timska vozila. Igrači neće moći oštetiti vozila suigrača (mora se koristiti [SetPlayerTeam](SetPlayerTeam)!).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableVehicleFriendlyFire();

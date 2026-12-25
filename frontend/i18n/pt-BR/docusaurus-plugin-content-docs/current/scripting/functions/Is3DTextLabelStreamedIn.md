@@ -23,7 +23,7 @@ Esta função retorna **true** se o rótulo de texto 3D for transmitido para o j
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()
@@ -44,4 +44,4 @@ public OnPlayerSpawn(playerid)
 ## Funções Relacionadas
 
 - [Create3DTextLabel](Create3DTextLabel): Cria uma etiqueta de texto 3D em um local específico do mundo.
-- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador está transmitindo para outro player.
+- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador foi transmitido para outro jogador.

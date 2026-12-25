@@ -7,7 +7,7 @@ tags: ["player", "vehicle"]
 
 ## Deskripsi
 
-Callback Ini di panggil ketika pemain mulai memasuki kendaraan, artinya pemain belum berada di kendaraan pada saat callback ini dipanggil.
+Callback Ini di panggil ketika pemain **mulai** memasuki kendaraan, artinya pemain belum berada di kendaraan pada saat callback ini dipanggil.
 
 | Nama        | Deskripsi                                                       |
 | ----------- | --------------------------------------------------------------- |
@@ -23,7 +23,7 @@ Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new string[128];
@@ -33,11 +33,12 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-Callback ini di panggil ketika PEMAIN mulai memasuki kendaraan, bukan ketika pemain TELAH memasukinya. Lihat OnPlayerStateChange. Callback ini tetap dipanggil jika pemain di tolak masuk ke kendaraan (misalnya terkunci atau penuh).
+- Callback ini di panggil ketika PEMAIN **mulai** memasuki kendaraan, bukan ketika pemain TELAH memasukinya. Lihat [OnPlayerStateChange](OnPlayerStateChange).
+- Callback ini tetap dipanggil jika pemain di tolak masuk ke kendaraan (misalnya terkunci atau penuh).
 
 :::
 

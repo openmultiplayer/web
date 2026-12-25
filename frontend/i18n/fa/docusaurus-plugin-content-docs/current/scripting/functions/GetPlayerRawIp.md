@@ -21,7 +21,7 @@ tags: ["player", "ip address"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new rawIp = GetPlayerRawIp(playerid);
@@ -30,7 +30,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

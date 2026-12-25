@@ -24,7 +24,7 @@ Checks if a player-object has camera collision enabled. ([SetPlayerObjectNoCamer
 
 ## Examples
 
-```c
+```pawn
 if (HasPlayerObjectCameraCollision(playerid, playerobjectid))
 {
     printf("Player: %d  Object: %d  Camera collision: enable", playerid, playerobjectid);

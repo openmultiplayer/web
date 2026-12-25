@@ -2,7 +2,7 @@
 title: IsValidPlayerObject
 sidebar_label: IsValidPlayerObject
 description: Provjerava da li je dati ID objekta važeći za datog igrača.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -16,11 +16,11 @@ Provjerava da li je dati ID objekta važeći za datog igrača.
 
 ## Returns
 
-1 ako objekat postoji, 0 ako ne.
+**1** ako objekat postoji, **0** ako ne.
 
 ## Primjeri
 
-```c
+```pawn
 // Provjerite je li objekt valjan (postoji) prije nego što ga izbrišemo
 if (IsValidPlayerObject(playerid, objectid))
 {

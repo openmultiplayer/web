@@ -2,12 +2,12 @@
 title: AttachPlayerObjectToPlayer
 sidebar_label: AttachPlayerObjectToPlayer
 description: Isto kao i AttachObjectToPlayer ali za objekte koji su kreirani za igrača.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
 
-Isto kao i AttachObjectToPlayer ali za objekte koji su kreirani za igrača.
+Isto kao i [AttachObjectToPlayer](AttachObjectToPlayer) ali za objekte koji su kreirani za igrača.
 
 | Ime           | Deskripcija                                                         |
 | ------------- | ------------------------------------------------------------------- |
@@ -27,11 +27,11 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
-AttachPlayerObjectToPlayer(objectplayer, objectid, attachplayer, 1.5, 0.5, 0, 0, 1.5, 2 );
+```pawn
+AttachPlayerObjectToPlayer(objectplayer, objectid, attachplayer, 1.5, 0.5, 0, 0, 1.5, 2);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

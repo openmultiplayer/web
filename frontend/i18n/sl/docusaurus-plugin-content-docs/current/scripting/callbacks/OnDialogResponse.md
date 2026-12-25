@@ -1,19 +1,19 @@
 ---
 title: OnDialogResponse
 sidebar_label: OnDialogResponse
-description: Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno, imenovano "ShowPlayerDialog".
-tags: []
+description: Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno, imenovano ShowPlayerDialog.
+tags: ["dialog"]
 ---
 
 ## Opis
 
-Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno s funkcijo "ShowPlayerDialog" s klikom na gumb, s pritiskom na tipko ENTER/ESC ali z dvojnim klikom na element seznama (če uporabljate pogovorno okno sloga seznama).
+Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno s funkcijo ShowPlayerDialog s klikom na gumb, s pritiskom na tipko ENTER/ESC ali z dvojnim klikom na element seznama (če uporabljate pogovorno okno sloga seznama).
 
 | Ime         | Opis                                                                                                                              |
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | playerid    | ID igralca, ki se je odzval na dialog.                                                                                            |
-| dialogid    | ID pogovornega okna, na katerega se je predvajalnik odzval, dodeljena iz "ShowPlayerDialog".                                      |
-| response    | 1 za levi in 0 za desni gumb (če je prikazan samo en gumb, vedno 1).                                                              |
+| dialogid    | ID pogovornega okna, na katerega se je predvajalnik odzval, dodeljena iz ShowPlayerDialog.                                        |
+| response    | **1** za levi in **0** za desni gumb (če je prikazan samo en gumb, vedno 1).                                                      |
 | listitem    | ID seznama elementa, ki ga je izbrala naprava (začne se pri 0) (samo če uporabljate pogovorno okno za slog seznama, sicer bo -1). |
 | inputtext[] | Besedilo vneseno v "input box" s strani igralca ali besedilo izbranega elementa seznama.                                          |
 
@@ -25,7 +25,7 @@ Vedno je bila povabljena prva v "filterscript" torej vrnite 1 tam blokira ostale
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Določimo ID pogovornega okna, da lahko upravljamo odzive
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 // definiramo drug dialog, mu damo eno večjo vrednost kot prejšnjemu
 #define DIALOG_LOGIN 2
 
@@ -91,7 +91,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 // definiramo tretje pogovorno okno, spet je vrednost večja od vrednosti prejšnjega pogovornega okna
 #define DIALOG_WEAPONS 3
 
@@ -105,7 +105,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Če so pritisnili 'Izberi' ali dvokliknili na element seznama
         {
             // Daje jim orožje
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Daje jim desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Daje jim AK-47
@@ -121,7 +121,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 // to je še en način prikaza in upravljanja za tretje pogovorno okno
 #define DIALOG_WEAPONS 3
 
@@ -140,7 +140,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
         if (response) // Če je pritisnil 'Select' ali dvakrat pritisnil orožje
         {
             // Daje jim orožje
-            switch(listitem)
+            switch (listitem)
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_M4, 120); // Daje jim M4
                 case 1: GivePlayerWeapon(playerid, WEAPON_MP5, 90); // Daje jim MP5
@@ -154,7 +154,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Opombe
+## Dobro je vedeti
 
 :::note
 

@@ -16,12 +16,12 @@ Obtém a porcentagem de perda de pacotes de um jogador. Perda de pacote signific
 
 ## Retornos
 
-A porcentagem de perda de pacotes como um valor flutuante. 0 se o jogador não estiver conectado.
+A porcentagem de perda de pacotes como um valor float. **0** se o jogador não estiver conectado.
 
 ## Exemplos
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
     {
@@ -32,29 +32,29 @@ public OnPlayerCommandText(playerid,cmdtext[])
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
 Esta função foi considerada atualmente não confiável e a saída não é a esperada quando comparada ao cliente. Portanto, esta função não deve ser usada como kicker de perda de pacotes. Uma função de perda de pacotes mais precisa:
 
-```c
+```pawn
 stock GetPlayerPacketLoss(playerid, &Float:packetLoss)
 {
     /* Retorna a porcentagem de perda de pacotes do playerid fornecido - Feito por Fusez */
 
-    if(!IsPlayerConnected(playerid))
+    if (!IsPlayerConnected(playerid))
     {
         return 0;
     }
 
-    new nstats[400+1], nstats_loss[20], start, end;
+    new nstats[400 + 1], nstats_loss[20], start, end;
     GetPlayerNetworkStats(playerid, nstats, sizeof (nstats));
 
     start = strfind(nstats, "packetloss", true);
     end = strfind(nstats, "%", true, start);
 
-    strmid(nstats_loss, nstats, start+12, end, sizeof (nstats_loss));
+    strmid(nstats_loss, nstats, start + 12, end, sizeof (nstats_loss));
     packetLoss = floatstr(nstats_loss);
     return 1;
 }

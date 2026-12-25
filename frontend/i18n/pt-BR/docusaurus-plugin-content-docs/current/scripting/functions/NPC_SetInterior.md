@@ -15,7 +15,7 @@ Define o interior de um NPC.
 | Nome | Descrição |
 | ---------- | ---------------------- |
 | npcid | O ID do NPC |
-| interiorid | O interior ID para definir |
+| interiorid | O ID do interior para definir |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setinterior ", true, 13))
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Interior 0 é o mundo principal (externo)
 - Certifique-se de definir as coordenadas apropriadas para cada interior

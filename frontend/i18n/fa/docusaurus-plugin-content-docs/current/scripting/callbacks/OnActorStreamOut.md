@@ -22,7 +22,7 @@ tags: ["actor"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnActorStreamOut(actorid, forplayerid)
 {
     new string[48];
@@ -32,7 +32,7 @@ public OnActorStreamOut(actorid, forplayerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 <NoteNPCCallbacksFA />
 

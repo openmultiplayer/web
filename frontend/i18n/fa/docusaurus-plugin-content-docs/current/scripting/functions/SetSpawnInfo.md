@@ -31,7 +31,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     // این مثال ساده نشان می‌دهد که چگونه هر بازیکن را به طور خودکار با
@@ -41,7 +41,7 @@ public OnPlayerRequestClass(playerid, classid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::warning
 

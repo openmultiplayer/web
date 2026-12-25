@@ -23,7 +23,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/setfightingstyle ", true, 18))
@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Os estilos de luta afetam as animações e os danos dos ataques corpo a corpo
 - Use NPC_GetFightingStyle para verificar o estilo atual

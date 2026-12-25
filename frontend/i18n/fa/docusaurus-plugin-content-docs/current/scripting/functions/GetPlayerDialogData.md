@@ -32,7 +32,7 @@ tags: ["player", "dialog"]
 
 ## مثال‌ها
 
-```c
+```pawn
 enum
 {
     DIALOG_LOGIN

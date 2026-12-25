@@ -19,7 +19,7 @@ Retorna 1 se o handle do resultado for válido e ainda não for a última linha.
 
 ## exemplo
 
-```c
+```pawn
 // examples.inc
 
 Examples_ListNames(DB:dbConnectionHandle)
@@ -42,7 +42,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <examples>
@@ -76,11 +76,11 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 :::warning
 
-Usando um identificador inválido seu servidor irá crashar! Pegue um identificador válido usando [db_query](db_query). Mas é protegido contra referências nulas.
+Usando um **identificador inválido** seu servidor irá crashar! Pegue um **identificador válido** usando [db_query](db_query). Mas é protegido contra referências **nulas**.
 
 :::
 

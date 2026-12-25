@@ -2,7 +2,7 @@
 title: SetModeRestartTime
 sidebar_label: SetModeRestartTime
 description: تاخیر بین بارگیری اسکریپت‌های اصلی را بر حسب ثانیه تنظیم کنید.
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -25,7 +25,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/restart", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

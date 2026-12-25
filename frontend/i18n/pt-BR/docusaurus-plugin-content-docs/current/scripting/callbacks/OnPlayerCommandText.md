@@ -16,7 +16,7 @@ Esta callback é chamada quando o jogador entra com um comando na janela de chat
 
 ## Retorno
 
-Retorna 1 se o comando foi processado, caso contrário 0.
+Retorna **1** se o comando foi processado, caso contrário **0**.
 
 1 - Irá previnir que outro filterscript receba esta callback.
 
@@ -26,7 +26,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 

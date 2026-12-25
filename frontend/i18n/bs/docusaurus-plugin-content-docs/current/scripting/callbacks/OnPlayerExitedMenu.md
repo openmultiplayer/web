@@ -19,10 +19,10 @@ Uvijek je pozvana prva u gamemode-u.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
-    TogglePlayerControllable(playerid,1); // odledi igrača kada napusti meni
+    TogglePlayerControllable(playerid, 1); // odledi igrača kada napusti meni
     return 1;
 }
 ```

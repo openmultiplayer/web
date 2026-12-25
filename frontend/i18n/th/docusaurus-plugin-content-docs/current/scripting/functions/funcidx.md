@@ -2,7 +2,7 @@
 title: funcidx
 sidebar_label: funcidx
 description: This function returns the ID of a public function by its name.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ The ID of the function (IDs start at 0). -1 if the function doesn't exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     printf("ID of OnFilterScriptInit: %d", funcidx("OnFilterScriptInit"));

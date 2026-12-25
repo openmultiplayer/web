@@ -2,12 +2,12 @@
 title: AttachCameraToPlayerObject
 sidebar_label: AttachCameraToPlayerObject
 description: Prikvači kameru igrača za player objekat.
-tags: ["player"]
+tags: ["player", "camera"]
 ---
 
 ## Deskripcija
 
-Prikvači kameru igrača za player objekat. Igrač može pomicati svoju kameru dok je prikvačena za objekat. Može se koristiti s MovePlayerObject i AttachPlayerObjectToVehicle.
+Prikvači kameru igrača za player objekat. Igrač može pomicati svoju kameru dok je prikvačena za objekat. Može se koristiti s [MovePlayerObject](MovePlayerObject) i [AttachPlayerObjectToVehicle](AttachPlayerObjectToVehicle).
 
 | Ime            | Deskripcija                                                  |
 | -------------- | ------------------------------------------------------------ |
@@ -20,7 +20,7 @@ Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

@@ -15,10 +15,10 @@ Verifica se um caminho tem algum ponto dentro do intervalo especificado a partir
 | Nome | Descrição |
 | ------ | ------------------------------------------ |
 | pathId | O ID do caminho a ser verificado |
-| x | A coordenada X da posição central |
-| y | A coordenada Y da posição central |
-| z | A coordenada Z da posição central |
-| radius | O raio para verificar pontos de caminho dentro de |
+| Float:x | A coordenada X da posição central |
+| Float:y | A coordenada Y da posição central |
+| Float:z | A coordenada Z da posição central |
+| Float:radius | O raio para verificar pontos de caminho dentro de |
 
 ## Retornos
 
@@ -26,7 +26,7 @@ Retorna `true` se o caminho tiver pelo menos um ponto dentro do intervalo especi
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointinrange ", true, 23))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Esta função é útil para verificar se um caminho NPC cruza com uma área ou local específico antes de iniciar o movimento do caminho
 - A função verifica a distância 3D entre a posição dada e cada ponto do caminho

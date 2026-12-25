@@ -20,14 +20,14 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new vehicleId = CreateVehicle(403, 657.8788, 1721.9125, 7.7199, 41.0000, -1, -1, 100);
 new trailerId = CreateVehicle(435, 651.8154, 1716.3301, 7.7700, 41.0000, -1, -1, 100);
 
 AttachTrailerToVehicle(trailerId, vehicleId);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

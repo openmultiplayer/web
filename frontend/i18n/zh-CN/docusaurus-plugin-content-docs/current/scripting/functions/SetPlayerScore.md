@@ -2,7 +2,7 @@
 title: SetPlayerScore
 sidebar_label: SetPlayerScore
 description: 设置玩家的分数。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -22,11 +22,11 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // 给击杀者的分数加1。需先验证有效性
-    if (killerid != INVALID_PLAYER_ID)
+    if (killerid != INVALID_PLAYER_ID)
     {
         SetPlayerScore(killerid, GetPlayerScore(killerid) + 1);
     }

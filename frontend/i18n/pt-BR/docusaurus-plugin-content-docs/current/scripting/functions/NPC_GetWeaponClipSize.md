@@ -1,7 +1,7 @@
 ---
 title: NPC_GetWeaponClipSize
 sidebar_label: NPC_GetWeaponClipSize
-description: "Obtém a configuração de tamanho do clipe para uma arma NPC."
+description: "Obtém a configuração de tamanho do pente para uma arma NPC."
 tags: ["npc", "weapon"]
 ---
 
@@ -10,20 +10,20 @@ tags: ["npc", "weapon"]
 
 ## Descrição
 
-Obtém a configuração de tamanho do clipe para uma arma NPC.
+Obtém a configuração de tamanho do pente para uma arma NPC.
 
 | Nome | Descrição |
 | -------- | ---------------------- |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para verificar |
+| weaponid | O ID da arma para verificar |
 
 ## Retornos
 
-Retorna o tamanho do clipe da arma ou -1 em caso de erro.
+Retorna o tamanho do pente da arma ou -1 em caso de erro.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponclipsize", true))
@@ -44,14 +44,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
-- Retorna a configuração atual de tamanho de clipe personalizado
-- Diferentes armas têm diferentes tamanhos de clipes padrão
+- Retorna a configuração atual de tamanho de pente personalizado
+- Diferentes armas têm diferentes tamanhos de pente padrão
 
 ## Funções Relacionadas
 
-- [NPC_SetWeaponClipSize](NPC_SetWeaponClipSize): Definir tamanho do clipe da arma
+- [NPC_SetWeaponClipSize](NPC_SetWeaponClipSize): Definir tamanho do pente da arma
 - [NPC_GetWeapon](NPC_GetWeapon): Obtenha a arma atual de NPC
 - [NPC_GetAmmo](NPC_GetAmmo): Obtenha a munição atual de NPC
 

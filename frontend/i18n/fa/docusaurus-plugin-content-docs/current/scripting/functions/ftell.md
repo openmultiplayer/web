@@ -21,7 +21,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // باز کردن "file.txt" با حالت "فقط خوندن"
 new File:handle = fopen("file.txt", io_read);
 

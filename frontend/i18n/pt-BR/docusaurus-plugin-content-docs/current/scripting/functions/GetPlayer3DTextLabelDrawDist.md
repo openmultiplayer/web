@@ -23,11 +23,11 @@ Obtém a distância de desenho do rótulo de texto 3D do jogador.
 
 ## Retornos
 
-Retorna a distância de desenho do rótulo de texto 3D do jogador como flutuante.
+Retorna a distância de desenho do rótulo de texto 3D do jogador como float.
 
 ## Exemplos
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new Float:drawDistance;
@@ -38,7 +38,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 drawDistance = GetPlayer3DTextLabelDrawDist(playerid, playerTextId);
 // distância de desenho = 40.0
 ```
-## Notas
+## Bom saber
 
 :::note
 

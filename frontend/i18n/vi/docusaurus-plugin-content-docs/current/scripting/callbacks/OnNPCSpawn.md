@@ -11,11 +11,10 @@ Callback này được gọi khi một NPC được sinh ra.
 
 ## Ví Dụ
 
-```c
-public OnNPCSpawn()
+```pawn
+public OnNPCSpawn(npcid)
 {
     print("NPC đã được sinh ra");
-    SendChat("Chào thế giới. Tôi là một bot.");
     return 1;
 }
 ```

@@ -24,7 +24,7 @@ Se `INVALID_OBJECT_ID` (65535) for retornado, o jogador não está olhando para 
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -51,7 +51,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

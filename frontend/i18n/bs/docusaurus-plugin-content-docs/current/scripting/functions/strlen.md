@@ -2,7 +2,7 @@
 title: strlen
 sidebar_label: strlen
 description: Dobij dužinu stringa.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Dužina stringa kao cijeli broj.
 
 ## Primjeri
 
-```c
+```pawn
 new stringLength = strlen("Ovo je primjer stringa."); // stringLength je sata postavljenja na 24
 ```
 

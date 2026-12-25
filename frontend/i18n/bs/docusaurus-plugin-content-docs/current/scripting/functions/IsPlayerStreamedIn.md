@@ -16,26 +16,25 @@ Provjerava ako je igrač učitan u klijent drugog igrača.
 
 ## Returns
 
-1: Igrač je učitan.
+**1**: Igrač _je_ učitan.
 
-0: Igrač nije učitan.
+**0**: Igrač _nije_ učitan.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerStreamedIn(playerid, 0))
 {
     SendClientMessage(playerid, -1, "ID 0 te može vidjeti.");
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-**SA-MP server:** Igrači nestaju ako su udaljeni više od 150 metara (vidi server.cfg - stream_distance)
-
-**open.mp server:** Igrači nestaju ako su udaljeni više od 150 metara (vidi config.json - network.stream_radius)
+- **SA-MP server:** Igrači nestaju ako su udaljeni više od 150 metara (vidi server.cfg - stream_distance)
+- **open.mp server:** Igrači nestaju ako su udaljeni više od 150 metara (vidi config.json - network.stream_radius)
 
 :::
 

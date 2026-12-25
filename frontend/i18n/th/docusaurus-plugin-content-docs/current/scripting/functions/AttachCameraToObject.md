@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: You can use this function to attach the player camera to objects.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## คำอธิบาย
@@ -20,7 +20,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new gangZoneId;
 gangZoneId = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 

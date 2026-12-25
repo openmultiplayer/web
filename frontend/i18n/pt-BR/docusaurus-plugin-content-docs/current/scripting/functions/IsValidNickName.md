@@ -2,7 +2,7 @@
 title: IsValidNickName
 sidebar_label: IsValidNickName
 description: "Verifica se um apelido é válido."
-tags: []
+tags: ["player", "name", "validation"]
 ---
 
 
@@ -22,7 +22,7 @@ Retorna true se o apelido for válido, caso contrário, false.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsValidNickName("Barnaby_Keene"))
 {
     // Faça alguma coisa
@@ -32,7 +32,7 @@ else
     SendClientMessage(playerid, 0xFF0000FF, "Your nick name is not valid.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

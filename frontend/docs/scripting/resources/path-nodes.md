@@ -2,7 +2,7 @@
 title: Path Nodes
 sidebar_label: Path Nodes
 description: GTA SA path node system documentation
-tags: [nodes, paths, ai, navigation, vehicles, pedestrians]
+tags: ["node", "path", "navigation", "vehicle", "pedestrians"]
 ---
 
 :::info Source Attribution

@@ -2,7 +2,7 @@
 title: GetPlayerTime
 sidebar_label: GetPlayerTime
 description: 获取玩家当前的游戏时间
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -25,7 +25,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 new hour, minutes;
 GetPlayerTime(playerid, hour, minutes);
 if (hour == 13 && minutes == 37)

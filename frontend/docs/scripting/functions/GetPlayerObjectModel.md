@@ -24,7 +24,7 @@ If the player or object don't exist, it will return **-1** or **0** if the playe
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new objectid = CreatePlayerObject(playerid, 19609, 666.57239, 1750.79749, 4.95627,   0.00000, 0.00000, -156.00000);

@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 ## Descrição
 
-Adiciona um 'componente' (frequentemente chamado de 'mod' (modificação)) a um veículo. Componentes válidos podem ser encontrados aqui.
+Adiciona um 'componente' (frequentemente chamado de 'mod' (modificação)) a um veículo. Componentes válidos podem ser encontrados [aqui](../resources/carcomponentid).
 
 | Name                                       | Descrição                                                               |
 | ------------------------------------------ | ----------------------------------------------------------------------- |
@@ -16,13 +16,13 @@ Adiciona um 'componente' (frequentemente chamado de 'mod' (modificação)) a um 
 
 ## Retorno
 
-0 - O componente não foi adicionar porque o veículo não existe.
+**0** - O componente não foi adicionar porque o veículo não existe.
 
-1 - O componente foi adicionar com sucesso ao veículo.
+**1** - O componente foi adicionar com sucesso ao veículo.
 
 ## Exemplos
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

@@ -13,7 +13,7 @@ This function is deprecated. Please see [DB_GetFieldString](DB_GetFieldString).
 
 ## Description
 
-Get the content of a field from db_query
+Get the content of a field from [db_query](db_query).
 
 | Name              | Description                      |
 | ----------------- | -------------------------------- |
@@ -28,7 +28,7 @@ Returns 1 if result set handle is valid and the column is available, otherwise 0
 
 ## Example
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -100,7 +100,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -151,11 +151,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
 
 :::
 

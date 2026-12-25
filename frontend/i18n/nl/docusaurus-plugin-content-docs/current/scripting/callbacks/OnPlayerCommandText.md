@@ -16,11 +16,11 @@ Deze callback wordt aangeroepen wanneer een speler een command invoert in het cl
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in filterscripts, dus return 1 blokkeert andere scripts om het te verwerken.
+Wordt altijd als eerste aangeroepen in filterscripts, dus return **1** blokkeert andere scripts om het te verwerken.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/help", true))
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

@@ -22,7 +22,7 @@ Retorna a rotação sincronizada do objeto como booleano (`true`/`false`).
 
 ## Exemplos
 
-```c
+```pawn
 new objectid = CreateObject(...);
 new parentid = CreateObject(...);
 AttachObjectToObject(objectid, parentid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, false);

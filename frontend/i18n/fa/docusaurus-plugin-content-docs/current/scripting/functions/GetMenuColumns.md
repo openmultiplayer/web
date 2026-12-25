@@ -25,7 +25,7 @@ tags: ["menu"]
 
 </div>
 
-```c
+```pawn
 new columns = GetMenuColumns(menuid);
 ```
 

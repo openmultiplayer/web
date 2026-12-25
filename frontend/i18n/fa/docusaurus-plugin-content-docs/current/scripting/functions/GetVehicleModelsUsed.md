@@ -13,7 +13,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Used vehicle models: %d", GetVehicleModelsUsed());

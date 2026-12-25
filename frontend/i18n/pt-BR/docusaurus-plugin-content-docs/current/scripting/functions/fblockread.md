@@ -10,11 +10,11 @@ tags: ["file management"]
 
 Esta função permite ler dados de um arquivo, sem codificação e terminadores de linha
 
-| Nome | Descrição |
-| ---------------------- | ------------------------------------- |
-| File:handle | Identificador de arquivo a ser usado, aberto por fopen() |
-| buffer | O buffer para salvar os dados lidos.
-| size = sizeof (buffer) | O número de células a serem lidas.          |
+| Nome                   | Descrição                                                        |
+| ---------------------- | ---------------------------------------------------------------- |
+| File:handle            | Identificador de arquivo a ser usado, aberto por [fopen](fopen). |
+| buffer                 | O buffer para salvar os dados lidos.                             |
+| size = sizeof (buffer) | O número de células a serem lidas.                               |
 
 ## Retornos
 
@@ -22,7 +22,7 @@ O número de células lidas. Zero, se o final do arquivo foi atingido.
 
 ## Exemplos
 
-```c
+```pawn
 // Defina "some_enum"
 enum _:some_enum
 {
@@ -51,7 +51,7 @@ if (handle)
     file_len = flength(handle);
 
     // Se o arquivo for igual ou maior que o array
-    if (file_len == (some_enum*4))
+    if (file_len == (some_enum * 4))
     {
         // Sucesso
 
@@ -73,11 +73,11 @@ else
     print("Failed to open \"file.bin\".");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

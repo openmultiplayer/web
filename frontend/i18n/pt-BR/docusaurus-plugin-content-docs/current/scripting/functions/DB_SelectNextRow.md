@@ -19,7 +19,7 @@ Retorna **true** se o handle do resultado for válido e ainda não estiver na ú
 
 ## exemplo
 
-```c
+```pawn
 // examples.inc
 
 Examples_ListNames(DB:dbConnectionHandle)
@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <examples>
@@ -76,7 +76,7 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 ## funções relacionadas
 

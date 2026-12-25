@@ -2,19 +2,19 @@
 title: setproperty
 sidebar_label: setproperty
 description: Dodaj novu imovinu ili promijeni već postojeću.
-tags: []
+tags: ["core", "property"]
 ---
 
 ## Deskripcija
 
 Dodaj novu imovinu ili promijeni već postojeću.
 
-| Ime      | Deskripcija                                                                                                                                     |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| id       | Virtualna mašina za upotrebu, trebali biste zadržati ovu nulu.                                                                                  |
-| name[]   | Koristi se u kombinaciji s vrijednošću prilikom pohrane cijelih brojeva; nemojte koristiti ovo ako želite pohraniti niz.                        |
-| value    | Cjelobrojna vrijednost za pohraniti ili jedinstveni ID imovine ako pohranjujemo string. Upotrijebite hash-funkciju za izračunavanje iz stringa. |
-| string[] | Vrijednost svojstva, kao string. Ne koristite ovo ako želite pohraniti cijeli broj.                                                             |
+| Ime      | Deskripcija                                                                                                                                         |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| id       | [Virtualna mašina](https://en.wikipedia.org/wiki/Virtual_machine) za upotrebu, trebali biste zadržati ovu nulu.                                     |
+| name[]   | Koristi se u kombinaciji s _vrijednošću_ prilikom pohrane cijelih brojeva; nemojte koristiti ovo ako želite pohraniti niz.                          |
+| value    | Cjelobrojna vrijednost za pohraniti **ili** jedinstveni ID imovine ako pohranjujemo string. Upotrijebite hash-funkciju za izračunavanje iz stringa. |
+| string[] | Vrijednost svojstva, kao string. Ne koristite ovo ako želite pohraniti cijeli broj.                                                                 |
 
 ## Returns
 
@@ -22,14 +22,14 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 setproperty(.name = "MyInteger", .value = 42);
 
 new value = getproperty(.name = "MyInteger");
 printf("Vrijednost koja je sacuvana: %d", value);
 ```
 
-```c
+```pawn
 setproperty(0, "", 123984334, ":)");
 
 new value[4];
@@ -40,17 +40,17 @@ print(value);
 // Ispisati će :)
 ```
 
-```c
+```pawn
 setproperty(.value = 123984334, .string = ":)");
 
 // Ostalo je isto kao i gore.
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Preporučljivo je da koristite PVars/SVars ili GVar plugin umjesto ovih native-a zbog njihove brzine (spori su).
+Preporučljivo je da koristite PVars/SVars ili [GVar plugin](https://github.com/samp-incognito/samp-gvar-plugin) umjesto ovih native-a zbog njihove brzine (spori su).
 
 :::
 

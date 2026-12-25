@@ -2,6 +2,7 @@
 id: damagestatus
 title: Status Kerusakan
 description: Informasi tentang status kerusakan pada kendaraan dan contoh kodenya.
+tags: ["vehicle", "damage"]
 ---
 
 :::note
@@ -16,16 +17,16 @@ Sebagai contohnya, status ban menyimpan 4 bit untuk 4 ban. Nilainya bernilai 1 j
 
 :::note
 
-Untuk informasi selebihnya mengenai keadaan panel, lihat [Keadaan Panel](panelstates).  
-Untuk informasi selebihnya mengenai keadaan pintu, lihat [Keadaan Pintu](doorstates).  
-Untuk informasi selebihnya mengenai keadaan lampu, lihat [Keadaan Lampu](lightstates).  
-Untuk informasi selebihnya mengenai keadaan ban, lihat [Keadaan Ban](tirestates).
+- Untuk informasi selebihnya mengenai keadaan panel, lihat [Keadaan Panel](panelstates).
+- Untuk informasi selebihnya mengenai keadaan pintu, lihat [Keadaan Pintu](doorstates).
+- Untuk informasi selebihnya mengenai keadaan lampu, lihat [Keadaan Lampu](lightstates).
+- Untuk informasi selebihnya mengenai keadaan ban, lihat [Keadaan Ban](tirestates).
 
 :::
 
 Untuk membuatnya jadi lebih mudah, ada beberapa fungsi untuk _encode_ dan _decode_ di bawah ini.
 
-```c
+```pawn
 // Panel
 decode_panels(panels, &front_left_panel, &front_right_panel, &rear_left_panel, &rear_right_panel, &windshield, &front_bumper, &rear_bumper)
 {

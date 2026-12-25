@@ -2,7 +2,7 @@
 title: fread
 sidebar_label: fread
 description: Read a single line from a file.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
@@ -18,11 +18,11 @@ Read a single line from a file.
 
 ## ส่งคืน
 
-The length of string (the read text) as an integer.
+The length of **string** (the read text) as an integer.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read),
 
@@ -35,7 +35,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Close the file
     fclose(handle);
@@ -47,7 +47,7 @@ else
 }
 ```
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt"),
 
@@ -60,7 +60,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf)) print(buf);
+    while (fread(handle, buf)) print(buf);
 
     // Set the file pointer to the first byte
     fseek(handle, _, seek_begin);
@@ -78,11 +78,11 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

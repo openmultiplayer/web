@@ -8,15 +8,15 @@ tags: ["vehicle"]
 
 ## Descrição
 
-Retorna a rotação de um veículo em todos os eixos como um quatérnio.
+Retorna a rotação de um veículo em todos os eixos como um [quatérnio](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation).
 
 | Nome | Descrição |
 | --------- | ------------------------------------------------------------------------------------ |
 | vehicleid | O ID do veículo do qual obter a rotação.                                        |
-| &Float:w | Uma variável flutuante na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
-| &Float:x | Uma variável flutuante na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
-| &Float:z | Uma variável flutuante na qual armazenar o ângulo do quarto quaternion, passado por referência. |
+| &Float:w | Uma variável float na qual armazenar o primeiro ângulo quatérnion, passado por referência.  |
+| &Float:x | Uma variável float na qual armazenar o ângulo do segundo quatérnio, passado por referência. |
+| &Float:y | Uma variável float na qual armazenar o ângulo do terceiro quatérnio, passado por referência.  |
+| &Float:z | Uma variável float na qual armazenar o ângulo do quarto quaternion, passado por referência. |
 
 ## Retornos
 
@@ -24,11 +24,11 @@ Retorna a rotação de um veículo em todos os eixos como um quatérnio.
 
 **false** - Falha na execução da função. Isso significa que o veículo especificado não existe.
 
-A rotação do veículo é armazenada nas variáveis ​​especificadas.
+A rotação do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:w,
     Float:x,
@@ -37,11 +37,11 @@ new
 
 GetVehicleRotationQuat(vehicleid, w, x, y, z);
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Não existe variação ‘definida’ desta função; você não pode SET a rotação de um veículo (além do ângulo Z)
+Não existe variação ‘definida’ desta função; você não pode SET a rotação de um veículo (além do [ângulo Z](SetVehicleZAngle))
 
 :::
 

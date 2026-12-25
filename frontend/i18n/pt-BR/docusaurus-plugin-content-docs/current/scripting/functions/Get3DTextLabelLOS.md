@@ -22,7 +22,7 @@ Retorna a linha de visão do rótulo de texto 3D como booleano (`false`/`true`).
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new bool:testLOS;
 

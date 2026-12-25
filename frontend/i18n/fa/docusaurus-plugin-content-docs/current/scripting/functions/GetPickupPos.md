@@ -30,7 +30,7 @@ tags: ["pickup"]
 
 </div>
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()
@@ -69,6 +69,5 @@ public OnGameModeInit()
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): گرفتن virtual world pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): نمایش pickup برای بازیکن مشخص.
 - [HidePickupForPlayer](HidePickupForPlayer): مخفی کردن pickup برای بازیکن مشخص.
-- [SetPickupForPlayer](SetPickupForPlayer): تنظیم مدل، نوع و موقعیت pickup برای بازیکن مشخص.
 
 </div>

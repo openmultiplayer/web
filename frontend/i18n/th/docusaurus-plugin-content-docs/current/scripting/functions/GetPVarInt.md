@@ -2,7 +2,7 @@
 title: GetPVarInt
 sidebar_label: GetPVarInt
 description: Gets an integer player variable's value.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
@@ -16,12 +16,12 @@ Gets an integer player variable's value.
 
 ## ส่งคืน
 
-The integer value of the specified player variable. It will still return 0 if the variable is not set, or the player does not exist.
+The integer value of the specified player variable. It will still return **0** if the variable is not set, or the player does not exist.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerDisconnect(playerid,reason)
+```pawn
+public OnPlayerDisconnect(playerid, reason)
 {
     printf("money: %d", GetPVarInt(playerid, "money")); // get the saved value ('money')
     // will print 'money: amount'
@@ -29,7 +29,7 @@ public OnPlayerDisconnect(playerid,reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

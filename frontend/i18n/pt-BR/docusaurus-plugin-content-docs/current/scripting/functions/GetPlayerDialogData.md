@@ -33,7 +33,7 @@ Obtenha os dados da caixa de diálogo exibida atualmente ao jogador.
 
 ## Exemplos
 
-```c
+```pawn
 enum
 {
     DIALOG_LOGIN

@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/class", true))
@@ -33,11 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Esta função não realiza uma mudança de estado para `PLAYER_STATE_WASTED` quando combinada com TogglePlayerSpectating (veja o exemplo acima), conforme listado aqui.
+Esta função não realiza uma [mudança de estado](../callbacks/OnPlayerStateChange) para `PLAYER_STATE_WASTED` quando combinada com [TogglePlayerSpectating](TogglePlayerSpectating) (veja o exemplo acima), conforme listado [aqui](../resources/playerstates).
 
 :::
 

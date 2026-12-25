@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Acest callback este apelat atunci când un jucător selectează un obiect după ce SelectObject a fost folosit.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descriere
@@ -21,15 +21,15 @@ Acest callback este apelat atunci când un jucător selectează un obiect după 
 
 ## Returnări
 
-1 - Will prevent other scripts from receiving this callback.
+**1** - Will prevent other scripts from receiving this callback.
 
-0 - Indicates that this callback will be passed to the next script.
+**0** - Indicates that this callback will be passed to the next script.
 
 It is always called first in filterscripts.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Jucătorul %d a selectat obiectul %d", playerid, objectid);

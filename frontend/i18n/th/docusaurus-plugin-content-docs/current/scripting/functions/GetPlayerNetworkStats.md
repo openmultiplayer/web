@@ -2,7 +2,7 @@
 title: GetPlayerNetworkStats
 sidebar_label: GetPlayerNetworkStats
 description: Gets a player's network stats and saves them into a string.
-tags: ["player"]
+tags: ["player", "network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -17,16 +17,16 @@ Gets a player's network stats and saves them into a string.
 
 ## ส่งคืน
 
-This function always returns 1.
+This function always returns **1**.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/mynetstats"))
     {
-        new stats[400+1];
+        new stats[400 + 1];
         GetPlayerNetworkStats(playerid, stats, sizeof(stats)); // get your own networkstats
         ShowPlayerDialog(playerid, 0, DIALOG_STYLE_MSGBOX, "My NetworkStats", stats, "Okay", "");
     }
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

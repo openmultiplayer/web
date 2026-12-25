@@ -2,7 +2,7 @@
 title: SetMenuColumnHeader
 sidebar_label: SetMenuColumnHeader
 description: 设置菜单列的标题。
-tags: ["菜单"]
+tags: ["menu"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["菜单"]
 
 ## 示例代码
 
-```c
+```pawn
 new Menu:gTestMenu;
 
 // 这个菜单有两列
@@ -35,7 +35,7 @@ AddMenuItem(gTestMenu, 0, "第一列项1");
 AddMenuItem(gTestMenu, 1, "第二列项1");
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
@@ -47,7 +47,7 @@ AddMenuItem(gTestMenu, 1, "第二列项1");
 ## 相关函数
 
 - [AddMenuItem](AddMenuItem): 为菜单添加项目
-- [CreateMenu](CreateMenu): 创建新菜单
+- [CreateMenu](CreateMenu): 创建菜单
 
 ## 相关回调
 

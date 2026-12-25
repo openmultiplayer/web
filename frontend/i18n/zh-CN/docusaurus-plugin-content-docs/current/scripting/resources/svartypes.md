@@ -1,6 +1,7 @@
 ---
 title: 服务器变量类型
 sidebar_label: 服务器变量类型
+tags: ["server variable", "svar"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Das Callback wird aufgerufen, wenn ein Spieler eine Tuningwerkstatt betritt oder verlässt.
-tags: []
+tags: ["player"]
 ---
 
 ## Beschreibung
@@ -12,7 +12,7 @@ Das Callback wird aufgerufen, wenn ein Spieler eine Tuningwerkstatt betritt oder
 | Name       | Beschreibung                                                              |
 | ---------- | ------------------------------------------------------------------------- |
 | playerid   | Die ID des Spielers                                                       |
-| enterexit  | 1 bei Betreten 0 bei Verlassen der Werkstatt                              |
+| enterexit  | **1** bei Betreten **0** bei Verlassen der Werkstatt                      |
 | interiorid | Interior ID der Tuningwerkstatt die betreten wird (oder 0 beim Verlassen) |
 
 ## Rückgabe(return value)
@@ -21,7 +21,7 @@ Dieses Callback wird in Filterscripts immer zuerst aufgerufen.
 
 ## Beispiele
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Ist enterexit 0, verlässt der Spieler die Werkstatt
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::warning
 
-Bekannte Bugs: Spieler kollidieren wenn sie sich zusammen in einer Werkstatt befinden.
+**Bekannte Bugs:** Spieler kollidieren wenn sie sich zusammen in einer Werkstatt befinden.
 
 :::
 

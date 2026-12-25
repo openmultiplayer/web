@@ -17,19 +17,19 @@ Postavi ikonu/marker na mapu igrača. Može se koristiti da označite lokacije k
 | Float:y    | Y kordinata za postaviti map ikonicu.                                                                                                       |
 | Float:z    | Z kordinata za postaviti map ikonicu.                                                                                                       |
 | markertype | [Ikonica](../resources/mapicons) za postaviti.                                                                                              |
-| color      | Boja ikonice, kao cijeli broj ili hex u RGBA formatu. Ovo bi se trebalo koristiti samo sa ikonicom kocke (ID: 0).                           |
+| color      | Boja ikonice, kao cijeli broj ili hex u **RGBA** formatu. Ovo bi se trebalo koristiti samo sa ikonicom kocke (ID: 0).                       |
 | style      | [Stil](../resources/mapiconstyles) ikonice.                                                                                                 |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 
-```c
-public OnPlayerConnect( playerid )
+```pawn
+public OnPlayerConnect(playerid)
 {
     // Ovaj primjer demonstrira kako kreirati dollar-ikonicu na vrh locirane 24/7 trgovine
     // u Las Venturasu. Na ovaj način novi igrači znaju gdje da odu sa svojim novcem!
@@ -37,17 +37,19 @@ public OnPlayerConnect( playerid )
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ako koristite nevažeći tip markera, stvorit će se ID 1 (Bijeli kvadrat). Ako koristite ID ikone koji se već koristi, on će zamijeniti trenutnu ikonu karte pomoću tog ID-a.
+- Ako koristite nevažeći tip markera, stvorit će se ID 1 (Bijeli kvadrat).
+- Ako koristite ID ikone koji se već koristi, on će zamijeniti trenutnu ikonu karte pomoću tog ID-a.
 
 :::
 
 :::warning
 
-Možete imati samo 100 ikona mapa! Oznake tipa 1 (), 2 (), 4 () i 56 () uzrokovat će pad vaše igre ako ste tijekom pregledavanja karte omogućili legende karte.
+- Možete imati samo 100 ikona mapa!
+- Oznake tipa 1, 2, 4 i 56 uzrokovat će pad vaše igre ako ste tijekom pregledavanja karte omogućili legende karte.
 
 :::
 

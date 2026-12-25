@@ -15,13 +15,11 @@ Returns the class of the players skin
 
 ## Returns
 
-The [skin id](../resources/skins).
-
-**0** if invalid.
+The [skin id](../resources/skins). **0** if invalid.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myskin", true))
@@ -37,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -2,6 +2,7 @@
 title: Map Icon Styles
 sidebar_label: Map Icon Styles
 description: A list of Map Icons
+tags: ["map icon"]
 ---
 
 | ID  | Constant                  | Has checkpoint marker | Radar map range                        |

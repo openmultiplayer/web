@@ -2,6 +2,7 @@
 title: "Scripting: Tags"
 sidebar_label: "Scripting: Tags"
 description: Een gids voor Tags, een type-achtig kenmerk van Pawn dat veiligheid biedt bij waarden met verschillende bedoeling.
+tags: ["pawn", "language"]
 ---
 
 ## Introductie
@@ -14,7 +15,7 @@ Er zijn twee soorten tags: sterke tags (hoofdletter) en zwakke tags (kleine lett
 
 Voorbeelden in SA:MP:
 
-```c
+```pawn
 Float:
 File:
 Text:
@@ -26,7 +27,7 @@ Deze kunnen niet vrij gemengd worden met andere typen zonder waarschuwing.
 
 Zwakke tags gedragen zich grotendeels hetzelfde, maar toewijzing aan een tagloze bestemming geeft geen waarschuwing; omgekeerd wel.
 
-```c
+```pawn
 new
     Strong:myStrong,
     weak:myWeak,
@@ -47,7 +48,7 @@ Voorbeelden van zwakke tags: `bool:`, `filemode:`, `floatround_method:`.
 
 Declareer een variabele met een tag door de tag te prefixen. Vooraf definiëren is niet nodig.
 
-```c
+```pawn
 new Mytag:myVariable;
 ```
 
@@ -55,7 +56,7 @@ new Mytag:myVariable;
 
 Tags kunnen op parameters en returntypes:
 
-```c
+```pawn
 Float:GetValue(File:fHnd, const name[])
 {
     // ...
@@ -66,7 +67,7 @@ Float:GetValue(File:fHnd, const name[])
 
 Operatoren kunnen per tag overgeladen worden, bijvoorbeeld voor `Float:` zodat rekenwerk correct gebeurt.
 
-```c
+```pawn
 stock Float:operator=(Mytag:oper)
 {
     return float(_:oper);

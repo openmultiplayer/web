@@ -25,7 +25,7 @@ This function always returns true.
 
 ## Examples
 
-```c
+```pawn
 new text[32];
 
 // Get the menu item text in the column 1 and row 2

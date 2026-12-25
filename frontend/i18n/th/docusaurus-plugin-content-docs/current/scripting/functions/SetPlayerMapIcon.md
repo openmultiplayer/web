@@ -17,19 +17,19 @@ Place an icon/marker on a player's map. Can be used to mark locations such as ba
 | Float:y    | The Y coordinate to place the map icon at.                                                                                                                |
 | Float:z    | The Z coordinate to place the map icon at.                                                                                                                |
 | markertype | The [icon](../resources/mapicons) to set.                                                                                                                 |
-| color      | The color of the icon, as an integer or hex in RGBA color format. This should only be used with the square icon (ID: 0).                                  |
+| color      | The color of the icon, as an integer or hex in **RGBA** color format. This should only be used with the square icon (ID: 0).                              |
 | style      | The [style](../resources/mapiconstyles) of icon.                                                                                                          |
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. Player is not connected.
+**0**: The function failed to execute. Player is not connected.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerConnect( playerid )
+```pawn
+public OnPlayerConnect(playerid)
 {
     // This example demonstrates how to create a dollar-icon on top of a 24/7 located
     // in Las Venturas. This way new players know where to go with their money!
@@ -37,17 +37,19 @@ public OnPlayerConnect( playerid )
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
-If you use an invalid marker type, it will create ID 1 (White Square). If you use an icon ID that is already in use, it will replace the current map icon using that ID.
+- If you use an invalid marker type, it will create ID 1 (White Square).
+- If you use an icon ID that is already in use, it will replace the current map icon using that ID.
 
 :::
 
 :::warning
 
-You can only have 100 map icons! Marker type 1 (![](https://assets.open.mp/assets/images/mapIcons/icon1.gif)), 2 (![](https://assets.open.mp/assets/images/mapIcons/icon2.gif)), 4 (![](https://assets.open.mp/assets/images/mapIcons/icon4.gif)), and 56 (![](https://assets.open.mp/assets/images/mapIcons/icon56.gif)) will cause your game to crash if you have map legends enabled while viewing the map.
+- You can only have 100 map icons!
+- Marker type 1 (![](https://assets.open.mp/assets/images/mapIcons/icon1.gif)), 2 (![](https://assets.open.mp/assets/images/mapIcons/icon2.gif)), 4 (![](https://assets.open.mp/assets/images/mapIcons/icon4.gif)), and 56 (![](https://assets.open.mp/assets/images/mapIcons/icon56.gif)) will cause your game to crash if you have map legends enabled while viewing the map.
 
 :::
 

@@ -2,31 +2,31 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Ova funkcija kreira 'statični' pickup u igru.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripcija
 
 Ova funkcija kreira 'statični' pickup u igru. Ovi pickup-ovi podržavaju oružja, health, armor itd., sa sposobnošću da funkcioniraju bez da ih skriptate (oružja/health/armor će biti dati automatski).
 
-| Ime                             | Deskripcija                                                                                             |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| [model](../resources/pickupids) | Model pickupa.                                                                                          |
-| [tip](../resources/pickuptypes) | Tip pickupa. Određuje kako pickup reagira kad ga pokupite.                                              |
-| Float:X                         | X kordinata na koju kreirate pickup.                                                                    |
-| Float:Y                         | Y kordinata na koju kreirate pickup.                                                                    |
-| Float:Z                         | Z kordinata na koju kreirate pickup.                                                                    |
-| virtualworld                    | ID Virtualnog svijeta(world) u kojeg stavljate taj pickup. Koristi -1 da ga prikažeš u svim svjetovima. |
+| Ime                              | Deskripcija                                                                                             |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [model](../resources/pickupids)  | Model pickupa.                                                                                          |
+| [type](../resources/pickuptypes) | Tip pickupa. Određuje kako pickup reagira kad ga pokupite.                                              |
+| Float:X                          | X kordinata na koju kreirate pickup.                                                                    |
+| Float:Y                          | Y kordinata na koju kreirate pickup.                                                                    |
+| Float:Z                          | Z kordinata na koju kreirate pickup.                                                                    |
+| virtualworld                     | ID Virtualnog svijeta(world) u kojeg stavljate taj pickup. Koristi -1 da ga prikažeš u svim svjetovima. |
 
 ## Returns
 
-1 ako je pickup uspješno kreiran.
+**1** ako je pickup uspješno kreiran.
 
-0 ako je neuspješno kreiran.
+**0** ako je neuspješno kreiran.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Kreiraj pickup za armor armor
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Funkcija ne returna ID pickupa kojeg možeš koristiti u, naprimjer, OnPlayerPickUpPickup. Koristi CreatePickup ako želite dodijeliti ID-ove.
+Funkcija ne returna ID pickupa kojeg možeš koristiti u, naprimjer, [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup). Koristi [CreatePickup](CreatePickup) ako želite dodijeliti ID-ove.
 
 :::
 

@@ -2,7 +2,7 @@
 title: strunpack
 sidebar_label: strunpack
 description: Ovom se funkcijom može raspakirati string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -21,9 +21,9 @@ Broj upakovanih karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 new string[17];
-new pstring[17 char] = !"Cao, kako si?";
+new pstring[17 char] = !"Cao, kako si?";
 strunpack(string, pstring);
 ```
 

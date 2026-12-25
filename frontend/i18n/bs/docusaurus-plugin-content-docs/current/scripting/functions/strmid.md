@@ -2,7 +2,7 @@
 title: strmid
 sidebar_label: strmid
 description: Izvuci niz znakova iz stringa.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -15,15 +15,15 @@ Izvuci niz znakova iz stringa.
 | const source[]        | String iz kojeg se izdvajaju karakteri.                        |
 | start                 | Pozicija prvog karaktera.                                      |
 | end                   | Pozicija posljednjeg karaktera.                                |
-| maxlength=sizeof dest | Dužina odredišta. (Biće veličina dest-a po zadanim postavkama) |
+| maxlength = sizeof dest | Dužina odredišta. (Biće veličina dest-a po zadanim postavkama) |
 
 ## Returns
 
-Broj karaktera pohranjenih u dest[]
+Broj karaktera pohranjenih u `dest[]`
 
 ## Primjeri
 
-```c
+```pawn
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); //string sadrži "HELLO"
 ```
 

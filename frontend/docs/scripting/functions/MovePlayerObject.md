@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Move a player object with a set speed. Also supports rotation. Players/vehicles will surf moving objects.
+Move a [player object](CreatePlayerObject) with a set speed. Also supports rotation. Players/vehicles will surf moving objects.
 
 | Name            | Description                                       |
 | --------------- | ------------------------------------------------- |
@@ -27,7 +27,7 @@ The time it will take for the object to move in milliseconds.
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

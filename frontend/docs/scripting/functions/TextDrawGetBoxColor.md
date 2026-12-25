@@ -21,7 +21,7 @@ Returns the box color of the textdraw.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

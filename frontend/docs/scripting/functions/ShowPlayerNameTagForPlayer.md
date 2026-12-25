@@ -23,13 +23,13 @@ This functions allows you to toggle the drawing of player nametags, healthbars a
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // The player who typed /nameoff will not be able to see any other players nametag.
     if (strcmp("/nameoff", cmdtext, true) == 0)
     {
-        for (new i = 0; i < MAX_PLAYERS; i++)
+        for (new i = 0; i < MAX_PLAYERS; i++)
         {
             ShowPlayerNameTagForPlayer(playerid, i, false);
         }
@@ -40,11 +40,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-[ShowNameTags](ShowNameTags) must be set to 'true' to be able to show name tags with ShowPlayerNameTagForPlayer, that means that in order to be effective you need to ShowPlayerNameTagForPlayer(forplayerid, playerid, 0) ahead of time ([OnPlayerStreamIn](../callbacks/OnPlayerStreamIn) is a good spot).
+[ShowNameTags](ShowNameTags) must be set to 'true' to be able to show name tags with ShowPlayerNameTagForPlayer, that means that in order to be effective you need to `ShowPlayerNameTagForPlayer(forplayerid, playerid, 0)` ahead of time ([OnPlayerStreamIn](../callbacks/OnPlayerStreamIn) is a good spot).
 
 :::
 

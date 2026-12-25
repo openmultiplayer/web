@@ -19,15 +19,15 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-1 - کالبک در filterscript های دیگر فراخوانده نخواهد شد.
+**1** - کالبک در filterscript های دیگر فراخوانده نخواهد شد.
 
-0 - اجازه می‌دهد این کالبک در filterscript های دیگر فراخوانده شود.
+**0** - اجازه می‌دهد این کالبک در filterscript های دیگر فراخوانده شود.
 
 همیشه اول در filterscript ها فراخوانده می‌شود بنابراین برگرداندن 1 در آنجا سایر filterscript ها را از پردازش آن مسدود می‌کند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID) // If not self-inflicted
@@ -52,7 +52,7 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
 <br />
 
-```c
+```pawn
 public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 {
     if (issuerid != INVALID_PLAYER_ID && weaponid == 34 && bodypart == 9)
@@ -64,21 +64,21 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
-- weaponid مقدار 37 (flame thrower) را از هر منبع آتش (مثل مولوتوف، 18) برخواهد گرداند.
-- weaponid مقدار 51 را از هر اسلحه‌ای که انفجار ایجاد می‌کند (مثل RPG، نارنجک) برخواهد گرداند
-- **playerid** تنها کسی است که می‌تواند کالبک را فراخوانی کند.
-- amount همیشه حداکثر آسیبی است که weaponid می‌تواند وارد کند، حتی وقتی سلامتی باقی‌مانده کمتر از آن حداکثر آسیب باشد. بنابراین وقتی بازیکن 100.0 سلامتی دارد و با Desert Eagle که مقدار آسیب 46.2 دارد شلیک می‌شود، برای کشتن آن بازیکن 3 تیر لازم است. هر 3 تیر مقدار 46.2 را نشان خواهند داد، حتی وقتی تیر آخر برخورد کند، بازیکن فقط 7.6 سلامتی باقی دارد.
+- `weaponid` مقدار 37 (flame thrower) را از هر منبع آتش (مثل مولوتوف، 18) برخواهد گرداند.
+- `weaponid` مقدار 51 را از هر اسلحه‌ای که انفجار ایجاد می‌کند (مثل RPG، نارنجک) برخواهد گرداند
+- `playerid` تنها کسی است که می‌تواند کالبک را فراخوانی کند.
+- `amount` همیشه حداکثر آسیبی است که weaponid می‌تواند وارد کند، حتی وقتی سلامتی باقی‌مانده کمتر از آن حداکثر آسیب باشد. بنابراین وقتی بازیکن 100.0 سلامتی دارد و با Desert Eagle که مقدار آسیب 46.2 دارد شلیک می‌شود، برای کشتن آن بازیکن 3 تیر لازم است. هر 3 تیر مقدار 46.2 را نشان خواهند داد، حتی وقتی تیر آخر برخورد کند، بازیکن فقط 7.6 سلامتی باقی دارد.
 
 :::
 
 :::warning
 
 - [GetPlayerHealth](../functions/GetPlayerHealth) و [GetPlayerArmour](../functions/GetPlayerArmour) مقادیر قدیمی بازیکن را قبل از این کالبک برخواهند گرداند.
-- همیشه قبل از استفاده از issuerid به عنوان ایندکس آرایه، بررسی کنید که معتبر است.
+- **همیشه** قبل از استفاده از `issuerid` به عنوان ایندکس آرایه، بررسی کنید که معتبر است.
 
 :::
 

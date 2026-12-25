@@ -25,7 +25,7 @@ Defina a gravidade de um jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Definir gravidade semelhante à da lua
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

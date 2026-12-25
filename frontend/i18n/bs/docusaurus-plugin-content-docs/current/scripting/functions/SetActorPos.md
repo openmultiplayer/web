@@ -2,7 +2,7 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Postavi poziciju aktora.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -15,22 +15,22 @@ Ova funkcija je dodana u SA-MP 0.3.7 i ne radi u nižim verzijama!
 
 Postavi poziciju aktora.
 
-| Ime     | Deskripcija                                                        |
-| ------- | ------------------------------------------------------------------ |
-| actorid | ID aktora za postaviti poziciju. Returnovan/vraćen od CreateActor. |
-| X       | X kordinata za pozicionirati aktora.                               |
-| Y       | Y kordinata za pozicionirati aktora.                               |
-| Z       | Z kordinata za pozicionirati aktora.                               |
+| Ime     | Deskripcija                                                                       |
+| ------- | --------------------------------------------------------------------------------- |
+| actorid | ID aktora za postaviti poziciju. Returnovan/vraćen od [CreateActor](CreateActor). |
+| Float:X | X kordinata za pozicionirati aktora.                                              |
+| Float:Y | Y kordinata za pozicionirati aktora.                                              |
+| Float:Z | Z kordinata za pozicionirati aktora.                                              |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni aktor ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni aktor ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()
@@ -43,11 +43,11 @@ public OnGameModeInit()
 SetActorPos(gMyActor, 1.0, 2.0, 3.0);
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Kada kreirate aktora pomoću CreateActor, vi odredite njegovu poziciju. Ovu funkciju ne trebate koristiti ako kasnije ne želite promijeniti njegov položaj.
+Kada kreirate aktora pomoću [CreateActor](CreateActor), vi odredite njegovu poziciju. Ovu funkciju ne trebate koristiti ako kasnije ne želite promijeniti njegov položaj.
 
 :::
 

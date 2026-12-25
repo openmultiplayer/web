@@ -24,7 +24,7 @@ O temporizador IDs começa em **1**.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Starting timer...");
@@ -37,7 +37,7 @@ public OneSecondTimer()
     print("1 second has passed.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
@@ -48,8 +48,8 @@ public OneSecondTimer()
 
 :::note
 
-- O temporizador IDs nunca é usado duas vezes. Você pode usar [KillTimer](KillTimer) em um timer ID e não importa se ele está funcionando ou não.
-- A função que deve ser chamada deve ser pública, ou seja, deve ser encaminhada.
+- Os IDs de temporizador nunca são usados duas vezes. Você pode usar [KillTimer](KillTimer) em um ID de timer e não importa se ele está funcionando ou não.
+- A função que deve ser chamada deve ser [pública](../language/reference/Functions#-funções-public-e-main), ou seja, deve ser [encaminhada](../language/reference/Functions#-declarações-antecipadas).
 
 :::
 

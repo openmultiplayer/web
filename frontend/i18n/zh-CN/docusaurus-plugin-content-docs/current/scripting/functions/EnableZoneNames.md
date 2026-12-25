@@ -2,7 +2,7 @@
 title: EnableZoneNames
 sidebar_label: EnableZoneNames
 description: 启用或禁用进入区域时屏幕右下角显示的区域名称（例如"Vinewood"或"Doherty"）。
-tags: []
+tags: ["zone"]
 ---
 
 ## 描述
@@ -19,7 +19,7 @@ tags: []
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     EnableZoneNames(true); // 启用区域名称显示
@@ -27,7 +27,7 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 

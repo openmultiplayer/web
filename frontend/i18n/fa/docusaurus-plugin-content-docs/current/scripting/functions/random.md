@@ -7,7 +7,7 @@ tags: ["core"]
 
 ## توضیحات
 
-یک عدد شبه-تصادفی دریافت می‌کنه.
+یک [عدد شبه-تصادفی](https://en.wikipedia.org/wiki/Pseudorandom_number_generator) دریافت می‌کنه.
 
 | نام | توضیحات                                                               |
 | --- | --------------------------------------------------------------------- |
@@ -19,13 +19,13 @@ tags: ["core"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' mitune 0, 1, 2, 3 ya 4 bashe. (5 meghdar momken)
 ```
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Pozisyonha, (X, Y, Z va Facing Angle)
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

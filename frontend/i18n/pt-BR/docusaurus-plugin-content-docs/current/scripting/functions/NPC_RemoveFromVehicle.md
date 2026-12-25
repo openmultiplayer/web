@@ -22,7 +22,7 @@ Retorna `true` se NPC foi removido do veículo, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcremovefromvehicle", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - NPC aparecerá instantaneamente fora do veículo sem animação de saída
 - Use NPC_ExitVehicle para saída animada

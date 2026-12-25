@@ -2,7 +2,7 @@
 title: CancelEdit
 sidebar_label: CancelEdit
 description: Obje düzenleme modunu iptal etme.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Açıklama
@@ -19,7 +19,7 @@ Bu fonksiyon bir değer/döngü vermez.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/stopedit", true))

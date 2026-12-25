@@ -23,7 +23,7 @@ Retorna `true` se NPC estiver se movendo em direção ao jogador especificado, c
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmovingtowardme", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Esta função verifica se o NPC foi comandado para se mover em direção a um jogador específico usando [NPC_MoveToPlayer](NPC_MoveToPlayer)
 - Retorna false se NPC não estiver se movendo ou estiver se movendo em direção a um alvo diferente
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [NPC_MoveToPlayer](NPC_MoveToPlayer): Faça NPC se mover em direção a um jogador
 - [NPC_IsMoving](NPC_IsMoving): Verifique se NPC está se movendo
 - [NPC_StopMove](NPC_StopMove): Parar o movimento NPC
-- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): Obtenha o jogador ID para o qual NPC está se movendo
+- [NPC_GetPlayerMovingTo](NPC_GetPlayerMovingTo): Obtenha o ID do jogador para o qual NPC está se movendo
 
 ## Callbacks Relacionadas
 

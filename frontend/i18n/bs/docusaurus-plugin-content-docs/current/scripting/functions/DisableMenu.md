@@ -19,7 +19,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new WeaponMenu;
 
 WeaponMenu = CreateMenu("Weapons", 1, 50.0, 180.0, 200.0, 200.0);
@@ -36,7 +36,7 @@ if (!strcmp(cmdtext, "/disableguns", true))
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

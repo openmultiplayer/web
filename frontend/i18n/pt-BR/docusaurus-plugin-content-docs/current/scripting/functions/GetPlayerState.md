@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Obtenha o estado atual de um jogador.
+Obtenha o [estado](../resources/playerstates) atual de um jogador.
 
 | Nome     | Descrição                                     |
 | -------- | --------------------------------------------- |
@@ -16,16 +16,16 @@ Obtenha o estado atual de um jogador.
 
 ## Retornos
 
-O estado atual do jogador como um número inteiro (consulte: [Estados do jogador](../resources/playerstates)).
+O **estado** atual do jogador como um número inteiro (consulte: [Estados do jogador](../resources/playerstates)).
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    new PLAYER_STATE:state = GetPlayerState(killerid); // Obtenha o estado do assassino
+    new PLAYER_STATE:playerState = GetPlayerState(killerid); // Obtenha o estado do assassino
 
-    if (state == PLAYER_STATE_DRIVER) // Se o assassino estivesse em um veículo
+    if (playerState == PLAYER_STATE_DRIVER) // Se o assassino estivesse em um veículo
     {
         // É um motorista fazendo drive-by; pegue algum dinheiro
         GivePlayerMoney(killerid, -10000);

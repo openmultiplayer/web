@@ -2,7 +2,7 @@
 title: SetGravity
 sidebar_label: SetGravity
 description: I-set ang gravity para sa lahat ng player.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Description
@@ -15,11 +15,11 @@ I-set ang gravity para sa lahat ng player.
 
 ## Returns
 
-Ang function na ito ay palaging rereturn ng 1, kahit na nabigo itong isagawa kung ang gravity ay wala sa mga limitasyon (mas mababa sa -50 o mataas sa +50).
+Ang function na ito ay palaging rereturn ng **1**, kahit na nabigo itong isagawa kung ang gravity ay wala sa mga limitasyon (mas mababa sa -50 o mataas sa +50).
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // I-set ang gravity na parang buwan
@@ -29,7 +29,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::note
 

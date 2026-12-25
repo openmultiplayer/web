@@ -24,7 +24,7 @@ Gets the position of a vehicle.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      if (strcmp(cmdtext, "/vehpos", true) == 0)

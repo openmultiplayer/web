@@ -24,7 +24,7 @@ Verifique se o jogador é controlável.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Descongele o jogador se ele estiver congelado

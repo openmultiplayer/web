@@ -23,7 +23,7 @@ Set a float player variable's value.
 
 ## Examples
 
-```c
+```pawn
 SavePlayerPos(playerid)
 {
     new Float:x, Float:y, Float:z;
@@ -36,7 +36,7 @@ SavePlayerPos(playerid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

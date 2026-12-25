@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: Mengatur cuaca untuk semua player.
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## Deskripsi
@@ -19,7 +19,7 @@ Fungsi ini tidak mengembalikan nilai tertentu.
 
 ## Contoh
 
-```c
+```pawn
 if (!strcmp(cmdtext, "/sandstorm", true))
 {
     SetWeather(19);
@@ -27,11 +27,12 @@ if (!strcmp(cmdtext, "/sandstorm", true))
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-Jika TogglePlayerClock menyala, Cuaca perlahan-lahan akan berubah dari waktu ke waktu, alih alih berubah secara instant. Hanya ada 21 ID cuaca yang valid dalam game (0 - 20), Namun game tidak memiliki bentuk cek jangkauan.
+- Jika TogglePlayerClock menyala, Cuaca perlahan-lahan akan berubah dari waktu ke waktu, alih alih berubah secara instant.
+- Hanya ada 23 ID cuaca yang valid dalam game (0 - 22), Namun game tidak memiliki bentuk cek jangkauan.
 
 :::
 

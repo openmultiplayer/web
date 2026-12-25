@@ -13,7 +13,7 @@ Obtém o número de classes definidas.
 
 ## Exemplos
 
-```c
+```pawn
 printf("Classes disponíveis: %d", GetAvailableClasses());
 ```
 

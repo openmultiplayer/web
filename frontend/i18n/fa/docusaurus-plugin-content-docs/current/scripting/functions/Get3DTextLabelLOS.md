@@ -21,7 +21,7 @@ line-of-sight 3D text label رو به صورت boolean (`false`/`true`) برمی
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new bool:testLOS;
 

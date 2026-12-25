@@ -9,19 +9,19 @@ tags: ["gangzone"]
 
 Pare uma Gangzone de piscar para todos os jogadores.
 
-| Nome | Descrição                                                                |
-| ---- | ------------------------------------------------------------------------ |
-| zone | O ID da gangzone que quer parar de piscar. Retornado por GangZoneCreate. |
+| Nome | Descrição                                                                                  |
+| ---- | ------------------------------------------------------------------------------------------ |
+| zone | O ID da gangzone que quer parar de piscar. Retornado por [GangZoneCreate](GangZoneCreate). |
 
 ## Retorno
 
-1: A função foi executada com sucesso. Sucesso é relatado mesmo que a gangzone não começe a piscar.
+**1**: A função foi executada com sucesso. Sucesso é relatado mesmo que a gangzone não começe a piscar.
 
-0: A função falhou ao ser executada. A gangzone especificada não existe.
+**0**: A função falhou ao ser executada. A gangzone especificada não existe.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

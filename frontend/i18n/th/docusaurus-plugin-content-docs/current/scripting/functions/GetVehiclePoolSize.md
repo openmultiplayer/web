@@ -20,10 +20,10 @@ Gets the highest vehicleid currently in use on the server.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 RepairAllVehicles()
 {
-    for(new i = 1, j = GetVehiclePoolSize(); i <= j; i++) // vehicleids start at 1
+    for (new i = 1, j = GetVehiclePoolSize(); i <= j; i++) // vehicleids start at 1
     {
         RepairVehicle(i);
     }

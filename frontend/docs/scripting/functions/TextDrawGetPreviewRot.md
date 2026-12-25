@@ -21,7 +21,7 @@ Gets the rotation and zoom of a 3D model preview textdraw.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

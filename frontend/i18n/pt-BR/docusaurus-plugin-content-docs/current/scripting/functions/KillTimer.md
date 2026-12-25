@@ -10,17 +10,17 @@ tags: ["timer"]
 
 Mata (para) um cronômetro em execução.
 
-| Nome | Descrição |
-| ------- | ----------------------------------------------------------------- |
-| timerid | O ID do temporizador para matar (retornado por SetTimer ou SetTimerEx). |
+| Nome    | Descrição                                                                                         |
+| ------- | ------------------------------------------------------------------------------------------------- |
+| timerid | O ID do temporizador para matar (retornado por [SetTimer](SetTimer) ou [SetTimerEx](SetTimerEx)). |
 
 ## Retornos
 
-Esta função sempre retorna 0.
+Esta função sempre retorna **0**.
 
 ## Exemplos
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...};
 
 public OnPlayerConnect(playerid)

@@ -1,14 +1,14 @@
 ---
 title: TextDrawSetProportional
 sidebar_label: TextDrawSetProportional
-description: "Parece dimensionar o espaçamento do texto para uma proporção proporcional."
+description: "Parece tornar o espaçamento do texto proporcional."
 tags: ["textdraw"]
 ---
 
 
 ## Descrição
 
-Parece dimensionar o espaçamento do texto para uma proporção proporcional. Útil ao usar TextDrawLetterSize para garantir que o texto tenha espaçamento uniforme entre caracteres.
+Parece tornar o espaçamento do texto proporcional. Útil ao usar TextDrawLetterSize para garantir que o texto tenha espaçamento uniforme entre caracteres.
 
 | Nome | Descrição |
 | ----------------- | ----------------------------------------------------- |
@@ -21,7 +21,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()
@@ -31,7 +31,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 
@@ -42,7 +42,7 @@ public OnGameModeInit()
 
 ## Funções Relacionadas
 
-- [TextDrawCreate](TextDrawCreate): Crie um desenho de texto.
+- [TextDrawCreate](TextDrawCreate): Crie um textdraw.
 - [TextDrawDestroy](TextDrawDestroy): Destrua um textdraw.
 - [TextDrawIsProportional](TextDrawIsProportional): Verifica se um textdraw é proporcional.
 - [TextDrawColor](TextDrawColor): Defina a cor do texto em um textdraw.
@@ -51,7 +51,7 @@ public OnGameModeInit()
 - [TextDrawAlignment](TextDrawAlignment): Define o alinhamento de um textdraw.
 - [TextDrawFont](TextDrawFont): Define a fonte de um textdraw.
 - [TextDrawLetterSize](TextDrawLetterSize): Defina o tamanho da letra do texto em um textdraw.
-- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de desenho de texto.
+- [TextDrawTextSize](TextDrawTextSize): Defina o tamanho de uma caixa de textdraw.
 - [TextDrawSetOutline](TextDrawSetOutline): Escolha se o texto possui contorno.
 - [TextDrawSetShadow](TextDrawSetShadow): Alterna sombras em um textdraw.
 - [TextDrawUseBox](TextDrawUseBox): Alterna se o textdraw possui caixa ou não.

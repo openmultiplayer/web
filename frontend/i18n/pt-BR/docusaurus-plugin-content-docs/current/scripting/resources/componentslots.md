@@ -1,6 +1,7 @@
 ---
 title: Slots de Componentes
 sidebar_label: Slots de Componentes
+tags: ["vehicle", "component"]
 ---
 
 :::info

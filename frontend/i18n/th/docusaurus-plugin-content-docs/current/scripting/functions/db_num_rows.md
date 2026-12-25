@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Returns the number of rows from a db_query
+Returns the number of rows from a db_query.
 
 | Name              | Description            |
 | ----------------- | ---------------------- |
@@ -19,12 +19,12 @@ The number of rows in the result.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Example function
 GetNameBySpawnID(spawn_id)
 {
     // Declare "p_name"
-    new p_name[MAX_PLAYER_NAME+1];
+    new p_name[MAX_PLAYER_NAME + 1];
 
     // Declare "query" and "db_result"
     static query[60], DBResult:db_result;
@@ -50,11 +50,11 @@ GetNameBySpawnID(spawn_id)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

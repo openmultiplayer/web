@@ -14,7 +14,7 @@ tags: ["player"]
 | نام        | توضیحات                                                                      |
 | ---------- | ---------------------------------------------------------------------------- |
 | playerid   | شناسه بازیکنی که وارد فروشگاه تعمیرات شده یا از آن خارج شده                  |
-| enterexit  | 1 اگر بازیکن وارد شده یا 0 اگر خارج شده                                      |
+| enterexit  | **1** اگر بازیکن وارد شده یا **0** اگر خارج شده                              |
 | interiorid | شناسه interior فروشگاه تعمیراتی که بازیکن وارد می‌شود (یا 0 اگر خارج می‌شود) |
 
 ## مقادیر برگشتی
@@ -25,7 +25,7 @@ tags: ["player"]
 
 </div>
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // If enterexit is 0, this means they are exiting
@@ -39,11 +39,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 
-باگ های شناخته شده: بازیکنان هنگام ورود به همان فروشگاه تعمیرات با یکدیگر برخورد می‌کنند.
+**باگ های شناخته شده:** بازیکنان هنگام ورود به همان فروشگاه تعمیرات با یکدیگر برخورد می‌کنند.
 
 :::
 

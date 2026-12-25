@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: این کالبک زمانی فرا خوانده می‌شود که یک فیلتر اسکریپت unload شود.
-tags: []
+tags: ["filterscript"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -15,7 +15,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

@@ -2,7 +2,7 @@
 title: Sekvence Callback-ova
 sidebar_label: Sekvence Callback-ova
 description: Lista callback-ova dostupnih u SA-MP/open.mp i njena sekvenca poziva
-tags: []
+tags: ["callbacks"]
 ---
 
 Ispod je lista callback-ova dostupnih u SA-MP/open.mp i njihova sekvenca poziva. Polje za označavanje predstavlja prvog pozvanog.
@@ -12,7 +12,6 @@ Ispod je lista callback-ova dostupnih u SA-MP/open.mp i njihova sekvenca poziva.
 | [OnActorStreamIn](../callbacks/OnActorStreamIn)                         | ✅            |          |
 | [OnActorStreamOut](../callbacks/OnActorStreamOut)                       | ✅            |          |
 | [OnClientCheckResponse](../callbacks/OnClientCheckResponse)             | ✅            |          |
-| [OnClientMessage](../callbacks/OnClientMessage)                         | ✅            |          |
 | [OnDialogResponse](../callbacks/OnDialogResponse)                       | ✅            |          |
 | [OnEnterExitModShop](../callbacks/OnEnterExitModShop)                   | ✅            |          |
 | [OnFilterScriptExit](../callbacks/OnFilterScriptExit)                   | ✅            |          |
@@ -65,7 +64,6 @@ Ispod je lista callback-ova dostupnih u SA-MP/open.mp i njihova sekvenca poziva.
 | [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot)                   | ✅            |          |
 | [OnRconCommand](../callbacks/OnRconCommand)                             | ✅            |          |
 | [OnRconLoginAttempt](../callbacks/OnRconLoginAttempt)                   | ✅            |          |
-| [OnRecordingPlaybackEnd](../callbacks/OnRecordingPlaybackEnd)           | ✅            |          |
 | [OnTrailerUpdate](../callbacks/OnTrailerUpdate)                         | ✅            |          |
 | [OnUnoccupiedVehicleUpdate](../callbacks/OnUnoccupiedVehicleUpdate)     | ✅            |          |
 | [OnVehicleDamageStatusUpdate](../callbacks/OnVehicleDamageStatusUpdate) | ✅            |          |

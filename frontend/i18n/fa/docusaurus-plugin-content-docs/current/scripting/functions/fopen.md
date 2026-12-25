@@ -18,13 +18,13 @@ tags: ["file management"]
 
 handle فایل رو برمیگردونه. این handle برای خوندن و نوشتن استفاده میشه.
 
-0 اگر باز کردن فایل موفق نبود.
+**0** اگر باز کردن فایل موفق نبود.
 
 ## مثال‌ها
 
 **حالت io_read:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "read only" باز کن
 new File:handle = fopen("file.txt", io_read);
 
@@ -37,7 +37,7 @@ if (handle)
     // موفق
 
     // کل فایل رو بخون
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -56,7 +56,7 @@ else
 
 **حالت io_write:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "write only" باز کن
 new File:handle = fopen("file.txt", io_write);
 
@@ -83,7 +83,7 @@ else
 
 **حالت io_readwrite:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "read and write" باز کن
 
 new File:handle = fopen("file.txt", io_readwrite);
@@ -97,7 +97,7 @@ if (handle)
     // موفق
 
     // کل فایل رو بخون
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -122,7 +122,7 @@ else
 
 **حالت io_append:**
 
-```c
+```pawn
 // "file.txt" رو در حالت "append only" باز کن
 new File:handle = fopen("file.txt", io_append);
 
@@ -144,11 +144,11 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-اگر از `io_read` استفاده کنی و فایل وجود نداشته باشه، یک reference NULL برمیگردونه. استفاده از reference های نامعتبر در توابع فایل سرورت رو crash میکنه!
+اگر از `io_read` استفاده کنی و فایل وجود نداشته باشه، یک reference _NULL_ برمیگردونه. استفاده از **reference های نامعتبر** در توابع فایل سرورت رو **crash** میکنه! (در open.mp رفع شده)
 
 :::
 

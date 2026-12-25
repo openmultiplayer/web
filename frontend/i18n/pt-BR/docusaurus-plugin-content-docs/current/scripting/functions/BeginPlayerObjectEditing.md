@@ -24,7 +24,7 @@ Permite aos jogadores editar um objeto de jogador (posição e rotação) com um
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerSpawn(playerid)
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notas
+## Bom saber
 
 :::tip
 

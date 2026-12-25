@@ -2,7 +2,7 @@
 title: EditObject
 sidebar_label: EditObject
 description: Memungkinkan Player untuk mengedit object (posisi dan rotasi) menggunakan mouse mereka pada GUI (Graphical User Interface).
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Deskripsi
@@ -16,13 +16,13 @@ Memungkinkan Player untuk mengedit object (posisi dan rotasi) menggunakan mouse 
 
 ## Returns
 
-1: Function berhasil dijalankan. Sukses akan di laporkan ketika Object tidak di tentukan, Tetapi tidak akan terjadi apa-apa.
+**1**: Function berhasil dijalankan. Sukses akan di laporkan ketika Object tidak di tentukan, Tetapi tidak akan terjadi apa-apa.
 
-0: Function gagal di jalankan. Karena pemain tidak terhubung.
+**0**: Function gagal di jalankan. Karena pemain tidak terhubung.
 
 ## Contoh
 
-```c
+```pawn
 new object;
 public OnGameModeInit()
 {
@@ -42,11 +42,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::tip
 
-Anda dapat menggerakkan kamera saat mengedit dengan menekan dan menahan spasi (atau W di kendaraan) dan menggerakkan mouse Anda.
+Anda dapat menggerakkan kamera saat mengedit dengan menekan dan menahan **spasi** (atau **W** di kendaraan) dan menggerakkan mouse Anda.
 
 :::
 

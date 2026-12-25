@@ -1,6 +1,7 @@
 ---
 title: Veelvoorkomende client issues
 sidebar_label: Veelvoorkomende client issues
+tags: ["client", "troubleshooting"]
 ---
 
 ### Ik krijg de error "San Andreas cannot be found"

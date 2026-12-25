@@ -20,8 +20,8 @@ tags: ["player", "class"]
 
 ## مثال‌ها
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
     {
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 
-این کالبک همچنین زمانی فراخوانده می‌شود که بازیکن کلید F4 را فشار دهد.
+این کالبک همچنین زمانی فراخوانده می‌شود که بازیکن کلید **F4** را فشار دهد.
 
 :::
 

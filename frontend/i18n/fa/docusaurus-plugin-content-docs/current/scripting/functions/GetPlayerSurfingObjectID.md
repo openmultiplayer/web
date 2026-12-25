@@ -15,11 +15,11 @@ ID objectی که بازیکن روی آن surfing می‌کند را برمی‌
 
 ## مقادیر برگشتی
 
-ID moving objectی که بازیکن روی آن surfing می‌کند. اگر بازیکن روی moving object surfing نکند، `INVALID_OBJECT_ID` برمی‌گرداند
+ID **moving** objectی که بازیکن روی آن surfing می‌کند. اگر بازیکن روی **moving** object surfing نکند، `INVALID_OBJECT_ID` برمی‌گرداند
 
 ## مثال‌ها
 
-```c
+```pawn
 /* when the player types 'objectsurfing' in to the chat box, they'll see this.*/
 public OnPlayerText(playerid, text[])
 {

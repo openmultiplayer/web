@@ -9,23 +9,23 @@ tags: ["player", "3dtextlabel"]
 
 Anexa uma text label 3D a um jogador.
 
-| Nome          | Descrição                                                             |
-| ------------- | --------------------------------------------------------------------- |
-| Text3D:textid | O ID da text label 3D a ser anexada. Retornado por Create3DTextLabel. |
-| playerid      | O ID do jogador ao qual deseja anexar a text label 3D.                |
-| OffsetX       | O deslocamento (offset) X da text label 3D até ao jogador.            |
-| OffsetY       | O deslocamento (offset) Y da text label 3D até ao jogador.            |
-| OffsetZ       | O deslocamento (offset) Z da text label 3D até ao jogador.            |
+| Nome          | Descrição                                                                                  |
+| ------------- | ------------------------------------------------------------------------------------------ |
+| Text3D:textid | O ID da text label 3D a ser anexada. Retornado por [Create3DTextLabel](Create3DTextLabel). |
+| playerid      | O ID do jogador ao qual deseja anexar a text label 3D.                                     |
+| Float:OffsetX | O deslocamento (offset) X da text label 3D até ao jogador.                                 |
+| Float:OffsetY | O deslocamento (offset) Y da text label 3D até ao jogador.                                 |
+| Float:OffsetZ | O deslocamento (offset) Z da text label 3D até ao jogador.                                 |
 
 ## Retorno
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função falhou ao ser executada. Isso significa que o jogador e/ou TextLabel 3D não existe.
+**0**: A função falhou ao ser executada. Isso significa que o jogador e/ou TextLabel 3D não existe.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text3D:textLabel = Create3DTextLabel("Olá, eu sou novo aqui!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0);

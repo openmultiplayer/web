@@ -1,7 +1,7 @@
 ---
 title: db_debug_openresults
 sidebar_label: db_debug_openresults
-description: 调试用-获取已打开的数据库查询结果数量
+description: 获取已打开的数据库查询结果数量
 tags: ["sqlite"]
 ---
 
@@ -13,7 +13,7 @@ tags: ["sqlite"]
 
 ## 描述
 
-此函数用于调试目的，获取当前已打开的数据库查询结果数量。
+此函数用于获取当前已打开的数据库查询结果数量。
 
 | 参数 | 说明 |
 | ---- | ---- |
@@ -34,6 +34,6 @@ tags: ["sqlite"]
 - [db_get_field_assoc_int](db_get_field_assoc_int): 通过字段名称获取整型数据
 - [db_get_field_float](db_get_field_float): 通过字段索引获取浮点数据
 - [db_get_field_assoc_float](db_get_field_assoc_float): 通过字段名称获取浮点数据
-- [db_get_mem_handle](db_get_mem_handle): 获取数据库连接内存句柄
-- [db_get_result_mem_handle](db_get_result_mem_handle): 获取查询结果内存句柄
-- [db_debug_openfiles](db_debug_openfiles): 调试用-获取已打开的数据库连接数量
+- [db_get_mem_handle](db_get_mem_handle): 获取通过 db_open 打开的 SQLite 数据库的内存句柄
+- [db_get_result_mem_handle](db_get_result_mem_handle): 获取通过 db_query 执行的 SQLite 查询结果的内存句柄
+- [db_debug_openfiles](db_debug_openfiles): 获取已打开的数据库连接数量（用于调试）

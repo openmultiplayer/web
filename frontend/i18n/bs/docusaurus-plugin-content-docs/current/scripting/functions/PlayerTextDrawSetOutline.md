@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Deskripcija
 
-Postavite outline za player-textdraw. Boja outline-a ne može biti promijenjena osim ako se PlayerTextDrawBackgroundColor ne koristi.
+Postavite outline za player-textdraw. Boja outline-a ne može biti promijenjena osim ako se [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor) ne koristi.
 
 | Ime      | Deskripcija                                          |
 | -------- | ---------------------------------------------------- |
@@ -21,8 +21,8 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
-gMyTextDraw[playerid] = CreatePlayerTextDraw(playerid, 100.0, 33.0,"Primjer Textdrawa");
+```pawn
+gMyTextDraw[playerid] = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Primjer Textdrawa");
 PlayerTextDrawSetOutline(playerid, gMyTextDraw[playerid], 1);
 ```
 

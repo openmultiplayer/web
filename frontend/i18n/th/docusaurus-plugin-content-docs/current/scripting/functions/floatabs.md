@@ -2,12 +2,12 @@
 title: floatabs
 sidebar_label: floatabs
 description: This function returns the absolute value of float.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
 
-This function returns the absolute value of float.
+This function returns the [absolute value](https://en.wikipedia.org/wiki/Absolute_value) of float.
 
 | Name        | Description                                   |
 | ----------- | --------------------------------------------- |
@@ -19,7 +19,7 @@ The absolute value of the float (as a float value).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 floatabs(47.0); // This will return 47.0.
 floatabs(-47.0); // This will return the same.
 ```

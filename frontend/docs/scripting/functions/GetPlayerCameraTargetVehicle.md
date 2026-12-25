@@ -21,7 +21,7 @@ The vehicle ID of the vehicle the player is looking at. `INVALID_VEHICLE_ID` if 
 
 ## Examples
 
-```c
+```pawn
 new globalVehicleID;
 
 public OnGameModeInit()
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -7,7 +7,7 @@ tags: ["player", "menu"]
 
 ## Deskripcija
 
-Ovaj callback je pozvan kada igrač selektuje određenu stavku (item) iz menija (ShowMenuForPlayer).
+Ovaj callback je pozvan kada igrač selektuje određenu stavku (item) iz menija ([ShowMenuForPlayer](../functions/ShowMenuForPlayer)).
 
 | Ime      | Deskripcija                                           |
 | -------- | ----------------------------------------------------- |
@@ -20,7 +20,7 @@ Uvijek je pozvan prvi u gamemode-u.
 
 ## Primjeri
 
-```c
+```pawn
 new Menu:MyMenu;
 
 public OnGameModeInit()
@@ -35,7 +35,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 {
     if (GetPlayerMenu(playerid) == MyMenu)
     {
-        switch(row)
+        switch (row)
         {
             case 0: print("Item 1 Selected");
             case 1: print("Item 2 Selected");
@@ -45,7 +45,7 @@ public OnPlayerSelectedMenuRow(playerid, row)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

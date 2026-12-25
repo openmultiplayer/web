@@ -21,7 +21,7 @@ Get a custom model path.
 
 ## Examples
 
-```c
+```pawn
 new
     modelid = -2000,
     dffPath[64],

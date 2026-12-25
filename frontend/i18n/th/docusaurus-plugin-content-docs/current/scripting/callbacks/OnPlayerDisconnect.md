@@ -16,15 +16,15 @@ This callback is called when a player disconnects from the server.
 
 ## ส่งคืน
 
-0 - Will prevent other filterscripts from receiving this callback.
+**0** - Will prevent other filterscripts from receiving this callback.
 
-1 - Indicates that this callback will be passed to the next filterscript.
+**1** - Indicates that this callback will be passed to the next filterscript.
 
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -47,7 +47,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

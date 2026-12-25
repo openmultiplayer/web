@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: 当玩家发送拖车状态更新时触发此回调函数。
-tags: ["车辆"]
+tags: ["vehicle"]
 ---
 
 ## 描述
@@ -16,15 +16,15 @@ tags: ["车辆"]
 
 ## 返回值
 
-0 - 阻止向其他玩家同步该拖车更新（仍会更新发送者客户端）
+**0** - 阻止向其他玩家同步该拖车更新（仍会更新发送者客户端）
 
-1 - 正常处理拖车更新并同步给所有玩家
+**1** - 正常处理拖车更新并同步给所有玩家
 
 此回调始终在滤镜脚本中优先触发。
 
 ## 示例
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid)); // 强制分离拖车
@@ -32,25 +32,26 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-此回调触发频率极高（每秒多次/每个拖车），请避免在此执行复杂计算或文件读写操作
+- 此回调触发频率极高（每秒多次/每个拖车），请避免在此执行复杂计算或文件读写操作
+- 此回调不会为火车触发
 
 :::
 
 ## 相关回调
 
-以下回调可能与此回调存在关联：
+以下回调可能有用，因为它们以某种方式与此回调相关。
 
-- [OnUnoccupiedVehicleUpdate](OnUnoccupiedVehicleUpdate): 当无驾驶员车辆位置同步时触发
+- [OnUnoccupiedVehicleUpdate](OnUnoccupiedVehicleUpdate): 当无驾驶员载具位置同步时触发
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [GetVehicleTrailer](../functions/GetVehicleTrailer): 获取车辆牵引的拖车ID
-- [IsTrailerAttachedToVehicle](../functions/IsTrailerAttachedToVehicle): 检测拖车是否连接
-- [AttachTrailerToVehicle](../functions/AttachTrailerToVehicle): 连接拖车到车辆
-- [DetachTrailerFromVehicle](../functions/DetachTrailerFromVehicle): 分离拖车连接
+- [GetVehicleTrailer](../functions/GetVehicleTrailer): 获取载具牵引的拖车 ID
+- [IsTrailerAttachedToVehicle](../functions/IsTrailerAttachedToVehicle): 检查载具是否连接拖车
+- [AttachTrailerToVehicle](../functions/AttachTrailerToVehicle): 将拖车连接到载具
+- [DetachTrailerFromVehicle](../functions/DetachTrailerFromVehicle): 解除载具与拖车的连接

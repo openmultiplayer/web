@@ -16,9 +16,9 @@ Obtenha a posição alvo do movimento de um objeto do jogador.
 | -------------- | ------------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                           |
 | objectid | O ID do objeto do jogador do qual obter a posição do alvo do movimento.                 |
-| &Float:targetX | Uma variável flutuante na qual armazenar a coordenada targetX, passada por referência. |
-| &Float:targetY | Uma variável flutuante na qual armazenar a coordenada targetY, passada por referência. |
-| &Float:targetZ | Uma variável flutuante na qual armazenar a coordenada targetZ, passada por referência. |
+| &Float:targetX | Uma variável float na qual armazenar a coordenada targetX, passada por referência. |
+| &Float:targetY | Uma variável float na qual armazenar a coordenada targetY, passada por referência. |
+| &Float:targetZ | Uma variável float na qual armazenar a coordenada targetZ, passada por referência. |
 
 ## Retornos
 
@@ -28,7 +28,7 @@ Obtenha a posição alvo do movimento de um objeto do jogador.
 
 ## Exemplos
 
-```c
+```pawn
 new playerobjectid = CreatePlayerObject(playerid, 985, 1003.39154, -643.33423, 122.35060,   0.00000, 1.00000, 24.00000);
 MovePlayerObject(playerid, playerobjectid, 1003.3915, -643.3342, 114.5122,  0.8);
 

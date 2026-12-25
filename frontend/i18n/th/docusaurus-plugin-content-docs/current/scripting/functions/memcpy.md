@@ -2,7 +2,7 @@
 title: memcpy
 sidebar_label: memcpy
 description: Copy bytes from one location to another.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -15,7 +15,7 @@ Copy bytes from one location to another.
 | const source[]        | The source array.                                                                     |
 | index                 | The start index in bytes in the destination array where the data should be copied to. |
 | numbytes              | The number of bytes (not cells) to copy.                                              |
-| maxlength=sizeof dest | The maximum number of cells that fit in the destination buffer.                       |
+| maxlength = sizeof dest | The maximum number of cells that fit in the destination buffer.                       |
 
 ## ส่งคืน
 
@@ -23,7 +23,7 @@ True on success, false on failure.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //Concatenate two strings with memcpy
 new destination[64] = "This is ";
 new source[] = "a string in a 32 Bit Array";

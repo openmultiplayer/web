@@ -24,7 +24,7 @@ Esta função sempre retorna true.
 
 ## Exemplos
 
-```c
+```pawn
 new Float:x, Float:y;
 GetMenuPos(menuid, x, y);
 ```

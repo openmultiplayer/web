@@ -2,40 +2,40 @@
 title: OnPlayerEditAttachedObject
 sidebar_label: OnPlayerEditAttachedObject
 description: 当玩家结束附加物体编辑模式时触发此回调
-tags: ["玩家", "物体", "附加"]
+tags: ["player", "object", "attachment"]
 ---
 
 ## 描述
 
 当玩家结束附加物体编辑模式时触发此回调。
 
-| 参数                   | 说明                                            |
-| ---------------------- | ----------------------------------------------- |
-| playerid               | 结束编辑的玩家ID                                |
-| EDIT_RESPONSE:response | 操作结果：0=取消（ESC），1=保存（点击保存图标） |
-| index                  | 附加物体的索引号（0-9）                         |
-| modelid                | 被编辑附加物体的模型ID                          |
-| boneid                 | 被编辑附加物体的骨骼ID                          |
-| Float:fOffsetX         | 被编辑附加物体的X轴偏移量                       |
-| Float:fOffsetY         | 被编辑附加物体的Y轴偏移量                       |
-| Float:fOffsetZ         | 被编辑附加物体的Z轴偏移量                       |
-| Float:fRotX            | 被编辑附加物体的X轴旋转角度                     |
-| Float:fRotY            | 被编辑附加物体的Y轴旋转角度                     |
-| Float:fRotZ            | 被编辑附加物体的Z轴旋转角度                     |
-| Float:fScaleX          | 被编辑附加物体的X轴缩放比例                     |
-| Float:fScaleY          | 被编辑附加物体的Y轴缩放比例                     |
-| Float:fScaleZ          | 被编辑附加物体的Z轴缩放比例                     |
+| 参数                   | 说明                                                    |
+| ---------------------- | ------------------------------------------------------- |
+| playerid               | 结束编辑的玩家ID                                        |
+| EDIT_RESPONSE:response | 操作结果：**0**=取消（ESC），**1**=保存（点击保存图标） |
+| index                  | 附加物体的索引号（0-9）                                 |
+| modelid                | 被编辑附加物体的模型ID                                  |
+| boneid                 | 被编辑附加物体的骨骼ID                                  |
+| Float:fOffsetX         | 被编辑附加物体的X轴偏移量                               |
+| Float:fOffsetY         | 被编辑附加物体的Y轴偏移量                               |
+| Float:fOffsetZ         | 被编辑附加物体的Z轴偏移量                               |
+| Float:fRotX            | 被编辑附加物体的X轴旋转角度                             |
+| Float:fRotY            | 被编辑附加物体的Y轴旋转角度                             |
+| Float:fRotZ            | 被编辑附加物体的Z轴旋转角度                             |
+| Float:fScaleX          | 被编辑附加物体的X轴缩放比例                             |
+| Float:fScaleY          | 被编辑附加物体的Y轴缩放比例                             |
+| Float:fScaleZ          | 被编辑附加物体的Z轴缩放比例                             |
 
 ## 返回值
 
-1 - 阻止其他脚本接收此回调  
-0 - 允许传递给后续脚本
+**1** - 阻止其他脚本接收此回调  
+**0** - 允许传递给后续脚本
 
 此回调在滤镜脚本中总是优先触发。
 
 ## 示例
 
-```c
+```pawn
 enum attached_object_data
 {
     Float:ao_x,
@@ -89,26 +89,17 @@ public OnPlayerEditAttachedObject(playerid, EDIT_RESPONSE:response, index, model
 }
 ```
 
-## 注意
+## 值得了解
 
-:::tip
+:::warning
 
-使用[SetPlayerAttachedObject](../functions/SetPlayerAttachedObject)可还原附加物体的原始参数
+如果响应为 `0`（已取消），应丢弃此次编辑。必须在调用 [EditAttachedObject](../functions/EditAttachedObject) **之前**将偏移量等数据保存到数组中。
 
 :::
 
-## 相关回调
-
-以下回调可能与当前回调存在关联：
-
-- [OnPlayerEditObject](OnPlayerEditObject)：当玩家结束普通物体编辑时触发
-- [OnPlayerSelectObject](OnPlayerSelectObject)：当玩家通过[SelectObject](../functions/SelectObject)选择物体后触发
-
 ## 相关函数
 
-以下函数可能与当前回调相关：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [EditAttachedObject](../functions/EditAttachedObject)：进入附加物体编辑模式
-- [SetPlayerAttachedObject](../functions/SetPlayerAttachedObject)：为玩家附加物体
-- [RemovePlayerAttachedObject](../functions/RemovePlayerAttachedObject)：移除玩家的附加物体
-- [CancelEdit](../functions/CancelEdit)：取消物体编辑
+- [EditAttachedObject](../functions/EditAttachedObject): 编辑附加物体
+- [SetPlayerAttachedObject](../functions/SetPlayerAttachedObject): 为玩家附加物体

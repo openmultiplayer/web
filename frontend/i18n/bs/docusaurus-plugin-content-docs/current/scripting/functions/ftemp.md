@@ -2,16 +2,16 @@
 title: ftemp
 sidebar_label: ftemp
 description: Stvara datoteku u "tmp", "temp" ili root direktorijumu sa slučajnim imenom za čitanje i pisanje.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
-Stvara datoteku u "tmp", "temp" ili root direktorijumu sa slučajnim imenom za čitanje i pisanje. Datoteka se briše nakon upotrebe fclose() na datoteci.
+Stvara datoteku u "tmp", "temp" ili root direktorijumu sa slučajnim imenom za čitanje i pisanje. Datoteka se briše nakon upotrebe fclose na datoteci.
 
 ## Primjeri
 
-```c
+```pawn
 // Stvorite privremeni tok datoteka
 new File:t_handle = ftemp(),
 
@@ -30,7 +30,7 @@ if (t_handle)
     if (handle = fopen("file.txt", io_read))
     {
         // Preuzmi sve znakove iz "file.txt"
-        while((g_char = fgetchar(handle, 0, false)) != EOF)
+        while ((g_char = fgetchar(handle, 0, false)) != EOF)
         {
             // Zapišite znak malim slovima u privremeni tok datoteka
             fputchar(t_handle, tolower(g_char), false);
@@ -48,7 +48,7 @@ if (t_handle)
             // Uspješno
 
             // Preuzmite sve znakove iz privremenog toka datoteka
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // Zapiši znak u "file1.txt"
                 fputchar(handle, g_char, false);
@@ -72,7 +72,7 @@ if (t_handle)
             // Uspješno
 
             // Preuzmite sve znakove iz privremenog toka datoteka
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // Napišite karakter u "file2.txt"
                 fputchar(handle, g_char, false);
@@ -103,7 +103,7 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

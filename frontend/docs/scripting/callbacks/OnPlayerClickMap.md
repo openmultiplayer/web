@@ -18,15 +18,15 @@ This callback is called when a player places a target/waypoint on the pause menu
 
 ## Returns
 
-1 - Will prevent other filterscripts from receiving this callback.
+**1** - Will prevent other filterscripts from receiving this callback.
 
-0 - Indicates that this callback will be passed to the next filterscript.
+**0** - Indicates that this callback will be passed to the next filterscript.
 
 It is always called first in gamemode.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
     SetPlayerPosFindZ(playerid, fX, fY, fZ);
@@ -34,11 +34,12 @@ public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-As the callback name says, its only called when the player click to mark the target and not when pressed the key. The Z value returned will be 0 (invalid) if the clicked area on the map is far away from the player; use the [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) or [ColAndreas](https://github.com/Pottus/ColAndreas) plugin to get a more accurate Z coordinate.
+- As the callback name says, its only called when the player click to mark the target and not when pressed the key.
+- The Z value returned will be 0 (invalid) if the clicked area on the map is far away from the player; use the [MapAndreas](https://github.com/philip1337/samp-plugin-mapandreas) or [ColAndreas](https://github.com/Pottus/ColAndreas) plugin to get a more accurate Z coordinate.
 
 :::
 

@@ -9,11 +9,11 @@ tags: ["rcon", "administration"]
 
 This callback is called when someone attempts to log in to RCON in-game, regardless of whether this attempt is successful or not.
 
-| Name       | Description                                                   |
-| ---------- | ------------------------------------------------------------- |
-| ip[]       | The IP address of the player who attempted to log in to RCON. |
-| password[] | The password used in the login attempt.                       |
-| success    | 0 if the password was incorrect, or 1 if it was correct.      |
+| Name       | Description                                                      |
+| ---------- | ---------------------------------------------------------------- |
+| ip[]       | The IP address of the player who attempted to log in to RCON.    |
+| password[] | The password used in the login attempt.                          |
+| success    | **0** if the password was incorrect, or **1** if it was correct. |
 
 ## Returns
 
@@ -21,7 +21,7 @@ This callback is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // If the password was incorrect
@@ -30,7 +30,7 @@ public OnRconLoginAttempt(ip[], password[], success)
 
         new ipAddress[16];
 
-        for (new i = 0; i�< MAX_PLAYERS; i++) // Loop through all players
+        for (new i = 0; i < MAX_PLAYERS; i++) // Loop through all players
         {
             if (!IsPlayerConnected(i))
             {
@@ -51,11 +51,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- This callback is only called when /rcon login is used in-game.
+- This callback is only called when `/rcon login` is used in-game.
 - This callback is only called when the player is not yet logged in. When the player is logged in, [OnRconCommand](OnRconCommand) is called instead.
 
 :::

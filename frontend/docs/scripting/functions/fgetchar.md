@@ -11,7 +11,7 @@ Reads a single character from a file.
 
 | Name        | Description                                                                          |
 | ----------- | ------------------------------------------------------------------------------------ |
-| File:handle | The file handle to use; returned by fopen.                                           |
+| File:handle | The file handle to use; returned by [fopen](fopen).                                  |
 | value       | This parameter has no use, just keep it "0".                                         |
 | bool:utf8   | If `true`, read a character as UTF-8, otherwise as extended ASCII. (default: `true`) |
 
@@ -21,7 +21,7 @@ If succeed, it returns the extended ASCII or UTF-8 value of the character at the
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -32,7 +32,7 @@ new g_char;
 if (handle)
 {
     // Read all characters, while ignoring UTF-8.
-    while((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, 0, false)) != EOF)
     {
         // Print the character
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -48,11 +48,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

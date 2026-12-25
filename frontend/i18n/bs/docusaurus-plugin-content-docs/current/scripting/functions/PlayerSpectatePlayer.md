@@ -17,13 +17,13 @@ Daje mogućnost igraču da spectate-a (nadgleda) drugog igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Jedan od navedenih igrača ne postoji.
+**0**: Funkcija neuspješno izvršena. Jedan od navedenih igrača ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, 1);
@@ -32,11 +32,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Red je KRITIČNA! Obavezno koristite TogglePlayerSpectating prije PlayerSpectatePlayer. Virtualni svijet i interijer playerida i targetplayerida moraju biti isti da bi ova funkcija radila ispravno.
+- Red je KRITIČNA! Obavezno koristite [TogglePlayerSpectating](TogglePlayerSpectating) prije PlayerSpectatePlayer.
+- [Virtualni svijet](SetPlayerVirtualWorld) i [interijer](SetPlayerInterior) playerida i targetplayerida moraju biti isti da bi ova funkcija radila ispravno.
 
 :::
 

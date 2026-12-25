@@ -2,10 +2,10 @@
 title: GetPlayerTrainSpeed
 sidebar_label: GetPlayerTrainSpeed
 description: 获取玩家火车的行驶速度
-tags: ["玩家", "车辆"]
+tags: ["player", "vehicle"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -19,7 +19,7 @@ tags: ["玩家", "车辆"]
 
 ## 示例代码
 
-```c
+```pawn
 new Float:speed = GetPlayerTrainSpeed(playerid);
 SendClientMessage(playerid, 0xFFFF00FF, "你的火车当前速度：%f", speed);
 ```

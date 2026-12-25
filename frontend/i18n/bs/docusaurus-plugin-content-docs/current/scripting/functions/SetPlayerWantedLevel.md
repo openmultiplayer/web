@@ -16,13 +16,13 @@ Postavi wanted level igrača (6 smeđih zvjetdica ispod HUD-a).
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/turnuptheheat", true) == 0)
 {
     SetPlayerWantedLevel(playerid, 6);

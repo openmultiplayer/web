@@ -12,10 +12,10 @@ tags: ["actor"]
 
 Defina o ângulo de visão de um ator.
 
-| Nome        | Descrição                                                               |
-| ----------- | ----------------------------------------------------------------------- |
-| actorid     | O ID do ator para definir o ângulo de visão. Retornado por CreateActor. |
-| Float:angle | O ângulo de visão a ser definido para o ator.                           |
+| Nome        | Descrição                                                                              |
+| ----------- | -------------------------------------------------------------------------------------- |
+| actorid     | O ID do ator para definir o ângulo de visão. Retornado por [CreateActor](CreateActor). |
+| Float:angle | O ângulo de visão a ser definido para o ator.                                          |
 
 ## Retornos
 
@@ -25,7 +25,7 @@ Defina o ângulo de visão de um ator.
 
 ## Exemplos
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -37,7 +37,7 @@ public OnGameModeInit()
 // Em outro lugar
 SetActorFacingAngle(MyActor, 180.0);
 ```
-## Notas
+## Bom saber
 
 :::note
 

@@ -23,7 +23,7 @@ Coloca um jogador em um veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 {
     PutPlayerInVehicle(playerid, vehicleid, 0);
@@ -39,7 +39,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassanger)
 | 3   | Passageiro de trás à direita           |
 | 4+  | Assentos de passageiros (ônibus, etc.) |
 
-## Notas
+## Bom saber
 
 :::tip
 

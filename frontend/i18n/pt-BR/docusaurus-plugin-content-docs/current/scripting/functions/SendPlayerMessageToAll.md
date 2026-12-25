@@ -22,7 +22,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     // formate uma mensagem para conter o ID do jogador na frente dela
@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
     // Supondo que 'playerid' seja 0 e o jogador se chame Tenpenny, a saída será 'Tenpenny:(0) <message>'
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

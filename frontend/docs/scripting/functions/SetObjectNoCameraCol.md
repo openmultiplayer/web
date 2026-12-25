@@ -17,13 +17,13 @@ Disable collisions between players' cameras and the specified object.
 
 ## Returns
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The object specified does not exist.
+**0**: The function failed to execute. The object specified does not exist.
 
 ## Examples
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     new Float:objX, Float:objY, Float:objZ;
@@ -36,7 +36,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

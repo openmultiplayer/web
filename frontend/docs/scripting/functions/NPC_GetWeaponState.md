@@ -21,7 +21,7 @@ Returns the weapon state ID.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponstate", true))
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (!NPC_IsValid(npcid))
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
-        new WEAPONSTATE:state = WEAPONSTATE:NPC_GetWeaponState(npcid);
+        new WEAPONSTATE:weaponState = WEAPONSTATE:NPC_GetWeaponState(npcid);
 
         static weaponStates[5][64] =
         {
@@ -44,14 +44,14 @@ public OnPlayerCommandText(playerid, cmdtext[])
             "Reloading"
         };
 
-        SendClientMessage(playerid, 0x00FF00FF, "NPC %d weapon state: %s (%d)", npcid, weaponStates[state], _:state);
+        SendClientMessage(playerid, 0x00FF00FF, "NPC %d weapon state: %s (%d)", npcid, weaponStates[weaponState], _:weaponState);
         return 1;
     }
     return 0;
 }
 ```
 
-## Notes
+## Good to know
 
 - Weapon states include reloading, shooting, out of ammo, etc.
 - Use this to check the current status of the NPC's weapon

@@ -23,7 +23,7 @@ Check if the player camera target is enabled.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerCameraTargetEnabled(playerid))

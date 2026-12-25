@@ -2,7 +2,7 @@
 title: GetPVarFloat
 sidebar_label: GetPVarFloat
 description: Dobija varijablu igrača kao float.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -20,20 +20,20 @@ Float navedene varijable igrača.
 
 ## Primjeri
 
-```c
+```pawn
 forward LoadPos(playerid);
 public LoadPos(playerid)
 {
-    SetPlayerPos(playerid, GetPVarFloat(playerid,"xpos"), GetPVarFloat(playerid,"ypos"), GetPVarFloat(playerid,"zpos"));
+    SetPlayerPos(playerid, GetPVarFloat(playerid, "xpos"), GetPVarFloat(playerid, "ypos"), GetPVarFloat(playerid, "zpos"));
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Varijable se resetiraju tek nakon što se pozove OnPlayerDisconnect, tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
+Varijable se resetiraju tek nakon što se pozove [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect), tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
 
 :::
 

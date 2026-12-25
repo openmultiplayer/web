@@ -15,9 +15,9 @@ Deze callback wordt aangeroepen telkens wanneer een client/speler de server bijw
 
 ## Returns
 
-0 - Update van deze speler wordt niet gerepliceerd naar andere clients.
+**0** - Update van deze speler wordt niet gerepliceerd naar andere clients.
 
-1 - Update wordt normaal verwerkt en naar andere spelers gestuurd.
+**1** - Update wordt normaal verwerkt en naar andere spelers gestuurd.
 
 Wordt altijd als eerste aangeroepen in filterscripts.
 
@@ -25,7 +25,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 **Voorbeeld 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **Voorbeeld 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -82,7 +82,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

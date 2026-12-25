@@ -24,7 +24,7 @@ Defina os atributos do arquivo.
 
 ## Exemplos
 
-```c
+```pawn
 // Altere o horário de modificação do arquivo para 'Thu Mar 07 2024 06:28:15'
 if (fattrib("file.txt", 1709792895))
 {
@@ -37,7 +37,7 @@ else
     print("The file \"file.txt\" does not exists, or can't set the attributes.");
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

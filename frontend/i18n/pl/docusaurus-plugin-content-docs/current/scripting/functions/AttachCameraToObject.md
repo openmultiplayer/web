@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: Możesz używać tej funkcji, aby przyczepiać kamerę gracza do obiektów.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## Opis
@@ -20,7 +20,7 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::note
 

@@ -25,7 +25,7 @@ Callback này được gọi khi một người chơi yêu cầu tải xuống m
 
 ## Ví Dụ
 
-```c
+```pawn
 #define DOWNLOAD_REQUEST_EMPTY        (DOWNLOAD_REQUEST:0)
 #define DOWNLOAD_REQUEST_MODEL_FILE   (DOWNLOAD_REQUEST:1)
 #define DOWNLOAD_REQUEST_TEXTURE_FILE (DOWNLOAD_REQUEST:2)

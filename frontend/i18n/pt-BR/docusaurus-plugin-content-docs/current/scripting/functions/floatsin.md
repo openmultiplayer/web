@@ -8,11 +8,11 @@ tags: ["math", "floating-point"]
 
 ## Descrição
 
-Obtenha o seno de um determinado ângulo. O ângulo de entrada pode estar em radianos, graus ou graus.
+Obtenha o [seno](https://en.wikipedia.org/wiki/Sine_and_cosine) de um determinado ângulo. O ângulo de entrada pode estar em radianos, graus ou graus.
 
-| Nome | Descrição |
-| -------------- | --------------------------------------------------------------------------------------------------- |
-| Float:value | O ângulo a partir do qual obter o seno.                                                               |
+| Nome           | Descrição                                                                                                |
+| -------------- | -------------------------------------------------------------------------------------------------------- |
+| Float:value    | O ângulo a partir do qual obter o seno.                                                                  |
 | anglemode:mode | O [modo de ângulo](../resources/anglemodes) a ser usado, dependendo do valor inserido. (padrão: radiano) |
 
 ## Retornos
@@ -21,7 +21,7 @@ O seno do valor inserido.
 
 ## Exemplos
 
-```c
+```pawn
 GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
 {
     if (GetPlayerPos(playerid, x, y, z)) // esta função retorna 0 se o jogador não estiver conectado
@@ -37,11 +37,12 @@ GetPosInFrontOfPlayer(playerid, Float:distance, &Float:x, &Float:y, &Float:z)
     return 0; // retorne 0 se o jogador não estiver conectado
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-GTA/SA-MP usam graus para ângulos na maioria das circunstâncias, por exemplo [GetPlayerFacingAngle](GetPlayerFacingAngle). Portanto, é mais provável que você queira usar o modo de ângulo 'graus', não radianos. Observe também que os ângulos em GTA são no sentido anti-horário; 270° é Leste e 90° é Oeste. O Sul ainda é 180° e o Norte ainda é 0°/360°.
+- GTA/SA-MP usam **graus** para ângulos na maioria das circunstâncias, por exemplo [GetPlayerFacingAngle](GetPlayerFacingAngle). Portanto, é mais provável que você queira usar o modo de ângulo '**degrees**', _não_ radianos.
+- Observe também que os ângulos em GTA são no sentido anti-horário; 270° é Leste e 90° é Oeste. O Sul ainda é 180° e o Norte ainda é 0°/360°.
 
 :::
 

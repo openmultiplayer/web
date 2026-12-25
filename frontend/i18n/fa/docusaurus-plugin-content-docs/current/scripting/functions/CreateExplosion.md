@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: ایجاد انفجار در مختصات مشخص.
-tags: []
+tags: ["explosion"]
 ---
 
 ## توضیحات
@@ -19,11 +19,11 @@ tags: []
 
 ## مقادیر بازگشتی
 
-این تابع همیشه 1 را برمی‌گرداند، حتی زمانی که نوع انفجار و/یا مقادیر شعاع نامعتبر باشند.
+این تابع همیشه **1** را برمی‌گرداند، حتی زمانی که نوع انفجار و/یا مقادیر شعاع نامعتبر باشند.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // دریافت موقعیت بازیکن
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

@@ -2,6 +2,7 @@
 title: 提交貢獻
 sidebar_label: 提交貢獻
 description: 如何給SA-MP Wiki和open.mp的說明文件提交貢獻。
+tags: ["contributing", "documentation"]
 ---
 
 這份說明文件是開放給任何人參與修改的！你只需要有一個 [GitHub](https://github.com) 帳號和一些空閒時間。你甚至不需要學習使用 Git，你可以全部在網頁界面上進行！

@@ -22,7 +22,7 @@ tags: ["player", "menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Menu:teleportmenu;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

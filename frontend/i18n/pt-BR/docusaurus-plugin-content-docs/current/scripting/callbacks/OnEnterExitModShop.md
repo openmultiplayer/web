@@ -2,18 +2,18 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Esta callback é chamada quando o jogador entra ou sai de um modshop.
-tags: []
+tags: ["player"]
 ---
 
 ## Descrição
 
 Esta callback é chamada quando o jogador entra ou sai de um shop mod.
 
-| Nome       | Descrição                                                         |
-| ---------- | ----------------------------------------------------------------- |
-| playerid   | O ID do jogador que entrou/saiu do modshop                        |
-| enterexit  | 1 se o jogador entrou ou 0 se ele saiu                            |
-| interiorid | O ID do interior do modshop que o jogador entrou (ou 0 caso saia) |
+| Nome       | Descrição                                                                                                   |
+| ---------- | ----------------------------------------------------------------------------------------------------------- |
+| playerid   | O ID do jogador que entrou/saiu do modshop                                                                  |
+| enterexit  | **1** se o jogador entrou ou **0** se ele saiu                                                              |
+| interiorid | O [ID do interior](../resources/interiorids) do modshop que o jogador entrou (ou 0 caso saia) |
 
 ## Retornos
 
@@ -21,7 +21,7 @@ Esta callback é chamada quando o jogador entra ou sai de um shop mod.
 
 ## Exemplos
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Se enterexit é 0, isso significa que ele está saindo
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Bugs Conhecidos: Jogadores colidem quando entram no mesmo modshop.
+**Bugs Conhecidos:** Jogadores colidem quando entram no mesmo modshop.
 
 :::
 

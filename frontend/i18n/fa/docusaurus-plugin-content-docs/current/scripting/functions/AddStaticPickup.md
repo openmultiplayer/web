@@ -26,7 +26,7 @@ tags: ["pickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // یک pickup برای زره ایجاد کنید
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-این تابع ID pickup برنمی‌گرداند که بتوانید مثلاً در OnPlayerPickUpPickup استفاده کنید. اگر می‌خواهید ID ها اختصاص دهید از [CreatePickup](CreatePickup) استفاده کنید.
+این تابع ID pickup برنمی‌گرداند که بتوانید مثلاً در [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) استفاده کنید. اگر می‌خواهید ID ها اختصاص دهید از [CreatePickup](CreatePickup) استفاده کنید.
 
 :::
 

@@ -9,17 +9,17 @@ tags: ["sqlite"]
 
 Funkcija se koristi za otvaranje veze s datotekom baze podataka SQLite, koja se nalazi u folderu `/scriptfiles`.
 
-| Ime   | Deskripcija           |
-| ----- | --------------------- |
-| Ime[] | Ime datoteke databaze |
+| Ime    | Deskripcija           |
+| ------ | --------------------- |
+| name[] | Ime datoteke databaze |
 
 ## Returns
 
-Returna/vraća indeks (počinje sa 1) konekecije databaze.
+Returna/vraća indeks (**počinje sa 1**) konekecije databaze.
 
 ## Primjeri
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 // ...
@@ -63,12 +63,12 @@ public OnGameModeExit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
 - Stvorit će novu datoteku baze podataka SQLite, ako ne postoji datoteka baze podataka SQLite s istim imenom datoteke.
-- Zatvorite vezu SQLite baze podataka pomoću [db_close](db_close)!
+- **Zatvorite** vezu SQLite baze podataka pomoću [db_close](db_close)!
 
 :::
 

@@ -9,15 +9,15 @@ tags: ["textdraw"]
 
 Changes the text font.
 
-| Name | Description                                                                                                                                                                                                                                            |
-| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| text | The TextDraw to change                                                                                                                                                                                                                                 |
-| font | There are four font styles as shown below. Font value 4 specifies that this is a txd sprite; 5 specifies that this textdraw can display preview models. A font value greater than 5 does not display, and anything greater than 16 crashes the client. |
+| Name | Description                                                                                                                                                                                                                                                    |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| text | The TextDraw to change                                                                                                                                                                                                                                         |
+| font | There are four font styles as shown below. Font value **4** specifies that this is a txd sprite; **5** specifies that this textdraw can display preview models. A font value greater than 5 does not display, and anything greater than 16 crashes the client. |
 
-Available Styles:
+**Available Styles:**
 ![Available Styles](https://assets.open.mp/assets/images/textdraws/Textdraw_font_styles.png)
 
-Available Fonts:
+**Available Fonts:**
 ![Available Fonts](https://assets.open.mp/assets/images/textdraws/Textdraw_Fonts.png)
 
 ## ส่งคืน
@@ -26,18 +26,18 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextdraw;
 
 public OnGameModeInit()
 {
-    MyTextdraw= TextDrawCreate(320.0, 425.0, "This is an example textdraw");
+    MyTextdraw = TextDrawCreate(320.0, 425.0, "This is an example textdraw");
     TextDrawFont(MyTextdraw, 2);
     return 1;
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 

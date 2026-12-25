@@ -2,7 +2,7 @@
 title: GetServerVarAsBool
 sidebar_label: GetServerVarAsBool
 description: 获取服务器布尔型变量的值
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
@@ -25,20 +25,20 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 检测服务器query功能是否启用
     new queryEnabled = GetServerVarAsBool("query");
     if (!queryEnabled)
     {
-        print("警告：查询功能已禁用，服务器将不会显示在服务器列表中");
+        print("警告：查询功能已禁用，服务器将在服务器浏览器中显示为离线。");
     }
     return 1;
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::tip
 
@@ -49,4 +49,4 @@ public OnGameModeInit()
 ## 相关函数
 
 - [GetServerVarAsString](GetServerVarAsString): 以字符串形式获取服务器变量
-- [GetServerVarAsInt](GetServerVarAsInt): 以整型数值获取服务器变量
+- [GetServerVarAsInt](GetServerVarAsInt): 以整型获取服务器变量

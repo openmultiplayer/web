@@ -1,6 +1,7 @@
 ---
 id: bullethittypes
 title: Jenis Peluru yang Ditembakkan
+tags: ["weapon", "shooting"]
 ---
 
 :::info

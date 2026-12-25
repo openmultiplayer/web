@@ -1,7 +1,7 @@
 ---
 title: NPC_GetVehicleID
 sidebar_label: NPC_GetVehicleID
-description: "Obtém o veículo ID do veículo atual de um NPC."
+description: "Obtém o ID do veículo atual de um NPC."
 tags: ["npc", "vehicle"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["npc", "vehicle"]
 
 ## Descrição
 
-Obtém o veículo ID do veículo atual de um NPC.
+Obtém o ID do veículo atual de um NPC.
 
 | Nome  | Descrição   |
 | ----- | ----------- |
@@ -18,11 +18,11 @@ Obtém o veículo ID do veículo atual de um NPC.
 
 ## Retornos
 
-Devolve o veículo ID em que NPC está, ou INVALID_VEHICLE_ID se não estiver em nenhum veículo.
+Devolve o ID do veículo em que NPC está, ou INVALID_VEHICLE_ID se não estiver em nenhum veículo.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicleid", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna INVALID_VEHICLE_ID se o NPC não estiver em nenhum veículo
 

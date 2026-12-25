@@ -2,12 +2,12 @@
 title: SelectObject
 sidebar_label: SelectObject
 description: کرسر رو نمایش می‌ده و به بازیکن اجازه می‌ده که یه object انتخاب کنه.
-tags: []
+tags: ["player", "object"]
 ---
 
 ## توضیحات
 
-کرسر رو نمایش می‌ده و به بازیکن اجازه می‌ده که یه object انتخاب کنه. وقتی بازیکن object انتخاب کنه OnPlayerSelectObject صدا زده می‌شه.
+کرسر رو نمایش می‌ده و به بازیکن اجازه می‌ده که یه object انتخاب کنه. وقتی بازیکن object انتخاب کنه [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject) صدا زده می‌شه.
 
 | نام      | توضیحات                                   |
 | -------- | ----------------------------------------- |
@@ -19,7 +19,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/select", true))

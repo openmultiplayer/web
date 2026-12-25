@@ -1,6 +1,7 @@
 ---
 title: "Pickup-typen"
 sidebar_label: "Pickup-typen"
+tags: ["pickup"]
 ---
 
 ### Beschikbare typen

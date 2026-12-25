@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Ова повратна функција се активира када се гамемоде покрене.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Опис
@@ -17,7 +17,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode pokrenut!");
@@ -25,7 +25,7 @@ public OnGameModeInit()
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::tip
 

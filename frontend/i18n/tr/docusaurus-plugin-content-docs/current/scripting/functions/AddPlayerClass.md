@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Class seçimi sırasında yeni bir class oluşturur.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklama
@@ -25,13 +25,13 @@ Class seçimine yeni bir class ekler. Kullanıcılar seçtikleri classın skinle
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon, geri dönüş olarak oluşturulan classın ID bilgisini verecektir.
+Bu fonksiyon, geri dönüş olarak oluşturulan **classın ID** bilgisini verecektir.
 
-En fazla 320 class olabileceği için, en fazla olarak 319 dönüşünü verecektir.
+En fazla 320 class olabileceği için, en fazla olarak **319** dönüşünü verecektir.
 
 ## Örnekler
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Oyuncular CJ skiniyle (0) ya da  The Truth skiniyle (1) doğacaklar.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Bilmekte fayda var
 
 :::note
 

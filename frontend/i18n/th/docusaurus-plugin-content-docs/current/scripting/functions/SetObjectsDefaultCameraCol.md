@@ -2,7 +2,7 @@
 title: SetObjectsDefaultCameraCol
 sidebar_label: SetObjectsDefaultCameraCol
 description: Allows camera collisions with newly created objects to be disabled by default.
-tags: []
+tags: ["object", "camera"]
 ---
 
 :::warning
@@ -15,19 +15,19 @@ tags: []
 
 Allows camera collisions with newly created objects to be disabled by default.
 
-| Name    | Description                                                                                         |
-| ------- | --------------------------------------------------------------------------------------------------- |
-| disable | 1 to disable camera collisions for newly created objects and 0 to enable them (enabled by default). |
+| Name    | Description                                                                                                   |
+| ------- | ------------------------------------------------------------------------------------------------------------- |
+| disable | **1** to disable camera collisions for _newly created objects_ and **0** to enable them (enabled by default). |
 
 ## ส่งคืน
 
-Note
+**1**: The function was executed successfully.
 
-This function only affects the camera collision of objects created AFTER its use - it does not toggle existing objects' camera collisions.
+**0**: The function failed to execute.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Disable camera collision
@@ -58,7 +58,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

@@ -2,6 +2,7 @@
 title: Connection status
 sidebar_label: Connection status
 description: Connection status to be used with NetStats_ConnectionStatus.
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย

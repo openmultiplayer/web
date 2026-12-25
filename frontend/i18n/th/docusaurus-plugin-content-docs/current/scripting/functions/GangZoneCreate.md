@@ -9,12 +9,12 @@ tags: ["gangzone"]
 
 Create a gangzone (colored radar area).
 
-| Name | Description                                          |
-| ---- | ---------------------------------------------------- |
-| minx | The X coordinate for the west side of the gangzone.  |
-| miny | The Y coordinate for the south side of the gangzone. |
-| maxx | The X coordinate for the east side of the gangzone.  |
-| maxy | The Y coordinate for the north side of the gangzone. |
+| Name       | Description                                          |
+| ---------- | ---------------------------------------------------- |
+| Float:minx | The X coordinate for the west side of the gangzone.  |
+| Float:miny | The Y coordinate for the south side of the gangzone. |
+| Float:maxx | The X coordinate for the east side of the gangzone.  |
+| Float:maxy | The Y coordinate for the north side of the gangzone. |
 
 ## ส่งคืน
 
@@ -22,7 +22,7 @@ The ID of the created zone, returns -1 if not created
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gangzone;
 gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 ```
@@ -40,7 +40,7 @@ gangzone = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
                           MaxY
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 
@@ -50,7 +50,8 @@ This function merely CREATES the gangzone, you must use GangZoneShowForPlayer or
 
 :::warning
 
-There is a limit of 1024 gangzones. Putting the parameters in the wrong order results in glitchy behavior.
+- There is a limit of 1024 gangzones.
+- Putting the parameters in the wrong order results in glitchy behavior.
 
 :::
 

@@ -22,7 +22,7 @@ tags: ["string", "encryption"]
 
 ## مثال‌ها
 
-```c
+```pawn
 uuencode(encodedString, normalString, 45);
 ```
 

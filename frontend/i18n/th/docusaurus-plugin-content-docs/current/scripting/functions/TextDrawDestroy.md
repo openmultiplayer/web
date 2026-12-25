@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:textdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

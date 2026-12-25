@@ -2,18 +2,18 @@
 title: RedirectDownload
 sidebar_label: RedirectDownload
 description: Preusmjerite preuzimanje prilagođenog AddCharModel ili AddSimpleModel uređaja na određenu HTTP web stranicu.
-tags: []
+tags: ["custom model", "custom skin", "simple model"]
 ---
 
 :::warning
 
-This function was added in SA-MP 0.3.DL R1 and neće raditi u ranijim verzijama!
+Ova funkcija je dodana u SA-MP 0.3.DL R1 i ne radi u nižim verzijama!
 
 :::
 
 ## Deskripcija
 
-Preusmjerite preuzimanje prilagođenog AddCharModel ili AddSimpleModel uređaja na određenu HTTP web stranicu.
+Preusmjerite preuzimanje prilagođenog [AddCharModel](AddCharModel) ili [AddSimpleModel](AddSimpleModel) uređaja na određenu HTTP web stranicu.
 
 ## Parameters
 
@@ -24,12 +24,12 @@ Preusmjerite preuzimanje prilagođenog AddCharModel ili AddSimpleModel uređaja 
 
 ## Return Values
 
-- 1: Funkcija uspješno izvršena.
-- 0: Funkcija neuspješno izvršena.
+- **1**: Funkcija uspješno izvršena.
+- **0**: Funkcija neuspješno izvršena.
 
 ## Primjer upotrebe iz dl_redirect filterskripte
 
-```c
+```pawn
 new baseurl[] = "https://assets.open.mp";
 
 public OnPlayerRequestDownload(playerid, type, crc)

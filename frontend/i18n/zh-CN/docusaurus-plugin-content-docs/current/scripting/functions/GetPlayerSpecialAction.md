@@ -2,12 +2,12 @@
 title: GetPlayerSpecialAction
 sidebar_label: GetPlayerSpecialAction
 description: 获取玩家当前的特殊动作状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-获取玩家当前激活的特殊动作状态
+获取玩家当前激活的[特殊动作](../resources/specialactions)状态
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -19,7 +19,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // 检测玩家是否使用喷气背包并封禁
@@ -36,6 +36,6 @@ public OnPlayerUpdate(playerid)
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): 设置玩家特殊动作
 - [GetPlayerState](GetPlayerState): 获取玩家当前状态
 
-## 扩展资源
+## 相关资源
 
 - [特殊动作 ID 列表](../resources/specialactions)

@@ -15,19 +15,19 @@ tags: ["player", "administration"]
 
 ## مقادیر برگشتی
 
-این تابع همیشه 1 برمی‌گردونه، حتی اگه اجرای تابع موفق نباشه (بازیکن مشخص شده وجود نداره).
+این تابع همیشه **1** برمی‌گردونه، حتی اگه اجرای تابع موفق نباشه (بازیکن مشخص شده وجود نداره).
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-هر کاری که مستقیماً قبل از Kick() انجام بشه (مثل فرستادن پیام با [SendClientMessage](SendClientMessage)) به بازیکن نمی‌رسه. باید از timer استفاده کرد تا kick رو تاخیر بندازه.
+هر کاری که مستقیماً قبل از Kick انجام بشه (مثل فرستادن پیام با [SendClientMessage](SendClientMessage)) به بازیکن نمی‌رسه. باید از timer استفاده کرد تا kick رو تاخیر بندازه.
 
 :::
 
 ## مثال‌ها
 
-```c
+```pawn
 // In order to display a message (eg. reason) for the player before the connection is closed
 // you have to use a timer to create a delay. This delay only needs to be a few milliseconds long,
 // but this example uses a full second just to be on the safe side.

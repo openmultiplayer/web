@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## Deskripcija
 
-Prilagođava boju pozadine područja za textdraw (obris / sjena - NE box. Za boju boxa, pogledajte TextDrawBoxColor).
+Prilagođava boju pozadine područja za textdraw (obris / sjena - NE box. Za boju boxa, pogledajte [TextDrawBoxColor](TextDrawBoxColor)).
 
 | Ime   | Deskripcija                              |
 | ----- | ---------------------------------------- |
@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: gMyTextdraw;
 
 public OnGameModeInit()
@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

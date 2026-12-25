@@ -2,7 +2,7 @@
 title: floatdiv
 sidebar_label: floatdiv
 description: Divide one float by another one.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ The quotient of the two given floats.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 8.05, Float:Number2 = 3.5; //Declares two floats, Number1 (8.05) and Number2 (3.5)

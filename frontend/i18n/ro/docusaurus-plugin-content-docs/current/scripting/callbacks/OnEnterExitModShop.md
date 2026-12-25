@@ -2,7 +2,7 @@
 title: OnEnterExitModShop
 sidebar_label: OnEnterExitModShop
 description: Acest callback este apelat atunci când un jucâtor intră sau iese dintr-un mod shop.
-tags: []
+tags: ["player"]
 ---
 
 ## Descriere
@@ -12,7 +12,7 @@ Acest callback este apelat când un jucâtor intră sau iese dintr-un mod shop.
 | Nume       | Descriere                                                             |
 | ---------- | --------------------------------------------------------------------- |
 | playerid   | ID-ul jucătorului care a intrat sau a ieșit din modshop               |
-| enterexit  | 1 dacă jucătorul a intrat sau 0 dacă a ieșit                          |
+| enterexit  | **1** dacă jucătorul a intrat sau **0** dacă a ieșit                  |
 | interiorid | ID-ul interiorului modshop-ului dacă playerul intră (sau 0 dacă iese) |
 
 ## Returnări
@@ -21,7 +21,7 @@ Mereu este apelat primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnEnterExitModShop(playerid, enterexit, interiorid)
 {
     if (enterexit == 0) // Dacă enterexit e 0, atunci înseamnă că jucătorul iese
@@ -33,11 +33,11 @@ public OnEnterExitModShop(playerid, enterexit, interiorid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 
-Bug-uri cunoscute: Jucătorii se lovesc înte ei când intră în același mod shop.
+**Bug-uri cunoscute:** Jucătorii se lovesc înte ei când intră în același mod shop.
 
 :::
 

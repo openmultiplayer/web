@@ -2,7 +2,7 @@
 title: OnActorStreamIn
 sidebar_label: OnActorStreamIn
 description: This callback is called when an actor streams in by a player's client.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -22,7 +22,7 @@ Lagi itong na tatawag una sa mga filterscript.
 
 ## Mga Halimbawa
 
-```c
+```pawn
 public OnActorStreamIn(actorid, forplayerid)
 {
     new string[40];
@@ -32,7 +32,7 @@ public OnActorStreamIn(actorid, forplayerid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 <NoteNPCCallbacks />
 

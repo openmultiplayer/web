@@ -25,7 +25,7 @@ Retorna `true` se a posição foi recuperada com sucesso, caso contrário, `fals
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpos", true))
@@ -46,11 +46,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- Todos os parâmetros de coordenadas são passados por referência e serão modificados.
+Todos os parâmetros de coordenadas são passados por referência e serão modificados.
 
 :::
 

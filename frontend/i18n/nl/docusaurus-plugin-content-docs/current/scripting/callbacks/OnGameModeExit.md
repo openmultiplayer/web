@@ -2,7 +2,7 @@
 title: OnGameModeExit
 sidebar_label: OnGameModeExit
 description: Deze callback wordt aangeroepen wanneer een gamemode eindigt via 'gmx', server shutdown, of GameModeExit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Beschrijving
@@ -17,7 +17,7 @@ Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnGameModeExit()
 {
     print("Gamemode ended.");
@@ -25,11 +25,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::tip
 
-Deze functie kan ook gebruikt worden in een filterscript om te detecteren of de gamemode verandert met RCON commands zoals changemode of gmx, omdat het veranderen van de gamemode een filterscript niet herlaadt.
+Deze functie kan ook gebruikt worden in een filterscript om te detecteren of de gamemode verandert met [RCON commands](../../server/ControllingServer#rcon-commands) zoals changemode of gmx, omdat het veranderen van de gamemode een filterscript niet herlaadt.
 
 :::
 

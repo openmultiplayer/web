@@ -9,19 +9,19 @@ tags: ["textdraw"]
 
 Prikazuje textdraw svim igračima.
 
-| Ime  | Deskripcija                                                     |
-| ---- | --------------------------------------------------------------- |
-| text | ID textdrawa za prikazati. Returnovan/vraćen od TextDrawCreate. |
+| Ime  | Deskripcija                                                                       |
+| ---- | --------------------------------------------------------------------------------- |
+| text | ID textdrawa za prikazati. Returnovan/vraćen od [TextDrawCreate](TextDrawCreate). |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeni textdraw ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni textdraw ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new Text: textId = TextDrawCreate(100.0, 100.0, "Zdravo!");
 TextDrawShowForAll(textId);
 ```

@@ -9,10 +9,10 @@ tags: ["vehicle"]
 
 Set a vehicle's health. When a vehicle's health decreases the engine will produce smoke, and finally fire when it decreases to less than 250 (25%).
 
-| Name         | Description                                 |
-| ------------ | ------------------------------------------- |
-| vehicleid    | The ID of the vehicle to set the health of. |
-| Float:health | The health, given as a float value.         |
+| Name         | Description                                                       |
+| ------------ | ----------------------------------------------------------------- |
+| vehicleid    | The ID of the vehicle to set the health of.                       |
+| Float:health | The [health](../resources/vehiclehealth), given as a float value. |
 
 ## Returns
 
@@ -22,7 +22,7 @@ Set a vehicle's health. When a vehicle's health decreases the engine will produc
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp("/fixengine", cmdtext, true) == 0)
@@ -38,11 +38,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-Full vehicle health is 1000. Higher values are possible. For more information on health values, see [this](../resources/vehiclehealth) page.
+Full vehicle health is **1000**. Higher values are possible. For more information on health values, see [this](../resources/vehiclehealth) page.
 
 :::
 

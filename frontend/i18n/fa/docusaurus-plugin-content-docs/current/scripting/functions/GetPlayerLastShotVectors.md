@@ -29,7 +29,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/lastshot", true) == 0)
@@ -48,11 +48,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-- این تابع فقط زمانی کار می‌کند که lag compensation فعال باشد.
+- این تابع فقط زمانی کار می‌کند که [lag compensation](../../server/LagCompensation) **فعال** باشد.
 - اگر بازیکن به چیزی برخورد نکرده باشد، موقعیت‌های برخورد 0 خواهند بود. این یعنی شما نمی‌توانید فاصله طی شده گلوله در هوای آزاد را محاسبه کنید.
 
 :::

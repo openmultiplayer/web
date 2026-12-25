@@ -19,7 +19,7 @@ Checks if the given objectid is moving.
 
 ## Examples
 
-```c
+```pawn
 new gAirportGate;
 
 public OnGameModeInit()

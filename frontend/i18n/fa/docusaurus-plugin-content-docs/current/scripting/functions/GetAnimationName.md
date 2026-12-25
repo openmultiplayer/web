@@ -2,7 +2,7 @@
 title: GetAnimationName
 sidebar_label: GetAnimationName
 description: کتابخونه/اسم انیمیشن رو برای index مشخص شده می‌گیره.
-tags: []
+tags: ["animation"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
@@ -11,13 +11,13 @@ tags: []
 
 کتابخونه/اسم انیمیشن رو برای index مشخص شده می‌گیره.
 
-| اسم                              | توضیح                                                         |
-| -------------------------------- | ------------------------------------------------------------- |
-| index                            | index انیمیشن، که با GetPlayerAnimationIndex برگشت داده میشه. |
-| animationLibrary[]               | متغیر string که کتابخونه انیمیشن رو ذخیره می‌کنه.             |
-| len1 = sizeof (animationLibrary) | اندازه string که کتابخونه انیمیشن رو ذخیره می‌کنه.            |
-| animationName[]                  | متغیر string که اسم انیمیشن رو ذخیره می‌کنه.                  |
-| len2 = sizeof (animationName)    | اندازه string که اسم انیمیشن رو ذخیره می‌کنه.                 |
+| اسم                              | توضیح                                                                                    |
+| -------------------------------- | ---------------------------------------------------------------------------------------- |
+| index                            | index انیمیشن، که با [GetPlayerAnimationIndex](GetPlayerAnimationIndex) برگشت داده میشه. |
+| animationLibrary[]               | متغیر string که کتابخونه انیمیشن رو ذخیره می‌کنه.                                         |
+| len1 = sizeof (animationLibrary) | اندازه string که کتابخونه انیمیشن رو ذخیره می‌کنه.                                        |
+| animationName[]                  | متغیر string که اسم انیمیشن رو ذخیره می‌کنه.                                              |
+| len2 = sizeof (animationName)    | اندازه string که اسم انیمیشن رو ذخیره می‌کنه.                                             |
 
 ## مقادیر برگشتی
 
@@ -27,7 +27,7 @@ tags: []
 
 </div>
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     if (GetPlayerAnimationIndex(playerid))

@@ -21,7 +21,7 @@ Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje 0 ovdje blokirati os
 
 ## Primjeri
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -31,11 +31,12 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Ovaj callback nije pozvan od strane `ChangeVehiclePaintjob`. Možete koristiti `OnVehicleChangePaintjob` iz vSync-a u slučaju da znate kada igrač kupi paintjob.
+- Ovaj callback nije pozvan od strane [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob).
+- Možete koristiti OnVehicleChangePaintjob iz [vSync](https://github.com/Vasily-X/vSync)-a u slučaju da znate kada igrač **kupi** paintjob.
 
 :::
 

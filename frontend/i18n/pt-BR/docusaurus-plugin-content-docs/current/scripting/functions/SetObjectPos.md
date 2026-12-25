@@ -8,14 +8,14 @@ tags: ["object"]
 
 ## Descrição
 
-Alterar a posição de um objeto.
+Alterar a posição de um [objeto](CreateObject).
 
-| Nome | Descrição |
-| -------- | ---------------------------------------------------------------------- |
-| objectid | O ID do objeto cuja posição será definida. Retornado por CreateObject. |
-| Float:x | A coordenada X na qual posicionar o objeto.                            |
-| Float:y | A coordenada Y na qual posicionar o objeto.                            |
-| Float:z | A coordenada Z na qual posicionar o objeto.                            |
+| Nome     | Descrição                                                                              |
+| -------- | -------------------------------------------------------------------------------------- |
+| objectid | O ID do objeto cuja posição será definida. Retornado por [CreateObject](CreateObject). |
+| Float:x  | A coordenada X na qual posicionar o objeto.                                            |
+| Float:y  | A coordenada Y na qual posicionar o objeto.                                            |
+| Float:z  | A coordenada Z na qual posicionar o objeto.                                            |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Esta função sempre retorna **true**, mesmo que o objeto especificado não exis
 
 ## Exemplos
 
-```c
+```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
 ## Funções Relacionadas

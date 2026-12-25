@@ -21,7 +21,7 @@ Returns the current path point index the NPC is moving towards.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     // The commands to create paths and to create points on paths
@@ -84,7 +84,7 @@ public CheckPathProgress(playerid)
 
 ```
 
-## Notes
+## Good to know
 
 - Returns -1 if the NPC is not following a path
 - This indicates the point the NPC is currently moving towards

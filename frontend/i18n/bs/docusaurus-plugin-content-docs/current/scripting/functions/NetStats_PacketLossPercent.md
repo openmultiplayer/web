@@ -2,7 +2,7 @@
 title: NetStats_PacketLossPercent
 sidebar_label: NetStats_PacketLossPercent
 description: Dobija procenat gubitka paketa (packet loss) igrača.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -15,12 +15,12 @@ Dobija procenat gubitka paketa (packet loss) igrača. Gubitak paketa znači da s
 
 ## Returns
 
-Procenat gubitka paketa kao float. 0 ako igrač nije povezan.
+Procenat gubitka paketa kao float. **0** ako igrač nije povezan.
 
 ## Primjeri
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/packetloss"))
     {
@@ -32,7 +32,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

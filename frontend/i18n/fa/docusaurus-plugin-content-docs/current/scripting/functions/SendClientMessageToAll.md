@@ -2,29 +2,29 @@
 title: SendClientMessageToAll
 sidebar_label: SendClientMessageToAll
 description: یک پیام را برای همه بازیکن ها نشان میدهد.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
 ## توضیحات
 
-یک پیام را برای همه بازیکن ها نشان میدهد. این معادل چند نفره SendClientMessage است.
+یک پیام را برای همه بازیکن ها نشان میدهد. این معادل چند نفره [SendClientMessage](SendClientMessage) است.
 
-| Name            | Description                                     |
-| --------------- | ----------------------------------------------- |
-| color           | رنگ پیام (0xRRGGBBAA Hex format).               |
-| const message[] | متنی که نمایش داده می شود (حداکثر 144 کاراکتر). |
+| Name            | Description                                         |
+| --------------- | --------------------------------------------------- |
+| color           | رنگ پیام (0xRRGGBBAA Hex format).                   |
+| const message[] | متنی که نمایش داده می شود **(حداکثر 144 کاراکتر)**. |
 
 ## مقادیر بازگشتی
 
-این تابع همیشه true را بررمی گرداند. (1).
+این تابع همیشه **true** را بررمی گرداند. (**1**).
 
 ## مثال ها
 
 </div>
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/helloworld", true) == 0)
@@ -39,7 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته ها
+## خوب است بدانید
 
 :::warning
 

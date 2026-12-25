@@ -1,6 +1,7 @@
 ---
 title: Problemas Comunes
 sidebar_label: Problemas Comunes
+tags: ["server", "troubleshooting"]
 ---
 
 ## El servidor se bloquea instantáneamente al iniciarse

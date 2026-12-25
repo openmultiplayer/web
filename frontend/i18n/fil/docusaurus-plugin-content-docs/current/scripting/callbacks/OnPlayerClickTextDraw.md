@@ -25,21 +25,21 @@ Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay iblobloc
 
 ## Mga Halimbawa
 
-```c
+```pawn
 new Text:gTextDraw;
 
 public OnGameModeInit()
 {
     // Paggawa ng textdraw
     gTextDraw = TextDrawCreate(10.000000, 141.000000, "MyTextDraw");
-    TextDrawTextSize(gTextDraw,60.000000, 20.000000);
-    TextDrawAlignment(gTextDraw,0);
-    TextDrawBackgroundColor(gTextDraw,0x000000ff);
-    TextDrawFont(gTextDraw,1);
-    TextDrawLetterSize(gTextDraw,0.250000, 1.000000);
-    TextDrawColor(gTextDraw,0xffffffff);
-    TextDrawSetProportional(gTextDraw,1);
-    TextDrawSetShadow(gTextDraw,1);
+    TextDrawTextSize(gTextDraw, 60.000000, 20.000000);
+    TextDrawAlignment(gTextDraw, 0);
+    TextDrawBackgroundColor(gTextDraw, 0x000000ff);
+    TextDrawFont(gTextDraw, 1);
+    TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
+    TextDrawColor(gTextDraw, 0xffffffff);
+    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetShadow(gTextDraw, 1);
     TextDrawSetSelectable(gTextDraw, 1);
     return 1;
 }
@@ -66,11 +66,12 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 }
 ```
 
-## Mga Dapat Unawain
+## Mabuting malaman
 
 :::warning
 
-Ang napipindot na area ay na dedefine sa TextDrawTextSize. Ang x at y na parameter ay napapass sa function na iyon at hindi eto pwedeng maging zero o negative. Wag gamitin ang CancelSelectTextdraw ng hindi alam ang gagawin o walang pasubali sa callback. Magreresulta ito sa infinite na loop.
+- Ang napipindot na area ay na dedefine sa TextDrawTextSize. Ang x at y na parameter ay napapass sa function na iyon at hindi eto pwedeng maging zero o negative.
+- Wag gamitin ang [CancelSelectTextdraw](../functions/CancelSelectTextDraw) ng hindi alam ang gagawin o walang pasubali sa callback. Magreresulta ito sa infinite na loop.
 
 :::
 

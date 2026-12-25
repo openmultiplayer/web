@@ -19,15 +19,15 @@ This callback is called when a vehicle's siren is toggled.
 
 ## Returns
 
-1 - Will prevent gamemode from receiving this callback.
+**1** - Will prevent gamemode from receiving this callback.
 
-0 - Indicates that this callback will be passed to the gamemode.
+**0** - Indicates that this callback will be passed to the gamemode.
 
 It is always called first in filterscripts.
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 {
     if (newstate)
@@ -42,7 +42,7 @@ public OnVehicleSirenStateChange(playerid, vehicleid, newstate)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

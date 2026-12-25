@@ -30,7 +30,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Get the damage status of all the components
@@ -51,7 +51,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## نکته‌ها
+## خوب است بدانید
 
 :::note
 

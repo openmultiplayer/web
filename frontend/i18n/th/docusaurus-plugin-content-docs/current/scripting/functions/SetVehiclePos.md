@@ -18,19 +18,19 @@ Set a vehicle's position
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The vehicle specified does not exist.
+**0**: The function failed to execute. The vehicle specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Put the player's vehicle at the coordinates 0, 0, 3 (center of SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0, 0, 3);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

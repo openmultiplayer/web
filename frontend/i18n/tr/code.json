@@ -2,35 +2,11 @@
   "feature.fullyBackwardsCompatible.title": {
     "message": "Mevcut scriptler ve istemcilerle tamamen geriye dönük uyumlu"
   },
-  "feature.fullyBackwardsCompatible.description": {
-    "message": "Elinde eski bir AMX mi var? Hiçbir ayar gerektirmeden open.mp sunucusunda çalıştır ve SA:MP istemcisiyle arkadaşlarına katıl. Kodunu geliştirmek istediğinde dokümantasyonumuza göz at."
-  },
   "feature.fullyBackwardsCompatible.linkText": {
     "message": "Başlangıç Rehberi"
   },
-  "feature.newScriptingSystem.title": {
-    "message": "Yeni ve geliştirilmiş script sistemi"
-  },
-  "feature.newScriptingSystem.description": {
-    "message": "open.mp mevcut tüm SA-MP scriptleri ve eklentilerini destekler. Ayrıca daha iyi modlar yazmak için modern ve güncel bir API sunar. Veri yapıları, asenkron I/O rutinleri ve daha fazlası!"
-  },
-  "feature.newScriptingSystem.linkText": {
-    "message": "Daha Fazla Bilgi Edin"
-  },
-  "feature.developerFriendly.title": {
-    "message": "Geliştirici dostu"
-  },
-  "feature.developerFriendly.description": {
-    "message": "open.mp'yi geliştirici deneyimini düşünerek yazıyoruz. Bu, tutarlı bir API, güncel dokümantasyon, yardımcı bir topluluk ve tamamen açık kaynak kod demek! Katkılar her zaman memnuniyetle karşılanır."
-  },
-  "feature.developerFriendly.linkText": {
-    "message": "Katkıda Bulun"
-  },
   "feature.scriptingSystem.title": {
     "message": "Yeni ve geliştirilmiş script sistemi"
-  },
-  "feature.scriptingSystem.description": {
-    "message": "Pawn ile devam ettik, ancak kodunuzu daha sağlam hale getiren yeni bir derleyici ve sunucu ile istemciyi yönetmek için daha fazla fonksiyon ekledik."
   },
   "feature.scriptingSystem.linkText": {
     "message": "Yenilikleri öğrenin"
@@ -38,17 +14,11 @@
   "feature.communityDevelopment.title": {
     "message": "Topluluk odaklı geliştirme"
   },
-  "feature.communityDevelopment.description": {
-    "message": "Sunucu tamamen açık kaynak ve büyük küçük tüm katkılara açığız. Bir sonraki sürümü yazmaya yardım edebilir veya bulduğunuz sorunları bildirebilirsiniz. Mükemmel kod için uğraşsak da hatalar olabilir, geri bildiriminiz değerli."
-  },
   "feature.communityDevelopment.linkText": {
     "message": "GitHub organizasyonunu ziyaret et"
   },
   "feature.cppApi.title": {
     "message": "Genişletilebilir C++ API"
-  },
-  "feature.cppApi.description": {
-    "message": "Pawn'da bulunan tüm sunucu özelliklerine ve C++ kütüphaneleri ile framework evrenine erişim sağlayın. Ustalaştıktan sonra GitHub'daki açık katkı sürecimizle sunucuyu geliştirmeye yardımcı olabilirsiniz."
   },
   "feature.cppApi.linkText": {
     "message": "SDK deposunu incele"
@@ -67,12 +37,6 @@
   },
   "partners.note": {
     "message": "Not: Ortaklık programı başvurusu, söz verildiği üzere geçici olarak kapatılmıştır. Daha önce slot ayırtmış sunucular hâlâ katılabilir, ancak şu anda yeni başvuruları kabul etmiyoruz. Sorularınız olursa Discord sunucumuzda sormaktan çekinmeyin. Fakat eğer sorunuz listeye eklenmenin yeni yolları ile ilgiliyse, şu anda böyle bir planımız bulunmamaktadır."
-  },
-  "announcement.title": {
-    "message": "open.mp sunucu dosyalarının ve başlatıcısının yeni sürümü çıktı!"
-  },
-  "announcement.link": {
-    "message": "Daha fazlasını burada oku"
   },
   "theme.ErrorPageContent.title": {
     "message": "Bu sayfa çöktü.",
@@ -141,54 +105,6 @@
   "theme.tags.tagsPageTitle": {
     "message": "Etiketler",
     "description": "The title of the tag list page"
-  },
-  "announcement.serverVersion": {
-    "message": "{version} sürümüne sahip open.mp birçok hata düzeltmesi, performans artışı ve yeni özelliklerle çıktı!"
-  },
-  "announcement.serverReleaseSummary": {
-    "message": "Bu sunucu sürümü NPC araç kontrolleri ekler, NPC araç hareketini iyileştirir ve ağ ile betik sorunlarını giderir."
-  },
-  "announcement.changelog": {
-    "message": "Sunucu değişiklik günlüğü"
-  },
-  "announcement.download": {
-    "message": "Sunucuyu indir"
-  },
-  "announcement.launcherUpdate": {
-    "message": "Başlatıcı güncellendi!"
-  },
-  "announcement.launcherReleaseSummary": {
-    "message": "Launcher, oyun içi katmanı, grafik modları desteğini ve bağlantı kararlılığını iyileştirir."
-  },
-  "announcement.launcherReleaseTitle": {
-    "message": "open.mp Launcher {version} kullanıma sunuldu!"
-  },
-  "announcement.serverReleaseTitle": {
-    "message": "open.mp sunucusunun {version} sürümü çıktı!"
-  },
-  "announcement.bothReleaseTitle": {
-    "message": "Yeni sürümler çıktı: open.mp sunucusu {serverVersion} ve Launcher {launcherVersion}!"
-  },
-  "announcement.seeWhatsNew": {
-    "message": "Launcher yenilikleri"
-  },
-  "announcement.dismiss": {
-    "message": "Bu mesajı kapat"
-  },
-  "homepage.heroDescription": {
-    "message": "Grand Theft Auto: San Andreas için, {samp} ile {compatibility}, yepyeni bir çok oyunculu mod."
-  },
-  "homepage.heroDescription.compatibility": {
-    "message": "tamamen geriye dönük uyumlu"
-  },
-  "homepage.downloadLauncher": {
-    "message": "Başlatıcıyı İndir 🎮"
-  },
-  "homepage.downloadServer": {
-    "message": "Sunucu Dosyalarını İndir 🖥️"
-  },
-  "homepage.documentation": {
-    "message": "Dokümantasyon 📜"
   },
   "animations.title": {
     "message": "open.mp Animasyon Görüntüleyici"
@@ -259,17 +175,8 @@
   "serverInfo.backToServers": {
     "message": "← Sunuculara Geri Dön"
   },
-  "serverInfo.quickJoin": {
-    "message": "Hızlı Katıl"
-  },
-  "serverInfo.noDescription": {
-    "message": "Bu sunucunun açıklaması yok"
-  },
-  "serverInfo.playersOnline": {
-    "message": "Çevrimiçi oyuncular"
-  },
-  "serverInfo.modVersion": {
-    "message": "Mod sürümü"
+  "serverInfo.backToPartners": {
+    "message": "← İş Ortağı Sunuculara Dön"
   },
   "serverInfo.language": {
     "message": "Dil"
@@ -283,70 +190,1261 @@
   "serverInfo.lastUpdated": {
     "message": "{time} önce güncellendi"
   },
-  "theme.footer.title.Documentations": {
-    "message": "Dokümantasyon"
+  "serverInfo.notFound": {
+    "message": "Bu sunucu bulunamadı. Çevrimdışı olabilir veya artık listelenmiyor olabilir."
   },
-  "theme.footer.title.Community": {
-    "message": "Topluluk"
+  "serverInfo.copied": {
+    "message": "Kopyalandı",
+    "description": "Copied server address state"
   },
-  "theme.footer.title.More": {
-    "message": "Daha Fazla"
+  "serverInfo.copy": {
+    "message": "Kopyala",
+    "description": "Copy server address state"
   },
-  "theme.footer.link.Introduction": {
-    "message": "Giriş"
+  "serverInfo.gameMode": {
+    "message": "Oyun Modu",
+    "description": "Game mode label"
   },
-  "theme.footer.link.open.mp Migration": {
-    "message": "open.mp Geçişi"
+  "toast.close": {
+    "message": "Bildirimi kapat",
+    "description": "Accessible label for closing a toast notification"
   },
-  "theme.footer.link.Discord": {
-    "message": "Discord"
+  "animations.layoutTitle": {
+    "message": "Animasyonlar",
+    "description": "Animations page browser title"
   },
-  "theme.footer.link.GitHub": {
-    "message": "GitHub"
+  "animations.layoutDescription": {
+    "message": "Video önizlemeli etkileşimli open.mp (SA-MP) animasyon görüntüleyici",
+    "description": "Animations page meta description"
   },
-  "theme.footer.link.Donate": {
-    "message": "Bağış Yap"
+  "animations.videoUnavailable": {
+    "message": "Video mevcut değil",
+    "description": "Fallback message when an animation video fails to load"
   },
-  "theme.footer.link.YouTube": {
-    "message": "YouTube"
+  "animations.code.forPlayers": {
+    "message": "// Oyuncular için",
+    "description": "Comment in animation usage example for player animations"
   },
-  "theme.footer.link.X": {
-    "message": "X"
+  "animations.code.forActors": {
+    "message": "// Aktörler için",
+    "description": "Comment in animation usage example for actor animations"
   },
-  "theme.footer.link.Servers": {
-    "message": "Sunucular"
+  "homepage.layoutDescription": {
+    "message": "Grand Theft Auto: San Andreas için San Andreas Multiplayer ile tamamen geriye dönük uyumlu bir çok oyunculu mod",
+    "description": "Homepage meta description"
   },
-  "theme.footer.link.Blog": {
-    "message": "Blog"
+  "partners.note.dismissAria": {
+    "message": "Ortaklık notunu kapat",
+    "description": "Accessible label for dismissing the partner note"
   },
-  "theme.footer.link.Animations": {
-    "message": "Animasyonlar"
+  "partners.page.title": {
+    "message": "Partner Sunucular",
+    "description": "Partner servers page title"
   },
-  "theme.footer.link.UID Generator": {
-    "message": "UID Oluşturucu"
+  "partners.page.description": {
+    "message": "open.mp veya SA-MP kullanan San Andreas sunucularının listesi",
+    "description": "Partner servers page description"
   },
-  "theme.footer.link.SA-MP": {
-    "message": "SA-MP"
+  "uid.toast.copiedTitle": {
+    "message": "Kopyalandı",
+    "description": "UID copy success toast title"
   },
-  "theme.footer.copyright": {
-    "message": "Telif Hakkı © {year} open.mp. Docusaurus ile yapıldı."
+  "uid.toast.copiedMessage": {
+    "message": "UID makrosu panoya kopyalandı.",
+    "description": "UID copy success toast message"
   },
-  "navbar.item.Docs": {
-    "message": "Dokümantasyon"
+  "uid.page.title": {
+    "message": "UID Oluşturucu",
+    "description": "UID generator page title"
   },
-  "navbar.item.Blog": {
-    "message": "Blog"
+  "uid.page.description": {
+    "message": "IComponent veya IExtension benzersiz tanımlayıcılarında kullanmak için UID oluşturun",
+    "description": "UID generator page description"
   },
-  "navbar.item.Forums": {
-    "message": "Forumlar"
+  "launcherSim.join.connect": {
+    "message": "Bağlan",
+    "description": "Launcher connect button"
   },
-  "navbar.item.Servers": {
-    "message": "Sunucular"
+  "launcherSim.join.bannerText": {
+    "message": "Sunucunuz",
+    "description": "Sample server banner text"
   },
-  "navbar.item.Partners": {
-    "message": "Partnerler"
+  "launcherSim.join.server": {
+    "message": "Sunucu",
+    "description": "Launcher preview join dialog"
   },
-  "navbar.item.Donate": {
-    "message": "Bağış Yap"
+  "launcherSim.join.address": {
+    "message": "Adres",
+    "description": "Launcher preview join dialog"
+  },
+  "launcherSim.column.players": {
+    "message": "Oyuncular",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.join.nickname": {
+    "message": "Takma Ad",
+    "description": "Launcher join dialog nickname label"
+  },
+  "launcherSim.join.version": {
+    "message": "SA-MP Sürümü",
+    "description": "Launcher join dialog SA-MP version label"
+  },
+  "launcherSim.tab.favorites": {
+    "message": "Favoriler",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.internet": {
+    "message": "İnternet",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.partners": {
+    "message": "Partnerler",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.tab.recent": {
+    "message": "Son Katılınanlar",
+    "description": "Launcher preview tab"
+  },
+  "launcherSim.nicknamePlaceholder": {
+    "message": "Takma ad...",
+    "description": "Launcher preview nickname placeholder"
+  },
+  "launcherSim.searchPlaceholder": {
+    "message": "Sunucu adı/modu ara",
+    "description": "Launcher preview search placeholder"
+  },
+  "launcherSim.column.name": {
+    "message": "İsim",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.ping": {
+    "message": "Ping",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.mode": {
+    "message": "Mod",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.menu.connect": {
+    "message": "Bağlan",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.addToFavorites": {
+    "message": "Favorilere Ekle",
+    "description": "Launcher preview button"
+  },
+  "launcherSim.menu.copy": {
+    "message": "Sunucu Bilgisini Kopyala",
+    "description": "Launcher preview: context menu"
+  },
+  "launcherSim.column.rule": {
+    "message": "Kural",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.value": {
+    "message": "Değer",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.filter.title": {
+    "message": "Filtreler:",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.omp": {
+    "message": "Yalnızca open.mp sunucuları",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.nonEmpty": {
+    "message": "Boş Olmayan Sunucular",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.unpassworded": {
+    "message": "Şifresiz Sunucular",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.filter.language": {
+    "message": "Dil:",
+    "description": "Launcher preview: filter panel"
+  },
+  "launcherSim.notification.favorited": {
+    "message": "Favorilere Eklendi!",
+    "description": "Launcher preview: notification"
+  },
+  "launcherSim.ariaLabel": {
+    "message": "Örnek sunucu listesini gösteren open.mp başlatıcısı",
+    "description": "Accessible label for the launcher picture"
+  },
+  "launcherSim.column.player": {
+    "message": "Oyuncu",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.column.score": {
+    "message": "Skor",
+    "description": "Launcher preview column"
+  },
+  "launcherSim.copy": {
+    "message": "KOPYALA",
+    "description": "Launcher preview: copy address"
+  },
+  "servers.add.successMessage": {
+    "message": "{serverName} bekleme listemize eklendi. En fazla 48 saat içinde listede görünmezse bize Discord üzerinden ulaşabilirsiniz!",
+    "description": "Toast message shown after submitting a server to the pending list"
+  },
+  "servers.add.successTitle": {
+    "message": "Sunucu Gönderildi!",
+    "description": "Toast title shown after a server submission succeeds"
+  },
+  "servers.add.failureMessage": {
+    "message": "Durum {status}: {error}",
+    "description": "Toast message shown after a server submission fails"
+  },
+  "servers.add.failureTitle": {
+    "message": "Gönderim başarısız!",
+    "description": "Toast title shown after a server submission fails"
+  },
+  "servers.add.errorMessage": {
+    "message": "Sunucu gönderilirken bir hata oluştu",
+    "description": "Toast message shown after an unexpected server submission error"
+  },
+  "servers.add.errorTitle": {
+    "message": "Hata",
+    "description": "Generic toast error title"
+  },
+  "servers.add.addressPlaceholder": {
+    "message": "play.example.com:7777",
+    "description": "Add server address input placeholder"
+  },
+  "servers.pages.label": {
+    "message": "Sunucu listesi sayfaları",
+    "description": "Accessible label for the server list pagination"
+  },
+  "servers.pages.previous": {
+    "message": "Önceki sayfa",
+    "description": "Server list previous page button"
+  },
+  "servers.pages.next": {
+    "message": "Sonraki sayfa",
+    "description": "Server list next page button"
+  },
+  "servers.sort.name": {
+    "message": "İsim",
+    "description": "Sort by server name"
+  },
+  "servers.sort.mode": {
+    "message": "Mod",
+    "description": "Sort by game mode"
+  },
+  "servers.sort.language": {
+    "message": "Dil",
+    "description": "Sort by language"
+  },
+  "servers.language.all": {
+    "message": "Tüm diller",
+    "description": "All languages filter option"
+  },
+  "npcCallbacksNote.message": {
+    "message": "Bu callback NPC'ler tarafından da çağrılabilir.",
+    "description": "Note shown on callback docs pages when NPCs can also call the callback"
+  },
+  "versionWarn.name.function": {
+    "message": "fonksiyon",
+    "description": "Default item name in a version warning"
+  },
+  "versionWarn.name.callback": {
+    "message": "callback",
+    "description": "Callback item name in a version warning"
+  },
+  "versionWarn.message": {
+    "message": "Bu {name} {version} sürümünde eklendi ve önceki sürümlerde çalışmaz!",
+    "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
+  },
+  "carousel.previous": {
+    "message": "Önceki",
+    "description": "Carousel previous button"
+  },
+  "carousel.next": {
+    "message": "Sonraki",
+    "description": "Carousel next button"
+  },
+  "downloads.latestBadge": {
+    "message": "EN YENİ",
+    "description": "Badge for latest release"
+  },
+  "downloads.releaseDate": {
+    "message": "Yayın tarihi: {date}",
+    "description": "Release date label"
+  },
+  "downloads.release.highlights": {
+    "message": "Öne Çıkanlar",
+    "description": "Release highlights heading"
+  },
+  "downloads.release.viewChangelog": {
+    "message": "Tüm değişiklik günlüğünü görüntüle",
+    "description": "Expandable changelog summary"
+  },
+  "downloads.release.viewOnGitHub": {
+    "message": "Sürümü GitHub'da görüntüle",
+    "description": "Fallback button per release"
+  },
+  "downloads.release.githubTitle": {
+    "message": "Sürümü GitHub'da görüntüle",
+    "description": "Title attribute for the GitHub release link"
+  },
+  "downloads.release.github": {
+    "message": "GitHub",
+    "description": "Link to release page on GitHub"
+  },
+  "downloads.release.dynSslNote": {
+    "message": "* DynSSL sürümü, Linux dağıtımınızda libssl kurulu olmasını gerektirir.",
+    "description": "Note about DynSSL version requiring libssl"
+  },
+  "downloads.hideOlderReleases": {
+    "message": "Eski sürümleri gizle",
+    "description": "Button to hide older releases"
+  },
+  "downloads.showOlderReleases": {
+    "message": "{count} eski sürümü gör",
+    "description": "Button to show older releases"
+  },
+  "downloads.opensourceTrust": {
+    "message": "Her sürüm açık kaynaktır. Kaynaktan derleyin veya doğrudan GitHub'dan indirin.",
+    "description": "Open source trust message for downloads pages"
+  },
+  "downloads.downloadFromGithub": {
+    "message": "GitHub'dan İndir",
+    "description": "Button label to open GitHub releases page"
+  },
+  "downloads.launcher.pageTitle": {
+    "message": "open.mp Başlatıcı",
+    "description": "Launcher downloads page title"
+  },
+  "downloads.launcher.layoutDescription": {
+    "message": "open.mp başlatıcı sürümlerini indirin",
+    "description": "Launcher downloads page meta description"
+  },
+  "downloads.launcher.pageSubtitle": {
+    "message": "GTA San Andreas'ı open.mp ve SA-MP sunucularında çok oyunculu oynayın.",
+    "description": "Launcher downloads page subtitle"
+  },
+  "downloads.server.pageTitle": {
+    "message": "open.mp Sunucusu",
+    "description": "Server downloads page title"
+  },
+  "downloads.server.layoutDescription": {
+    "message": "open.mp sunucu sürümlerini indirin",
+    "description": "Server downloads page meta description"
+  },
+  "downloads.server.pageSubtitle": {
+    "message": "Kendi GTA San Andreas çok oyunculu sunucunuzu barındırın.",
+    "description": "Server downloads page subtitle"
+  },
+  "servers.page.title": {
+    "message": "Sunucular",
+    "description": "Servers page title"
+  },
+  "servers.page.description": {
+    "message": "open.mp ve SA-MP kullanan San Andreas sunucularının listesi",
+    "description": "Servers page description"
+  },
+  "notFound.title": {
+    "message": "Sayfa Bulunamadı",
+    "description": "404 page title"
+  },
+  "notFound.imageAlt": {
+    "message": "GTA tren görevi ekran görüntüsü",
+    "description": "Alt text for the 404 page image"
+  },
+  "notFound.home": {
+    "message": "Ana Sayfa",
+    "description": "404 page home button"
+  },
+  "notFound.docs": {
+    "message": "Dokümantasyon",
+    "description": "404 page documentation button"
+  },
+  "notFound.servers": {
+    "message": "Sunucular",
+    "description": "404 page servers button"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Blog gönderi sayfası navigasyonu",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Daha Yeni Gönderi",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Daha Eski Gönderi",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Tüm Etiketleri Görüntüle",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "Sistem modu",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "Aydınlık mod",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "Karanlık mod",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Karanlık ve aydınlık mod arasında geçiş yapın (şu anda {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Gezinti yolu",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Dokümanlar sayfası",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Önceki",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Sonraki",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Bir doküman etiketlendi|{count} doküman etiketlendi",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "\"{tagName}\" ile etiketlenmiş {nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Versiyon: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Bu, {siteTitle} {versionLabel} sürümü için yayınlanmamış dokümantasyondur.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Bu, {siteTitle} {versionLabel} dokümantasyonudur ve bakımı sonlanmıştır.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Güncel belgeler için bkz. {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "en son sürüm",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Bu sayfayı düzenle",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} doğrudan bağlantı",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} tarihinde",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} tarafından",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "En son {atDate} {byUser} güncellendi",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versiyonlar",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Etiketler:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.admonition.warning": {
+    "message": "uyarı",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Kapat",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Blog son gönderiler navigasyonu",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Kenar çubuğu kategorisini genişlet '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Kenar çubuğu kategorisini daralt '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(yeni sekmede açılır)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Ana menü",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Diller",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Bu sayfada",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Daha Fazla",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} hakkında daha fazla bilgi edinin",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Kopyala",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Kopyalandı",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Kodu panoya kopyala",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Kelime kaydırmayı aç/kapat",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Ana sayfa",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Kenar çubuğunu daralt",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Kenar çubuğunu daralt",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Belgeler kenar çubuğu",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Gezinme çubuğunu kapat",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Ana menüye dön",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Gezinme çubuğunu aç/kapat",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Açılır menüyü genişlet",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Açılır menüyü daralt",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Kenar çubuğunu genişlet",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Kenar çubuğunu genişlet",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "{count} sonucun tümünü görün"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Bir döküman bulundu|{count} döküman bulundu",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "\"{query}\" için arama sonuçları",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Dokümanlarda ara",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "Aramanızı buraya yazın",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "Ara",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "Algolia tarafından desteklenmektedir",
+    "description": "The description label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Hiçbir sonuç bulunamadı",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "Yeni sonuçlar getiriliyor...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.SearchBar.label": {
+    "message": "Ara",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "Sorguyu temizle",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "İptal",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.searchBox.placeholderText": {
+    "message": "Dokümanlarda ara",
+    "description": "The placeholder text for the main search input field"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAi": {
+    "message": "Başka bir soru sorun...",
+    "description": "The placeholder text when in AI question mode"
+  },
+  "theme.SearchModal.searchBox.placeholderTextAskAiStreaming": {
+    "message": "Yanıtlanıyor...",
+    "description": "The placeholder text for search box when AI is streaming an answer"
+  },
+  "theme.SearchModal.searchBox.enterKeyHint": {
+    "message": "ara",
+    "description": "The hint for the search box enter key text"
+  },
+  "theme.SearchModal.searchBox.enterKeyHintAskAi": {
+    "message": "gönder",
+    "description": "The hint for the Ask AI search box enter key text"
+  },
+  "theme.SearchModal.searchBox.searchInputLabel": {
+    "message": "Ara",
+    "description": "The ARIA label for search input"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonText": {
+    "message": "Anahtar kelime aramasına dön",
+    "description": "The text for back to keyword search button"
+  },
+  "theme.SearchModal.searchBox.backToKeywordSearchButtonAriaLabel": {
+    "message": "Anahtar kelime aramasına dön",
+    "description": "The ARIA label for back to keyword search button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "Son",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "Son arama yok",
+    "description": "The text when there are no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "Bu aramayı kaydet",
+    "description": "The title for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "Bu aramayı geçmişten kaldır",
+    "description": "The title for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "Favori",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "Bu aramayı favorilerden kaldır",
+    "description": "The title for remove favorite search button"
+  },
+  "theme.SearchModal.startScreen.recentConversationsTitle": {
+    "message": "Son sohbetler",
+    "description": "The title for recent conversations"
+  },
+  "theme.SearchModal.startScreen.removeRecentConversationButtonTitle": {
+    "message": "Bu sohbeti geçmişten kaldır",
+    "description": "The title for remove recent conversation button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "Sonuçlar alınamadı",
+    "description": "The title for error screen"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "Ağ bağlantınızı kontrol etmek isteyebilirsiniz.",
+    "description": "The help text for error screen"
+  },
+  "theme.SearchModal.resultsScreen.askAiPlaceholder": {
+    "message": "Yapay zekâya sor: ",
+    "description": "The placeholder text for Ask AI input"
+  },
+  "theme.SearchModal.askAiScreen.disclaimerText": {
+    "message": "Yanıtlar, hata yapabilen yapay zekâ ile oluşturulur. Yanıtları doğrulayın.",
+    "description": "The disclaimer text for AI answers"
+  },
+  "theme.SearchModal.askAiScreen.relatedSourcesText": {
+    "message": "İlgili kaynaklar",
+    "description": "The text for related sources"
+  },
+  "theme.SearchModal.askAiScreen.thinkingText": {
+    "message": "Düşünüyor...",
+    "description": "The text when AI is thinking"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonText": {
+    "message": "Kopyala",
+    "description": "The text for copy button"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonCopiedText": {
+    "message": "Kopyalandı!",
+    "description": "The text for copy button when copied"
+  },
+  "theme.SearchModal.askAiScreen.copyButtonTitle": {
+    "message": "Kopyala",
+    "description": "The title for copy button"
+  },
+  "theme.SearchModal.askAiScreen.likeButtonTitle": {
+    "message": "Beğen",
+    "description": "The title for like button"
+  },
+  "theme.SearchModal.askAiScreen.dislikeButtonTitle": {
+    "message": "Beğenme",
+    "description": "The title for dislike button"
+  },
+  "theme.SearchModal.askAiScreen.thanksForFeedbackText": {
+    "message": "Geri bildiriminiz için teşekkürler!",
+    "description": "The text for thanks for feedback"
+  },
+  "theme.SearchModal.askAiScreen.preToolCallText": {
+    "message": "Aranıyor...",
+    "description": "The text before tool call"
+  },
+  "theme.SearchModal.askAiScreen.duringToolCallText": {
+    "message": "Aranan: ",
+    "description": "The text during tool call"
+  },
+  "theme.SearchModal.askAiScreen.afterToolCallText": {
+    "message": "Arandı:",
+    "description": "The text after tool call"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "Seç",
+    "description": "The select text for footer"
+  },
+  "theme.SearchModal.footer.submitQuestionText": {
+    "message": "Soruyu gönder",
+    "description": "The submit question text for footer"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "Enter tuşu",
+    "description": "The ARIA label for select key in footer"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "yönlendir",
+    "description": "The navigate text for footer"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "Yukarı ok",
+    "description": "The ARIA label for navigate up key in footer"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "Aşağı ok",
+    "description": "The ARIA label for navigate down key in footer"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "Kapat",
+    "description": "The close text for footer"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "ESC Tuşu",
+    "description": "The ARIA label for close key in footer"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "Şuna göre ara:",
+    "description": "The 'Powered by' text for footer"
+  },
+  "theme.SearchModal.footer.backToSearchText": {
+    "message": "Aramaya dön",
+    "description": "The back to search text for footer"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "için sonuç yok",
+    "description": "The text when there are no results"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "Aramayı deneyin",
+    "description": "The text for suggested query"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "Bu sorgunun sonuç döndürmesi gerektiğine inanıyor musunuz?",
+    "description": "The text for reporting missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "Bilmemize izin ver.",
+    "description": "The link text for reporting missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "Dokümanlarda ara",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Bir gönderi|{count} gönderi",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" ile etiketlenmiş {nPosts}",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Yazarlar",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Tüm Yazarları Görüntüle",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Bu yazar henüz herhangi bir yazı yazmadı.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Listelenmeyen sayfa",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Bu sayfa listelenmemiş. Arama motorları dizine eklemez ve yalnızca doğrudan bağlantısı olan kullanıcılar buna erişebilir.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Taslak sayfa",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Bu sayfa bir taslaktır. Sadece dev'de görünür olacak ve üretim yapısından hariç tutulacaktır.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 öğe|{count} öğe",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Tekrar deneyin",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Ana içeriğe geç",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.docs.sidebar.filterPlaceholder": {
+    "message": "Belgeleri filtrele",
+    "description": "Placeholder for the docs sidebar filter input"
+  },
+  "theme.docs.sidebar.clearFilter": {
+    "message": "Filtreyi temizle",
+    "description": "ARIA label for clearing the docs sidebar filter"
+  },
+  "theme.docs.sidebar.filterNoResults": {
+    "message": "Eşleşen belge yok",
+    "description": "Title shown when the docs sidebar filter has no matches"
+  },
+  "theme.docs.sidebar.filterNoResultsHint": {
+    "message": "Farklı bir arama terimi deneyin.",
+    "description": "Hint shown when the docs sidebar filter has no matches"
+  },
+  "modal.close": {
+    "message": "Kapat",
+    "description": "Accessible label for the close button of a dialog"
+  },
+  "serverInfo.join": {
+    "message": "Katıl",
+    "description": "Button that opens the game and joins the server"
+  },
+  "serverInfo.joined.title": {
+    "message": "İyi eğlenceler!",
+    "description": "Title of the card shown after pressing Join"
+  },
+  "serverInfo.joined.getLauncher": {
+    "message": "open.mp başlatıcısı",
+    "description": "Link to the launcher download page"
+  },
+  "serverInfo.leaving.title": {
+    "message": "open.mp'den ayrılıyorsun",
+    "description": "Title of the dialog shown before opening a link a server provided"
+  },
+  "serverInfo.leaving.body": {
+    "message": "Bu bağlantıyı {server} ekledi. open.mp'nin yönetmediği ve denetlemediği bir siteye gidiyor.",
+    "description": "Explains that a link given by a server leads to a site open.mp does not run. {server} is the server name."
+  },
+  "serverInfo.leaving.support": {
+    "message": "Başvurular, oluşumlar veya yasaklar gibi bu sunucuyla ilgili her konuda sunucunun kendi yetkililerine sor. open.mp bu konularda yardımcı olamaz.",
+    "description": "Tells readers to ask the server, not open.mp, about the server's own matters"
+  },
+  "serverInfo.leaving.back": {
+    "message": "Geri dön",
+    "description": "Button that cancels opening an outside link"
+  },
+  "serverInfo.leaving.continue": {
+    "message": "Siteyi ziyaret et",
+    "description": "Button that opens an outside link"
+  },
+  "serverInfo.metaDescription": {
+    "message": "open.mp'de {server}: çevrim içi oyuncular, oyun modu, kurallar ve katılma adresi.",
+    "description": "Page description of a server's page. {server} is the server name or address."
+  },
+  "serverInfo.partner": {
+    "message": "Partner",
+    "description": "Tag shown on partner servers"
+  },
+  "serverInfo.passworded": {
+    "message": "Şifreli",
+    "description": "Tag shown on servers that need a password"
+  },
+  "serverInfo.players": {
+    "message": "{count}/{max} oyuncu",
+    "description": "Players online, under the server name. {count} is the number online, {max} the slots."
+  },
+  "serverInfo.weatherId": {
+    "message": "Hava durumu ID'sini göster",
+    "description": "Tooltip on a weather name that reveals its numeric ID"
+  },
+  "serverInfo.website": {
+    "message": "Web sitesi",
+    "description": "Label for a server's website"
+  },
+  "servers.language.label": {
+    "message": "Dil",
+    "description": "Accessible label for the server list language menu"
+  },
+  "servers.sort.label": {
+    "message": "Sırala",
+    "description": "Accessible label for the server list sort menu"
+  },
+  "serverInfo.nav.previous": {
+    "message": "Önceki",
+    "description": "Button to the previous server in the list"
+  },
+  "serverInfo.nav.next": {
+    "message": "Sonraki",
+    "description": "Button to the next server in the list"
+  },
+  "serverInfo.nav.previousLabel": {
+    "message": "Önceki sunucu: {server}",
+    "description": "Accessible label of the previous server button. {server} is its name."
+  },
+  "serverInfo.nav.nextLabel": {
+    "message": "Sonraki sunucu: {server}",
+    "description": "Accessible label of the next server button. {server} is its name."
+  },
+  "serverInfo.nav.label": {
+    "message": "Diğer sunucular",
+    "description": "Accessible label for the previous/next server buttons"
+  },
+  "carousel.play": {
+    "message": "Slayt gösterisini oynat",
+    "description": "Carousel button that restarts the automatic slides"
+  },
+  "carousel.pause": {
+    "message": "Slayt gösterisini duraklat",
+    "description": "Carousel button that stops the automatic slides"
+  },
+  "mobileLauncherSim.subtitle": {
+    "message": "Mobil başlatıcı",
+    "description": "Mobile launcher preview: the app's subtitle under its name"
+  },
+  "mobileLauncherSim.search": {
+    "message": "Sunucu ara",
+    "description": "Mobile launcher preview: search field placeholder"
+  },
+  "mobileLauncherSim.comingSoon": {
+    "message": "İstemci çok yakında",
+    "description": "Mobile launcher preview: the one favourite server, a teaser that the Android client is not out yet"
+  },
+  "blog.latest": {
+    "message": "En yeni",
+    "description": "Badge on the newest blog post"
+  },
+  "blog.subtitle": {
+    "message": "open.mp ekibinden haberler, sürümler ve perde arkası.",
+    "description": "Subtitle of the blog's index page"
+  },
+  "blog.rss": {
+    "message": "RSS akışı",
+    "description": "Link to the blog's RSS feed"
+  },
+  "blog.olderPosts": {
+    "message": "Eski yazılar",
+    "description": "Accessible label for the grid of older blog posts"
+  },
+  "blog.back": {
+    "message": "← Bloga dön",
+    "description": "Link from a blog post back to the blog index"
+  },
+  "docs.pageActions.title": {
+    "message": "Bu sayfa",
+    "description": "Heading of the box with actions for the current docs page"
+  },
+  "docs.pageActions.edit": {
+    "message": "GitHub'da düzenle",
+    "description": "Link to edit the current docs page on GitHub"
+  },
+  "docs.pageActions.markdown": {
+    "message": "Markdown olarak görüntüle",
+    "description": "Link to the current docs page as plain Markdown"
+  },
+  "docs.pageActions.copyLink": {
+    "message": "Bağlantıyı kopyala",
+    "description": "Button that copies the link to the current docs page"
+  },
+  "docs.pageActions.copied": {
+    "message": "Bağlantı kopyalandı",
+    "description": "Shown after the link to the current docs page was copied"
+  },
+  "docsIntro.server.title": {
+    "message": "Sunucu çalıştır",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.copy": {
+    "message": "Sunucuyu kur, SA-MP gamemode'unu taşı ve ayarla.",
+    "description": "Docs intro card: running a server"
+  },
+  "docsIntro.server.install": {
+    "message": "Kurulum ve geçiş",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.linux": {
+    "message": "Linux sunucusu",
+    "description": "Docs intro link"
+  },
+  "docsIntro.server.issues": {
+    "message": "Sık görülen sunucu sorunları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.title": {
+    "message": "Scripting",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.copy": {
+    "message": "Pawn dili ve kullanacağın tüm fonksiyonlar, callback'ler ve ID listeleri.",
+    "description": "Docs intro card: scripting"
+  },
+  "docsIntro.scripting.language": {
+    "message": "Pawn dili",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.callbacks": {
+    "message": "Callback'ler, OnGameModeInit'ten başlayarak",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.ompFunctions": {
+    "message": "open.mp'nin getirdikleri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.scripting.resources": {
+    "message": "ID'ler: araçlar, skinler, silahlar...",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.title": {
+    "message": "İstemci ve oynama",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.copy": {
+    "message": "open.mp ve SA-MP sunucularında oynamak için komutlar, ayarlar ve çözümler.",
+    "description": "Docs intro card: the game client"
+  },
+  "docsIntro.client.commands": {
+    "message": "İstemci komutları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.issues": {
+    "message": "Sık görülen istemci sorunları",
+    "description": "Docs intro link"
+  },
+  "docsIntro.client.linux": {
+    "message": "Linux'ta oynamak",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.title": {
+    "message": "Rehberler",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.copy": {
+    "message": "Port yönlendirmeden eklenti yazmaya adım adım rehberler.",
+    "description": "Docs intro card: tutorials"
+  },
+  "docsIntro.tutorials.ports": {
+    "message": "Port yönlendirme",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.strings": {
+    "message": "String işlemleri",
+    "description": "Docs intro link"
+  },
+  "docsIntro.tutorials.plugins": {
+    "message": "Eklenti geliştirme",
+    "description": "Docs intro link"
+  },
+  "docsIntro.counts": {
+    "message": "{functions} fonksiyon · {callbacks} callback · {resources} kaynak listesi",
+    "description": "Docs intro: how much the reference holds. Each value is a number."
+  },
+  "vehicles.category.saloons": {
+    "message": "Sedanlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.industrial": {
+    "message": "Ticari",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.unique": {
+    "message": "Özel araçlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.sport": {
+    "message": "Spor arabalar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.publicService": {
+    "message": "Kamu hizmeti",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.offRoad": {
+    "message": "Arazi araçları",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.bikes": {
+    "message": "Motor ve bisikletler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.trailers": {
+    "message": "Römorklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.airplanes": {
+    "message": "Uçaklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.boats": {
+    "message": "Tekneler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.helicopters": {
+    "message": "Helikopterler",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.lowriders": {
+    "message": "Lowrider'lar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.rc": {
+    "message": "RC araçlar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.stationWagons": {
+    "message": "Station wagon'lar",
+    "description": "Vehicle category"
+  },
+  "vehicles.category.convertibles": {
+    "message": "Üstü açıklar",
+    "description": "Vehicle category"
+  },
+  "vehicles.copyId": {
+    "message": "ID'yi kopyala",
+    "description": "Tooltip on a vehicle's ID button"
+  },
+  "vehicles.copied": {
+    "message": "Kopyalandı",
+    "description": "Shown after a vehicle ID was copied"
+  },
+  "vehicles.modelName": {
+    "message": "Model adı",
+    "description": "The game's internal name of a vehicle model"
+  },
+  "vehicles.search": {
+    "message": "Ad, ID veya model adına göre ara",
+    "description": "Placeholder of the vehicle search box"
+  },
+  "vehicles.searchLabel": {
+    "message": "Araç ara",
+    "description": "Accessible label of the vehicle search box"
+  },
+  "vehicles.clearSearch": {
+    "message": "Aramayı temizle",
+    "description": "Button that clears the vehicle search"
+  },
+  "vehicles.count": {
+    "message": "{total} araçtan {shown}",
+    "description": "How many vehicles the filters show. {shown} and {total} are numbers."
+  },
+  "vehicles.categories": {
+    "message": "Kategoriler",
+    "description": "Accessible label of the vehicle category filters"
+  },
+  "vehicles.all": {
+    "message": "Tümü",
+    "description": "Filter that shows vehicles of every category"
+  },
+  "vehicles.none": {
+    "message": "Eşleşen araç yok. Başka bir ad dene ya da tüm kategorileri göster.",
+    "description": "Shown when no vehicle matches the search and filters"
+  },
+  "vehicles.seats": {
+    "message": "{count} koltuk|{count} koltuk",
+    "description": "Number of seats in a vehicle. Use as many plural forms (separated by \"|\") as your language has; {count} is the number."
+  },
+  "vehicles.viewModel": {
+    "message": "Model görüntüleyicide aç",
+    "description": "Tooltip on a vehicle card, which opens it in models.open.mp"
+  },
+  "skins.male": {
+    "message": "Erkek",
+    "description": "Skin gender"
+  },
+  "skins.female": {
+    "message": "Kadın",
+    "description": "Skin gender"
+  },
+  "skins.search": {
+    "message": "Ad, ID, model veya yere göre ara",
+    "description": "Placeholder of the skin search box"
+  },
+  "skins.searchLabel": {
+    "message": "Skin ara",
+    "description": "Accessible label of the skin search box"
+  },
+  "skins.count": {
+    "message": "{total} skinden {shown}",
+    "description": "How many skins the filters show. {shown} and {total} are numbers."
+  },
+  "skins.genders": {
+    "message": "Cinsiyet",
+    "description": "Accessible label of the skin gender filters"
+  },
+  "skins.none": {
+    "message": "Eşleşen skin yok. Başka bir ad dene ya da iki cinsiyeti de göster.",
+    "description": "Shown when no skin matches the search and filters"
+  },
+  "skins.additionalHint": {
+    "message": "SA-MP 0.3.7 RC3'te eklendi; eski istemcilerde yok",
+    "description": "Tooltip on the badge of skins 300 to 311"
   }
 }

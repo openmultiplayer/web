@@ -2,10 +2,10 @@
 title: IsRepeatingTimer
 sidebar_label: IsRepeatingTimer
 description: 检测定时器是否设置为循环执行。
-tags: ["定时器"]
+tags: ["timer"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -25,7 +25,7 @@ tags: ["定时器"]
 
 ## 示例代码
 
-```c
+```pawn
 new g_Timer; // 声明定时器存储变量
 
 public OnGameModeInit()
@@ -44,6 +44,6 @@ public OnGameModeInit()
 
 - [SetTimer](SetTimer): 创建基础定时器
 - [SetTimerEx](SetTimerEx): 创建带参数的定时器
-- [KillTimer](KillTimer): 终止定时器运行
+- [KillTimer](KillTimer): 终止定时器
 - [IsValidTimer](IsValidTimer): 验证定时器有效性
 - [CountRunningTimers](CountRunningTimers): 统计运行中的定时器数量

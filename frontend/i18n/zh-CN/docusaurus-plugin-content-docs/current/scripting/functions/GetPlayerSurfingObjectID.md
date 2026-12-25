@@ -2,7 +2,7 @@
 title: GetPlayerSurfingObjectID
 sidebar_label: GetPlayerSurfingObjectID
 description: 获取玩家正在“冲浪”的物体ID。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -15,11 +15,11 @@ tags: ["玩家"]
 
 ## 返回值
 
-成功返回被“冲浪”的移动物体 ID。若玩家未在任何移动的物体上方“冲浪”，返回`INVALID_OBJECT_ID`。
+成功返回被“冲浪”的**移动**物体 ID。若玩家未在任何**移动**的物体上方“冲浪”，返回`INVALID_OBJECT_ID`。
 
 ## 示例
 
-```c
+```pawn
 /* 当玩家在聊天框中输入 'objectsurfing' 时触发 */
 public OnPlayerText(playerid, text[])
 {
@@ -37,6 +37,6 @@ public OnPlayerText(playerid, text[])
 
 ## 相关函数
 
-- [GetPlayerSurfingPlayerObjectID](GetPlayerSurfingPlayerObjectID): 获取玩家正在“冲浪”的玩家私有物体 ID
-- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的车辆 ID
+- [GetPlayerSurfingPlayerObjectID](GetPlayerSurfingPlayerObjectID): 获取玩家正在“冲浪”的玩家物体 ID
+- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): 获取玩家正在“冲浪”（停留在车顶）的载具 ID
 - [GetPlayerSurfingOffsets](GetPlayerSurfingOffsets): 获取玩家“冲浪”时的坐标偏移量

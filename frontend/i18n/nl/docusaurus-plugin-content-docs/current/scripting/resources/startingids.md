@@ -2,6 +2,7 @@
 title: "Start‑ID's"
 sidebar_label: "Start‑ID's"
 description: Overzicht van begin‑ID's per entiteit.
+tags: ["limits"]
 ---
 
 Alles gebruikt ID's; sommige beginnen bij 0, andere bij 1.

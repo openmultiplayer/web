@@ -2,12 +2,12 @@
 title: GetServerVarAsString
 sidebar_label: GetServerVarAsString
 description: مقدار string یه متغیر سرور رو دریافت می‌کنه.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً GetConsoleVarAsString رو ببین
+این تابع از نسخه 0.3.7 R2 deprecated شده. لطفاً [GetConsoleVarAsString](GetConsoleVarAsString) رو ببین
 
 :::
 
@@ -27,7 +27,7 @@ tags: []
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new hostname[64];
@@ -36,11 +36,11 @@ public OnGameModeInit()
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-وقتی filterscripts یا plugins به عنوان varname مشخص می‌شه، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه. این یه bug هست.
+وقتی _filterscripts_ یا _plugins_ به عنوان varname مشخص می‌شه، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه. این یه bug هست.
 
 :::
 
@@ -52,7 +52,7 @@ public OnGameModeInit()
 
 :::warning
 
-استفاده از این تابع روی چیزی غیر از string (int، bool یا float) یا متغیر سرور غیرموجود، سرورت رو crash می‌کنه! این یه bug هست.
+استفاده از این تابع روی چیزی غیر از **string** (int، bool یا float) یا متغیر سرور **غیرموجود**، سرورت رو **crash** می‌کنه! این یه bug هست. (توی open.mp درست شده)
 
 :::
 

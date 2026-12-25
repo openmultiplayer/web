@@ -27,7 +27,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 {
     new string[128];
@@ -39,18 +39,18 @@ public OnVehiclePaintjob(playerid, vehicleid, paintjobid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 :::note
 
-هذا الكالب باك لا يتم إستدعائه من قبل (ChangeVehiclePaintjob).
-يجب عليك إستعمال OnVehicleChangePaintJob من vSync لمعرفة إن قام اللاعب بدفع ثمن تغيير الطلاء
+- هذا الكالب باك لا يتم إستدعائه من قبل (ChangeVehiclePaintjob).
+- يجب عليك إستعمال OnVehicleChangePaintJob من [vSync](https://github.com/Vasily-X/vSync) لمعرفة إن قام اللاعب **بدفع ثمن** تغيير الطلاء
 
 :::
 
 :::warning
 
-الأخطاء المعروفة : معاينة أحد المكونات في مرآب التعديل قد يستدعي هذا الكال باك
+**الأخطاء المعروفة :** معاينة أحد المكونات في مرآب التعديل قد يستدعي هذا الكال باك
 
 :::
 

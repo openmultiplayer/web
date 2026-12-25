@@ -23,20 +23,20 @@ If the function does not exist, returns 0.
 
 ## Format Specifiers
 
-| **Placeholder** | **Meaning**                                                                                                                                                                                                                                                                                   |
-| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `a`             | Passes an array (the next placeholder should be d or i for the array size, so the function will be aware of it).<br/><br/>**NOTE**: It accepts only one dimension, so a trick like sizeof (array) + sizeof (array) \* sizeof (array[]) for the array size would be needed to pass a 2D array. |
-| `c`             | Passes a single character.                                                                                                                                                                                                                                                                    |
-| `d`,`i`         | Passes an integer (whole) number.                                                                                                                                                                                                                                                             |
-| `x`             | Passes a number in hexadecimal notation.                                                                                                                                                                                                                                                      |
-| `f`             | Passes a floating point number.                                                                                                                                                                                                                                                               |
-| `s`             | Passes a string.                                                                                                                                                                                                                                                                              |
+| **Placeholder** | **Meaning**                                                                                                                                                                                                                                                                                           |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `a`             | Passes an array (the next placeholder should be **d** or **i** for the array size, so the function will be aware of it).<br/><br/>**NOTE**: It accepts only one dimension, so a trick like sizeof (array) + sizeof (array) \* sizeof (array[]) for the array size would be needed to pass a 2D array. |
+| `c`             | Passes a single character.                                                                                                                                                                                                                                                                            |
+| `d`,`i`         | Passes an integer (whole) number.                                                                                                                                                                                                                                                                     |
+| `x`             | Passes a number in hexadecimal notation.                                                                                                                                                                                                                                                              |
+| `f`             | Passes a floating point number.                                                                                                                                                                                                                                                                       |
+| `s`             | Passes a string.                                                                                                                                                                                                                                                                                      |
 
 The values for the placeholders follow in the exact same order as parameters in the call.
 
 ## Examples
 
-```c
+```pawn
 forward publicFunc(number, Float:flt, const string[]);
 public publicFunc(number, Float:flt, const string[])
 {
@@ -47,7 +47,7 @@ public publicFunc(number, Float:flt, const string[])
 CallLocalFunction("publicFunc", "ifs", 420, 68.999999999, "Hello world");
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

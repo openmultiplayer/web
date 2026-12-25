@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Write text into a file.
 
-| Name           | Description                                             |
-| -------------- | ------------------------------------------------------- |
-| File:handle    | The handle of the file to write to (returned by fopen). |
-| const string[] | The string of text to write in to the file.             |
+| Name           | Description                                                      |
+| -------------- | ---------------------------------------------------------------- |
+| File:handle    | The handle of the file to write to (returned by [fopen](fopen)). |
+| const string[] | The string of text to write in to the file.                      |
 
 ## Returns
 
@@ -20,7 +20,7 @@ The length of the written string as an integer.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "write only" mode
 new File:handle = fopen("file.txt", io_write);
 
@@ -44,7 +44,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt");
 
@@ -57,7 +57,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -80,7 +80,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "append only" mode
 new File:handle = fopen("file.txt", io_append);
 
@@ -102,17 +102,17 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-This functions writes to the file in UTF-8, which does not support some localized language symbols.
+This functions writes to the file in [UTF-8](https://en.wikipedia.org/wiki/UTF-8), which does not support some localized language symbols.
 
 :::
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

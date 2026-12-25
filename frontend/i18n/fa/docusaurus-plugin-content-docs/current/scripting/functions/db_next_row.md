@@ -11,11 +11,11 @@ tags: ["sqlite"]
 
 ## توضیحات
 
-به ردیف بعدی در نتیجه‌ای که از db_query برگردونده شده میره.
+به ردیف بعدی در نتیجه‌ای که از [db_query](db_query) برگردونده شده میره.
 
-| اسم               | توضیح                                  |
-| ----------------- | -------------------------------------- |
-| DBResult:dbresult | نتیجه‌ای که از db_query برگردونده شده. |
+| اسم               | توضیح                                             |
+| ----------------- | ------------------------------------------------- |
+| DBResult:dbresult | نتیجه‌ای که از [db_query](db_query) برگردونده شده. |
 
 ## مقادیر برگشتی
 
@@ -27,7 +27,7 @@ tags: ["sqlite"]
 
 </div>
 
-```c
+```pawn
 // انتخاب تمام ردیف‌ها از جدول "players"
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `players`");
 
@@ -59,7 +59,7 @@ db_free_result(db_result);
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## نکته‌ها
+## خوب است بدانید
 
 :::tip
 

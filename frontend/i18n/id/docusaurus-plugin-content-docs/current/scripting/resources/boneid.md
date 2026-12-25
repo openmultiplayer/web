@@ -1,6 +1,7 @@
 ---
 id: boneid
 title: "ID Bone (tulang pada bagian tubuh pemain)"
+tags: ["player", "object", "attachment"]
 ---
 
 :::note

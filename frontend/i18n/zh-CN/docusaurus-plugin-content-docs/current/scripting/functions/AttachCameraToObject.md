@@ -2,7 +2,7 @@
 title: AttachCameraToObject
 sidebar_label: AttachCameraToObject
 description: 你可以使用此函数将玩家视角附加到物体上。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家", "物体"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/attach", false))
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-在附加玩家视角之前，必须先创建对应的物体。
+在附加玩家视角之前，必须先[创建](CreateObject)对应的物体。
 
 :::
 

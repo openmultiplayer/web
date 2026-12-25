@@ -22,15 +22,15 @@ Bu geri çağırma, aracın kapıları, farları, lastikleri veya panelleri gibi
 
 ## Çalışınca Vereceği Sonuçlar
 
-1 - Diğer filterscript komutlarının çağrıyı almasını önleyecektir.
+**1** - Diğer filterscript komutlarının çağrıyı almasını önleyecektir.
 
-0 - Çağrının sonraki filterscript komutuna aktarılacağını belirtir.
+**0** - Çağrının sonraki filterscript komutuna aktarılacağını belirtir.
 
 Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 {
     // Araç bileşenlerini kontrol edin.
@@ -46,7 +46,7 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 

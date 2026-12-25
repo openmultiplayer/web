@@ -25,7 +25,7 @@ Alternar funções de mira de câmera para um jogador. Desativado por padrão pa
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
      EnablePlayerCameraTarget(playerid, true);

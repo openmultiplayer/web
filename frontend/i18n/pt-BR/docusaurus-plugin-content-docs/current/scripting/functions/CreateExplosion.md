@@ -2,7 +2,7 @@
 title: CreateExplosion
 sidebar_label: CreateExplosion
 description: Cria uma explosão nas coordenadas especificadas.
-tags: []
+tags: ["explosion"]
 ---
 
 ## Descrição
@@ -19,11 +19,11 @@ Cria uma explosão nas coordenadas especificadas.
 
 ## Retorno
 
-Esta função sempre retorna 1, mesmo quando os valores do tipo de explosão e/ou raio são inválidos.
+Esta função sempre retorna **1**, mesmo quando os valores do tipo de explosão e/ou raio são inválidos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerEnterCheckpoint(playerid)
 {
     // Obtém a posição do jogador
@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 

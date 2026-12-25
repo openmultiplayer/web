@@ -2,6 +2,7 @@
 title: 下载请求类型
 sidebar_label: 下载请求类型
 description: 下载请求类型定义（用于OnPlayerRequestDownload回调）
+tags: ["custom model"]
 ---
 
 :::note

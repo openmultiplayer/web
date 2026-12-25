@@ -2,7 +2,7 @@
 title: GameTextForPlayer
 sidebar_label: GameTextForPlayer
 description: Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za određenog igrača.
-tags: ["player"]
+tags: ["player", "gametext"]
 ---
 
 ## Deskripcija
@@ -18,13 +18,13 @@ Prikazuje 'game text' (tekst na ekranu) određeno vrijeme za određenog igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena. Uspjeh se prijavljuje kada su stil i / ili vrijeme nevaljani. Ipak se ništa neće dogoditi (tekst se ne prikazuje). Može takođe uzrokovati pad sistema.
+**1**: Funkcija uspješno izvršena. Uspjeh se prijavljuje kada su stil i / ili vrijeme nevaljani. Ipak se ništa neće dogoditi (tekst se ne prikazuje). Može takođe uzrokovati pad sistema.
 
-0: Funkcija neuspješno izvršena. To znači da je string prazan ili Igrač nije konektovan..
+**0**: Funkcija neuspješno izvršena. To znači da je string prazan ili Igrač nije konektovan..
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);
@@ -32,13 +32,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Imajte na umu da igrači mogu crashati zbog neparnog broja simbola tilde (~) koji se koriste u tekstu igre. Korištenje kodova u boji (npr. `~r~`) izvan 255. znaka može srušiti client.
-
-Također, prazan prostor na kraju niza može rezultirati neuspjehom. Na primjer: `"Headshot "` rezultira neuspjehom. Umjesto toga, trebao bi biti `"Headshot"` ili `"Headshot_"`.
+- Imajte na umu da igrači mogu crashati zbog neparnog broja simbola tilde (~) koji se koriste u tekstu igre. Korištenje kodova u boji (npr. `~r~`) izvan 255. znaka može srušiti client.
+- Također, prazan prostor na kraju niza može rezultirati neuspjehom. Na primjer: `"Headshot "` rezultira neuspjehom. Umjesto toga, trebao bi biti `"Headshot"` ili `"Headshot_"`.
 
 :::
 

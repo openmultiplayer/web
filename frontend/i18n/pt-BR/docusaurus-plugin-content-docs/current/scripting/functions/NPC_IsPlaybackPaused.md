@@ -22,7 +22,7 @@ Retorna `true` se a reprodução estiver pausada, caso contrário, `false`.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkplaybackpaused", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Somente retorna true se o NPC estiver reproduzindo uma gravação e estiver pausado
 - NPCs que não reproduz gravações sempre retornará false

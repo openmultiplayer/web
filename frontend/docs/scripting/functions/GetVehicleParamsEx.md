@@ -30,14 +30,14 @@ The vehicle's parameters are stored in the referenced variables, not in the retu
 
 ## Examples
 
-```c
+```pawn
 new
 	engine, lights, alarm, doors, bonnet, boot, objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 //This would cause all the variable above, to become the status of its subject.
 ```
 
-## Notes
+## Good to know
 
 :::note
 

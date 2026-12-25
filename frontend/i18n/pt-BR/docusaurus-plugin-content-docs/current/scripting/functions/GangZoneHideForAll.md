@@ -19,7 +19,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new gGangZoneId;
 gGangZoneId = GangZoneCreate(1248.011, 2072.804, 1439.348, 2204.319);
 GangZoneHideForAll(gGangZoneId);

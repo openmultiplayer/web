@@ -11,12 +11,12 @@ tags: ["npc", "surfing"]
 
 Gets the surfing offset for an NPC.
 
-| Name  | Description                                           |
-| ----- | ----------------------------------------------------- |
-| npcid | The ID of the NPC                                     |
-| &x    | A variable to store the X offset, passed by reference |
-| &y    | A variable to store the Y offset, passed by reference |
-| &z    | A variable to store the Z offset, passed by reference |
+| Name     | Description                                           |
+| -------- | ----------------------------------------------------- |
+| npcid    | The ID of the NPC                                     |
+| &Float:x | A variable to store the X offset, passed by reference |
+| &Float:y | A variable to store the Y offset, passed by reference |
+| &Float:z | A variable to store the Z offset, passed by reference |
 
 ## Returns
 
@@ -24,7 +24,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingoffset", true))
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - The surfing offset represents the relative position of the NPC compared to the object/vehicle it's surfing on
 - All offset values are returned as floating-point numbers

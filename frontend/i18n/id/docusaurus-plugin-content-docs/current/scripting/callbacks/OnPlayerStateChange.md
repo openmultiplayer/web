@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripsi
 
-Callback ini akan terpanggil ketika pemain melakukan perubahan status. (misalnya saat player yang sedang mengendarai)
+Callback ini akan terpanggil ketika pemain melakukan perubahan [status](../resources/playerstates). (misalnya saat player yang sedang mengendarai)
 
 | Nama     | Deskripsi                                       |
 | -------- | ----------------------------------------------- |
@@ -15,15 +15,13 @@ Callback ini akan terpanggil ketika pemain melakukan perubahan status. (misalnya
 | newstate | Status baru dari player.                        |
 | oldstate | Status lama dari player.                        |
 
-Pergi ke [Player States](../resources/playerstates) untuk list semua variable player state.
-
 ## Returns
 
 Selalu terpanggil pertama di filterscripts.
 
 ## Contoh
 
-```c
+```pawn
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
     if (oldstate == PLAYER_STATE_ONFOOT && newstate == PLAYER_STATE_DRIVER) // Pemain menaiki kendaraan (Wajib Mobil) dan menjadi supir
@@ -35,7 +33,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 

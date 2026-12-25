@@ -23,7 +23,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerWorldBounds(playerid, 20.0, 0.0, 20.0, 0.0);
@@ -43,7 +43,7 @@ public OnPlayerSpawn(playerid)
                (South)
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
@@ -53,7 +53,7 @@ A player's world boundaries can be reset by setting them to 20000.0000, -20000.0
 
 :::warning
 
-This function doesn't work in interiors!
+This function doesn't work in [interiors](../resources/interiorids)!
 
 :::
 

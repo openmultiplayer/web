@@ -21,7 +21,7 @@ Jumlah karakter dari string yang sudah dikemas
 
 ## Contoh
 
-```c
+```pawn
 new str[32 char];
 strpack(str, "Salam kenal semua");
 ```

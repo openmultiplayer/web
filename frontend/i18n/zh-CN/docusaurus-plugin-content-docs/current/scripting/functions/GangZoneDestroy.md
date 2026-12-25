@@ -2,7 +2,7 @@
 title: GangZoneDestroy
 sidebar_label: GangZoneDestroy
 description: 销毁帮派区域。
-tags: ["帮派区域"]
+tags: ["gangzone"]
 ---
 
 ## 描述
@@ -21,7 +21,7 @@ tags: ["帮派区域"]
 
 ## 示例
 
-```c
+```pawn
 new gangZone;
 
 public OnGameModeInit()

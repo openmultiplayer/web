@@ -2,10 +2,10 @@
 title: GetSpawnInfo
 sidebar_label: GetSpawnInfo
 description: 获取玩家的当前重生数据，即下一次重生的位置信息。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -35,7 +35,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     SetSpawnInfo(playerid, NO_TEAM, 293, 1139.4786, -1761.3989, 13.5844, 0.0000, WEAPON_SAWEDOFF, 36, WEAPON_UZI, 150, WEAPON_FIST, 0);
@@ -72,4 +72,4 @@ public OnPlayerRequestClass(playerid, classid)
 
 ## 相关函数
 
-- [SetSpawnInfo](SetSpawnInfo): 用于修改指定玩家的重生信息
+- [SetSpawnInfo](SetSpawnInfo): 设置玩家生成信息

@@ -2,23 +2,23 @@
 title: NPC_GetPathPoint
 sidebar_label: NPC_GetPathPoint
 description: 获取 NPC 路径中特定点的坐标和停止范围。
-tags: ["npc", "路径"]
+tags: ["npc", "path"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
 获取 NPC 路径中特定点的坐标和停止范围。
 
-| 参数        | 说明                   |
-| ----------- | ---------------------- |
-| pathid      | 路径的 ID              |
-| point_index | 点的索引（从 0 开始）  |
-| &x          | 用于存储 X 坐标的变量  |
-| &y          | 用于存储 Y 坐标的变量  |
-| &z          | 用于存储 Z 坐标的变量  |
-| &stopRange  | 用于存储停止范围的变量 |
+| 参数             | 说明                   |
+| ---------------- | ---------------------- |
+| pathid           | 路径的 ID              |
+| point_index      | 点的索引（从 0 开始）  |
+| &Float:x         | 用于存储 X 坐标的变量  |
+| &Float:y         | 用于存储 Y 坐标的变量  |
+| &Float:z         | 用于存储 Z 坐标的变量  |
+| &Float:stopRange | 用于存储停止范围的变量 |
 
 ## 返回值
 
@@ -26,7 +26,7 @@ tags: ["npc", "路径"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpoint", true))
@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - 所有坐标和停止范围参数都通过引用传递
 - 点的索引从 0 开始
@@ -65,9 +65,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_AddPointToPath](NPC_AddPointToPath): 向路径添加点
 - [NPC_RemovePointFromPath](NPC_RemovePointFromPath): 从路径移除点
-- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取点的数量
+- [NPC_GetPathPointCount](NPC_GetPathPointCount): 获取路径中的点数
 - [NPC_IsValidPath](NPC_IsValidPath): 检查路径是否有效
 
 ## 相关回调
 
-- [../callbacks/OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用
+- [OnNPCFinishMovePath](../callbacks/OnNPCFinishMovePath): NPC 完成路径时调用

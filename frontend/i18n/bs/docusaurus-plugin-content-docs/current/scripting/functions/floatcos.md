@@ -2,17 +2,17 @@
 title: floatcos
 sidebar_label: floatcos
 description: Dobijte kosinus iz zadanog ugla.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
 
-Dobijte kosinus iz zadanog ugla. Ulazni kut može biti u radijanima, stupnjevima ili stupnjevima.
+Dobijte [kosinus](https://en.wikipedia.org/wiki/Sine_and_cosine) iz zadanog ugla. Ulazni kut može biti u radijanima, stupnjevima ili stupnjevima.
 
-| Ime         | Deskripcija                                                |
-| ----------- | ---------------------------------------------------------- |
-| Float:value | Ugao iz kojeg se dobija kosinus.                           |
-| anglemode   | Način kuta koji se koristi, ovisno o unesenoj vrijednosti. |
+| Ime            | Deskripcija                                                                           |
+| -------------- | ------------------------------------------------------------------------------------- |
+| Float:value    | Ugao iz kojeg se dobija kosinus.                                                      |
+| anglemode:mode | [Način kuta](../resources/anglemodes) koji se koristi, ovisno o unesenoj vrijednosti. |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Kosinus unesene vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("kosinus iz 90° je %f", floatcos(90.0, degrees));
@@ -29,11 +29,12 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-GTA / SA-MP u većini slučajeva koriste stupnjeve za uglove, na primjer GetPlayerFacingAngle. Stoga ćete najvjerojatnije htjeti koristiti način rada pod uglom 'stupnjeva', a ne radijane. Takođe imajte na umu da su uglovi u GTA suprotno kazaljki na satu; 270° je istok, a 90° zapad. Jug je i dalje 180°, a sjever još uvijek 0° / 360°.
+- GTA / SA-MP u većini slučajeva koriste **stupnjeve** za uglove, na primjer GetPlayerFacingAngle. Stoga ćete najvjerojatnije htjeti koristiti način rada pod uglom '**degrees**', a _ne_ radijane.
+- Takođe imajte na umu da su uglovi u GTA suprotno kazaljki na satu; 270° je istok, a 90° zapad. Jug je i dalje 180°, a sjever još uvijek 0° / 360°.
 
 :::
 

@@ -2,6 +2,7 @@
 title: "Klik‑bronnen"
 sidebar_label: "Klik‑bronnen"
 description: Bronnen van kliks in OnPlayerClickPlayer.
+tags: ["player", "textdraw"]
 ---
 
 :::info

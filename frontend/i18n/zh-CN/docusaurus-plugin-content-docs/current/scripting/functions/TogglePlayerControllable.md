@@ -2,7 +2,7 @@
 title: TogglePlayerControllable
 sidebar_label: TogglePlayerControllable
 description: 切换玩家角色控制状态
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -22,7 +22,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
      // 当玩家输入/freezeme时冻结玩家

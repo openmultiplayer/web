@@ -2,7 +2,7 @@
 title: AreInteriorWeaponsAllowed
 sidebar_label: AreInteriorWeaponsAllowed
 description: Armas podem ser usadas em interiores?
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -14,11 +14,12 @@ Armas podem ser usadas em interiores?
 ## Retorno
 
 true: Permitido.
+
 false: Não permitido.
 
 ## Exemplos
 
-```c
+```pawn
 if (AreInteriorWeaponsAllowed())
 {
     // Fazer algo

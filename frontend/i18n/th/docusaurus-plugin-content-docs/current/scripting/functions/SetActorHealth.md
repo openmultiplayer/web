@@ -2,7 +2,7 @@
 title: SetActorHealth
 sidebar_label: SetActorHealth
 description: Set the health of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -22,13 +22,13 @@ Set the health of an actor.
 
 ## ส่งคืน
 
-1 - success
+**1** - success
 
-0 - failure (i.e. actor is not created).
+**0** - failure (i.e. actor is not created).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()

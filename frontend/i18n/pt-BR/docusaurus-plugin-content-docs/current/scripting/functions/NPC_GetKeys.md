@@ -25,7 +25,7 @@ Retorna `true` se as chaves foram recuperadas com sucesso, caso contrário, `fal
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkkeys", true))
@@ -37,8 +37,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (!NPC_IsValid(npcid))
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
-        new keys, updown, leftright;
-        NPC_GetKeys(npcid, keys, updown, leftright);
+        new updown, leftright, keys;
+        NPC_GetKeys(npcid, updown, leftright, keys);
 
         SendClientMessage(playerid, 0x00FF00FF, "NPC %d keys: %d, updown: %d, leftright: %d", npcid, keys, updown, leftright);
         return 1;
@@ -46,7 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Todos os parâmetros exceto npcid são passados por referência e serão modificados
 - Os estados-chave são armazenados como sinalizadores de bits

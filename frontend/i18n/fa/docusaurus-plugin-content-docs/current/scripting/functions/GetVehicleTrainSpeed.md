@@ -19,7 +19,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 new Float:speed = GetVehicleTrainSpeed(vehicleid);

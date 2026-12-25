@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Ajoute une classe à la sélection de classes.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Description
@@ -25,13 +25,13 @@ Ajoute une classe à la sélection de classe. Les classes sont utilisées pour q
 
 ## Retour
 
-L'ID de la classe qui vient d'être ajoutée.
+L'**ID de la classe** qui vient d'être ajoutée.
 
-319 si la limite de classe (320) a été atteinte. L'ID de classe le plus élevé possible est 319.
+**319** si la limite de classe (320) a été atteinte. L'ID de classe le plus élevé possible est 319.
 
 ## Exemples
 
-```c
+```pawn
 public OnGameModeInit()
 {
      // Les joueurs peuvent apparaître avec le skin "CJ" (0) ou le skin "The Truth" (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::note
 

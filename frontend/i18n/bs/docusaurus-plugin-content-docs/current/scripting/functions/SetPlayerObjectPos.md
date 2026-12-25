@@ -2,30 +2,30 @@
 title: SetPlayerObjectPos
 sidebar_label: SetPlayerObjectPos
 description: Postavlja poziciju player-objekta u navedenim kordinatama.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
 
 Postavlja poziciju player-objekta u navedenim kordinatama.
 
-| Ime      | Deskripcija                                                                       |
-| -------- | --------------------------------------------------------------------------------- |
-| playerid | ID čijem će se player-objektu promijeniti pozicija.                               |
-| objectid | ID player-objekta za postaviti poziciju. Returnovan/vraćen od CreatePlayerObject. |
-| Float:X  | X kordinata za staviti objekat.                                                   |
-| Float:Y  | Y kordinata za staviti objekat.                                                   |
-| Float:Z  | Z kordinata za staviti objekat.                                                   |
+| Ime      | Deskripcija                                                                                             |
+| -------- | ------------------------------------------------------------------------------------------------------- |
+| playerid | ID čijem će se player-objektu promijeniti pozicija.                                                     |
+| objectid | ID player-objekta za postaviti poziciju. Returnovan/vraćen od [CreatePlayerObject](CreatePlayerObject). |
+| Float:X  | X kordinata za staviti objekat.                                                                         |
+| Float:Y  | Y kordinata za staviti objekat.                                                                         |
+| Float:Z  | Z kordinata za staviti objekat.                                                                         |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Igrač i/ili objekat ne postoje.
+**0**: Funkcija neuspješno izvršena. Igrač i/ili objekat ne postoje.
 
 ## Primjeri
 
-```c
+```pawn
 new obj = CreatePlayerObject(...);
 
 // Kasnije

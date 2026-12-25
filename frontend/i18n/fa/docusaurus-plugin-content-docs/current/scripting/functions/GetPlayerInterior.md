@@ -19,8 +19,8 @@ ID فضای داخلی که بازیکن در حال حاضر در آن قرار
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
     if (strcmp(cmdtext, "/int", true) == 0)
     {
@@ -33,7 +33,7 @@ public OnPlayerCommandText(playerid,text[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

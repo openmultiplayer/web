@@ -1,7 +1,7 @@
 ---
 title: OnObjectMoved
 description: Este callback se llama cuando un objeto es movido después de usar MoveObject (cuando este termina de moverse).
-tags: []
+tags: ["object"]
 ---
 
 ## Descripción
@@ -18,7 +18,7 @@ Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     printf("El objeto %d finalizó su movimiento.", objectid);
@@ -26,7 +26,7 @@ public OnObjectMoved(objectid)
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

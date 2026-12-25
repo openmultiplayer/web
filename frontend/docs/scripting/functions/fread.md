@@ -9,20 +9,20 @@ tags: ["file management"]
 
 Read a single line from a file.
 
-| Name                   | Description                                                    |
-| ---------------------- | -------------------------------------------------------------- |
-| File:handle            | The handle of the file to read from (returned by fopen).       |
-| string[]               | A string array to store the read text in, passed by reference. |
-| size = sizeof (string) | The number of bytes to read.                                   |
-| bool:pack              | Should the string be packed? (default: false).                 |
+| Name                   | Description                                                       |
+| ---------------------- | ----------------------------------------------------------------- |
+| File:handle            | The handle of the file to read from (returned by [fopen](fopen)). |
+| string[]               | A string array to store the read text in, passed by reference.    |
+| size = sizeof (string) | The number of bytes to read.                                      |
+| bool:pack              | Should the string be packed? (default: false).                    |
 
 ## Returns
 
-The length of string (the read text) as an integer.
+The length of **string** (the read text) as an integer.
 
 ## Examples
 
-```c
+```pawn
 // Open "file.txt" in "read only" mode
 new File:handle = fopen("file.txt", io_read);
 
@@ -35,7 +35,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -52,7 +52,7 @@ else
 
 <br />
 
-```c
+```pawn
 // Open "file.txt" in "read and write" mode
 new File:handle = fopen("file.txt");
 
@@ -65,7 +65,7 @@ if (handle)
     // Success
 
     // Read the whole file
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -86,11 +86,11 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

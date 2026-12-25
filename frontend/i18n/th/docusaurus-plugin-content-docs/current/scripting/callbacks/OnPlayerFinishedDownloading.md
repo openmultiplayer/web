@@ -26,7 +26,7 @@ Callback นี้ไม่มีการส่งค่ากลับ
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerFinishedDownloading(playerid, virtualworld)
 {
     SendClientMessage(playerid, 0xffffffff, "Downloads finished.");
@@ -34,7 +34,7 @@ public OnPlayerFinishedDownloading(playerid, virtualworld)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

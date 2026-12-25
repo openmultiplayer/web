@@ -2,7 +2,7 @@
 title: SendClientMessageToAllf
 sidebar_label: SendClientMessageToAllf
 description: Displays a formatted message in chat to all players.
-tags: []
+tags: ["player", "chat"]
 ---
 
 <VersionWarn version='open.mp beta build 6' />
@@ -31,7 +31,7 @@ This function always returns true (1).
 
 ## Examples
 
-```c
+```pawn
 #define HELLO_WORLD "Hello World"
 
 public OnPlayerCommandText(playerid, cmdtext[])

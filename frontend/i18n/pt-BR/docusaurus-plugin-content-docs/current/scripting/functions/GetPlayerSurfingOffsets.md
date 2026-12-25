@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSurfingOffsets
 sidebar_label: GetPlayerSurfingOffsets
-description: "Obtém as compensações de navegação de um jogador."
+description: "Obtém os deslocamentos de surf de um jogador."
 tags: ["player"]
 ---
 
@@ -10,14 +10,14 @@ tags: ["player"]
 
 ## Descrição
 
-Obtém as compensações de navegação de um jogador.
+Obtém os deslocamentos de surf de um jogador.
 
 | Nome | Descrição |
 | -------------- | -------------------------------------------------------------------------------- |
 | playerid | O ID do jogador.                                                            |
-| &Float:offsetX | Uma variável flutuante na qual armazenar a coordenada X de deslocamento, passada por referência. |
-| &Float:offsetY | Uma variável flutuante na qual armazenar a coordenada Y do deslocamento, passada por referência. |
-| &Float:offsetZ | Uma variável flutuante na qual armazenar a coordenada Z de deslocamento, passada por referência. |
+| &Float:offsetX | Uma variável float na qual armazenar a coordenada X de deslocamento, passada por referência. |
+| &Float:offsetY | Uma variável float na qual armazenar a coordenada Y do deslocamento, passada por referência. |
+| &Float:offsetZ | Uma variável float na qual armazenar a coordenada Z de deslocamento, passada por referência. |
 
 ## Retornos
 
@@ -25,7 +25,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 new surfingVehicleId = GetPlayerSurfingVehicleID(playerid);
 if (surfingVehicleId != INVALID_VEHICLE_ID)
 {
@@ -41,5 +41,5 @@ if (surfingVehicleId != INVALID_VEHICLE_ID)
 ```
 ## Funções Relacionadas
 
-- [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): Obtém o ID do objeto em que o jogador está navegando.
-- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): Obtenha o ID do veículo que o jogador está navegando (preso no teto).
+- [GetPlayerSurfingObjectID](GetPlayerSurfingObjectID): Obtém o ID do objeto em que o jogador está surfando.
+- [GetPlayerSurfingVehicleID](GetPlayerSurfingVehicleID): Obtenha o ID do veículo em que o jogador está surfando (em cima do teto).

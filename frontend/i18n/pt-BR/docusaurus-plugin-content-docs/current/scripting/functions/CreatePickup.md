@@ -7,7 +7,7 @@ tags: ["pickup"]
 
 ## Descrição
 
-Esta função faz exatamente o mesmo que AddStaticPickup, exceto que retorna um ID de pickup que pode ser usado para destruí-lo posteriormente e ser rastreado usando OnPlayerPickUpPickup.
+Esta função faz exatamente o mesmo que [AddStaticPickup](AddStaticPickup), exceto que retorna um ID de pickup que pode ser usado para destruí-lo posteriormente e ser rastreado usando [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup).
 
 | Nome                             | Descrição                                                                                |
 | -------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@ O ID do pickup criado, -1 em caso de falha (limite máximo de pickup).
 
 ## Exemplos
 
-```c
+```pawn
 new pickup_Armour; // Cria uma variável para armazenar o ID do pickup
 
 public OnGameModeInit()
@@ -39,13 +39,13 @@ DestroyPickup(pickup_Armour); // Exemplo de uso do ID do pickup
 pickup_Armour = 0; // variável pickup precisa ser resetada para evitar conflitos futuros
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-- O único tipo de pickup que pode ser coletado de dentro de um veículo é 14 (exceto para pickups especiais como propinas).
+- O único [tipo de pickup](../resources/pickuptypes) que pode ser coletado de dentro de um veículo é **14** (exceto para pickups especiais como propinas).
 - Pickups são mostrados para, e podem ser coletados por todos os jogadores.
-- É possível que se DestroyPickup() for usado quando um pickup é coletado, mais de um jogador pode coletar o pickup, devido ao lag. Isso pode ser evitado através do uso de variáveis.
+- É possível que se DestroyPickup for usado quando um pickup é coletado, mais de um jogador pode coletar o pickup, devido ao lag. Isso pode ser evitado através do uso de variáveis.
 - Certos tipos de pickup vêm com 'respostas automáticas', por exemplo usar um modelo M4 no pickup automaticamente dará ao jogador a arma e alguma munição.
 
 :::
@@ -58,7 +58,7 @@ Para pickups totalmente programados, o tipo 1 deve ser usado.
 
 :::warning
 
-Bug(s) Conhecido(s): Pickups que têm um X ou Y menor que -4096.0 ou maior que 4096.0 não aparecerão e não acionarão OnPlayerPickUpPickup também.
+**Bug(s) Conhecido(s):** Pickups que têm um X ou Y menor que -4096.0 ou maior que 4096.0 não aparecerão e não acionarão [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) também.
 
 :::
 
@@ -79,7 +79,6 @@ Bug(s) Conhecido(s): Pickups que têm um X ou Y menor que -4096.0 ou maior que 4
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Obtém o ID do mundo virtual de um pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Mostra um pickup para um jogador específico.
 - [HidePickupForPlayer](HidePickupForPlayer): Oculta um pickup para um jogador específico.
-- [SetPickupForPlayer](SetPickupForPlayer): Ajusta o modelo, tipo e posição do pickup para um jogador específico.
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que será visível apenas para um jogador.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destrói um pickup de jogador.
 

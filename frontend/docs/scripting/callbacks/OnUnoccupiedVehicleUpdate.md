@@ -23,13 +23,13 @@ This callback is called when a player's client updates/syncs the position of a v
 
 ## Returns
 
-Returning 0 in this callback will stop the vehicle's position being synced to other players. Update is still sent to the updating player.
+Returning **0** in this callback will stop the vehicle's position being synced to other players. Update is still sent to the updating player.
 
 It is always called first in filterscripts so returning 0 there also blocks other scripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
     // Check if it moved far
@@ -43,7 +43,7 @@ public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

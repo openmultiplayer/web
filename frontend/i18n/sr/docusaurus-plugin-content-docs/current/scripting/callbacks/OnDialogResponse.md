@@ -13,7 +13,7 @@ tags: ["dialog"]
 | ----------- | ---------------------------------------------------------------------------------------------------------------------- |
 | playerid    | ID играча који одговара на дијалог.                                                                                    |
 | dialogid    | ID дијалога на који је играч одговорио, додељен у ShowPlayerDialog.                                                    |
-| response    | 1 за леви дугме и 0 за десно дугме (ако је приказан само један дугме, увек 1).                                         |
+| response    | **1** за леви дугме и **0** за десно дугме (ако је приказан само један дугме, увек 1).                                 |
 | listitem    | ID ставке листе коју је играч изабрао (почиње од 0) (само ако се користи дијалог стилa листе, у супротном ће бити -1). |
 | inputtext[] | Текст који је играч унео у улазно поље или текст изабране ставке листе.                                                |
 
@@ -25,7 +25,7 @@ tags: ["dialog"]
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Дефинишите ID дијалога како бисмо могли да обрадимо одговоре.
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // У некој команди
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // У некој команди
@@ -128,7 +128,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // У некој команди

@@ -7,7 +7,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 ## Deskripcija
 
-Provjerava ako je igrač unutar njihovog trenutno postavljenog race checkpointa/markera (SetPlayerRaceCheckpoint).
+Provjerava ako je igrač unutar njihovog trenutno postavljenog race checkpointa/markera ([SetPlayerRaceCheckpoint](SetPlayerRaceCheckpoint)).
 
 | Ime      | Deskripcija            |
 | -------- | ---------------------- |
@@ -15,13 +15,13 @@ Provjerava ako je igrač unutar njihovog trenutno postavljenog race checkpointa/
 
 ## Returns
 
-0: Igrač nije u race checkpointu/markeru.
+**0**: Igrač nije u race checkpointu/markeru.
 
-1: Igrač jeste u race checkpointu/markeru.
+**1**: Igrač jeste u race checkpointu/markeru.
 
 ## Primjeri
 
-```c
+```pawn
 if (IsPlayerInRaceCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100);

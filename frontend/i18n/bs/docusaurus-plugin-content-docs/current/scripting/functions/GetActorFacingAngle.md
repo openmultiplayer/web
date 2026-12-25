@@ -11,22 +11,22 @@ tags: ["actor"]
 
 Pogledaj ugao posmatranja actora
 
-| Ime        | Deskripcija                                                                              |
-| ---------- | ---------------------------------------------------------------------------------------- |
-| actorid    | ID actora za dobivanje ugla posmatranja. Returnan (vraćen) od CreateActor funkcije.      |
-| &Float:ang | Float varijabla proslijeđena referencom, u kojoj će biti pohranjen ugao gledanja actora. |
+| Ime        | Deskripcija                                                                                        |
+| ---------- | -------------------------------------------------------------------------------------------------- |
+| actorid    | ID actora za dobivanje ugla posmatranja. Returnan (vraćen) od [CreateActor](CreateActor) funkcije. |
+| &Float:ang | Float varijabla proslijeđena referencom, u kojoj će biti pohranjen ugao gledanja actora.           |
 
 ## Returns
 
-1: Funkcija je uspješno izvršena.
+**1**: Funkcija je uspješno izvršena.
 
-0: Funkcija nije uspjela da se izvrši. Navedeni actor ne postoji.
+**0**: Funkcija nije uspjela da se izvrši. Navedeni actor ne postoji.
 
 Ugao gledanja actora je pohranjen u navedenoj varijabli.
 
 ## Primjeri
 
-```c
+```pawn
 new Float:facingAngle;
 GetActorFacingAngle(actorid, facingAngle);
 ```

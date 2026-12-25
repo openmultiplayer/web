@@ -9,7 +9,7 @@ tags: ["player", "vehicle"]
 
 این تابع ID وسیله نقلیه‌ای که بازیکن در حال حاضر در آن است را دریافت می‌کند.
 
-**نکته:** ID مدل وسیله نقلیه نیست. برای آن [GetVehicleModel](GetVehicleModel) را ببینید.
+**نکته:** ID مدل وسیله نقلیه **نیست**. برای آن [GetVehicleModel](GetVehicleModel) را ببینید.
 
 | نام      | توضیحات                                                       |
 | -------- | ------------------------------------------------------------- |
@@ -21,7 +21,7 @@ ID وسیله نقلیه یا **0** اگر در وسیله نقلیه نباشد
 
 ## مثال‌ها
 
-```c
+```pawn
 // Add 10x Nitro if the player is in a car. Might be called on a command.
 new vehicleId = GetPlayerVehicleID(playerid);
 if (vehicleId != 0)

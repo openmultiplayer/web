@@ -19,7 +19,7 @@ tags: ["player", "menu"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerExitedMenu(playerid)
 {
     TogglePlayerControllable(playerid, true); // unfreeze the player when they exit a menu

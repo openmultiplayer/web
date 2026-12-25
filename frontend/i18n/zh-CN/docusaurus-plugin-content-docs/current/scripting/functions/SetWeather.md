@@ -2,7 +2,7 @@
 title: SetWeather
 sidebar_label: SetWeather
 description: 为所有玩家设置世界天气。
-tags: []
+tags: ["world", "weather"]
 ---
 
 ## 描述
@@ -19,7 +19,7 @@ tags: []
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/sandstorm", true)) // 检测沙尘暴指令
@@ -31,12 +31,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
 - 启用[TogglePlayerClock](TogglePlayerClock)后天气会渐变切换，而非立即生效
-- 游戏仅支持 0-20 共 21 种天气 ID，但未做范围校验
+- 游戏仅支持 0-22 共 23 种天气 ID，但未做范围校验
 
 :::
 
@@ -44,8 +44,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [GetWeather](GetWeather): 获取当前全局天气
 - [SetPlayerWeather](SetPlayerWeather): 设置玩家独立天气
-- [SetGravity](SetGravity): 设置全局重力参数
+- [SetGravity](SetGravity): 设置全局重力值
 
 ## 相关资源
 
-- [天气 ID 对照表](../resources/weatherid)
+- [天气ID](../resources/weatherid)

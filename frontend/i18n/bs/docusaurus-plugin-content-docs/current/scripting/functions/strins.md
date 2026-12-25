@@ -2,7 +2,7 @@
 title: strins
 sidebar_label: strins
 description: Umetni string u drugi string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -14,7 +14,7 @@ Umetni string u drugi string.
 | string[]                | String u kojeg želite umetnuti substr.       |
 | const substr[]          | String kojeg želite umetnuti u drugi string. |
 | pos                     | Pozicija za početak umetanja.                |
-| maxlength=sizeof string | Maksimalna veličina za unijeti.              |
+| maxlength = sizeof string | Maksimalna veličina za unijeti.              |
 
 ## Returns
 
@@ -22,7 +22,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Dodaj [AFK] tag na početak igračevog imena
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);

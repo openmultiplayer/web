@@ -7,7 +7,7 @@ tags: ["math", "floating-point"]
 
 ## Description
 
-Ibinabalik ng function na ito ang absolute value ng float.
+Ibinabalik ng function na ito ang [absolute value](https://en.wikipedia.org/wiki/Absolute_value) ng float.
 
 | Name        | Description                                        |
 | ----------- | -------------------------------------------------- |
@@ -19,7 +19,7 @@ Ang ganap na halaga ng float (bilang isang float value).
 
 ## Examples
 
-```c
+```pawn
 floatabs(47.0); // Magbabalik ito ng 47.0.
 floatabs(-47.0); // Magbabalik ito ng pareho sa una.
 ```

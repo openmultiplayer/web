@@ -20,11 +20,11 @@ Postavlja boju vozila prikaza modela u player-textdrawu (ako je prikazano vozilo
 
 Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Textdraw MORA koristiti font TEXT_DRAW_FONT_MODEL_PREVIEW i prikazivati ​​vozilo kako bi ova funkcija imala efekta.
+Textdraw MORA koristiti font TEXT_DRAW_FONT_MODEL_PREVIEW i prikazivati vozilo kako bi ova funkcija imala efekta.
 
 :::
 

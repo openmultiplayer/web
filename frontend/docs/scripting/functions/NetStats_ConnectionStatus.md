@@ -19,7 +19,7 @@ The player's [connection status](../resources/connectionstatus), as an integer v
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectionstatus"))

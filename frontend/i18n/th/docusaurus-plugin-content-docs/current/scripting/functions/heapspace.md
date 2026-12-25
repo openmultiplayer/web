@@ -2,7 +2,7 @@
 title: heapspace
 sidebar_label: heapspace
 description: Returns the amount of memory available for the heap/stack in bytes.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Returns the amount of memory available for the heap/stack in bytes.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Heapspace: %i kilobytes", heapspace() / 1024);

@@ -2,12 +2,12 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: Premjestite objekt na novi položaj zadanom brzinom.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripcija
 
-Premjestite objekt na novi položaj zadanom brzinom. Igrači/vozila će 'surfati' objektom dok se kreće.
+Premjestite [objekt](CreateObject) na novi položaj zadanom brzinom. Igrači/vozila će 'surfati' objektom dok se kreće.
 
 | Ime         | Deskripcija                                            |
 | ----------- | ------------------------------------------------------ |
@@ -26,7 +26,7 @@ Vrijeme koje će biti potrebno da se objekt pomakne u milisekundama.
 
 ## Primjeri
 
-```c
+```pawn
 new gAirportGate; // Negdje na vrhu skripte
 
 public OnGameModeInit()
@@ -51,11 +51,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Ovu funkciju možete koristiti za nesmetano okretanje objekata. Međutim, da bi se to postiglo, objekt se također mora premjestiti. Navedena rotacija je rotacija koju će objekt imati nakon kretanja. Stoga se objekt neće okretati kada se ne primijeni nikakvo kretanje. Za primjer skripte pogledajte filtrirnu datoteku ferriswheel.pwn koju je izradio Kye uključen u paket poslužitelja (SA-MP 0.3d i noviji). Da biste u potpunosti razumjeli gornju napomenu, možete (ali ne ograničavajući se na to) povećati Z poziciju za (+0.001), a zatim (-0.001) nakon ponovnog pomicanja, jer ako ne promijenite X, Y ili Z neće rotirati objekt.
+- Ovu funkciju možete koristiti za nesmetano okretanje objekata. Međutim, da bi se to postiglo, objekt se također mora **premjestiti**. Navedena rotacija je rotacija koju će objekt imati nakon kretanja. Stoga se objekt neće okretati kada se ne primijeni nikakvo kretanje. Za primjer skripte pogledajte filtrirnu datoteku ferriswheel.pwn koju je izradio Kye uključen u paket poslužitelja (SA-MP 0.3d i noviji).
+- Da biste u potpunosti razumjeli gornju napomenu, možete (ali ne ograničavajući se na to) povećati Z poziciju za (+0.001), a zatim (-0.001) nakon ponovnog pomicanja, jer ako ne promijenite X, Y ili Z neće rotirati objekt.
 
 :::
 

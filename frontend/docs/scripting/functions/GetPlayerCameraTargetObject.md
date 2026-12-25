@@ -21,7 +21,7 @@ The ID of the object playerid is looking at. If INVALID_OBJECT_ID (65535) is ret
 
 ## Examples
 
-```c
+```pawn
 new globalObjectID;
 
 public OnGameModeInit()
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

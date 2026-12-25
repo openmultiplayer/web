@@ -7,7 +7,7 @@ tags: ["player", "3dtextlabel"]
 
 ## Deskripcija
 
-Uništi 3D text label koji je kreiran koristeći CreatePlayer3DTextLabel.
+Uništi 3D text label koji je kreiran koristeći [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel).
 
 | Ime                 | Deskripcija                             |
 | ------------------- | --------------------------------------- |
@@ -16,13 +16,13 @@ Uništi 3D text label koji je kreiran koristeći CreatePlayer3DTextLabel.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da spomenuti label ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da spomenuti label ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText3D:labelid = CreatePlayer3DTextLabel(...);
 
 // Later...

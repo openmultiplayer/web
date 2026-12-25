@@ -2,19 +2,19 @@
 title: SendClientMessage
 sidebar_label: SendClientMessage
 description: This function sends a message to a specific player with a chosen color in the chat.
-tags: []
+tags: ["player", "chat"]
 ---
 
 ## Description
 
-This function sends a message to a specific player with a chosen color in the chat. The whole line in the chatbox will be in the set color unless color embedding is used.
+This function sends a message to a specific player with a chosen color in the chat. The whole line in the chatbox will be in the set color unless [color embedding](../resources/colorslist#color-embedding) is used.
 
-| Name             | Description                                           |
-| ---------------- | ----------------------------------------------------- |
-| playerid         | The ID of the player to display the message to.       |
-| color            | The color of the message (0xRRGGBBAA Hex format).     |
-| const format[]   | The text that will be displayed (max 144 characters). |
-| OPEN_MP_TAGS:... | Indefinite number of arguments of any tag.            |
+| Name             | Description                                               |
+| ---------------- | --------------------------------------------------------- |
+| playerid         | The ID of the player to display the message to.           |
+| color            | The color of the message (0xRRGGBBAA Hex format).         |
+| const format[]   | The text that will be displayed **(max 144 characters)**. |
+| OPEN_MP_TAGS:... | Indefinite number of arguments of any tag.                |
 
 ## Returns
 
@@ -24,7 +24,7 @@ This function sends a message to a specific player with a chosen color in the ch
 
 ## Examples
 
-```c
+```pawn
 #define COLOR_RED 0xFF0000FF
 
 public OnPlayerConnect(playerid)
@@ -48,12 +48,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## Notes
+## Good to know
 
 :::tip
 
-- You can use color embedding for multiple colors in the message.
-- Using '-1' as the color will make the text white (for the simple reason that -1, when represented in hexadecimal notation, is 0xFFFFFFFF).
+- You can use [color embedding](../resources/colorslist#color-embedding) for multiple colors in the message.
+- Using '-1' as the color will make the text white (for the simple reason that -1, when represented in [hexadecimal notation](../resources/hexcolors), is 0xFFFFFFFF).
 
 :::
 

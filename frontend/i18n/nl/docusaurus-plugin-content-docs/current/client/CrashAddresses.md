@@ -1,6 +1,7 @@
 ---
 title: Crash-adressen
 sidebar_label: Crash-adressen
+tags: ["client", "troubleshooting", "crash"]
 ---
 
 Onderstaande tabel bevat veelvoorkomende crash-adressen die helpen het probleem te herleiden en in de toekomst te voorkomen. In de meeste gevallen crasht de client door een probleem in het script. Overigens is SA:MP tegenwoordig behoorlijk stabiel.

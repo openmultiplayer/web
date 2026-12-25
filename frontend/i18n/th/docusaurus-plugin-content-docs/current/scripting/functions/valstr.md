@@ -2,7 +2,7 @@
 title: valstr
 sidebar_label: valstr
 description: Convert an integer into a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -21,24 +21,24 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[4];
 new iValue = 250;
-valstr(string,iValue); // string is now "250"
+valstr(string, iValue); // string is now "250"
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
 Passing a high value to this function can cause the server to freeze/crash. Fixes are available. Below is a fix that can be put straight in to your script (before valstr is used anywhere). open.mp includes this fix.
 
-```c
+```pawn
 // valstr fix by Slice
 stock FIX_valstr(dest[], value, bool:pack = false)
 {
     // format can't handle cellmin properly
-    static const cellmin_value[] = !"-2147483648";
+    static const cellmin_value[] = !"-2147483648";
 
     if (value == cellmin)
         pack && strpack(dest, cellmin_value, 12) || strunpack(dest, cellmin_value, 12);

@@ -16,22 +16,22 @@ Postavlja nivo pijanosti igrača zbog kojeg se igračeva kamera njiše i vozila 
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/drunk", true) == 0)
 {
-    SetPlayerDrunkLevel (playerid, 4000);
+    SetPlayerDrunkLevel(playerid, 4000);
     SendClientMessage(playerid, 0xFFFFFFAA, "Sada si pijan; nemoj da piješ i voziš!");
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

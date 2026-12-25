@@ -24,7 +24,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## نحوه استفاده
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

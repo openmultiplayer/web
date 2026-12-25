@@ -1,6 +1,7 @@
 ---
 title: "Contrôle d'un serveur"
 description: Commandes utiles pour contrôler un serveur.
+tags: ["server", "administration", "rcon"]
 ---
 
 ## Changer de mode de jeu
@@ -61,7 +62,7 @@ Pour ajouter un nouveau joueur à bannir, ajoutez simplement un objet au tableau
 
 `ADRESSE_IP` étant l'adresse IP du joueur à bannir.
 
-##### Fonction Ban()
+##### Fonction Ban
 
 La fonction [Ban](../scripting/functions/Ban) peut être utilisée pour bannir un joueur à partir d'un script. La fonction [BanEx](../scripting/functions/BanEx) ajoutera une raison facultative comme ceci :
 
@@ -150,7 +151,7 @@ unbanip 13.37.13.37
 
 Pour les débannir, utilisez simplement la commande `unbanip`.
 
-#### reloadbans
+#### reloadbans
 
 `bans.json` est un fichier qui contient les informations sur les adresses IP actuellement bannies du serveur. Ce fichier est lu au démarrage du serveur, donc si vous débloquez une adresse IP/personne en modifiant le fichier, vous DEVEZ taper la commande RCON `reloadbans` pour que le serveur lise à nouveau `bans.json` et lui permette de rejoindre le serveur.
 
@@ -186,7 +187,7 @@ Voici les fonctions que vous pouvez utiliser en tant qu'administrateur:
 | `/rcon weburl [server url]`       | Change l'URL affichée dans le client open.mp                                                                                                                                     |
 | `/rcon unloadfs`                  | Retire le filterscript (_exemple: /rcon unloadfs adminfs_).                                                                                                                      |
 | `/rcon reloadfs`                  | Recharge le filterscript (_exemple: /rcon reloadfs adminfs_).                                                                                                                    |
-| `/rcon rcon\_password [PASSWORD]` | Change le mot de passe RCON                                                                                                                                                      |
+| `/rcon rcon_password [PASSWORD]`  | Change le mot de passe RCON                                                                                                                                                      |
 | `/rcon password [password]`       | Change ou reset le mot de passe du serveur                                                                                                                                       |
 | `/rcon messageslimit [count]`     | Modifie le nombre de message par secondes que le client envoie au serveur (valeur par défaut: 500)                                                                               |
 | `/rcon ackslimit [count]`         | Modifie le nombre de "acks" (nombre de paquets envoyés avant d'attendre un accusé de réception) (valeur par défaut: 3000)                                                        |

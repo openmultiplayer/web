@@ -24,7 +24,7 @@ tags: ["player", "gangzone", "playergangzone"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

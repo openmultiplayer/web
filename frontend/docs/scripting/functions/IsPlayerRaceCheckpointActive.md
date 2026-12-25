@@ -21,7 +21,7 @@ Returns **false** if there is no race checkpoint currently shown, otherwise retu
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerRaceCheckpointActive(playerid))

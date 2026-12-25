@@ -20,7 +20,7 @@ Checks if the given object ID is valid for the given player.
 
 ## Examples
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

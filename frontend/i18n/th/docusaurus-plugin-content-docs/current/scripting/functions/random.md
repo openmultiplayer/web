@@ -2,12 +2,12 @@
 title: random
 sidebar_label: random
 description: Get a pseudo-random number.
-tags: []
+tags: ["core"]
 ---
 
 ## คำอธิบาย
 
-Get a pseudo-random number.
+Get a [pseudo-random number](https://en.wikipedia.org/wiki/Pseudorandom_number_generator).
 
 | Name | Description                                                                |
 | ---- | -------------------------------------------------------------------------- |
@@ -19,13 +19,13 @@ A random number ranging from 0 to max-1.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new value = random(5);
 
 // 'value' might be 0, 1, 2, 3 or 4. 5 possible values.
 ```
 
-```c
+```pawn
 new Float:RandomSpawn[][4] =
 {
     // Positions, (X, Y, Z and Facing Angle)
@@ -40,7 +40,7 @@ public OnPlayerSpawn(playerid)
     new rand = random(sizeof(RandomSpawn));
 
     // SetPlayerPos to the random spawn data
-    SetPlayerPos(playerid, RandomSpawn[rand][0], RandomSpawn[rand][1],RandomSpawn[rand][2]);
+    SetPlayerPos(playerid, RandomSpawn[rand][0], RandomSpawn[rand][1], RandomSpawn[rand][2]);
 
     // SetPlayerFacingAngle to the random facing angle data
     SetPlayerFacingAngle(playerid, RandomSpawn[rand][3]);
@@ -48,7 +48,7 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

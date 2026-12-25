@@ -21,17 +21,17 @@ Cette callback est appelée à chaque fois qu'un client/joueur modifie son statu
 
 ## Exemples
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new iCurWeap = GetPlayerWeapon(playerid); // Retourne l'arme actuelle du joueur
-    if(iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // S'il l'arme à changer depuis la dernière mise à jour
+    if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // S'il l'arme à changer depuis la dernière mise à jour
     {
         // Appelons une callback nommée OnPlayerChangeWeapon
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Met à jour la variable arme du joueur
     }
-    return 1; // Envoi de la mise à jour à tous les joueurs.
+    return 1; // Envoi de la mise à jour à tous les joueurs
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -49,19 +49,19 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
 	new Float:fHealth;
 
 	GetPlayerHealth(playerid, fHealth);
 
-	if(fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
+	if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
 	{
-	    // La vie du joueur a changé depuis la dernière mise à jour, c'est donc bien la mise à jour qui a été envoyée.
-	    // Vérifions s'il a perdu ou gagné de la vie (anti-cheat vie ? ;))
+	    // La vie du joueur a changé depuis la dernière mise à jour, c'est donc bien la mise à jour qui a été envoyée
+	    // Vérifions s'il a perdu ou gagné de la vie
 
-	    if(fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
+	    if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
 	    {
 	        /* Il a gagné de la vie! Triche? */
 
@@ -76,7 +76,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 

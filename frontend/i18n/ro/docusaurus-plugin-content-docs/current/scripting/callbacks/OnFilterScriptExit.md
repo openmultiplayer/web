@@ -2,7 +2,7 @@
 title: OnFilterScriptExit
 sidebar_label: OnFilterScriptExit
 description: Acest callback este apelat atunci când un script de filtru este descărcat.
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Descriere
@@ -11,7 +11,7 @@ Acest callback este apelat atunci când un script de filtru este descărcat. Est
 
 ## Exemple
 
-```c
+```pawn
 public OnFilterScriptExit()
 {
     print("\n--------------------------------------");

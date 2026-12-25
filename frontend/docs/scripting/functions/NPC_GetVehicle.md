@@ -21,7 +21,7 @@ Returns the vehicle ID the NPC is in, or INVALID_VEHICLE_ID if not in any vehicl
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkvehicle", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns INVALID_VEHICLE_ID if the NPC is not in any vehicle
 

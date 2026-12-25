@@ -2,6 +2,7 @@
 title: Estado das Luzes do Veículo
 sidebar_label: Estado das Luzes do Veículo
 description: Definições de estado das luzes do veículo.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

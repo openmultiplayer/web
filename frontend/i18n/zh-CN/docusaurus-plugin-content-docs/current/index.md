@@ -1,34 +1,29 @@
 ---
 title: 简介
 sidebar_label: 简介
-description: 关于 open.mp 和 SA-MP 修改版的文档
-sidebar_position: 1
+description: open.mp 与 SA-MP 文档：架设服务器、用 Pawn 编写脚本以及联机游玩。
+sidebar_position: 0
+tags: ["getting started"]
 ---
 
-# SA-MP Wiki 与 open.mp 文档
+import DocsIntroCards, { DocsIntroTools } from "@site/src/components/DocsIntro";
 
-欢迎来到由 open.mp 团队及广大 SA-MP 社区共同维护的 SA-MP/open.mp 知识库！
+# open.mp 文档
 
-本站致力于为 SA-MP 和 open.mp 提供易于访问且方便贡献的文档资源。
+运行服务器、用 Pawn 编写脚本、在 open.mp 上游玩所需的一切，包括完整的 SA-MP Wiki。按 <kbd>Ctrl</kbd> + <kbd>K</kbd> 可搜索所有页面，或查看[常见问题](/docs/faq)快速获得解答。
 
-## SA-MP 原版 Wiki 现状
+:::tip[从 SA-MP 迁移？]
 
-遗憾的是，原 SA-MP Wiki 已于 2020 年 9 月下旬下线，后以不可编辑的存档形式恢复。
+open.mp 向后兼容 SA-MP，你的游戏模式、过滤脚本和玩家客户端都能继续使用。[安装指南](/docs/server/Installation)介绍如何迁移服务器，[open.mp 函数](/docs/server/omp-functions)列出新增内容。
 
-~~我们需要社区的力量将原 Wiki 内容迁移至这个新家！~~
-衷心感谢社区！原 Wiki 内容已迁移至此。
+:::
 
-若你有意参与，请查阅[贡献指南](/docs/meta/Contributing)了解详情。
+<DocsIntroCards />
 
-如果你不熟悉 GitHub 使用也无需担心！你可以通过以下方式提供帮助：
+## 工具
 
-- 通过 [Discord](https://discord.gg/samp)、[论坛](https://forum.open.mp) 或社交媒体反馈问题
-- 最重要的事：_广而告之！_ 欢迎收藏本站并分享给所有寻找 SA-MP Wiki 下落的开发者
+<DocsIntroTools />
 
-我们诚邀你参与以下内容的完善：
+## 帮助改进文档
 
-- 文档改进
-- 常见任务教程（如构建基础游戏模式）
-- 常用库与插件使用指南
-
-若你有意贡献，请访问 [GitHub 项目页](https://github.com/openmultiplayer/web)。
+这些文档源自 2020 年下线的 SA-MP Wiki，每个页面都可以编辑。请参阅[贡献指南](/docs/meta/Contributing)，或在任意页面使用 **在 GitHub 上编辑**。也可以在 [Discord](https://discord.gg/samp) 或[论坛](https://forum.open.mp)报告错误。

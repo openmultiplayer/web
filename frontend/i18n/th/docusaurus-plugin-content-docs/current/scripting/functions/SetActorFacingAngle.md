@@ -2,7 +2,7 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: Set the facing angle of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -15,20 +15,20 @@ tags: []
 
 Set the facing angle of an actor.
 
-| Name    | Description                                                              |
-| ------- | ------------------------------------------------------------------------ |
-| actorid | The ID of the actor to set the facing angle of. Returned by CreateActor. |
-| ang     | The facing angle to set for the actor.                                   |
+| Name      | Description                                                              |
+| --------- | ------------------------------------------------------------------------ |
+| actorid   | The ID of the actor to set the facing angle of. Returned by CreateActor. |
+| Float:ang | The facing angle to set for the actor.                                   |
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The actor specified does not exist.
+**0**: The function failed to execute. The actor specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -41,7 +41,7 @@ public OnGameModeInit()
 SetActorFacingAngle(MyActor, 180.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

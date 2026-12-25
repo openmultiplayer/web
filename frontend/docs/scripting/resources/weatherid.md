@@ -1,6 +1,7 @@
 ---
 title: Weather IDs
 sidebar_label: Weather IDs
+tags: ["world", "weather"]
 ---
 
 A list of weather IDs used by [SetWeather](../functions/SetWeather) and [SetPlayerWeather](../functions/SetPlayerWeather) functions.

@@ -9,12 +9,12 @@ tags: ["player"]
 
 Lees de huidige key‑states van een speler.
 
-| Naam      | Beschrijving                                            |
-| --------- | ------------------------------------------------------- |
-| playerid  | ID van de speler.                                       |
-| &KEY:keys | Bitmask met key‑states (zie [Keys](../resources/keys)). |
-| updown    | Up/down‑state.                                          |
-| leftright | Left/right‑state.                                       |
+| Naam      | Beschrijving                                                                                              |
+| --------- | --------------------------------------------------------------------------------------------------------- |
+| playerid  | ID van de speler.                                                                                         |
+| &KEY:keys | [Bitmask](https://en.wikipedia.org/wiki/Mask_(computing)) met key‑states (zie [Keys](../resources/keys)). |
+| updown    | Up/down‑state.                                                                                            |
+| leftright | Left/right‑state.                                                                                         |
 
 ## Retourneert
 
@@ -22,7 +22,7 @@ Keys worden in de opgegeven variabelen opgeslagen.
 
 ## Voorbeeld
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new KEY:keys, updown, leftright;
@@ -35,9 +35,10 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Opmerkingen
+## Goed om te weten
 
-Alleen de FUNCTIE van toetsen wordt gedetecteerd; niet de fysieke toets. Bijvoorbeeld SPRINT i.p.v. SPATIE. In voertuigen worden A en D niet herkend; W en S wel via `keys`.
+- Alleen de FUNCTIE van toetsen wordt gedetecteerd; niet de fysieke toets. Bijvoorbeeld **SPRINT** i.p.v. **SPATIE**.
+- In voertuigen worden A en D niet herkend; W en S wel via `keys`.
 
 ## Gerelateerde Callbacks
 

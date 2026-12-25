@@ -23,7 +23,7 @@ A função retorna o número de veículos armazenados no array.
 
 ## Exemplos
 
-```c
+```pawn
 new vehicles[MAX_VEHICLES];
 
 GetVehicles(vehicles, sizeof(vehicles));

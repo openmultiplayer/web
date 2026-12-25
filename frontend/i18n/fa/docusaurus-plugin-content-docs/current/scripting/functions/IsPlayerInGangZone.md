@@ -22,7 +22,7 @@ tags: ["player", "gangzone"]
 
 **false** - بازیکن در gangzone نیست.
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

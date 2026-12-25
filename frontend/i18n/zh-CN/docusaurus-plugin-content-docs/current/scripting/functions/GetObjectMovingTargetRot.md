@@ -2,10 +2,10 @@
 title: GetObjectMovingTargetRot
 sidebar_label: GetObjectMovingTargetRot
 description: 获取物体的移动目标旋转参数
-tags: ["物体"]
+tags: ["object"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
@@ -26,7 +26,7 @@ tags: ["物体"]
 
 ## 示例代码
 
-```c
+```pawn
 new objectid = CreateObject(968, 1023.79541, -943.75879, 42.31450,   0.00000, 0.00000, 10.00000);
 MoveObject(objectid, 1023.79541, -943.75879, 42.31450,  0.8,   0.00000, -90.00000, 10.00000);
 
@@ -44,4 +44,4 @@ GetObjectMovingTargetRot(objectid, rotationX, rotationY, rotationZ);
 ## 相关函数
 
 - [GetObjectMovingTargetPos](GetObjectMovingTargetPos): 获取物体的移动目标位置
-- [GetPlayerObjectMovingTargetRot](GetPlayerObjectMovingTargetRot): 获取玩家物体的移动目标旋转参数
+- [GetPlayerObjectMovingTargetRot](GetPlayerObjectMovingTargetRot): 获取玩家物体的移动目标旋转

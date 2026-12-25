@@ -18,13 +18,13 @@ Dobij oružje i streljivo u određenom igračevom slotu oružja (npr. oružje u 
 
 ## Returns
 
-1: Funkcija uspješno izvršena..
+**1**: Funkcija uspješno izvršena..
 
-0: Funkcija neuspješno izvršena. Igrač nije povezan i/ili je navedeni slot za oružje nevažeći (važeće 0-12).
+**0**: Funkcija neuspješno izvršena. Igrač nije povezan i/ili je navedeni slot za oružje nevažeći (važeće 0-12).
 
 ## Primjeri
 
-```c
+```pawn
 // Uobičajena upotreba: nabavite sve oružje i pohranite podatke u niz koji sadrži 13 slotova
 // Prva vrijednost je ID oružja, a druga streljivo
 
@@ -36,7 +36,7 @@ for (new i = 0; i <= 12; i++)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

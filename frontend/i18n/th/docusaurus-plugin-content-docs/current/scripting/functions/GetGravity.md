@@ -2,7 +2,7 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: Get the currently set gravity.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## คำอธิบาย
@@ -14,15 +14,15 @@ Get the currently set gravity.
 
 ## ตัวอย่าง
 
-```c
-#if !defined GetGravity
+```pawn
+#if !defined GetGravity
     native Float:GetGravity();
 #endif
 
 printf("Current gravity: %f", GetGravity());
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

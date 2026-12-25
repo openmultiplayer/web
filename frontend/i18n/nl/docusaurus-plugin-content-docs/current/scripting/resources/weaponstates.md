@@ -2,6 +2,7 @@
 title: "Wapenstatussen"
 sidebar_label: "Wapenstatussen"
 description: Constants voor wapenstatus.
+tags: ["weapon"]
 ---
 
 De volgende wapenstatussen zijn beschikbaar (gebruikt door [GetPlayerWeaponState](../functions/GetPlayerWeaponState)):

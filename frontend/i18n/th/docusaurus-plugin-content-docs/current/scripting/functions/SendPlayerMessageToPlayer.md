@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## คำอธิบาย
 
-Sends a message in the name of a player to another player on the server. The message will appear in the chat box but can only be seen by the user specified with 'playerid'. The line will start with the sender's name in their color, followed by the message in white.
+Sends a message in the name of a player to another player on the server. The message will appear in the chat box but can only be seen by the user specified with `playerid`. The line will start with the sender's name in their color, followed by the message in white.
 
 | Name            | Description                                                |
 | --------------- | ---------------------------------------------------------- |
@@ -23,7 +23,7 @@ Sends a message in the name of a player to another player on the server. The mes
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hello", true))
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

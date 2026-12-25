@@ -1,13 +1,14 @@
 ---
 title: Dialog Styles
 sidebar_label: Dialog Styles
+tags: ["dialog"]
 ---
 
 :::note
 
 - Em [OnDialogResponse](../callbacks/OnDialogResponse), pressionar **button1** define **response** para **1**, enquanto pressionar **button2** define **response** para **0**.
 - Todo dialog tem um button2 opcional. Para que ele não seja mostrado, mantenha o parâmetro vazio, como no primeiro exemplo. Os jogadores não poderão clicá-lo, mas eles ainda poderão apertar ESC e chamar [OnDialogResponse](../callbacks/OnDialogResponse) com **response** = **0**.
-- [ShowPlayerDialog](../functions/ShowPlayerDialog): As cores embutidas podem ser utilizadas nos parâmetros: **caption**, **info**, **button1** e **button2**.
+- [ShowPlayerDialog](../functions/ShowPlayerDialog): As [cores embutidas](colorslist#color-embedding) podem ser utilizadas nos parâmetros: **caption**, **info**, **button1** e **button2**.
 
 :::
 
@@ -15,8 +16,8 @@ sidebar_label: Dialog Styles
 - Por várias limitações, visite a página de [Limites](limits).
 - Para exemplos de resposta, o seguinte código será usado:
 
-```c
-public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[ ] )
+```pawn
+public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("playerid = %d, dialogid = YOUR_DIALOGID, response = %d, listitem = %d, inputtext = '%s' (size: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
     return 1;
@@ -33,11 +34,11 @@ Visualização:
 
 - **\t** adiciona um TAB (mais espaço).
 - **\n** cria uma nova linha.
-- Cores embutidas não resetarão após \n ou \t
+- [Cores embutidas](colorslist#color-embedding) não resetarão após **\n** ou **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\n\tInfo", "Button 1", "");
 ```
 
@@ -50,7 +51,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_MSGBOX, "Caption", "Info\
 
 :::
 
-```c
+```pawn
 // Botão pressionado
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -68,11 +69,11 @@ Visualização:
 
 - **\t** adiciona um TAB (mais espaço).
 - **\n** cria uma nova linha.
-- Cores embutidas não resetarão após \n ou \t
+- [Cores embutidas](colorslist#color-embedding) não resetarão após **\n** ou **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter information below:", "Button 1", "Button 2");
 ```
 
@@ -85,7 +86,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_INPUT, "Caption", "Enter 
 
 :::
 
-```c
+```pawn
 // Escreveu "input" e apertou o botão esquerdo
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -103,11 +104,11 @@ Visualização:
 
 - **\t** adiciona um TAB (mais espaço).
 - **\n** cria uma nova linha.
-- Cores embutidas não resetarão após \n ou \t
+- [Cores embutidas](colorslist#color-embedding) não resetarão após **\n** ou **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\n{FFFF00}Item 1\nItem 2", "Button 1", "Button 2");
 ```
 
@@ -120,7 +121,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_LIST, "Caption", "Item 0\
 
 :::
 
-```c
+```pawn
 // Selecionou o primeiro item e apertou o botão esquerdo
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 0' (size: 6)
 
@@ -132,7 +133,7 @@ playerid = 0, dialogid = YOUR_DIALOGID, response = 0, listitem = 1, inputtext = 
 
 :::note
 
-- Similar ao **DIALOG_STYLE_INPUT**.
+Similar ao **DIALOG_STYLE_INPUT**.
 
 :::
 
@@ -147,7 +148,7 @@ Visualização:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Enter private information below:", "Button 1", "Button 2");
 ```
 
@@ -160,7 +161,7 @@ ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_PASSWORD, "Caption", "Ent
 
 :::
 
-```c
+```pawn
 // Escreveu "input" e apertou o botão esquerdo
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -178,7 +179,7 @@ Este estilo foi adicionado na versão **SA-MP 0.3.7** e não funcionará em vers
 
 :::note
 
-- Similar ao **DIALOG_STYLE_LIST**.
+Similar ao **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -190,11 +191,11 @@ Visualização:
 
 - **\t** adiciona um TAB (mais espaço).
 - **\n** cria uma nova linha.
-- Cores embutidas não resetarão após \n ou \t.
+- [Cores embutidas](colorslist#color-embedding) não resetarão após **\n** ou **\t**.
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST, "Caption",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -204,11 +205,11 @@ Pistol\t$1000\t50",
 
 :::note
 
-- **inputtext** é o texto existente na _primeira coluna_ do item **listitem** selecionado, sem as cores.
+**inputtext** é o texto existente na _primeira coluna_ do item **listitem** selecionado, sem as cores.
 
 :::
 
-```c
+```pawn
 // Selecionou o primeiro item e apertou o botão esquerdo
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -226,7 +227,7 @@ Este estilo foi adicionado na versão **SA-MP 0.3.7** e não funcionará em vers
 
 :::note
 
-- Similar ao **DIALOG_STYLE_LIST**.
+Similar ao **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -238,11 +239,12 @@ Showing:
 
 - **\t** cria uma nova coluna.
 - **\n** cria um novo item na lista.
-- Cores embutidas reiniciarão após \n e \t. A primeira linha **info** define o cabeçalho.
+- [Cores embutidas](colorslist#color-embedding) reiniciarão após **\n** e **\t**.
+- A primeira linha **info** define o cabeçalho.
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, YOUR_DIALOGID, DIALOG_STYLE_TABLIST_HEADERS, "Caption",
 "Header 1\tHeader 2\tHeader 3\n\
 Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
@@ -252,11 +254,11 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 :::note
 
-- **inputtext** é o texto contido na _primeira coluna_ do item **listitem** selecionado, sem as possíveis cores.
+**inputtext** é o texto contido na _primeira coluna_ do item **listitem** selecionado, sem as possíveis cores.
 
 :::
 
-```c
+```pawn
 // Selecionou o primeiro item da lista e clicou com o botão esquerdo
 playerid = 0, dialogid = YOUR_DIALOGID, response = 1, listitem = 0, inputtext = 'Item 1 Column 1' (size: 15)
 

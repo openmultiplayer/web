@@ -19,7 +19,7 @@ tags: ["player", "checkpoint"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsPlayerInCheckpoint(playerid))
 {
     SetPlayerHealth(playerid, 100.0);

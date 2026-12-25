@@ -2,7 +2,7 @@
 title: fgetchar
 sidebar_label: fgetchar
 description: Čita jedan znak iz datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ tags: []
 
 | Ime    | Deskripcija                                                      |
 | ------ | ---------------------------------------------------------------- |
-| handle | Upravitelj datoteke za upotrebu, otvorila je fopen ()            |
+| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).     |
 | value  | Ovaj parametar nema koristi, samo ga ostavite na "0".            |
 | utf8   | Ako je tačno, čitajte znak kao UTF-8, inače kao prošireni ASCII. |
 
@@ -21,7 +21,7 @@ Ako uspije, vraća proširenu ASCII ili UTF-8 vrijednost znaka na trenutnoj pozi
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read),
 
@@ -32,7 +32,7 @@ new File:handle = fopen("file.txt", io_read),
 if (handle)
 {
     // Pročitajte sve znakove, zanemarujući UTF-8.
-    while((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, 0, false)) != EOF)
     {
         // Ispiši karakter
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -48,11 +48,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

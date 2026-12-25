@@ -24,7 +24,7 @@ Returns `true` if the position was retrieved successfully, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpos", true))
@@ -46,11 +46,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- All coordinate parameters are passed by reference and will be modified.
+All coordinate parameters are passed by reference and will be modified.
 
 :::
 

@@ -22,7 +22,7 @@ Obtém os dados anexados do rótulo de texto 3D.
 
 Um exemplo para **parentPlayerid**:
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new parentPlayerid;
 new parentVehicleid;
@@ -34,7 +34,7 @@ Get3DTextLabelAttachedData(gMyLabel, parentPlayerid, parentVehicleid);
 ```
 Um exemplo para **parentVehicleid**:
 
-```c
+```pawn
 new Text3D:gVehicle3dText[MAX_VEHICLES];
 new gVehicleId;
 

@@ -1,7 +1,7 @@
 ---
 title: OnGameModeInit
 description: Acest callback este apelat atunci când gamemode-ul a pornit.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Descriere
@@ -16,7 +16,7 @@ Este întotdeauna numit primul în modul de joc.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode pornit!");
@@ -24,11 +24,11 @@ public OnGameModeInit()
 }
 ```
 
-## Note
+## Bine de știut
 
 :::tip
 
-Această funcție poate fi utilizată și într-un filterscript pentru a detecta dacă gamemode-ul se modifică cu comenzi RCON precum changemode sau gmx, deoarece schimbarea de gamemode nu reîncarcă filterscript-ul.
+Această funcție poate fi utilizată și într-un filterscript pentru a detecta dacă gamemode-ul se modifică cu [comenzi RCON](../../server/ControllingServer#comenzi-rcon) precum changemode sau gmx, deoarece schimbarea de gamemode nu reîncarcă filterscript-ul.
 
 :::
 

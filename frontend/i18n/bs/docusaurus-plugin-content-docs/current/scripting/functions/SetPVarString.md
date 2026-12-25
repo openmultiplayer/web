@@ -2,7 +2,7 @@
 title: SetPVarString
 sidebar_label: SetPVarString
 description: Čuva string player (igračevu) varijablu.
-tags: ["pvar"]
+tags: ["player variable", "pvar"]
 ---
 
 ## Deskripcija
@@ -21,22 +21,22 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
-    new h,m,s,str[50];
-    gettime(h,m,s); // Dobij vrijeme
-    format(str,50,"Connected: %d:%d:%d",h,m,s); // kreiraj string sa povezanim vremenom
-    SetPVarString(playerid,"timeconnected",str); // sačuvaj string u varijablu igrača
+    new h, m, s, str[50];
+    gettime(h, m, s); // Dobij vrijeme
+    format(str, 50, "Connected: %d:%d:%d", h, m, s); // kreiraj string sa povezanim vremenom
+    SetPVarString(playerid, "timeconnected", str); // sačuvaj string u varijablu igrača
     return 1;
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Varijable se resetiraju tek nakon što se pozove OnPlayerDisconnect, tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
+Varijable se resetiraju tek nakon što se pozove [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect), tako da su vrijednosti i dalje dostupne u OnPlayerDisconnect.
 
 :::
 

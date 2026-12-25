@@ -2,7 +2,7 @@
 title: SetPlayerFightingStyle
 sidebar_label: SetPlayerFightingStyle
 description: 设置玩家的特殊战斗风格。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/boxing", true) == 0)
@@ -33,11 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-此设置仅影响特殊攻击（瞄准+次要攻击键），普通拳击攻击不受影响
+此设置仅影响特殊攻击（瞄准+次要攻击键），普通拳头攻击不受影响
 
 :::
 

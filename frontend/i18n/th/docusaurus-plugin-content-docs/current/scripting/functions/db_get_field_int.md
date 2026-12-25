@@ -7,12 +7,12 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Get the content of a field as an integer from db_query
+Get the content of a field as an integer from db_query.
 
 | Name              | Description                      |
 | ----------------- | -------------------------------- |
 | DBResult:dbresult | The result to get the data from. |
-| field=0           | The field to get the data from.  |
+| field = 0         | The field to get the data from.  |
 
 ## ส่งคืน
 
@@ -20,7 +20,7 @@ Retrieved value as integer (number).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -95,7 +95,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -146,11 +146,11 @@ public OnGameModeExit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using db_query. But it's protected against NULL references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

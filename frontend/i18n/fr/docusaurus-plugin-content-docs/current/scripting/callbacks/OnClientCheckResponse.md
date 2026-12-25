@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Ce rappel est appelé lorsque la demande SendClientCheck est terminée
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Description
@@ -22,7 +22,7 @@ Il est toujours appelé en premier dans les filtrescripts.
 
 ## Exemples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -31,7 +31,7 @@ public OnPlayerConnect(playerid)
 
 public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 {
-    if(actionid == 0x48) // ou 72
+    if (actionid == 0x48) // ou 72
     {
         print("AVERTISSEMENT : Le joueur ne semble pas utiliser un ordinateur régulier !");
         Kick(playerid);
@@ -40,13 +40,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Remarques
+## Bon à savoir
 
 :::warning
 
-**Serveur SA:MP**: Ce rappel est uniquement appelé lorsqu'il est dans un filterscript..
-
-**Serveur Open Multiplayer**: Ce rappel fonctionne normalement dans un gamemode / filterscript.
+- **Serveur SA-MP**: Ce rappel est uniquement appelé lorsqu'il est dans un filterscript..
+- **Serveur open.mp**: Ce rappel fonctionne normalement dans un gamemode / filterscript.
 
 :::
 

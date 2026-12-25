@@ -2,7 +2,7 @@
 title: SetPlayerObjectPos
 sidebar_label: SetPlayerObjectPos
 description: Sets the position of a player-object to the specified coordinates.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -19,13 +19,13 @@ Sets the position of a player-object to the specified coordinates.
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. Player and/or object do not exist.
+**0**: The function failed to execute. Player and/or object do not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new obj = CreatePlayerObject(...);
 
 // Later on

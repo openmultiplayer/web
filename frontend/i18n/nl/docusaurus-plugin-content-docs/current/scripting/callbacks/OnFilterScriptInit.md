@@ -2,7 +2,7 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: Deze callback wordt aangeroepen wanneer een filterscript wordt geïnitialiseerd (geladen).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Beschrijving
@@ -11,7 +11,7 @@ Deze callback wordt aangeroepen wanneer een filterscript wordt geïnitialiseerd 
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

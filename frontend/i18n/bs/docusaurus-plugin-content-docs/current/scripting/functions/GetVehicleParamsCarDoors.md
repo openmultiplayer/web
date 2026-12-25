@@ -27,15 +27,15 @@ Omogućava vam vraćanje trenutnog stanja vrata od vozila.
 
 Stanje vrata vozila je pohranjeno u navedenim varijablama.
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
 Vrijednosti vraćene u svakoj varijabli su kao:
 
-- -1: Stanje vrata nije postavljeno
-- 1: Otvorena
-- 0: Zatvorena
+- **-1**: Stanje vrata nije postavljeno
+- **1**: Otvorena
+- **0**: Zatvorena
 
 :::
 

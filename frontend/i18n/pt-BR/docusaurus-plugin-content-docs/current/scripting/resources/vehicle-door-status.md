@@ -2,6 +2,7 @@
 title: Vehicle Door Status
 sidebar_label: Vehicle Door Status
 description: "Definições de status da porta do veículo."
+tags: ["vehicle", "damage"]
 ---
 
 

@@ -2,7 +2,7 @@
 title: GetTickCount
 sidebar_label: GetTickCount
 description: Daje vrijeme trajanja servera u milisekundama.
-tags: []
+tags: ["time"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Daje vrijeme trajanja servera u milisekundama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new count = GetTickCount();
@@ -21,7 +21,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 

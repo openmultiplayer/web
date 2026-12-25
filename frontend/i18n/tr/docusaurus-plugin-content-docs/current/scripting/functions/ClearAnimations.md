@@ -2,7 +2,7 @@
 title: ClearAnimations
 sidebar_label: ClearAnimations
 description: Oyuncunun uyguladığı bütün animasyonları ipta eder.
-tags: []
+tags: ["player", "animation"]
 ---
 
 ## Açıklama
@@ -16,11 +16,11 @@ Oyuncunun uyguladığı bütün animasyonları ipta eder. (Aynı zamanda jetpack
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon her zaman belirtilen ID oyunda olmasa bile her zaman 1 döner.
+Bu fonksiyon her zaman belirtilen ID oyunda olmasa bile her zaman **1** döner.
 
 ## Örnekler
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/animclear", true))
@@ -32,11 +32,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-- ApplyAnimation'da freeze parametresi için 1 olarak girilirse, animasyon bittiğinde ClearAnimations hiçbir şey yapmaz.
+- [ApplyAnimation](ApplyAnimation)'da freeze parametresi için 1 olarak girilirse, animasyon bittiğinde ClearAnimations hiçbir şey yapmaz.
 - Oyuncuyu bir araçtan çıkarmanın diğer bazı yollarının aksine, bu aynı zamanda aracın hızını sıfırlayarak aracı anında durdurur. Oyuncu, araba koltuğu ile aynı konumda aracın üstünde görünecektir.
 
 :::

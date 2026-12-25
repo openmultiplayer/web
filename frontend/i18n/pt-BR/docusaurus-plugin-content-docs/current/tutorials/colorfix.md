@@ -2,6 +2,7 @@
 title: "Correção de Cores"
 sidebar_label: "Correção de Cores"
 description: Um script básico para adicionar mais cores de jogadores.
+tags: ["tutorial", "player", "color"]
 ---
 
 Este tutorial deve ser usado com [GetPlayerColor](../scripting/functions/GetPlayerColor), se você não usar [SetPlayerColor](../scripting/functions/SetPlayerColor) no seu script quando os jogadores se conectam.

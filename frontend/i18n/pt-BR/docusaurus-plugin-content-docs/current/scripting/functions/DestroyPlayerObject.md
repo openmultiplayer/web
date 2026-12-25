@@ -2,17 +2,17 @@
 title: DestroyPlayerObject
 sidebar_label: DestroyPlayerObject
 description: Destrói um objeto de jogador (player-object) criado usando CreatePlayerObject.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descrição
 
-Destrói um objeto de jogador (player-object) criado usando CreatePlayerObject.
+Destrói um objeto de jogador (player-object) criado usando [CreatePlayerObject](CreatePlayerObject).
 
-| Nome     | Descrição                                                               |
-| -------- | ----------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-object to destroy.                    |
-| objectid | The ID of the player-object to destroy. Returned by CreatePlayerObject. |
+| Nome     | Descrição                                                                                     |
+| -------- | --------------------------------------------------------------------------------------------- |
+| playerid | The ID of the player whose player-object to destroy.                                          |
+| objectid | The ID of the player-object to destroy. Returned by [CreatePlayerObject](CreatePlayerObject). |
 
 ## Retorno
 
@@ -20,7 +20,7 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

@@ -2,12 +2,12 @@
 title: MoveObject
 sidebar_label: MoveObject
 description: Memindahkan Object ke posisi baru dengan kecepatan yang ditentukan.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
 
-Memindahkan Object ke posisi baru dengan kecepatan yang ditentukan. Pemain/kendaraan akan 'menjelajah' Object saat bergerak.
+Memindahkan [Object](CreateObject) ke posisi baru dengan kecepatan yang ditentukan. Pemain/kendaraan akan 'menjelajah' Object saat bergerak.
 
 | Name        | Description                                |
 | ----------- | ------------------------------------------ |
@@ -26,7 +26,7 @@ Waktu yang diperlukan benda untuk bergerak dalam milidetik.
 
 ## Contoh
 
-```c
+```pawn
 new gAirportGate; //Di suatu tempat di bagian atas skrip Anda
 
 public OnGameModeInit()
@@ -51,11 +51,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 
-Function ini dapat digunakan untuk membuat Object berputar dengan lancar. Namun untuk mencapai ini, Object juga harus dipindahkan. Rotasi yang ditentukan adalah rotasi yang akan dimiliki Object setelah gerakan. Oleh karena itu Object tidak akan berputar ketika tidak ada gerakan yang diterapkan. Untuk contoh skrip, lihat skrip filter ferriswheel.pwn yang dibuat oleh Kye yang disertakan dalam paket server (SA-MP 0.3d ke atas). Untuk memahami sepenuhnya catatan di atas, Anda dapat (tetapi tidak terbatas pada) menaikkan posisi z sebesar (+0.001) dan kemudian (-0.001) setelah memindahkannya lagi, karena tidak mengubah X,Y atau Z tidak akan memutar Object.
+- Function ini dapat digunakan untuk membuat Object berputar dengan lancar. Namun untuk mencapai ini, Object juga harus **dipindahkan**. Rotasi yang ditentukan adalah rotasi yang akan dimiliki Object setelah gerakan. Oleh karena itu Object tidak akan berputar ketika tidak ada gerakan yang diterapkan. Untuk contoh skrip, lihat skrip filter ferriswheel.pwn yang dibuat oleh Kye yang disertakan dalam paket server (SA-MP 0.3d ke atas).
+- Untuk memahami sepenuhnya catatan di atas, Anda dapat (tetapi tidak terbatas pada) menaikkan posisi z sebesar (+0.001) dan kemudian (-0.001) setelah memindahkannya lagi, karena tidak mengubah X,Y atau Z tidak akan memutar Object.
 
 :::
 

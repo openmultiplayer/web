@@ -2,7 +2,7 @@
 title: clamp
 sidebar_label: clamp
 description: 将数值强制限制在指定范围内
-tags: ["核心"]
+tags: ["core"]
 ---
 
 ## 描述
@@ -17,13 +17,13 @@ tags: ["核心"]
 
 ## 返回值
 
-- 当数值在 min~max 区间时，返回原值
-- 当数值小于 min 时，返回 min
-- 当数值大于 max 时，返回 max
+- 当数值在 min~max 区间时，返回**原值**
+- 当数值小于 min 时，返回 **min**
+- 当数值大于 max 时，返回 **max**
 
 ## 示例代码
 
-```c
+```pawn
 new
     valueA = 3,
     valueB = 7,

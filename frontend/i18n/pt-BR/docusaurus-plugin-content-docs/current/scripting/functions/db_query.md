@@ -16,11 +16,11 @@ Executa uma consulta SQL numa base de dados SQLite já aberta.
 
 ## retorno
 
-Retorna o índice do resultado (começa em 1) se a consulta for bem-sucedida, ou 0 em caso de falha.
+Retorna o índice do resultado (**começa em 1**) se a consulta for bem-sucedida, ou 0 em caso de falha.
 
 ## exemplo
 
-```c
+```pawn
 // entity_storage.inc
 
 EntityStorage_SpawnAll(DB:connectionHandle)
@@ -36,7 +36,7 @@ EntityStorage_SpawnAll(DB:connectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 #include <entity_storage>
@@ -70,7 +70,7 @@ public OnGameModeExit()
 }
 ```
 
-## notas
+## Bom saber
 
 :::warning
 

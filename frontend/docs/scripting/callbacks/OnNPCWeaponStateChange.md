@@ -19,7 +19,7 @@ This callback is called when an NPC's weapon state changes (e.g., reloading, run
 
 ## Examples
 
-```c
+```pawn
 public OnNPCWeaponStateChange(npcid, newState, oldState)
 {
     static weaponStates[5][64] = {
@@ -46,7 +46,7 @@ public OnNPCWeaponStateChange(npcid, newState, oldState)
 }
 ```
 
-## Notes
+## Good to know
 
 - This callback is triggered automatically based on NPC's ammo count and weapon actions
 - Weapon states include: no bullets, reloading, more bullets, last bullet, unknown

@@ -14,7 +14,7 @@ O componente é legal no modelo do veículo?
 
 | Nome | Descrição |
 | ---------------------------------------- | ----------------------------- |
-| [modelid](../resources/vehicleid) | Modelo do veículo ID |
+| [modelid](../resources/vehicleid) | ID do modelo do veículo |
 | [component](../resources/carcomponentid) | ID do componente a ser verificado. |
 
 ## Retornos
@@ -25,7 +25,7 @@ O componente é legal no modelo do veículo?
 
 ## Exemplos
 
-```c
+```pawn
 new vehicleid = GetPlayerVehicleID(playerid);
 
 if (VehicleCanHaveComponent(GetVehicleModel(vehicleid), 1010))

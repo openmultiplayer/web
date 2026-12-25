@@ -22,7 +22,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Add an [AFK] tag to the start of players' names
 new playerName[MAX_PLAYER_NAME];
 GetPlayerName(playerid, playerName, MAX_PLAYER_NAME);

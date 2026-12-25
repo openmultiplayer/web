@@ -2,7 +2,7 @@
 title: AttachObjectToObject
 sidebar_label: AttachObjectToObject
 description: Objeyi objeye bağlar.
-tags: []
+tags: ["object"]
 ---
 
 ## Açıklama
@@ -23,26 +23,26 @@ Bu fonksiyon, objeleri diğer objelere bağlar.
 
 ## Çalışınca Vereceği Sonuçlar
 
-1: Fonksiyon başarıyla çalıştı.
+**1**: Fonksiyon başarıyla çalıştı.
 
-0: Fonksiyon çalışmadı. Bu, ilk (bağlanacak - objectid) objenin mevcut olmadığı anlamına gelir.
+**0**: Fonksiyon çalışmadı. Bu, ilk (bağlanacak - objectid) objenin mevcut olmadığı anlamına gelir.
 Bağlanılacak ana objenin (bağlanılacak - attachtoid) oluşturulup oluşturulmadığının herhangi bir kontrolü yoktur.
 
 ## Örnekler
 
-```c
+```pawn
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
 AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 :::note
 
-Fonksiyon kullanılmadan önce iki objede oluşturulmalıdır.
-Bu fonksiyon oyuncu için özel oluşturulmuş objelerde çalışmaz.
+- Fonksiyon kullanılmadan önce iki objede oluşturulmalıdır.
+- Bu fonksiyon oyuncu için özel oluşturulmuş objelerde çalışmaz.
 
 :::
 

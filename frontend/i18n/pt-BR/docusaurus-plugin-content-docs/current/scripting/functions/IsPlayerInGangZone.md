@@ -23,7 +23,7 @@ Verifique se o jogador está na gangzone.
 
 **false** – O jogador não está na gangzone.
 
-## Notas
+## Bom saber
 
 :::warning
 

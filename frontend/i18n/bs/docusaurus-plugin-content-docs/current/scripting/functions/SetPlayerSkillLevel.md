@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerSkillLevel(playerid, WEAPONSKILL_SAWNOFF_SHOTGUN, 1);
@@ -30,11 +30,11 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Parametar vještine NIJE ID oružja, to je vrsta vještine. Kliknite ovdje za listu vrsta vještina.
+Parametar **vještine** NIJE ID oružja, to je vrsta vještine. Kliknite ovdje za listu vrsta vještina.
 
 :::
 

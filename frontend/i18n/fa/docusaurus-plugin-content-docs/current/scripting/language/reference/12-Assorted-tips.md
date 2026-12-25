@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # نکات متفرقه
 
 ---
@@ -17,7 +21,7 @@ cell تعریف شده است، که فقط به اندازه کافی برای 
 
 لیستینگ: رشته unpacked
 
-```c
+```pawn
 
 new ustring[5] = "test"
 
@@ -31,7 +35,7 @@ cell برای نگهداری پنج کاراکتر packed تخصیص می‌ده
 
 لیستینگ: رشته packed
 
-```c
+```pawn
 
 new pstring[5 char] = !"test"
 
@@ -51,7 +55,7 @@ cell یک رشته نگاه کنید. اگر مقدار آن منفی یا با�
 
 لیستینگ: تابع ispacked
 
-```c
+```pawn
 
 bool: ispacked(string[])
     return !(0 <= string[0] <= ucharmax)
@@ -69,7 +73,7 @@ bool: ispacked(string[])
 
 لیستینگ: تابع my strlen
 
-```c
+```pawn
 
 my_strlen(string[])
 {
@@ -90,7 +94,7 @@ my_strlen(string[])
 
 لیستینگ: تابع strupper
 
-```c
+```pawn
 
 strupper(string[])
 {
@@ -112,7 +116,7 @@ strupper(string[])
 عملگر char به شما امکان می‌دهد تعیین کنید چند کاراکتر packed در
 یک cell جا می‌شوند. به عنوان مثال:
 
-```c
+```pawn
 
 #if     4 char == 1
     /* کدی که فرض می‌کند 4 کاراکتر packed در هر cell */
@@ -134,7 +138,7 @@ strupper(string[])
 
 لیستینگ: "hello world" به زبان یونانی
 
-```c
+```pawn
 
 main()
     printf "Γειάσου κόσμος\n"
@@ -316,7 +320,7 @@ PAWN انواع ندارد: همه متغیرها اندازه و طرح
 
 لیستینگ: مقایسه سیب با پرتقال
 
-```c
+```pawn
 
 new apple:elstar                /* متغیر "elstar" با تگ "apple" */
 new orange:valencia             /* متغیر "valencia" با تگ "orange" */
@@ -346,7 +350,7 @@ x = valencia                    /* قابل قبول */
 سیب‌ها را با پرتقال‌ها مقایسه کنید (تحقیقات اخیر نشان می‌دهد که مقایسه
 سیب‌ها با پرتقال‌ها آنقدر که باور عمومی می‌پندارد، بی‌معنی نیست)، می‌توانید از:
 
-```c
+```pawn
 
 if (apple:valencia < elstar)
     valencia = orange:elstar
@@ -373,7 +377,7 @@ valencia یک "lvalue" است و نمی‌توانید تگ یک lvalue را ل�
 
 لیستینگ: روش بد استفاده از تگ‌ها
 
-```c
+```pawn
 
 #pragma rational float
 
@@ -406,7 +410,7 @@ Float: به جای float:. یک تگ قوی هرگز به طور خودکار "�
 
 لیستینگ: تگ‌های قوی ایمن‌تر هستند
 
-```c
+```pawn
 
 #pragma rational Float
 
@@ -437,7 +441,7 @@ printf یک تابع همه منظوره است که می‌تواند رشته�
 همه منظوره وجود دارد: تنظیم تعریف تابع برای پذیرش هم
 همه تگ‌های ضعیف و هم یک مجموعه انتخابی از نام‌های تگ قوی. تعریف اصلی printf (از فایل console.inc) این است:
 
-```c
+```pawn
 
 native printf(const format[], ...);
 
@@ -452,7 +456,7 @@ printf آرگومان‌هایی با نام تگ Float:، آرگومان‌ها
 فقط آرگومان‌هایی با نام تگ Float: را می‌پذیرد. در زیر تعریف جدید
 تابع printf است:
 
-```c
+```pawn
 
 native printf(const format[], {Float, _}: ...);
 
@@ -490,7 +494,7 @@ PAWN یک زبان با فرمت آزاد است، اما دستورالعمل�
 
 به عنوان مثال:
 
-```c
+```pawn
 
 #define             max_path max_drivename + max_directorystring + \
                     max_filename + max_extension
@@ -503,7 +507,7 @@ PAWN یک زبان با فرمت آزاد است، اما دستورالعمل�
 world" را با یک فاصله بین دو کلمه چاپ می‌کند (زیرا یک فاصله بین
 "Hello" و بک‌اسلش وجود دارد):
 
-```c
+```pawn
 
 print("Hello \
       world")
@@ -532,7 +536,7 @@ quine PAWN در مثال زیر است؛ این بر اساس "C" quine معرو
 
 لیستینگ: quine.p
 
-```c
+```pawn
 
     new s[]="new s[]=%c%s%c; main() printf s,34,s,34"; main() printf s,34,s,34
 

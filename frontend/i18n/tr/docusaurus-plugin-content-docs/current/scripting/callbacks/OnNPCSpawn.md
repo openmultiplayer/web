@@ -11,11 +11,10 @@ Bu geri çağırma, bir NPC doğduğunda çağrılır.
 
 ## Örnek
 
-```c
-public OnNPCSpawn()
+```pawn
+public OnNPCSpawn(npcid)
 {
     print("NPC doğdu");
-    SendChat("Merhaba Dünya. Ben bir botum.");
     return 1;
 }
 ```

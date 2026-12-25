@@ -2,7 +2,7 @@
 title: EditAttachedObject
 sidebar_label: EditAttachedObject
 description: Pristupi modu uređivanja za prikvačeni objekat.
-tags: []
+tags: ["player", "object", "attachment"]
 ---
 
 ## Deskripcija
@@ -16,11 +16,11 @@ Pristupi modu uređivanja za prikvačeni objekat.
 
 ## Returns
 
-1 uspješno i 0 neuspješno.
+**1** uspješno i **0** neuspješno.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,17 +38,17 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Kameru možete pomicati tijekom uređivanja pritiskom i držanjem razmaknice (ili W u vozilu) i pomicanjem miša.
+Kameru možete pomicati tijekom uređivanja pritiskom i držanjem **razmaknice** (ili **W** u vozilu) i pomicanjem miša.
 
 :::
 
 :::warning
 
-Igrači će moći skalirati objekte do vrlo velike ili negativne vrijednosti. Ograničenja treba uspostaviti pomoću OnPlayerEditAttachedObject za prekid uređivanja ili isjecanja vrijednosti skale.
+Igrači će moći skalirati objekte do vrlo velike ili negativne vrijednosti. Ograničenja treba uspostaviti pomoću [OnPlayerEditAttachedObject](../callbacks/OnPlayerEditAttachedObject) za prekid uređivanja ili isjecanja vrijednosti skale.
 
 :::
 

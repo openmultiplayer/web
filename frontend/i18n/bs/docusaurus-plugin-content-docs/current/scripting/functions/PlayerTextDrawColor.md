@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -33,7 +33,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
@@ -43,7 +43,7 @@ Boje Gametext-a možete koristiti i u textdrawu.
 
 :::note
 
-Textdraw mora se ponovo prikazati za igrača kako bi se ažurirala boja.
+Textdraw mora se [ponovo prikazati](PlayerTextDrawShow) za igrača kako bi se ažurirala boja.
 
 :::
 

@@ -26,7 +26,7 @@ De hoek in graden, in het interval [-180.0, +180.0].
 
 ## Voorbeeld
 
-```c
+```pawn
 //De arc‑tangens voor (x=-10.000000, y=10.000000) is 135.000000 graden.
 public OnGameModeInit()
 {

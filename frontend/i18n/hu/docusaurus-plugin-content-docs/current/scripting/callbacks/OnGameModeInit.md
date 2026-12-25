@@ -2,7 +2,7 @@
 title: OnGameModeInit
 sidebar_label: OnGameModeInit
 description: Ez a visszahívás akkor indul el, amikor a játékmód elindul.
-tags: []
+tags: ["gamemode"]
 ---
 
 ## Leírás
@@ -11,7 +11,7 @@ Ez a visszahívás akkor indul el, amikor a játékmód elindul.
 
 ## Példák
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Játékmód elindítva!");
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Megjegyzések
+## Jó tudni
 
 :::tip
 

@@ -20,7 +20,7 @@ O comprimento da string como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 new stringLength = strlen("This is an example string."); // stringLength agora está definido como 26
 ```
 ## Funções Relacionadas

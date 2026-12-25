@@ -25,7 +25,7 @@ Set a string server variable.
 
 ## Examples
 
-```c
+```pawn
 // set "Version"
 SetSVarString("Version", "0.3.7");
 

@@ -24,8 +24,8 @@ Set a player's position.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/middle", true))
     {
@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
@@ -47,7 +47,7 @@ Using this function on a player in a vehicle will instantly remove them from the
 
 :::tip
 
-When setting a player's position to an interior, their interior must be set also.
+When setting a player's position to an interior, [their interior](SetPlayerInterior) must be set also.
 
 :::
 

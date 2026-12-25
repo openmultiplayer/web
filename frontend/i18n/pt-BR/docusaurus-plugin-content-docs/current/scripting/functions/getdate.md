@@ -2,18 +2,18 @@
 title: getdate
 sidebar_label: getdate
 description: Retorna a data atual do servidor, que será armazenada nas variáveis &ano, &mes e &dia
-tags: []
+tags: ["time", "date"]
 ---
 
 ## Descrição
 
 Retorna a data atual do servidor, que será armazenada nas variáveis &ano, &mes e &dia
 
-| Nome   | Descrição                                                      |
-| ------ | -------------------------------------------------------------- |
-| &ano=0 | A variável para armazenar a hora, passada por referência.      |
-| &mes=0 | A variável para armazenar o minuto, passada por referência.    |
-| &dia=0 | A variável para armazenar os segundos, passada por referência. |
+| Nome     | Descrição                                                      |
+| -------- | -------------------------------------------------------------- |
+| &year=0  | A variável para armazenar a hora, passada por referência.      |
+| &month=0 | A variável para armazenar o minuto, passada por referência.    |
+| &day=0   | A variável para armazenar os segundos, passada por referência. |
 
 ## Retorno
 

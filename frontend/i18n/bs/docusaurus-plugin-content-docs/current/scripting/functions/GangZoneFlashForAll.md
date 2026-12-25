@@ -9,10 +9,10 @@ tags: ["gangzone"]
 
 GangZoneFlashForAll treperi gangzonu za sve igrače.
 
-| Ime        | Deskripcija                                                                                              |
-| ---------- | -------------------------------------------------------------------------------------------------------- |
-| zone       | Zona za treperiti.                                                                                       |
-| flashcolor | Boja za bljeskanje gangzone, kao cijeli broj ili hex u RGBA formatu boja. Podržana alfa transparentnost. |
+| Ime        | Deskripcija                                                                                                  |
+| ---------- | ------------------------------------------------------------------------------------------------------------ |
+| zone       | Zona za treperiti.                                                                                           |
+| flashcolor | Boja za bljeskanje gangzone, kao cijeli broj ili hex u **RGBA** formatu boja. Podržana alfa transparentnost. |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 new gGangZoneId;
 
 public OnGameModeInit()

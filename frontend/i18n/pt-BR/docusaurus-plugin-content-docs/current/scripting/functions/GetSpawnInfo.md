@@ -15,7 +15,7 @@ Retorna os dados de spawn atuais de um jogador, onde ele irá aparecer em seguid
 | Nome | Descrição |
 | --------------- | --------------------------------------------------------------------------- |
 | playerid | O ID do jogador do qual você deseja obter informações de spawn.                |
-| &team | Uma variável na qual armazenar a equipe ID, passada por referência.            |
+| &team | Uma variável na qual armazenar o ID da equipe, passada por referência.            |
 | &skin | Uma variável na qual armazenar a capa ID, passada por referência.            |
 | &Float:spawnX | Uma variável Float na qual armazenar a coordenada X, passada por referência. |
 | &Float:spawnY | Uma variável Float na qual armazenar a coordenada Y, passada por referência. |
@@ -36,7 +36,7 @@ Retorna os dados de spawn atuais de um jogador, onde ele irá aparecer em seguid
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerRequestClass(playerid, classid)
 {
     SetSpawnInfo(playerid, NO_TEAM, 293, 1139.4786, -1761.3989, 13.5844, 0.0000, WEAPON_SAWEDOFF, 36, WEAPON_UZI, 150, WEAPON_FIST, 0);

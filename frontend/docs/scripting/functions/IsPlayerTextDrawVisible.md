@@ -24,7 +24,7 @@ Checks if a player-textdraw is shown for the player.
 
 ## Examples
 
-```c
+```pawn
 new PlayerText:welcomeText[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

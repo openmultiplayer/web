@@ -1,6 +1,7 @@
 ---
 title: "Tipos de SVar"
 sidebar_label: "Tipos de SVar"
+tags: ["server variable", "svar"]
 ---
 
 :::info

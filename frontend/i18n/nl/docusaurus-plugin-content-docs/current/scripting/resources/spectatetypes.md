@@ -2,6 +2,7 @@
 title: "Spectate-typen"
 sidebar_label: "Spectate-typen"
 description: Spectate-typen gebruikt door GetPlayerSpectateType.
+tags: ["player", "spectate"]
 ---
 
 :::info

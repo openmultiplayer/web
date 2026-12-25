@@ -21,7 +21,7 @@ tags: ["player", "camera"]
 
 ## مثال‌ها
 
-```c
+```pawn
 SetCameraBehindPlayer(playerid);
 ```
 

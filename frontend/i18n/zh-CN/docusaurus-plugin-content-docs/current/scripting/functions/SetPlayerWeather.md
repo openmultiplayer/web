@@ -2,12 +2,12 @@
 title: SetPlayerWeather
 sidebar_label: SetPlayerWeather
 description: 设置玩家的天气。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
 ## 描述
 
-设置玩家的天气。
+设置玩家的[天气](../resources/weatherid)。
 
 | 参数     | 说明                                   |
 | -------- | -------------------------------------- |
@@ -20,7 +20,7 @@ tags: ["玩家"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/storm", true))
@@ -32,12 +32,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意
+## 值得了解
 
 :::note
 
 - 若已启用[TogglePlayerClock](TogglePlayerClock)，天气会逐渐变化而非立即切换
-- 游戏实际仅有 21 个有效天气 ID（0-20），但系统不会进行范围校验
+- 游戏实际仅有 23 个有效天气 ID（0-22），但系统不会进行范围校验
 
 :::
 
@@ -45,8 +45,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [GetPlayerWeather](GetPlayerWeather): 获取玩家的天气
 - [SetWeather](SetWeather): 设置全局天气
-- [SetGravity](SetGravity): 设置全局重力
+- [SetGravity](SetGravity): 设置全局重力值
 
 ## 相关资源
 
-- [天气 ID 列表](../resources/weatherid)
+- [天气ID](../resources/weatherid)

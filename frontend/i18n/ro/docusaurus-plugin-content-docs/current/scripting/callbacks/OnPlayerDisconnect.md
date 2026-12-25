@@ -16,9 +16,9 @@ Acest callback este apelat atunci când un jucător se deconectează de la serve
 
 ## Returnări
 
-0 - Va împiedica alte filterscript-uri să primească acest callback.
+**0** - Va împiedica alte filterscript-uri să primească acest callback.
 
-1 - Indică faptul că acest callback va fi transmis următorului filterscript.
+**1** - Indică faptul că acest callback va fi transmis următorului filterscript.
 
 Este întotdeauna numit primul în filterscript-uri.
 
@@ -32,7 +32,7 @@ Este întotdeauna numit primul în filterscript-uri.
 
 ## Example
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 

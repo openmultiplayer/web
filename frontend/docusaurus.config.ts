@@ -1,7 +1,8 @@
 import { NormalizedSidebarItem } from "@docusaurus/plugin-content-docs/src/sidebars/types.js";
 import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
-import { themes as prismThemes } from "prism-react-renderer";
+import { darkCodeTheme, lightCodeTheme } from "./src/lib/prismThemes";
+import { groupSidebar } from "./src/lib/resourceGroups";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -22,7 +23,11 @@ const config: Config = {
   favicon: "favicon.ico",
 
   // Set the production url of your site here
-  url: "https://open.mp/",
+  url: process.env.SITE_URL || "https://open.mp/",
+  // Set OMP_API_ADDRESS to try the site against a local or staging API.
+  customFields: {
+    apiAddress: process.env.OMP_API_ADDRESS || "https://api.open.mp",
+  },
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
@@ -105,28 +110,6 @@ const config: Config = {
 
   staticDirectories: ["public"],
 
-  plugins: [
-    async function serverRoutesPlugin(context, options) {
-      return {
-        name: "server-routes-plugin",
-        async contentLoaded({ actions }) {
-          const { addRoute } = actions;
-          const { i18n: { locales, defaultLocale } } = context;
-
-          // Add the dynamic server detail route.
-          locales.forEach((locale) => {            
-            const prefix = locale === defaultLocale ? '' : `/${locale}`;
-            addRoute({
-              path: `${prefix}/servers/`,
-              component: "@site/src/pages/servers/index",
-              exact: false,
-            });
-          })
-        },
-      };
-    },
-  ],
-
   presets: [
     [
       "classic",
@@ -200,7 +183,8 @@ const config: Config = {
               }
             });
 
-            return items;
+            // Resources, Functions and Callbacks are grouped by topic (src/lib/resourceGroups.ts)
+            return groupSidebar(items, args.docs);
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
@@ -215,6 +199,10 @@ const config: Config = {
         },
         blog: {
           showReadingTime: true,
+          // The index lists every post itself (src/theme/BlogListPage), so there is no
+          // sidebar of recent posts and no paging.
+          blogSidebarCount: 0,
+          postsPerPage: "ALL",
           feedOptions: {
             type: ["rss", "atom"],
             xslt: true,
@@ -229,7 +217,7 @@ const config: Config = {
           onUntruncatedBlogPosts: "warn",
         },
         theme: {
-          customCss: "./src/css/custom.css",
+          customCss: ["./src/css/custom.css", "./src/css/ui.css"],
         },
       } satisfies Preset.Options,
     ],
@@ -244,7 +232,34 @@ const config: Config = {
     var locales = ["en","es","ru","ar","bs","de","fil","fr","fa","hu","id","it","nl","pl","pt-BR","ro","sl","sr","ta","th","tr","uk","vi","zh-CN","zh-TW"];
     var path = window.location.pathname;
     var firstSegment = path.split("/")[1];
-    
+
+    var pageLocale = document.documentElement.getAttribute("lang") || "en";
+    var lastSegment = path.split("/").pop();
+    var is404Page = lastSegment === "404" || lastSegment === "404.html";
+
+    var localePrefix = locales.indexOf(firstSegment) !== -1 ? "/" + firstSegment : "";
+    var rest = path.slice(localePrefix.length);
+    var serversPrefix = "/servers/";
+
+    if(rest.indexOf(serversPrefix) === 0 && rest.length > serversPrefix.length) {
+        var address = rest.slice(serversPrefix.length);
+        if(address.charAt(address.length - 1) === "/") address = address.slice(0, -1);
+        try { address = decodeURIComponent(address); } catch (e) {}
+        window.location.replace(localePrefix + "/servers?ip=" + encodeURIComponent(address));
+        return;
+    }
+
+    function redirectLocale404() {
+        if(is404Page || firstSegment === pageLocale || locales.indexOf(firstSegment) === -1) return;
+        if(!document.querySelector("meta[name=omp-not-found]")) return;
+
+        localStorage.setItem("omp-locale", firstSegment);
+        window.location.replace("/" + firstSegment + "/404");
+    }
+
+    redirectLocale404();
+    document.addEventListener("DOMContentLoaded", redirectLocale404);
+
     if(locales.indexOf(firstSegment) !== -1) {
         localStorage.setItem("omp-locale", firstSegment);
         return;
@@ -272,7 +287,7 @@ const config: Config = {
     if(locales.indexOf(target) === -1 && navLang.indexOf("-") !== -1) {
         target = navLang.split("-")[0];
     }
-    
+
     if(locales.indexOf(target) !== -1 && target !== "en") {
         localStorage.setItem("omp-locale", target);
         window.location.href = "/" + target + path + window.location.search + window.location.hash;
@@ -297,23 +312,25 @@ const config: Config = {
         {
           type: "docSidebar",
           sidebarId: "docsSidebar",
-          position: "right",
+          position: "left",
           label: "Docs",
+          className: "navbar-icon navbar-icon-docs",
         },
-        { to: "/blog", label: "Blog", position: "right" },
-        { to: "https://forum.open.mp/", label: "Forums", position: "right" },
-        { to: "/servers", label: "Servers", position: "right" },
-        { to: "/partners", label: "Partners", position: "right" },
+        { to: "/blog", label: "Blog", position: "left", className: "navbar-icon navbar-icon-blog" },
+        { to: "https://forum.open.mp/", label: "Forums", position: "left", className: "navbar-icon navbar-icon-forums" },
+        { to: "/servers", label: "Servers", position: "left", className: "navbar-icon navbar-icon-servers" },
+        { to: "/partners", label: "Partners", position: "left", className: "navbar-icon navbar-icon-partners" },
+        {
+          href: "https://opencollective.com/openmultiplayer",
+          label: "Donate to us",
+          position: "left",
+          className: "navbar-icon navbar-icon-donate navbar-donate",
+        },
         // {
         //   href: "https://github.com/openmultiplayer",
         //   label: "GitHub",
         //   position: "right",
         // },
-        {
-          href: "https://opencollective.com/openmultiplayer",
-          label: "Donate",
-          position: "right",
-        },
         {
           type: "localeDropdown", // This adds the language switcher
           position: "right",
@@ -322,12 +339,14 @@ const config: Config = {
     },
     footer: {
       logo: {
-        alt: "open.mp logo",
-        src: "images/assets/logo.svg",
+        alt: "open.mp",
+        src: "images/assets/wordmark-coloured.svg",
+        href: "/",
+        height: 44,
       },
       links: [
         {
-          title: "Documentations",
+          title: "Documentation",
           items: [
             {
               label: "Introduction",
@@ -369,8 +388,16 @@ const config: Config = {
           ],
         },
         {
-          title: "More",
+          title: "Links",
           items: [
+            {
+              label: "Download Launcher",
+              to: "/downloads/launcher",
+            },
+            {
+              label: "Download Server",
+              to: "/downloads/server",
+            },
             {
               label: "Servers",
               to: "/servers",
@@ -380,16 +407,37 @@ const config: Config = {
               to: "/blog",
             },
             {
+              label: "SA-MP",
+              href: "https://sa-mp.mp/",
+            },
+          ],
+        },
+        {
+          title: "Tools",
+          items: [
+            {
               label: "Animations",
               to: "/animations",
             },
             {
-              label: "UID Generator",
-              to: "/uid",
+              label: "Vehicles",
+              to: "/docs/scripting/resources/vehicleid",
             },
             {
-              label: "SA-MP",
-              href: "https://sa-mp.mp/",
+              label: "Model Viewer",
+              href: "https://models.open.mp/",
+            },
+            {
+              label: "Pawn Playground",
+              href: "https://pg.open.mp/",
+            },
+            {
+              label: "Packages",
+              href: "https://packages.open.mp/",
+            },
+            {
+              label: "UID Generator",
+              to: "/uid",
             },
           ],
         },
@@ -400,8 +448,8 @@ const config: Config = {
         ] || copyrightByLocale.en,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: lightCodeTheme,
+      darkTheme: darkCodeTheme,
     },
     algolia: {
       // The application ID provided by Algolia

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Get a player's current state.
+Get a player's current [state](../resources/playerstates).
 
 | Name     | Description                                       |
 | -------- | ------------------------------------------------- |
@@ -15,16 +15,16 @@ Get a player's current state.
 
 ## Returns
 
-The player's current state as an integer (see: [Player States](../resources/playerstates)).
+The player's current **state** as an integer (see: [Player States](../resources/playerstates)).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
-    new PLAYER_STATE:state = GetPlayerState(killerid); // Get the killer's state
+    new PLAYER_STATE:playerState = GetPlayerState(killerid); // Get the killer's state
 
-    if (state == PLAYER_STATE_DRIVER) // If the killer was in a vehicle
+    if (playerState == PLAYER_STATE_DRIVER) // If the killer was in a vehicle
     {
         //It's a driver drive-by, take some money
         GivePlayerMoney(killerid, -10000);

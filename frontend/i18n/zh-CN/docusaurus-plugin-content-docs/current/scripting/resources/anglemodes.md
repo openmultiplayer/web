@@ -2,6 +2,7 @@
 title: 角度模式
 sidebar_label: 角度模式
 description: 用于测量角度的SI单位常量。
+tags: ["math", "angle"]
 ---
 
 :::note

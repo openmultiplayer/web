@@ -18,11 +18,11 @@ Obtém a distância de desenho do rótulo de texto 3D.
 
 ## Retornos
 
-Retorna a distância de desenho do rótulo de texto 3D como flutuante.
+Retorna a distância de desenho do rótulo de texto 3D como float.
 
 ## Exemplos
 
-```c
+```pawn
 new Text3D:gMyLabel;
 new Float:drawDistance;
 

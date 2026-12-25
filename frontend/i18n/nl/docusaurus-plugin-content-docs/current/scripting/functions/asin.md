@@ -19,7 +19,7 @@ De hoek in graden, in het interval [-90.0, +90.0].
 
 ## Voorbeeld
 
-```c
+```pawn
 //De arc‑sinus van 0.500000 is 30.000000 graden.
 public OnGameModeInit()
 {

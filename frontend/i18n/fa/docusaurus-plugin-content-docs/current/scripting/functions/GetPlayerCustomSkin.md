@@ -17,11 +17,11 @@ tags: ["player"]
 
 ## مقدار بازگشتی
 
-شناسه اسکین سفارشی که در [AddCharModel](AddCharModel) newid مشخص شده بود.
+شناسه اسکین سفارشی که در [AddCharModel](AddCharModel) **newid** مشخص شده بود.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/customskin", true))

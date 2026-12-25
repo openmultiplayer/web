@@ -17,11 +17,11 @@ Verifica se o objectid do jogador fornecido está se movendo.
 
 ## Retornos
 
-1 se o objeto do jogador estiver se movendo, 0 se não estiver.
+**1** se o objeto do jogador estiver se movendo, **0** se não estiver.
 
 ## Exemplos
 
-```c
+```pawn
 new gPlayerObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

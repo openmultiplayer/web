@@ -2,6 +2,7 @@
 title: Stringmanipulatie
 sidebar_label: Stringmanipulatie
 description: Beginnersvriendelijke guide over stringmanipulatie in Pawn, met praktische tips en voorbeelden.
+tags: ["tutorial", "string"]
 ---
 
 ## Introductie
@@ -115,7 +116,7 @@ Nuttige natives (uit `string.inc`): `strlen`, `strcat`, `strmid`, `strins`, `str
 Formatteert tekst met placeholders.
 
 ```pawn
-format(output[], len, const format[], \{Float, _\}:...)
+format(output[], len, const format[], {Float, _}:...)
 ```
 
 Gebruik `sizeof(array)` voor de juiste lengte.

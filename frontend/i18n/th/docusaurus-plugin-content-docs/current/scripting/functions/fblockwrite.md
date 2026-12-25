@@ -2,18 +2,18 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: Write data to a file in binary format, while ignoring line brakes and encoding.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
 
 Write data to a file in binary format, while ignoring line brakes and encoding.
 
-| Name                 | Description                                |
-| -------------------- | ------------------------------------------ |
-| handle               | The File handle to use, opened by fopen(). |
-| const buffer[]       | The data to write to the file.             |
-| size = sizeof buffer | The number of cells to write.              |
+| Name                 | Description                              |
+| -------------------- | ---------------------------------------- |
+| handle               | The File handle to use, opened by fopen. |
+| const buffer[]       | The data to write to the file.           |
+| size = sizeof buffer | The number of cells to write.            |
 
 ## ส่งคืน
 
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -56,11 +56,11 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

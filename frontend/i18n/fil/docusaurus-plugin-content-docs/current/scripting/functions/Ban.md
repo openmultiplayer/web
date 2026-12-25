@@ -2,12 +2,12 @@
 title: Ban
 sidebar_label: Ban
 description: I-ban ang isang manlalaro na kasalukuyang nasa server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Description
 
-I-ban ang isang manlalaro na kasalukuyang nasa server. Hindi na sila makakasali muli sa server. Ang pagbabawal ay magiging IP-based, at mase-save sa **bans.json** file sa root directory ng server. Maaaring gamitin ang BanEx upang magbigay ng dahilan para sa pagbabawal. Maaaring idagdag/alisin ang mga IP ban gamit ang RCON banip at unbanip command (SendRconCommand).
+I-ban ang isang manlalaro na kasalukuyang nasa server. Hindi na sila makakasali muli sa server. Ang pagbabawal ay magiging IP-based, at mase-save sa **bans.json** file sa root directory ng server. Maaaring gamitin ang [BanEx](BanEx) upang magbigay ng dahilan para sa pagbabawal. Maaaring idagdag/alisin ang mga IP ban gamit ang RCON `banip` at `unbanip` command ([SendRconCommand](SendRconCommand)).
 
 | Name     | Description                    |
 | -------- | ------------------------------ |
@@ -19,7 +19,7 @@ Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/banme", true) == 0)
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-```c
+```pawn
 // Upang magpakita ng mensahe (hal. dahilan) para sa player bago isara ang koneksyon
 // kailangan mong gumamit ng timer para gumawa ng pagkaantala. Ang pagkaantala na ito ay kailangan lang ng ilang millisecond ang haba,
 // ngunit ang halimbawang ito ay gumagamit ng isang buong segundo para lamang maging ligtas.
@@ -59,11 +59,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Mabuting malaman
 
 :::warning
 
-Ang anumang aksyon na direktang ginawa bago ang Ban() (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pagbabawal.
+Ang anumang aksyon na direktang ginawa bago ang Ban (tulad ng pagpapadala ng mensahe gamit ang SendClientMessage) ay hindi makakarating sa player. Dapat gumamit ng timer para maantala ang pagbabawal.
 
 :::
 

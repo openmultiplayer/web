@@ -2,7 +2,7 @@
 title: GetPlayer3DTextLabelColor
 sidebar_label: GetPlayer3DTextLabelColor
 description: 获取玩家3D文本标签的颜色
-tags: ["玩家", "3D文本标签"]
+tags: ["player", "3dtextlabel"]
 ---
 
 :::warning
@@ -22,11 +22,11 @@ tags: ["玩家", "3D文本标签"]
 
 ## 返回值
 
-返回玩家 3D 文本标签的颜色值（ARGB 格式）。
+返回玩家 3D 文本标签的颜色值。
 
 ## 示例代码
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new color;

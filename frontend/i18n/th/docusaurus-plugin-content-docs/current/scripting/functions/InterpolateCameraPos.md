@@ -2,7 +2,7 @@
 title: InterpolateCameraPos
 sidebar_label: InterpolateCameraPos
 description: Move a player's camera from one position to another, within the set time.
-tags: []
+tags: ["player", "interpolate"]
 ---
 
 ## คำอธิบาย
@@ -27,7 +27,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/moveme", true))
@@ -41,11 +41,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-Use TogglePlayerSpectating to make objects stream in for the player while the camera is moving and remove the HUD. The player's camera can be reset to behind the player with SetCameraBehindPlayer.
+- Use TogglePlayerSpectating to make objects stream in for the player while the camera is moving and remove the HUD.
+- The player's camera can be reset to behind the player with SetCameraBehindPlayer.
 
 :::
 

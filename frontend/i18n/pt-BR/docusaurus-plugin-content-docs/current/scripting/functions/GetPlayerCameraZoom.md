@@ -20,12 +20,12 @@ O nível de zoom da câmera do jogador (câmera, atirador etc.), um flutuador.
 
 ## Exemplos
 
-```c
+```pawn
 new string[128];
 format(string, sizeof(string), "Your camera zoom level: %f", GetPlayerCameraZoom(playerid));
 SendClientMessage(playerid, -1, string);
 ```
-## Notas
+## Bom saber
 
 :::note
 

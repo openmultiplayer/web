@@ -17,14 +17,14 @@ Acest callback este apelat atunci când un vehicul este modificat.
 
 ## Returnări
 
-Este întotdeauna numit primul în modul de joc, așa că întoarcerea 0 blochează și alte filterscript-uri să-l vadă.
+Este întotdeauna numit primul în modul de joc, așa că întoarcerea **0** blochează și alte filterscript-uri să-l vadă.
 
 ## Exemple
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
-    printf("Vehiculul %d a fost modificat de ID %d cu componentul %d",vehicleid, playerid,componentid);
+    printf("Vehiculul %d a fost modificat de ID %d cu componentul %d", vehicleid, playerid, componentid);
     if (GetPlayerInterior(playerid) == 0)
     {
         BanEx(playerid, "Trucuri de reglare"); // Script anti-tuning hacks
@@ -35,11 +35,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
-Acest apel invers NU este apelat de AddVehicleComponent.
+Acest apel invers NU este apelat de [AddVehicleComponent](../functions/AddVehicleComponent).
 
 :::
 

@@ -2,6 +2,7 @@
 title: "Compensación de latencia"
 sidebar_label: "Compensación de latencia"
 description: Explicación acerca de la compensación de latencia.
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 La compensación de latencia de los disparos esta habilitada por defecto en los servidores SA-MP.

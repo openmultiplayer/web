@@ -2,6 +2,7 @@
 title: config.json
 sidebar_label: config.json
 description: open.mp 服务器配置文件。
+tags: ["server", "configuration"]
 ---
 
 ## 描述
@@ -29,7 +30,11 @@ omp-server --dump-config
 ./omp-server --dump-config
 ```
 
-**注意：** 如果目录中有 config.json 文件，你可能需要在执行上述命令前删除它。
+:::note
+
+如果目录中已有 config.json 文件，你可能需要在执行上述命令前先删除它。
+
+:::
 
 :::
 
@@ -75,7 +80,7 @@ omp-server --default-config
 
 | 键      | 类型   | 默认值  | 只读 | 规则 | 效果                                         |
 | ------- | ------ | ------- | ---- | ---- | -------------------------------------------- |
-| website | string | open.mp | ✅   | ✅   | 玩家可以访问以获取有关服务器更多信息的网站。 |
+| website | string | open.mp | ❌   | ✅   | 玩家可以访问以获取有关服务器更多信息的网站。 |
 
 ### Discord
 
@@ -116,8 +121,8 @@ omp-server --default-config
 | network.cookie_reseed_time      | int    | 300000 | ❌   | ❌   | 连接 Cookie 种子值更新的毫秒数。                                                                                                                                                                                                     |
 | network.grace_period            | int    | 5000   | ❌   | ❌   | 这是服务器启动后允许来自同一 IP 的无限连接的宽限期，主要用于 NPC。<br />默认：5 秒                                                                                                                                                   |
 | network.http_threads            | int    | 50     | ❌   | ❌   |                                                                                                                                                                                                                                      |
-| network.in_vehicle_sync_rate\*  | int    | 30     | ✅   | ❌   | 客户端在车辆内时应向服务器更新新数据的毫秒数。                                                                                                                                                                                       |
-| network.limits_ban_time         | int    | 60000  | ❌   | ❌   | 设置达到错误连接数据包限制（当达到 acks/消息限制时）的 raknet 封禁时间（毫秒）。                                                                                                                                                     |
+| network.in_vehicle_sync_rate\*  | int    | 30     | ✅   | ❌   | 客户端在载具内时应向服务器更新新数据的毫秒数。                                                                                                                                                                                       |
+| network.limits_ban_time         | int    | 60000  | ❌   | ❌   | 设置针对异常连接数据包的 raknet 封禁时间（毫秒）（当达到 acks/消息限制时）。                                                                                                                                                         |
 | network.message_hole_limit      | int    | 3000   | ❌   | ❌   | 用于处理 DoS 攻击的网络级别设置。                                                                                                                                                                                                    |
 | network.messages_limit          | int    | 500    | ❌   | ❌   | 用户每秒可以发送的最大消息数。                                                                                                                                                                                                       |
 | network.minimum_connection_time | int    | 0      | ❌   | ❌   | 服务器在接受另一个传入连接之前将等待的毫秒数。除非你的服务器受到连接洪水攻击，否则不建议使用此变量。                                                                                                                                 |
@@ -128,8 +133,8 @@ omp-server --default-config
 | network.player_timeout          | int    | 10000  | ❌   | ❌   | 玩家在未向服务器发送任何数据后超时的毫秒数。                                                                                                                                                                                         |
 | network.port                    | int    | 7777   | ✅   | ❌   | 服务器应使用的端口。你需要[端口转发](https://portforward.com)才能让玩家从你的局域网外部加入你的服务器。                                                                                                                              |
 | network.public_addr             | string |        | ✅   | ❌   | 运行服务器的某些机器可能具有不同的 IP，此设置用于在 `bind` 配置中设置的地址不同时设置一个新地址。此配置变量仅用于 DL 服务器，因为在 open.mp 中，它将托管一个用于下载模型的 Web 服务器。                                              |
-| network.stream_radius           | float  | 200.0  | ❌   | ❌   | 玩家将在 X,Y 平面上流式加载服务器实体的距离。最大值为 **400.0**，最小值为 **50.0**。较高的值使玩家可以在更远的距离看到服务器实体，但需要更多的客户端处理能力和潜在的更多带宽。                                                       |
-| network.stream_rate             | int    | 1000   | ❌   | ❌   | 为每个玩家重新测试服务器实体流式加载前的毫秒数。最大值为 **5000**，最小值为 **500**。较低的值会增加服务器处理量，因为它必须更频繁地为每个玩家重新检查流式条件。                                                                      |
+| network.stream_radius           | float  | 200.0  | ❌   | ❌   | 玩家将在 X,Y 平面上流加载服务器实体的距离。最大值为 **400.0**，最小值为 **50.0**。较高的值使玩家可以在更远的距离看到服务器实体，但需要更多的客户端处理能力和潜在的更多带宽。                                                         |
+| network.stream_rate             | int    | 1000   | ❌   | ❌   | 为每个玩家重新测试服务器实体流加载前的毫秒数。最大值为 **5000**，最小值为 **500**。较低的值会增加服务器处理量，因为它必须更频繁地为每个玩家重新检查流式条件。                                                                        |
 | network.time_sync_rate          | int    | 30000  | ❌   | ❌   | 玩家游戏时间更新的速率（毫秒）。                                                                                                                                                                                                     |
 | network.use_lan_mode            | bool   | false  | ❌   | ❌   | 已弃用的变量，无效。                                                                                                                                                                                                                 |
 
@@ -161,7 +166,7 @@ omp-server --default-config
 | 键                       | 类型 | 默认值                       | 只读 | 规则 | 效果                                                                            |
 | ------------------------ | ---- | ---------------------------- | ---- | ---- | ------------------------------------------------------------------------------- |
 | npc.aiming_sync_rate     | int  | network.aiming_sync_rate     | ❌   | ❌   | NPC 瞄准同步速率（毫秒）。如果未设置，则默认为 network.aiming_sync_rate。       |
-| npc.in_vehicle_sync_rate | int  | network.in_vehicle_sync_rate | ❌   | ❌   | NPC 车辆内同步速率（毫秒）。如果未设置，则默认为 network.in_vehicle_sync_rate。 |
+| npc.in_vehicle_sync_rate | int  | network.in_vehicle_sync_rate | ❌   | ❌   | NPC 载具内同步速率（毫秒）。如果未设置，则默认为 network.in_vehicle_sync_rate。 |
 | npc.on_foot_sync_rate    | int  | network.on_foot_sync_rate    | ❌   | ❌   | NPC 步行同步速率（毫秒）。如果未设置，则默认为 network.on_foot_sync_rate。      |
 | npc.process_update_rate  | int  | 50                           | ❌   | ❌   | 通用 NPC 处理更新速率（毫秒）。                                                 |
 
@@ -170,7 +175,7 @@ omp-server --default-config
 | 键                                    | 类型 | 默认值 | 只读 | 规则 | 效果                                                        |
 | ------------------------------------- | ---- | ------ | ---- | ---- | ----------------------------------------------------------- |
 | npc.aim_sync_skip_update_limit        | int  | 15     | ❌   | ❌   | 空闲 NPC 在瞄准时跳过的同步更新次数，超过此限制后强制同步。 |
-| npc.in_vehicle_sync_skip_update_limit | int  | 15     | ❌   | ❌   | 空闲 NPC 在车辆内跳过的同步更新次数，超过此限制后强制同步。 |
+| npc.in_vehicle_sync_skip_update_limit | int  | 15     | ❌   | ❌   | 空闲 NPC 在载具内跳过的同步更新次数，超过此限制后强制同步。 |
 | npc.on_foot_sync_skip_update_limit    | int  | 15     | ❌   | ❌   | 空闲 NPC 在步行时跳过的同步更新次数，超过此限制后强制同步。 |
 
 ## 游戏设置
@@ -193,16 +198,16 @@ omp-server --default-config
 | game.use_chat_radius               | bool   | false  | ❌   | ❌   | 启用/禁用聊天半径。                                                                                                                                                                                                                                                             |
 | game.use_entry_exit_markers        | bool   | true   | ✅   | ❌   | 启用/禁用游戏中所有的室内入口和出口（门处的黄色箭头）。                                                                                                                                                                                                                         |
 | game.use_instagib                  | bool   | false  | ❌   | ❌   | instagib 是一个旧的配置变量，在 sa-mp 客户端中已不可用，名称可能来自 Quake 游戏，instagib 基本上是瞬间击杀或一击必杀，在游戏中启用一击必杀功能（目前不可用，因为 sa-mp 在客户端移除了此功能）                                                                                   |
-| game.use_manual_engine_and_lights  | bool   | false  | ❌   | ❌   | 控制车辆引擎和灯光。**false**：防止游戏在玩家进入/退出车辆时自动打开/关闭引擎，以及在天黑时自动打开前灯。                                                                                                                                                                       |
+| game.use_manual_engine_and_lights  | bool   | false  | ❌   | ❌   | 控制载具引擎和灯光。**false**：防止游戏在玩家进入/退出载具时自动打开/关闭引擎，以及在天黑时自动打开前灯。                                                                                                                                                                       |
 | game.use_nametag_los               | bool   | true   | ❌   | ❌   | 切换玩家上方名称标签、生命条和护甲条的视线（Line-Of-Sight）。                                                                                                                                                                                                                   |
 | game.use_nametags                  | bool   | true   | ❌   | ❌   | 切换玩家上方名称标签、生命条和护甲条的绘制。                                                                                                                                                                                                                                    |
 | game.use_player_marker_draw_radius | bool   | false  | ❌   | ❌   | 切换玩家标记（雷达上的光点）。                                                                                                                                                                                                                                                  |
 | game.use_player_ped_anims          | bool   | false  | ❌   | ❌   | 使用标准玩家行走动画（CJ 皮肤的动画）而不是每个皮肤的自定义动画（例如滑板皮肤的滑行动画）。                                                                                                                                                                                     |
-| game.use_stunt_bonuses             | bool   | true   | ❌   | ❌   | 为所有玩家启用或禁用特技奖励。如果启用，玩家在车辆中表演特技（例如翘轮）时将获得金钱奖励。                                                                                                                                                                                      |
-| game.use_vehicle_friendly_fire     | bool   | false  | ❌   | ❌   | 为团队车辆启用友军伤害。玩家将无法损坏队友的车辆。                                                                                                                                                                                                                              |
+| game.use_stunt_bonuses             | bool   | true   | ❌   | ❌   | 为所有玩家启用或禁用特技奖励。如果启用，玩家在载具中表演特技（例如翘轮）时将获得金钱奖励。                                                                                                                                                                                      |
+| game.use_vehicle_friendly_fire     | bool   | false  | ❌   | ❌   | 为团队载具启用友军伤害。玩家将无法损坏队友的载具。                                                                                                                                                                                                                              |
 | game.use_zone_names                | bool   | false  | ❌   | ❌   | 允许开启区域名称，例如玩家进入区域时屏幕右下角显示的 "Vinewood" 或 "Doherty" 文本。                                                                                                                                                                                             |
 | game.validate_animations           | bool   | true   | ❌   | ❌   | 验证玩家的动画。                                                                                                                                                                                                                                                                |
-| game.vehicle_respawn_time          | int    | 10000  | ❌   | ❌   | 设置车辆重生时间（毫秒）。（默认 10 秒）                                                                                                                                                                                                                                        |
+| game.vehicle_respawn_time          | int    | 10000  | ❌   | ❌   | 设置载具重生时间（毫秒）。（默认 10 秒）                                                                                                                                                                                                                                        |
 | game.weather                       | int    | 10     | ❌   | ✅   | 服务器使用的全局天气，并将在服务器浏览器中显示。                                                                                                                                                                                                                                |
 
 ## 聊天

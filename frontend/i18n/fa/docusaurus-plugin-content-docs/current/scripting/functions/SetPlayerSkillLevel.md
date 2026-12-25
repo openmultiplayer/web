@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     // Player ro vadar kon sawn-off shotgun haye tak daste estefade kone.
@@ -30,11 +30,11 @@ public OnPlayerSpawn(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-پارامتر skill آیدی اسلحه نیست، نوع مهارته. [اینجا](../resources/weaponskills) رو کلیک کن برای لیست انواع مهارت.
+پارامتر **skill** آیدی اسلحه نیست، نوع مهارته. [اینجا](../resources/weaponskills) رو کلیک کن برای لیست انواع مهارت.
 
 :::
 

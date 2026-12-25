@@ -17,13 +17,13 @@ Change a vehicle's primary and secondary colors.
 
 ## ส่งคืน
 
-1: The function executed successfully. The vehicle's color was successfully changed.
+**1**: The function executed successfully. The vehicle's color was successfully changed.
 
-0: The function failed to execute. The vehicle does not exist.
+**0**: The function failed to execute. The vehicle does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     // Change the primary color to black and the secondary color to white
@@ -32,7 +32,7 @@ public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

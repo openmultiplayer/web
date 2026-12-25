@@ -2,6 +2,7 @@
 title: Contribuer au rayonnement de open.MP
 sidebar_label: Contribuer au rayonnement de open.MP
 description: Contribuez, vous aussi, à améliorer la documentation fournie par open.MP et sa communauté.
+tags: ["contributing", "documentation"]
 ---
 
 Cette documentation s'adresse à tous ceux qui veulent contribuer au wiki de [open.mp](https://open.mp). Il vous suffit d'avoir du temps et libr et un [GitHub](https://github.com), peu importe si vous maîtrisez cet outil ou non.

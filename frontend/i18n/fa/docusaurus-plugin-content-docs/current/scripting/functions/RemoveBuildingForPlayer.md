@@ -9,14 +9,14 @@ tags: ["player"]
 
 یک مدل استاندارد San Andreas رو برای یک بازیکن در یک محدوده مشخص حذف می‌کنه.
 
-| نام           | توضیحات                                                     |
-| ------------- | ----------------------------------------------------------- |
-| playerid      | آی‌دی بازیکنی که آبجکت‌ها براش حذف می‌شن.                   |
-| modelid       | مدلی که باید حذف بشه.                                       |
-| Float:centerX | مختصات X نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.              |
-| Float:centerY | مختصات Y نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.              |
-| Float:centerZ | مختصات Z نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.              |
-| Float:radius  | شعاع اطراف نقطه مشخص شده برای حذف آبجکت‌ها با مدل مشخص شده. |
+| نام           | توضیحات                                                      |
+| ------------- | ------------------------------------------------------------ |
+| playerid      | آی‌دی بازیکنی که آبجکت‌ها براش حذف می‌شن.                       |
+| modelid       | [مدلی](https://models.open.mp/?cat=objects) که باید حذف بشه. |
+| Float:centerX | مختصات X نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.                 |
+| Float:centerY | مختصات Y نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.                 |
+| Float:centerZ | مختصات Z نقطه ای که آبجکت‌ها اطرافش حذف می‌شن.                 |
+| Float:radius  | شعاع اطراف نقطه مشخص شده برای حذف آبجکت‌ها با مدل مشخص شده.   |
 
 ## مقادیر بازگشتی
 
@@ -24,7 +24,7 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Vaghti ke player vasel mishe, objecthayi ba model 615 dar
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // Vaghti ke player vasel mishe, tamame objecthaye map hazf mishan.
@@ -43,7 +43,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 

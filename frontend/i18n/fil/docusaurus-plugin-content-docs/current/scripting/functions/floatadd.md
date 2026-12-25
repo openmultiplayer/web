@@ -20,7 +20,7 @@ Ang kabuuan ng dalawang binigay na float.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; //Nagdedeklara ng dalawang float, Number1 (2) at Number2 (3)

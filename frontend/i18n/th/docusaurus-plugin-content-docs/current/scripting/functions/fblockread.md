@@ -2,18 +2,18 @@
 title: fblockread
 sidebar_label: fblockread
 description: This function allows you to read data from a file, without encoding and line terminators.
-tags: []
+tags: ["file management"]
 ---
 
 ## คำอธิบาย
 
 This function allows you to read data from a file, without encoding and line terminators
 
-| Name                 | Description                           |
-| -------------------- | ------------------------------------- |
-| handle               | File handle to use, opened by fopen() |
-| buffer               | The buffer to save the read data in.  |
-| size = sizeof buffer | The number of cells to read.          |
+| Name                 | Description                          |
+| -------------------- | ------------------------------------ |
+| handle               | File handle to use, opened by fopen. |
+| buffer               | The buffer to save the read data in. |
+| size = sizeof buffer | The number of cells to read.         |
 
 ## ส่งคืน
 
@@ -21,7 +21,7 @@ The number of cells read. Zero, if the file end has been reached.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Define "some_enum"
 enum _:some_enum
 {
@@ -50,7 +50,7 @@ if (handle)
     file_len = flength(handle);
 
     // If file is equally large than the array
-    if (file_len == (some_enum*4))
+    if (file_len == (some_enum * 4))
     {
         // Success
 
@@ -73,11 +73,11 @@ else
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Using an invalid handle will crash your server! Get a valid handle by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
 
 :::
 

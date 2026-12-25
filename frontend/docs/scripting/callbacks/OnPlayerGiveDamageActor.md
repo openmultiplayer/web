@@ -11,25 +11,25 @@ tags: ["player", "actor"]
 
 This callback is called when a player gives damage to an actor.
 
-| Name            | Description                                           |
-| --------------- | ----------------------------------------------------- |
-| playerid        | The ID of the player that gave damage.                |
-| damaged_actorid | The ID of the actor that received damage.             |
-| Float:amount    | The amount of health/armour damaged_actorid has lost. |
-| WEAPON:weaponid | The reason that caused the damage.                    |
-| bodypart        | The [body part](../resources/bodyparts) that was hit  |
+| Name            | Description                                                  |
+| --------------- | ------------------------------------------------------------ |
+| playerid        | The ID of the player that gave damage.                       |
+| damaged_actorid | The ID of the actor that received damage.                    |
+| Float:amount    | The amount of health/armour damaged_actorid has lost.        |
+| WEAPON:weaponid | The [reason](../resources/weaponids) that caused the damage. |
+| bodypart        | The [body part](../resources/bodyparts) that was hit         |
 
 ## Returns
 
-1 - Callback will not be called in other filterscripts.
+**1** - Callback will not be called in other filterscripts.
 
-0 - Allows this callback to be called in other filterscripts.
+**0** - Allows this callback to be called in other filterscripts.
 
 It is always called first in filterscripts so returning 1 there blocks other filterscripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -23,8 +23,12 @@
     "message": "شرکاء",
     "description": "Navbar item with label Partners"
   },
-  "item.label.Donate": {
-    "message": "حمایت مالی",
-    "description": "Navbar item with label Donate"
+  "logo.alt": {
+    "message": "لوگوی open.mp",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Donate to us": {
+    "message": "حمایت مالی از ما",
+    "description": "Navbar item with label Donate to us"
   }
 }

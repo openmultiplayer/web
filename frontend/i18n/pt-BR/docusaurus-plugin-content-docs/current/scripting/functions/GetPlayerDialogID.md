@@ -18,13 +18,13 @@ Obtenha o ID da caixa de diálogo atualmente exibida ao jogador.
 
 ## Valores de retorno
 
-Retorna a caixa de diálogo ID.
+Retorna o ID da caixa de diálogo.
 
 Ou **INVALID_DIALOG_ID** se o jogador não estiver conectado ou não tiver nenhuma caixa de diálogo aberta.
 
 ## Exemplos
 
-```c
+```pawn
 new dialogID = GetPlayerDialogID(playerid);
 if (dialogID != INVALID_DIALOG_ID)
 {

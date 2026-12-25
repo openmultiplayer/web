@@ -2,7 +2,7 @@
 title: fblockwrite
 sidebar_label: fblockwrite
 description: 以二进制格式将数据写入文件，忽略换行符和编码。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
@@ -11,7 +11,7 @@ tags: ["文件管理"]
 
 | 参数                   | 说明                                   |
 | ---------------------- | -------------------------------------- |
-| File:handle            | 通过 fopen()打开的文件句柄             |
+| File:handle            | 通过 [fopen](fopen)打开的文件句柄      |
 | const buffer[]         | 要写入文件的数据缓冲区                 |
 | size = sizeof (buffer) | 要写入的数据单元数量（默认缓冲区大小） |
 
@@ -21,7 +21,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 定义数据结构枚举
 enum _:some_enum
 {
@@ -53,11 +53,11 @@ else
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-使用无效句柄将导致服务器崩溃！请通过[fopen](fopen)或[ftemp](ftemp)获取有效句柄
+使用**无效句柄**将导致服务器崩溃！请通过[fopen](fopen)或[ftemp](ftemp)获取**有效句柄**
 
 :::
 
@@ -67,20 +67,20 @@ else
 - [fclose](fclose): 关闭文件
 - [ftemp](ftemp): 创建临时文件流
 - [fremove](fremove): 删除文件
-- [fwrite](fwrite): 文本模式写入文件
-- [fread](fread): 文本模式读取文件
-- [fputchar](fputchar): 写入单个字符到文件
-- [fgetchar](fgetchar): 从文件读取单个字符
-- [fblockread](fblockread): 从文件读取原始数据块
-- [fseek](fseek): 定位文件指针位置
+- [fwrite](fwrite): 写入文件
+- [fread](fread): 读取文件
+- [fputchar](fputchar): 写入单个字符
+- [fgetchar](fgetchar): 读取单个字符
+- [fblockread](fblockread): 读取数据块
+- [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
 - [fmatch](fmatch): 检查文件名模式匹配
-- [ftell](ftell): 获取当前文件指针位置
-- [fflush](fflush): 刷新文件缓冲区到磁盘
-- [fstat](fstat): 获取文件大小和时间戳
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
-- [filecrc](filecrc): 计算文件 32 位 CRC 校验值
+- [filecrc](filecrc): 计算 CRC32 校验值
 - [fattrib](fattrib): 设置文件属性
 - [fcreatedir](fcreatedir): 创建目录

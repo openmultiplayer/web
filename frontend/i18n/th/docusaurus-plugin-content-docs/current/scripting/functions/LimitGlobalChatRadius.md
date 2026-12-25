@@ -2,7 +2,7 @@
 title: LimitGlobalChatRadius
 sidebar_label: LimitGlobalChatRadius
 description: Set a radius limitation for the chat.
-tags: []
+tags: ["chat"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     LimitGlobalChatRadius(200.0);

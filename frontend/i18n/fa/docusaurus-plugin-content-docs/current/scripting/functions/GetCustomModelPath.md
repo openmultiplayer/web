@@ -21,7 +21,7 @@ tags: ["custom model", "custom skin", "simple model"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new
     modelid = -2000,
     dffPath[64],

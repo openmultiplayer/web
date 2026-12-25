@@ -1,6 +1,7 @@
 ---
 title: "Palavras-chave: diretivas"
 sidebar_label: "Palavras-chave: diretivas"
+tags: ["pawn", "language"]
 ---
 
 Diretivas são instruções passadas ao compilador para controlar como ele interpreta o código-fonte.
@@ -9,21 +10,21 @@ Diretivas são instruções passadas ao compilador para controlar como ele inter
 
 Verifica se uma expressão constante é verdadeira; caso contrário interrompe a compilação.
 
-```c
+```pawn
 #define MOO 10
 #assert MOO > 5
 ```
 
 Compila normalmente.
 
-```c
+```pawn
 #define MOO 1
 #assert MOO > 5
 ```
 
 Provoca um erro fatal. É semelhante a:
 
-```c
+```pawn
 #define MOO 1
 #if MOO <= 5
     #error MOO check failed
@@ -46,20 +47,20 @@ User error: Moo check failed
 
 `#define` substitui texto: onde o símbolo declarado aparece, ele é trocado pelo conteúdo definido.
 
-```c
+```pawn
 #define MOO 7
 printf("%d", MOO);
 ```
 
 Vira:
 
-```c
+```pawn
 printf("%d", 7);
 ```
 
 Por isso `#define`s não existem no código compilado; o pré-processador resolve tudo antes. Eles não precisam conter números:
 
-```c
+```pawn
 #define PL new i = 0; i < MAX_PLAYERS; i++) if (IsPlayerConnected(i)
 
 for (PL) printf("%d connected", i);
@@ -69,7 +70,7 @@ O código acima gera o clássico player loop. Note como parte dos parênteses ve
 
 Pouca gente sabe que você pode criar definições multilinha escapando a quebra de linha:
 
-```c
+```pawn
 #define PL \
         new i = 0; i < MAX_PLAYERS; i++) \
                 if (IsPlayerConnected(i)
@@ -82,7 +83,7 @@ for (PL)
 
 Macros também podem receber parâmetros:
 
-```c
+```pawn
 #define MOO(%0) \
         ((%0) * 7)
 
@@ -94,7 +95,7 @@ Os parênteses extras são importantes. Sem eles `MOO(5 + 6)` se expandiria para
 
 Se o número de argumentos fornecido for maior que o declarado, o último parâmetro recebe todos os valores restantes:
 
-```c
+```pawn
 #define PP(%0,%1) \
         printf(#%0, %1)
 
@@ -111,7 +112,7 @@ Equivalente a `else`, mas usado em blocos condicionais do pré-processador (`#if
 
 Versão de `else if` para `#if`:
 
-```c
+```pawn
 #define MOO 10
 
 #if MOO == 9
@@ -143,7 +144,7 @@ Interrompe a compilação imediatamente exibindo uma mensagem customizada. Veja 
 
 Faz para o pré-processador o que `if` faz para o código: permite escolher o que será compilado. Considere:
 
-```c
+```pawn
 #define LIMIT 10
 
 if (LIMIT < 10)
@@ -154,7 +155,7 @@ if (LIMIT < 10)
 
 Isso vira:
 
-```c
+```pawn
 if (10 < 10)
 {
     printf("Limit too low");
@@ -163,7 +164,7 @@ if (10 < 10)
 
 O compilador sabe que a condição é constante e avisa. Se o resultado nunca muda, por que manter o código? Remover o trecho impediria validações futuras caso `LIMIT` fosse alterado. É aí que `#if` ajuda: diferente de `if`, ele _espera_ expressões constantes.
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -175,7 +176,7 @@ Assim a checagem ocorre na compilação e evita código morto. Note que os parê
 
 Outro exemplo:
 
-```c
+```pawn
 #define LIMIT 10
 
 #if LIMIT < 10
@@ -196,7 +197,7 @@ Insere o conteúdo de outro arquivo no ponto onde a diretiva aparece. Existem do
 
 Ambos aceitam subpastas:
 
-```c
+```pawn
 #include "folder/me.pwn"
 #include <folder/me>
 ```
@@ -207,7 +208,7 @@ Se o arquivo não existir, a compilação falha.
 
 Diretiva para ajustar o comportamento do compilador. Exemplo:
 
-```c
+```pawn
 #pragma ctrlchar '$'
 ```
 
@@ -226,7 +227,7 @@ Isso altera o caractere de escape de `\` para `$`. Algumas opções úteis no co
 
 ### Depreciado
 
-```c
+```pawn
 new
     gOldVariable = 5;
 
@@ -243,7 +244,7 @@ Semelhante a `#include`, mas não falha se o arquivo não existir. Serve para in
 
 **myinc.inc**
 
-```c
+```pawn
 #if defined _MY_INC_INC
     #endinput
 #endif
@@ -254,7 +255,7 @@ stock MyIncFunc() { printf("Hello"); }
 
 **Gamemode**
 
-```c
+```pawn
 #tryinclude <myinc>
 
 main()
@@ -271,7 +272,7 @@ main()
 
 Remove um macro ou símbolo constante previamente definido.
 
-```c
+```pawn
 #define MOO 10
 printf("%d", MOO);
 #undef MOO
@@ -280,7 +281,7 @@ printf("%d", MOO); // erro: MOO não existe mais
 
 Também funciona com enumeradores:
 
-```c
+```pawn
 enum {
     E_EXAMPLE = 300
 };

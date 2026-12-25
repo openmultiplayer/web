@@ -16,10 +16,21 @@ type All struct {
 	Rules       map[string]string `json:"ru,omitempty"`
 	Description *string           `json:"description"`
 	Banner      *string           `json:"banner"`
+	Extra       *Extra            `json:"extra,omitempty"`
 	Active      bool              `json:"active"`
 	Pending     bool              `json:"pending"`
 	LastUpdated time.Time         `json:"lastUpdated"`
 	LastActive  *time.Time        `json:"lastActive"`
+}
+
+// Extra holds what an open.mp server publishes about itself beyond the SA:MP
+// query: the same Discord link, banners and logo the launcher shows. Empty
+// strings mean the server didn't set that field.
+type Extra struct {
+	Discord     string `json:"discord,omitempty"`
+	BannerLight string `json:"bannerLight,omitempty"`
+	BannerDark  string `json:"bannerDark,omitempty"`
+	Logo        string `json:"logo,omitempty"`
 }
 
 // Essential stores the standard SA:MP 'info' query fields necessary for server
@@ -105,11 +116,32 @@ func dbToAPI(r db.ServerModel) *All {
 		Rules:       transformRules(r.Ru()),
 		Description: r.InnerServer.Description,
 		Banner:      r.InnerServer.Banner,
+		Extra:       extraFromDB(r),
 		Active:      r.Active,
 		Pending:     r.Pending,
 		LastUpdated: r.UpdatedAt,
 		LastActive:  r.InnerServer.LastActive,
 	}
+}
+
+func extraFromDB(r db.ServerModel) *Extra {
+	e := Extra{
+		Discord:     valueOr(r.InnerServer.Discord),
+		BannerLight: valueOr(r.InnerServer.BannerLight),
+		BannerDark:  valueOr(r.InnerServer.BannerDark),
+		Logo:        valueOr(r.InnerServer.Logo),
+	}
+	if e == (Extra{}) {
+		return nil
+	}
+	return &e
+}
+
+func valueOr(s *string) string {
+	if s == nil {
+		return ""
+	}
+	return *s
 }
 
 func dbToAPISlice(r []db.ServerModel) []All {

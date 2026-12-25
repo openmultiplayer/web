@@ -2,6 +2,7 @@
 title: Light States
 sidebar_label: Light States
 description: "Informações sobre o tamanho do byte e seus bits de estado leve correspondentes."
+tags: ["vehicle", "damage"]
 ---
 
 
@@ -50,56 +51,56 @@ x - disabled light
 ```
 0: (0000 0000)
 
-```c
+```pawn
     o-o
     | |
     o-o
 ```
 1: (0000 0001)
 
-```c
+```pawn
     x-o
     | |
     o-o
 ```
 4: (0000 0100)
 
-```c
+```pawn
     o-x
     | |
     o-o
 ```
 5: (0000 0101)
 
-```c
+```pawn
     x-x
     | |
     o-o
 ```
 64: (0100 0000)
 
-```c
+```pawn
     o-o
     | |
     x-x
 ```
 65: (0100 0001)
 
-```c
+```pawn
     x-o
     | |
     x-x
 ```
 68: (0100 0100)
 
-```c
+```pawn
     o-x
     | |
     x-x
 ```
 69: (0100 0101)
 
-```c
+```pawn
     x-x
     | |
     x-x
@@ -112,7 +113,7 @@ Outros valores não listados aqui podem alterar as luzes, mas são apenas repeti
 
 Para desativar as duas luzes traseiras de um veículo, mantendo a dianteira inalterada:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

@@ -2,12 +2,12 @@
 title: CreatePickup
 sidebar_label: CreatePickup
 description: Fungsi ini melakukan hal yang sama persis seperti AddStaticPickup, kecuali ia mengembalikan ID pengambilan.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Deskripsi
 
-Fungsi ini melakukan sama persis dengan AddStaticPickup, kecuali ia mengembalikan ID pengembalian yang dapat digunakan untuk menghancurkannya setelah itu dilacak menggunakan OnPlayerPickUpPickup.
+Fungsi ini melakukan sama persis dengan AddStaticPickup, kecuali ia mengembalikan ID pengembalian yang dapat digunakan untuk menghancurkannya setelah itu dilacak menggunakan [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup).
 
 | Nama                             | Deskripsi                                                                           |
 | -------------------------------- | ----------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@ ID pickup yang dibuat, -1 saat gagal (batas maksimum pengambilan).
 
 ## Contoh
 
-```c
+```pawn
 new pickup; // Membuat variable untuk menyimpan pickup ID
 
 public OnGameModeInit()
@@ -39,13 +39,13 @@ DestroyPickup(pickup); // Contoh penggunaan dari pickup ID.
 pickup = 0; // Variable pickup perlu diatur ulang untuk menghindari konflik kedepannya.
 ```
 
-## Catatan
+## Perlu diketahui
 
 :::note
 
-- Satu-satunya pickup yang dapat diambil dari dalam kendaraan adalah 14 (kecuali pickup khusus seperti suap).
+- Satu-satunya pickup yang dapat diambil dari dalam kendaraan adalah **14** (kecuali pickup khusus seperti suap).
 - Pickups ditunjukan, dan dapat diambil oleh semua pemain.
-- Ada kemungkinan jika DestroyPickup() digunakan saat pickup diambil, lebih dari satu pemain dapat mengambil pickup, karena lag. Ini dapat dielakan melalui penggunaan variabel.
+- Ada kemungkinan jika DestroyPickup digunakan saat pickup diambil, lebih dari satu pemain dapat mengambil pickup, karena lag. Ini dapat dielakan melalui penggunaan variabel.
 - Jenis pickup tertentu datang dengan 'respons otomatis', misalnya menggunakan model M4 di pickup akan secara otomatis memberikan pemain senjata dan beberapa amunisi.
 
 :::
@@ -58,7 +58,7 @@ Untuk pickup yang sepenuhnya scripted, tipe 1 harus digunakan.
 
 :::warning
 
-Bug yang diketahui: Pickups yang mempunyai X atau Y kurang dari -4096.0 atau lebih besar dari 4096.0 tidak akan muncul dan tidak akan memicu OnPlayerPickUpPickup salah satu.
+**Bug yang diketahui:** Pickups yang mempunyai X atau Y kurang dari -4096.0 atau lebih besar dari 4096.0 tidak akan muncul dan tidak akan memicu [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) salah satu.
 
 :::
 

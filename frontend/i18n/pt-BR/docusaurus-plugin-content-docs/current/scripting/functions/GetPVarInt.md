@@ -19,11 +19,11 @@ Obtém o valor de uma variável inteira do jogador.
 
 O valor inteiro da variável de jogador especificada.
 
-Ele ainda retornará 0 se a variável não estiver definida ou se o jogador não existir.
+Ele ainda retornará **0** se a variável não estiver definida ou se o jogador não existir.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPVarInt(playerid, "Level", 20);
@@ -37,7 +37,7 @@ public OnPlayerDisconnect(playerid, reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 

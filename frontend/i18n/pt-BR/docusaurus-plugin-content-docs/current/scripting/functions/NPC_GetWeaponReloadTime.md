@@ -15,7 +15,7 @@ Obtém o tempo de recarga da arma de um NPC.
 | Nome | Descrição |
 | -------- | ------------------------------------ |
 | npcid | O ID do NPC |
-| weaponid | A arma ID para obter tempo de recarga |
+| weaponid | O ID da arma para obter tempo de recarga |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Retorna o tempo de recarga em milissegundos para a arma especificada.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponreloadtime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 - Retorna a configuração atual do tempo de recarga personalizado
 - Use NPC_GetWeaponActualReloadTime para obter o tempo de recarga padrão do jogo

@@ -2,6 +2,7 @@
 id: vehicleinformationtypes
 title: Informasi Tipe Kendaraan
 description: Konstanta Informasi Tipe Kendaraan
+tags: ["vehicle"]
 ---
 
 | Informasi Tipe Kendaraan          | Deskripsi                                                      |

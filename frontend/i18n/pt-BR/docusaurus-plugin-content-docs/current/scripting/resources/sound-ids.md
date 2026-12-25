@@ -1,23 +1,24 @@
 ---
 title: Sound IDs
 sidebar_label: Sound IDs
-description: "Uma lista de sons IDs usados ​​por PlayerPlaySound."
+description: "Uma lista de sons IDs usados por PlayerPlaySound."
+tags: ["sound"]
 ---
 
 
-Aqui você pode encontrar todos os sons IDs usados ​​pela função [PlayerPlaySound](../functions/PlayerPlaySound).
+Aqui você pode encontrar todos os sons IDs usados pela função [PlayerPlaySound](../functions/PlayerPlaySound).
 
 Para [som do relatório de crime IDs](../functions/PlayCrimeReportForPlayer), verifique [aqui](crimelist).
 
 :::note
 
-Você deve usar o som ID **0** para interromper o som ID que está sendo reproduzido no momento.
+Você deve usar o som ID **0** para interromper o ID do som que está sendo reproduzido no momento.
 
 :::
 
 :::info Since **0.3.7-R2**:
 
-- O som ID **1** pode ser usado para desativar a trilha de ambiente [interior 0 (padrão)](../functions/SetPlayerInterior) (ruído do vento). _Dica: pode ajudar a criar interiores falses de forma mais realista._
+- O som ID **1** pode ser usado para desativar a trilha de ambiente [interior 0 (padrão)](../functions/SetPlayerInterior) (ruído do vento). _Dica: pode ajudar a criar interiores falsos de forma mais realista._
 - O som ID **0** pode ser usado adicionalmente para retornar a trilha normal do ambiente externo do jogo.
 
 :::

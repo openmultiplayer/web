@@ -20,11 +20,11 @@ Esta função não retorna nenhum valor específico.
 
 ## Exemplos
 
-```c
+```pawn
 // Defina a hora para 12 horas (meio-dia)
 SetWorldTime(12);
 ```
-## Notas
+## Bom saber
 
 :::note
 

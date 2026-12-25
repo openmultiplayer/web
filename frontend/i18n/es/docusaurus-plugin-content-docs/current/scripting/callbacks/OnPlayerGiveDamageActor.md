@@ -1,7 +1,7 @@
 ---
 title: OnPlayerGiveDamageActor
 description: Este callback se llama cuando un jugador le hace daño a un actor.
-tags: ["player"]
+tags: ["player", "actor"]
 ---
 
 <VersionWarnES name='callback' version='SA-MP 0.3.7' />
@@ -20,15 +20,15 @@ Este callback se llama cuando un jugador le hace daño a un actor.
 
 ## Devoluciones
 
-1 - Prevendrá a otros filterscripts de recibir este callback.
+**1** - Prevendrá a otros filterscripts de recibir este callback.
 
-0 - Indica que este callback será pasado al siguiente filterscript.
+**0** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128], attacker[MAX_PLAYER_NAME];
@@ -42,7 +42,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notas
+## Conviene saber
 
 :::note
 

@@ -2,10 +2,10 @@
 title: GetActorPoolSize
 sidebar_label: GetActorPoolSize
 description: 获取服务器上已创建的最高演员ID。
-tags: ["演员"]
+tags: ["actor"]
 ---
 
-<VersionWarnZH_CN version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## 描述
 
@@ -13,11 +13,11 @@ tags: ["演员"]
 
 ## 示例代码
 
-```c
+```pawn
 SetAllActorsHealth(Float:health)
 {
     // 遍历所有可能的演员ID
-    for(new i = 0, j = GetActorPoolSize(); i <= j; i++)
+    for (new i = 0, j = GetActorPoolSize(); i <= j; i++)
     {
         if (IsValidActor(i))
         {

@@ -22,7 +22,7 @@ O ID do jogador que o playerid está olhando
 
 ## Exemplos
 
-```c
+```pawn
 new playerTarget = GetPlayerCameraTargetPlayer(playerid);
 
 if (IsPlayerAdmin(playerTarget))
@@ -30,11 +30,11 @@ if (IsPlayerAdmin(playerTarget))
     GameTextForPlayer(playerid, "Looking at an admin", 3000, 3);
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Não confunda esta função com GetPlayerTargetPlayer. GetPlayerTargetPlayer retorna o ID do jogador que playerid está atacando (com uma arma). GetPlayerCameraTargetPlayer retorna o ID do jogador que o playerid está olhando (o ponto de referência é o centro da tela).
+Não confunda esta função com [GetPlayerTargetPlayer](GetPlayerTargetPlayer). GetPlayerTargetPlayer retorna o ID do jogador que playerid está **atacando** (com uma arma). GetPlayerCameraTargetPlayer retorna o ID do jogador que o playerid está **olhando** (o ponto de referência é o centro da tela).
 
 :::
 

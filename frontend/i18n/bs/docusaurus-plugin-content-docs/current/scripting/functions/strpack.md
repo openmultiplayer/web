@@ -2,7 +2,7 @@
 title: strpack
 sidebar_label: strpack
 description: Upakuj string.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -21,7 +21,7 @@ Broj upakovanih karaktera.
 
 ## Primjeri
 
-```c
+```pawn
 new string[32 char];
 strpack(string, "Cao, kako si?");
 ```

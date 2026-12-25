@@ -21,7 +21,7 @@ Her zaman öncelikle oyun modunda çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerInteriorChange(playerid, newinteriorid, oldinteriorid)
 {
     new string[42];

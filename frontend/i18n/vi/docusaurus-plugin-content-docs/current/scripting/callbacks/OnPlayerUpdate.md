@@ -15,9 +15,9 @@ Callback này được gọi mỗi khi một client/người chơi cập nhật 
 
 ## Giá trị trả về
 
-0 - Cập nhật từ người chơi này sẽ không được nhân rộng cho các client khác.
+**0** - Cập nhật từ người chơi này sẽ không được nhân rộng cho các client khác.
 
-1 - Chỉ ra rằng cập nhật này có thể được xử lý bình thường và gửi đến các người chơi khác.
+**1** - Chỉ ra rằng cập nhật này có thể được xử lý bình thường và gửi đến các người chơi khác.
 
 Nó luôn được gọi đầu tiên trong filterscripts.
 
@@ -25,7 +25,7 @@ Nó luôn được gọi đầu tiên trong filterscripts.
 
 **Ví dụ 1**
 
-```c
+```pawn
 new WEAPON:gPlayerCurrentWeapon[MAX_PLAYERS];
 
 public OnPlayerUpdate(playerid)
@@ -37,7 +37,7 @@ public OnPlayerUpdate(playerid)
         CallLocalFunction("OnPlayerWeaponChange", "iii", playerid, gPlayerCurrentWeapon[playerid], weapon);
         gPlayerCurrentWeapon[playerid] = weapon; // Cập nhật biến vũ khí
     }
-    return 1; // Gửi cập nhật này cho các người chơi khác.
+    return 1; // Gửi cập nhật này cho các người chơi khác
 }
 
 forward OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon);
@@ -59,7 +59,7 @@ public OnPlayerWeaponChange(playerid, WEAPON:oldWeapon, WEAPON:newWeapon)
 
 **Ví dụ 2**
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     new Float:fHealth;
@@ -67,8 +67,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Sức khỏe của người chơi đã thay đổi kể từ lần cập nhật trước -> server, vì vậy rõ ràng đây là điều đã được cập nhật.
-        // Thực hiện các kiểm tra thêm để xem anh ta đã mất hoặc tăng sức khỏe, chống gian lận sức khỏe? ;)
+        // Sức khỏe của người chơi đã thay đổi kể từ lần cập nhật trước -> server, vì vậy rõ ràng đây là điều đã được cập nhật
+        // Thực hiện các kiểm tra thêm để xem anh ta đã mất hoặc tăng sức khỏe
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -85,7 +85,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Ghi chú
+## Cần biết
 
 <NoteNPCCallbacks />
 

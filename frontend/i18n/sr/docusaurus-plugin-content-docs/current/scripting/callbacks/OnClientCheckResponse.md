@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Ова повратна функција се позива када се заврши SendClientCheck захтев.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Опис
@@ -22,7 +22,7 @@ tags: []
 
 ## Примери
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -39,13 +39,12 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Белешке
+## Добро је знати
 
 :::warning
 
-**SA:MP Server**: Ова повратна функција се позива само када се налази у филтер скрипи.
-
-**Open Multiplayer Server**: Ова повратна функција функционише нормално унутар gamemode-a / филтер скрипти.
+- **SA-MP server**: Ова повратна функција се позива само када се налази у филтер скрипи.
+- **open.mp server**: Ова повратна функција функционише нормално унутар gamemode-a / филтер скрипти.
 
 :::
 

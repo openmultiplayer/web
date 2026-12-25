@@ -20,8 +20,8 @@ A quantidade de munição na arma atual do jogador.
 
 ## Exemplos
 
-```c
-ublic OnPlayerCommandText(playerid, cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myammo", true))
     {
@@ -36,7 +36,7 @@ ublic OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 

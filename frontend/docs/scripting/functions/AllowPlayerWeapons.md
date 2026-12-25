@@ -22,7 +22,7 @@ This function always returns true.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     AllowPlayerWeapons(playerid, true);

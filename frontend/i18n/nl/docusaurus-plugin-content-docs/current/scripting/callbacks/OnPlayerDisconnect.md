@@ -16,9 +16,9 @@ Deze callback wordt aangeroepen wanneer een speler de verbinding met de server v
 
 ## Returns
 
-0 - Voorkomt dat andere filterscripts deze callback ontvangen.
+**0** - Voorkomt dat andere filterscripts deze callback ontvangen.
 
-1 - Geeft aan dat deze callback wordt doorgegeven aan het volgende filterscript.
+**1** - Geeft aan dat deze callback wordt doorgegeven aan het volgende filterscript.
 
 Wordt altijd als eerste aangeroepen in filterscripts.
 
@@ -32,7 +32,7 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new
@@ -55,7 +55,7 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

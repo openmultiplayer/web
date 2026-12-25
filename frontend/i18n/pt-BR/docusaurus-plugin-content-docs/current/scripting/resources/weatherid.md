@@ -1,6 +1,7 @@
 ---
 title: Weather IDs
 sidebar_label: Weather IDs
+tags: ["world", "weather"]
 ---
 
 

@@ -43,7 +43,7 @@ A maioria dos sistemas também suporta versões brilhantes/negrito dessas cores.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started.");

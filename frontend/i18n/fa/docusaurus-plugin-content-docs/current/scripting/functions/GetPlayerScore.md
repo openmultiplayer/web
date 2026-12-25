@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## توضیحات
 
-این تابع امتیاز بازیکن را همان‌طور که با SetPlayerScore تنظیم شده برمی‌گرداند
+این تابع امتیاز بازیکن را همان‌طور که با [SetPlayerScore](SetPlayerScore) تنظیم شده برمی‌گرداند.
 
 | نام      | توضیحات                                      |
 | -------- | -------------------------------------------- |
@@ -19,8 +19,8 @@ tags: ["player"]
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))
     {

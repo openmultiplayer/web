@@ -20,7 +20,7 @@ Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerExitVehicle(playerid, vehicleid)
 {
     new string[35];
@@ -30,11 +30,12 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Não é chamada quando o jogador cai de uma bicicleta ou é removido do veículo por outros meios como o uso do SetPlayerPos. Você deve usar OnPlayerStateChange e checar se o antigo estado é PLAYER_STATE_DRIVER ou PLAYER_STATE_PASSENGER e se o novo estado é PLAYER_STATE_ONFOOT.
+- Não é chamada quando o jogador cai de uma bicicleta ou é removido do veículo por outros meios como o uso do [SetPlayerPos](../functions/SetPlayerPos).
+- Você deve usar [OnPlayerStateChange](OnPlayerStateChange) e checar se o antigo estado é PLAYER_STATE_DRIVER ou PLAYER_STATE_PASSENGER e se o novo estado é PLAYER_STATE_ONFOOT.
 
 :::
 

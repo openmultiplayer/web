@@ -19,11 +19,11 @@ Extract a range of characters from a string.
 
 ## Returns
 
-The number of characters stored in dest[]
+The number of characters stored in `dest[]`
 
 ## Examples
 
-```c
+```pawn
 new string[6];
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); // string contains "HELLO"
 ```

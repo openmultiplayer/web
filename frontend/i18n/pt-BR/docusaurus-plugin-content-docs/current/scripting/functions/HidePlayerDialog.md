@@ -24,7 +24,7 @@ Oculta qualquer caixa de diálogo que o jogador possa ver no momento.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     if (IsAccountRegistered(playerid)) // Função imaginária para verificar se o nome do jogador está registrado

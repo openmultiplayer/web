@@ -2,7 +2,7 @@
 title: min
 sidebar_label: min
 description: Funkcija korištena za usporedbu vrijednosti.
-tags: []
+tags: ["core"]
 ---
 
 ## Deskripcija
@@ -20,7 +20,7 @@ Returna/vraća najmanji od a i b. Ako su oba ekvivalentna, vraća se a.
 
 ## Primjeri
 
-```c
+```pawn
 //S obzirom da je a manje od b rezultat će biti 5.
 
 public OnGameModeInit()
@@ -29,8 +29,8 @@ public OnGameModeInit()
         a, b, rezultat;
     a = 5;
     b = 10;
-    rezultat = min(a,b);
-    printf ("min(a,b) =", param, rezultat);
+    rezultat = min(a, b);
+    printf("min(a,b) =", param, rezultat);
     return 0;
 }
 ```

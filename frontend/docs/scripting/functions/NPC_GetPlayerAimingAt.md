@@ -21,7 +21,7 @@ Returns the ID of the player being aimed at, or `INVALID_PLAYER_ID` if not aimin
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkwhonpcaiming", true))
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns the player ID if the NPC is aiming using [NPC_AimAtPlayer](NPC_AimAtPlayer)
 - Returns `INVALID_PLAYER_ID` if the NPC is not aiming at any player

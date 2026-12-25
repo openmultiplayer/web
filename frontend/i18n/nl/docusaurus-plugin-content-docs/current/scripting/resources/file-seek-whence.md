@@ -2,6 +2,7 @@
 title: "Bestandspositie (whence)"
 sidebar_label: "Bestandspositie (whence)"
 description: Definities voor fseek.
+tags: ["file management"]
 ---
 
 :::note

@@ -2,7 +2,7 @@
 title: OnTrailerUpdate
 sidebar_label: OnTrailerUpdate
 description: Ovaj callback je pozvan kada igrač pošalje trailer update.
-tags: []
+tags: ["vehicle"]
 ---
 
 ## Deskripcija
@@ -16,15 +16,15 @@ Ovaj callback je pozvan kada igrač pošalje trailer update.
 
 ## Returns
 
-0 - Prekida svako trailer ažuriranje da bude poslano ostalim igračima. Ažuriranje se i dalje šalje igraču za ažuriranje.
+**0** - Prekida svako trailer ažuriranje da bude poslano ostalim igračima. Ažuriranje se i dalje šalje igraču za ažuriranje.
 
-1 - Obrađuje trailer ažuriranje normalno i sinhronizira ga između svih igrača.
+**1** - Obrađuje trailer ažuriranje normalno i sinhronizira ga između svih igrača.
 
 Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri
 
-```c
+```pawn
 public OnTrailerUpdate(playerid, vehicleid)
 {
     DetachTrailerFromVehicle(GetPlayerVehicleID(playerid));
@@ -32,7 +32,7 @@ public OnTrailerUpdate(playerid, vehicleid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

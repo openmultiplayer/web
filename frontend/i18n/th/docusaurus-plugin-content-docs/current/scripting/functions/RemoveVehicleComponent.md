@@ -22,9 +22,9 @@ Remove a component from a vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 //remove Nitro from vehicle number 1
-RemoveVehicleComponent(1,1010);
+RemoveVehicleComponent(1, 1010);
 ```
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน

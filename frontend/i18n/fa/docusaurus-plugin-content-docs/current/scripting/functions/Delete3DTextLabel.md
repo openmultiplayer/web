@@ -7,7 +7,7 @@ tags: ["3dtextlabel"]
 
 ## توضیحات
 
-حذف برچسب متن سه‌بعدی (ایجادشده با Create3DTextLabel).
+حذف برچسب متن سه‌بعدی (ایجادشده با [Create3DTextLabel](Create3DTextLabel)).
 
 | نام           | توضیحات                           |
 | ------------- | --------------------------------- |
@@ -19,7 +19,7 @@ tags: ["3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 public OnGameModeInit()

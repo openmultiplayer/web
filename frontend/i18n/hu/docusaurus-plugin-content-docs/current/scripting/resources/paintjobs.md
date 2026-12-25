@@ -2,6 +2,7 @@
 title: Festőmunkák
 sidebar_label: Festőmunkák
 description: Festési munkák alkalmazhatók meghatározott járműveken
+tags: ["vehicle", "paintjob"]
 ---
 
 Használható még vele [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob)

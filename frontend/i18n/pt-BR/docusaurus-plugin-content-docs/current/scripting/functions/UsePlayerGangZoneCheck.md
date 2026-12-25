@@ -26,7 +26,7 @@ Ativa o callback quando um jogador entra/sai desta zona.
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id da gangzone
 // para que possamos usá-lo em todo o script
 new gGangZoneID[MAX_PLAYERS] = {INVALID_GANG_ZONE, ...};

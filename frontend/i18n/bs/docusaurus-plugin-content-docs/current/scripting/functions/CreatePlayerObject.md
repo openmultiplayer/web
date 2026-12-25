@@ -2,7 +2,7 @@
 title: CreatePlayerObject
 sidebar_label: CreatePlayerObject
 description: Kreira objekat koji će biti vidljiv samo jednom igraču.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Deskripcija
@@ -12,7 +12,7 @@ Kreira objekat koji će biti vidljiv samo jednom igraču.
 | Ime                | Deskripcija                                                                                                                                                                                                                                                                                                |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | playerid           | ID igrača za kojeg se kreira objekat.                                                                                                                                                                                                                                                                      |
-| modelid            | Model za kreirati.                                                                                                                                                                                                                                                                                         |
+| modelid            | [Model za kreirati](https://models.open.mp/?cat=objects).                                                                                                                                                                                                                                                  |
 | Float:X            | X kordinata za kreirati ovjekat.                                                                                                                                                                                                                                                                           |
 | Float:Y            | Y kordinata za kreirati ovjekat.                                                                                                                                                                                                                                                                           |
 | Float:Z            | Z kordinata za kreirati ovjekat.                                                                                                                                                                                                                                                                           |
@@ -27,7 +27,7 @@ ID objekta koji je kreiran, ili INVALID_OBJECT_ID ako je dostignut limit objekat
 
 ## Primjeri
 
-```c
+```pawn
 new gObject[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

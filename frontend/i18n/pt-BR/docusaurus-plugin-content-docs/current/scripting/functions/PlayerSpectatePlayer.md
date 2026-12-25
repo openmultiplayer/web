@@ -24,7 +24,7 @@ Faz um jogador assistir (observar) outro jogador.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     TogglePlayerSpectating(playerid, 1);
@@ -32,12 +32,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-- O pedido é CRITICAL! Certifique-se de usar TogglePlayerSpectating antes de PlayerSpectatePlayer.
-- o mundo virtual e o interior de playerid e targetplayerid devem ser os mesmos para que esta função funcione corretamente.
+- O pedido é CRITICAL! Certifique-se de usar [TogglePlayerSpectating](TogglePlayerSpectating) antes de PlayerSpectatePlayer.
+- o [mundo virtual](SetPlayerVirtualWorld) e o [interior](SetPlayerInterior) de playerid e targetplayerid devem ser os mesmos para que esta função funcione corretamente.
 
 :::
 
@@ -45,7 +45,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 - [PlayerSpectateVehicle](PlayerSpectateVehicle): Visualize um veículo.
 - [TogglePlayerSpectating](TogglePlayerSpectating): Iniciar ou parar de assistir.
-- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo (assistindo).
+- [GetPlayerSpectateID](GetPlayerSpectateID): Obtém o ID do jogador ou veículo que o jogador está assistindo.
 - [GetPlayerSpectateType](GetPlayerSpectateType): Obtém o tipo de espectador do jogador.
 
 ## Recursos relacionados

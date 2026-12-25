@@ -24,7 +24,7 @@ Obtenha o ID do time em que o jogador está.
 
 ## Exemplos
 
-```c
+```pawn
 enum
 {
     TEAM_ONE = 1,

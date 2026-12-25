@@ -20,7 +20,7 @@ The result of 'value' to the power of 'exponent'.
 
 ## Examples
 
-```c
+```pawn
 printf("2 to the power of 8 is %.1f", floatpower(2.0, 8.0));
 // Result: 256.0
 ```

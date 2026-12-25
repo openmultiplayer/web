@@ -8,12 +8,12 @@ tags: ["player"]
 
 ## Descrição
 
-Defina o interior de um jogador. Uma lista de interiores atualmente conhecidos e suas posições pode ser encontrada aqui.
+Defina o interior de um jogador. Uma lista de interiores atualmente conhecidos e suas posições pode ser encontrada [aqui](../resources/interiorids).
 
 | Nome | Descrição |
 | ---------- | ----------------------------------------------------------------- |
 | playerid | O ID do jogador para definir o interior.                      |
-| interiorid | O [interior ID](../resources/interiorids) para instalar o jogador. |
+| interiorid | O [ID do interior](../resources/interiorids) para instalar o jogador. |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Defina o interior de um jogador. Uma lista de interiores atualmente conhecidos e
 
 ## Exemplos
 
-```c
+```pawn
 // Definir o jogador para o interior padrão (externo)
 SetPlayerInterior(playerid, 0);
 ```

@@ -2,18 +2,18 @@
 title: existproperty
 sidebar_label: existproperty
 description: 检查属性是否存在。
-tags: ["核心", "属性"]
+tags: ["core", "property"]
 ---
 
 ## 描述
 
-检查指定属性是否存在。
+检查属性是否存在。
 
-| 参数   | 说明                                                   |
-| ------ | ------------------------------------------------------ |
-| id     | 使用的虚拟机 ID，应保持为 0 _(可选=0)_                 |
-| name[] | 属性名称，应保持为空字符串 ""                          |
-| value  | 属性唯一 ID。使用哈希函数从字符串生成 _(可选=cellmin)_ |
+| 参数   | 说明                                                                                    |
+| ------ | --------------------------------------------------------------------------------------- |
+| id     | 使用的[虚拟机](https://en.wikipedia.org/wiki/Virtual_machine) ID，应保持为 0 _(可选=0)_ |
+| name[] | 属性名称，应保持为空字符串 ""                                                           |
+| value  | 属性唯一 ID。使用哈希函数从字符串生成 _(可选=cellmin)_                                  |
 
 ## 返回值
 
@@ -21,18 +21,18 @@ tags: ["核心", "属性"]
 
 ## 示例
 
-```c
+```pawn
 if (existproperty(0, "", 123984334))
 {
     // 属性存在，执行相应操作
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::tip
 
-由于性能较低，建议使用 PVars/SVars 或 GVar 插件替代此原生函数
+由于性能较低，建议使用 [PVars](../../tutorials/perplayervariablesystem)/[SVars](../../tutorials/servervariablesystem) 或 [GVar 插件](https://github.com/samp-incognito/samp-gvar-plugin)替代此原生函数
 
 :::
 

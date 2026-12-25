@@ -13,9 +13,9 @@ Obtenha a posição da câmera do jogador.
 | Nome | Descrição |
 | -------- | ------------------------------------------------------------------- |
 | playerid | O ID do jogador para obter a posição da câmera.                 |
-| &Float:x | Uma variável flutuante para armazenar a coordenada X, passada por referência. |
-| &Float:y | Uma variável flutuante para armazenar a coordenada Y, passada por referência. |
-| &Float:z | Uma variável flutuante para armazenar a coordenada Z, passada por referência. |
+| &Float:x | Uma variável float para armazenar a coordenada X, passada por referência. |
+| &Float:y | Uma variável float para armazenar a coordenada Y, passada por referência. |
+| &Float:z | Uma variável float para armazenar a coordenada Z, passada por referência. |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ A posição do jogador é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDisconnect(playerid, reason)
 {
     new Float:x, Float:y, Float:z;
@@ -33,11 +33,11 @@ public OnPlayerDisconnect(playerid, reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-As posições da câmera do jogador são atualizadas apenas uma vez por segundo, a menos que esteja mirando. É recomendado definir um cronômetro de 1 segundo se você deseja realizar uma ação que dependa da posição da câmera do jogador.
+As posições da câmera do jogador são atualizadas apenas uma vez por segundo, **a menos que esteja mirando**. É recomendado definir um cronômetro de 1 segundo se você deseja realizar uma ação que dependa da posição da câmera do jogador.
 
 :::
 

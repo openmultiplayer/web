@@ -2,14 +2,14 @@
 title: GetObjectModel
 sidebar_label: GetObjectModel
 description: Obtém o ID do modelo de um objeto (CreateObject).
-tags: []
+tags: ["object"]
 ---
 
-Esta função foi adicionada no SA-MP 0.3.7 e não funcionará em versões anteriores!
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Descrição
 
-Obtém o ID do modelo de um objeto (CreateObject).
+Obtém o ID do modelo de um objeto ([CreateObject](CreateObject)).
 
 | Nome     | Descrição                                     |
 | -------- | --------------------------------------------- |
@@ -17,15 +17,15 @@ Obtém o ID do modelo de um objeto (CreateObject).
 
 ## Retorno
 
-O modelo ID do objeto. -1 se o objeto não existir.
+O ID do modelo do objeto. **-1** se o objeto não existir.
 
 ## Exemplos
 
-```c
+```pawn
 new objectid = CreateObject(1234, 0, 0, 0, 0, 0, 0);
 new modelid = GetObjectModel(objectid);
 ```
 
 ## Funções Relacionadas
 
-- [GetPlayerObjectModel](GetPlayerObjectModel): Obtém o modelo ID de um objeto de jogador (player-object).
+- [GetPlayerObjectModel](GetPlayerObjectModel): Obtém o ID do modelo de um objeto de jogador (player-object).

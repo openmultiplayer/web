@@ -2,16 +2,16 @@
 title: flength
 sidebar_label: flength
 description: Vraća dužinu datoteke.
-tags: []
+tags: ["file management"]
 ---
 
 ## Deskripcija
 
 Vraća dužinu datoteke.
 
-| Ime    | Deskripcija                                 |
-| ------ | ------------------------------------------- |
-| handle | Upravitelj datoteke vraćena fopen ili ftemp |
+| Ime    | Deskripcija                                                   |
+| ------ | ------------------------------------------------------------- |
+| handle | Upravitelj datoteke vraćena [fopen](fopen) ili [ftemp](ftemp) |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Dužina datoteke, u bajtovima.
 
 ## Primjeri
 
-```c
+```pawn
 // Otvori "file.txt" u "read only" modu (samo čitanje)
 new File:handle = fopen("file.txt", io_read);
 
@@ -41,11 +41,11 @@ else
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Korištenje nevaljanog upravitelja srušit će vaš server! Nabavite važeći upravitelj pomoću fopen ili ftemp.
+Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

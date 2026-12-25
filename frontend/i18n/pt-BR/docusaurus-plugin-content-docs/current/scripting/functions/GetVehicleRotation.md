@@ -15,9 +15,9 @@ Retorna a rotação de um veículo como euler.
 | Nome | Descrição |
 | --------- | ------------------------------------------------------------------------- |
 | vehicleid | O ID do veículo do qual obter a rotação.                             |
-| &Float:x | Uma variável flutuante na qual armazenar o ângulo do eixo X, passado por referência. |
-| &Float:y | Uma variável flutuante na qual armazenar o ângulo do eixo Y, passado por referência. |
-| &Float:z | Uma variável flutuante na qual armazenar o ângulo Z como seis, passado por referência. |
+| &Float:x | Uma variável float na qual armazenar o ângulo do eixo X, passado por referência. |
+| &Float:y | Uma variável float na qual armazenar o ângulo do eixo Y, passado por referência. |
+| &Float:z | Uma variável float na qual armazenar o ângulo Z como seis, passado por referência. |
 
 ## Retornos
 
@@ -25,11 +25,11 @@ Retorna a rotação de um veículo como euler.
 
 **false** - Falha na execução da função. Isso significa que o veículo especificado não existe.
 
-A rotação do veículo é armazenada nas variáveis ​​especificadas.
+A rotação do veículo é armazenada nas variáveis especificadas.
 
 ## Exemplos
 
-```c
+```pawn
 new
     Float:x,
     Float:y,
@@ -37,11 +37,11 @@ new
 
 GetVehicleRotation(vehicleid, x, y, z);
 ```
-## Notas
+## Bom saber
 
 :::note
 
-Não existe variação ‘definida’ desta função; você não pode SET a rotação de um veículo (além do ângulo Z)
+Não existe variação ‘definida’ desta função; você não pode SET a rotação de um veículo (além do [ângulo Z](SetVehicleZAngle))
 
 :::
 

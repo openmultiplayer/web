@@ -15,11 +15,11 @@ ID اسلحه‌ای که بازیکن در حال حاضر در دست دارد
 
 ## مقادیر برگشتی
 
-ID اسلحه فعلی بازیکن. -1 برمی‌گرداند اگر بازیکن مشخص شده وجود نداشته باشد.
+ID اسلحه فعلی بازیکن. **-1** برمی‌گرداند اگر بازیکن مشخص شده وجود نداشته باشد.
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Check if the killerid is not an invalid player (which means is connected).
@@ -36,7 +36,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

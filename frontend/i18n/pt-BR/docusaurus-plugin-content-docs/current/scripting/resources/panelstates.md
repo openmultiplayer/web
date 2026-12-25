@@ -2,6 +2,7 @@
 title: Panel States
 sidebar_label: Panel States
 description: "Informações sobre o tamanho dos bytes e seus bits de estado do painel correspondentes."
+tags: ["vehicle", "damage"]
 ---
 
 
@@ -23,7 +24,7 @@ Os estados do painel são usados por nativos como [GetVehicleDamageStatus](../fu
 
 Nem todo veículo suporta todos os painéis mencionados. O grau de dano afeta bastante o manuseio de um avião e o avião produzirá fumaça preta de qualquer parte danificada.
 
-Para a maioria dos painéis existem 4 estados: **não danificado (valor 0)**, **esmagado (valor 1)**, **pendurado solto (valor 2)** e **removido (valor 3)**. Os estados esmagado e solto são bastante problemáticos (quando você passa de um estado solto para um estado esmagado, o painel fica solto AND esmagado em vez de apenas esmagado, mas só é esmagado novamente quando o veículo é recarregado, ...). Para corrigir esse comportamento estranho, basta redefinir o dano daquele painel primeiro e depois aplicar o estado necessário. Desta forma também é possível ter um painel que fica solto durante a condução mas não é fisicamente esmagado (para ver melhor o que isto significa, vá directamente de 0 a 2, em vez de passar de 0 a 1 a 2).
+Para a maioria dos painéis existem 4 estados: **não danificado (valor 0)**, **esmagado (valor 1)**, **pendurado solto (valor 2)** e **removido (valor 3)**. Os estados esmagado e solto são bastante problemáticos (quando você passa de um estado solto para um estado esmagado, o painel fica solto E esmagado em vez de apenas esmagado, mas só é esmagado novamente quando o veículo é recarregado, ...). Para corrigir esse comportamento estranho, basta redefinir o dano daquele painel primeiro e depois aplicar o estado necessário. Desta forma também é possível ter um painel que fica solto durante a condução mas não é fisicamente esmagado (para ver melhor o que isto significa, vá directamente de 0 a 2, em vez de passar de 0 a 1 a 2).
 
 Parece que você só consegue ler o valor do pára-brisa. A configuração atualiza o valor no servidor, mas não resulta em nenhuma alteração física no veículo.
 
@@ -47,7 +48,7 @@ No entanto, SA-MP retorna um número decimal, então você deve primeiro convert
 
 Para remover o pára-choque dianteiro de um carro mantendo os outros painéis inalterados:
 
-```c
+```pawn
 new
 	VEHICLE_PANEL_STATUS:panels,
 	VEHICLE_DOOR_STATUS:doors,

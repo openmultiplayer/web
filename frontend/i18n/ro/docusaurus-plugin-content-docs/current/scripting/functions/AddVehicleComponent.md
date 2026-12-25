@@ -16,13 +16,13 @@ Adaugă o 'componentă' (adesea denumită 'mod' (modificare)) unui vehicul. Comp
 
 ## Se intoarce
 
-0 - Componenta nu a fost adăugată deoarece vehiculul nu există.
+**0** - Componenta nu a fost adăugată deoarece vehiculul nu există.
 
-1 - Componenta a fost adăugată cu succes la vehicul.
+**1** - Componenta a fost adăugată cu succes la vehicul.
 
 ## Exemple
 
-```c
+```pawn
 new gTaxi;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Note
+## Bine de știut
 
 :::warning
 

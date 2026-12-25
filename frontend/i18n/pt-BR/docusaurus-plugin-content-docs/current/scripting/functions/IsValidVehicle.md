@@ -28,7 +28,7 @@ Verifique se um veículo foi criado.
 
 ## Exemplo de uso
 
-```c
+```pawn
 #if !defined IsValidVehicle
     native IsValidVehicle(vehicleid);
 #endif

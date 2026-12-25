@@ -20,8 +20,8 @@ Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden
 
-```c
-public OnPlayerRequestClass(playerid,classid)
+```pawn
+public OnPlayerRequestClass(playerid, classid)
 {
     if (classid == 3 && !IsPlayerAdmin(playerid))
     {
@@ -32,11 +32,11 @@ public OnPlayerRequestClass(playerid,classid)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
-Deze callback wordt ook aangeroepen wanneer een speler F4 indrukt.
+Deze callback wordt ook aangeroepen wanneer een speler **F4** indrukt.
 
 :::
 

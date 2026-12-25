@@ -7,7 +7,7 @@ tags: ["pickup"]
 
 ## Description
 
-This function does exactly the same as AddStaticPickup, except it returns a pickup ID which can be used to destroy it afterwards and be tracked using OnPlayerPickUpPickup.
+This function does exactly the same as [AddStaticPickup](AddStaticPickup), except it returns a pickup ID which can be used to destroy it afterwards and be tracked using [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup).
 
 | Name                             | Description                                                                       |
 | -------------------------------- | --------------------------------------------------------------------------------- |
@@ -20,11 +20,11 @@ This function does exactly the same as AddStaticPickup, except it returns a pick
 
 ## Returns
 
-The ID of the created pickup, -1 on failure (pickup max limit).
+The ID of the created pickup, -1 on failure ([pickup max limit](../resources/limits)).
 
 ## Examples
 
-```c
+```pawn
 new pickup_Armour; // Create a variable to store the pickup ID in
 
 public OnGameModeInit()
@@ -39,13 +39,13 @@ DestroyPickup(pickup_Armour); // Example of using the pickup ID
 pickup_Armour = 0; // pickup variable needs to be reset to avoid future conflicts
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-- The only type of pickup that can be picked up from inside a vehicle is 14 (except for special pickups such as bribes).
+- The only [type of pickup](../resources/pickuptypes) that can be picked up from inside a vehicle is **14** (except for special pickups such as bribes).
 - Pickups are shown to, and can be picked up by all players.
-- It is possible that if DestroyPickup() is used when a pickup is picked up, more than one player can pick up the pickup, due to lag. This can be circumvented through the use of variables.
+- It is possible that if DestroyPickup is used when a pickup is picked up, more than one player can pick up the pickup, due to lag. This can be circumvented through the use of variables.
 - Certain pickup types come with 'automatic responses', for example using an M4 model in the pickup will automatically give the player the weapon and some ammo.
 
 :::
@@ -58,7 +58,7 @@ For fully scripted pickups, type 1 should be used.
 
 :::warning
 
-Known Bug(s): Pickups that have a X or Y lower than -4096.0 or bigger than 4096.0 won't show up and won't trigger OnPlayerPickUpPickup either.
+**Known Bug(s):** Pickups that have a X or Y lower than -4096.0 or bigger than 4096.0 won't show up and won't trigger [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) either.
 
 :::
 
@@ -79,7 +79,6 @@ Known Bug(s): Pickups that have a X or Y lower than -4096.0 or bigger than 4096.
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): Gets the virtual world ID of a pickup.
 - [ShowPickupForPlayer](ShowPickupForPlayer): Shows a pickup for a specific player.
 - [HidePickupForPlayer](HidePickupForPlayer): Hides a pickup for a specific player.
-- [SetPickupForPlayer](SetPickupForPlayer): Adjusts the pickup model, type, and position for a specific player.
 - [CreatePlayerPickup](CreatePlayerPickup): Creates a pickup which will be visible to only one player.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destroy a player-pickup.
 

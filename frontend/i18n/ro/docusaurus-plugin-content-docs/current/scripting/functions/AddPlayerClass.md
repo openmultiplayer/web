@@ -2,7 +2,7 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Adaugă o clasă la selecția clasei.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descriere
@@ -25,13 +25,13 @@ Adaugă o clasă la selecția clasei. Clasele sunt folosite, astfel încât juc�
 
 ## Se intoarce
 
-ID-ul clasei care tocmai a fost adăugat.
+**ID-ul clasei** care tocmai a fost adăugat.
 
-319 dacă limita de clasă (320) a fost atinsă. Cel mai mare ID de clasă posibil este 319.
+**319** dacă limita de clasă (320) a fost atinsă. Cel mai mare ID de clasă posibil este 319.
 
 ## Exemple
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn with either the CJ skin (0) or The Truth skin (1).
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notite
+## Bine de știut
 
 :::note
 

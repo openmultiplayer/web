@@ -1,6 +1,7 @@
 ---
 title: راهنمای منو
 sidebar_label: راهنمای منو
+tags: ["tutorial", "menu"]
 ---
 
 آموزش کوتاهی که نحوه استفاده از سیستم منوی بازی را توضیح می‌دهد. این سیستم منو متفاوت از دیالوگ‌های SA-MP است و بازتاب بهتری از UI سنتی بازی اصلی است.
@@ -91,9 +92,9 @@ public OnPlayerSelectedMenuRow(playerid, row)
 حالا بین این براکت‌ها جایی است که `switch` قرار می‌گیرد، این بررسی می‌کند بازیکن کدام آیتم را انتخاب کرده یا `row` این می‌تواند با if statement‌های بررسی اینکه کدام `row` است انجام شود، اما `switch` راه ساده‌تری برای نوشتن آن است.
 
 ```pawn
-if(CurrentMenu == teleportmenu)
+if (CurrentMenu == teleportmenu)
 {
-    switch(row)
+    switch (row)
     {
         case 0: //Grove Street
         {
@@ -140,9 +141,9 @@ if(CurrentMenu == teleportmenu)
 حالا نیاز به دستوری برای نشان دادن منو داریم. این ساده‌ترین قدم است. فقط یک مقایسه با `strcmp` و یک `ShowMenuForPlayer`. این در `OnPlayerCommandText` انجام می‌شود. یا، اگر پردازنده دستور دارید، به جای آن از آن برای صدا زدن `ShowMenuForPlayer` استفاده کنید.
 
 ```pawn
-if(strcmp(cmdtext, "/teleport", true) == 0)
+if (strcmp(cmdtext, "/teleport", true) == 0)
 {
-    ShowMenuForPlayer(teleportmenu,playerid);
+    ShowMenuForPlayer(teleportmenu, playerid);
     return 1;
 }
 ```
@@ -153,6 +154,6 @@ if(strcmp(cmdtext, "/teleport", true) == 0)
 
 خوب، بعد از اینکه این را خواندید و متوجه شدید، منوی خودتان را امتحان کنید. همان طور که دیدید، خیلی دشوار نیست، اما بازیکنان سرور شما را بیشتر تحت تأثیر قرار خواهد داد. و می‌توانید افکت‌های واقعاً جالبی با این اسکریپت کنید. همچنین برای فروشگاه‌های عمومی یا سوپرمارکت‌ها برای چیزهایی که می‌توانید بخرید بسیار جالب است. سپس می‌توانید مقداری پول کم کنید و قیمت در ستون دیگر منو نشان داده شود. اما حالا، روی کار خودتان کار کنید.
 
-همچنین می‌توانید [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) با `false` بعد از `ShowPlayerMenu` و [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) با `true` در انتهای `OnPlayerSelectedMenuRow` اضافه کنید تا بازیکن نتواند حرکت کند وقتی منوها را می‌بیند.
+همچنین می‌توانید [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) با `false` بعد از `ShowMenuForPlayer` و [TogglePlayerControllable](../scripting/functions/TogglePlayerControllable) با `true` در انتهای `OnPlayerSelectedMenuRow` اضافه کنید تا بازیکن نتواند حرکت کند وقتی منوها را می‌بیند.
 
 امیدوارم از این آموزش چیزی یاد گرفته باشید. اگر سؤالی دارید، در انجمن‌ها/دیسکورد بپرسید.

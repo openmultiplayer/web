@@ -2,7 +2,7 @@
 title: Kick
 sidebar_label: Kick
 description: Tendang player dari server.
-tags: ["administration"]
+tags: ["player", "administration"]
 ---
 
 ## Deskripsi
@@ -15,19 +15,19 @@ Tendang player dari server. Player harus keluar dari game dan re-connect jika me
 
 ## Returns
 
-Fungsi ini selalu me-return 1, walaupun fungsi gagal di eksekusi (tidak ada player tersebut didalam server).
+Fungsi ini selalu me-return **1**, walaupun fungsi gagal di eksekusi (tidak ada player tersebut didalam server).
 
-## Catatan
+## Perlu diketahui
 
 :::warning
 
-Tindakan apa pun yang diambil langsung sebelum Kick() (seperti mengirim pesan dengan SendClientMessage) tidak akan sampai ke player. Timer harus digunakan untuk menunda kick.
+Tindakan apa pun yang diambil langsung sebelum Kick (seperti mengirim pesan dengan SendClientMessage) tidak akan sampai ke player. Timer harus digunakan untuk menunda kick.
 
 :::
 
 ## Contoh
 
-```c
+```pawn
 // Untuk memunculkan pesan (contoh: alasan) untuk player sebelum koneksi terputus
 // Anda harus menggunakan timer untuk membuat sebuah delay. Delay ini hanya membutuhkan beberapa milisekon saja,
 // akan  tetapi contoh ini menggunakan satu detik penuh hanya untuk berjaga-jaga.

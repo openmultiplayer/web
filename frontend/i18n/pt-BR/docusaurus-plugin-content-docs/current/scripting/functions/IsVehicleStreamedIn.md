@@ -23,10 +23,10 @@ Verifica se um veículo foi transmitido para um jogador. Apenas veículos próxi
 
 ## Exemplos
 
-```c
+```pawn
 new streamedVehicleCount;
 
-for(new i = 1; i < MAX_VEHICLES; i++)
+for (new i = 1; i < MAX_VEHICLES; i++)
 {
     if (IsVehicleStreamedIn(i, playerid))
     {
@@ -40,7 +40,7 @@ SendClientMessage(playerid, -1, string);
 ```
 ## Funções Relacionadas
 
-- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador está transmitindo para outro player.
+- [IsPlayerStreamedIn](IsPlayerStreamedIn): Verifica se um jogador foi transmitido para outro jogador.
 
 ## Callbacks Relacionadas
 

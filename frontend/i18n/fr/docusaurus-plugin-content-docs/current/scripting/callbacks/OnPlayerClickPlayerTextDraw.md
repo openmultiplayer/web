@@ -20,7 +20,7 @@ La callback est toujours appelée en premier dans les filterscripts, donc return
 
 ## Exemple
 
-```c
+```pawn
 new PlayerText:gPlayerTextDraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -28,8 +28,8 @@ public OnPlayerConnect(playerid)
     // Création du TextDraw
     gPlayerTextDraw[playerid] = CreatePlayerTextDraw(playerid, 10.000000, 141.000000, "TextDraw");
     PlayerTextDrawTextSize(playerid, gPlayerTextDraw[playerid], 60.000000, 20.000000);
-    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid],0);
-    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid],0x000000ff);
+    PlayerTextDrawAlignment(playerid, gPlayerTextDraw[playerid], 0);
+    PlayerTextDrawBackgroundColor(playerid, gPlayerTextDraw[playerid], 0x000000ff);
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
@@ -65,11 +65,11 @@ public OnPlayerClickPlayerTextDraw(playerid, PlayerText:playertextid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::warning
 
-Quand un joueur quitte le textdraw sélectionné avec ECHAP, OnPlayerClickTextDraw est appelé avec le textdraw ID `INVALID_TEXT_DRAW`. OnPlayerClickPlayerTextDraw ne sera pas appelé.
+Quand un joueur quitte le textdraw sélectionné avec ECHAP, [OnPlayerClickTextDraw](OnPlayerClickTextDraw) est appelé avec le textdraw ID `INVALID_TEXT_DRAW`. OnPlayerClickPlayerTextDraw ne sera pas appelé.
 
 :::
 

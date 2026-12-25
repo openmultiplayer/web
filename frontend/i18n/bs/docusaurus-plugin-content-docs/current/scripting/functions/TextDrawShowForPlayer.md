@@ -7,22 +7,22 @@ tags: ["player", "textdraw"]
 
 ## Deskripcija
 
-Prikazuje textdraw za određenog igrača.
+Prikazuje [textdraw](TextDrawCreate) za određenog igrača.
 
-| Ime      | Deskripcija                                                     |
-| -------- | --------------------------------------------------------------- |
-| playerid | ID igrača za prikazati textdraw.                                |
-| text     | ID textdrawa za prikazati. Returnovan/vraćen od TextDrawCreate. |
+| Ime      | Deskripcija                                                                       |
+| -------- | --------------------------------------------------------------------------------- |
+| playerid | ID igrača za prikazati textdraw.                                                  |
+| text     | ID textdrawa za prikazati. Returnovan/vraćen od [TextDrawCreate](TextDrawCreate). |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač i/ili textdraw ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač i/ili textdraw ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     new Text: textId = TextDrawCreate(100.0, 100.0, "Dobrodosao!");
@@ -30,11 +30,11 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Ako će samo jedan igrač vidjeti textdraw, bilo bi pametno da koristite player-textdraw-ove. Ovo je također koristno za textdraw-ove koji moraju da prikažu informacije koje su posebne za svakog igrača posebno.
+Ako će samo jedan igrač vidjeti textdraw, bilo bi pametno da koristite [player-textdraw-ove](CreatePlayerTextDraw). Ovo je također koristno za textdraw-ove koji moraju da prikažu informacije koje su posebne za svakog igrača posebno.
 
 :::
 

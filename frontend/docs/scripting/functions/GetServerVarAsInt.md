@@ -2,12 +2,12 @@
 title: GetServerVarAsInt
 sidebar_label: GetServerVarAsInt
 description: Get the integer value of a server variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 :::warning
 
-This function, as of 0.3.7 R2, is deprecated. Please see GetConsoleVarAsInt
+This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsInt](GetConsoleVarAsInt)
 
 :::
 
@@ -25,12 +25,12 @@ The value of the specified server variable. 0 if the specified server variable i
 
 ## Examples
 
-```c
+```pawn
 new serverPort = GetServerVarAsInt("port");
 printf("Server Port: %i", serverPort);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

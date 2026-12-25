@@ -1,6 +1,7 @@
 ---
 title: راهنمای Pickup
 sidebar_label: راهنمای Pickup
+tags: ["tutorial", "pickup"]
 ---
 
 آموزش کوتاهی که نحوه استفاده از pickup ها را توضیح می‌دهد.
@@ -56,7 +57,7 @@ gMyPickup = CreatePickup(1274, 2, 2491.7900, -1668.1653, 13.3438, -1);
 public OnPlayerPickUpPickup(playerid, pickupid)
 {
     // بررسی کن که ID pickup که برداشته‌اند gMyPickup است
-    if(pickupid == gMyPickup)
+    if (pickupid == gMyPickup)
     {
         // پیام به بازیکن
         SendClientMessage(playerid, 0xFFFFFFFF, "You received $100!");

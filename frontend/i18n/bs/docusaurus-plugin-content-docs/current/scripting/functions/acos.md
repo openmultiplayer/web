@@ -2,7 +2,7 @@
 title: acos
 sidebar_label: acos
 description: Dobijte obrnutu vrijednost kosinusa luka u radijanima.
-tags: []
+tags: ["math"]
 ---
 
 ## Deskripcija
@@ -19,15 +19,15 @@ Glavni kosinus luka od x, u intervalu [0, pi] radijana. Jedan radijan je jednak 
 
 ## Primjeri
 
-```c
+```pawn
 //Glavni kosinus od 0.500000 je 60.000000 stepeni.
 
 public OnGameModeInit()
 {
     new Float:param, Float:result;
     param = 0.5;
-    result = acos (param) * 180.0 / PI;
-    printf ("Glavni kosinus od %f je %f stepeni.\n", param, result);
+    result = acos(param) * 180.0 / PI;
+    printf("Glavni kosinus od %f je %f stepeni.\n", param, result);
     return 0;
 }
 ```

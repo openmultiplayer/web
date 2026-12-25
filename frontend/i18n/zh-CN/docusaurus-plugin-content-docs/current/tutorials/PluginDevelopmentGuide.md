@@ -2,6 +2,7 @@
 title: 插件开发指南
 sidebar_label: 插件开发指南
 description: 关于插件开发的指南
+tags: ["tutorial", "plugin"]
 ---
 
 ## 介绍
@@ -16,17 +17,17 @@ description: 关于插件开发的指南
 
 这些网站有很棒的教程供学习：
 
-cprogramming.com
+[cprogramming.com](https://www.cprogramming.com/)
 
-cplusplus.com
+[cplusplus.com](https://cplusplus.com/)
 
-learncpp.com
+[learncpp.com](https://www.learncpp.com/)
 
 如果你在 C/++问题上遇到困难, 你可以在以下论坛寻求帮助：
 
-dreamincode.net
+[dreamincode.net](https://web.archive.org/web/20220105235917/https://www.dreamincode.net/)（存档）
 
-stackoverflow.com
+[stackoverflow.com](https://stackoverflow.com/)
 
 ## 常见问题
 
@@ -48,11 +49,11 @@ stackoverflow.com
 
 - **回答：** 说实话, 这是一个灰色地带. 使用内存破解来挂钩回调或调用函数似乎是完全可以接受的. 而任何修改服务器内存的行为似乎都是不被允许的(参见此处). 如果你计划制作一个需要使用内存破解的插件(不只是用于挂钩回调或调用函数), 请提前申请并获得批准后再发布；这确实是找出答案的最佳方式！
 
-**问题：** 能否制作一个**\_\_\_\_\_\_**的插件？
+**问题：** 能否制作一个 **\_\_\_\_\_\_** 的插件？
 
 - **回答：** 在大多数情况下, 任何想法都是完全可以实现的. 它可能需要一个与插件通信的独立应用程序, 但大多数情况下是可以实现的. 像这样的提问**不**应该被发布. 你已经听到了答案, 现在继续吧！这不是一个插件请求区. 希望有一天会有足够多的插件开发者可以有一个专门的请求区或固定主题(本指南旨在介绍和帮助新的插件开发者, 所以让我们拭目以待).
 
-**问题：** 我应该为**\_\_\_\_\_\_**使用什么 IDE/编译器？
+**问题：** 我应该为 **\_\_\_\_\_\_** 使用什么 IDE/编译器？
 
 - **回答：** 这完全取决于你自己！我个人在 Windows 下会使用 VC++ 2010 Express 作为我的 IDE 和编译器, 计划在 Linux 下使用 g++作为我的编译器. 试用不同的选项, 看看哪个最适合你！
 
@@ -68,7 +69,11 @@ stackoverflow.com
 
 你可能会惊讶于我被问到"如何开始插件开发？"的次数之多. 因此, 我决定专门增加这一整个章节来解答这个问题！仅仅知道编程语言并不意味着你了解 IDE 的使用, 尤其是在使用 VC++ 2010 时. 对于新用户来说, Visual Studio 可能是一个非常令人生畏的环境. 我觉得直接给你插件 SDK 而不先带你熟悉环境是不公平的！弄错了属性页或链接器设置可能会轻易吓跑新手, 所以我会引导你完成这些步骤.
 
-**注意：** 如果你选择使用其他针对 Windows 的 IDE/编译器, 那你可能会遇到麻烦！看起来唯一能够成功导出函数的方法是使用模块定义文件(.DEF). 我尝试在本文中包含一种使用 \_\_declspec(dllexport) 的替代方法, 但由于 \_\_stdcall 调用约定会改变导出函数的名称, 这种方法并未成功 (参见: [此处](https://pastebin.com/y3xkVY70)).
+:::note
+
+如果你选择使用其他针对 Windows 的 IDE/编译器, 那你可能会遇到麻烦！看起来唯一能够成功导出函数的方法是使用模块定义文件(.DEF). 我尝试在本文中包含一种使用 \_\_declspec(dllexport) 的替代方法, 但由于 \_\_stdcall 调用约定会改变导出函数的名称, 这种方法并未成功 (参见: [此处](https://pastebin.com/y3xkVY70)).
+
+:::
 
 以下是本节中你需要下载的内容：
 
@@ -178,14 +183,14 @@ Exports 是一个声明, 它允许我们……好吧, 导出一些东西到我�
 
 目前需要导出的函数有 6 个. 我们在项目中使用了其中 5 个. 不要担心你在函数声明中看到的 `PLUGIN_EXPORT` 和 `PLUGIN_CALL` 定义. 我们将在文章后面介绍这些以及其他一些重要的定义(标记为绿色文本).
 
-| 函数                 | 说明                                                                                                                                                                                                                                                                                                                                |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Supports()**       | 这个函数告诉服务器我们的插件将具备哪些功能, 基于它返回的内容. 通常我们在插件中只使用 3 个支持标志：**SUPPORTS_VERSION**、**SUPPORTS_AMX_NATIVES** 和 **SUPPORTS_PROCESS_TICK**.                                                                                                                                                     |
-| **Load(void\*\*)**   | Load 函数是相当简单的. 它在插件被加载时调用, 并传递一个地址数组, 插件将用来执行功能. 我们通常使用的两个索引是 **PLUGIN_DATA_AMX_EXPORTS** 和 **PLUGIN_DATA_LOGPRINTF**.                                                                                                                                                             |
-| **Unload()**         | Unload 在插件卸载时调用(服务器关闭时).                                                                                                                                                                                                                                                                                              |
-| **AmxLoad(AMX\*)**   | 当一个新的 AMX 实例被加载到服务器中时调用这个函数. 这将对每个过滤脚本/游戏模式调用！因此, 最好不要为整个插件存储单个 AMX 实例, 而是使用队列/列表/向量. 在这个函数中, 我们还注册我们希望提供给 PAWN 的自定义原生函数.                                                                                                                |
-| **AmxUnload(AMX\*)** | 当 AMX 实例被卸载时调用这个函数. 如果你存储 AMX 实例, 请确保将其删除. 否则, 你会有指向不存在的游戏模式/过滤脚本的实例.                                                                                                                                                                                                              |
-| **ProcessTick()**    | ProcessTick 是一个在服务器循环的每次迭代时调用的函数. 人们通常使用这个函数来通过跟踪经过的 ticks 数量来管理时间. SA-MP 服务器的休眠时间为 5ms, 所以如果 50 个 ticks 过去, 你就有了经过的时间的一个大致了解(5 \* 50 = 250ms). **注意：**任何在插件中使用线程并且需要 PAWN 交互的用户都需要使用这个函数, 以确保 PAWN 不忙于其他任务！ |
+| 函数                 | 说明                                                                                                                                                                                                                                                                                                                                   |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Supports()**       | 这个函数告诉服务器我们的插件将具备哪些功能, 基于它返回的内容. 通常我们在插件中只使用 3 个支持标志：**SUPPORTS_VERSION**、**SUPPORTS_AMX_NATIVES** 和 **SUPPORTS_PROCESS_TICK**.                                                                                                                                                        |
+| **Load(void\*\*)**   | Load 函数是相当简单的. 它在插件被加载时调用, 并传递一个地址数组, 插件将用来执行功能. 我们通常使用的两个索引是 **PLUGIN_DATA_AMX_EXPORTS** 和 **PLUGIN_DATA_LOGPRINTF**.                                                                                                                                                                |
+| **Unload()**         | Unload 在插件卸载时调用(服务器关闭时).                                                                                                                                                                                                                                                                                                 |
+| **AmxLoad(AMX\*)**   | 当一个新的 AMX 实例被加载到服务器中时调用这个函数. 这将对每个过滤脚本/游戏模式调用！因此, 最好不要为整个插件存储单个 AMX 实例, 而是使用队列/列表/向量. 在这个函数中, 我们还注册我们希望提供给 PAWN 的自定义原生函数.                                                                                                                   |
+| **AmxUnload(AMX\*)** | 当 AMX 实例被卸载时调用这个函数. 如果你存储 AMX 实例, 请确保将其删除. 否则, 你会有指向不存在的游戏模式/过滤脚本的实例.                                                                                                                                                                                                                 |
+| **ProcessTick()**    | ProcessTick 是一个在服务器循环的每次迭代时调用的函数. 人们通常使用这个函数来通过跟踪经过的 ticks 数量来管理时间. SA-MP 服务器据称休眠时间为 5ms, 所以如果 50 个 ticks 过去, 你就有了经过的时间的一个大致了解(5 \* 50 = 250ms). **注意：** 任何在插件中使用线程并且需要 PAWN 交互的用户都需要使用这个函数, 以确保 PAWN 不忙于其他任务！ |
 
 ### 定义和结构
 
@@ -222,7 +227,7 @@ enum
   AMX_ERR_STACKLOW,     /* 栈下溢 */
   AMX_ERR_HEAPLOW,      /* 堆下溢 */
   AMX_ERR_CALLBACK,     /* 无回调或无效回调 */
-  AMX_ERR_NATIVE,       /* 本地函数失败 */
+  AMX_ERR_NATIVE,       /* 原生函数失败 */
   AMX_ERR_DIVIDE,       /* 除零错误 */
   AMX_ERR_SLEEP,        /* 进入休眠模式 - 代码可以重新启动 */
   AMX_ERR_INVSTATE,     /* 对于此访问的无效状态 */
@@ -246,7 +251,7 @@ enum
 
 amx 函数在 PAWN 实施者指南中有非常详细的文档, 可以在这里找到. 为了避免重复解释这些函数, 我将直接从实施者指南中复制它们, 并使其更具可读性；我相信这将使内容更易于访问. 也就是说, 本节主要是下一节的参考, 下一节专注于实施者指南中缺少的内容：示例代码. 注意：我将仅覆盖我认为对插件至关重要的函数(目前). 其他内容可以在实施者指南中找到, 只需确保使用我在本节中链接的版本！
 
-### 关键
+### 图例
 
 \+ => 不可用
 
@@ -309,7 +314,7 @@ amx_Allot 在抽象机器内部分配内存单元, 并返回两个地址. amx_ad
 | **retval** | 调用函数后的返回值将保存在此处. 如果不关心返回值, 此参数可以为 NULL.                                                                                         |
 | **index**  | "公共函数表"中的索引；它指示要执行的函数. 有关更多信息, 请参见 amx_FindPublic. 使用 AMX_EXEC_MAIN 从主函数开始执行, 使用 AMX_EXEC_CONT 继续从"休眠状态"执行. |
 
-**说明：** 此函数运行脚本, 从指定的函数开始. 它调用任何本地函数调用的回调函数, 该代码在 amx 中执行. amx_Exec 假定所有本地函数都已通过 amx_Register 正确初始化.
+**说明：** 此函数运行脚本, 从指定的函数开始. 对于 amx 中的代码发起的任何原生函数调用，它都会调用相应的回调函数。 amx_Exec 假定所有原生函数都已通过 amx_Register 正确初始化.
 
 **另请参见：** [amx_FindPublic](#amx_findpublic), [amx_Register](#amx_register)
 
@@ -456,7 +461,7 @@ int amx_PushString(AMX *amx, cell *amx_addr, cell **phys_addr, const char *strin
 
 ## amx_Register
 
-\- 使本地函数可知
+\- 使原生函数可知
 
 ### 语法
 
@@ -467,12 +472,12 @@ int amx_Register(AMX *amx, AMX NATIVE INFO *list, int number);
 | 参数       | 说明                                                                                                      |
 | ---------- | --------------------------------------------------------------------------------------------------------- |
 | **amx**    | 抽象机器.                                                                                                 |
-| **list**   | 结构数组, 每个结构包含一个指向本地函数名称的指针和一个函数指针. 列表可以用两个 NULL 指针的结构可选地终止. |
+| **list**   | 结构数组, 每个结构包含一个指向原生函数名称的指针和一个函数指针. 列表可以用两个 NULL 指针的结构可选地终止. |
 | **number** | 列表数组中的结构数量, 或 -1 如果列表以包含两个 NULL 指针的结构结束.                                       |
 
-**备注：** 成功时, 此函数返回 0(AMX_ERR_NONE). 如果此函数返回错误代码 AMX_ERR_NOTFOUND, 则表示在提供的列表中找不到一个或多个由 pawn 程序使用的本地函数. 可以再次调用 amx_Register 来注册额外的函数列表.
+**备注：** 成功时, 此函数返回 0(AMX_ERR_NONE). 如果此函数返回错误代码 AMX_ERR_NOTFOUND, 则表示在提供的列表中找不到一个或多个由 pawn 程序使用的原生函数. 可以再次调用 amx_Register 来注册额外的函数列表.
 
-要检查编译脚本中使用的所有本地函数是否已注册, 可以将参数 list 设置为 NULL 调用 amx_Register. 此调用不会注册任何新的本地函数, 但如果有任何本地函数未注册, 则仍会返回 AMX_ERR_NOTFOUND.
+要检查编译脚本中使用的所有原生函数是否已注册, 可以将参数 list 设置为 NULL 调用 amx_Register. 此调用不会注册任何新的原生函数, 但如果有任何原生函数未注册, 则仍会返回 AMX_ERR_NOTFOUND.
 
 **另见：** amx_NativeInfo+
 
@@ -553,7 +558,7 @@ amx_StrParam([AMX*] amx, [int] param, [char*] result);
 | **param**  | 参数编号.                   |
 | **result** | 一个变量, 用于保存返回结果. |
 
-**注意:** 这个宏分配了一块内存(使用 alloca)并将字符串参数(传递给本地函数)复制到该块内存中. 有关使用此宏的示例, 请参见第 56 页.
+**注意:** 这个宏分配了一块内存(使用 alloca)并将字符串参数(传递给原生函数)复制到该块内存中. 有关使用此宏的示例, 请参见第 56 页.
 
 **另见:** [amx_GetAddr](#amx_getaddr), [amx_GetString](#amx_getstring), [amx_StrLen](#amx_strlen)
 
@@ -561,22 +566,22 @@ amx_StrParam([AMX*] amx, [int] param, [char*] result);
 
 为了避免大段文字墙, 我决定在代码中添加注释来解释我在做什么, 而不是在主题中逐一说明. 阅读示例时, 最好同时打开 wiki 文章作为参考.
 
-### 注册本地函数
+### 注册原生函数
 
-我们提供给 PAWN 的每一个函数都必须注册, 以便抽象机器能够意识到它的存在. 因此, 我认为从 amx_Register 开始可能是个好主意！幸运的是, 我们实际上已经在之前的部分使用了注册本地函数的示例, 所以我将再次使用这个示例并添加一些注释.
+我们提供给 PAWN 的每一个函数都必须注册, 以便抽象机器能够意识到它的存在. 因此, 我认为从 amx_Register 开始可能是个好主意！幸运的是, 我们实际上已经在之前的部分使用了注册原生函数的示例, 所以我将再次使用这个示例并添加一些注释.
 
 ```cpp
 //我们希望向抽象机器注册的函数数组.
 AMX_NATIVE_INFO PluginNatives[] =
 {
-    //在这里我们指定本地函数的信息, 并用两个空值终止数组.
+    //在这里我们指定原生函数的信息, 并用两个空值终止数组.
     {"HelloWorld", HelloWorld},
     {0, 0}
 };
 
 PLUGIN_EXPORT int PLUGIN_CALL AmxLoad( AMX *amx )
 {
-    //在这里我们将本地函数注册到抽象机器. 注意我们使用 -1. 通常这应该是我们正在注册的函数的数量, 但由于我们用两个空值终止了数组, 我们可以指定 -1.
+    //在这里我们将原生函数注册到抽象机器. 注意我们使用 -1. 通常这应该是我们正在注册的函数的数量, 但由于我们用两个空值终止了数组, 我们可以指定 -1.
     return amx_Register(amx, PluginNatives, -1);
 }
 ```
@@ -585,7 +590,7 @@ PLUGIN_EXPORT int PLUGIN_CALL AmxLoad( AMX *amx )
 
 ```cpp
 //这个函数演示了：如何从 PAWN 获取字符串(及其长度).
-//PAWN 本地函数：native PrintPawnString(const str[]);
+//PAWN 原生函数：native PrintPawnString(const str[]);
 cell AMX_NATIVE_CALL PrintPawnString(AMX* amx, cell* params)
 {
     int
@@ -815,7 +820,11 @@ Invoke 是一种由 incognito 创建的 SA-MP 原生函数调用方法. 你可�
 
 这就是为你的插件设置 Invoke 的全部内容. 剩下要做的就是将 Invoke 包中找到的公共 PAWN 函数(我们之前提到的 txt 文件)添加到你的插件的 include 文件中, 并在加载脚本时使用最后一个设置步骤中的原生函数. 对于那些将创建用于公开发布的插件的人, 我建议你查看这个帖子. 它允许在 OnGameModeInit/OnFilterScriptInit 回调中进行干净无缝的"挂钩", 以便你可以注册 SA-MP 的原生地址, 而不会强迫最终用户自己将函数添加到这些回调中.
 
-**注意：** 我知道以文本形式解释这一点可能对大多数新用户来说并不理想；然而, 这些都是标准的 C/++任务, 你应该已经熟悉了——而那些不熟悉的(例如：创建原生函数)已经解释过了！如果你在跟进时遇到困难, 我建议你先熟悉一下 C/++. 不过话虽如此, 本文稍后将提供更新的源代码文件(以及我们插件的实际 include 文件), 其中包含我们到目前为止学到的所有内容的注释. 如果你遇到任何问题, 请查看该更新的源文件.
+:::note
+
+我知道以文本形式解释这一点可能对大多数新用户来说并不理想；然而, 这些都是标准的 C/++任务, 你应该已经熟悉了——而那些不熟悉的(例如：创建原生函数)已经解释过了！如果你在跟进时遇到困难, 我建议你先熟悉一下 C/++. 不过话虽如此, 本文稍后将提供更新的源代码文件(以及我们插件的实际 include 文件), 其中包含我们到目前为止学到的所有内容的注释. 如果你遇到任何问题, 请查看该更新的源文件.
+
+:::
 
 #### 添加 SA-MP 原生函数
 
@@ -899,7 +908,7 @@ public OnPlayerConnect(playerid)
     TEST_Hook_OnPlayerConnnect(playerid);
     //..
 
-    if(funcidx("TEST_OnPlayerConnect") != -1)
+    if (funcidx("TEST_OnPlayerConnect") != -1)
     {
         return CallLocalFunction("TEST_OnPlayerConnect", "d", playerid);
     }
@@ -934,7 +943,7 @@ forward TEST_OnPlayerConnect(playerid);
 
 #include <a_samp>
 
-//本地函数例子
+//原生函数例子
 native PrintPawnString(const str[]);
 native PrintPawnString2(const str[]);
 native SetPawnString(str[], len = sizeof(str));
@@ -945,7 +954,7 @@ native EmitPawnCallback();
 native WhereIsPlayer(playerid);
 native TEST_Hook_OnPlayerConnnect(playerid);
 
-//调用本地
+//Invoke 原生函数
 native Invoke_GetAddresses();
 
 
@@ -955,7 +964,7 @@ public OnPlayerConnect(playerid)
     TEST_Hook_OnPlayerConnnect(playerid);
     //..
 
-    if(funcidx("TEST_OnPlayerConnect") != -1)
+    if (funcidx("TEST_OnPlayerConnect") != -1)
     {
         return CallLocalFunction("TEST_OnPlayerConnect", "d", playerid);
     }
@@ -976,7 +985,7 @@ public OnGameModeInit()
     Invoke_GetAddresses();
     //..
 
-    if(funcidx("TEST_OnGameModeInit") != -1)
+    if (funcidx("TEST_OnGameModeInit") != -1)
     {
         return CallLocalFunction("TEST_OnGameModeInit", "");
     }
@@ -998,7 +1007,7 @@ public OnFilterScriptInit()
     Invoke_GetAddresses();
     //..
 
-    if(funcidx("TEST_OnFilterScriptInit") != -1)
+    if (funcidx("TEST_OnFilterScriptInit") != -1)
     {
         return CallLocalFunction("TEST_OnFilterScriptInit", "");
     }
@@ -1020,7 +1029,7 @@ forward InvokeFunction();
 public InvokeFunction()
 {
     new Float:fVar;
-    new Var[ 256 ];
+    new Var[256];
     new iVar;
 
     // a_samp.inc
@@ -1042,7 +1051,7 @@ public InvokeFunction()
     ShowPlayerMarkers(0);
     GameModeExit();
     SetWorldTime(0);
-    GetWeaponName(0, Var, sizeof( Var ) );
+    GetWeaponName(0, Var, sizeof(Var));
     EnableTirePopping(0);
     AllowInteriorWeapons(0);
     SetWeather(0);
@@ -1056,118 +1065,118 @@ public InvokeFunction()
     Kick(0);
     Ban(0);
     SendRconCommand("");
-    ShowPlayerDialog(0,0,0,"lol","lol","lol","lol");
+    ShowPlayerDialog(0, 0, 0, "lol", "lol", "lol", "lol");
 
     // a_players.inc
-    SetSpawnInfo(0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0, 0, 0,0);
+    SetSpawnInfo(0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0, 0, 0, 0);
     SpawnPlayer(0);
     SetPlayerPos(0, 0.0, 0.0, 0.0);
 //  SetPlayerPosFindZ(0, 0.0, 0.0, 0.0);
     GetPlayerPos(0, fVar, fVar, fVar);
-    SetPlayerFacingAngle(0,0.0);
-    GetPlayerFacingAngle(0,fVar);
-    SetPlayerInterior(0,0);
+    SetPlayerFacingAngle(0, 0.0);
+    GetPlayerFacingAngle(0, fVar);
+    SetPlayerInterior(0, 0);
     GetPlayerInterior(0);
     SetPlayerHealth(0, 0.0);
     GetPlayerHealth(0, fVar);
     SetPlayerArmour(0, 0.0);
     GetPlayerArmour(0, fVar);
-    SetPlayerAmmo(0, 0,0);
+    SetPlayerAmmo(0, 0, 0);
     GetPlayerAmmo(0);
-    SetPlayerTeam(0,0);
+    SetPlayerTeam(0, 0);
     GetPlayerTeam(0);
-    SetPlayerScore(0,0);
+    SetPlayerScore(0, 0);
     GetPlayerScore(0);
-    SetPlayerColor(0,0);
+    SetPlayerColor(0, 0);
     GetPlayerColor(0);
-    SetPlayerSkin(0,0);
-    GivePlayerWeapon(0, 0,0);
+    SetPlayerSkin(0, 0);
+    GivePlayerWeapon(0, 0, 0);
     ResetPlayerWeapons(0);
-    GetPlayerWeaponData(0, 0, iVar, iVar );
-    GivePlayerMoney(0,0);
+    GetPlayerWeaponData(0, 0, iVar, iVar);
+    GivePlayerMoney(0, 0);
     ResetPlayerMoney(0);
     SetPlayerName(0, "");
     GetPlayerMoney(0);
     GetPlayerState(0);
-    GetPlayerIp(0, Var, sizeof( Var ));
+    GetPlayerIp(0, Var, sizeof(Var));
     GetPlayerPing(0);
     GetPlayerWeapon(0);
-    GetPlayerKeys(0,iVar,iVar,iVar);
-    GetPlayerName(0, Var, sizeof( Var ));
-    PutPlayerInVehicle(0, 0,0);
+    GetPlayerKeys(0, iVar, iVar, iVar);
+    GetPlayerName(0, Var, sizeof(Var));
+    PutPlayerInVehicle(0, 0, 0);
     GetPlayerVehicleID(0);
     RemovePlayerFromVehicle(0);
-    TogglePlayerControllable(0,0);
-    PlayerPlaySound(0, 0, 0.0, 0.0,0.0);
-    SetPlayerCheckpoint(0, 0.0, 0.0, 0.0,0.0);
+    TogglePlayerControllable(0, 0);
+    PlayerPlaySound(0, 0, 0.0, 0.0, 0.0);
+    SetPlayerCheckpoint(0, 0.0, 0.0, 0.0, 0.0);
     DisablePlayerCheckpoint(0);
-    SetPlayerRaceCheckpoint(0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,0.0);
+    SetPlayerRaceCheckpoint(0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
     DisablePlayerRaceCheckpoint(0);
-    SetPlayerWorldBounds(0,0.0,0.0,0.0,0.0);
-    SetPlayerMarkerForPlayer(0, 0,0);
-    ShowPlayerNameTagForPlayer(0, 0,0);
-    SetPlayerMapIcon(0, 0, 0.0, 0.0, 0.0, 0,0);
-    RemovePlayerMapIcon(0,0);
-    SetPlayerCameraPos(0,0.0, 0.0, 0.0);
+    SetPlayerWorldBounds(0, 0.0, 0.0, 0.0, 0.0);
+    SetPlayerMarkerForPlayer(0, 0, 0);
+    ShowPlayerNameTagForPlayer(0, 0, 0);
+    SetPlayerMapIcon(0, 0, 0.0, 0.0, 0.0, 0, 0);
+    RemovePlayerMapIcon(0, 0);
+    SetPlayerCameraPos(0, 0.0, 0.0, 0.0);
     SetPlayerCameraLookAt(0, 0.0, 0.0, 0.0);
     SetCameraBehindPlayer(0);
-    AllowPlayerTeleport(0,0);
+    AllowPlayerTeleport(0, 0);
     IsPlayerConnected(0);
-    IsPlayerInVehicle(0,0);
+    IsPlayerInVehicle(0, 0);
     IsPlayerInAnyVehicle(0);
     IsPlayerInCheckpoint(0);
     IsPlayerInRaceCheckpoint(0);
-    SetPlayerTime(0, 0,0);
-    TogglePlayerClock(0,0);
-    SetPlayerWeather(0,0);
-    GetPlayerTime(0,iVar,iVar);
-    SetPlayerVirtualWorld(0,0);
+    SetPlayerTime(0, 0, 0);
+    TogglePlayerClock(0, 0);
+    SetPlayerWeather(0, 0);
+    GetPlayerTime(0, iVar, iVar);
+    SetPlayerVirtualWorld(0, 0);
     GetPlayerVirtualWorld(0);
 
     // a_vehicle.inc
-    CreateVehicle(0,0.0,0.0,0.0,0.0,0,0,0);
+    CreateVehicle(0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0);
     DestroyVehicle(0);
-    GetVehiclePos(0,fVar,fVar,fVar);
-    SetVehiclePos(0,0.0,0.0,0.0);
-    GetVehicleZAngle(0,fVar);
-    SetVehicleZAngle(0,0.0);
-    SetVehicleParamsForPlayer(0,0,0,0);
+    GetVehiclePos(0, fVar, fVar, fVar);
+    SetVehiclePos(0, 0.0, 0.0, 0.0);
+    GetVehicleZAngle(0, fVar);
+    SetVehicleZAngle(0, 0.0);
+    SetVehicleParamsForPlayer(0, 0, 0, 0);
     SetVehicleToRespawn(0);
-    LinkVehicleToInterior(0,0);
-    AddVehicleComponent(0,0);
-    ChangeVehicleColor(0,0,0);
-    ChangeVehiclePaintjob(0,0);
-    SetVehicleHealth(0,0.0);
-    GetVehicleHealth(0,fVar);
+    LinkVehicleToInterior(0, 0);
+    AddVehicleComponent(0, 0);
+    ChangeVehicleColor(0, 0, 0);
+    ChangeVehiclePaintjob(0, 0);
+    SetVehicleHealth(0, 0.0);
+    GetVehicleHealth(0, fVar);
     AttachTrailerToVehicle(0, 0);
     DetachTrailerFromVehicle(0);
     IsTrailerAttachedToVehicle(0);
     GetVehicleModel(0);
-    SetVehicleNumberPlate(0,"");
-    SetVehicleVirtualWorld(0,0);
+    SetVehicleNumberPlate(0, "");
+    SetVehicleVirtualWorld(0, 0);
     GetVehicleVirtualWorld(0);
 
-    ApplyAnimation(0,"","",1.0,0,0,0,0,0);
+    ApplyAnimation(0, "", "", 1.0, 0, 0, 0, 0, 0);
 
     // a_objects.inc
-    CreateObject(0,0.0,0.0,0.0,0.0,0.0,0.0);
-    SetObjectPos(0,0.0,0.0,0.0);
-    GetObjectPos(0,fVar,fVar,fVar);
-    SetObjectRot(0,0.0,0.0,0.0);
-    GetObjectRot(0,fVar,fVar,fVar);
+    CreateObject(0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
+    SetObjectPos(0, 0.0, 0.0, 0.0);
+    GetObjectPos(0, fVar, fVar, fVar);
+    SetObjectRot(0, 0.0, 0.0, 0.0);
+    GetObjectRot(0, fVar, fVar, fVar);
     IsValidObject(0);
     DestroyObject(0);
-    MoveObject(0,0.0,0.0,0.0,0.0);
+    MoveObject(0, 0.0, 0.0, 0.0, 0.0);
     StopObject(0);
-    CreatePlayerObject(0,0,0.0,0.0,0.0,0.0,0.0,0.0);
-    SetPlayerObjectPos(0,0,0.0,0.0,0.0);
-    GetPlayerObjectPos(0,0,fVar,fVar,fVar);
-    GetPlayerObjectRot(0,0,fVar,fVar,fVar);
-    SetPlayerObjectRot(0,0,0.0,0.0,0.0);
-    IsValidPlayerObject(0,0);
-    DestroyPlayerObject(0,0);
-    MovePlayerObject(0,0,0.0,0.0,0.0,0.0);
-    StopPlayerObject(0,0);
+    CreatePlayerObject(0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0);
+    SetPlayerObjectPos(0, 0, 0.0, 0.0, 0.0);
+    GetPlayerObjectPos(0, 0, fVar, fVar, fVar);
+    GetPlayerObjectRot(0, 0, fVar, fVar, fVar);
+    SetPlayerObjectRot(0, 0, 0.0, 0.0, 0.0);
+    IsValidPlayerObject(0, 0);
+    DestroyPlayerObject(0, 0);
+    MovePlayerObject(0, 0, 0.0, 0.0, 0.0, 0.0);
+    StopPlayerObject(0, 0);
 
     // Menu's
     CreateMenu("", 0, 0.0, 0.0, 0.0, 0.0);
@@ -1178,20 +1187,20 @@ public InvokeFunction()
     HideMenuForPlayer(Menu:0, 0);
     IsValidMenu(Menu:0);
     DisableMenu(Menu:0);
-    DisableMenuRow(Menu:0,0);
+    DisableMenuRow(Menu:0, 0);
 
     // Textdraw
-    TextDrawCreate(0.0,0.0,"");
+    TextDrawCreate(0.0, 0.0, "");
     TextDrawDestroy(Text:0);
-    TextDrawLetterSize(Text:0, 0.0,0.0);
-    TextDrawTextSize(Text:0, 0.0,0.0);
+    TextDrawLetterSize(Text:0, 0.0, 0.0);
+    TextDrawTextSize(Text:0, 0.0, 0.0);
     TextDrawAlignment(Text:0, 0);
-    TextDrawColor(Text:0,0);
+    TextDrawColor(Text:0, 0);
     TextDrawUseBox(Text:0, 0);
     TextDrawBoxColor(Text:0, 0);
     TextDrawSetShadow(Text:0, 0);
     TextDrawSetOutline(Text:0, 0);
-    TextDrawBackgroundColor(Text:0,0);
+    TextDrawBackgroundColor(Text:0, 0);
     TextDrawFont(Text:0, 0);
     TextDrawSetProportional(Text:0, 0);
     TextDrawShowForPlayer(0, Text:0);
@@ -1201,8 +1210,8 @@ public InvokeFunction()
 
     // Others
     funcidx("");
-    gettime(iVar,iVar,iVar);
-    getdate(iVar,iVar,iVar);
+    gettime(iVar, iVar, iVar);
+    getdate(iVar, iVar, iVar);
     tickcount(iVar);
 
     return 1;
@@ -1545,7 +1554,7 @@ PLUGIN_EXPORT int PLUGIN_CALL AmxUnload( AMX *amx )
 }
 
 //ProcessTick 是一个在服务器循环的每次迭代中被调用的函数. 人们通常使用这个函数来管理时间, 通过跟踪已经过去的tick数量.
-// SA-MP服务器的休眠时间为5毫秒, 因此如果经过了50个tick, 你就可以知道经过的时间(5 * 50 = 250毫秒). 注意：任何在插件中使用线程并需要PAWN交互的人都需要使用这个函数, 以确保
+// SA-MP服务器据称休眠时间为5毫秒, 因此如果经过了50个tick, 你就可以知道经过的时间(5 * 50 = 250毫秒). 注意：任何在插件中使用线程并需要PAWN交互的人都需要使用这个函数, 以确保
 // PAWN不会忙于执行其他任务！
 PLUGIN_EXPORT void PLUGIN_CALL ProcessTick()
 {

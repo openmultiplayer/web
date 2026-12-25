@@ -22,7 +22,7 @@ Retorna o ID do NPC criado ou `INVALID_NPC_ID` em caso de falha.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/createnpc", true))
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
@@ -67,7 +67,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [NPC_Destroy](NPC_Destroy): Destrói um NPC.
 - [NPC_Spawn](NPC_Spawn): Gera um NPC.
-- [NPC_IsValid](NPC_IsValid): Verifica se um NPC ID é válido.
+- [NPC_IsValid](NPC_IsValid): Verifica se um ID de NPC é válido.
 
 ## Callbacks Relacionadas
 

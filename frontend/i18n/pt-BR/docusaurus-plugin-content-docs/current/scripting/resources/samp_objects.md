@@ -2,6 +2,7 @@
 title: SA-MP Objects
 sidebar_label: SA-MP Objects
 description: "Esta página contém uma lista dos objetos personalizados adicionados por SA-MP."
+tags: ["object"]
 ---
 
 
@@ -409,9 +410,9 @@ Esses objetos podem ser usados para montar uma cozinha modular de diversas manei
 19944	BodyBag1
 ```
 
-### **Pontos de verificação**
+### **Checkpoints**
 
-Esses objetos podem ser usados como uma alternativa aos pontos de verificação normais.
+Esses objetos podem ser usados como uma alternativa aos checkpoints normais.
 
 ```
 19945	CPSize16Red
@@ -1871,7 +1872,7 @@ Os objetos abaixo foram adicionados em 0.3c RC1.
 18658	LightBeamBlue
 ```
 
-### **Etiquetas de pulverização**
+### **Tags de spray**
 
 ```
 18659	SprayTag1

@@ -16,22 +16,22 @@ The function GetPlayerHealth allows you to retrieve the health of a player. Usef
 
 ## ส่งคืน
 
-1 - success
+**1** - success
 
-0 - failure (i.e. player not connected).
+**0** - failure (i.e. player not connected).
 
 The player's health is stored in the specified variable.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 // Sets players health to 50 if it was lower than
 // 50 before, as soon as he typed /doctor
 
 if (strcmp(cmdtext, "/doctor", true) == 0)
 {
     new Float:health;
-    GetPlayerHealth(playerid,health);
+    GetPlayerHealth(playerid, health);
     if (health < 50.0)
     {
         SetPlayerHealth(playerid, 50.0);
@@ -40,11 +40,12 @@ if (strcmp(cmdtext, "/doctor", true) == 0)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 
-Even though the health can be set to near infinite values on the server side, the individual clients will only report values up to 255. Anything higher will wrap around; 256 becomes 0, 257 becomes 1, etc. Health is obtained rounded to integers: set 50.15, but get 50.0
+- Even though the health can be set to near infinite values on the server side, the individual clients will only report values up to 255. Anything higher will wrap around; 256 becomes 0, 257 becomes 1, etc.
+- Health is obtained rounded to integers: set 50.15, but get 50.0
 
 :::
 

@@ -16,13 +16,13 @@ Ova funkcija dozvoljava da postavite igraču specijalnu akciju.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmd, "/handsup", true) == 0)
 {
     SetPlayerSpecialAction(playerid, SPECIAL_ACTION_HANDSUP);
@@ -30,7 +30,7 @@ if (strcmp(cmd, "/handsup", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

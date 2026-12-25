@@ -21,7 +21,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
@@ -34,7 +34,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::tip
 
@@ -44,7 +44,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-textdraw باید دوباره برای بازیکن نمایش داده بشه تا رنگ بروزرسانی بشه.
+textdraw باید دوباره برای بازیکن [نمایش داده بشه](PlayerTextDrawShow) تا رنگ بروزرسانی بشه.
 
 :::
 

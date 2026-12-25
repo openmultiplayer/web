@@ -16,13 +16,13 @@ Adds a 'component' (often referred to as a 'mod' (modification)) to a vehicle. V
 
 ## ส่งคืน
 
-0 - The component was not added because the vehicle does not exist.
+**0** - The component was not added because the vehicle does not exist.
 
-1 - The component was successfully added to the vehicle.
+**1** - The component was successfully added to the vehicle.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new gTAXI;
 
 public OnGameModeInit()
@@ -45,7 +45,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

@@ -2,7 +2,7 @@
 title: NetStats_MessagesReceived
 sidebar_label: NetStats_MessagesReceived
 description: Gets the number of messages the server has received from the player.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -15,12 +15,12 @@ Gets the number of messages the server has received from the player.
 
 ## ส่งคืน
 
-This function returns the number of messages the server has received from the player. 0 is returned if the player is not connected.
+This function returns the number of messages the server has received from the player. **0** is returned if the player is not connected.
 
 ## ตัวอย่าง
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgs"))
     {

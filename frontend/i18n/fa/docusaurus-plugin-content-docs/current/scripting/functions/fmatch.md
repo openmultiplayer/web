@@ -9,12 +9,12 @@ tags: ["file management"]
 
 نام فایلی که با pattern مطابقت داره رو پیدا میکنه.
 
-| نام                      | توضیحات                                                           |
-| ------------------------ | ----------------------------------------------------------------- |
-| const filename[]         | string که نتیجه توش ذخیره میشه، به صورت packed string برمیگردونه. |
-| const pattern[]          | pattern که باید match بشه. میتونه wildcard داشته باشه.            |
-| index                    | شماره فایل، در صورتی که چندین match وجود داشته باشه. (پیش‌فرض: 0) |
-| size = sizeof (filename) | بیشترین اندازه پارامتر name                                       |
+| نام                      | توضیحات                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------ |
+| const filename[]         | string که نتیجه توش ذخیره میشه، به صورت [packed](strunpack) string برمیگردونه. |
+| const pattern[]          | pattern که باید match بشه. میتونه wildcard داشته باشه.                         |
+| index                    | شماره فایل، در صورتی که چندین match وجود داشته باشه. (پیش‌فرض: 0)               |
+| size = sizeof (filename) | بیشترین اندازه پارامتر _name_                                                  |
 
 ## برگشتی
 
@@ -24,7 +24,7 @@ tags: ["file management"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (fmatch("file.txt", "*.txt"))
 {
     print("The file matches the pattern.");
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 

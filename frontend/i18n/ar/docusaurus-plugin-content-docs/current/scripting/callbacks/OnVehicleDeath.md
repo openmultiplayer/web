@@ -24,7 +24,7 @@ tags: ["vehicle"]
 
 </div>
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[64];
@@ -36,7 +36,7 @@ public OnVehicleDeath(vehicleid, killerid)
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-## Notes
+## من المفيد معرفته
 
 :::note
 

@@ -19,8 +19,8 @@ The amount of ammo in the player's current weapon.
 
 ## Examples
 
-```c
-ublic OnPlayerCommandText(playerid, cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/myammo", true))
     {
@@ -36,7 +36,7 @@ ublic OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

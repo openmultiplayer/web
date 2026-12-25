@@ -22,7 +22,7 @@ Set a player's facing angle (Z rotation).
 
 ## Examples
 
-```c
+```pawn
 SetPlayerFacingAngle(playerid, 0.0); //Player faces north
 ```
 
@@ -34,11 +34,11 @@ SetPlayerFacingAngle(playerid, 0.0); //Player faces north
         south (180)
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Angles are reversed in GTA:SA; 90 degrees would be East in the real world, but in GTA:SA 90 degrees is in fact West. North and South are still 0/360 and 180. To convert this, simply do 360 - angle.
+Angles are reversed in GTA:SA; 90 degrees would be _East_ in the real world, but in GTA:SA 90 degrees is in fact _West_. North and South are still 0/360 and 180. To convert this, simply do **360 - angle**.
 
 :::
 

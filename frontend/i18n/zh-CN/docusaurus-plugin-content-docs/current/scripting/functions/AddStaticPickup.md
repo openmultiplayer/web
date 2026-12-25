@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: 在游戏中添加一个静态拾取物
-tags: ["拾取物"]
+tags: ["pickup"]
 ---
 
 ## 描述
@@ -26,7 +26,7 @@ tags: ["拾取物"]
 
 ## 示例
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // 创建护甲拾取物
@@ -39,22 +39,22 @@ public OnGameModeInit()
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::note
 
-此函数不会返回可用于 OnPlayerPickUpPickup 等回调的拾取物 ID。若需要分配 ID，请使用[CreatePickup](CreatePickup)函数。
+此函数不会返回可用于 [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) 等回调的拾取物 ID。若需要分配 ID，请使用[CreatePickup](CreatePickup)函数。
 
 :::
 
 ## 相关函数
 
-- [CreatePickup](CreatePickup): 创建可追踪的拾取物
+- [CreatePickup](CreatePickup): 创建拾取物
 - [DestroyPickup](DestroyPickup): 销毁拾取物
 
 ## 相关回调
 
-- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取拾取物时调用
+- [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): 当玩家拾取物品时触发
 
 ## 相关资源
 

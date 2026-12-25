@@ -20,7 +20,7 @@ Aucune.
 
 ## Exemples
 
-```c
+```pawn
 public OnVehicleDeath(vehicleid, killerid)
 {
     new string[40];
@@ -32,7 +32,7 @@ public OnVehicleDeath(vehicleid, killerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 :::note
 

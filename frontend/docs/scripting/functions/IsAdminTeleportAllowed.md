@@ -2,7 +2,7 @@
 title: IsAdminTeleportAllowed
 sidebar_label: IsAdminTeleportAllowed
 description: Checks if the RCON admins allowed to teleport by right-clicking on the map.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -19,7 +19,7 @@ false: Not allowed.
 
 ## Examples
 
-```c
+```pawn
 if (IsAdminTeleportAllowed())
 {
     // Do something

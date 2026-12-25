@@ -2,12 +2,12 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: Esta callback é chamada quando um jogador seleciona um objeto após SelectObject ser usado.
-tags: ["player"]
+tags: ["player", "object"]
 ---
 
 ## Descrição
 
-Esta callback é chamada quando um jogador seleciona um objeto após SelectObject ser usado.
+Esta callback é chamada quando um jogador seleciona um objeto após [SelectObject](../functions/SelectObject) ser usado.
 
 | Nome     | Descrição                                           |
 | -------- | --------------------------------------------------- |
@@ -21,15 +21,15 @@ Esta callback é chamada quando um jogador seleciona um objeto após SelectObjec
 
 ## Retorno
 
-1 - Irá previnir que outro filterscript receba esta callback.
+**1** - Irá previnir que outro filterscript receba esta callback.
 
-0 - Indica que esta callback será passada para o próximo filterscript.
+**0** - Indica que esta callback será passada para o próximo filterscript.
 
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("Jogador %d selecionou o objeto %d", playerid, objectid);
@@ -41,7 +41,7 @@ public OnPlayerSelectObject(playerid, type, objectid, modelid, Float:fX, Float:f
     {
         EditPlayerObject(playerid, objectid);
     }
-    SendClientMessage(playerid, 0xFFFFFFFF, "Agora você pode editar seu objeto"");
+    SendClientMessage(playerid, 0xFFFFFFFF, "Agora você pode editar seu objeto");
     return 1;
 }
 ```

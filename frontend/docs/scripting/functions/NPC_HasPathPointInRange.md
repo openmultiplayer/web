@@ -11,13 +11,13 @@ tags: ["npc", "path"]
 
 Checks if a path has any point within the specified range from given coordinates.
 
-| Name   | Description                                |
-| ------ | ------------------------------------------ |
-| pathId | The ID of the path to check                |
-| x      | The X coordinate of the center position    |
-| y      | The Y coordinate of the center position    |
-| z      | The Z coordinate of the center position    |
-| radius | The radius to check for path points within |
+| Name         | Description                                |
+| ------------ | ------------------------------------------ |
+| pathId       | The ID of the path to check                |
+| Float:x      | The X coordinate of the center position    |
+| Float:y      | The Y coordinate of the center position    |
+| Float:z      | The Z coordinate of the center position    |
+| Float:radius | The radius to check for path points within |
 
 ## Returns
 
@@ -25,7 +25,7 @@ Returns `true` if the path has at least one point within the specified range, `f
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathpointinrange ", true, 23))
@@ -50,7 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This function is useful for checking if an NPC path intersects with a specific area or location before starting path movement
 - The function checks the 3D distance between the given position and each path point

@@ -22,7 +22,7 @@ Sama funkcija ne vraća određenu vrijednost. Brzine X, Y i Z pohranjene su u na
 
 ## Primjeri
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp("/velocity", cmdtext))

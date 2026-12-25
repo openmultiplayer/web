@@ -2,11 +2,12 @@
 id: dialogstyles
 title: Dialog Styles
 description: Informasi mengenai Gaya Dialog
+tags: ["dialog"]
 ---
 
 :::note
 
-- Pada [OnDialogResponse](../callbacks/OnDialogResponse), menekan **button1** menetapkan nilai **response** menjadi 1, sedangkan menekan **button2** menetapkan nilai **response** menjadi **0**.
+- Pada [OnDialogResponse](../callbacks/OnDialogResponse), menekan **button1** menetapkan nilai **response** menjadi **1**, sedangkan menekan **button2** menetapkan nilai **response** menjadi **0**.
 - Setiap dialog bisa memiliki tombol ke-dua karena sifatnya opsional. Untuk menghilangkannya, cukup dikosongkan saja, seperti pada contoh pertama. Player tidak dapat menekan tombol tersebut, tapi player dapat menekan tombol ESC dan memicu [OnDialogResponse](../callbacks/OnDialogResponse) dengan **response** bernilai **0**.
 - [ShowPlayerDialog](../functions/ShowPlayerDialog): Pewarnaan dapan digunakan di setiap string: **caption**, **info**, **button1**, dan **button2**.
 
@@ -16,8 +17,8 @@ description: Informasi mengenai Gaya Dialog
 - Untuk melihat batasannya, kunjungi halaman [Batasan](limits).
 - Untuk contoh responnya, berikut ini adalah kodenya:
 
-```c
-public OnDialogResponse( playerid, dialogid, response, listitem, inputtext[ ] )
+```pawn
+public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
     printf("playerid = %d, dialogid = ID_DIALOG_KAMU, response = %d, listitem = %d, inputtext = '%s' (size: %d)", playerid, response, listitem, inputtext, strlen(inputtext));
     return 1;
@@ -34,11 +35,11 @@ Menampilkan:
 
 - **\t** menambah sebuah TAB (lebih banyak spasi).
 - **\n** membuat sebuah baris baru.
-- Pewarnaan tidak akan diatur ulang (_reset_) setelah \n \t
+- Pewarnaan tidak akan diatur ulang (_reset_) setelah **\n** **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_MSGBOX, "Judul", "Info\n\tInfo", "Tombol 1", "");
 ```
 
@@ -51,7 +52,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_MSGBOX, "Judul", "Info\n
 
 :::
 
-```c
+```pawn
 // Menekan tombol
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = '' (size: 0)
 
@@ -69,11 +70,11 @@ Menampilkan:
 
 - **\t** menambah sebuah TAB (lebih banyak spasi).
 - **\n** membuat sebuah baris baru.
-- Pewarnaan tidak akan diatur ulang (_reset_) setelah \n \t
+- Pewarnaan tidak akan diatur ulang (_reset_) setelah **\n** **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_INPUT, "Judul", "Masukkan informasi berikut:", "Tombol 1", "Tombol 2");
 ```
 
@@ -86,7 +87,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_INPUT, "Judul", "Masukka
 
 :::
 
-```c
+```pawn
 // menulis "input" dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -104,11 +105,11 @@ Showing:
 
 - **\t** menambah sebuah TAB (lebih banyak spasi).
 - **\n** membuat sebuah baris baru.
-- Pewarnaan tidak akan diatur ulang (_reset_) setelah \n \t
+- Pewarnaan tidak akan diatur ulang (_reset_) setelah **\n** **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_LIST, "Judul", "Item 0\n{FFFF00}Item 1\nItem 2", "Tombol 1", "Tombol 2");
 ```
 
@@ -117,11 +118,11 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_LIST, "Judul", "Item 0\n
 :::note
 
 - **listitem** adalah nomor dari nilai yang dipilih, dimulai dari **0**.
-- **inputtext** adalah nilai yang terdapat pada listitem yang dipilih, tanpa warnanya.
+- **inputtext** adalah nilai yang terdapat pada **listitem** yang dipilih, tanpa warnanya.
 
 :::
 
-```c
+```pawn
 // memilih item pada urutan pertama dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Item 0' (size: 6)
 
@@ -133,7 +134,7 @@ playerid = 0, dialogid = ID_DIALOG_KAMU, response = 0, listitem = 1, inputtext =
 
 :::note
 
-- Serupa dengan **DIALOG_STYLE_INPUT**.
+Serupa dengan **DIALOG_STYLE_INPUT**.
 
 :::
 
@@ -148,7 +149,7 @@ Menampilkan:
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_PASSWORD, "Caption", "Enter private information below:", "Button 1", "Button 2");
 ```
 
@@ -161,7 +162,7 @@ ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_PASSWORD, "Caption", "En
 
 :::
 
-```c
+```pawn
 // menulis "input" dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = -1, inputtext = 'input' (size: 5)
 
@@ -179,7 +180,7 @@ Gaya ini telah ditambahkan di **SA-MP 0.3.7** dan tidak akan bekerja di versi se
 
 :::note
 
-- Serupa dengan **DIALOG_STYLE_LIST**.
+Serupa dengan **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -191,11 +192,11 @@ Menampilkan:
 
 - **\t** menambah sebuah TAB (lebih banyak spasi).
 - **\n** membuat sebuah baris baru.
-- Pewarnaan akan diatur ulang (_reset_) setelah \n \t
+- Pewarnaan akan diatur ulang (_reset_) setelah **\n** **\t**
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_TABLIST, "Caption",
 "Deagle\t$5000\t100\n\
 {FF0000}Sawnoff\t{33AA33}$5000\t100\n\
@@ -205,11 +206,11 @@ Pistol\t$1000\t50",
 
 :::note
 
-- **inputtext** teks yang berisi nilai dari **listitem** yang dipilih pada kolom pertama, tanpa warna-warnanya.
+**inputtext** teks yang berisi nilai dari **listitem** yang dipilih pada _kolom pertama_, tanpa warna-warnanya.
 
 :::
 
-```c
+```pawn
 // memilih item pertama pada daftar dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Deagle' (size: 6)
 
@@ -227,7 +228,7 @@ Gaya ini telah ditambahkan di **SA-MP 0.3.7** dan tidak akan bekerja di versi se
 
 :::note
 
-- Serupa dengan **DIALOG_STYLE_LIST**.
+Serupa dengan **DIALOG_STYLE_LIST**.
 
 :::
 
@@ -239,11 +240,12 @@ Menampilkan:
 
 - **\t** menambah sebuah TAB (lebih banyak spasi).
 - **\n** membuat sebuah baris baru.
-- Pewarnaan akan diatur ulang setelah \n dan \t. **info** pada baris pertama berisi header.
+- Pewarnaan akan diatur ulang setelah **\n** dan **\t**.
+- **info** pada baris pertama berisi header.
 
 :::
 
-```c
+```pawn
 ShowPlayerDialog(playerid, ID_DIALOG_KAMU, DIALOG_STYLE_TABLIST_HEADERS, "Caption",
 "Header 1\tHeader 2\tHeader 3\n\
 Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
@@ -253,11 +255,11 @@ Item 1 Column 1\tItem 1 Column 2\tItem 1 Column 3\n\
 
 :::note
 
-- **inputtext** berisi teks dari **listitem** yang dipilih pada kolom pertama, tanpa warna-warnanya.
+**inputtext** berisi teks dari **listitem** yang dipilih pada _kolom pertama_, tanpa warna-warnanya.
 
 :::
 
-```c
+```pawn
 // memilih item pertama dari daftar dan menekan tombol kiri
 playerid = 0, dialogid = ID_DIALOG_KAMU, response = 1, listitem = 0, inputtext = 'Item 1 Column 1' (size: 15)
 

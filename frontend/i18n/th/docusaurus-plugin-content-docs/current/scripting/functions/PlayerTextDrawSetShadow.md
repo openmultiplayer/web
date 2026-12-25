@@ -17,18 +17,18 @@ Adds a shadow to the bottom-right side of the text in a player-textdraw. The sha
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. This means the player-textdraw doesn't exist.
+**0**: The function failed to execute. This means the player-textdraw doesn't exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new Text:MyTextDraw = CreatePlayerTextDraw(playerid, 100.0, 33.0, "Example Text");
 PlayerTextDrawSetShadow(playerid, MyTextDraw, 1);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

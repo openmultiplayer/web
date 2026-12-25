@@ -2,20 +2,20 @@
 title: OnFilterScriptInit
 sidebar_label: OnFilterScriptInit
 description: این کالبک زمانی فرا خوانده می‌شود که یک فیلتر اسکریپت initialize (لود) شود.
-tags: []
+tags: ["filterscript"]
 ---
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
 ## توضیحات
 
-این کالبک زمانی فرا خوانده می‌شود که یک فیلتر اسکریپت initialize (لود) شود. این فقط در داخل فیلتر اسکریپتی که شروع می‌شود فرا خوانده می‌شود.
+این کالبک زمانی فرا خوانده می‌شود که یک فیلتر اسکریپت **init**ialize (لود) شود. این فقط در داخل فیلتر اسکریپتی که شروع می‌شود فرا خوانده می‌شود.
 
 ## مثال ها
 
 </div>
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

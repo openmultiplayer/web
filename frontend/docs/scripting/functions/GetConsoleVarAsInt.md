@@ -2,7 +2,7 @@
 title: GetConsoleVarAsInt
 sidebar_label: GetConsoleVarAsInt
 description: Get the integer value of a console variable.
-tags: []
+tags: ["server", "console variable"]
 ---
 
 ## Description
@@ -19,12 +19,12 @@ The value of the specified console variable. 0 if the specified console variable
 
 ## Examples
 
-```c
+```pawn
 new serverPort = GetConsoleVarAsInt("network.port");
 printf("Server Port: %i", serverPort);
 ```
 
-## Notes
+## Good to know
 
 :::tip
 

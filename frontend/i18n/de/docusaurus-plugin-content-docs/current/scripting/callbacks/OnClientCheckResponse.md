@@ -2,7 +2,7 @@
 title: OnClientCheckResponse
 sidebar_label: OnClientCheckResponse
 description: Dieses Callback wird ausgeführt wenn ein SendClientCheck Request abgeschlossen ist.
-tags: []
+tags: ["player", "anti-cheat"]
 ---
 
 ## Beschreibung
@@ -22,7 +22,7 @@ Wird in Filterscripts immer zuerst aufgerufen.
 
 ## Beispiele
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     SendClientCheck(playerid, 0x48, 0, 0, 2);
@@ -31,7 +31,7 @@ public OnPlayerConnect(playerid)
 
 public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 {
-    if(actionid == 0x48) // or 72
+    if (actionid == 0x48) // or 72
     {
         print("WARNUNG: Der Spieler scheint keinen stanrdmäßigen Computer zu nutzen!");
         Kick(playerid);
@@ -40,7 +40,7 @@ public OnClientCheckResponse(playerid, actionid, memaddr, retndata)
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::warning
 

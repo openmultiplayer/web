@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # دام‌ها: تفاوت‌ها با C
 
 ---

@@ -19,7 +19,7 @@ Returns **true** if result set handle is valid and the last row is not reached y
 
 ## Examples
 
-```c
+```pawn
 // examples.inc
 
 // ...
@@ -51,7 +51,7 @@ Examples_ListNames(DB:dbConnectionHandle)
 }
 ```
 
-```c
+```pawn
 // mode.pwn
 
 // ...
@@ -102,7 +102,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

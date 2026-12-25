@@ -24,19 +24,17 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 // mashin player ro dar mokhtasat 0.0, 0.0, 3.0 ghrar bede (markaz SA)
 new vehicleid = GetPlayerVehicleID(playerid);
 SetVehiclePos(vehicleid, 0.0, 0.0, 3.0);
 ```
 
-## نکات
+## خوب است بدانید
 
 :::warning
 
-باگ شناخته شده:
-
-- یه ماشین خالی بعد از teleport شدن به هوا سقوط نمی‌کنه!
+**باگ شناخته شده:** یه ماشین خالی بعد از teleport شدن به هوا سقوط نمی‌کنه!
 
 :::
 

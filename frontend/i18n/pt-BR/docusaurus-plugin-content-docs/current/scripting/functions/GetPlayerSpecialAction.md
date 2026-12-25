@@ -8,7 +8,7 @@ tags: ["player"]
 
 ## Descrição
 
-Recupera a ação especial atual de um jogador.
+Recupera a [ação especial](../resources/specialactions) atual de um jogador.
 
 | Nome     | Descrição                                   |
 | -------- | ------------------------------------------- |
@@ -20,7 +20,7 @@ A ação especial do jogador (consulte: [Ações Especiais](../resources/special
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     // Banir jogadores se eles tiverem um jetpack

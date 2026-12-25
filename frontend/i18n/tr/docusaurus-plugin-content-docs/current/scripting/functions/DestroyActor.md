@@ -2,14 +2,14 @@
 title: DestroyActor
 sidebar_label: DestroyActor
 description: CreateActor ile oluşturulan aktörü silin.
-tags: []
+tags: ["actor"]
 ---
 
 <VersionWarnTR version='SA-MP 0.3.7' />
 
 ## Açıklama
 
-CreateActor ile oluşturulan aktörü silin.
+[CreateActor](CreateActor) ile oluşturulan aktörü silin.
 
 | Parametre | Açıklama                 |
 | --------- | ------------------------ |
@@ -17,13 +17,13 @@ CreateActor ile oluşturulan aktörü silin.
 
 ## Çalışınca Vereceği Sonuçlar
 
-1: Fonksiyon çalıştı ve aktör başarıyla silindi.
+**1**: Fonksiyon çalıştı ve aktör başarıyla silindi.
 
-0: Fonksiyon geçersiz aktör ID'si girildiği için çalışmadı.
+**0**: Fonksiyon geçersiz aktör ID'si girildiği için çalışmadı.
 
 ## Örnekler
 
-```c
+```pawn
 new MyActor;
 
 public OnFilterScriptInit()

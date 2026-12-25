@@ -21,7 +21,7 @@ Returns the seat number the NPC is entering, or -1 if not entering.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkenterveh", true))
@@ -92,7 +92,7 @@ public CheckNPCEnteringVehicle(playerid)
 | 3   | Back-right passenger         |
 | 4+  | Passenger seats (coach etc.) |
 
-## Notes
+## Good to know
 
 - Returns -1 if the NPC is not entering any vehicle
 - This information is only valid while the NPC is in the entering process

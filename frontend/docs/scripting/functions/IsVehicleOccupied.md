@@ -25,7 +25,7 @@ Check if a vehicle is occupied.
 
 ## Examples
 
-```c
+```pawn
 if (IsVehicleOccupied(vehicleid))
 {
     // Vehicle is occupied
@@ -35,7 +35,3 @@ else
     // Vehicle is not occupied
 }
 ```
-
-## Related Functions
-
-- [SetVehicleBeenOccupied](SetVehicleBeenOccupied): Sets the vehicle's occupancy.

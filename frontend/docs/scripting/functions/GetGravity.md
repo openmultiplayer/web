@@ -2,12 +2,12 @@
 title: GetGravity
 sidebar_label: GetGravity
 description: Get the currently global gravity.
-tags: []
+tags: ["world", "gravity"]
 ---
 
 ## Description
 
-Get the currently global gravity.
+Get the currently global [gravity](SetGravity).
 
 ## Returns
 
@@ -17,10 +17,10 @@ The current set gravity (as a float).
 
 **SA-MP server:**
 
-```c
+```pawn
 #include <a_samp>
 
-#if !defined GetGravity
+#if !defined GetGravity
     native Float:GetGravity();
 #endif
 
@@ -33,7 +33,7 @@ public OnGameModeInit()
 
 **open.mp server:**
 
-```c
+```pawn
 #include <open.mp>
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeInit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

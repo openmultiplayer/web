@@ -2,7 +2,7 @@
 title: OnRconCommand
 sidebar_label: OnRconCommand
 description: Acest callback este apelat atunci când o comandă este trimisă prin consola serverului, RCON la distanță sau prin comanda „/rcon” din joc.
-tags: []
+tags: ["rcon", "administration"]
 ---
 
 ## Descriere
@@ -15,11 +15,11 @@ Acest callback este apelat atunci când o comandă este trimisă prin consola se
 
 ## Returnări
 
-It is always called first in filterscripts so returning 1 there blocks gamemode from seeing it.
+It is always called first in filterscripts so returning **1** there blocks gamemode from seeing it.
 
 ## Exemple
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     printf("[RCON]: ați tastat „/rcon %s”!", cmd);
@@ -27,7 +27,7 @@ public OnRconCommand(cmd[])
 }
 ```
 
-```c
+```pawn
 public OnRconCommand(cmd[])
 {
     if (!strcmp(cmd, "hello", true))
@@ -40,14 +40,14 @@ public OnRconCommand(cmd[])
 }
 ```
 
-## Note
+## Bine de știut
 
 :::note
 
 - „/rcon” nu este inclus în „cmd” atunci când un jucător introduce o comandă.
 - Dacă utilizați funcția „printare” aici, aceasta va trimite un mesaj jucătorului care a tastat comanda în joc, precum și jurnalul.
 - Acest apel invers nu este apelat atunci când jucătorul nu este conectat ca administrator RCON.
-- Când jucătorul nu este conectat ca administrator RCON și folosește /rcon login, acest apel invers nu va fi apelat și OnRconLoginAttempt este apelat în schimb. Cu toate acestea, atunci când jucătorul este conectat ca administrator RCON, utilizarea acestei comenzi va apela acest apel invers.
+- Când jucătorul nu este conectat ca administrator RCON și folosește `/rcon login`, acest apel invers nu va fi apelat și [OnRconLoginAttempt](OnRconLoginAttempt) este apelat în schimb. Cu toate acestea, atunci când jucătorul este conectat ca administrator RCON, utilizarea acestei comenzi va apela acest apel invers.
 
 :::
 

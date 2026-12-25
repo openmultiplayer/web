@@ -25,7 +25,7 @@ A integridade do veículo é armazenada na variável referenciada, não no valor
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/repair", true) == 0)
@@ -48,11 +48,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
-## Notas
+## Bom saber
 
 :::note
 
-- A integridade total do veículo é 1000, porém valores mais altos são possíveis e aumentam a integridade do veículo. Para obter mais informações sobre valores de integridade, consulte [aqui](../resources/vehiclehealth).
+- A integridade total do veículo é **1000**, porém valores mais altos são possíveis e aumentam a integridade do veículo. Para obter mais informações sobre valores de integridade, consulte [aqui](../resources/vehiclehealth).
 - Um veículo pega fogo quando sua saúde está abaixo de 250. Ele explodirá alguns segundos depois.
 
 :::

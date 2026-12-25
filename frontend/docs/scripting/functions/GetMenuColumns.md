@@ -21,7 +21,7 @@ Returns the number of active columns.
 
 ## Examples
 
-```c
+```pawn
 new columns = GetMenuColumns(menuid);
 ```
 

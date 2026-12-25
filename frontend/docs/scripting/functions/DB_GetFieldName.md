@@ -22,7 +22,7 @@ Returns **true** if result set handle is valid, otherwise **false**.
 
 ## Examples
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -83,7 +83,7 @@ public OnGameModeExit()
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

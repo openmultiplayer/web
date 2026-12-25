@@ -11,7 +11,7 @@ Cette callback est appelée quand un filterscript est chargé. Elle n'est appel�
 
 ## Exemple
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

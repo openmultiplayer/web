@@ -12,7 +12,7 @@ Creates a 3D Text Label at a specific location in the world
 | Name               | Description                                                                    |
 | ------------------ | ------------------------------------------------------------------------------ |
 | const text[]       | The initial text string.                                                       |
-| colour             | The text Color, as an integer or hex in RGBA color format                      |
+| colour             | The text Color, as an integer or hex in **RGBA** color format                  |
 | Float:x            | X-Coordinate                                                                   |
 | Float:y            | Y-Coordinate                                                                   |
 | Float:z            | Z-Coordinate                                                                   |
@@ -27,7 +27,7 @@ The ID of the newly created 3D Text Label, or `INVALID_3DTEXT_ID` if the 3D Text
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     Create3DTextLabel("I'm at the coordinates:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
@@ -53,25 +53,25 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-drawDistance seems to be a lot smaller when spectating.
+`drawDistance` seems to be a lot smaller when spectating.
 
 :::
 
 :::tip
 
-- Use colour embedding for multiple colours in the text.
-- To remove the background use colour with transparency less than 0xFF.
+- Use [colour embedding](../resources/colorslist#color-embedding) for multiple colours in the text.
+- To remove the background use colour with [transparency](../resources/colorslist#alpha-values-transparency) less than 0xFF.
 
 :::
 
 :::warning
 
-- If text[] is empty, the server/clients next to the text might crash! (Fixed in open.mp)
-- If the virtualworld is set as -1 the text will not appear.
+- If `text[]` is empty, the server/clients next to the text might crash! (Fixed in open.mp)
+- If the `virtualWorld` is set as -1 the text will not appear.
 
 :::
 

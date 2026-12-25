@@ -1,3 +1,7 @@
+---
+tags: ["pawn", "language", "reference"]
+---
+
 # Operadores e expressões
 
 ---
@@ -23,7 +27,7 @@ por um ponto e vírgula é uma instrução.
 
 Listagem: exemplos de expressões
 
-```c
+```pawn
 
 v++
 f(a1, a2)

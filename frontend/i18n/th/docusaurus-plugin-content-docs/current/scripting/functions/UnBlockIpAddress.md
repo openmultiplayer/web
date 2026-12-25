@@ -2,7 +2,7 @@
 title: UnBlockIpAddress
 sidebar_label: UnBlockIpAddress
 description: Unblock an IP address that was previously blocked using BlockIpAddress.
-tags: []
+tags: ["administration", "ip address"]
 ---
 
 ## คำอธิบาย
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     UnBlockIpAddress("127.0.0.1");

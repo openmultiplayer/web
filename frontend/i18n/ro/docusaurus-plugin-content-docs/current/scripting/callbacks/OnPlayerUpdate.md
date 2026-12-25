@@ -15,15 +15,15 @@ Acest callback este apelat de fiecare dată când un client/jucător actualizeaz
 
 ## Returnări
 
-0 - Actualizarea de la acest player nu va fi replicată altor clienți.
+**0** - Actualizarea de la acest player nu va fi replicată altor clienți.
 
-1 - Indică faptul că această actualizare poate fi procesată normal și trimisă altor jucători.
+**1** - Indică faptul că această actualizare poate fi procesată normal și trimisă altor jucători.
 
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     nou iCurWeap = GetPlayerWeapon(playerid); // Returnează arma curentă a jucătorului
@@ -33,7 +33,7 @@ public OnPlayerUpdate(playerid)
         OnPlayerChangeWeapon(playerid, GetPVarInt(playerid, "iCurrentWeapon"), iCurWeap);
         SetPVarInt(playerid, "iCurrentWeapon", iCurWeap);//Actualizează variabila armă
     }
-    return 1; // Trimite această actualizare altor jucători.
+    return 1; // Trimite această actualizare altor jucători
 }
 
 stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
@@ -51,7 +51,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 }
 ```
 
-```c
+```pawn
 public OnPlayerUpdate(playerid)
 {
     nou Float:fHealth;
@@ -60,8 +60,8 @@ public OnPlayerUpdate(playerid)
 
     if (fHealth != GetPVarFloat(playerid, "faPlayerHealth"))
     {
-        // Sănătatea jucătorului s-a schimbat de la ultima actualizare -> server, așa că, evident, acesta este lucrul actualizat.
-        // Să facem verificări suplimentare să vedem dacă și-a pierdut sau a câștigat sănătatea, trișare anti-sănătate? ;)
+        // Sănătatea jucătorului s-a schimbat de la ultima actualizare -> server, așa că, evident, acesta este lucrul actualizat
+        // Să facem verificări suplimentare să vedem dacă și-a pierdut sau a câștigat sănătatea
 
         if (fHealth > GetPVarFloat(playerid, "faPlayerHealth"))
         {
@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 }
 ```
 
-## Note
+## Bine de știut
 
 <NoteNPCCallbacks />
 

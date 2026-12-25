@@ -2,7 +2,7 @@
 title: SetActorPos
 sidebar_label: SetActorPos
 description: Set the position of an actor.
-tags: []
+tags: ["actor"]
 ---
 
 :::warning
@@ -18,19 +18,19 @@ Set the position of an actor.
 | Name    | Description                                                          |
 | ------- | -------------------------------------------------------------------- |
 | actorid | The ID of the actor to set the position of. Returned by CreateActor. |
-| X       | The X coordinate to position the actor at.                           |
-| Y       | The Y coordinate to position the actor at.                           |
-| Z       | The Z coordinate to position the actor at.                           |
+| Float:X | The X coordinate to position the actor at.                           |
+| Float:Y | The Y coordinate to position the actor at.                           |
+| Float:Z | The Z coordinate to position the actor at.                           |
 
 ## ส่งคืน
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The actor specified does not exist.
+**0**: The function failed to execute. The actor specified does not exist.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new MyActor;
 
 public OnGameModeInit()
@@ -43,7 +43,7 @@ public OnGameModeInit()
 SetActorPos(MyActor, 1.0, 2.0, 3.0);
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

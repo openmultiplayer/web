@@ -25,7 +25,7 @@ tags: ["vehicle"]
 
 ## مثال‌ها
 
-```c
+```pawn
 if (IsVehicleOccupied(vehicleid))
 {
     // Vehicle is occupied
@@ -35,7 +35,3 @@ else
     // Vehicle is not occupied
 }
 ```
-
-## توابع مرتبط
-
-- [SetVehicleBeenOccupied](SetVehicleBeenOccupied): تنظیم وضعیت اشغال ماشین.

@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: Cette callback est appelée quand un joueur inflige des dégâts à un actor.
-tags: ["player"]
+tags: ["player", "actor"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
@@ -27,12 +27,12 @@ Cette callback est appelée quand un joueur inflige des dégâts à un actor.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new
       string[128],
-      attacker[MAX_PLAYER_NAME];
+      attacker[MAX_PLAYER_NAME],
       weaponname[24];
 
     GetPlayerName(playerid, attacker, sizeof (attacker));
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Astuce
+## Bon à savoir
 
 :::note
 

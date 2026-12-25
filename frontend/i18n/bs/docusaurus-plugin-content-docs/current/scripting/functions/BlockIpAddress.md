@@ -20,7 +20,7 @@ Ova funkcija ne vraća nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 public OnRconLoginAttempt(ip[], password[], success)
 {
     if (!success) // ako su isporučili lošu lozinku
@@ -31,11 +31,11 @@ public OnRconLoginAttempt(ip[], password[], success)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::tip
 
-Sa ovom funkcijom mogu se koristiti zamjenski znakovi, na primjer, blokiranjem IP-a '6.9 ._._' blokirat će se sve IP-ove gdje su prva dva okteta 6, odnosno 9. Bilo koji broj može biti umjesto zvjezdice.
+Sa ovom funkcijom mogu se koristiti zamjenski znakovi, na primjer, blokiranjem IP-a `6.9.*.*` blokirat će se sve IP-ove gdje su prva dva okteta **6**, odnosno **9**. Bilo koji broj može biti umjesto zvjezdice.
 
 :::
 

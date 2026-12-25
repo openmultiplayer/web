@@ -9,17 +9,17 @@ tags: ["timer"]
 
 Kills (stops) a running timer.
 
-| Name    | Description                                                       |
-| ------- | ----------------------------------------------------------------- |
-| timerid | The ID of the timer to kill (returned by SetTimer or SetTimerEx). |
+| Name    | Description                                                                                 |
+| ------- | ------------------------------------------------------------------------------------------- |
+| timerid | The ID of the timer to kill (returned by [SetTimer](SetTimer) or [SetTimerEx](SetTimerEx)). |
 
 ## Returns
 
-This function always returns 0.
+This function always returns **0**.
 
 ## Examples
 
-```c
+```pawn
 new gConnectTimer[MAX_PLAYERS] = {0, ...};
 
 public OnPlayerConnect(playerid)

@@ -2,7 +2,7 @@
 title: AddStaticPickup
 sidebar_label: AddStaticPickup
 description: Esta função adiciona um pickup 'fixo' no jogo.
-tags: []
+tags: ["pickup"]
 ---
 
 ## Descrição
@@ -20,13 +20,13 @@ Esta função adiciona um pickup 'fixo' no jogo. Esses pickups suportam armas, v
 
 ## Retorno
 
-1 se o pickup é criado com sucesso.
+**1** se o pickup é criado com sucesso.
 
-0 se falhar ao criar.
+**0** se falhar ao criar.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Cria um pickup para colete.
@@ -39,11 +39,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Esta função não retorna um pickup ID que você pode usar, por exemplo, em OnPlayerPickUpPickup. Use CreatePickup se desejar atribuir IDs.
+Esta função não retorna um pickup ID que você pode usar, por exemplo, em [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup). Use [CreatePickup](CreatePickup) se desejar atribuir IDs.
 
 :::
 

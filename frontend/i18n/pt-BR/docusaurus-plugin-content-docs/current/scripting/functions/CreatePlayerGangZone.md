@@ -25,7 +25,7 @@ O ID da gangzone de jogador criada, retorna **-1** se não foi criada
 
 ## Exemplos
 
-```c
+```pawn
 // Esta variável é usada para armazenar o id da gangzone
 // para que possamos usá-la em todo o script
 new gGangZoneID[MAX_PLAYERS];
@@ -50,7 +50,7 @@ public OnPlayerConnect(playerid)
              MinY
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 

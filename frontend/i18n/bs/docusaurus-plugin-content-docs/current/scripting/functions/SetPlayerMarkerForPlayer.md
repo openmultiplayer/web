@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Promijeni boju igračevog nametag-a i bljeskalice na radaru za drugog igrača.
+Promijeni boju igračevog **nametag-a** i **bljeskalice na radaru** za drugog igrača.
 
 | Ime          | Deskripcija                                                                  |
 | ------------ | ---------------------------------------------------------------------------- |
@@ -21,7 +21,7 @@ Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
 
 ## Primjeri
 
-```c
+```pawn
 // Postavi da igrač ID 42 vidi igrača ID 1 kao crveni marker (crvenu oznaku na mapi/radaru)
 SetPlayerMarkerForPlayer(42, 1, 0xFF0000FF);
 
@@ -37,7 +37,7 @@ SetPlayerMarkerForPlayer(42, 1, (GetPlayerColor(1) | 0x000000FF));
 
 ## Srodne Funkcije
 
-- [ShowPlayerMarkers](ShowPlayerMarkers): Odlučite hoće li server prikazivati ​​oznake na radaru.
+- [ShowPlayerMarkers](ShowPlayerMarkers): Odlučite hoće li server prikazivati oznake na radaru.
 - [LimitPlayerMarkerRadius](LimitPlayerMarkerRadius): Ograničite radijus markera/oznake igrača.
 - [SetPlayerColor](SetPlayerColor): Postavi boju igrača.
 - [ShowPlayerNameTagForPlayer](ShowPlayerNameTagForPlayer): Prikaži ili sakrij nametag za određenog igrača.

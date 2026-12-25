@@ -23,7 +23,7 @@ Returns the vehicle siren state.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/siren", true))

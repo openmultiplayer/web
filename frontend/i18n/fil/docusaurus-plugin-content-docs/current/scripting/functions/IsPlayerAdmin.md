@@ -2,7 +2,7 @@
 title: IsPlayerAdmin
 sidebar_label: IsPlayerAdmin
 description: Suriin kung ang isang manlalaro ay naka-log in bilang isang RCON admin.
-tags: ["administration"]
+tags: ["player", "rcon", "administration"]
 ---
 
 ## Description
@@ -15,13 +15,13 @@ Suriin kung ang isang manlalaro ay naka-log in bilang isang RCON admin.
 
 ## Returns
 
-1: Ang player ay isang RCON admin.
+**1**: Ang player ay isang RCON admin.
 
-0: Ang manlalaro ay HINDI isang RCON admin.
+**0**: Ang manlalaro ay HINDI isang RCON admin.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     if (IsPlayerAdmin(playerid))

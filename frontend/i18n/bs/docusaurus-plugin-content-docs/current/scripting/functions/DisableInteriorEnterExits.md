@@ -2,7 +2,7 @@
 title: DisableInteriorEnterExits
 sidebar_label: DisableInteriorEnterExits
 description: Onemogućite sve unutrašnje ulaze i izlaze u igri (žute strelice na vratima).
-tags: []
+tags: ["interior"]
 ---
 
 ## Deskripcija
@@ -11,7 +11,7 @@ Onemogućite sve unutrašnje ulaze i izlaze u igri (žute strelice na vratima).
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     DisableInteriorEnterExits();
@@ -19,7 +19,7 @@ public OnGameModeInit()
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

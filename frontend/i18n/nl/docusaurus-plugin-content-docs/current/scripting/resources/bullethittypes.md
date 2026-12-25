@@ -1,6 +1,7 @@
 ---
 title: "Kogel‑raakt‑types"
 sidebar_label: "Kogel‑raakt‑types"
+tags: ["weapon", "shooting"]
 ---
 
 :::info

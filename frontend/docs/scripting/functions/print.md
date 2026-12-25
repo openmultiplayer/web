@@ -42,7 +42,7 @@ Most systems also support the bright/bold versions of these colours. The followi
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     print("Gamemode started.");

@@ -2,6 +2,7 @@
 title: "HTTP-aanvraagmethoden"
 sidebar_label: "HTTP-aanvraagmethoden"
 description: Typen HTTP-aanvragen.
+tags: ["http"]
 ---
 
 :::note

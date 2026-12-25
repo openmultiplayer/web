@@ -9,20 +9,20 @@ tags: ["player", "menu"]
 
 Sakriva meni za igrača.
 
-| Ime      | Deskripcija                                                                          |
-| -------- | ------------------------------------------------------------------------------------ |
-| menuid   | ID menija za sakriti. Vraćen od CreateMenu i proslijeđen do OnPlayerSelectedMenuRow. |
-| playerid | ID igrača za kojeg će meni biti sakriven.                                            |
+| Ime      | Deskripcija                                                                                                                                |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| menuid   | ID menija za sakriti. Vraćen od [CreateMenu](CreateMenu) i proslijeđen do [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow). |
+| playerid | ID igrača za kojeg će meni biti sakriven.                                                                                                  |
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena.
+**0**: Funkcija neuspješno izvršena.
 
 ## Primjeri
 
-```c
+```pawn
 if (strcmp(cmdtext, "/menuhide", true) == 0)
 {
     new Menu: myMenu = GetPlayerMenu(playerid);
@@ -31,7 +31,7 @@ if (strcmp(cmdtext, "/menuhide", true) == 0)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 

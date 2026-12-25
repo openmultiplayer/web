@@ -28,7 +28,7 @@ The vehicle's rotation is stored in the specified variables.
 
 ## Examples
 
-```c
+```pawn
 new
     Float:x,
     Float:y,
@@ -37,11 +37,11 @@ new
 GetVehicleRotation(vehicleid, x, y, z);
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-There is no 'set' variation of this function; you can not SET a vehicle's rotation (apart from the Z angle)
+There is no 'set' variation of this function; you can not SET a vehicle's rotation (apart from the [Z angle](SetVehicleZAngle))
 
 :::
 

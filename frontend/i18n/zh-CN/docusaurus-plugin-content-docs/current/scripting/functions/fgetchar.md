@@ -2,7 +2,7 @@
 title: fgetchar
 sidebar_label: fgetchar
 description: 从文件中读取单个字符。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
@@ -21,7 +21,7 @@ tags: ["文件管理"]
 
 ## 示例
 
-```c
+```pawn
 // 以"只读"模式打开"file.txt"
 new File:handle = fopen("file.txt", io_read);
 
@@ -32,7 +32,7 @@ new g_char;
 if (handle)
 {
     // 读取所有字符（忽略UTF-8编码）
-    while((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, 0, false)) != EOF)
     {
         // 输出字符
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -48,11 +48,11 @@ else
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-使用无效句柄将导致服务器崩溃！请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取有效句柄。
+使用**无效句柄**将导致服务器崩溃！请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取**有效句柄**。
 
 :::
 
@@ -64,18 +64,18 @@ else
 - [fremove](fremove): 删除文件
 - [fwrite](fwrite): 写入文件
 - [fread](fread): 读取文件
-- [fputchar](fputchar): 向文件写入字符
-- [fblockwrite](fblockwrite): 向文件写入数据块
-- [fblockread](fblockread): 从文件读取数据块
-- [fseek](fseek): 跳转至文件指定位置
+- [fputchar](fputchar): 写入单个字符
+- [fblockwrite](fblockwrite): 写入数据块
+- [fblockread](fblockread): 读取数据块
+- [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
 - [fmatch](fmatch): 检查文件名模式匹配
 - [ftell](ftell): 获取当前文件位置
-- [fflush](fflush): 将文件刷入磁盘（确保所有写入完成）
-- [fstat](fstat): 返回文件大小和时间戳
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
-- [filecrc](filecrc): 返回文件的 32 位 CRC 值
+- [filecrc](filecrc): 计算 CRC32 校验值
 - [fattrib](fattrib): 设置文件属性
 - [fcreatedir](fcreatedir): 创建目录

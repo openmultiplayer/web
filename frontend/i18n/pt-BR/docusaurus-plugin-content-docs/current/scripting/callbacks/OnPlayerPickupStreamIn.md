@@ -22,7 +22,7 @@ Ele é sempre chamado primeiro no modo de jogo.
 
 ## Exemplos
 
-```c
+```pawn
 new g_PlayerPickupHealth[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

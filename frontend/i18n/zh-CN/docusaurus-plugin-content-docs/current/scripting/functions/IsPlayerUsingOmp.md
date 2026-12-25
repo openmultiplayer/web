@@ -2,10 +2,10 @@
 title: IsPlayerUsingOmp
 sidebar_label: IsPlayerUsingOmp
 description: 检测玩家是否使用open.mp启动器。
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp 1.4.0.2779' />
+<VersionWarn version='omp 1.4.0.2779' />
 
 ## 描述
 
@@ -21,11 +21,11 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerConnect(playerid)
 {
     // 玩家正在使用open.mp启动器
-    if(IsPlayerUsingOmp(playerid))
+    if (IsPlayerUsingOmp(playerid))
     {
         SendClientMessage(playerid, -1, "你正在使用open.mp启动器。");
     }

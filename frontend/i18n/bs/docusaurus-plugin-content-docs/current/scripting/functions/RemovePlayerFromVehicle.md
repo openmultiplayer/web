@@ -15,13 +15,13 @@ Uklanja/izbacuje igrača iz njihovog vozila.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
+**0**: Funkcija neuspješno izvršena. Ovo znači da igrač nije konektovan.
 
 ## Primjeri
 
-```c
+```pawn
 // Primjer - Igrači mogu da voze vozila samo ako imaju score 10.
 public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstate)
 {
@@ -33,12 +33,12 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
 - Izlazna animacija nije sinhronizirana za druge igrače.
-- Ova funkcija neće raditi kada se koristi u OnPlayerEnterVehicle, jer igrač nije u vozilu kad se pozove povratni poziv. Umjesto toga koristite OnPlayerStateChange (pogledajte primjer dolje).
+- Ova funkcija neće raditi kada se koristi u [OnPlayerEnterVehicle](../callbacks/OnPlayerEnterVehicle), jer igrač nije u vozilu kad se pozove povratni poziv. Umjesto toga koristite [OnPlayerStateChange](../callbacks/OnPlayerStateChange) (pogledajte primjer dolje).
 - Igrač se ne uklanja ako je u RC vozilu.
 
 :::

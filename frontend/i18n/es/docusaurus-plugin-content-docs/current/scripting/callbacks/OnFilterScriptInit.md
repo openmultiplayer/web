@@ -1,7 +1,7 @@
 ---
 title: OnFilterScriptInit
 description: Este callback se llama cuando un filterscript es inicializado (cargado).
-tags: []
+tags: ["filterscript"]
 ---
 
 ## Descripción
@@ -10,7 +10,7 @@ Este callback se llama cuando un filterscript es inicializado (cargado). Solo se
 
 ## Ejemplos
 
-```c
+```pawn
 public OnFilterScriptInit()
 {
     print("\n--------------------------------------");

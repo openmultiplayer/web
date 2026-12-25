@@ -2,6 +2,7 @@
 title: "جبران تأخیر"
 sidebar_label: "جبران تأخیر"
 description: توضیح lag compensation.
+tags: ["server", "configuration", "lag compensation"]
 ---
 
 جبران تأخیر برای گلوله‌های شلیک شده به طور پیش‌فرض در سرورهای SA-MP فعال است.

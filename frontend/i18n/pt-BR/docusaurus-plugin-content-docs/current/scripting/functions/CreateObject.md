@@ -2,23 +2,23 @@
 title: CreateObject
 sidebar_label: CreateObject
 description: Cria um objeto em coordenadas especificadas no mundo do jogo.
-tags: []
+tags: ["object"]
 ---
 
 ## Descrição
 
 Cria um objeto em coordenadas especificadas no mundo do jogo.
 
-| Nome               | Descrição                                                                                                                                                                                |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| modelid            | O modelo do objeto.                                                                                                                                                                      |
-| Float:X            | A coordenada X para criar o objeto.                                                                                                                                                      |
-| Float:Y            | A coordenada Y para criar o objeto.                                                                                                                                                      |
-| Float:Z            | A coordenada Z para criar o objeto.                                                                                                                                                      |
-| Float:rX           | A rotação X para criar o objeto.                                                                                                                                                         |
-| Float:rY           | A rotação Y para criar o objeto.                                                                                                                                                         |
-| Float:rZ           | A rotação Z para criar o objeto.                                                                                                                                                         |
-| Float:DrawDistance | (Opcional) A distância de renderização do objeto no mapa. 0.0 fará com que os objetos sejam renderizados em suas distâncias padrão. Utilizável desde 0.3b. Limitado a 300 antes de 0.3x. |
+| Nome               | Descrição                                                                                                                                                                                        |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| modelid            | O [modelo do objeto](https://models.open.mp/?cat=objects).                                                                                                                                       |
+| Float:X            | A coordenada X para criar o objeto.                                                                                                                                                              |
+| Float:Y            | A coordenada Y para criar o objeto.                                                                                                                                                              |
+| Float:Z            | A coordenada Z para criar o objeto.                                                                                                                                                              |
+| Float:rX           | A rotação X para criar o objeto.                                                                                                                                                                 |
+| Float:rY           | A rotação Y para criar o objeto.                                                                                                                                                                 |
+| Float:rZ           | A rotação Z para criar o objeto.                                                                                                                                                                 |
+| Float:DrawDistance | (Opcional) A distância de renderização do objeto no mapa. 0.0 fará com que os objetos sejam renderizados em suas distâncias padrão. **Utilizável desde 0.3b.** Limitado a **300** antes de 0.3x. |
 
 ## Retornos
 
@@ -26,7 +26,7 @@ O ID do objeto que foi criado.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     CreateObject(2587, 2001.195679, 1547.113892, 14.283400, 0.0, 0.0, 96.0); // O objeto será renderizado em sua distância padrão.
@@ -35,11 +35,11 @@ public OnGameModeInit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::note
 
-Há um limite de 1000 objetos (MAX_OBJECTS). Para contornar esse limite, você pode usar um streamer.
+Há um limite de 1000 objetos ([MAX_OBJECTS](../resources/limits)). Para contornar esse limite, você pode usar um [streamer](https://github.com/samp-incognito/samp-streamer-plugin).
 
 :::
 

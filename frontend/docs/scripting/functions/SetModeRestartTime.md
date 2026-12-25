@@ -2,7 +2,7 @@
 title: SetModeRestartTime
 sidebar_label: SetModeRestartTime
 description: Sets the delay between loading main scripts, in seconds.
-tags: []
+tags: ["gamemode", "server"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -25,7 +25,7 @@ Sets the delay between loading main scripts, in seconds.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/restart", true))
@@ -43,7 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 

@@ -20,11 +20,11 @@ Extraia um intervalo de caracteres de uma string.
 
 ## Retornos
 
-O número de caracteres armazenados em dest[]
+O número de caracteres armazenados em `dest[]`
 
 ## Exemplos
 
-```c
+```pawn
 new string[6];
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); // string contém "HELLO"
 ```

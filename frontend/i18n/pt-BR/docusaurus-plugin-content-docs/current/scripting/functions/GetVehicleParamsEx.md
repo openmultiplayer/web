@@ -27,17 +27,17 @@ Obtém os parâmetros de um veículo.
 
 **false** - falha (veículo inválido ID).
 
-Os parâmetros do veículo são armazenados nas variáveis ​​referenciadas, não no valor de retorno.
+Os parâmetros do veículo são armazenados nas variáveis referenciadas, não no valor de retorno.
 
 ## Exemplos
 
-```c
+```pawn
 new
 	engine, lights, alarm, doors, bonnet, boot, objective;
 GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, objective);
 // Isso faria com que todas as variáveis acima recebessem o status de seus respectivos itens.
 ```
-## Notas
+## Bom saber
 
 :::note
 

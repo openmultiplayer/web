@@ -16,13 +16,13 @@ Allows players to edit a player-object (position and rotation) with a GUI and th
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. Player or object not valid.
+**0**: The function failed to execute. Player or object not valid.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new object[MAX_PLAYERS];
 public OnPlayerSpawn(playerid)
 {
@@ -41,11 +41,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-You can move the camera while editing by pressing and holding the spacebar (or W in vehicle) and moving your mouse.
+You can move the camera while editing by pressing and holding the **spacebar** (or **W** in vehicle) and moving your mouse.
 
 :::
 

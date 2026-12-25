@@ -2,12 +2,12 @@
 title: AddPlayerClass
 sidebar_label: AddPlayerClass
 description: Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Beschreibung
 
-Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu. Klassen ermöglichen dem Spieler mit einem Skin ihrer Wahl zu spawnen.
+Fügt eine Klasse zur Klassen-Auswahl (class-selection) hinzu. Klassen ermöglichen dem Spieler mit einem Skin ihrer Wahl zu spawnen.
 
 | Name          | Beschreibung                                 |
 | ------------- | -------------------------------------------- |
@@ -25,13 +25,13 @@ Fügt eine Klasse zur Klassen-Auswahl(class-selection) hinzu. Klassen ermöglich
 
 ## Rückgabe(return value)
 
-Die ID der Klasse die erstellt wurde.
+Die **ID der Klasse** die erstellt wurde.
 
-319 wenn das Class-Limit (320) erreicht ist. Höchstmögliche Class ID: 319.
+**319** wenn das Class-Limit (320) erreicht ist. Höchstmögliche Class ID: 319.
 
 ## Beispiele
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Spieler können entweder mit dem CJ Skin (0) oder The Truth skin (1) spawnen.
@@ -41,7 +41,7 @@ public OnGameModeInit()
 }
 ```
 
-## Anmerkungen
+## Gut zu wissen
 
 :::note
 

@@ -22,7 +22,7 @@ ID kreiranog textdraw-a.
 
 ## Primjeri
 
-```c
+```pawn
 // Ova varijabla je korištena da bi smo sačuvali ID textdraw-a
 // kako bismo ga mogli koristiti kroz skriptu
 new PlayerText:welcomeText[MAX_PLAYERS];
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 

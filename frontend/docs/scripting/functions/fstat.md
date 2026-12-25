@@ -27,7 +27,7 @@ Return the size and the timestamp of a file.
 
 ## Examples
 
-```c
+```pawn
 new
     size,
     timestamp,

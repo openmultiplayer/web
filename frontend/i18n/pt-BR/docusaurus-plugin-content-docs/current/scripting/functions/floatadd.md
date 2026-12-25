@@ -1,27 +1,27 @@
 ---
 title: floatadd
 sidebar_label: floatadd
-description: "Adiciona dois carros alegóricos juntos."
+description: "Soma dois floats."
 tags: ["math", "floating-point"]
 ---
 
 
 ## Descrição
 
-Adiciona dois carros alegóricos juntos. Esta função é redundante porque o operador padrão (+) faz a mesma coisa.
+Soma dois floats. Esta função é redundante porque o operador padrão (+) faz a mesma coisa.
 
 | Nome | Descrição |
 | ------------- | ------------- |
-| Float:Number1 | Primeiro flutuar.  |
-| Float:Number2 | Segundo flutuador. |
+| Float:Number1 | Primeiro float.  |
+| Float:Number2 | Segundo float. |
 
 ## Retornos
 
-A soma dos dois carros alegóricos fornecidos.
+A soma dos dois floats fornecidos.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 2, Float:Number2 = 3; // Declara dois floats, Number1 (2) e Number2 (3)
@@ -32,6 +32,6 @@ public OnGameModeInit()
 ```
 ## Funções Relacionadas
 
-- [floatsub](floatsub): Subtrai dois carros alegóricos.
-- [floatmul](floatmul): Multiplica dois carros alegóricos.
+- [floatsub](floatsub): Subtrai dois floats.
+- [floatmul](floatmul): Multiplica dois floats.
 - [floatdiv](floatdiv): Divide um float por outro.

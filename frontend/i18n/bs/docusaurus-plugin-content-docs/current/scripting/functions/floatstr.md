@@ -2,7 +2,7 @@
 title: floatstr
 sidebar_label: floatstr
 description: Konvertuje string u float.
-tags: []
+tags: ["string", "floating-point"]
 ---
 
 ## Deskripcija
@@ -19,7 +19,7 @@ Zatraženu float vrijednost.
 
 ## Primjeri
 
-```c
+```pawn
 new before[4] = "6.9"; // STRING koji sadrži FLOAT.
 SetPlayerPos(playerid, 0, 0, floatstr(before));
 ```

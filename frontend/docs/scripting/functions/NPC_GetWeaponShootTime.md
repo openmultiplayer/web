@@ -22,7 +22,7 @@ Returns the shoot time in milliseconds for the specified weapon.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkweaponshoottime", true))
@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Shoot time affects the delay between shots
 - Lower values mean faster firing rate

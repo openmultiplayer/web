@@ -2,6 +2,7 @@
 title: Contributing
 sidebar_label: Contributing
 description: Wie du bei der Dokumentation des SA-MP Wiki und open.mp mithelfen kannst.
+tags: ["contributing", "documentation"]
 ---
 
 Jeder kann bei dieser Dokumentation mithelfen! Alles was du benötigst ist ein [GitHub](https://github.com) account und etwas Freizeit. Du musst dich nicht einmal mit Git auskennen. Alles lässt sich im Webinterface bearbeiten!

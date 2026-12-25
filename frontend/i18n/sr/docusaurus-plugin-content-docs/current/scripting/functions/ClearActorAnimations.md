@@ -23,7 +23,7 @@ tags: ["actor"]
 
 ## Примери
 
-```c
+```pawn
 new gMyActor;
 
 public OnGameModeInit()

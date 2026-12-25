@@ -21,7 +21,7 @@ Returns `true` if the NPC is moving, `false` otherwise.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkmoving", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns true when the NPC is walking, running, or driving to a destination
 - Returns false when the NPC reaches its destination or is stopped

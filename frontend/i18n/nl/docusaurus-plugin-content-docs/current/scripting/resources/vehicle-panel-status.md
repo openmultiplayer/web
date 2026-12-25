@@ -2,6 +2,7 @@
 title: "Voertuig panelstatus"
 sidebar_label: "Voertuig panelstatus"
 description: Definities voor panelstatus.
+tags: ["vehicle", "damage"]
 ---
 
 :::note

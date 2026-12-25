@@ -2,14 +2,14 @@
 title: TogglePlayerWidescreen
 sidebar_label: TogglePlayerWidescreen
 description: 切换玩家的宽屏显示模式
-tags: ["玩家"]
+tags: ["player"]
 ---
 
-<VersionWarnZH_CN version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-动态切换玩家的宽屏显示状态，控制游戏画面比例。
+切换玩家的宽屏显示状态。
 
 | 参数      | 说明                                            |
 | --------- | ----------------------------------------------- |
@@ -24,7 +24,7 @@ tags: ["玩家"]
 
 ## 示例代码
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/widescreen", true))

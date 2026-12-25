@@ -19,12 +19,12 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 // Set the time to 12 o'clock (noon)
 SetWorldTime(12);
 ```
 
-## Notes
+## Good to know
 
 :::note
 

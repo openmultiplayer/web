@@ -21,7 +21,7 @@ Returns the object ID, or `INVALID_OBJECT_ID` if not surfing on an object.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checksurfingobject", true))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Returns INVALID_OBJECT_ID if the NPC is not surfing on any object
 

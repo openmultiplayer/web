@@ -7,7 +7,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## توضیحات
 
-رنگ جعبه یک textdraw (PlayerTextDrawUseBox) رو تنظیم می‌کنه.
+رنگ جعبه یک textdraw ([PlayerTextDrawUseBox](PlayerTextDrawUseBox)) رو تنظیم می‌کنه.
 
 | نام               | توضیحات                                                   |
 | ----------------- | --------------------------------------------------------- |
@@ -21,7 +21,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)

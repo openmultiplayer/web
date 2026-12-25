@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## Deskripcija
 
-Kreira textdraw. Textdraw-ovi su, kako samo ime implicira, tekst (uglavnom - ovdje također mogu biti boxovi, sprite-ovi i pregledi modela (skinovi/vozila/oružja/objekti) koji je iscrtan na igračevom zaslonu. Pogledaj ovu stranicu za opsežne informacije o textdraw-ovima.
+Kreira textdraw. Textdraw-ovi su, kako samo ime implicira, tekst (uglavnom - ovdje također mogu biti boxovi, sprite-ovi i pregledi modela (skinovi/vozila/oružja/objekti) koji je iscrtan na igračevom zaslonu. Pogledaj **ovu stranicu** za opsežne informacije o textdraw-ovima.
 
 | Ime     | Deskripcija                                         |
 | ------- | --------------------------------------------------- |
@@ -21,7 +21,7 @@ ID kreiranog textdraw-a. Textdraw IDs start at 0.
 
 ## Primjeri
 
-```c
+```pawn
 // ova varijabla je korištena za pohraniti ID textdrawa
 // kako bismo ga mogli koristiti kroz skriptu
 new Text:gMyTextdraw;
@@ -30,7 +30,7 @@ public OnGameModeInit()
 {
     // Ova linija nam korisit kako bismo kreirali textdraw
     // Zabilješka: Ovo kreira textdraw bez ikakvog formatiranja.
-    gMyTextdraw = TextDrawCreate(240.0,580.0,"Dobrodosli na moj SA-MP server");
+    gMyTextdraw = TextDrawCreate(240.0, 580.0, "Dobrodosli na moj SA-MP server");
     return 1;
 }
 
@@ -41,12 +41,12 @@ public OnPlayerConnect(playerid)
 }
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-- X, Y kordinata je gornja lijeva kordinata za područje textdrawa na osnovu 640x480 "platna" (bez obzira na razlučivost zaslona). Ako planirate koristiti TextDrawAlignment s poravnanjem 3 (desno), kordinata x, Y je gornja desna kordinata za crtanje teksta.
-- Ova funkcija samo KREIRA izvlačenje teksta, za prikaz morate koristiti TextDrawShowForPlayer ili TextDrawShowForAll.
+- `x`, `y` kordinata je gornja lijeva kordinata za područje textdrawa na osnovu 640x480 "platna" (bez obzira na razlučivost zaslona). Ako planirate koristiti TextDrawAlignment s poravnanjem 3 (desno), kordinata `x`, `y` je gornja desna kordinata za crtanje teksta.
+- Ova funkcija samo KREIRA izvlačenje teksta, za prikaz morate koristiti [TextDrawShowForPlayer](TextDrawShowForPlayer) ili [TextDrawShowForAll](TextDrawShowForAll).
 
 :::
 

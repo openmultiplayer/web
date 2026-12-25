@@ -2,16 +2,16 @@
 title: AllowInteriorWeapons
 sidebar_label: AllowInteriorWeapons
 description: Przełącza możliwość używania broni we wnętrzach.
-tags: []
+tags: ["weapon", "interior"]
 ---
 
 ## Opis
 
 Przełącza możliwość używania broni we wnętrzach.
 
-| Nazwa | Opis                                                                         |
-| ----- | ---------------------------------------------------------------------------- |
-| allow | 1 - włącza bronie we wnętrzach (domyślnie), 0 - wyłącza bronie we wnętrzach. |
+| Nazwa | Opis                                                                                 |
+| ----- | ------------------------------------------------------------------------------------ |
+| allow | **1** - włącza bronie we wnętrzach (domyślnie), **0** - wyłącza bronie we wnętrzach. |
 
 ## Zwracane wartości
 
@@ -19,7 +19,7 @@ Ta funkcja nie zwraca żadnych konkretnych wartości.
 
 ## Przykłady
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // To zezwoli na bronie we wnętrzach.
@@ -28,7 +28,7 @@ public OnGameModeInit()
 }
 ```
 
-## Uwagi
+## Warto wiedzieć
 
 :::warning
 

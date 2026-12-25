@@ -2,9 +2,10 @@
 title: Sistema de Varibles de Jugador
 sidebar_label: Sistema de Varibles de Jugador
 description: El sistema de variables de jugador (abreviado, PVar) es una nueva forma de crear variables de jugador en un método eficiente creado dinámicamente de forma global.
+tags: ["tutorial", "player variable", "pvar"]
 ---
 
-El sistema de variables de jugador (abreviado, PVar) es una nueva forma de crear variables de jugador en un método eficiente creado dinámicamente de forma global, lo que significa que se pueden utilizar en el gamemode y en los filterscripts al mismo tiempo.
+El **sistema de variables de jugador** (abreviado, **PVar**) es una nueva forma de crear variables de jugador en un método eficiente creado dinámicamente de forma global, lo que significa que se pueden utilizar en el gamemode y en los filterscripts al mismo tiempo.
 
 Son similiares a [SVars](servervariablesystem), pero son por jugador. Ver los 2 últimos posts en este hilo para leer sobre la diferencia entre propiedades de pawn y PVars.
 
@@ -44,7 +45,7 @@ Las funciones para establecer y obtener las variables de jugador son:
 - [GetPVarFloat](../scripting/functions/GetPVarFloat): Obtiene una variable de tipo float de una variable de jugador.
 - [DeletePVar](../scripting/functions/DeletePVar): Elimina una variable de jugador.
 
-```c
+```pawn
 #define PLAYER_VARTYPE_NONE   (0)
 #define PLAYER_VARTYPE_INT    (1)
 #define PLAYER_VARTYPE_STRING (2)

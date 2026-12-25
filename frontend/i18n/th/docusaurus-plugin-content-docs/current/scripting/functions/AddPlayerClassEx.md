@@ -2,7 +2,7 @@
 title: AddPlayerClassEx
 sidebar_label: AddPlayerClassEx
 description: This function is exactly the same as the AddPlayerClass function, with the addition of a team parameter.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## คำอธิบาย
@@ -26,13 +26,13 @@ This function is exactly the same as the AddPlayerClass function, with the addit
 
 ## ส่งคืน
 
-The ID of the class which was just added.
+The **ID of the class** which was just added.
 
-319 if the class limit (320) was reached. The highest possible class ID is 319.
+**319** if the class limit (320) was reached. The highest possible class ID is 319.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Players can spawn as either:
@@ -44,7 +44,7 @@ public OnGameModeInit()
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::note
 

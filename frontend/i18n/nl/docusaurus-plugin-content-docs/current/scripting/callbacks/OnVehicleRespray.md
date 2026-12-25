@@ -18,11 +18,11 @@ Deze callback wordt aangeroepen wanneer een speler een modshop verlaat, zelfs al
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in gamemode; return 0 blokkeert ook andere filterscripts.
+Wordt altijd als eerste aangeroepen in gamemode; return **0** blokkeert ook andere filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnVehicleRespray(playerid, vehicleid, color1, color2)
 {
     new string[48];
@@ -32,11 +32,12 @@ public OnVehicleRespray(playerid, vehicleid, color1, color2)
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
-Deze callback wordt niet aangeroepen door ChangeVehicleColor. Misleidend genoeg wordt deze callback niet aangeroepen voor pay 'n' spray (alleen modshops).
+- Deze callback wordt niet aangeroepen door ChangeVehicleColor.
+- Misleidend genoeg wordt deze callback niet aangeroepen voor pay 'n' spray (alleen modshops).
 
 Fix hier: http://pastebin.com/G81da7N1
 
@@ -44,7 +45,7 @@ Fix hier: http://pastebin.com/G81da7N1
 
 :::warning
 
-Bekende Bug(s): Het bekijken van een component in een modshop kan deze callback aanroepen.
+**Bekende Bug(s):** Het bekijken van een component in een modshop kan deze callback aanroepen.
 
 :::
 

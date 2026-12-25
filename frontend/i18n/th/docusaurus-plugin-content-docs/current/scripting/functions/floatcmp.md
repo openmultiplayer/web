@@ -2,17 +2,17 @@
 title: floatcmp
 sidebar_label: floatcmp
 description: floatcmp can be used to compare float values to each other, to validate the comparison.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## คำอธิบาย
 
 floatcmp can be used to compare float values to each other, to validate the comparison.
 
-| Name  | Description                        |
-| ----- | ---------------------------------- |
-| oper1 | The first float value to compare.  |
-| oper2 | The second float value to compare. |
+| Name        | Description                        |
+| ----------- | ---------------------------------- |
+| Float:oper1 | The first float value to compare.  |
+| Float:oper2 | The second float value to compare. |
 
 ## ส่งคืน
 
@@ -20,7 +20,7 @@ floatcmp can be used to compare float values to each other, to validate the comp
 
 ## ตัวอย่าง
 
-```c
+```pawn
 floatcmp(2.0, 2.0); // Returns 0 because they match.
 floatcmp(1.0, 2.0) // Returns -1 because the second value is bigger.
 floatcmp(2.0, 1.0) // Returns 1 because the first value is bigger.

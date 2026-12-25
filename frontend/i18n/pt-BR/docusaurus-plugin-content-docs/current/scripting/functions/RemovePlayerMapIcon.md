@@ -8,12 +8,12 @@ tags: ["player"]
 
 ## Descrição
 
-Remove um ícone de mapa definido anteriormente para um jogador usando SetPlayerMapIcon.
+Remove um ícone de mapa definido anteriormente para um jogador usando [SetPlayerMapIcon](SetPlayerMapIcon).
 
-| Nome     | Descrição                                                                     |
-| -------- | ----------------------------------------------------------------------------- |
-| playerid | O ID do jogador cujo ícone será removido.                                     |
-| iconid   | O ID do ícone a ser removido. Este é o segundo parâmetro de SetPlayerMapIcon. |
+| Nome     | Descrição                                                                                         |
+| -------- | ------------------------------------------------------------------------------------------------- |
+| playerid | O ID do jogador cujo ícone será removido.                                                         |
+| iconid   | O ID do ícone a ser removido. Este é o segundo parâmetro de [SetPlayerMapIcon](SetPlayerMapIcon). |
 
 ## Retornos
 
@@ -23,7 +23,7 @@ Remove um ícone de mapa definido anteriormente para um jogador usando SetPlayer
 
 ## Exemplos
 
-```c
+```pawn
 SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0);
 
 // Mais tarde

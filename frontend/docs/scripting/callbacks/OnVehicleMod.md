@@ -17,13 +17,13 @@ This callback is called when a vehicle is modded.
 
 ## Returns
 
-Return 0 to desync the mod from propagating.
+Return **0** to desync the mod from propagating.
 
 It is always called first in gamemode so returning 0 there also blocks other filterscripts from processing it.
 
 ## Examples
 
-```c
+```pawn
 public OnVehicleMod(playerid, vehicleid, componentid)
 {
     printf("Vehicle %d was modded by ID %d with the componentid %d", vehicleid, playerid, componentid);
@@ -38,11 +38,11 @@ public OnVehicleMod(playerid, vehicleid, componentid)
 }
 ```
 
-## Notes
+## Good to know
 
 :::note
 
-This callback is NOT called by AddVehicleComponent.
+This callback is NOT called by [AddVehicleComponent](../functions/AddVehicleComponent).
 
 :::
 

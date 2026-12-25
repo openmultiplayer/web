@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-This function returns a player's score as it was set using SetPlayerScore
+This function returns a player's score as it was set using [SetPlayerScore](SetPlayerScore).
 
 | Name     | Description                     |
 | -------- | ------------------------------- |
@@ -19,8 +19,8 @@ The player's score.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
     if (!strcmp(cmdtext, "/score", true))
     {

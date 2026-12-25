@@ -16,11 +16,11 @@ Deze callback wordt aangeroepen wanneer een speler een bericht verstuurt in de c
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in filterscripts, dus return 0 blokkeert andere scripts om het te verwerken.
+Wordt altijd als eerste aangeroepen in filterscripts, dus return **0** blokkeert andere scripts om het te verwerken.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerText(playerid, text[])
 {
     new string[144];
@@ -33,7 +33,7 @@ public OnPlayerText(playerid, text[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 <NoteNPCCallbacks />
 

@@ -22,7 +22,7 @@ Check if a player has an object attached in the specified index (slot).
 
 ## Examples
 
-```c
+```pawn
 stock CountAttachedObjects(playerid)
 {
     new count;

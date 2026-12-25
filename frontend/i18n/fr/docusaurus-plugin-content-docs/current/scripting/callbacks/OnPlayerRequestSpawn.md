@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Appelée lorsqu'un joueur clique sur le bouton "spawn" lors de la sélection de classe.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Paramètres
@@ -19,7 +19,7 @@ Retourner **0** dans cette callback empêchera le joueur d'apparaître.
 
 ## Exemple
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,13 +31,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Astuces
+## Bon à savoir
 
 <NoteNPCCallbacks />
 
 :::tip
 
-Pour éviter que les joueurs spawn avec une certaine classe, la classe dernièrement vue doit être sauvegardée dans une variable dans OnPlayerRequestClass.
+Pour éviter que les joueurs spawn avec une certaine classe, la classe dernièrement vue doit être sauvegardée dans une variable dans [OnPlayerRequestClass](OnPlayerRequestClass).
 
 :::
 

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Ni-rereturn ng function na ito ang score ng isang player gaya ng pagkakatakda nito gamit ang SetPlayerScore.
+Ni-rereturn ng function na ito ang score ng isang player gaya ng pagkakatakda nito gamit ang [SetPlayerScore](SetPlayerScore).
 
 | Name     | Description                     |
 | -------- | ------------------------------- |
@@ -19,10 +19,10 @@ Ang score ng player.
 
 ## Examples
 
-```c
-public OnPlayerCommandText(playerid,text[])
+```pawn
+public OnPlayerCommandText(playerid, text[])
 {
-    if (!strcmp(cmdtext,"/score",true))
+    if (!strcmp(cmdtext, "/score", true))
     {
         new string[128];
         format(string, sizeof(string), "Score: %i", GetPlayerScore(playerid));

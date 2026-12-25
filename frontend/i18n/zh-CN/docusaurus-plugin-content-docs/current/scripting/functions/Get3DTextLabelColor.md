@@ -2,7 +2,7 @@
 title: Get3DTextLabelColor
 sidebar_label: Get3DTextLabelColor
 description: 获取3D文本标签颜色
-tags: ["3D文本标签"]
+tags: ["3dtextlabel"]
 ---
 
 :::warning
@@ -21,11 +21,11 @@ tags: ["3D文本标签"]
 
 ## 返回值
 
-返回 3D 文本标签的 RGBA 颜色值。
+返回 3D 文本标签的颜色。
 
 ## 示例
 
-```c
+```pawn
 new Text3D:gMyLabel;
 
 gMyLabel = Create3DTextLabel("Hello World!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);

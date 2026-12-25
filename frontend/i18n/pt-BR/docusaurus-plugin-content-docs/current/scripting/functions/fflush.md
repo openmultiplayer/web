@@ -24,7 +24,7 @@ Descarregue um arquivo no disco (certifique-se de que todas as gravações foram
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente acréscimo"
 new File:handle = fopen("file.txt", io_append);
 

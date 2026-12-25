@@ -13,7 +13,7 @@ Obtém o número de modelos de veículo usados no servidor.
 
 ## Exemplos
 
-```c
+```pawn
 public OnGameModeInit()
 {
     printf("Modelos de veículo usados: %d", GetVehicleModelsUsed());

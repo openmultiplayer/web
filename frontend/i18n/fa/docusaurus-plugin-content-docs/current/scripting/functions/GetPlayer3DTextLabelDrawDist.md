@@ -26,7 +26,7 @@ tags: ["player", "3dtextlabel"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new PlayerText3D:playerTextId;
 new Float:X, Float:Y, Float:Z;
 new Float:drawDistance;
@@ -38,7 +38,7 @@ drawDistance = GetPlayer3DTextLabelDrawDist(playerid, playerTextId);
 // drawDistance = 40.0
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 

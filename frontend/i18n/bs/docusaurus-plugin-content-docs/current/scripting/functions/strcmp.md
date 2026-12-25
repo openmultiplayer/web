@@ -2,7 +2,7 @@
 title: strcmp
 sidebar_label: strcmp
 description: Upoređuje dva stringa kako pi vidjelo da li su isti.
-tags: []
+tags: ["string"]
 ---
 
 ## Deskripcija
@@ -18,11 +18,15 @@ Upoređuje dva stringa kako pi vidjelo da li su isti
 
 ## Returns
 
-0 ako se stringovi podudaraju na zadanoj dužini; 1 ili -1 ako se neki znak ne podudara: string1 [i] - string2 [i] ('i' predstavlja indeks znakova počevši od 0); razlika u broju znakova ako jedan niz odgovara samo dijelu drugog stringa.
+**0** ako se stringovi podudaraju na zadanoj dužini;
+
+**1** ili **-1** ako se neki znak ne podudara: string1 [i] - string2 [i] ('i' predstavlja indeks znakova počevši od 0);
+
+**razlika u broju znakova** ako jedan niz odgovara samo dijelu drugog stringa.
 
 ## Primjeri
 
-```c
+```pawn
 new string1[] = "Hello World";
 new string2[] = "Hello World";
 
@@ -35,19 +39,19 @@ new string3[] = "Hell";
 if (!strcmp(string2, string3, false, 4))
 
 // Provijerite ima li null nizova sa isnull()
-if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
+if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 
 // Definicija za isnull():
-#if !defined isnull
+#if !defined isnull
     #define isnull(%1) ((!(%1[0])) || (((%1[0]) == '\1') && (!(%1[1]))))
 #endif
 ```
 
-## Zabilješke
+## Dobro je znati
 
 :::warning
 
-Ako uspoređujete nizove iz tekstualne datoteke, trebali biste uzeti u obzir posebne znakove 'carriage return' i 'new line' (\r \n), kada su uključeni, kada koristite fread.
+Ako uspoređujete nizove iz tekstualne datoteke, trebali biste uzeti u obzir posebne znakove 'carriage return' i 'new line' (\r \n), kada su uključeni, kada koristite [fread](fread).
 
 :::
 

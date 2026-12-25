@@ -2,7 +2,7 @@
 title: OnPlayerSelectObject
 sidebar_label: OnPlayerSelectObject
 description: 当玩家使用BeginObjectSelecting后选择物体时触发此回调函数。
-tags: ["玩家", "物体"]
+tags: ["player", "object"]
 ---
 
 ## 描述
@@ -21,15 +21,15 @@ tags: ["玩家", "物体"]
 
 ## 返回值
 
-1 - 阻止其他脚本接收此回调。
+**1** - 阻止其他脚本接收此回调。
 
-0 - 表示此回调将继续传递给下一个脚本。
+**0** - 表示此回调将继续传递给下一个脚本。
 
 此回调始终在滤镜脚本中优先触发。
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Float:fX, Float:fY, Float:fZ)
 {
     printf("玩家 %d 选择了物体 %d", playerid, objectid);
@@ -50,9 +50,9 @@ public OnPlayerSelectObject(playerid, SELECT_OBJECT:type, objectid, modelid, Flo
 
 ## 相关函数
 
-以下函数可能与此回调存在关联：
+以下函数可能有用，因为它们以某种方式与此回调相关。
 
-- [BeginObjectSelecting](../functions/BeginObjectSelecting): 开始物体选择流程
+- [BeginObjectSelecting](../functions/BeginObjectSelecting): 选择物体
 
 ## 相关资源
 

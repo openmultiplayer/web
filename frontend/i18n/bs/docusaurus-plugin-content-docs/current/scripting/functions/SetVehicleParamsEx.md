@@ -22,13 +22,13 @@ Postavlja parametre vozila za sve igrače.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+**1**: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Ovo znači da vozilo ne postoji.
+**0**: Funkcija neuspješno izvršena. Ovo znači da vozilo ne postoji.
 
 ## Primjeri
 
-```c
+```pawn
 // Ako postavljate jedan parametar, trebali biste dobiti trenutne parametre kako se ne bi SVE promijenili
 new
     engine, lights, alarm, doors, bonnet, boot, objective;
@@ -38,7 +38,7 @@ GetVehicleParamsEx(vehicleid, engine, lights, alarm, doors, bonnet, boot, object
 SetVehicleParamsEx(vehicleid, VEHICLE_PARAMS_ON, lights, alarm, doors, bonnet, boot, objective); // SAMO parametar motora je promijenjen u VEHICLE_PARAMS_ON (1)
 ```
 
-```c
+```pawn
 // Na vrhu naše skripte, deklarišemo globalnu varijablu
 new
     gVehicleAlarmTimer[MAX_VEHICLES] = {0, ...};
@@ -79,11 +79,12 @@ public DisableVehicleAlarm(vehicleid)
 - `VEHICLE_PARAMS_OFF` (0)
 - `VEHICLE_PARAMS_ON` (1)
 
-## Zabilješke
+## Dobro je znati
 
 :::note
 
-Alarm se neće resetirati po završetku, morat ćete ga resetirati sami pomoću ove funkcije. Svjetla rade i danju (samo kada je omogućen ManualVehicleEngineAndLights).
+- Alarm se neće resetirati po završetku, morat ćete ga resetirati sami pomoću ove funkcije.
+- Svjetla rade i danju (samo kada je omogućen ManualVehicleEngineAndLights).
 
 :::
 

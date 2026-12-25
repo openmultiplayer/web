@@ -21,7 +21,7 @@ tags: ["player"]
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (strcmp(cmdtext, "/spawn", true) == 0)
@@ -33,13 +33,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 
-Known Bug(s):
-
-- Kills the player if they are in a vehicle and then they spawn with a bottle in their hand. (Fixed in open.mp)
+**Known Bug(s):** Kills the player if they are in a vehicle and then they spawn with a bottle in their hand. (Fixed in open.mp)
 
 :::
 

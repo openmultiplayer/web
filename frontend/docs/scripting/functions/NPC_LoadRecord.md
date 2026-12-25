@@ -21,7 +21,7 @@ Returns the ID of the loaded recording, or `INVALID_RECORD_ID` on failure.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/npcloadrecord ", true, 15))
@@ -45,7 +45,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Load recordings before using them with NPC_StartPlayback
 

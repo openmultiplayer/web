@@ -26,7 +26,7 @@ Mostra o 'texto do jogo' (texto na tela) por um determinado período de tempo pa
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     GameTextForPlayer(playerid, "Wasted", 5000, 2);
@@ -41,13 +41,12 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Observe que os jogadores podem travar devido ao número ímpar de símbolos de til (~) usados no texto do jogo. Usar códigos de cores (por exemplo, `~r~`) além do 255º caractere pode travar o cliente.
-
-Além disso, um espaço em branco no final da string pode resultar em falha. Por exemplo: `"Headshot "` resulta em falha. Em vez disso, deveria ser `"Headshot"` ou `"Headshot_"`.
+- Observe que os jogadores podem travar devido ao número ímpar de símbolos de til (~) usados no texto do jogo. Usar códigos de cores (por exemplo, `~r~`) além do 255º caractere pode travar o cliente.
+- Além disso, um espaço em branco no final da string pode resultar em falha. Por exemplo: `"Headshot "` resulta em falha. Em vez disso, deveria ser `"Headshot"` ou `"Headshot_"`.
 
 :::
 

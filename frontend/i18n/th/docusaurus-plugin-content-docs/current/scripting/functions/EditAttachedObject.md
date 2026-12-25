@@ -2,7 +2,7 @@
 title: EditAttachedObject
 sidebar_label: EditAttachedObject
 description: Enter edition mode for an attached object.
-tags: []
+tags: ["player", "object", "attachment"]
 ---
 
 ## คำอธิบาย
@@ -16,11 +16,11 @@ Enter edition mode for an attached object.
 
 ## ส่งคืน
 
-1 on success and 0 on failure.
+**1** on success and **0** on failure.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerSpawn(playerid)
 {
     SetPlayerAttachedObject(playerid, 0, 1337, 2);
@@ -38,11 +38,11 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::tip
 
-You can move the camera while editing by pressing and holding the spacebar (or W in vehicle) and moving your mouse.
+You can move the camera while editing by pressing and holding the **spacebar** (or **W** in vehicle) and moving your mouse.
 
 :::
 

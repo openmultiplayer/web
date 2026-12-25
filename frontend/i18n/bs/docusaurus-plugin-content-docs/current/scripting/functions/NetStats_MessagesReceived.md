@@ -2,7 +2,7 @@
 title: NetStats_MessagesReceived
 sidebar_label: NetStats_MessagesReceived
 description: Dobija broj poruka koje je server primio od klijenta za reprodukciju.
-tags: []
+tags: ["network monitoring"]
 ---
 
 ## Deskripcija
@@ -15,12 +15,12 @@ Dobija broj poruka koje je server primio od klijenta za reprodukciju.
 
 ## Returns
 
-Ova funkcija vraća broj poruka koje je server primio od klijenta za reprodukciju. 0 se vraća ako igrač nije konektovan.
+Ova funkcija vraća broj poruka koje je server primio od klijenta za reprodukciju. **0** se vraća ako igrač nije konektovan.
 
 ## Primjeri
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/msgs"))
     {

@@ -9,11 +9,11 @@ tags: ["player"]
 
 Set the ammo of a player's weapon.
 
-| Name            | Description                                                                      |
-| --------------- | -------------------------------------------------------------------------------- |
-| playerid        | The ID of the player to set the weapon ammo of.                                  |
-| WEAPON:weaponid | The ID of the weapon to set the ammo of. (not the weaponslot as in samp include) |
-| ammo            | The amount of ammo to set.                                                       |
+| Name            | Description                                                                                                |
+| --------------- | ---------------------------------------------------------------------------------------------------------- |
+| playerid        | The ID of the player to set the weapon ammo of.                                                            |
+| WEAPON:weaponid | The [ID of the weapon](../resources/weaponids) to set the ammo of. (not the weaponslot as in samp include) |
+| ammo            | The amount of ammo to set.                                                                                 |
 
 ## Returns
 
@@ -23,11 +23,11 @@ Set the ammo of a player's weapon.
 
 ## Examples
 
-```c
+```pawn
 SetPlayerAmmo(playerid, WEAPON_SHOTGUN, 100); // Set ammo of Shotgun to 100 bullets
 ```
 
-## Notes
+## Good to know
 
 :::note
 

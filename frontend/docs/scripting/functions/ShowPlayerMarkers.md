@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-Toggles player markers (blips on the radar). Must be used when the server starts (OnGameModeInit). For other times, see [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer).
+Toggles player markers (blips on the radar). Must be used when the server starts ([OnGameModeInit](../callbacks/OnGameModeInit)). For other times, see [SetPlayerMarkerForPlayer](SetPlayerMarkerForPlayer).
 
 | Name                     | Description                                                                                                                     |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ This function does not return any specific values.
 
 ## Examples
 
-```c
+```pawn
 public OnGameModeInit()
 {
     // Player markers only visible to nearby players
@@ -35,11 +35,11 @@ public OnGameModeInit()
 | 1   | PLAYER_MARKERS_MODE_GLOBAL   |
 | 2   | PLAYER_MARKERS_MODE_STREAMED |
 
-## Notes
+## Good to know
 
 :::tip
 
-It is also possible to set a player's color to a color that has full transparency (no alpha value). This makes it possible to show markers on a per-player basis.
+It is also possible to [set a player's color](SetPlayerColor) to a color that has full transparency (no alpha value). This makes it possible to show markers on a per-player basis.
 
 :::
 

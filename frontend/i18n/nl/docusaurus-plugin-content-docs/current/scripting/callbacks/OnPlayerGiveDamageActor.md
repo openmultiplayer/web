@@ -16,20 +16,20 @@ Deze callback wordt aangeroepen wanneer een speler schade toebrengt aan een acto
 | playerid        | Het ID van de speler die schade toebracht.                     |
 | damaged_actorid | Het ID van de actor die schade ontving.                        |
 | Float:amount    | De hoeveelheid gezondheid/pantser die damaged_actorid verloor. |
-| WEAPON:weaponid | De reden die de schade veroorzaakte.                           |
+| WEAPON:weaponid | De [reden](../resources/weaponids) die de schade veroorzaakte. |
 | bodypart        | Het [lichaamsdeel](../resources/bodyparts) dat werd geraakt    |
 
 ## Returns
 
-1 - Callback wordt niet aangeroepen in andere filterscripts.
+**1** - Callback wordt niet aangeroepen in andere filterscripts.
 
-0 - Staat toe dat deze callback wordt aangeroepen in andere filterscripts.
+**0** - Staat toe dat deze callback wordt aangeroepen in andere filterscripts.
 
 Wordt altijd als eerste aangeroepen in filterscripts; return 1 blokkeert andere filterscripts.
 
 ## Voorbeelden
 
-```c
+```pawn
 public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:weaponid, bodypart)
 {
     new string[128];
@@ -45,7 +45,7 @@ public OnPlayerGiveDamageActor(playerid, damaged_actorid, Float:amount, WEAPON:w
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 

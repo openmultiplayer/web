@@ -21,7 +21,7 @@ Returns the textdraw font.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

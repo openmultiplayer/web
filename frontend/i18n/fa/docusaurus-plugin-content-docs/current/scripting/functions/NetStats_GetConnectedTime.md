@@ -17,12 +17,12 @@ tags: ["network monitoring"]
 
 این تابع مقدار زمانی (به میلی‌ثانیه) که بازیکن به سرور متصل بوده را برمی‌گرداند.
 
-اگر بازیکن متصل نباشد 0 برگردانده می‌شود.
+اگر بازیکن متصل نباشد **0** برگردانده می‌شود.
 
 ## مثال‌ها
 
-```c
-public OnPlayerCommandText(playerid,cmdtext[])
+```pawn
+public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/connectedtime"))
     {
@@ -34,11 +34,11 @@ public OnPlayerCommandText(playerid,cmdtext[])
 }
 ```
 
-## نکات
+## خوب است بدانید
 
 :::note
 
-مقدار بازگشتی پس از تغییر حالت بازی (استفاده از دستور RCON "gmx") به صفر reset نمی‌شود.
+مقدار بازگشتی پس از تغییر حالت بازی (استفاده از دستور RCON "[gmx](../../server/ControllingServer#دستورات-rcon)") به صفر reset نمی‌شود.
 
 :::
 

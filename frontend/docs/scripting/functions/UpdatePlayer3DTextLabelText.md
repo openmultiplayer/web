@@ -21,7 +21,7 @@ Updates a player 3D Text Label's text and color
 
 This function does not return any specific values.
 
-## Notes
+## Good to know
 
 :::warning
 

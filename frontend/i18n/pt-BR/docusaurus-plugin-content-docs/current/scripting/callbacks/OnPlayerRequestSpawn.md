@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Chamada quando um jogador tenta spawnar através da seleção de classe pressionando SHIFT ou clicando no botão 'Spawn'.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Descrição
@@ -15,13 +15,13 @@ Chamada quando um jogador tenta spawnar através da seleção de classe pression
 
 ## Retorno
 
-Retornando 0 nesta callback irá impedir que o player spawne.
+Retornando **0** nesta callback irá impedir que o player spawne.
 
 Sempre é chamada primeiro em Filterscripts.
 
 ## Exemplos
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -33,13 +33,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notas
+## Bom saber
 
 <NoteNPCCallbacks />
 
 :::tip
 
-Para previnir jogadores de spawnar em determinadas classes, a última classe vista deve ser salva em uma variavel em OnPlayerRequestClass.
+Para previnir jogadores de spawnar em determinadas classes, a última classe vista deve ser salva em uma variavel em [OnPlayerRequestClass](OnPlayerRequestClass).
 
 :::
 

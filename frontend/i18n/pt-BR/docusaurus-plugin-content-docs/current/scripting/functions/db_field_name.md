@@ -22,7 +22,7 @@ Retorna 1 se o handle do conjunto de resultados é válido, caso contrário 0.
 
 ## Exemplos
 
-```c
+```pawn
 static DB:gDBConnectionHandle;
 
 public OnGameModeInit()
@@ -83,11 +83,11 @@ public OnGameModeExit()
 }
 ```
 
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um handle inválido diferente de zero travará seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero travará seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
 
 :::
 

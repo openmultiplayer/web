@@ -17,7 +17,7 @@ This callback is called when an NPC is destroyed and removed from the server.
 
 ## Examples
 
-```c
+```pawn
 public OnNPCDestroy(npcid)
 {
     printf("[NPC] NPC %d has been destroyed", npcid);
@@ -43,7 +43,7 @@ public OnNPCDestroy(npcid)
 
 ```
 
-## Notes
+## Good to know
 
 - This callback is called immediately before the NPC is removed from the server
 - The NPC will be disconnected and its player slot freed after this callback

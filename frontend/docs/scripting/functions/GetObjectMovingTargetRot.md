@@ -26,7 +26,7 @@ Get the move target rotation of an object.
 
 ## Examples
 
-```c
+```pawn
 new objectid = CreateObject(968, 1023.79541, -943.75879, 42.31450,   0.00000, 0.00000, 10.00000);
 MoveObject(objectid, 1023.79541, -943.75879, 42.31450,  0.8,   0.00000, -90.00000, 10.00000);
 

@@ -13,7 +13,7 @@ Bu geri çağırma **sadece** araç **re**spawn edildiğinde çağrılır! Creat
 
 ## Açıklama
 
-Bu geri çağırma bir araç respawn edildiğinde çağrılır.
+Bu geri çağırma bir araç **re**spawn edildiğinde çağrılır.
 
 | Parametre | Açıklama                 |
 | --------- | ------------------------ |
@@ -21,18 +21,18 @@ Bu geri çağırma bir araç respawn edildiğinde çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
-0 - Diğer filterscriptslerin bu geri çağırmayı çağırmasını önler.
+**0** - Diğer filterscriptslerin bu geri çağırmayı çağırmasını önler.
 
-1 - Bu geri çağırmanın sonraki filterscriptslerde pas geçileceğini gösterir.
+**1** - Bu geri çağırmanın sonraki filterscriptslerde pas geçileceğini gösterir.
 
 Her zaman ilk filterscriptslerde çağrılır.
 
 ## Örnek
 
-```c
+```pawn
 public OnVehicleSpawn(vehicleid)
 {
-    printf("Araç %i spawnlandı!",vehicleid);
+    printf("Araç %i spawnlandı!", vehicleid);
     return 1;
 }
 ```

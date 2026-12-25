@@ -25,7 +25,7 @@ tags: ["pickup"]
 
 ## مثال‌ها
 
-```c
+```pawn
 new g_Pickup;
 
 public OnGameModeInit()
@@ -54,4 +54,3 @@ public OnGameModeInit()
 - [GetPickupVirtualWorld](GetPickupVirtualWorld): ID virtual world یک pickup رو دریافت می‌کنه.
 - [ShowPickupForPlayer](ShowPickupForPlayer): pickup رو برای بازیکن مشخص نشون می‌ده.
 - [HidePickupForPlayer](HidePickupForPlayer): pickup رو برای بازیکن مشخص پنهان می‌کنه.
-- [SetPickupForPlayer](SetPickupForPlayer): model، نوع، و موقعیت pickup رو برای بازیکن مشخص تنظیم می‌کنه.

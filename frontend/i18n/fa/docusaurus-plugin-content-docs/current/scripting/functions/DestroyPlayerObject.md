@@ -9,10 +9,10 @@ tags: ["player", "object", "playerobject"]
 
 آبجکت بازیکن ایجاد شده با [CreatePlayerObject](CreatePlayerObject) را نابود می‌کند.
 
-| نام      | توضیحات                                                                |
-| -------- | ---------------------------------------------------------------------- |
-| playerid | شناسه بازیکنی که آبجکت بازیکن او باید نابود شود.                       |
-| objectid | شناسه آبجکت بازیکن برای نابودی. توسط CreatePlayerObject برگردانده شده. |
+| نام      | توضیحات                                                                                      |
+| -------- | -------------------------------------------------------------------------------------------- |
+| playerid | شناسه بازیکنی که آبجکت بازیکن او باید نابود شود.                                             |
+| objectid | شناسه آبجکت بازیکن برای نابودی. توسط [CreatePlayerObject](CreatePlayerObject) برگردانده شده. |
 
 ## مقادیر بازگشتی
 
@@ -20,7 +20,7 @@ tags: ["player", "object", "playerobject"]
 
 ## مثال‌ها
 
-```c
+```pawn
 public OnPlayerObjectMoved(playerid, objectid)
 {
     DestroyPlayerObject(playerid, objectid);

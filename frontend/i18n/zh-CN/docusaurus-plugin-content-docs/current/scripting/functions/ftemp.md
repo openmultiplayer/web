@@ -2,16 +2,20 @@
 title: ftemp
 sidebar_label: ftemp
 description: 在"tmp"、"temp"目录或根目录创建随机命名的临时文件用于读写。
-tags: ["文件管理"]
+tags: ["file management"]
 ---
 
 ## 描述
 
-在"tmp"、"temp"目录或根目录创建随机命名的临时文件用于读写。该文件在使用 fclose()关闭后会自动删除。
+在"tmp"、"temp"目录或根目录创建随机命名的临时文件用于读写。该文件在使用 fclose关闭后会自动删除。
+
+## 返回值
+
+临时文件句柄。失败时返回 **0**。
 
 ## 示例
 
-```c
+```pawn
 // 创建临时文件流
 new File:t_handle = ftemp();
 
@@ -30,7 +34,7 @@ if (t_handle)
     if (handle = fopen("file.txt", io_read))
     {
         // 读取源文件所有字符
-        while((g_char = fgetchar(handle, 0, false)) != EOF)
+        while ((g_char = fgetchar(handle, 0, false)) != EOF)
         {
             // 将小写字符写入临时文件
             fputchar(t_handle, tolower(g_char), false);
@@ -46,7 +50,7 @@ if (t_handle)
         if (handle = fopen("file1.txt", io_write))
         {
             // 读取临时文件所有字符
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // 写入目标文件1
                 fputchar(handle, g_char, false);
@@ -67,7 +71,7 @@ if (t_handle)
         if (handle = fopen("file2.txt", io_write))
         {
             // 读取临时文件所有字符
-            while((g_char = fgetchar(t_handle, 0, false)) != EOF)
+            while ((g_char = fgetchar(t_handle, 0, false)) != EOF)
             {
                 // 写入目标文件2
                 fputchar(handle, g_char, false);
@@ -95,11 +99,11 @@ else
 }
 ```
 
-## 注意事项
+## 值得了解
 
 :::warning
 
-若目标目录未正确创建，此函数可能导致服务器崩溃。
+若目标目录未正确创建，此函数可能导致服务器崩溃。（该问题已在 open.mp 中修复）
 
 :::
 
@@ -117,10 +121,10 @@ else
 - [fseek](fseek): 定位文件指针
 - [flength](flength): 获取文件长度
 - [fexist](fexist): 检查文件是否存在
-- [fmatch](fmatch): 匹配文件名模式
-- [ftell](ftell): 获取当前指针位置
-- [fflush](fflush): 刷新文件缓冲区
-- [fstat](fstat): 获取文件状态信息
+- [fmatch](fmatch): 检查文件名模式匹配
+- [ftell](ftell): 获取当前文件位置
+- [fflush](fflush): 将文件刷新到磁盘（确保所有写入完成）
+- [fstat](fstat): 返回文件的大小和时间戳
 - [frename](frename): 重命名文件
 - [fcopy](fcopy): 复制文件
 - [filecrc](filecrc): 计算 CRC32 校验值

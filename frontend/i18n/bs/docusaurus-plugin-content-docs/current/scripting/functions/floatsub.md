@@ -2,17 +2,17 @@
 title: floatsub
 sidebar_label: floatsub
 description: Oduzima jedan float od drugog.
-tags: []
+tags: ["math", "floating-point"]
 ---
 
 ## Deskripcija
 
 Oduzima jedan float od drugog. Imajte na umu da ova funkcija nema stvarnu upotrebu, jer se umesto nje može jednostavno koristiti standardni operator (-).
 
-| Ime   | Deskripcija                               |
-| ----- | ----------------------------------------- |
-| oper1 | Prvi Float.                               |
-| oper2 | Drugi Float (oduzima se od prvog floata.) |
+| Ime         | Deskripcija                               |
+| ----------- | ----------------------------------------- |
+| Float:oper1 | Prvi Float.                               |
+| Float:oper2 | Drugi Float (oduzima se od prvog floata.) |
 
 ## Returns
 
@@ -20,7 +20,7 @@ Razlika između dva data floata.
 
 ## Primjeri
 
-```c
+```pawn
 public OnGameModeInit()
 {
     new Float:Number1 = 5, Float:Number2 = 2; //Deklarira dva floats, Number1 (5) i Number2 (2)

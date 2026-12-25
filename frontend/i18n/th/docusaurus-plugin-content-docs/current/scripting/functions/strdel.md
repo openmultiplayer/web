@@ -2,7 +2,7 @@
 title: strdel
 sidebar_label: strdel
 description: Delete part of a string.
-tags: []
+tags: ["string"]
 ---
 
 ## คำอธิบาย
@@ -21,7 +21,7 @@ This function does not return any specific values.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 new string[42] = "We will delete everything apart from this";
 strdel(string, 0, 37); // string is now "this"
 ```

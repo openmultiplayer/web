@@ -2,16 +2,16 @@
 title: DestroyObject
 sidebar_label: DestroyObject
 description: Menghancurkan (menghapus) Object yang dibuat menggunakan CreateObject.
-tags: []
+tags: ["object"]
 ---
 
 ## Deskripsi
 
-Menghancurkan (menghapus) Object yang dibuat menggunakan CreateObject..
+Menghancurkan (menghapus) Object yang dibuat menggunakan [CreateObject](CreateObject).
 
-| Name     | Description                                                      |
-| -------- | ---------------------------------------------------------------- |
-| objectid | ID Object yang akan dihancurkan. Dikembalikan oleh CreateObject. |
+| Name     | Description                                                                      |
+| -------- | -------------------------------------------------------------------------------- |
+| objectid | ID Object yang akan dihancurkan. Dikembalikan oleh [CreateObject](CreateObject). |
 
 ## Returns
 
@@ -19,7 +19,7 @@ Function ini tidak mengembalikan nilai tertentu.
 
 ## Contoh
 
-```c
+```pawn
 public OnObjectMoved(objectid)
 {
     DestroyObject(objectid);

@@ -2,7 +2,7 @@
 title: OnPlayerRequestSpawn
 sidebar_label: OnPlayerRequestSpawn
 description: Fonksiyon, Bir oyuncu SHIFT'e basarak veya 'Spawn' düğmesine tıklayarak sınıf seçimi yoluyla doğmaya çalıştığında çağrılır.
-tags: ["player"]
+tags: ["player", "class"]
 ---
 
 ## Açıklama
@@ -15,11 +15,11 @@ Fonksiyon, Bir oyuncu SHIFT'e basarak veya 'Spawn' düğmesine tıklayarak sın�
 
 ## Çalışınca Vereceği Sonuçlar
 
-Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle 0 döndürmek diğer komut dosyalarının da görmesini engeller.
+Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle **0** döndürmek diğer komut dosyalarının da görmesini engeller.
 
 ## Örnek
 
-```c
+```pawn
 public OnPlayerRequestSpawn(playerid)
 {
     if (!IsPlayerAdmin(playerid))
@@ -31,13 +31,13 @@ public OnPlayerRequestSpawn(playerid)
 }
 ```
 
-## Notlar
+## Bilmekte fayda var
 
 <NoteNPCCallbacks />
 
 :::tip
 
-Oyuncuların belirli sınıflarla ortaya çıkmasını önlemek için son görüntülenen sınıf, OnPlayerRequestClass içinde bir değişkene kaydedilmelidir.
+Oyuncuların belirli sınıflarla ortaya çıkmasını önlemek için son görüntülenen sınıf, [OnPlayerRequestClass](OnPlayerRequestClass) içinde bir değişkene kaydedilmelidir.
 
 :::
 

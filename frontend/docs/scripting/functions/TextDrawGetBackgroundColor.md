@@ -21,7 +21,7 @@ Returns the background color of the textdraw.
 
 ## Examples
 
-```c
+```pawn
 new Text:gMyTextdraw;
 
 public OnGameModeInit()

@@ -2,10 +2,10 @@
 title: NPC_AimAtPlayer
 sidebar_label: NPC_AimAtPlayer
 description: 使 NPC 瞄准玩家。
-tags: ["npc", "武器", "瞄准"]
+tags: ["npc", "weapon", "aiming"]
 ---
 
-<VersionWarnZH_CN version='omp v1.5.8.3079' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -15,15 +15,15 @@ tags: ["npc", "武器", "瞄准"]
 | ------------------- | ---------------------------- |
 | npcid               | NPC 的 ID                    |
 | playerid            | 要瞄准的玩家 ID              |
-| shoot               | 瞄准时是否开火               |
+| bool:shoot          | 瞄准时是否开火               |
 | shootDelay          | 射击间隔（毫秒）             |
-| updateAngle         | 是否更新 NPC 的朝向角度      |
-| offsetX             | 相对目标位置的 X 偏移量      |
-| offsetY             | 相对目标位置的 Y 偏移量      |
-| offsetZ             | 相对目标位置的 Z 偏移量      |
-| offsetFromX         | 相对 NPC 射击位置的 X 偏移量 |
-| offsetFromY         | 相对 NPC 射击位置的 Y 偏移量 |
-| offsetFromZ         | 相对 NPC 射击位置的 Z 偏移量 |
+| bool:updateAngle    | 是否更新 NPC 的朝向角度      |
+| Float:offsetX       | 相对目标位置的 X 偏移量      |
+| Float:offsetY       | 相对目标位置的 Y 偏移量      |
+| Float:offsetZ       | 相对目标位置的 Z 偏移量      |
+| Float:offsetFromX   | 相对 NPC 射击位置的 X 偏移量 |
+| Float:offsetFromY   | 相对 NPC 射击位置的 Y 偏移量 |
+| Float:offsetFromZ   | 相对 NPC 射击位置的 Z 偏移量 |
 | checkInBetweenFlags | 用于碰撞检测的实体检查标志   |
 
 ## 返回值
@@ -32,7 +32,7 @@ tags: ["npc", "武器", "瞄准"]
 
 ## 示例
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/hostile", true))
@@ -60,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## 注意事项
+## 值得了解
 
 - NPC 在瞄准时会持续追踪玩家的移动
 - 如果目标玩家断开连接或变为无效状态，NPC 将停止瞄准/射击
@@ -70,9 +70,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 相关函数
 
-- [NPC_AimAt](NPC_AimAt): 使 NPC 瞄准位置
+- [NPC_AimAt](NPC_AimAt): 让 NPC 瞄准位置
 - [NPC_StopAim](NPC_StopAim): 停止 NPC 瞄准
-- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否正在瞄准玩家
+- [NPC_IsAimingAtPlayer](NPC_IsAimingAtPlayer): 检查 NPC 是否瞄准特定玩家
 - [NPC_SetWeaponAccuracy](NPC_SetWeaponAccuracy): 设置武器精度
 
 ## 相关回调

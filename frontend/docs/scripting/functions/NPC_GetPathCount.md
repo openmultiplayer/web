@@ -17,7 +17,7 @@ Returns the number of paths that exist on the server.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkpathcount", true))
@@ -31,7 +31,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - This counts all paths, whether they have points or not
 - Empty paths (no waypoints) are still counted

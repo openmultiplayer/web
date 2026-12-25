@@ -2,7 +2,7 @@
 title: GetServerTickRate
 sidebar_label: GetServerTickRate
 description: Gets the tick rate (like FPS) of the server.
-tags: []
+tags: ["server", "network monitoring"]
 ---
 
 ## คำอธิบาย
@@ -14,7 +14,7 @@ Gets the tick rate (like FPS) of the server.
 
 ## ตัวอย่าง
 
-```c
+```pawn
 printf("The current server tick rate is: %i", GetServerTickRate());
 ```
 

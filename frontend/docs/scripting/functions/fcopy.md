@@ -22,7 +22,7 @@ Copy a file.
 
 ## Examples
 
-```c
+```pawn
 if (fcopy("example.txt", "file.txt"))
 {
     // Success
@@ -35,7 +35,7 @@ else
 }
 ```
 
-## Notes
+## Good to know
 
 :::warning
 

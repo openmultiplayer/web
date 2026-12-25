@@ -18,13 +18,13 @@ Get the position of a player, represented by X, Y and Z coordinates.
 
 ## ส่งคืน
 
-true on success.
+**true** on success.
 
-false on failure (i.e. player not connected).
+**false** on failure (i.e. player not connected).
 
 ## ตัวอย่าง
 
-```c
+```pawn
 public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 {
     // Declare 3 float variables to store the X, Y and Z coordinates in
@@ -39,7 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 }
 ```
 
-## บันทึก
+## ควรรู้
 
 :::warning
 

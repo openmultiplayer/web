@@ -13,7 +13,7 @@ Deze callback wordt aangeroepen wanneer een speler reageert op een dialog die is
 | ----------- | ------------------------------------------------------------------------------------------------- |
 | playerid    | Het ID van de speler die reageerde op de dialog.                                                  |
 | dialogid    | Het ID van de dialog waarop de speler reageerde, zoals meegegeven in ShowPlayerDialog.            |
-| response    | 1 voor de linker knop, en 0 voor de rechter knop (bij één knop is het altijd 1).                  |
+| response    | **1** voor de linker knop, en **0** voor de rechter knop (bij één knop is het altijd 1).          |
 | listitem    | Het ID van het door de speler geselecteerde lijstitem (start bij 0). Bij niet-lijst dialogs: -1.  |
 | inputtext[] | De tekst die in de invoervak door de speler is ingevoerd, of de tekst van het geselecteerde item. |
 
@@ -25,7 +25,7 @@ Deze callback wordt altijd als eerste aangeroepen in filterscripts. Return 1 blo
 
 **DIALOG_STYLE_MSGBOX**
 
-```c
+```pawn
 // Define the dialog ID for handling responses
 #define DIALOG_RULES 1
 
@@ -53,7 +53,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_INPUT**
 
-```c
+```pawn
 #define DIALOG_LOGIN 2
 
 // In some command
@@ -90,7 +90,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_LIST**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -128,7 +128,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 **DIALOG_STYLE_TABLIST_HEADERS**
 
-```c
+```pawn
 #define DIALOG_WEAPONS 3
 
 // In some command
@@ -169,7 +169,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 }
 ```
 
-## Notities
+## Goed om te weten
 
 :::note
 
@@ -179,7 +179,7 @@ De parameters kunnen verschillende waarden hebben afhankelijk van de stijl van d
 
 :::tip
 
-Het gebruik van een switch-case in plaats van if-blokken is een geschikte manier om meerdere dialogs af te handelen.
+Het gebruik van een [switch-case](../language/Statements#switch) in plaats van if-blokken is een geschikte manier om meerdere dialogs af te handelen.
 
 :::
 

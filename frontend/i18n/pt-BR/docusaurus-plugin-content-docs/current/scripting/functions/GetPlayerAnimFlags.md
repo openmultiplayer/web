@@ -21,7 +21,7 @@ Retorna as flags de animação do jogador como inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 new flags = GetPlayerAnimFlags(playerid);
 ```
 

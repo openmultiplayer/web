@@ -22,13 +22,13 @@ Retorna **true** se o endereço IP for banido, caso contrário **false**.
 
 ## Exemplos
 
-```c
+```pawn
 if (IsBanned("255.255.255.255"))
 {
     // Faça alguma coisa
 }
 ```
-## Notas
+## Bom saber
 
 :::tip
 

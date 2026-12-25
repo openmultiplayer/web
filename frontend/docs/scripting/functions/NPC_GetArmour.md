@@ -21,7 +21,7 @@ Returns the NPC's armour as a float value (0.0 to 100.0).
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
     if (!strcmp(cmdtext, "/checkarmour", true))
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
-## Notes
+## Good to know
 
 - Armour values range from 0.0 to 100.0
 - NPCs start with 0.0 armour by default, use [NPC_SetArmour](NPC_SetArmour) to define a higher value

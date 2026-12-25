@@ -10,20 +10,20 @@ tags: ["file management"]
 
 Leia uma única linha de um arquivo.
 
-| Nome | Descrição |
-| ---------------------- | -------------------------------------------------------------- |
-| File:handle | O identificador do arquivo a ser lido (retornado por fopen).       |
-| string[] | Uma matriz de strings para armazenar o texto lido, passado por referência. |
-| size = sizeof (string) | O número de bytes a serem lidos.                                   |
-| bool:pack | A string deve ser embalada? (padrão: false).                 |
+| Nome                   | Descrição                                                                  |
+| ---------------------- | -------------------------------------------------------------------------- |
+| File:handle            | O identificador do arquivo a ser lido (retornado por [fopen](fopen)).      |
+| string[]               | Uma matriz de strings para armazenar o texto lido, passado por referência. |
+| size = sizeof (string) | O número de bytes a serem lidos.                                           |
+| bool:pack              | A string deve ser embalada? (padrão: false).                               |
 
 ## Retornos
 
-O comprimento da string (o texto lido) como um número inteiro.
+O comprimento da **string** (o texto lido) como um número inteiro.
 
 ## Exemplos
 
-```c
+```pawn
 // Abra "file.txt" no modo "somente leitura"
 new File:handle = fopen("file.txt", io_read);
 
@@ -36,7 +36,7 @@ if (handle)
     // Sucesso
 
     // Leia o arquivo inteiro
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -52,7 +52,7 @@ else
 ```
 <br />
 
-```c
+```pawn
 // Abra "file.txt" no modo "leitura e escrita"
 new File:handle = fopen("file.txt");
 
@@ -65,7 +65,7 @@ if (handle)
     // Sucesso
 
     // Leia o arquivo inteiro
-    while(fread(handle, buf))
+    while (fread(handle, buf))
     {
         print(buf);
     }
@@ -85,11 +85,11 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
-## Notas
+## Bom saber
 
 :::warning
 
-Usar um identificador inválido irá travar seu servidor! Obtenha um identificador válido usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

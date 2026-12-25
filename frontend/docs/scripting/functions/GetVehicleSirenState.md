@@ -23,7 +23,7 @@ Returns the vehicle siren state.
 
 ## Examples
 
-```c
+```pawn
 public OnPlayerEnterVehicle(playerid, vehicleid, ispassenger)
 {
     new bool:sirenState = GetVehicleSirenState(vehicleid);
