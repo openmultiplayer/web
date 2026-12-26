@@ -12,6 +12,10 @@ Enable friendly fire for team vehicles. Players will be unable to damage teammat
 | Name | Description |
 | ---- | ----------- |
 
+## ส่งคืน
+
+This function does not return any specific values.
+
 ## ตัวอย่าง
 
 ```pawn

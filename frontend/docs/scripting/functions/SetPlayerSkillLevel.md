@@ -17,7 +17,9 @@ Set the skill level of a certain weapon type for a player.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. This means the player specified does not exist.
 
 ## Examples
 

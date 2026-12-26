@@ -17,6 +17,8 @@ Callback này được gọi khi người chơi thay đổi [trạng thái](../r
 
 ## Giá trị trả về
 
+Callback này không xử lý trả về.
+
 Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ

@@ -41,4 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditPlayerObject](EditPlayerObject): ویرایش object.
 - [EditAttachedObject](EditAttachedObject): ویرایش attached object.
 - [CancelEdit](CancelEdit): لغو ویرایش object.
+
+## کالبک‌های مرتبط
+
 - [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): وقتی بازیکن object انتخاب می‌کنه صدا زده می‌شه.

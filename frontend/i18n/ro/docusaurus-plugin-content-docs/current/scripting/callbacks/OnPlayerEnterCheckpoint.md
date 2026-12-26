@@ -15,6 +15,8 @@ Acest callback este apelat atunci când un jucător intră în punctul de contro
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple

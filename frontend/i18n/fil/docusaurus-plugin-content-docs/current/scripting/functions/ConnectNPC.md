@@ -39,4 +39,7 @@ Ang mga NPC ay walang mga nametag. Maaaring i-script ang mga ito gamit ang [Atta
 ## Related Functions
 
 - [IsPlayerNPC](IsPlayerNPC): Suriin kung ang isang player ay isang NPC o isang aktwal na player.
+
+## Related Callbacks
+
 - [OnPlayerConnect](../callbacks/OnPlayerConnect): Tinatawag kapag kumonekta ang isang player sa server.

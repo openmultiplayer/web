@@ -18,6 +18,8 @@ Este callback é chamado quando um jogador coleta um player-pickup criado com [C
 
 ## Retornos
 
+Esta callback não lida com retornos.
+
 Ele é sempre chamado primeiro no modo de jogo.
 
 ## Exemplos

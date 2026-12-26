@@ -15,6 +15,8 @@ Pozvano kada igrač napusti meni.
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u gamemode-u.
 
 ## Primjeri

@@ -17,6 +17,10 @@ This callback is called when an NPC reaches a specific point during node-based n
 | nodeid  | The ID of the node being navigated            |
 | pointid | The ID of the specific point that was reached |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

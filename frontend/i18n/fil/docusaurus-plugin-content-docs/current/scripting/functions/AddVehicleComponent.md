@@ -58,5 +58,8 @@ Ang paggamit ng di-wastong component ID ay nag-crash sa laro ng player. Walang m
 - [RemoveVehicleComponent](RemoveVehicleComponent): Alisin ang isang bahagi mula sa isang sasakyan.
 - [GetVehicleComponentInSlot](GetVehicleComponentInSlot): Suriin kung anong mga bahagi mayroon ang sasakyan.
 - [GetVehicleComponentType](GetVehicleComponentType): Suriin ang uri ng bahagi sa pamamagitan ng ID.
+
+## Related Callbacks
+
 - [OnVehicleMod](../callbacks/OnVehicleMod): Tinatawag kapag ang isang sasakyan ay modded.
 - [OnEnterExitModShop](../callbacks/OnEnterExitModShop): Tinatawag kapag pumasok o lumabas ang sasakyan sa isang mod shop.

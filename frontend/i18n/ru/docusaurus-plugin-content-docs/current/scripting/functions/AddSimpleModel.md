@@ -53,4 +53,7 @@ public OnGameModeInit()
 ## Связанные функции
 
 - [AddSimpleModelTimed](AddSimpleModelTimed): Добавляет сторонний объект для скачивания.
+
+## Связанные автовызываемые функции
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Вызывается когда игрок закончил скачку сторонних файлов.

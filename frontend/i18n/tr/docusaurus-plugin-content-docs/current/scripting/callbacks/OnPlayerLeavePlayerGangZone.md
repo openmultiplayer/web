@@ -18,6 +18,8 @@ Bu geri çağırma, bir oyuncu bir player gangzone'dan çıktığında çağrıl
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman gamemode'da ilk olarak çağrılır.
 
 ## Örnek

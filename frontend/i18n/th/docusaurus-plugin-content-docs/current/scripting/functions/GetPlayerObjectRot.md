@@ -19,6 +19,10 @@ Use this function to get the object's current rotation. The rotation is saved by
 
 ## ส่งคืน
 
+**1**: The function executed successfully.
+
+**0**: The function failed to execute. The player and/or the object don't exist.
+
 The object's rotation is stored in the specified variables.
 
 ## ตัวอย่าง

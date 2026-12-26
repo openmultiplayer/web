@@ -17,6 +17,10 @@ Gets the 3D text label text.
 | const text[]  | An array into which to store the text, passed by reference. |
 | len           | The length of the text that should be stored.               |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

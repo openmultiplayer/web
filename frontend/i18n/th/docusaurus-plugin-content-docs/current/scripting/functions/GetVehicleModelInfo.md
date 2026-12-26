@@ -19,6 +19,10 @@ Retrieve information about a specific vehicle model such as the size or position
 
 ## ส่งคืน
 
+**1**: The function was executed successfully.
+
+**0**: The function failed to execute.
+
 The vehicle info is stored in the specified variables.
 
 ## ตัวอย่าง

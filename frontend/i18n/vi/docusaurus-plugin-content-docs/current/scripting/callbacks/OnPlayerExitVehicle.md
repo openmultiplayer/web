@@ -16,6 +16,8 @@ Callback này được gọi khi một người chơi **bắt đầu** thoát kh
 
 ## Trả Về
 
+Callback này không xử lý trả về.
+
 Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ

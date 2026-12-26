@@ -16,6 +16,10 @@ tags: ["npc", "playback", "recording"]
 | npcid    | 完成回放的 NPC 的 ID    |
 | recordid | 完成回放的录制文件的 ID |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

@@ -16,6 +16,8 @@ Pozvan kada se vozilo pojavi u igračevom klijentu.
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri

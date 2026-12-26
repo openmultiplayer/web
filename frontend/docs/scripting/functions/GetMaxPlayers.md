@@ -9,6 +9,10 @@ tags: ["player"]
 
 Returns the maximum number of players that can join the server, as set by the server variable 'max_players' in config.json.
 
+## Returns
+
+The maximum number of players that can join the server.
+
 ## Examples
 
 ```pawn

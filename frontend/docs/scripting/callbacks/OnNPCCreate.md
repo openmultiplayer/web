@@ -15,6 +15,10 @@ This callback is called when an NPC is successfully created and added to the ser
 | ----- | ---------------------------------- |
 | npcid | The ID of the NPC that was created |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

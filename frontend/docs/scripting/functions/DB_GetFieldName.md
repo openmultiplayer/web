@@ -18,7 +18,7 @@ Returns the name of a field at a particular index.
 
 ## Returns
 
-Returns **true** if result set handle is valid, otherwise **false**.
+Returns **true** if result set handle is valid and the column is available, otherwise **false**.
 
 ## Examples
 

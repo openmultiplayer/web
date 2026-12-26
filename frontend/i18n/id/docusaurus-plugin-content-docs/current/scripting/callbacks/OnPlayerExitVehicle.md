@@ -16,6 +16,8 @@ Callback ini di panggil ketika pemain **mulai** keluar dari kendaraan.
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Ini selalu di panggil pertama dalam filtersciprt.
 
 ## Contoh

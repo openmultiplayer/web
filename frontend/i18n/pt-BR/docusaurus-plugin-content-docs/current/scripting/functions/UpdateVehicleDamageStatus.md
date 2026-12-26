@@ -26,7 +26,9 @@ Define os vários status de danos visuais de um veículo, como pneus estourados,
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - A função falhou ao ser executada. O veículo especificado não existe.
 
 ## Exemplos
 

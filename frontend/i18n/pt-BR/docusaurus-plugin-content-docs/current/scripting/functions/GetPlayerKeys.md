@@ -18,6 +18,10 @@ Verifica quais teclas um jogador está pressionando.
 
 ## Retorno
 
+**true** em caso de sucesso.
+
+**false** em caso de falha (ou seja, jogador não conectado).
+
 AS teclas são armazenadas nas variáveis especificadas.
 
 ## Exemplos

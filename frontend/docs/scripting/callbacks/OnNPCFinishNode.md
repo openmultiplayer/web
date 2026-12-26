@@ -16,6 +16,10 @@ This callback is called when an NPC finishes navigating a complete node during n
 | npcid  | The ID of the NPC that finished the node |
 | nodeid | The ID of the node that was completed    |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

@@ -17,6 +17,8 @@ Ang callback na ito ay tinatawag kapag ang isang player ay nagbago ng [estado](.
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit

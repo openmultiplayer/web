@@ -16,6 +16,8 @@ Acest callback este apelat atunci când un jucător este transmis în flux de la
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în filterscript-uri.
 
 ## Examples

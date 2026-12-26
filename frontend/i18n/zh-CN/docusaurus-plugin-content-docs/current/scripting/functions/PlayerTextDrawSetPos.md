@@ -18,6 +18,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | Float:x           | X 轴坐标（浮点型）            |
 | Float:y           | Y 轴坐标（浮点型）            |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

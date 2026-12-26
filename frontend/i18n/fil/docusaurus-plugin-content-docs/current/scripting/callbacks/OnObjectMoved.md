@@ -15,6 +15,8 @@ Ang callback na ito ay itinatawag kapag ang object ay iginalaw pagkatapos ang Mo
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Palagi itong tinatawag una sa mga filterscripts.
 
 ## Examples

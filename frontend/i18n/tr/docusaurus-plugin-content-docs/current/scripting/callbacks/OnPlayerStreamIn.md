@@ -16,6 +16,8 @@ Bu fonksiyon, bir oyuncu başka bir oyuncunun streamer bölgesinde yayınlandı�
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek

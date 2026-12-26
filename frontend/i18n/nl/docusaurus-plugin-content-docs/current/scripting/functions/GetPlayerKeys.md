@@ -18,6 +18,8 @@ Lees de huidige key‑states van een speler.
 
 ## Retourneert
 
+**true** bij succes, **false** bij falen (speler niet verbonden).
+
 Keys worden in de opgegeven variabelen opgeslagen.
 
 ## Voorbeeld

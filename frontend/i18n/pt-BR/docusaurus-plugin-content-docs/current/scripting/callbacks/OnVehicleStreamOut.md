@@ -16,7 +16,9 @@ Essa callback é chamada quando um veículo sai da área visível de um jogador.
 
 ## Retornos
 
-Sempre é chamada primeiro em Filterscripts.
+Esta callback não lida com retornos.
+
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

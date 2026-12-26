@@ -18,6 +18,8 @@ Ce rappel est appelé lorsqu'un joueur ramasse un objet joueur-pickup créé ave
 
 ## Retours
 
+Ce rappel ne gère pas les retours.
+
 Il est toujours appelé en premier dans le gamemode.
 
 ## Exemples

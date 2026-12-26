@@ -18,6 +18,8 @@ Acest callback este apelat când se finalizează o solicitare SendClientCheck.
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în filterscripts.
 
 ## Exemple

@@ -17,6 +17,8 @@ Oyuncu interior değiştirdiğinde çalışır. SetPlayerInterior tarafından ya
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman öncelikle oyun modunda çağrılır.
 
 ## Örnek

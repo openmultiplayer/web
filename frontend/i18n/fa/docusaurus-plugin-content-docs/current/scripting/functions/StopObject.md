@@ -62,4 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayerObjectPos](GetPlayerObjectPos): موقعیت یک شیء بازیکن را پیدا می‌کند.
 - [GetPlayerObjectRot](GetPlayerObjectRot): چرخش یک شیء بازیکن را بررسی می‌کند.
 - [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): یک شیء بازیکن را به بازیکن متصل می‌کند.
+
+## کالبک‌های مرتبط
+
 - [OnObjectMoved](../callbacks/OnObjectMoved): زمانی فراخوانی می‌شود که یک شیء حرکت خود را متوقف کند.

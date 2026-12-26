@@ -15,6 +15,10 @@ This function is deprecated. Please see [DB_GetDatabaseResultSetCount](DB_GetDat
 
 The function gets the number of open database results.
 
+## Returns
+
+The number of open database results.
+
 ## Related Functions
 
 - [db_open](db_open): Open a connection to an SQLite database

@@ -17,6 +17,8 @@ Callback ini akan terpanggil ketika pemain melakukan perubahan [status](../resou
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama di filterscripts.
 
 ## Contoh

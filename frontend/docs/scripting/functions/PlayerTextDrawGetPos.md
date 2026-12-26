@@ -18,6 +18,10 @@ Gets the position (in-screen x & y) of a player-textdraw.
 | &Float:x          | A float variable into which to store X coordinate, passed by reference. |
 | &Float:y          | A float variable into which to store Y coordinate, passed by reference. |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

@@ -495,7 +495,7 @@ export const WEAPONS: Weapon[] = [
     clip: "36",
     interchangeable: "No",
     notes:
-      "Saves photos to player's gallery if enabled via pause menu (`My Documents\GTA San Andreas User Files\Gallery`)",
+      "Saves photos to player's gallery if enabled via pause menu (My Documents\\GTA San Andreas User Files\\Gallery)",
   },
   {
     id: 44,
@@ -529,24 +529,24 @@ export const WEAPONS: Weapon[] = [
     slot: 11,
     model: 371,
     notes:
-      "Players will die if teleported while diving with a parachute (can be fixed using [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Parachutes are given when bailing out of aircraft (omit from anti-cheat checks)",
+      "Players will die if teleported while diving with a parachute (can be fixed using [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Parachutes are given when bailing out of aircraft",
   },
   {
     name: "Cellphone",
     icon: "https://assets.open.mp/assets/images/weaponIcons/cellphone.png",
-    notes: "Cut from the game.",
+    notes: "Cut from the game",
   },
   {
     name: "Jetpack",
     icon: "https://assets.open.mp/assets/images/weaponIcons/jetpack.png",
     model: 370,
     notes:
-      "Doesn't work as a weapon. See [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction).",
+      "Doesn't work as a weapon. See [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)",
   },
   {
     name: "Skateboard",
     icon: "https://assets.open.mp/assets/images/weaponIcons/skateboard.png",
-    notes: "Cut from the game.",
+    notes: "Cut from the game",
   },
   {
     id: 47,
@@ -797,7 +797,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "43": {
       "name": "相机",
-      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：`我的文档\\GTA San Andreas User Files\\Gallery`）",
+      "notes": "通过暂停菜单启用后，拍摄的照片将保存至玩家图库（路径：我的文档\\GTA San Andreas User Files\\Gallery）",
       "clip": "36"
     },
     "44": {
@@ -810,7 +810,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
     },
     "46": {
       "name": "降落伞",
-      "notes": "使用降落伞俯冲时传送会导致死亡（可通过[ResetPlayerWeapons](../functions/ResetPlayerWeapons)修复）。弃机时自动获得（需在反作弊检测中豁免）"
+      "notes": "使用降落伞俯冲时传送会导致死亡（可通过[ResetPlayerWeapons](../functions/ResetPlayerWeapons)修复）。弃机时自动获得"
     },
     "47": {
       "name": "假手枪",
@@ -943,7 +943,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Jogadores que são pulverizados estrangulam"
     },
     "43": {
-      "notes": "Salva fotos na galeria do jogador se habilitado através do menu de pausa (`Meus Documentos\\GTA San Andreas User Files\\Gallery`)"
+      "notes": "Salva fotos na galeria do jogador se habilitado através do menu de pausa (Meus Documentos\\GTA San Andreas User Files\\Gallery)"
     },
     "44": {
       "notes": "Efeitos visuais são exibidos para todos os jogadores (corrigido no open.mp)"
@@ -952,16 +952,16 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Efeitos visuais são exibidos para todos os jogadores (corrigido no open.mp)"
     },
     "46": {
-      "notes": "Os jogadores morrerão se forem teletransportados enquanto mergulham de pára-quedas (pode ser corrigido usando [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Pára-quedas são dados ao saltar da aeronave (omitir das verificações anti-cheat)"
+      "notes": "Os jogadores morrerão se forem teletransportados enquanto mergulham de pára-quedas (pode ser corrigido usando [ResetPlayerWeapons](../functions/ResetPlayerWeapons)). Pára-quedas são dados ao saltar da aeronave"
     },
     "Cellphone": {
-      "notes": "Corte do jogo."
+      "notes": "Corte do jogo"
     },
     "Jetpack": {
-      "notes": "Não funciona como arma. Consulte [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+      "notes": "Não funciona como arma. Consulte [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)"
     },
     "Skateboard": {
-      "notes": "Corte do jogo."
+      "notes": "Corte do jogo"
     },
     "47": {
       "notes": "Apenas um ícone de morte, não pode ser usado em [GivePlayerWeapon](../functions/GivePlayerWeapon) etc."
@@ -1047,7 +1047,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Kemampuan dapat diatur dengan [SetPlayerSkillLevel](../functions/SetPlayerSkillLevel)"
     },
     "36": {
-      "notes": "Penguncian tidak tersingkron dengan baik."
+      "notes": "Penguncian tidak tersingkron dengan baik"
     },
     "39": {
       "notes": "Hanya singkron untuk player yang sudah di-_stream_ ketika satchel dilempar"
@@ -1062,7 +1062,7 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Pemain akan tersedak karena disemprot"
     },
     "43": {
-      "notes": "Menyimpan foto ke galeri player jika sudah aktif melalui menu pause (`My Documents\\GTA San Andreas User Files\\Gallery`)"
+      "notes": "Menyimpan foto ke galeri player jika sudah aktif melalui menu pause (My Documents\\GTA San Andreas User Files\\Gallery)"
     },
     "44": {
       "notes": "Efek visual muncul ke semua player (sudah diperbaiki di open.mp)"
@@ -1071,16 +1071,16 @@ export const WEAPON_TRANSLATIONS: Record<string, Record<string, WeaponTranslatio
       "notes": "Efek visual muncul ke semua player (sudah diperbaiki di open.mp)"
     },
     "46": {
-      "notes": "Pemain akan mati jika dipindah ketika dengan terjun dengan parasut; Parasut diberikan ketika lompat keluar dari pesawat."
+      "notes": "Pemain akan mati jika dipindah ketika dengan terjun dengan parasut; Parasut diberikan ketika lompat keluar dari pesawat"
     },
     "Cellphone": {
-      "notes": "Dihiangkan dari _game_."
+      "notes": "Dihiangkan dari _game_"
     },
     "Jetpack": {
-      "notes": "Tidak bekerja sebagai senjata. Lihat [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)."
+      "notes": "Tidak bekerja sebagai senjata. Lihat [SetPlayerSpecialAction](../functions/SetPlayerSpecialAction)"
     },
     "Skateboard": {
-      "notes": "Dihiangkan dari _game_."
+      "notes": "Dihiangkan dari _game_"
     },
     "47": {
       "name": "Pistol Palsu",

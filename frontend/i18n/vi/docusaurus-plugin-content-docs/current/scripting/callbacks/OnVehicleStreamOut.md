@@ -16,6 +16,8 @@ Callback này được gọi khi một xe bị stream ra khỏi client của ng�
 
 ## Trả về
 
+Callback này không xử lý trả về.
+
 Luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ

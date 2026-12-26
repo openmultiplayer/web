@@ -17,8 +17,9 @@ Bu fonksiyon, desteklenen(../resources/keys) herhangi bir tuşun durumu değişt
 
 ## Çalışınca Vereceği Sonuçlar
 
-- Bu fonksiyon herhangi bir sonuç vermez.
-- Oyun modunda her zaman ilk olarak çağrılır.
+Bu fonksiyon herhangi bir sonuç vermez.
+
+Oyun modunda her zaman ilk olarak çağrılır.
 
 ## Bilmekte fayda var
 

@@ -15,6 +15,8 @@ This callback is called when a player enters the checkpoint set for that player.
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง

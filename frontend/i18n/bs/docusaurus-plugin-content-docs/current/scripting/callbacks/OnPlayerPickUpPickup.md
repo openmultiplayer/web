@@ -16,6 +16,8 @@ Pozvano kada igrač pokupi pickup kreiran funkcijom [CreatePickup](../functions/
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

@@ -23,7 +23,7 @@ Essa callback é chamada quando a sirene de um carro é ligada/desligada.
 
 **1** - Indica que essa callback vai ser passada para o Gamemode em seguida.
 
-Sempre é chamada primeiro em Filterscripts.
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

@@ -15,6 +15,8 @@ Callback ini akan terpanggil ketika sebuah object berpindah setelah [MoveObject]
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Ini akan selalu terpanggil pertama di filterscripts.
 
 ## Contoh

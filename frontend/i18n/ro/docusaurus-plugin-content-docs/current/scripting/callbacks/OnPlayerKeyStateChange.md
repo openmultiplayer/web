@@ -17,8 +17,9 @@ Acest callback este apelat atunci când starea oricărei taste [acceptate](../re
 
 ## Returnări
 
-- This callback does not handle returns.
-- It is always called first in gamemode.
+Acest callback nu se ocupă de returnări.
+
+Este întotdeauna numit primul în modul de joc.
 
 ## Bine de știut
 

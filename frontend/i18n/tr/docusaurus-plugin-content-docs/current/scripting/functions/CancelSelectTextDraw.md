@@ -44,4 +44,7 @@ Bu fonksiyon [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw)'ı ile 
 
 - [SelectTextDraw](SelectTextDraw): Oyuncunun bir TextDraw seçmesi için faresini etkinleştirme.
 - [TextDrawSetSelectable](TextDrawSetSelectable): Bir TextDraw'ın seçilebilirliğini düzenleme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw): Bu fonksiyon, bir oyuncu bir TextDraw'a tıkladığında çağrılır.

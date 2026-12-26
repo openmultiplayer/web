@@ -16,6 +16,8 @@ Ovaj callback je pozvana kada player object biva premješten nakon [MovePlayerOb
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

@@ -15,6 +15,8 @@ Tinatawag ang callback na ito kapag pumasok ang isang player sa checkpoint set p
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples

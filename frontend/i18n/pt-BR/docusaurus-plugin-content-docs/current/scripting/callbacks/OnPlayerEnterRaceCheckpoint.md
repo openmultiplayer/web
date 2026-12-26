@@ -15,6 +15,8 @@ Esta callback é chamada quando um jogador entra em um checkpoint de corrida.
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos

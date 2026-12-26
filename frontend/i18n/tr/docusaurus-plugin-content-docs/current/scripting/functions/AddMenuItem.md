@@ -55,5 +55,8 @@ Geçersiz bir menü kimliği geçtiğinde çöker.
 - [CreateMenu](CreateMenu): Menü oluşturmak.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Menüdeki sütunlardan birinin başlığını ayarlayın.
 - [DestroyMenu](DestroyMenu): Menüyü yok et.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Oynatıcı menüde bir satır seçtiğinde çağrılır.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Oynatıcı menüden çıktığında çağırılır.

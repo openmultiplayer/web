@@ -25,7 +25,7 @@ Essa callback é chamada quando um veículo **re**nasce.
 
 **1** - Indica que essa callback vai ser passada para outros Filterscripts em seguida.
 
-Sempre é chamada primeiro em Filterscripts.
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

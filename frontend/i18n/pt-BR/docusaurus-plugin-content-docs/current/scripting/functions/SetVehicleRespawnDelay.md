@@ -12,6 +12,10 @@ tags: ["vehicle"]
 
 Defina o atraso de reaparecimento de um veículo.
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Parâmetros
 
 | Nome | Descrição |

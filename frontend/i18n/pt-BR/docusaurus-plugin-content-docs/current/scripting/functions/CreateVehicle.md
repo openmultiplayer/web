@@ -16,8 +16,8 @@ Cria um veículo no mundo. Pode ser usado no lugar de [AddStaticVehicleEx](AddSt
 | Float:spawnY                           | A coordenada Y do veículo.                                                                                                     |
 | Float:spawnZ                           | A coordenada Z do veículo.                                                                                                     |
 | Float:angle                            | O ângulo de direção do veículo.                                                                                                |
-| [colour1](../resources/vehiclecolorid) | O ID da cor primária.                                                                                                          |
-| [colour2](../resources/vehiclecolorid) | O ID da cor secundária.                                                                                                        |
+| [colour1](../resources/vehiclecolorid) | O ID da cor primária. -1 para aleatório.                                                                                       |
+| [colour2](../resources/vehiclecolorid) | O ID da cor secundária. -1 para aleatório.                                                                                     |
 | respawnDelay                           | O tempo de espera até que o veículo reapareça sem um motorista, em **segundos**. Usar **-1** impedirá que o veículo reapareça. |
 | bool:addSiren                          | Possui um valor padrão 'falso'. Permite que o veículo tenha uma sirene, desde que o veículo possua uma buzina.                 |
 

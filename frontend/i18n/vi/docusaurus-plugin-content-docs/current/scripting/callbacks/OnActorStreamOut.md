@@ -18,6 +18,8 @@ Callback này được gọi khi một actor được truyền ra khỏi khách 
 
 ## Trả Về
 
+Callback này không xử lý trả về.
+
 Nó luôn được gọi đầu tiên trong các filterscripts.
 
 ## Ví Dụ

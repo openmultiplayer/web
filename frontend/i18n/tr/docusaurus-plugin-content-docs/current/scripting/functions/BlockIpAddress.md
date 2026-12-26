@@ -42,4 +42,7 @@ Joker karakterler bu fonksiyonla kullanılabilir, örneğin `6.9.*.*` IP'sinin e
 ## Bağlantılı Fonksiyonlar
 
 - [UnBlockIpAddress](UnBlockIpAddress): Bloklanmış bir IP'nin bloklanmasını kaldırma.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): Bu fonksiyon, bir oyuncu sunucuya bağlanmaya çalışırken çağrılır.

@@ -16,6 +16,8 @@ Apelat atunci când un jucător preia un pick-up creat cu CreatePickup.
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în modul de joc.
 
 ## Exemple

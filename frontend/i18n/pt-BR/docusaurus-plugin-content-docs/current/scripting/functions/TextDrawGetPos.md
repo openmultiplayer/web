@@ -18,6 +18,10 @@ Obtém a posição (na tela x e y) de um textdraw.
 | &Float:x | Uma variável float na qual armazenar a coordenada X, passada por referência. |
 | &Float:y | Uma variável float na qual armazenar a coordenada Y, passada por referência. |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

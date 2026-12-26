@@ -17,6 +17,10 @@ Sets the position (in-screen x & y) of a textdraw.
 | Float:x     | The X coordinate.                              |
 | Float:y     | The Y coordinate.                              |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

@@ -19,6 +19,10 @@ tags: ["custom model", "custom skin", "simple model"]
 | txdPath[] | 数组变量（引用传递），用于存储 TXD 文件路径 |
 | txdSize   | TXD 路径存储数组的长度                      |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例代码
 
 ```pawn

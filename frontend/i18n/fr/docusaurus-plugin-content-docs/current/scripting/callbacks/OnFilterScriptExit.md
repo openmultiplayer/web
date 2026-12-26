@@ -9,6 +9,10 @@ tags: [filterscripts, déchargé, unloaded, unload]
 
 Cette callback est appelée lorsqu'un filterscript a été déchargé. Elle n'est appelée que dans le filterscript qui est déchargé.
 
+## Retours
+
+Ce rappel ne gère pas les retours.
+
 ## Exemple
 
 ```pawn

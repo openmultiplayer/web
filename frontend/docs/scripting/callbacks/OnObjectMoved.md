@@ -15,6 +15,8 @@ This callback is called when an object is moved after [MoveObject](../functions/
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

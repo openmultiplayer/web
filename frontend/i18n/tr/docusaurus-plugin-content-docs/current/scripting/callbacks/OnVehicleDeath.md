@@ -16,6 +16,8 @@ Bu fonksiyon, bir araç imha edildiğinde çağrılır. - patladığında veya a
 
 ## Çalışınca Verdiği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Filterscript içerisinde her zaman ilk olarak çağrılır.
 
 ## Örnek

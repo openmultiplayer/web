@@ -51,4 +51,7 @@ Ang function na ito ay hindi nagbabalik ng pickup ID na magagamit mo, halimbawa,
 
 - [CreatePickup](CreatePickup): Gumawa ng pickup.
 - [DestroyPickup](DestroyPickup): Sirain ang pickup.
+
+## Related Callbacks
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Tinatawag kapag kinuha ng manlalaro ang isang pickup.

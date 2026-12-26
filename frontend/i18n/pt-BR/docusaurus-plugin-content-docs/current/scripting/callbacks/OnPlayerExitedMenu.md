@@ -15,6 +15,8 @@ Chamado quando um jogador sai se um menu.
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos

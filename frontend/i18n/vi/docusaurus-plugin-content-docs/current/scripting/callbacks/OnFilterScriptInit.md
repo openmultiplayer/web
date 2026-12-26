@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Callback này được gọi khi một filterscript được khởi tạo (tải). Nó chỉ được gọi bên trong filterscript đang được bắt đầu.
 
+## Trả Về
+
+Callback này không xử lý trả về.
+
 ## Ví Dụ
 
 ```pawn

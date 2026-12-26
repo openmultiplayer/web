@@ -42,4 +42,7 @@ Globs podem ser usados nesta função, por exemplo bloquear o IP `6.9.*.*` bloqu
 ## Funções Relacionadas
 
 - [UnBlockIpAddress](UnBlockIpAddress): Desbloqueie um IP que foi bloqueado anteriormente.
+
+## Callbacks Relacionadas
+
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): É chamado quando um jogador está tentando se conectar ao servidor.

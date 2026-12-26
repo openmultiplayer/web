@@ -16,6 +16,8 @@ Callback này được gọi khi một người chơi được stream bởi clie
 
 ## Giá trị trả về
 
+Callback này không xử lý trả về.
+
 Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ

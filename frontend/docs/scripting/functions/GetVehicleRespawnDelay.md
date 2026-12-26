@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Get the respawn delay of a vehicle.
 
+## Returns
+
+The respawn delay of the vehicle in seconds. `0` if the vehicle does not exist.
+
 ## Parameters
 
 | Name      | Description            |

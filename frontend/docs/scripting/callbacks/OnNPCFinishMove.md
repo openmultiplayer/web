@@ -15,6 +15,10 @@ This callback is called when an NPC finishes moving to its target destination.
 | ----- | -------------------------------------- |
 | npcid | The ID of the NPC that finished moving |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

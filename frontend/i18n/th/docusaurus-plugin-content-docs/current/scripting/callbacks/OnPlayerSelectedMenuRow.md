@@ -16,6 +16,8 @@ This callback is called when a player selects an item from a menu (ShowMenuForPl
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในเกมโหมดก่อนเสมอ
 
 ## ตัวอย่าง

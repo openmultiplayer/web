@@ -15,6 +15,8 @@ Deze callback wordt aangeroepen wanneer een speler een race-checkpoint binnengaa
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

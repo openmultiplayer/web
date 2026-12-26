@@ -62,4 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayerObjectPos](GetPlayerObjectPos): Localize um objeto de jogador.
 - [GetPlayerObjectRot](GetPlayerObjectRot): Verifica a rotação de um objeto do jogador.
 - [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): Anexe um objeto de jogador a um jogador.
+
+## Callbacks Relacionadas
+
 - [OnObjectMoved](../callbacks/OnObjectMoved): Chamado quando um objeto para de se mover.

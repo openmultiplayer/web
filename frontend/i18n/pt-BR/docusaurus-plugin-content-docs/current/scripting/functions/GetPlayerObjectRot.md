@@ -20,6 +20,10 @@ Use esta função para obter a rotação atual do objeto. A rotação é salva p
 
 ## Retornos
 
+**true** – A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador e/ou o objeto não existem.
+
 A rotação do objeto é armazenada nas variáveis especificadas.
 
 ## Exemplos

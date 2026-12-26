@@ -18,6 +18,8 @@ Ang callback na ito ay natatawag kapag ang isang manlalaro ay lumabas sa sasakya
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit

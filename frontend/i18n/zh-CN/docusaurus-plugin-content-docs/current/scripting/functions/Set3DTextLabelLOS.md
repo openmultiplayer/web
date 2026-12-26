@@ -16,6 +16,10 @@ tags: ["3dtextlabel"]
 | Text3D:textid | 需要设置视线检测的 3D 文本标签 ID                            |
 | bool:enable   | 启用状态（false=禁用/true=启用）启用后标签无法穿透物体被看到 |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例代码
 
 ```pawn

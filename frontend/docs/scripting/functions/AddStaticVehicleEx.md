@@ -18,8 +18,8 @@ Differs from [AddStaticVehicle](AddStaticVehicle) in only one way: allows a resp
 | Float:spawnY                           | The Y-coordinate for the vehicle.                                                                   |
 | Float:spawnZ                           | The Z-coordinate for the vehicle.                                                                   |
 | Float:angle                            | The facing - angle for the vehicle.                                                                 |
-| [colour1](../resources/vehiclecolorid) | The primary colour ID.                                                                              |
-| [colour2](../resources/vehiclecolorid) | The secondary colour ID.                                                                            |
+| [colour1](../resources/vehiclecolorid) | The primary colour ID. -1 for random.                                                               |
+| [colour2](../resources/vehiclecolorid) | The secondary colour ID. -1 for random.                                                             |
 | respawnDelay                           | The delay until the car is respawned without a driver, in seconds.                                  |
 | bool:addSiren                          | Has a default value 'false'. Enables the vehicle to have a siren, providing the vehicle has a horn. |
 

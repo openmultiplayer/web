@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Deze callback wordt aangeroepen wanneer een NPC spawnt.
 
+## Returns
+
+Deze callback behandelt geen returns.
+
 ## Voorbeelden
 
 ```pawn

@@ -15,6 +15,8 @@ Apelat când un jucător iese dintr-un meniu.
 
 ## Returns
 
+Acest callback nu se ocupă de returnări.
+
 Este întotdeauna numit primul în modul de joc.
 
 ## Exemple

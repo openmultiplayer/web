@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Ang callback na ito ay natatawag kapag ang filterscript ay in-unload sa server.
 
+## Returns
+
+Hindi nag rereturn ang callback na ito.
+
 ## Examples
 
 ```pawn

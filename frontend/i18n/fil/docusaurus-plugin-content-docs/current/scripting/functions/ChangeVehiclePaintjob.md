@@ -39,4 +39,7 @@ ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // binabago ang paint
 ## Related Functions
 
 - [ChangeVehicleColor](ChangeVehicleColor): I-set ang kulay ng isang sasakyan.
+
+## Related Callbacks
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Tinatawag kapag binago ang paintjob ng sasakyan.

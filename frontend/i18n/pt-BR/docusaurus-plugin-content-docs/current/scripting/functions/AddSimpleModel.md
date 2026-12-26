@@ -52,4 +52,7 @@ Atualmente não há restrições sobre quando você pode chamar esta função, m
 ## Funções Relacionadas
 
 - [AddSimpleModelTimed](AddSimpleModelTimed): Adiciona um novo modelo de objeto simples personalizado para download.
+
+## Callbacks Relacionadas
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): É chamada quando um jogador termina o download dos modelos personalizados.

@@ -16,6 +16,8 @@ Callback ini dipanggil ketika pemain mengambil pickup yang dibuat dengan [Create
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama di gamemode.
 
 ## Contoh

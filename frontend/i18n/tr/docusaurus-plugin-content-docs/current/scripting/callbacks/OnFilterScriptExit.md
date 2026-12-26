@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Bu geri çağırma bir filterscript unload edildiğinde tetiklenir. Sadece unload edilen filterscript içinde çalışır.
 
+## Çalışınca Vereceği Sonuçlar
+
+Bu geri çağırma dönüşleri ele almaz.
+
 ## Örnek
 
 ```pawn

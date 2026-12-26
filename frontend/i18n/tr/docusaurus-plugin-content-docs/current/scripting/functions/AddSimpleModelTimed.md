@@ -59,4 +59,7 @@ public OnGameModeInit()
 ## Bağlantılı Fonksiyonlar
 
 - [AddSimpleModel](AddSimpleModel): İndirmek için yeni bir özel basit nesne modeli ekler.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Bir oyuncu özel modelleri indirmeyi bitirdiğinde çağrılır.

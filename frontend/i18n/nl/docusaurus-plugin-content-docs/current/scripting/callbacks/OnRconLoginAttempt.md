@@ -17,6 +17,8 @@ Deze callback wordt aangeroepen wanneer iemand in-game probeert in te loggen op 
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

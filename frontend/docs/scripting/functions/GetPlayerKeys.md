@@ -18,6 +18,10 @@ Check which keys a player is pressing.
 
 ## Returns
 
+**true** on success.
+
+**false** on failure (i.e. player not connected).
+
 The keys are stored in the specified variables.
 
 ## Examples

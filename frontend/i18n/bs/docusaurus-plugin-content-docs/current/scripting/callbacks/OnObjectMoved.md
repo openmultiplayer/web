@@ -15,6 +15,8 @@ Ovaj callback se poziva kada je objekt pomjeren nakon [MoveObject](../functions/
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Callback OnObjectMoved uvijek je prvo pozvan u filterskriptama!
 
 ## Primjeri

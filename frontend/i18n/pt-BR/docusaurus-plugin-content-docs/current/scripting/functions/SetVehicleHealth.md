@@ -47,6 +47,9 @@ A vida máxima do veículo é **1000**. Valores maiores são possíveis. Para ma
 - [GetVehicleHealth](GetVehicleHealth): Verifica a vida de um veículo.
 - [RepairVehicle](RepairVehicle): Repara totalmente um veículo.
 - [SetPlayerHealth](SetPlayerHealth): Define a vida de um jogador.
+
+## Callbacks Relacionadas
+
 - [OnVehicleDeath](../callbacks/OnVehicleDeath): É chamado quando um veículo é destruído.
 
 ## Recursos relacionados

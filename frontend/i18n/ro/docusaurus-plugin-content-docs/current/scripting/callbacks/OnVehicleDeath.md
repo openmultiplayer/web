@@ -16,7 +16,9 @@ Acest callback este apelat atunci când un vehicul este distrus - fie prin explo
 
 ## Returnări
 
-It is always called first in filterscripts.
+Acest callback nu se ocupă de returnări.
+
+Este întotdeauna numit primul în filterscript-uri.
 
 ## Exemple
 

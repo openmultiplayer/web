@@ -24,7 +24,7 @@ Returns the name of a field at a particular index.
 
 ## Returns
 
-Returns 1 if result set handle is valid, otherwise 0.
+Returns **1**, if the function was successful, otherwise **0** if **DBResult:dbresult** is a _NULL_ reference or the column index not available.
 
 ## Examples
 

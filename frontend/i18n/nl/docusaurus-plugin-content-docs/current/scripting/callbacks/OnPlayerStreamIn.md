@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een speler door de client van een andere
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

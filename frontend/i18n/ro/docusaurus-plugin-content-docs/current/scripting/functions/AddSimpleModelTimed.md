@@ -55,4 +55,7 @@ public OnGameModeInit()
 ## Funcții conexe
 
 - [AddSimpleModel](AddSimpleModel): Adaugă un nou model de obiect simplu personalizat pentru descărcare.
+
+## Callback-uri similare
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Apelat când un jucător termină de descărcat modele personalizate.

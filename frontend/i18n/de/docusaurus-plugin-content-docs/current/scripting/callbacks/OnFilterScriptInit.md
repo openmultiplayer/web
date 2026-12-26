@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Wird ausgeführt wenn ein Filterscript gestartet wird (**init**ialize). Wird nur im entsprechenden Filterscript ausgeführt.
 
+## Rückgabe(return value)
+
+Dieses Callback hat keinen Rückgabewert.
+
 ## Beispiele
 
 ```pawn

@@ -12,6 +12,10 @@ Ends the current gamemode.
 | Name | Description |
 | ---- | ----------- |
 
+## ส่งคืน
+
+This function does not return any specific values.
+
 ## ตัวอย่าง
 
 ```pawn

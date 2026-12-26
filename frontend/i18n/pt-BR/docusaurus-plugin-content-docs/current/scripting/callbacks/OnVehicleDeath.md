@@ -16,6 +16,8 @@ Essa callback é executada quando o veículo é destruído - seja explodindo ou 
 
 ## Retornos
 
+Esta callback não lida com retornos.
+
 Sempre executada primeiro nos filterscripts.
 
 ## Exemplos

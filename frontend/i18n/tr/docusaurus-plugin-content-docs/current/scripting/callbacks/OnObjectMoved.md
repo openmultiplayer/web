@@ -15,6 +15,8 @@ Bu geri çağırma obje hareket etmeyi (MoveObject) bıraktıktan sonra çağrı
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman öncelikle filterscriptler içerisinde çağrılır.
 
 ## Örnek

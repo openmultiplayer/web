@@ -16,6 +16,8 @@ Ovaj callback je pozvan kada igrač **krene** da izlazi iz vozila.
 
 ## Return-ovi
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

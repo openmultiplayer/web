@@ -16,6 +16,8 @@ Callback này được gọi khi ai đó cố gắng đăng nhập vào RCON tro
 
 ## Giá trị trả về
 
+Callback này không xử lý trả về.
+
 Nó luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ

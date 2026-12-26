@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Description
 
-The function GetPlayerHealth allows you to retrieve the health of a player. Useful for cheat detection, among other things.
+The function GetPlayerHealth allows you to retrieve the health of a player.
 
 | Name          | Description                                 |
 | ------------- | ------------------------------------------- |

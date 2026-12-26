@@ -39,4 +39,7 @@ ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // Oyuncunun bulundu�
 ## Bağlantılı Fonksiyonlar
 
 - [ChangeVehicleColor](ChangeVehicleColor): Aracın rengini değiştirme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Bu fonksiyon, araç kaplaması değiştiğinde çağrılır.

@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een speler een item uit een menu selecte
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden

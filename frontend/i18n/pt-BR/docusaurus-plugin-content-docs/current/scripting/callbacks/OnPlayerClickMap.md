@@ -22,7 +22,7 @@ OnPlayerClickMap é chamado quando um jogador pocisiona um ponto no mapa do menu
 
 **0** - Indica que esta callback será passada para o próximo filterscript.
 
-Sempre é chamada primeiro em filterscripts.
+Sempre é chamada primeiro na gamemode.
 
 ## Exemplos
 

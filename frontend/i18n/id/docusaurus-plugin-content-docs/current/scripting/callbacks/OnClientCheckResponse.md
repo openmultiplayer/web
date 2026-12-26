@@ -18,6 +18,8 @@ This callback is called when a SendClientCheck request completes.
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama kali di filterscripts.
 
 ## Contoh

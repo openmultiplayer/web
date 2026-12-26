@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een player-object is verplaatst na [Move
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

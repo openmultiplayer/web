@@ -15,7 +15,9 @@ Esta callback é chamada quando um jogador sai de um checkpoint definido para el
 
 ## Retorno
 
-Sempre é chamada primeiro em Filterscripts..
+Esta callback não lida com retornos.
+
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

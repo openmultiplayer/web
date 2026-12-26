@@ -51,4 +51,7 @@ Bu işlev, [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup) gibi kullan
 
 - [CreatePickup](CreatePickup): Pickup oluşturun.
 - [DestroyPickup](DestroyPickup): Pickup yok edin.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Oyuncu bir pickup aldığında çağrılır.
