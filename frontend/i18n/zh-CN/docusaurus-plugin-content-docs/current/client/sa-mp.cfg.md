@@ -25,3 +25,4 @@ sa-mp.cfg 是用于配置 SA-MP 客户端设置的配置文件。该文件位于
 | **nonametagstatus** | 设为 0 时，当其他玩家暂停（打开 Esc 菜单）时，其昵称标签旁会显示沙漏图标（默认启用）。使用 `/nametagstatus` 命令调整。                                    |
 | **fontface**        | 自定义聊天、对话框和计分板的字体（示例：`fontface="Comic Sans MS"`）。非官方支持功能，可能导致异常。                                                      |
 | **fontweight**      | 字体粗细设置（**0=粗体[默认] 1=正常**）。                                                                                                                 |
+| **nohudscalefix** | 启用或禁用雷达比例修正。也可以在游戏中使用客户端命令 /hudscalefix 切换此选项。 |
