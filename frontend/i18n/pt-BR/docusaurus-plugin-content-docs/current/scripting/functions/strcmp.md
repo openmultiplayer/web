@@ -9,12 +9,12 @@ tags: ["string"]
 
 Compara duas strings para ver se são iguais.
 
-| Name                       | Description                                                                                                                                                     |
+| Nome                       | Descrição                                                                                                                                                       |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | const string1[]            | A primeira string a ser comparada.                                                                                                                              |
 | const string2[]            | A segunda string a ser comparada.                                                                                                                               |
 | bool:ignorecase (opcional) | Quando definido como true, o caso não importa - oLÁ é o mesmo que Olá. Quando "false", eles não são os mesmos.                                                  |
-| length (optional)          | Quando esse comprimento é definido, os primeiros x caracteres serão comparados - fazendo "Olá Mundo" e "Olá" com um comprimento de 3 dirá que é a mesma string. |
+| length (opcional)          | Quando esse comprimento é definido, os primeiros x caracteres serão comparados - fazendo "Olá Mundo" e "Olá" com um comprimento de 3 dirá que é a mesma string. |
 
 ## Retorno
 

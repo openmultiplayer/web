@@ -20,7 +20,7 @@ tags: ["limits"]
 | [竞速检查点](../functions/SetPlayerRaceCheckpoint)<sup>(4)</sup>                                                                              | 1             |
 | [检查点](../functions/SetPlayerCheckpoint)<sup>(4)</sup>                                                                                      | 1             |
 | [拾取物](../functions/CreatePickup)<sup>(4)</sup>                                                                                             | 4096          |
-| [全局 3D 标签](../functions/Create3DTextLabel)<sup>(4)</sup>                                                                                  | 1024          |
+| [全局 3D 文本标签](../functions/Create3DTextLabel)<sup>(4)</sup>                                                                                | 1024          |
 | [玩家 3D 文本标签](../functions/CreatePlayer3DTextLabel)<sup>(4)</sup>                                                                        | 1024          |
 | [聊天泡泡字符串](../functions/SetPlayerChatBubble)                                                                                            | 144 字符      |
 | [SetObjectMaterialText](../functions/SetObjectMaterialText), [SetPlayerObjectMaterialText](../functions/SetPlayerObjectMaterialText) 文本长度 | 2048 字符     |
@@ -72,4 +72,4 @@ tags: ["limits"]
 3. 理论上可为单个玩家同时显示所有文本绘图，但不建议这样做
 4. 可通过[流加载插件](https://github.com/samp-incognito/samp-streamer-plugin)突破这些限制，该插件通过仅在玩家附近创建实体等方式工作
 5. 受客户端限制，实际最多仅能显示 51 个角色
-6. 载具 ID 从 1 开始编号，因此实际范围为 1-1999（即使 MAX_VEHICLES 设为 2000），物体和玩家物体 ID 编号规则相同
+6. 载具 ID 从 1 开始编号，因此实际范围为 1-1999（即使 `MAX_VEHICLES` 设为 2000），物体和玩家物体 ID 编号规则相同

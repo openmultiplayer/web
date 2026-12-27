@@ -20,7 +20,7 @@ tags: ["limits"]
 | Cekpoin Balap (_Race Checkpoints_)<sup>(4)</sup>                | 1               |
 | Cekpoin<sup>(4)</sup>                                           | 1               |
 | [Pickup](../functions/CreatePickup)<sup>(4)</sup>               | 4096            |
-| Label 3D Global<sup>(4)</sup>                                   | 1024            |
+| Label Teks 3D Global<sup>(4)</sup>                              | 1024            |
 | Label Teks 3D per-pemain<sup>(4)</sup>                          | 1024            |
 | String Chat Bubble                                              | 144 karakter    |
 | Panjang teks SetObjectMaterialText, SetPlayerObjectMaterialText | 2048 karakter   |
@@ -72,4 +72,4 @@ Catatan:
 3. Ini memungkinkan untuk memunculkan semua Textdraw dalam satu waktu untuk satu play, bagaimanapun ini tidak direkomendasikan.
 4. Untuk mengatasi batasan-batasan ini, dapat menggunakan sebuah [streamer](https://github.com/samp-incognito/samp-streamer-plugin). Streamer hanya bekerja membuat entitas, dll. yang dekat dengan pemain.
 5. Dikarenakan batasan pada klien hanya dapat memunculkan hingga 51 aktor dalam satu waktu.
-6. ID Kendaraan dan ID Object dimulai dari 1 dan dengan demikian memiliki rentang dari 1 hingga 1999, meskipun MAX_VEHICLES bernilai 2000.
+6. ID Kendaraan dan ID Object dimulai dari 1 dan dengan demikian memiliki rentang dari 1 hingga 1999, meskipun `MAX_VEHICLES` bernilai 2000.

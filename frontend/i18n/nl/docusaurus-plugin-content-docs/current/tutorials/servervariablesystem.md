@@ -36,7 +36,7 @@ Het SVar-systeem werkt hetzelfde als PVars, maar de variabelen zijn server-breed
 ## Gerelateerde functies
 
 - [SetSVarInt](../scripting/functions/SetSVarInt): stel een integer in voor een servervariabele.
-- [GetSVarInt](../scripting/functions/GetSVarInt): haal een servervariabele op als integer.
+- [GetSVarInt](../scripting/functions/GetSVarInt): haal de eerder ingestelde integer op van een servervariabele.
 - [SetSVarString](../scripting/functions/SetSVarString): stel een string in voor een servervariabele.
 - [GetSVarString](../scripting/functions/GetSVarString): haal de eerder ingestelde string op van een servervariabele.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): stel een float in voor een servervariabele.

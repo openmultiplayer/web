@@ -18,7 +18,7 @@ Ovaj callback je pozvan kada igrač zatraži preuzimanje custom modela.
 | Ime      | Deskripcija                                                                                               |
 | -------- | --------------------------------------------------------------------------------------------------------- |
 | playerid | ID igrača koji je zatražio preuzimanje custom modela.                                                     |
-| type     | Tip zahtjevaThe type of the request (pogledaj ispod).                                                     |
+| type     | Tip zahtjeva (pogledaj ispod).                                                                            |
 | crc      | [CRC](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) kontrolna suma datoteke prilagođenog modela. |
 
 ## Returns

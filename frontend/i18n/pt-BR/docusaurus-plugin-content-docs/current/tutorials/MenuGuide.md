@@ -28,14 +28,14 @@ Agora uma breve explicação sobre os argumentos de [CreateMenu](../scripting/fu
 
 **Parâmetros:**
 
-| Parâmetro       | Especifica                                                       |
-| --------------- | ---------------------------------------------------------------- |
-| const title[]   | O cabeçalho do menu                                              |
-| columns         | O número aqui define quantas colunas são usadas (2 é o máximo)   |
-| Float:x         | A posição em altura do menu na tela (da esquerda para a direita) |
-| Float:y         | A posição em largura do menu na tela (de cima para baixo)        |
-| Float:col1width | A largura da primeira coluna                                     |
-| Float:col2width | A largura da segunda coluna                                      |
+| Parâmetro       | Especifica                                                        |
+| --------------- | ----------------------------------------------------------------- |
+| const title[]   | O cabeçalho do menu                                               |
+| columns         | O número aqui define quantas colunas são usadas (2 é o máximo)    |
+| Float:x         | A posição horizontal do menu na tela (da esquerda para a direita) |
+| Float:y         | A posição vertical do menu na tela (de cima para baixo)           |
+| Float:col1width | A largura da primeira coluna                                      |
+| Float:col2width | A largura da segunda coluna                                       |
 
 ## Adicionar alguns itens ao menu
 

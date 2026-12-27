@@ -20,7 +20,7 @@ tags: ["limits"]
 | [Race Checkpoints](../functions/SetPlayerRaceCheckpoint)<sup>(4)</sup>                                                                           | 1              |
 | [Checkpoints](../functions/SetPlayerCheckpoint)<sup>(4)</sup>                                                                                    | 1              |
 | [Pickups](../functions/CreatePickup)<sup>(4)</sup>                                                                                               | 4096           |
-| [Global 3D Labels](../functions/Create3DTextLabel)<sup>(4)</sup>                                                                                 | 1024           |
+| [Global 3D Text Labels](../functions/Create3DTextLabel)<sup>(4)</sup>                                                                            | 1024           |
 | [Per-player 3D Text Labels](../functions/CreatePlayer3DTextLabel)<sup>(4)</sup>                                                                  | 1024           |
 | [Chat Bubble String](../functions/SetPlayerChatBubble)                                                                                           | 144 tekens     |
 | [SetObjectMaterialText](../functions/SetObjectMaterialText), [SetPlayerObjectMaterialText](../functions/SetPlayerObjectMaterialText) tekstlengte | 2048 tekens    |

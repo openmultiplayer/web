@@ -20,16 +20,16 @@ Hay dos formas de crear pickup [CreatePickup](../scripting/functions/CreatePicku
 
 **La forma de [CreatePickup](../scripting/functions/CreatePickup) es:**
 
-**Parameters:**
+**Parámetros:**
 
-| Nombre       | Descripción                                                                                             |
-| ------------ | ------------------------------------------------------------------------------------------------------- |
-| modelo       | El modelo que queres usar                                                                               |
-| typo         | El typo de pickup que es utiliza                                                                        |
-| Float:X      | La X-coordenada para el pickup.                                                                         |
-| Float:Y      | La Y-coordinate para el pickup.                                                                         |
-| Float:Z      | La Z-coordinate para el pickup.                                                                         |
-| virtualworld | El mundo virtual de la pickup. La mundo virtual de -1 se va a ensenar para todos los mundos virtruales. |
+| Nombre       | Descripción                                                                                |
+| ------------ | ------------------------------------------------------------------------------------------ |
+| model        | El modelo que se usará para la pickup.                                                     |
+| type         | El tipo de pickup que se creará.                                                           |
+| Float:X      | La coordenada X de la pickup.                                                              |
+| Float:Y      | La coordenada Y de la pickup.                                                              |
+| Float:Z      | La coordenada Z de la pickup.                                                              |
+| virtualworld | El ID del mundo virtual de la pickup. Usa -1 para mostrarla en todos los mundos virtuales. |
 
 Para este ejemplo, crearemos un pickup en Grove Street.
 

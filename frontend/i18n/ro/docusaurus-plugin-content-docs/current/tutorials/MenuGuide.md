@@ -26,12 +26,12 @@ teleportmenu = CreateMenu("Teleportmenu", 2, 200.0, 100.0, 150.0, 150.0);
 
 Acum o explicație despre argumentele [CreateMenu](../scripting/functions/CreateMenu). **Parametrii:**
 
-| Parameter       | Specifies                                                                    |
+| Parametru       | Descriere                                                                    |
 | --------------- | ---------------------------------------------------------------------------- |
 | const title[]   | Antetul meniului                                                             |
 | columns         | Numărul de aici definește cât de multe coloane sunt utilizate (2 este maxim) |
-| Float:x         | Poziția înaltă a meniului pe ecran (de la stânga la dreapta)                 |
-| Float:y         | Poziția lățimii meniului pe ecran (sus și jos)                               |
+| Float:x         | Poziția orizontală a meniului pe ecran (de la stânga la dreapta)             |
+| Float:y         | Poziția verticală a meniului pe ecran (sus și jos)                           |
 | Float:col1width | Lățimea primei coloane                                                       |
 | Float:col2width | Lățimea celei de-a doua coloane                                              |
 
@@ -57,7 +57,7 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 Explicația pentru [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parameter    | Specifies                                        |
+| Parametru    | Descriere                                        |
 | ------------ | ------------------------------------------------ |
 | Menu:menuid  | Meniul din meniul în care va fi afișat elementul |
 | column       | Coloana în care va fi afișat elementul           |

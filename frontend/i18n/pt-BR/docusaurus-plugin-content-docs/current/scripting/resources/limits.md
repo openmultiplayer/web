@@ -21,7 +21,7 @@ tags: ["limits"]
 | [Race Checkpoints](../functions/SetPlayerRaceCheckpoint)<sup>(4)</sup> | 1 |
 | [Checkpoints](../functions/SetPlayerCheckpoint)<sup>(4)</sup> | 1 |
 | [Pickups](../functions/CreatePickup)<sup>(4)</sup> | 4096 |
-| [Global 3D Labels](../functions/Create3DTextLabel)<sup>(4)</sup> | 1024 |
+| [Global 3D Text Labels](../functions/Create3DTextLabel)<sup>(4)</sup> | 1024 |
 | [Per-player 3D Text Labels](../functions/CreatePlayer3DTextLabel)<sup>(4)</sup> | 1024 |
 | [Chat Bubble String](../functions/SetPlayerChatBubble) | 144 caracteres |
 | [SetObjectMaterialText](../functions/SetObjectMaterialText), [SetPlayerObjectMaterialText](../functions/SetPlayerObjectMaterialText) Text length | 2.048 caracteres |
@@ -73,4 +73,4 @@ tags: ["limits"]
 3. É possível mostrar todos os Textdraws ao mesmo tempo para um jogador, porém isso não é recomendado.
 4. Para contornar esses limites, é possível utilizar um [streamer](https://github.com/samp-incognito/samp-streamer-plugin). Os streamers funcionam apenas criando entidades, etc., que estão próximas dos jogadores.
 5. Devido a limitações do cliente, apenas até 51 atores podem ser exibidos por vez.
-6. O veículo IDs começa em ID 1 e, portanto, varia de 1 a 1999, mesmo que MAX_VEHICLES seja 2000. Objetos e objetos de jogador também começam em ID 1.
+6. O veículo IDs começa em ID 1 e, portanto, varia de 1 a 1999, mesmo que `MAX_VEHICLES` seja 2000. Objetos e objetos de jogador também começam em ID 1.

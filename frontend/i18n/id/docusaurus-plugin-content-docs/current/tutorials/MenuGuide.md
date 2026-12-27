@@ -28,14 +28,14 @@ Sedikit penjelasan tentang argumen [CreateMenu](../scripting/functions/CreateMen
 
 **Parameters:**
 
-| Parameter       | Menentukan                                                            |
-| --------------- | --------------------------------------------------------------------- |
-| const title[]   | Judul menu                                                            |
-| columns         | Angka yang menentukan berapa banyak kolom yang digunakan (maksimal 2) |
-| Float:x         | Untuk menentukan posisi tinggi dari menu pada layar (kiri ke kanan)   |
-| Float:y         | Untuk menentukan lebar dari menu pada layar (atas dan bawah)          |
-| Float:col1width | Lebar dari kolom pertama                                              |
-| Float:col2width | Lebar dari kolom kedua                                                |
+| Parameter       | Menentukan                                                              |
+| --------------- | ----------------------------------------------------------------------- |
+| const title[]   | Judul menu                                                              |
+| columns         | Angka yang menentukan berapa banyak kolom yang digunakan (maksimal 2)   |
+| Float:x         | Untuk menentukan posisi horizontal dari menu pada layar (kiri ke kanan) |
+| Float:y         | Untuk menentukan posisi vertikal dari menu pada layar (atas dan bawah)  |
+| Float:col1width | Lebar dari kolom pertama                                                |
+| Float:col2width | Lebar dari kolom kedua                                                  |
 
 ## Menambahkan beberapa menu item
 

@@ -9,11 +9,11 @@ tags: ["file management"]
 
 Promijenite trenutni položaj u datoteci. Kroz datoteku možete tražiti unaprijed ili unatrag.
 
-| Ime                | Deskripcija                                                                      |
-| ------------------ | -------------------------------------------------------------------------------- |
-| File:handle        | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).                     |
-| position           | Nova pozicija u datoteci, u odnosu na parametar odakle (vidi dolje) (zadano: 0). |
-| seek_whence:whence | Početni položaj na koji se odnosi položaj parametra (zadano: `seek_start`).      |
+| Ime                | Deskripcija                                                                 |
+| ------------------ | --------------------------------------------------------------------------- |
+| File:handle        | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).                |
+| position           | Nova pozicija u datoteci, u odnosu na parametar `whence` (zadano: 0).       |
+| seek_whence:whence | Početni položaj na koji se odnosi položaj parametra (zadano: `seek_start`). |
 
 ## Returns
 

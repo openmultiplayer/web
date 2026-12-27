@@ -1420,7 +1420,7 @@ Of course, this only concerns functions that support formatting, such as `printf
 
 - **The `%q` specifier**
 
-This one doesn’t hold any big importance in our main topic, it’ widely used to escape sensitive strings when working with _SQLite_, and trust me, nobody wants to fall under the [Bobby table](https://bobby-tables.com/about) case.
+This one doesn’t hold any big importance in our main topic, it’s widely used to escape sensitive strings when working with _SQLite_, and trust me, nobody wants to fall under the [Bobby table](https://bobby-tables.com/about) case.
 
 Back when we introduced the placeholders, we reference a specific formula concerning them, as a reminder, here it is;
 

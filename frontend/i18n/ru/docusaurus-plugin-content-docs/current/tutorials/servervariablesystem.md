@@ -44,5 +44,5 @@ tags: ["tutorial", "server variable", "svar"]
 - [SetSVarString](../scripting/functions/SetSVarString): установить строчное значение серверной переменной.
 - [GetSVarString](../scripting/functions/GetSVarString): получить строчное значение серверной переменной.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): установить число с плавающей точкой в качестве значения серверной переменной.
-- [GetSVarFloat](../scripting/functions/GetSVarFloat): получить целочисленное значение серверной переменной в виде числа с плавающей точкой.
+- [GetSVarFloat](../scripting/functions/GetSVarFloat): получить значение серверной переменной в виде числа с плавающей точкой.
 - [DeleteSVar](../scripting/functions/DeleteSVar): удалить серверную переменную.
