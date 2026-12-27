@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Open a file (to read from or write to).
 
-| Name   | Description                                                                                                                                |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| name[] | The path to the file to open (if just a filename is specified, it will open the file with the name specified in the 'scriptfiles' folder). |
-| mode   | The mode to open the file with (default: io_readwrite).                                                                                    |
+| Name         | Description                                                                                                                                |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| const name[] | The path to the file to open (if just a filename is specified, it will open the file with the name specified in the 'scriptfiles' folder). |
+| mode         | The mode to open the file with (default: io_readwrite).                                                                                    |
 
 ## ส่งคืน
 

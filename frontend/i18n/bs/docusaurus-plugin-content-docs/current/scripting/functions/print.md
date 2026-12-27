@@ -11,7 +11,7 @@ Ispisuje formatirani niz na konzoli (ne chat u igri) i logovima (log.txt).
 
 | Ime                   | Deskripcija                         |
 | --------------------- | ----------------------------------- |
-| string[]              | String za ispisati.                 |
+| const string[]        | String za ispisati.                 |
 | foreground (optional) | Boja u prvom planu koja se koristi. |
 | background (optional) | Pozadinska boja koja se koristi.    |
 | highlight (optional)  | Istaknuta boja za upotrebu.         |

@@ -11,7 +11,7 @@ Menü oluşturma.
 
 | Parametre       | Açıklama                                                          |
 | --------------- | ----------------------------------------------------------------- |
-| title[]         | Menünün başlık metni.                                             |
+| const title[]   | Menünün başlık metni.                                             |
 | columns         | Menü içerisinde kaç sütun olacağı.                                |
 | Float:x         | Menünün X konumu. (640x460 tuval - 0 menüyü en sola yerleştirir). |
 | Float:y         | Menünün Y konumu. (640x460 tuval - 0 menüyü en üste koyar.).      |

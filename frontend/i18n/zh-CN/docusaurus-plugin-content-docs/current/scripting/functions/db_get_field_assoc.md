@@ -18,7 +18,7 @@ tags: ["sqlite"]
 | 参数              | 说明                                       |
 | ----------------- | ------------------------------------------ |
 | DBResult:dbresult | 查询结果句柄（由[db_query](db_query)返回） |
-| field[]           | 目标字段名称                               |
+| const field[]     | 目标字段名称                               |
 | result[]          | 存储结果的字符数组                         |
 | maxlength         | 结果的最大存储长度                         |
 

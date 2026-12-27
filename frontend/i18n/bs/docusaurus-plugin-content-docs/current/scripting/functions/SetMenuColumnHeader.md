@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Postavlja naslov stupca u meniju.
 
-| Ime    | Deskripcija                           |
-| ------ | ------------------------------------- |
-| menuid | ID menija za izmijeniti.              |
-| column | Stupac (0 ili 1) za postaviti naslov. |
-| text[] | Tekst opisa za stupac.                |
+| Ime          | Deskripcija                           |
+| ------------ | ------------------------------------- |
+| menuid       | ID menija za izmijeniti.              |
+| column       | Stupac (0 ili 1) za postaviti naslov. |
+| const text[] | Tekst opisa za stupac.                |
 
 ## Returns
 

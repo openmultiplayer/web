@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Adaugă un element la un meniu specificat.
 
-| Nume    | Descriere                                  |
-| ------- | ------------------------------------------ |
-| menuid  | ID-ul meniului pentru a adăuga un element. |
-| column  | Coloana la care se adaugă elementul.       |
-| title[] | Titlul pentru noul element de meniu.       |
+| Nume          | Descriere                                  |
+| ------------- | ------------------------------------------ |
+| menuid        | ID-ul meniului pentru a adăuga un element. |
+| column        | Coloana la care se adaugă elementul.       |
+| const title[] | Titlul pentru noul element de meniu.       |
 
 ## Se intoarce
 

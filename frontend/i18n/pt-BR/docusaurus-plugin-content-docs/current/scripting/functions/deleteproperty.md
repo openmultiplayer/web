@@ -9,11 +9,11 @@ tags: ["core", "property"]
 
 Apaga uma propriedade definida anteriormente com [setproperty](setproperty).
 
-| Nome   | Descrição                                                                                               |
-| ------ | ------------------------------------------------------------------------------------------------------- |
-| id     | Máquina virtual a usar. Deve manter-se como zero. _(opcional=0)_                                        |
-| name[] | Nome da propriedade. Deve deixar-se em branco ("").                                                     |
-| value  | ID único da propriedade. Use uma função hash para calcular a partir de uma string. _(opcional=cellmin)_ |
+| Nome         | Descrição                                                                                               |
+| ------------ | ------------------------------------------------------------------------------------------------------- |
+| id           | Máquina virtual a usar. Deve manter-se como zero. _(opcional=0)_                                        |
+| const name[] | Nome da propriedade. Deve deixar-se em branco ("").                                                     |
+| value        | ID único da propriedade. Use uma função hash para calcular a partir de uma string. _(opcional=cellmin)_ |
 
 ## retorno
 

@@ -18,7 +18,7 @@ Get the contents of field with specified name.
 | Name              | Description                        |
 | ----------------- | ---------------------------------- |
 | DBResult:dbresult | The result to get the data from    |
-| field[]           | The fieldname to get the data from |
+| const field[]     | The fieldname to get the data from |
 | result[]          | The result                         |
 | maxlength         | The max length of the field        |
 

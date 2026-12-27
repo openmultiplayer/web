@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Dodaje stavku/item u određeni meniju.
 
-| Ime     | Deskripcija                             |
-| ------- | --------------------------------------- |
-| menuid  | ID menija u kojem dodajete stavku/item. |
-| column  | Rubrika u koju dodajete stavku/item.    |
-| title[] | Naslov nove stavke/itema.               |
+| Ime           | Deskripcija                             |
+| ------------- | --------------------------------------- |
+| menuid        | ID menija u kojem dodajete stavku/item. |
+| column        | Rubrika u koju dodajete stavku/item.    |
+| const title[] | Naslov nove stavke/itema.               |
 
 ## Returns
 

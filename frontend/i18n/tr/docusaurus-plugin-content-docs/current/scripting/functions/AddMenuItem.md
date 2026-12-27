@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Belirli bir menüye öğe ekler.
 
-| İsim    | Açıklama                       |
-| ------- | ------------------------------ |
-| menuid  | Öğe eklemek için menü kimliği. |
-| column  | Öğenin ekleneceği sütun.       |
-| title[] | Yeni menü öğesinin başlığı.    |
+| İsim          | Açıklama                       |
+| ------------- | ------------------------------ |
+| menuid        | Öğe eklemek için menü kimliği. |
+| column        | Öğenin ekleneceği sütun.       |
+| const title[] | Yeni menü öğesinin başlığı.    |
 
 ## Çalışınca Vereceği Sonuçlar
 

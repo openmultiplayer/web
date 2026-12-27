@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Delete a file.
 
-| Name   | Description                                                   |
-| ------ | ------------------------------------------------------------- |
-| name[] | The **path** of the file to delete. (NOTE: NOT a file handle) |
+| Name         | Description                                                   |
+| ------------ | ------------------------------------------------------------- |
+| const name[] | The **path** of the file to delete. (NOTE: NOT a file handle) |
 
 ## ส่งคืน
 

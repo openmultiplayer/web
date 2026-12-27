@@ -12,7 +12,7 @@ Defina o nome do modo de jogo que aparece no navegador do servidor.
 
 | Nome | Descrição |
 | ---------------- | ------------------------------------------ |
-| format[] | O nome do modo de jogo a ser exibido.              |
+| const format[] | O nome do modo de jogo a ser exibido.              |
 | OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag. |
 
 ## Retornos

@@ -11,7 +11,7 @@ Kreiraj meni.
 
 | Ime             | Deskripcija                                                            |
 | --------------- | ---------------------------------------------------------------------- |
-| title[]         | Naslov novog menija.                                                   |
+| const title[]   | Naslov novog menija.                                                   |
 | columns         | Koliko kolona će novi meni imati.                                      |
 | Float:x         | X pozicija menija (640x460 sučelje - 0 stavio bi meni krajnje lijevo). |
 | Float:y         | Y pozicija menija (640x460 sučelje - 0 stavio bi meni krajnje gore).   |

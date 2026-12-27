@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Esta função adiciona um item a um menu especificado.
 
-| Nome    | Descrição                                    |
-| ------- | -------------------------------------------- |
-| menuid  | O ID do menu ao qual o item será adicionado. |
-| column  | A coluna em que o item será adicionado.      |
-| title[] | O título do novo item de menu.               |
+| Nome          | Descrição                                    |
+| ------------- | -------------------------------------------- |
+| menuid        | O ID do menu ao qual o item será adicionado. |
+| column        | A coluna em que o item será adicionado.      |
+| const title[] | O título do novo item de menu.               |
 
 ## Retornos
 

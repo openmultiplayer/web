@@ -12,7 +12,7 @@ Dobiva sadržaj polja kao string s navedenim imenom polja.
 | Ime               | Deskripcija                      |
 | ----------------- | -------------------------------- |
 | DBResult:dbresult | Rezultat za dobivanje podataka.  |
-| field[]           | Indeks polja za dobivanje imena. |
+| const field[]     | Indeks polja za dobivanje imena. |
 | result[]          | Rezultat.                        |
 | maxlength         | Maksimalna dužina polja.         |
 

@@ -9,9 +9,9 @@ tags: ["gamemode", "server"]
 
 Postavi ime gamemode-a, koje se pojavljuje u pretraživaču servera (server listi).
 
-| Ime      | Deskripcija                  |
-| -------- | ---------------------------- |
-| string[] | Ime gamemode-a za prikazati. |
+| Ime            | Deskripcija                  |
+| -------------- | ---------------------------- |
+| const string[] | Ime gamemode-a za prikazati. |
 
 ## Returns
 
