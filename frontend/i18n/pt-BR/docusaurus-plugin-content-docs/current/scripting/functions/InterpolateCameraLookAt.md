@@ -20,7 +20,7 @@ Interpole o ponto de observação da câmera de um jogador entre duas coordenada
 | Float:toY | A posição Y para a qual a câmera deve se mover |
 | Float:toZ | A posição Z para a qual a câmera deve se mover |
 | time | Tempo em milissegundos para completar a interpolação |
-| CAM_MOVE:cut | O ['jumpcut'](../resources/cameracutstyles) a ser usado. O padrão é CAMERA_CUT (inútil). Defina como CAMERA_MOVE para interpolação. |
+| CAM_MOVE:cut | O ['jumpcut'](../resources/cameracutstyles) a ser usado. O padrão é `CAMERA_CUT` (inútil). Defina como `CAMERA_MOVE` para interpolação. |
 
 ## Retornos
 

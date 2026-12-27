@@ -24,6 +24,6 @@ This page contains all of the bullet hit types which are used by [OnPlayerWeapon
 
 :::caution
 
-BULLET_HIT_TYPE_PLAYER is also called for NPCs. Actors are ignored by this callback and detects as BULLET_HIT_TYPE_NONE.
+`BULLET_HIT_TYPE_PLAYER` is also called for NPCs. Actors are ignored by this callback and detects as `BULLET_HIT_TYPE_NONE`.
 
 :::

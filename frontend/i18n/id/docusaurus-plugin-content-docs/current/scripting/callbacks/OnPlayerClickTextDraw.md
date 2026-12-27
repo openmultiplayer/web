@@ -9,10 +9,10 @@ tags: ["player", "textdraw"]
 
 Callback ini akan terpanggil ketika pemain mengklik sebuah textraw atau membatalkan 'select' mode dengan tombol ESC.
 
-| Nama      | Deskripsi                                                               |
-| --------- | ----------------------------------------------------------------------- |
-| playerid  | ID dari pemain yang mengklik textdraw.                                  |
-| clickedid | ID dari textraw yang diklik. INVALID_TEXT_DRAW jika seleksi dibatalkan. |
+| Nama      | Deskripsi                                                                 |
+| --------- | ------------------------------------------------------------------------- |
+| playerid  | ID dari pemain yang mengklik textdraw.                                    |
+| clickedid | ID dari textraw yang diklik. `INVALID_TEXT_DRAW` jika seleksi dibatalkan. |
 
 ## Returns
 

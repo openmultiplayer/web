@@ -21,7 +21,7 @@ Fügt ein 'static' vehicle (models werden für den Spieler vorgeladen) zum Gamem
 
 ## Rückgabe(return value)
 
-Die vehicleID des erstellten Fahrzeug (zwischen 1 und MAX_VEHICLES).
+Die vehicleID des erstellten Fahrzeug (zwischen 1 und `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** wenn das Fahrzeug nicht erstellt werden konnte (Fahrzeug-Limit ist erreicht oder fehlerhafte model ID).
 

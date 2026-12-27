@@ -24,6 +24,6 @@ Se foloseste in [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot).
 
 :::caution
 
-BULLET_HIT_TYPE_PLAYER este apelat și pentru NPC-uri. Actorii sunt ignorați de acest apel invers și detectează ca BULLET_HIT_TYPE_NONE.
+`BULLET_HIT_TYPE_PLAYER` este apelat și pentru NPC-uri. Actorii sunt ignorați de acest apel invers și detectează ca `BULLET_HIT_TYPE_NONE`.
 
 :::

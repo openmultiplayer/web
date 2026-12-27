@@ -49,7 +49,7 @@ SA-MP uses bitmasking to determine which keys are pressed and which are not. Her
 #define KEY_AIM KEY_HANDBRAKE
 ```
 
-or use KEY_HANDBRAKE.
+or use `KEY_HANDBRAKE`.
 
 **(2):** This key can not be detected when the player is in [spectator mode](../functions/TogglePlayerSpectating).
 

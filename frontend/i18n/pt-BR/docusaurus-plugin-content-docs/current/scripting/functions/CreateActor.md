@@ -23,7 +23,7 @@ Cria um 'ator' estático no mundo. Estes 'atores' são como NPCs, porém têm fu
 
 O ID do ator criado (começando em 0).
 
-INVALID_ACTOR_ID (65535) se o limite de atores (1000) for atingido.
+`INVALID_ACTOR_ID` (65535) se o limite de atores (1000) for atingido.
 
 ## Exemplos
 
@@ -55,7 +55,7 @@ public OnGameModeExit()
 :::warning
 
 - Atores são completamente separados dos NPCs. Eles NÃO usam IDs/slots de jogadores no servidor e NÃO PODEM ser manipulados como NPCs.
-- Atores são limitados a 1000 (MAX_ACTORS).
+- Atores são limitados a 1000 (`MAX_ACTORS`).
 - Atores podem ser empurrados por veículos, use um timer para colocá-los de volta em suas posições.
 
 :::

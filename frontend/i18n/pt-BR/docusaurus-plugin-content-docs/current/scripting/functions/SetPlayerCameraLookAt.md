@@ -16,7 +16,7 @@ Defina a direção para a qual a câmera do jogador olha. Geralmente destinado a
 | Float:x | A coordenada X para a câmera do jogador olhar.                                                                                           |
 | Float:y | A coordenada Y para a câmera do jogador olhar.                                                                                           |
 | Float:z | A coordenada Z para a câmera do jogador olhar.                                                                                           |
-| CAM_MOVE:cut | O [estilo](../resources/cameracutstyles) da alteração. Pode ser usado para interpolar (mudar lentamente) da posição antiga para a nova usando CAMERA_MOVE. |
+| CAM_MOVE:cut | O [estilo](../resources/cameracutstyles) da alteração. Pode ser usado para interpolar (mudar lentamente) da posição antiga para a nova usando `CAMERA_MOVE`. |
 
 ## Retornos
 

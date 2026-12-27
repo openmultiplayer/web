@@ -27,7 +27,7 @@ Create a static 'actor' in the world. These 'actors' are like NPCs, however they
 
 The created Actor ID (start at 0).
 
-INVALID_ACTOR_ID (65535) If the actor limit (1000) is reached.
+`INVALID_ACTOR_ID` (65535) If the actor limit (1000) is reached.
 
 ## ตัวอย่าง
 
@@ -53,7 +53,7 @@ public OnGameModeInit()
 :::warning
 
 - Actors are completely separate from NPCs. They do NOT use player IDs/slots on the server and CANNOT be handled like NPCs.
-- Actors are limited to 1000 (MAX_ACTORS).
+- Actors are limited to 1000 (`MAX_ACTORS`).
 - Actors can be pushed by vehicles, use a timer to put them back at their positions.
 
 :::

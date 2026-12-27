@@ -23,7 +23,7 @@ Adaugă un vehicul 'static' (modelele sunt preîncărcate pentru jucători) la m
 
 ## Se intoarce
 
-Codul vehiculului vehiculului creat (1 - MAX_VEHICLES).
+Codul vehiculului vehiculului creat (1 - `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** dacă vehiculul nu a fost creat (limita vehiculului a fost atinsă sau ID-ul modelului vehiculului nevalid a fost trecut).
 

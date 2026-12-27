@@ -23,7 +23,7 @@ Cria um veículo no mundo. Pode ser usado no lugar de [AddStaticVehicleEx](AddSt
 
 ## Retornos
 
-O ID do veículo criado (1 até MAX_VEHICLES).
+O ID do veículo criado (1 até `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** se o veículo não for criado (limite de veículos atingido ou modelo de veículo inválido).
 

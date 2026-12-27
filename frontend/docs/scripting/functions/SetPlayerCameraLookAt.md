@@ -9,13 +9,13 @@ tags: ["player", "camera"]
 
 Set the direction a player's camera looks at. Generally meant to be used in combination with [SetPlayerCameraPos](SetPlayerCameraPos).
 
-| Name         | Description                                                                                                                                    |
-| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| playerid     | The ID of the player whose camera to set.                                                                                                      |
-| Float:x      | The X coordinate for the player's camera to look at.                                                                                           |
-| Float:y      | The Y coordinate for the player's camera to look at.                                                                                           |
-| Float:z      | The Z coordinate for the player's camera to look at.                                                                                           |
-| CAM_MOVE:cut | The [style](../resources/cameracutstyles) of the change. Can be used to interpolate (change slowly) from old pos to new pos using CAMERA_MOVE. |
+| Name         | Description                                                                                                                                      |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| playerid     | The ID of the player whose camera to set.                                                                                                        |
+| Float:x      | The X coordinate for the player's camera to look at.                                                                                             |
+| Float:y      | The Y coordinate for the player's camera to look at.                                                                                             |
+| Float:z      | The Z coordinate for the player's camera to look at.                                                                                             |
+| CAM_MOVE:cut | The [style](../resources/cameracutstyles) of the change. Can be used to interpolate (change slowly) from old pos to new pos using `CAMERA_MOVE`. |
 
 ## Returns
 

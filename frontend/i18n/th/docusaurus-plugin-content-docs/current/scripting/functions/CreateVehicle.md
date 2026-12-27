@@ -23,7 +23,7 @@ Creates a vehicle in the world. Can be used in place of AddStaticVehicleEx at an
 
 ## ส่งคืน
 
-The vehicle ID of the vehicle created (1 to MAX_VEHICLES).
+The vehicle ID of the vehicle created (1 to `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** if vehicle was not created (vehicle limit reached or invalid vehicle model ID passed).
 

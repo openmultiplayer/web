@@ -22,7 +22,7 @@ Creates an object at specified coordinates in the game world.
 
 ## Returns
 
-The ID of the object that was created, or INVALID_OBJECT_ID if the object limit (MAX_OBJECTS) was reached.
+The ID of the object that was created, or `INVALID_OBJECT_ID` if the object limit (`MAX_OBJECTS`) was reached.
 
 ## Examples
 

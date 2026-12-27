@@ -40,7 +40,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 :::note
 
-When the player state is PLAYER_STATE_DRIVER or PLAYER_STATE_PASSENGER this function returns the weapon held by the player before they entered the vehicle. (Fixed in open.mp)
+When the player state is `PLAYER_STATE_DRIVER` or `PLAYER_STATE_PASSENGER` this function returns the weapon held by the player before they entered the vehicle. (Fixed in open.mp)
 
 :::
 

@@ -23,7 +23,7 @@ Oyun modunda oyuncular için modeli daha önceden yüklenmiş olan statik araç 
 
 ## Çalışınca Vereceği Sonuçlar
 
-Oluşturulan aracın ID'si: (1 - MAX_VEHICLES) araç oluşturuldu.
+Oluşturulan aracın ID'si: (1 - `MAX_VEHICLES`) araç oluşturuldu.
 
 **INVALID_VEHICLE_ID (65535)**: araç oluşturulamadı. (hatalı model ya da araç limiti aşıldığı için).
 

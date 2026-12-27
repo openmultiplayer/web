@@ -23,7 +23,7 @@ Membuat kendaraan di dunia. Dapat digunakan sebagai pengganti AddStaticVehicleEx
 
 ## Returns
 
-ID kendaraan dari kendaraan yang dibuat (1 hingga MAX_VEHICLES).
+ID kendaraan dari kendaraan yang dibuat (1 hingga `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** jika kendaraan tidak dibuat (batas kendaraan terlewati atau ID model kendaraan tidak valid).
 

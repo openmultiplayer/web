@@ -53,7 +53,7 @@ Vamos presumir que você deseja detectar quando um jogador pressiona o botão FI
 if (newkeys == KEY_FIRE)
 ```
 
-Este código pode funcionar no seu teste, mas está errado e seu teste é insuficiente. Tente agaixar e atirar, o seu código irá para de funcionar instantaneamente. Por que? pois "newkeys" não é mais "KEY_FIRE", agora é o mesmo que "KEY_FIRE" junto de "KEY_CROUCH" (tecla para abaixar).
+Este código pode funcionar no seu teste, mas está errado e seu teste é insuficiente. Tente agaixar e atirar, o seu código irá para de funcionar instantaneamente. Por que? pois `newkeys` não é mais `KEY_FIRE`, agora é o mesmo que `KEY_FIRE` junto de `KEY_CROUCH` (tecla para abaixar).
 
 ### Como verificar uma tecla corretamente
 
@@ -63,15 +63,13 @@ Então, se a variável pode conter múltiplas teclas, de uma vez, como você ver
 if (newkeys & KEY_FIRE)
 ```
 
-Note that the single <strong>&</strong> is correct - this is a bitwise AND, not a logical AND, which is what the two ampersands are called.
-
 Note que o <strong>&</strong> sozinho está correto, este é um AND bitwise e não um AND lógico.
 
 Agora se testar o código irá funcionar, mesmo se agaixar ou levantar e pressionar a tecla de atirar. Entretanto, ainda há um pequeno problema, irá atirar desde que você esteja pressionando a tecla. OnPlayerKeyStateChange é chamado sempre que uma tecla muda, e aquele código é verdadeire sempre que a botão de atirar e pressionado. Se você pressionar "fire" o código será chamado, porém se essa tecla estiver pressionada e você pressionar a tecla para agaixar o código será chamda de novo, pois pressinou a tecla para agaixar. Como detectar quando uma tecla é PRIMEIRAMENTE pressionada mas não chamada novamente quando pressionada e segurada e outra tecla é pressionada?
 
 ### Como verificar uma tecla que foi pressionada
 
-Aqui é onde o "oldkeys" entra. Para verificar se uma tecla acabou de ser pressionada você precisa primeiramente verificar se ela está no "newkeys", isso quer dizer que está pressionada, e verificar se não está no "oldkeys", isso quer dizer que apenas foi pressionada e segurada, o código a seguir exemplifica isso:
+Aqui é onde o `oldkeys` entra. Para verificar se uma tecla acabou de ser pressionada você precisa primeiramente verificar se ela está no `newkeys`, isso quer dizer que está pressionada, e verificar se não está no `oldkeys`, isso quer dizer que apenas foi pressionada e segurada, o código a seguir exemplifica isso:
 
 ```pawn
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE))
@@ -101,15 +99,13 @@ Não funcionará se quiser detectar quando primeiramente pressionarem "fire" e e
 if ((newkeys & KEY_FIRE) && !(oldkeys & KEY_FIRE) && (newkeys & KEY_CROUCH) && !(oldkeys & KEY_CROUCH))
 ```
 
-Why not? Because OnPlayerKeyStateChange is called every time a single key changes. So they press "KEY_FIRE" - OnPlayerKeyStateChange is called with "KEY_FIRE" in "newkeys" and not in "oldkeys", then they press "KEY_CROUCH" - OnPlayerKeyStateChange is called with "KEY_CROUCH" and "KEY_FIRE" in "newkeys", but "KEY_FIRE" is now also in "oldkeys" as it's already been pressed, so "!(oldkeys & KEY_FIRE)" will fail. Fortunately the solution is very simple (in fact simpler than the original code):
-
-Por que não? Pois OnPlayerKeyStateChange é chamada sempre que uma única tecla muda. Então ao pressionar "KEY_FIRE" OnPlayerKeyStateChange será chamado com "KEY_FIRE" no "newkeys" e não no "oldkeys", então ao pressionar "KEY_CROUCH" OnPlayerKeyStateChange será chamado com "KEY_CROUCH" e "KEY_FIRE" no "newkeys", mas "KEY_FIRE" agora também está no "oldkeys" pois já foi pressionado, então "!(oldkeys & KEY_FIRE)" irá falhar. Felizmente, a solução é bem simples:
+Por que não? Pois OnPlayerKeyStateChange é chamada sempre que uma única tecla muda. Então ao pressionar `KEY_FIRE` OnPlayerKeyStateChange será chamado com `KEY_FIRE` no `newkeys` e não no `oldkeys`, então ao pressionar `KEY_CROUCH` OnPlayerKeyStateChange será chamado com `KEY_CROUCH` e `KEY_FIRE` no `newkeys`, mas `KEY_FIRE` agora também está no `oldkeys` pois já foi pressionado, então `!(oldkeys & KEY_FIRE)` irá falhar. Felizmente, a solução é bem simples:
 
 ```pawn
 if ((newkeys & (KEY_FIRE | KEY_CROUCH)) == (KEY_FIRE | KEY_CROUCH) && (oldkeys & (KEY_FIRE | KEY_CROUCH)) != (KEY_FIRE | KEY_CROUCH))
 ```
 
-Parece complicado, mas ele verifica ambas as teclas que estão no "newkeys" e ambas as teclas que não estão no "oldkeys", se uma delas estiver no "oldkeys" não irá importar pois não é ambas que estão lá. Tudo isso pode ser simplificado com bonitos e ótimos "defines".
+Parece complicado, mas ele verifica ambas as teclas que estão no `newkeys` e ambas as teclas que não estão no `oldkeys`, se uma delas estiver no `oldkeys` não irá importar pois não é ambas que estão lá. Tudo isso pode ser simplificado com bonitos e ótimos "defines".
 
 ## Simplificação
 
@@ -268,13 +264,13 @@ public OnPlayerKeyStateChange(playerid, KEY:newkeys, KEY:oldkeys)
 
 Você não precisa saber como é feito, apenas que é assim. HOLDING detecta se o jogador está PRESSIONANDO uma tecla ou teclas, PRESSED detecta a tecla(s) que já foram PRESSIONADAS, RELEASED detecta se uma tecla(s) foi SOLTA.
 
-O motivo de precisar fazer assim, e não apenas usando & ou ==, é para exatamente detectar as teclas que deseja e ignorar as outra, as quais podem ou não terem sido pressionadas, em binário KEY_SPRINT é:
+O motivo de precisar fazer assim, e não apenas usando & ou ==, é para exatamente detectar as teclas que deseja e ignorar as outra, as quais podem ou não terem sido pressionadas, em binário `KEY_SPRINT` é:
 
 ```
 0b00001000
 ```
 
-e KEY_JUMP é:
+e `KEY_JUMP` é:
 
 ```
 0b00100000
@@ -318,4 +314,4 @@ ANDed   = 0b00101000
 
 "wanted" e ANDed são o mesmo, então comparando-os irá retornar verdadeiro, o que novamente é correto.
 
-Então usando este método, podemos precisamente verificar se determinadas teclas foram ou não pressionadas e ignorar todas as outras teclas. O "oldkeys" usa em sua verificação != ao invés de == para garantir que as teclas não foram previamente pressionadas, então sabemos que uma delas foi pressionada.
+Então usando este método, podemos precisamente verificar se determinadas teclas foram ou não pressionadas e ignorar todas as outras teclas. O `oldkeys` usa em sua verificação != ao invés de == para garantir que as teclas não foram previamente pressionadas, então sabemos que uma delas foi pressionada.

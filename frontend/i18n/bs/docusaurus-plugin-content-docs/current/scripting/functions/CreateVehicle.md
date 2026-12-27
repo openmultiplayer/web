@@ -23,7 +23,7 @@ Creates a vehicle in the world. Can be used in place of [AddStaticVehicleEx](Add
 
 ## Returns
 
-ID vozila koji je kreiran (1 do MAX_VEHICLES).
+ID vozila koji je kreiran (1 do `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** ako vozilo nije kreirano (dostignut je limit vozila ili unesen nevažeći model vozila).
 
