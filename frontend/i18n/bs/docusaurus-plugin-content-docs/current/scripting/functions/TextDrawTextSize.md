@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 Promijeni veličinu textdrawa (veličinu boxa ako je [TextDrawUseBox](TextDrawUseBox) omogućen i/ili klikljivo područje za koristiti sa [TextDrawSetSelectable](TextDrawSetSelectable)).
 
-| Ime       | Deskripcija                                                                         |
-| --------- | ----------------------------------------------------------------------------------- |
-| Text:text | TextDraw za promijeniti veličinu.                                                   |
-| Float:x   | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
-| Float:y   | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
+| Ime       | Deskripcija                                                                                           |
+| --------- | ----------------------------------------------------------------------------------------------------- |
+| Text:text | TextDraw za promijeniti veličinu.                                                                     |
+| Float:x   | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i [TextDrawCreate](TextDrawCreate). |
+| Float:y   | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i [TextDrawCreate](TextDrawCreate).    |
 
 ## Returns
 
@@ -41,7 +41,7 @@ public OnGameModeInit()
   - 2 (sredina): trebaju se okrenuti (prebaciti dva), a X vrijednost je ukupna širina boxa.
   - 3 (desno): x i y su kordinate krajnjeg lijevog ugla boxa.
 - Upotrebom [tipa fonta](TextDrawFont) 4 (sprite) i 5 (pregled modela) pretvara X i Y ove funkcije iz kordinata ugla u WIDTH i HEIGHT (offseti).
-- Okvir TextDraw započinje 10.0 jedinica gore i 5.0 lijevo kao ishodište (TextDrawCreate kordinata).
+- Okvir TextDraw započinje 10.0 jedinica gore i 5.0 lijevo kao ishodište ([TextDrawCreate](TextDrawCreate) kordinata).
 - Ova funkcija definira područje na koje je moguće kliknuti za upotrebu s [TextDrawSetSelectable](TextDrawSetSelectable), bilo da je box prikazan ili ne.
 
 :::

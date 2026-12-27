@@ -13,7 +13,7 @@ tags: ["object"]
 
 ## คำอธิบาย
 
-Get the model ID of an object (CreateObject).
+Get the [model ID](https://models.open.mp/?cat=objects) of an object (CreateObject).
 
 | Name     | Description                              |
 | -------- | ---------------------------------------- |

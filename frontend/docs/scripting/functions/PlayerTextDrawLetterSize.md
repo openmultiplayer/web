@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 
 :::tip
 
-- When using this function purely for the benefit of affecting the textdraw box, multiply 'Y' by 0.135 to convert to TextDrawTextSize-like measurements
+- When using this function purely for the benefit of affecting the textdraw box, multiply 'Y' by 0.135 to convert to [TextDrawTextSize](TextDrawTextSize)-like measurements.
 - Fonts appear to look the best with an X to Y ratio of 1 to 4 (e.g. if x is 0.5 then y should be 2).
 
 :::

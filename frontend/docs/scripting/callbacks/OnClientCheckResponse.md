@@ -7,7 +7,7 @@ tags: ["player", "anti-cheat"]
 
 ## Description
 
-This callback is called when a SendClientCheck request completes.
+This callback is called when a [SendClientCheck](../functions/SendClientCheck) request completes.
 
 | Name     | Description                   |
 | -------- | ----------------------------- |

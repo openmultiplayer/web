@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Promijeni veličinu player-textdrawa (box ako je [PlayerTextDrawUseBox](PlayerTextDrawUseBox) omogućen i/ili klikljivo područje za koristiti sa [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)).
 
-| Ime             | Deskripcija                                                                         |
-| --------------- | ----------------------------------------------------------------------------------- |
-| playerid        | ID igrača čijem se player-textdrawu mijenja veličina.                               |
-| PlayerText:text | ID player-textdrawa za postaviti veličinu.                                          |
-| Float:x         | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
-| Float:y         | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
+| Ime             | Deskripcija                                                                                           |
+| --------------- | ----------------------------------------------------------------------------------------------------- |
+| playerid        | ID igrača čijem se player-textdrawu mijenja veličina.                                                 |
+| PlayerText:text | ID player-textdrawa za postaviti veličinu.                                                            |
+| Float:x         | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i [TextDrawCreate](TextDrawCreate). |
+| Float:y         | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i [TextDrawCreate](TextDrawCreate).    |
 
 ## Returns
 
@@ -36,7 +36,7 @@ PlayerTextDrawTextSize(playerid, MyTextDraw[playerid], 2.0, 3.6);
   - 2 (sredina): trebaju se okrenuti (prebaciti dva), a X vrijednost je ukupna širina box-a.
   - 3 (desno): x i y su kordinate krajnjeg lijevog ugla box-a
 - Upotrebom [fonta tipa](PlayerTextDrawFont) 4 (sprite) i 5 (pregled modela) pretvara se X i Y ove funkcije iz kordinatama ugla u WIDTH i HEIGHT (offseti).
-- The TextDraw box počinje sa 10.0 jedinica gore i 5.0 ulijevo po zadanom (TextDrawCreate kordinata).
+- The TextDraw box počinje sa 10.0 jedinica gore i 5.0 ulijevo po zadanom ([TextDrawCreate](TextDrawCreate) kordinata).
 - Ova funkcija definira područje na koje je moguće kliknuti za upotrebu s [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable), bilo da je box prikazan ili ne.
 
 :::

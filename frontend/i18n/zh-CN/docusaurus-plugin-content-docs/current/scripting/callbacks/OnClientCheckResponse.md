@@ -7,7 +7,7 @@ tags: ["player", "anti-cheat"]
 
 ## 描述
 
-当SendClientCheck请求完成时触发此回调。
+当[SendClientCheck](../functions/SendClientCheck)请求完成时触发此回调。
 
 | 参数     | 说明           |
 | -------- | -------------- |

@@ -46,6 +46,6 @@ public OnPlayerUpdate(playerid)
 
 - [OnPlayerKeyStateChange](../callbacks/OnPlayerKeyStateChange): Deze callback wordt aangeroepen wanneer de status van een ondersteunde toets verandert (ingedrukt/losgelaten).
 
-## Gerelateerd
+## Gerelateerde Resources
 
 - [Keys](../resources/keys)

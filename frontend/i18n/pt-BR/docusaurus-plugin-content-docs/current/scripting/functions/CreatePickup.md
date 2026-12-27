@@ -45,7 +45,7 @@ pickup_Armour = 0; // variável pickup precisa ser resetada para evitar conflito
 
 - O único [tipo de pickup](../resources/pickuptypes) que pode ser coletado de dentro de um veículo é **14** (exceto para pickups especiais como propinas).
 - Pickups são mostrados para, e podem ser coletados por todos os jogadores.
-- É possível que se DestroyPickup for usado quando um pickup é coletado, mais de um jogador pode coletar o pickup, devido ao lag. Isso pode ser evitado através do uso de variáveis.
+- É possível que se [DestroyPickup](DestroyPickup) for usado quando um pickup é coletado, mais de um jogador pode coletar o pickup, devido ao lag. Isso pode ser evitado através do uso de variáveis.
 - Certos tipos de pickup vêm com 'respostas automáticas', por exemplo usar um modelo M4 no pickup automaticamente dará ao jogador a arma e alguma munição.
 
 :::

@@ -8,7 +8,7 @@ tags: ["textdraw"]
 
 ## Descrição
 
-Parece tornar o espaçamento do texto proporcional. Útil ao usar TextDrawLetterSize para garantir que o texto tenha espaçamento uniforme entre caracteres.
+Parece tornar o espaçamento do texto proporcional. Útil ao usar [TextDrawLetterSize](TextDrawLetterSize) para garantir que o texto tenha espaçamento uniforme entre caracteres.
 
 | Nome | Descrição |
 | ----------------- | ----------------------------------------------------- |

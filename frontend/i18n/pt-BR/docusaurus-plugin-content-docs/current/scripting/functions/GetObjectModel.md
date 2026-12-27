@@ -9,7 +9,7 @@ tags: ["object"]
 
 ## Descrição
 
-Obtém o ID do modelo de um objeto ([CreateObject](CreateObject)).
+Obtém o [ID do modelo](https://models.open.mp/?cat=objects) de um objeto ([CreateObject](CreateObject)).
 
 | Nome     | Descrição                                     |
 | -------- | --------------------------------------------- |

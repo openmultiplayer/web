@@ -7,7 +7,7 @@ tags: ["file management"]
 
 ## คำอธิบาย
 
-Creates a file in the "tmp", "temp" or root directory with random name for reading and writing. The file is deleted after fclose is used on the file.
+Creates a file in the "tmp", "temp" or root directory with random name for reading and writing. The file is deleted after [fclose](fclose) is used on the file.
 
 | Name | Description |
 | ---- | ----------- |

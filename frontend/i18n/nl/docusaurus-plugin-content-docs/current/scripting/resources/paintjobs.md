@@ -11,8 +11,11 @@ Overzicht van paintjobs voor [ChangeVehiclePaintjob](../functions/ChangeVehicleP
 
 :::
 
-## Gerelateerde functies
+## Gerelateerde Functies
 
 - [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Wijzig de paintjob van een voertuig.
 - [ChangeVehicleColor](../functions/ChangeVehicleColor): Stel voertuigkleur in.
+
+## Gerelateerde Callbacks
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Aangeroepen wanneer de paintjob wijzigt.

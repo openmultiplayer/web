@@ -57,4 +57,7 @@ tags: ["vehicle", "paintjob"]
 
 - [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): 修改载具涂装样式
 - [ChangeVehicleColor](../functions/ChangeVehicleColor): 设置载具颜色
+
+## 相关回调
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): 载具涂装被更改时触发

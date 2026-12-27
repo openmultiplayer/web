@@ -45,7 +45,7 @@ pickup = 0; // Variable pickup perlu diatur ulang untuk menghindari konflik kede
 
 - Satu-satunya pickup yang dapat diambil dari dalam kendaraan adalah **14** (kecuali pickup khusus seperti suap).
 - Pickups ditunjukan, dan dapat diambil oleh semua pemain.
-- Ada kemungkinan jika DestroyPickup digunakan saat pickup diambil, lebih dari satu pemain dapat mengambil pickup, karena lag. Ini dapat dielakan melalui penggunaan variabel.
+- Ada kemungkinan jika [DestroyPickup](DestroyPickup) digunakan saat pickup diambil, lebih dari satu pemain dapat mengambil pickup, karena lag. Ini dapat dielakan melalui penggunaan variabel.
 - Jenis pickup tertentu datang dengan 'respons otomatis', misalnya menggunakan model M4 di pickup akan secara otomatis memberikan pemain senjata dan beberapa amunisi.
 
 :::

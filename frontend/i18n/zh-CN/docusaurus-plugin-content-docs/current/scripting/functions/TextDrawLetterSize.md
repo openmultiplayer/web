@@ -36,7 +36,7 @@ public OnGameModeInit()
 
 :::tip
 
-- 当仅为了影响文本绘图的方框而使用此函数时，可将 'Y' 乘以 0.135 来换算成类似 [TextDrawTextSize](TextDrawTextSize) 的尺寸。**提示**：对于纯方框型文本绘图，使用 **LD_SPAC:white** 精灵更简单且精度极高，此时 TextDrawTextSize 会使用常规偏移量。
+- 当仅为了影响文本绘图的方框而使用此函数时，可将 'Y' 乘以 0.135 来换算成类似 [TextDrawTextSize](TextDrawTextSize) 的尺寸。**提示**：对于纯方框型文本绘图，使用 **LD_SPAC:white** 精灵更简单且精度极高，此时 TextDrawTextSize 会使用常规偏移量
 - 修改已显示的文本绘图字符尺寸后，无需重新创建，调用[TextDrawShowForPlayer](TextDrawShowForPlayer)或[TextDrawShowForAll](TextDrawShowForAll)即可刷新显示
 - 最佳视觉效果通常需要保持宽度与高度的 1:4 比例（例如宽度 0.5 对应高度 2.0）
 
