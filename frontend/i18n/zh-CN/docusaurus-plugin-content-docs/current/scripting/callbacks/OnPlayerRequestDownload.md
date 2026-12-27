@@ -46,11 +46,11 @@ public OnPlayerRequestDownload(playerid, DOWNLOAD_REQUEST:type, crc)
     // 根据请求类型处理
     if (type == DOWNLOAD_REQUEST_TEXTURE_FILE)
     {
-        foundFileName = FindTextureFileNameFromCRC(crc, dlFileName, 64);
+        foundFileName = FindTextureFileNameFromCRC(crc, dlFileName, sizeof(dlFileName));
     }
     else if (type == DOWNLOAD_REQUEST_MODEL_FILE)
     {
-        foundFileName = FindModelFileNameFromCRC(crc, dlFileName, 64);
+        foundFileName = FindModelFileNameFromCRC(crc, dlFileName, sizeof(dlFileName));
     }
 
     if (foundFileName)

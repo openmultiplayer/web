@@ -30,11 +30,11 @@ if (strcmp(cmdtext, "/repair", true) == 0)
     new Float:health;
     new veh = GetPlayerVehicleID(playerid);
     GetVehicleHealth(veh, health);
-    if (health > 500)
+    if (health > 500.0)
     {
         return SendClientMessage(playerid, COLOR_RED, "Vehicle doesn't need repairing!");
     }
-    SetVehicleHealth(veh, 1000);
+    SetVehicleHealth(veh, 1000.0);
     SendClientMessage(playerid, COLOR_GREEN, "Vehicle repaired!");
 }
 ```
