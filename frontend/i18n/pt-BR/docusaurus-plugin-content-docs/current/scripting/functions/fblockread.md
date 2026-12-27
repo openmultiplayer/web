@@ -13,7 +13,7 @@ Esta função permite ler dados de um arquivo, sem codificação e terminadores 
 | Nome                   | Descrição                                                        |
 | ---------------------- | ---------------------------------------------------------------- |
 | File:handle            | Identificador de arquivo a ser usado, aberto por [fopen](fopen). |
-| buffer                 | O buffer para salvar os dados lidos.                             |
+| buffer[]               | O buffer para salvar os dados lidos.                             |
 | size = sizeof (buffer) | O número de células a serem lidas.                               |
 
 ## Retornos

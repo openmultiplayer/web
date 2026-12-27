@@ -9,9 +9,9 @@ tags: ["server variable", "svar"]
 
 Exclui uma variável do servidor definida anteriormente.
 
-| Nome    | Descrição                                      |
-| ------- | ---------------------------------------------- |
-| varname | O nome da variável do servidor a ser excluída. |
+| Nome      | Descrição                                      |
+| --------- | ---------------------------------------------- |
+| varname[] | O nome da variável do servidor a ser excluída. |
 
 ## Retorno
 

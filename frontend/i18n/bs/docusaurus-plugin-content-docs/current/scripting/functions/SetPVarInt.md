@@ -12,7 +12,7 @@ Postavi cjelobrojnu player (igračevu) varijablu.
 | Ime       | Deskripcija                                          |
 | --------- | ---------------------------------------------------- |
 | playerid  | ID igrača čija će player varijabla biti postavljena. |
-| varname   | Ime player varijable.                                |
+| varname[] | Ime player varijable.                                |
 | int_value | Cijeli broj za postaviti.                            |
 
 ## Returns

@@ -13,8 +13,8 @@ tags: ["npc", "recording", "playback"]
 Carrega um arquivo de gravação NPC para uso em reprodução.
 
 | Nome | Descrição |
-| -------------- | ------------------------------ |
-| const filePath | O caminho para o arquivo de gravação |
+| ---------------- | ------------------------------ |
+| const filePath[] | O caminho para o arquivo de gravação |
 
 ## Retornos
 

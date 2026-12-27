@@ -11,7 +11,7 @@ Pretvori cijeli broj u string.
 
 | Ime             | Deskripcija                                                            |
 | --------------- | ---------------------------------------------------------------------- |
-| dest            | Odredište stringa.                                                     |
+| dest[]          | Odredište stringa.                                                     |
 | value           | Vrijednost koju treba pretvoriti u string.                             |
 | pack (optional) | Da li treba spakirati odredište (isključeno prema zadanim postavkama). |
 

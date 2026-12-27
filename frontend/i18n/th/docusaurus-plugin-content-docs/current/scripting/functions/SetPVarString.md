@@ -9,11 +9,11 @@ tags: ["player variable", "pvar"]
 
 Saves a string into a player variable.
 
-| Name         | Description                                             |
-| ------------ | ------------------------------------------------------- |
-| playerid     | The ID of the player whose player variable will be set. |
-| varname      | The name of the player variable.                        |
-| string_value | The string you want to save in the player variable.     |
+| Name           | Description                                             |
+| -------------- | ------------------------------------------------------- |
+| playerid       | The ID of the player whose player variable will be set. |
+| varname[]      | The name of the player variable.                        |
+| string_value[] | The string you want to save in the player variable.     |
 
 ## ส่งคืน
 

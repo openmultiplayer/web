@@ -9,9 +9,9 @@ tags: ["administration", "ip address"]
 
 Deblokirajte IP adresu koja je prethodno bila blokirana pomoću [BlockIpAddress](BlockIpAddress).
 
-| Ime        | Deskripcija                |
-| ---------- | -------------------------- |
-| ip_address | IP addresa za deblokirati. |
+| Ime          | Deskripcija                |
+| ------------ | -------------------------- |
+| ip_address[] | IP addresa za deblokirati. |
 
 ## Returns
 

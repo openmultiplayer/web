@@ -9,10 +9,10 @@ tags: ["vehicle"]
 
 Set a vehicle numberplate.
 
-| Name        | Description                                            |
-| ----------- | ------------------------------------------------------ |
-| vehicleid   | The ID of the vehicle to set the number plate of.      |
-| numberplate | The text that should be displayed on the number plate. |
+| Name          | Description                                            |
+| ------------- | ------------------------------------------------------ |
+| vehicleid     | The ID of the vehicle to set the number plate of.      |
+| numberplate[] | The text that should be displayed on the number plate. |
 
 ## ส่งคืน
 

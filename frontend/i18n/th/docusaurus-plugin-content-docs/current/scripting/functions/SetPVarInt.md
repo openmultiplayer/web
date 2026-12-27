@@ -12,7 +12,7 @@ Set an integer player variable.
 | Name      | Description                                             |
 | --------- | ------------------------------------------------------- |
 | playerid  | The ID of the player whose player variable will be set. |
-| varname   | The name of the player variable.                        |
+| varname[] | The name of the player variable.                        |
 | int_value | The integer to be set.                                  |
 
 ## ส่งคืน

@@ -16,8 +16,8 @@ Dodaje nowy niestandardowy obiekt do pobrania. Pliki modelu będą przechowywane
 | virtualworld | ID wirtualnego świata, w którym obiekt będzie dostępny. Użyj -1, aby był dostępny we wszystkich światach.                                        |
 | baseid       | Bazowe [ID obiektu](https://models.open.mp/?cat=objects) do użycia (oryginalny obiekt, który zostanie wykorzystany, gdy pobieranie się nie uda). |
 | newid        | Nowe ID obiektu z zakresu od -1000 do -30000 (29000 slotów), używane później w CreateObject lub CreatePlayerObject.                              |
-| dffname      | Nazwa pliku **.dff** z kolizjami modelu, znajdującego się domyślnie w serwerowym katalogu `models` (ustawienie artpath).                         |
-| txdname      | Nazwa pliku **.txd** z teksturami modelu, znajdującego się domyślnie w serwerowym katalogu `models` (ustawienie artpath).                        |
+| dffname[]    | Nazwa pliku **.dff** z kolizjami modelu, znajdującego się domyślnie w serwerowym katalogu `models` (ustawienie artpath).                         |
+| txdname[]    | Nazwa pliku **.txd** z teksturami modelu, znajdującego się domyślnie w serwerowym katalogu `models` (ustawienie artpath).                        |
 
 ## Zwracane wartości
 

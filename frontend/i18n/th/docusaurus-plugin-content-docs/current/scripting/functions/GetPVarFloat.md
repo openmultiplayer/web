@@ -9,10 +9,10 @@ tags: ["player variable", "pvar"]
 
 Gets a player variable as a float.
 
-| Name     | Description                                                 |
-| -------- | ----------------------------------------------------------- |
-| playerid | The ID of the player whose player variable you want to get. |
-| varname  | The name of the player variable.                            |
+| Name      | Description                                                 |
+| --------- | ----------------------------------------------------------- |
+| playerid  | The ID of the player whose player variable you want to get. |
+| varname[] | The name of the player variable.                            |
 
 ## ส่งคืน
 

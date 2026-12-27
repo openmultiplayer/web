@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Write text into a file.
 
-| Name   | Description                                             |
-| ------ | ------------------------------------------------------- |
-| handle | The handle of the file to write to (returned by fopen). |
-| string | The string of text to write in to the file.             |
+| Name     | Description                                             |
+| -------- | ------------------------------------------------------- |
+| handle   | The handle of the file to write to (returned by fopen). |
+| string[] | The string of text to write in to the file.             |
 
 ## ส่งคืน
 

@@ -9,9 +9,9 @@ tags: ["string"]
 
 Provjerava je li zadati string spakovan.
 
-| Ime    | Deskripcija           |
-| ------ | --------------------- |
-| string | String za provjeriti. |
+| Ime      | Deskripcija           |
+| -------- | --------------------- |
+| string[] | String za provjeriti. |
 
 ## Returns
 

@@ -9,9 +9,9 @@ tags: ["server variable", "svar"]
 
 Deletes a previously set server variable.
 
-| Name    | Description                                |
-| ------- | ------------------------------------------ |
-| varname | The name of the server variable to delete. |
+| Name      | Description                                |
+| --------- | ------------------------------------------ |
+| varname[] | The name of the server variable to delete. |
 
 ## ส่งคืน
 

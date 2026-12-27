@@ -13,10 +13,10 @@ Zamijeni teksturu player objekta sa tekstom.
 | ------------- | ------------------------------------------------------------------------- |
 | playerid      | ID igrača čijem player-objektu želite promijeniti teksturu.               |
 | objectid      | ID objekta na kojeg želite postaviti tekst.                               |
-| text          | Tekst za postaviti (MAX 2048 karaktera).                                  |
+| text[]        | Tekst za postaviti (MAX 2048 karaktera).                                  |
 | materialindex | Index materijala za zamijeniti sa tekstom (DEFAULT: 0).                   |
 | materialsize  | [Veličina](../resources/materialtextsizes) materijala (DEFAULT: 256x128). |
-| fontface      | Font za koristiti (DEFAULT: Arial).                                       |
+| fontface[]    | Font za koristiti (DEFAULT: Arial).                                       |
 | fontsize      | Veličina teksta (DEFAULT: 24) (MAX 255).                                  |
 | bold          | Bold text. Postavi na 1 za bold (deblje), 0 za ne (DEFAULT: 1).           |
 | fontcolor     | Boja teksta (DEFAULT: White).                                             |

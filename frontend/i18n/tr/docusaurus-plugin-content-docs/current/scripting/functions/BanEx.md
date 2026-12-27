@@ -12,7 +12,7 @@ Oyuncuyu özel bir nedenle yasaklama.
 | Parametre | Açıklama                      |
 | --------- | ----------------------------- |
 | playerid  | Yasaklanacak oyuncunun ID'si. |
-| reason    | Yasaklamanın özel nedeni.     |
+| reason[]  | Yasaklamanın özel nedeni.     |
 
 ## Çalışınca Vereceği Sonuçlar
 

@@ -20,8 +20,8 @@ Bu işlev SA-MP 0.3.DL R1'e eklenmiştir ve önceki sürümlerde çalışmayacak
 | virtualworld | Modeli adresinde kullanılabilir hale getirmek için sanal dünya kimliği. Tüm dünyalar için -1 kullanın.                                   |
 | baseid       | Kullanılacak temel [nesne model kimliği](https://models.open.mp/?cat=objects) (indirme başarısız olduğunda kullanılacak orijinal nesne). |
 | newid        | Yeni obje model kimliği daha sonra CreateObject veya CreatePlayerObject ile -1000 ile -30000 arasında (29000 yuva) sıralandı.            |
-| dffname      | Modellerde bulunan **.dff** modeli çarpışma dosyasının adı varsayılan olarak sunucu klasörü (çalışma yolu ayarı).                        |
-| txdname      | Modeller sunucu klasöründe varsayılan olarak bulunan **.txd** model kaplama dosyasının adı (çalışma yolu ayarı).                         |
+| dffname[]    | Modellerde bulunan **.dff** modeli çarpışma dosyasının adı varsayılan olarak sunucu klasörü (çalışma yolu ayarı).                        |
+| txdname[]    | Modeller sunucu klasöründe varsayılan olarak bulunan **.txd** model kaplama dosyasının adı (çalışma yolu ayarı).                         |
 | timeon       | Dünya oyun zamanı (saat) bu nesne görünür.                                                                                               |
 | timeoff      | Dünya oyun zamanı (saat) bu nesne kaybolacak.                                                                                            |
 

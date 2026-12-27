@@ -9,10 +9,10 @@ tags: ["vehicle"]
 
 Postavite registarsku tablicu vozila.
 
-| Ime         | Deskripcija                                          |
-| ----------- | ---------------------------------------------------- |
-| vehicleid   | ID vozila za postaviti registarsku tablicu.          |
-| numberplate | Tekst koji će biti prikazan na registarskoj tablici. |
+| Ime           | Deskripcija                                          |
+| ------------- | ---------------------------------------------------- |
+| vehicleid     | ID vozila za postaviti registarsku tablicu.          |
+| numberplate[] | Tekst koji će biti prikazan na registarskoj tablici. |
 
 ## Returns
 

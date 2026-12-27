@@ -12,7 +12,7 @@ Ban a player with a reason.
 | Name     | Description                  |
 | -------- | ---------------------------- |
 | playerid | The ID of the player to ban. |
-| reason   | The reason for the ban.      |
+| reason[] | The reason for the ban.      |
 
 ## ส่งคืน
 

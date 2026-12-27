@@ -11,7 +11,7 @@ Convert an integer into a string.
 
 | Name            | Description                                       |
 | --------------- | ------------------------------------------------- |
-| dest            | The destination of the string.                    |
+| dest[]          | The destination of the string.                    |
 | value           | The value to convert to a string.                 |
 | pack (optional) | Whether to pack the destination (off by default). |
 

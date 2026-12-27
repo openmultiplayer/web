@@ -13,10 +13,10 @@ Replace the texture of a player object with text.
 | ------------- | ------------------------------------------------------------ |
 | playerid      | The ID of the player whose player object to set the text of. |
 | objectid      | The ID of the object on which to place the text.             |
-| text          | The text to set (MAX 2048 characters).                       |
+| text[]        | The text to set (MAX 2048 characters).                       |
 | materialindex | The material index to replace with text (DEFAULT: 0).        |
 | materialsize  | The size of the material (DEFAULT: 256x128).                 |
-| fontface      | The font to use (DEFAULT: Arial).                            |
+| fontface[]    | The font to use (DEFAULT: Arial).                            |
 | fontsize      | The size of the text (DEFAULT: 24) (MAX 255).                |
 | bold          | Bold text. Set to 1 for bold, 0 for not (DEFAULT: 1).        |
 | fontcolor     | The color of the text (DEFAULT: White).                      |

@@ -9,9 +9,9 @@ tags: ["server variable", "svar"]
 
 Gets the type (integer, float or string) of a server variable.
 
-| Name    | Description                                         |
-| ------- | --------------------------------------------------- |
-| varname | The name of the server variable to get the type of. |
+| Name      | Description                                         |
+| --------- | --------------------------------------------------- |
+| varname[] | The name of the server variable to get the type of. |
 
 ## ส่งคืน
 

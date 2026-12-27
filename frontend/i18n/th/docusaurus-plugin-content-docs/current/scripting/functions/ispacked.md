@@ -9,9 +9,9 @@ tags: ["string"]
 
 Checks if the given string is packed.
 
-| Name   | Description          |
-| ------ | -------------------- |
-| string | The string to check. |
+| Name     | Description          |
+| -------- | -------------------- |
+| string[] | The string to check. |
 
 ## ส่งคืน
 

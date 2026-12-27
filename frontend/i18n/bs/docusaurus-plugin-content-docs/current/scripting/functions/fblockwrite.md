@@ -12,7 +12,7 @@ Zapišite podatke u datoteku u binarnom formatu, zanemarujući linijske kočnice
 | Ime                  | Deskripcija                                                  |
 | -------------------- | ------------------------------------------------------------ |
 | handle               | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
-| buffer               | Upremnik za spremanje pročitanih podataka.                   |
+| buffer[]             | Upremnik za spremanje pročitanih podataka.                   |
 | size = sizeof buffer | Broj ćelija za čitanje.                                      |
 
 ## Returns

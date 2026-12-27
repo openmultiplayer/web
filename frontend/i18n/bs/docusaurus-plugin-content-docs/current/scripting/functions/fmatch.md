@@ -9,12 +9,12 @@ tags: ["file management"]
 
 Pronađite naziv datoteke koji odgovara uzorku.
 
-| Ime           | Deskripcija                                                          |
-| ------------- | -------------------------------------------------------------------- |
-| name          | Niz u kojem se nalazi rezultat vraćen je kao spakirani niz.          |
-| const pattern | Uzorak koji bi trebao odgovarati. Može sadržavati zamjenske znakove. |
-| index         | Broj datoteke, u slučaju da postoji više podudaranja.                |
-| size          | Maksimalna veličina _imena_ parametra                                |
+| Ime             | Deskripcija                                                          |
+| --------------- | -------------------------------------------------------------------- |
+| name[]          | Niz u kojem se nalazi rezultat vraćen je kao spakirani niz.          |
+| const pattern[] | Uzorak koji bi trebao odgovarati. Može sadržavati zamjenske znakove. |
+| index           | Broj datoteke, u slučaju da postoji više podudaranja.                |
+| size            | Maksimalna veličina _imena_ parametra                                |
 
 ## Returns
 

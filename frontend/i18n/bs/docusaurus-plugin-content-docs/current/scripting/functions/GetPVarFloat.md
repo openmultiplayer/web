@@ -9,10 +9,10 @@ tags: ["player variable", "pvar"]
 
 Dobija varijablu igrača kao float.
 
-| Ime      | Deskripcija                                     |
-| -------- | ----------------------------------------------- |
-| playerid | ID igrača za dobiti varijablu igrača u float-u. |
-| varname  | Ime varijable igrača.                           |
+| Ime       | Deskripcija                                     |
+| --------- | ----------------------------------------------- |
+| playerid  | ID igrača za dobiti varijablu igrača u float-u. |
+| varname[] | Ime varijable igrača.                           |
 
 ## Returns
 

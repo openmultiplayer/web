@@ -12,10 +12,10 @@ Replace the texture of an object with text.
 | Name          | Description                                                                      |
 | ------------- | -------------------------------------------------------------------------------- |
 | objectid      | The ID of the object to replace the texture of with text.                        |
-| text          | The text to show on the object. (MAX 2048 characters)                            |
+| text[]        | The text to show on the object. (MAX 2048 characters)                            |
 | materialindex | The object's material index to replace with text.                                |
 | materialsize  | The [size](../resources/materialtextsizes) of the material.                      |
-| fontface      | The font to use.                                                                 |
+| fontface[]    | The font to use.                                                                 |
 | fontsize      | The size of the text (MAX 255).                                                  |
 | bold          | Bold text. Set to 1 for bold, 0 for not.                                         |
 | fontcolor     | The color of the text, in ARGB format.                                           |
