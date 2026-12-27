@@ -59,6 +59,11 @@ Release beta version`, // Deprecated, keeping it for backward compatibility
 						"ompPluginChecksum": "dd705a6c2c9a668c0c0c7ab224e36dc0",
 						"ompPluginDownload": "https://assets.open.mp/omp-client-7.dll",
 					},
+					"8": map[string]string{
+						"download":          "https://github.com/openmultiplayer/launcher/releases/latest",
+						"ompPluginChecksum": "dd705a6c2c9a668c0c0c7ab224e36dc0",
+						"ompPluginDownload": "https://assets.open.mp/omp-client-7.dll",
+					},
 				},
 			}
 
