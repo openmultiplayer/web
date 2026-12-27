@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 Sets the width and height of the letters.
 
-| Name    | Description            |
-| ------- | ---------------------- |
-| text    | The TextDraw to change |
-| Float:x | Width of a char.       |
-| Float:y | Height of a char.      |
+| Name      | Description            |
+| --------- | ---------------------- |
+| Text:text | The TextDraw to change |
+| Float:x   | Width of a char.       |
+| Float:y   | Height of a char.      |
 
 ## ส่งคืน
 

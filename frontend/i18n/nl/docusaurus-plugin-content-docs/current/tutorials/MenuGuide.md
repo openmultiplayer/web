@@ -28,7 +28,7 @@ Argumenten van [CreateMenu](../scripting/functions/CreateMenu):
 
 | Parameter       | Betekenis                          |
 | --------------- | ---------------------------------- |
-| title           | Kop van het menu                   |
+| const title[]   | Kop van het menu                   |
 | columns         | Aantal kolommen (max 2)            |
 | Float:x         | Horizontale positie (links-rechts) |
 | Float:y         | Verticale positie (omhoog-omlaag)  |
@@ -57,11 +57,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 Uitleg [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parameter | Betekenis                           |
-| --------- | ----------------------------------- |
-| menuid    | Menu-ID waar het item getoond wordt |
-| column    | Kolomindex                          |
-| text      | Itemtekst                           |
+| Parameter    | Betekenis                           |
+| ------------ | ----------------------------------- |
+| Menu:menuid  | Menu-ID waar het item getoond wordt |
+| column       | Kolomindex                          |
+| const text[] | Itemtekst                           |
 
 ## Actie bij selectie
 

@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Prilagođava boju pozadine područja za textdraw (obris / sjena - NE box. Za boju boxa, pogledajte [TextDrawBoxColor](TextDrawBoxColor)).
 
-| Ime   | Deskripcija                              |
-| ----- | ---------------------------------------- |
-| text  | ID textdrawa za postaviti boju pozadine. |
-| color | Boja koja će biti postavljena.           |
+| Ime       | Deskripcija                              |
+| --------- | ---------------------------------------- |
+| Text:text | ID textdrawa za postaviti boju pozadine. |
+| color     | Boja koja će biti postavljena.           |
 
 ## Returns
 

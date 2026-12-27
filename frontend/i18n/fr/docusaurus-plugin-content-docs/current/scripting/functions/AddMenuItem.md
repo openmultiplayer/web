@@ -10,7 +10,7 @@ Ajoute un élément à un menu spécifié.
 
 | Nom           | Descriptif                                       |
 | ------------- | ------------------------------------------------ |
-| menuid        | L'identifiant du menu auquel ajouter un élément. |
+| Menu:menuid   | L'identifiant du menu auquel ajouter un élément. |
 | column        | La colonne à laquelle ajouter l'élément.         |
 | const title[] | Titre du nouvel élément de menu.                 |
 

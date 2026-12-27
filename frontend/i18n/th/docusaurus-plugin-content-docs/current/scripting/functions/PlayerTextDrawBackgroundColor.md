@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Adjust the background color of a player-textdraw.
 
-| Name     | Description                                                               |
-| -------- | ------------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to set the background color of |
-| text     | The ID of the player-textdraw to set the background color of              |
-| color    | The color that the textdraw should be set to.                             |
+| Name            | Description                                                               |
+| --------------- | ------------------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the background color of |
+| PlayerText:text | The ID of the player-textdraw to set the background color of              |
+| color           | The color that the textdraw should be set to.                             |
 
 ## ส่งคืน
 

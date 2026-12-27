@@ -11,7 +11,7 @@ Esta função adiciona um item a um menu especificado.
 
 | Nome          | Descrição                                    |
 | ------------- | -------------------------------------------- |
-| menuid        | O ID do menu ao qual o item será adicionado. |
+| Menu:menuid   | O ID do menu ao qual o item será adicionado. |
 | column        | A coluna em que o item será adicionado.      |
 | const title[] | O título do novo item de menu.               |
 

@@ -30,7 +30,7 @@ Agora uma breve explicação sobre os argumentos de [CreateMenu](../scripting/fu
 
 | Parâmetro       | Especifica                                                       |
 | --------------- | ---------------------------------------------------------------- |
-| title           | O cabeçalho do menu                                              |
+| const title[]   | O cabeçalho do menu                                              |
 | columns         | O número aqui define quantas colunas são usadas (2 é o máximo)   |
 | Float:x         | A posição em altura do menu na tela (da esquerda para a direita) |
 | Float:y         | A posição em largura do menu na tela (de cima para baixo)        |
@@ -59,11 +59,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 A explicação para [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parâmetro | Especifica                                    |
-| --------- | --------------------------------------------- |
-| menuid    | O menuid do menu onde o item deve ser exibido |
-| column    | A coluna na qual o item deve ser mostrado     |
-| text      | O texto do item                               |
+| Parâmetro    | Especifica                                    |
+| ------------ | --------------------------------------------- |
+| Menu:menuid  | O menuid do menu onde o item deve ser exibido |
+| column       | A coluna na qual o item deve ser mostrado     |
+| const text[] | O texto do item                               |
 
 ## Criando os efeitos para os itens
 

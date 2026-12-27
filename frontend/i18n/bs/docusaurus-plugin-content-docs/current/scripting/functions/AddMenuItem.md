@@ -11,7 +11,7 @@ Dodaje stavku/item u određeni meniju.
 
 | Ime           | Deskripcija                             |
 | ------------- | --------------------------------------- |
-| menuid        | ID menija u kojem dodajete stavku/item. |
+| Menu:menuid   | ID menija u kojem dodajete stavku/item. |
 | column        | Rubrika u koju dodajete stavku/item.    |
 | const title[] | Naslov nove stavke/itema.               |
 

@@ -29,7 +29,7 @@ Hay dos formas de crear pickup [CreatePickup](../scripting/functions/CreatePicku
 | Float:X      | La X-coordenada para el pickup.                                                                         |
 | Float:Y      | La Y-coordinate para el pickup.                                                                         |
 | Float:Z      | La Z-coordinate para el pickup.                                                                         |
-| Virtualworld | El mundo virtual de la pickup. La mundo virtual de -1 se va a ensenar para todos los mundos virtruales. |
+| virtualworld | El mundo virtual de la pickup. La mundo virtual de -1 se va a ensenar para todos los mundos virtruales. |
 
 Para este ejemplo, crearemos un pickup en Grove Street.
 

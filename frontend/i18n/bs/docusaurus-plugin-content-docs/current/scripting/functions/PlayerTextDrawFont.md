@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Promijeni font player-textdrawa.
 
-| Ime      | Deskripcija                                                                                                                         |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| playerid | ID igrača čijem player-textdrawu treba izmijeniti font.                                                                             |
-| text     | ID player-textdrawa za izmijeniti font.                                                                                             |
-| font     | Postoje četiri stila fontova kao što je prikazano dolje. Vrijednost fonta veća od 3 se ne prikazuje, a sve veće od 16 ruši klijent. |
+| Ime             | Deskripcija                                                                                                                         |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| playerid        | ID igrača čijem player-textdrawu treba izmijeniti font.                                                                             |
+| PlayerText:text | ID player-textdrawa za izmijeniti font.                                                                                             |
+| font            | Postoje četiri stila fontova kao što je prikazano dolje. Vrijednost fonta veća od 3 se ne prikazuje, a sve veće od 16 ruši klijent. |
 
 Dostupni stilovi:
 ![Available Styles](https://assets.open.mp/assets/images/textdraws/Textdraw_font_styles.png)

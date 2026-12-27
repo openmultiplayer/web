@@ -9,12 +9,12 @@ tags: ["string"]
 
 Mencari sebuah sub-string di dalam sebuah string.
 
-| Nama                  | Deskripsi                                                                                                            |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| const string[]        | String yang ingin anda telusuri (haystack).                                                                          |
-| const sub[]           | String yang ingin anda cari (needle).                                                                                |
-| ignorecase (opsional) | Saat di set true, besar/kecil huruf tidak mempengaruhi - HeLLo sama dengan Hello. Saat di set false, mereka berbeda. |
-| Position (opsional)   | Posisi untuk memulai pencarian                                                                                       |
+| Nama                       | Deskripsi                                                                                                            |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| const string[]             | String yang ingin anda telusuri (haystack).                                                                          |
+| const sub[]                | String yang ingin anda cari (needle).                                                                                |
+| bool:ignorecase (opsional) | Saat di set true, besar/kecil huruf tidak mempengaruhi - HeLLo sama dengan Hello. Saat di set false, mereka berbeda. |
+| pos (opsional)             | Posisi untuk memulai pencarian                                                                                       |
 
 ## Returns
 

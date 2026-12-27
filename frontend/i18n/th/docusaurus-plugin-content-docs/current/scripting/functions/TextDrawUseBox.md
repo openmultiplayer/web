@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Toggle whether a textdraw uses a box or not.
 
-| Name | Description                                       |
-| ---- | ------------------------------------------------- |
-| text | The ID of the text textdraw to toggle the box of. |
-| use  | **1** to show a box or **0** to not show a box.   |
+| Name      | Description                                       |
+| --------- | ------------------------------------------------- |
+| Text:text | The ID of the text textdraw to toggle the box of. |
+| use       | **1** to show a box or **0** to not show a box.   |
 
 ## ส่งคืน
 

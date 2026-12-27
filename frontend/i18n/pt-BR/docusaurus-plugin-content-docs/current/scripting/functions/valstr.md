@@ -11,10 +11,10 @@ tags: ["string"]
 Converta um número inteiro em uma string.
 
 | Nome | Descrição |
-| ----------------- | ------------------------------------------------- |
+| ---------------------- | ------------------------------------------------- |
 | dest[] | O destino da string.                    |
 | value | O valor a ser convertido em uma string.                 |
-| pack _(optional)_ | Se deve embalar o destino (desativado por padrão). |
+| bool:pack _(optional)_ | Se deve embalar o destino (desativado por padrão). |
 
 ## Retornos
 

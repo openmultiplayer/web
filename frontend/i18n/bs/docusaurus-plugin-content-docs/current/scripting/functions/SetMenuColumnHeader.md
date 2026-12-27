@@ -11,7 +11,7 @@ Postavlja naslov stupca u meniju.
 
 | Ime          | Deskripcija                           |
 | ------------ | ------------------------------------- |
-| menuid       | ID menija za izmijeniti.              |
+| Menu:menuid  | ID menija za izmijeniti.              |
 | column       | Stupac (0 ili 1) za postaviti naslov. |
 | const text[] | Tekst opisa za stupac.                |
 

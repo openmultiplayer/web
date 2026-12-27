@@ -11,7 +11,7 @@ Sets the caption of a column in a menu.
 
 | Name         | Description                               |
 | ------------ | ----------------------------------------- |
-| menuid       | ID of the menu to change.                 |
+| Menu:menuid  | ID of the menu to change.                 |
 | column       | The column (0 or 1) to set the header of. |
 | const text[] | The caption text for the column.          |
 

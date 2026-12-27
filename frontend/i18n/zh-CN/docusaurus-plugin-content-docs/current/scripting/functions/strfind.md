@@ -14,7 +14,7 @@ tags: ["string"]
 | const string[]               | 被搜索的目标字符串（haystack）                                             |
 | const sub[]                  | 需要查找的子字符串（needle）                                               |
 | bool:ignorecase _(可选参数)_ | 设为 true 时忽略大小写（HeLLo 与 Hello 视为相同），设为 false 时区分大小写 |
-| Position _(可选参数)_        | 指定搜索起始位置的字符偏移量                                               |
+| pos _(可选参数)_             | 指定搜索起始位置的字符偏移量                                               |
 
 ## 返回值
 

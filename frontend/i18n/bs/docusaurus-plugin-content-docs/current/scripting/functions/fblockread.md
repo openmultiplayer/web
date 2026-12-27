@@ -11,7 +11,7 @@ Ova funkcija vam omogućuje čitanje podataka iz datoteke, bez kodiranja i zavr�
 
 | Ime                  | Deskripcija                                                  |
 | -------------------- | ------------------------------------------------------------ |
-| handle               | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| File:handle          | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
 | buffer[]             | Upremnik za spremanje pročitanih podataka.                   |
 | size = sizeof buffer | Broj ćelija za čitanje.                                      |
 

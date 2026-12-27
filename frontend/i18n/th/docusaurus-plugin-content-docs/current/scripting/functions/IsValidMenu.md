@@ -9,9 +9,9 @@ tags: ["menu"]
 
 Checks if a menu ID is valid.
 
-| Name   | Description                  |
-| ------ | ---------------------------- |
-| menuid | The ID of the menu to check. |
+| Name        | Description                  |
+| ----------- | ---------------------------- |
+| Menu:menuid | The ID of the menu to check. |
 
 ## ส่งคืน
 

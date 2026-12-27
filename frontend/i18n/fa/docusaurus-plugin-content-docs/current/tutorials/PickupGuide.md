@@ -29,7 +29,7 @@ new gMyPickup;
 | Float:X      | مختصات X برای نمایش pickup.                                                                    |
 | Float:Y      | مختصات Y برای نمایش pickup.                                                                    |
 | Float:Z      | مختصات Z برای نمایش pickup.                                                                    |
-| Virtualworld | شناسه virtual world pickup. مقدار -1 باعث می‌شود pickup در همه virtual worldها نمایش داده شود. |
+| virtualworld | شناسه virtual world pickup. مقدار -1 باعث می‌شود pickup در همه virtual worldها نمایش داده شود. |
 
 برای این مثال یک pickup پول در Grove Street ایجاد خواهیم کرد.
 

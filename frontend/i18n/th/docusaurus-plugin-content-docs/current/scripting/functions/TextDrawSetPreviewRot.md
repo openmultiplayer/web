@@ -11,6 +11,7 @@ Sets the rotation and zoom of a 3D model preview textdraw.
 
 | Name        | Description                                                                                                              |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Text:text   | The ID of the textdraw to change.                                                                                        |
 | Float:fRotX | The X rotation value.                                                                                                    |
 | Float:fRotY | The Y rotation value.                                                                                                    |
 | Float:fRotZ | The Z rotation value.                                                                                                    |

@@ -11,7 +11,7 @@ Napišite tekst u datoteku.
 
 | Ime            | Deskripcija                                                  |
 | -------------- | ------------------------------------------------------------ |
-| handle         | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| File:handle    | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
 | const string[] | String za upisati u fajl.                                    |
 
 ## Returns

@@ -11,7 +11,7 @@ Write text into a file.
 
 | Name           | Description                                             |
 | -------------- | ------------------------------------------------------- |
-| handle         | The handle of the file to write to (returned by fopen). |
+| File:handle    | The handle of the file to write to (returned by fopen). |
 | const string[] | The string of text to write in to the file.             |
 
 ## ส่งคืน

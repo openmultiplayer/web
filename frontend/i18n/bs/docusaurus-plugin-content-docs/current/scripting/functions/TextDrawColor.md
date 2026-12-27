@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Postavlja boju teksta textdrawa.
 
-| Ime   | Deskripcija                              |
-| ----- | ---------------------------------------- |
-| text  | ID textdrawa za promijeniti boju teksta. |
-| color | Boja za postaviti.                       |
+| Ime       | Deskripcija                              |
+| --------- | ---------------------------------------- |
+| Text:text | ID textdrawa za promijeniti boju teksta. |
+| color     | Boja za postaviti.                       |
 
 ## Returns
 

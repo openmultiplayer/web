@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavlja širinu i visinu slova u player-textdrawu.
 
-| Ime      | Deskripcija                                                      |
-| -------- | ---------------------------------------------------------------- |
-| playerid | ID igrača čijem će se player-textdrawu postaviti veličina slova. |
-| text     | ID player-textdrawa za izmijeniti veličinu slova.                |
-| Float:x  | Širina karaktera.                                                |
-| Float:y  | Visina karaktera.                                                |
+| Ime             | Deskripcija                                                      |
+| --------------- | ---------------------------------------------------------------- |
+| playerid        | ID igrača čijem će se player-textdrawu postaviti veličina slova. |
+| PlayerText:text | ID player-textdrawa za izmijeniti veličinu slova.                |
+| Float:x         | Širina karaktera.                                                |
+| Float:y         | Visina karaktera.                                                |
 
 ## Returns
 

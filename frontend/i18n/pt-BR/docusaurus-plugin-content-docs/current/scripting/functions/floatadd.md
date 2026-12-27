@@ -12,8 +12,8 @@ Soma dois floats. Esta função é redundante porque o operador padrão (+) faz 
 
 | Nome | Descrição |
 | ------------- | ------------- |
-| Float:Number1 | Primeiro float.  |
-| Float:Number2 | Segundo float. |
+| Float:oper1   | Primeiro float.  |
+| Float:oper2   | Segundo float. |
 
 ## Retornos
 

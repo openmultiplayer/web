@@ -15,13 +15,13 @@ Za neke korisne funkcije za rad sa vrijednostima oštećenja vozila pogledajte [
 
 Dohvatite status oštećenja vozila.
 
-| Ime                         | Deskripcija                                                                    |
-| --------------------------- | ------------------------------------------------------------------------------ |
-| vehicleid                   | ID vozila za dobiti status oštećenja.                                          |
-| VEHICLE_PANEL_STATUS:panels | Varijabla za pohraniti podatke o oštećenjima panela, proslijeđeno referencom.  |
-| VEHICLE_DOOR_STATUS:doors   | Varijabla za pohraniti podatke o oštećenjima vrata, proslijeđeno referencom.   |
-| VEHICLE_LIGHT_STATUS:lights | Varijabla za pohraniti podatke o oštećenjima svjetla, proslijeđeno referencom. |
-| VEHICLE_TIRE_STATUS:tires   | Varijabla za pohraniti podatke o oštećenjima guma, proslijeđeno referencom.    |
+| Ime                          | Deskripcija                                                                    |
+| ---------------------------- | ------------------------------------------------------------------------------ |
+| vehicleid                    | ID vozila za dobiti status oštećenja.                                          |
+| &VEHICLE_PANEL_STATUS:panels | Varijabla za pohraniti podatke o oštećenjima panela, proslijeđeno referencom.  |
+| &VEHICLE_DOOR_STATUS:doors   | Varijabla za pohraniti podatke o oštećenjima vrata, proslijeđeno referencom.   |
+| &VEHICLE_LIGHT_STATUS:lights | Varijabla za pohraniti podatke o oštećenjima svjetla, proslijeđeno referencom. |
+| &VEHICLE_TIRE_STATUS:tires   | Varijabla za pohraniti podatke o oštećenjima guma, proslijeđeno referencom.    |
 
 ## Returns
 

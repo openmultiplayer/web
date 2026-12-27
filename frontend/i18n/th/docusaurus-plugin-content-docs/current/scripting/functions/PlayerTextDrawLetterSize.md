@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Sets the width and height of the letters in a player-textdraw.
 
-| Name     | Description                                                          |
-| -------- | -------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to set the letter size of |
-| text     | The ID of the player-textdraw to change the letter size of           |
-| Float:x  | Width of a char.                                                     |
-| Float:y  | Height of a char.                                                    |
+| Name            | Description                                                          |
+| --------------- | -------------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the letter size of |
+| PlayerText:text | The ID of the player-textdraw to change the letter size of           |
+| Float:x         | Width of a char.                                                     |
+| Float:y         | Height of a char.                                                    |
 
 ## ส่งคืน
 

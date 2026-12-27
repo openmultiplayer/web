@@ -28,7 +28,7 @@ Acum o explicație despre argumentele [CreateMenu](../scripting/functions/Create
 
 | Parameter       | Specifies                                                                    |
 | --------------- | ---------------------------------------------------------------------------- |
-| title           | Antetul meniului                                                             |
+| const title[]   | Antetul meniului                                                             |
 | columns         | Numărul de aici definește cât de multe coloane sunt utilizate (2 este maxim) |
 | Float:x         | Poziția înaltă a meniului pe ecran (de la stânga la dreapta)                 |
 | Float:y         | Poziția lățimii meniului pe ecran (sus și jos)                               |
@@ -57,11 +57,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 Explicația pentru [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parameter | Specifies                                        |
-| --------- | ------------------------------------------------ |
-| menuid    | Meniul din meniul în care va fi afișat elementul |
-| column    | Coloana în care va fi afișat elementul           |
-| text      | Textul articolului                               |
+| Parameter    | Specifies                                        |
+| ------------ | ------------------------------------------------ |
+| Menu:menuid  | Meniul din meniul în care va fi afișat elementul |
+| column       | Coloana în care va fi afișat elementul           |
+| const text[] | Textul articolului                               |
 
 ## Crearea efectelor pentru elemente
 

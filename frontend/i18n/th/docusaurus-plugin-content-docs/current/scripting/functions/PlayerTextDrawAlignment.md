@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Set the text alignment of a player-textdraw.
 
-| Name      | Description                                                         |
-| --------- | ------------------------------------------------------------------- |
-| playerid  | The ID of the player whose player-textdraw to set the alignment of. |
-| Text:text | The ID of the player-textdraw to set the alignment of.              |
-| alignment | **1**-left **2**-centered **3**-right                               |
+| Name            | Description                                                         |
+| --------------- | ------------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the alignment of. |
+| PlayerText:text | The ID of the player-textdraw to set the alignment of.              |
+| alignment       | **1**-left **2**-centered **3**-right                               |
 
 ## ส่งคืน
 

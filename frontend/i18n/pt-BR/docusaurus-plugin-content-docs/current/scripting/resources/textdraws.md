@@ -157,11 +157,11 @@ Note que esta função apenas cria o textdraw, outras funções são usadas para
 
 `TextDrawCreate(Float:x, Float:y, text[])`
 
-| Nome   | Descrição                             |
-| ------ | ------------------------------------- |
-| x      | Coordenada X na qual criar o textdraw |
-| y      | Coordenada Y na qual criar o textdraw |
-| text[] | O texto no textdraw.                  |
+| Nome    | Descrição                             |
+| ------- | ------------------------------------- |
+| Float:x | Coordenada X na qual criar o textdraw |
+| Float:y | Coordenada Y na qual criar o textdraw |
+| text[]  | O texto no textdraw.                  |
 
 **Valores de retorno:**
 
@@ -207,10 +207,10 @@ Para mostrar um textdraw para um único jogador, a função [TextDrawShowForPlay
 
 `TextDrawShowForPlayer(playerid, Text:text)`
 
-| Nome     | Descrição                                    |
-| -------- | -------------------------------------------- |
-| playerid | O ID do jogador para mostrar o textdraw para |
-| text     | O ID do textdraw para mostrar                |
+| Nome      | Descrição                                    |
+| --------- | -------------------------------------------- |
+| playerid  | O ID do jogador para mostrar o textdraw para |
+| Text:text | O ID do textdraw para mostrar                |
 
 **Valores de retorno:**
 

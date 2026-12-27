@@ -154,11 +154,11 @@ new PlayerText:gMyPlayerText = PlayerText:INVALID_TEXT_DRAW;
 
 `TextDrawCreate(Float:x, Float:y, text[])`
 
-| 参数   | 说明                |
-| ------ | ------------------- |
-| x      | 文本绘图的 X 轴坐标 |
-| y      | 文本绘图的 Y 轴坐标 |
-| text[] | 文本绘图显示的内容  |
+| 参数    | 说明                |
+| ------- | ------------------- |
+| Float:x | 文本绘图的 X 轴坐标 |
+| Float:y | 文本绘图的 Y 轴坐标 |
+| text[]  | 文本绘图显示的内容  |
 
 **返回值：**
 
@@ -203,10 +203,10 @@ SA-MP 0.3d 版本新增一种字体（ID 4），需配合 [TextDrawCreate](../fu
 
 `TextDrawShowForPlayer(playerid, Text:text)`
 
-| 参数     | 说明                |
-| -------- | ------------------- |
-| playerid | 目标玩家 ID         |
-| text     | 要显示的文本绘图 ID |
+| 参数      | 说明                |
+| --------- | ------------------- |
+| playerid  | 目标玩家 ID         |
+| Text:text | 要显示的文本绘图 ID |
 
 **返回值：**
 

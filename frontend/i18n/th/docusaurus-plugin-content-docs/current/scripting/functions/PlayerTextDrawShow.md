@@ -9,10 +9,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Show a player-textdraw to the player it was created for
 
-| Name     | Description                                   |
-| -------- | --------------------------------------------- |
-| playerid | The ID of the player to show the textdraw for |
-| text     | The ID of the textdraw to show                |
+| Name            | Description                                   |
+| --------------- | --------------------------------------------- |
+| playerid        | The ID of the player to show the textdraw for |
+| PlayerText:text | The ID of the textdraw to show                |
 
 ## ส่งคืน
 

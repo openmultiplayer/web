@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Prilagođava razmak između teksta proporcionalnom omjeru. Korisno pri korišćenju PlayerTextDrawLetterSize kako bi se osiguralo da tekst ima ravnomjeran razmak između karaktera.
 
-| Ime      | Deskripcija                                                        |
-| -------- | ------------------------------------------------------------------ |
-| playerid | ID igrača čijem player-textdrawu treba postaviti proporcionalnost. |
-| text     | ID player-textdrawa za postaviti proporcionalnost.                 |
-| set      | **1** da omogućite proporcionalnost, **0** da onemogućite.         |
+| Ime             | Deskripcija                                                        |
+| --------------- | ------------------------------------------------------------------ |
+| playerid        | ID igrača čijem player-textdrawu treba postaviti proporcionalnost. |
+| PlayerText:text | ID player-textdrawa za postaviti proporcionalnost.                 |
+| set             | **1** da omogućite proporcionalnost, **0** da onemogućite.         |
 
 ## Returns
 

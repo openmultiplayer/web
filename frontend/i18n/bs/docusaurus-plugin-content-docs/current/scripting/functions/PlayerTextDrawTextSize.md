@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Promijeni veličinu player-textdrawa (box ako je [PlayerTextDrawUseBox](PlayerTextDrawUseBox) omogućen i/ili klikljivo područje za koristiti sa [PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)).
 
-| Ime      | Deskripcija                                                                         |
-| -------- | ----------------------------------------------------------------------------------- |
-| playerid | ID igrača čijem se player-textdrawu mijenja veličina.                               |
-| text     | ID player-textdrawa za postaviti veličinu.                                          |
-| Float:x  | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
-| Float:y  | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
+| Ime             | Deskripcija                                                                         |
+| --------------- | ----------------------------------------------------------------------------------- |
+| playerid        | ID igrača čijem se player-textdrawu mijenja veličina.                               |
+| PlayerText:text | ID player-textdrawa za postaviti veličinu.                                          |
+| Float:x         | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
+| Float:y         | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
 
 ## Returns
 

@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Promijeni tekst player-textdrawa.
 
-| Ime      | Deskripcija                                 |
-| -------- | ------------------------------------------- |
-| playerid | ID igrača čijem textdrawu se mijenja tekst. |
-| text     | ID textdrawa za promijeniti.                |
-| string[] | Novi string za textdraw.                    |
+| Ime             | Deskripcija                                 |
+| --------------- | ------------------------------------------- |
+| playerid        | ID igrača čijem textdrawu se mijenja tekst. |
+| PlayerText:text | ID textdrawa za promijeniti.                |
+| string[]        | Novi string za textdraw.                    |
 
 ## Returns
 

@@ -29,7 +29,7 @@ Er zijn twee manieren: [CreatePickup](../scripting/functions/CreatePickup) en [A
 | Float:X      | X-coördinaat.                                                         |
 | Float:Y      | Y-coördinaat.                                                         |
 | Float:Z      | Z-coördinaat.                                                         |
-| Virtualworld | Virtual world ID. Met -1 verschijnt de pickup in alle virtual worlds. |
+| virtualworld | Virtual world ID. Met -1 verschijnt de pickup in alle virtual worlds. |
 
 Voor dit voorbeeld maken we een geld-pickup bij Grove Street.
 

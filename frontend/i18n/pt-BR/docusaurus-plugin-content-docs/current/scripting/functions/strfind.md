@@ -15,7 +15,7 @@ Procure uma substring em uma string.
 | const string[] | A string que você deseja pesquisar (palheiro).                                                              |
 | const sub[] | A string que você deseja pesquisar (agulha).                                                               |
 | bool:ignorecase _(optional)_ | Quando definido como true, o caso não importa - HeLLo é igual a Hello. Quando false, eles não são iguais. |
-| Position _(optional)_ | O deslocamento a partir do qual iniciar a pesquisa.                                                                       |
+| pos _(optional)_ | O deslocamento a partir do qual iniciar a pesquisa.                                                                       |
 
 ## Retornos
 

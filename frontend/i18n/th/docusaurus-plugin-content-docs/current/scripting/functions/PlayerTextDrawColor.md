@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Sets the text color of a player-textdraw
 
-| Name     | Description                                             |
-| -------- | ------------------------------------------------------- |
-| playerid | The ID of the player who's textdraw to set the color of |
-| text     | The TextDraw to change.                                 |
-| color    | The color in hexadecimal format.                        |
+| Name            | Description                                             |
+| --------------- | ------------------------------------------------------- |
+| playerid        | The ID of the player who's textdraw to set the color of |
+| PlayerText:text | The TextDraw to change.                                 |
+| color           | The color in hexadecimal format.                        |
 
 ## ส่งคืน
 

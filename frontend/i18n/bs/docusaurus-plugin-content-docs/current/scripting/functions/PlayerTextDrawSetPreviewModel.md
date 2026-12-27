@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavlja player-textdrawu 3D pregled određenog ID-a modela.
 
-| Ime        | Deskripcija                                |
-| ---------- | ------------------------------------------ |
-| playerid   | ID igrača PlayerTextDraw-a.                |
-| text       | ID textdraw-a koji će prikazati 3D prikaz. |
-| modelindex | GTA SA ili SA:MP model ID za prikazati.    |
+| Ime             | Deskripcija                                |
+| --------------- | ------------------------------------------ |
+| playerid        | ID igrača PlayerTextDraw-a.                |
+| PlayerText:text | ID textdraw-a koji će prikazati 3D prikaz. |
+| modelindex      | GTA SA ili SA:MP model ID za prikazati.    |
 
 ## Returns
 

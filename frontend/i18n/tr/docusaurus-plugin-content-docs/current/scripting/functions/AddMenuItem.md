@@ -11,7 +11,7 @@ Belirli bir menüye öğe ekler.
 
 | İsim          | Açıklama                       |
 | ------------- | ------------------------------ |
-| menuid        | Öğe eklemek için menü kimliği. |
+| Menu:menuid   | Öğe eklemek için menü kimliği. |
 | column        | Öğenin ekleneceği sütun.       |
 | const title[] | Yeni menü öğesinin başlığı.    |
 

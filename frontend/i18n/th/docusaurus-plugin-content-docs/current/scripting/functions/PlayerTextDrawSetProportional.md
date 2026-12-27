@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Appears to scale text spacing to a proportional ratio. Useful when using PlayerTextDrawLetterSize to ensure the text has even character spacing.
 
-| Name     | Description                                                              |
-| -------- | ------------------------------------------------------------------------ |
-| playerid | The ID of the player whose player-textdraw to set the proportionality of |
-| text     | The ID of the player-textdraw to set the proportionality of              |
-| set      | **1** to enable proportionality, **0** to disable.                       |
+| Name            | Description                                                              |
+| --------------- | ------------------------------------------------------------------------ |
+| playerid        | The ID of the player whose player-textdraw to set the proportionality of |
+| PlayerText:text | The ID of the player-textdraw to set the proportionality of              |
+| set             | **1** to enable proportionality, **0** to disable.                       |
 
 ## ส่งคืน
 

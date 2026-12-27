@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Set the outline of a player-textdraw. The outline colour cannot be changed unless PlayerTextDrawBackgroundColor is used.
 
-| Name     | Description                                                      |
-| -------- | ---------------------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to set the outline of |
-| text     | The ID of the player-textdraw to set the outline of              |
-| size     | The thickness of the outline.                                    |
+| Name            | Description                                                      |
+| --------------- | ---------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the outline of |
+| PlayerText:text | The ID of the player-textdraw to set the outline of              |
+| size            | The thickness of the outline.                                    |
 
 ## ส่งคืน
 

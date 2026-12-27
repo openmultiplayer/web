@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Appears to scale text spacing to a proportional ratio. Useful when using TextDrawLetterSize to ensure the text has even character spacing.
 
-| Name | Description                                          |
-| ---- | ---------------------------------------------------- |
-| text | The ID of the textdraw to set the proportionality of |
-| set  | **1** to enable proportionality, **0** to disable.   |
+| Name      | Description                                          |
+| --------- | ---------------------------------------------------- |
+| Text:text | The ID of the textdraw to set the proportionality of |
+| set       | **1** to enable proportionality, **0** to disable.   |
 
 ## ส่งคืน
 

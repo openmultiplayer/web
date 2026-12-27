@@ -9,11 +9,11 @@ tags: ["file management"]
 
 Čita jedan znak iz datoteke.
 
-| Ime    | Deskripcija                                                      |
-| ------ | ---------------------------------------------------------------- |
-| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).     |
-| value  | Ovaj parametar nema koristi, samo ga ostavite na "0".            |
-| utf8   | Ako je tačno, čitajte znak kao UTF-8, inače kao prošireni ASCII. |
+| Ime         | Deskripcija                                                      |
+| ----------- | ---------------------------------------------------------------- |
+| File:handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).     |
+| value       | Ovaj parametar nema koristi, samo ga ostavite na "0".            |
+| bool:utf8   | Ako je tačno, čitajte znak kao UTF-8, inače kao prošireni ASCII. |
 
 ## Returns
 

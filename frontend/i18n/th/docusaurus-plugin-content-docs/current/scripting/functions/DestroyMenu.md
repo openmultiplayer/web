@@ -9,9 +9,9 @@ tags: ["menu"]
 
 Destroys the specified menu.
 
-| Name   | Description            |
-| ------ | ---------------------- |
-| menuid | The menu ID to destroy |
+| Name        | Description            |
+| ----------- | ---------------------- |
+| Menu:menuid | The menu ID to destroy |
 
 ## ส่งคืน
 

@@ -11,7 +11,7 @@ Set the model for a textdraw model preview. Click here to see this function's ef
 
 | Name       | Description                                       |
 | ---------- | ------------------------------------------------- |
-| text       | The textdraw id that will display the 3D preview. |
+| Text:text  | The textdraw id that will display the 3D preview. |
 | modelindex | The GTA SA or SA:MP model ID to display.          |
 
 ## ส่งคืน

@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavlja boju teksta player-textdrawa.
 
-| Ime      | Deskripcija                                  |
-| -------- | -------------------------------------------- |
-| playerid | ID igrača čijem će se boja teksta postaviti. |
-| text     | TextDraw za izmijeniti.                      |
-| color    | Boja u hexadecimalnom formatu.               |
+| Ime             | Deskripcija                                  |
+| --------------- | -------------------------------------------- |
+| playerid        | ID igrača čijem će se boja teksta postaviti. |
+| PlayerText:text | TextDraw za izmijeniti.                      |
+| color           | Boja u hexadecimalnom formatu.               |
 
 ## Returns
 

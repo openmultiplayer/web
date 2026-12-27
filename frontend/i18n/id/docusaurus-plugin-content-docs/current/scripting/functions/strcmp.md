@@ -9,12 +9,12 @@ tags: ["string"]
 
 Fungsi ini membandingkan kedua string untuk mengecek apakah mereka sama.
 
-| Nama                  | Deskripsi                                                                                                                                    |
-| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| const string1[]       | String pertama yang akan di bandingkan.                                                                                                      |
-| const string2[]       | String kedua yang akan di bandingkan.                                                                                                        |
-| ignorecase (opsional) | Saat di set true, besar/kecil huruf tidak mempengaruhi - HeLLo sama dengan Hello. Saat di set false, mereka berbeda.                         |
-| length (opsional)     | Saat panjang nya di set, karakter pertama x akan di bandingkan - "Hello" dan "Hell No" dengan panjang nya 4 akan melaporkan string nya sama. |
+| Nama                       | Deskripsi                                                                                                                                    |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| const string1[]            | String pertama yang akan di bandingkan.                                                                                                      |
+| const string2[]            | String kedua yang akan di bandingkan.                                                                                                        |
+| bool:ignorecase (opsional) | Saat di set true, besar/kecil huruf tidak mempengaruhi - HeLLo sama dengan Hello. Saat di set false, mereka berbeda.                         |
+| length (opsional)          | Saat panjang nya di set, karakter pertama x akan di bandingkan - "Hello" dan "Hell No" dengan panjang nya 4 akan melaporkan string nya sama. |
 
 ## Returns
 

@@ -11,7 +11,7 @@ Adds an item to a specified menu.
 
 | Name          | Description                              |
 | ------------- | ---------------------------------------- |
-| menuid        | Ang menu id upang magdagdag ng item.     |
+| Menu:menuid   | Ang menu id upang magdagdag ng item.     |
 | column        | Ang column kung saan idaragdag ang item. |
 | const title[] | Ang pamagat para sa bagong item sa menu. |
 

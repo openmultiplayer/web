@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 Promijeni veličinu textdrawa (veličinu boxa ako je [TextDrawUseBox](TextDrawUseBox) omogućen i/ili klikljivo područje za koristiti sa [TextDrawSetSelectable](TextDrawSetSelectable)).
 
-| Ime     | Deskripcija                                                                         |
-| ------- | ----------------------------------------------------------------------------------- |
-| text    | TextDraw za promijeniti veličinu.                                                   |
-| Float:x | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
-| Float:y | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
+| Ime       | Deskripcija                                                                         |
+| --------- | ----------------------------------------------------------------------------------- |
+| Text:text | TextDraw za promijeniti veličinu.                                                   |
+| Float:x   | Veličina na X osi (lijevo/desno) slijedeći istu mrežu 640x480 kao i TextDrawCreate. |
+| Float:y   | Veličina na Y osi (gore/dole) slijedeći istu mrežu 640x480 kao i TextDrawCreate.    |
 
 ## Returns
 

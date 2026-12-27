@@ -9,10 +9,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Destroy a player-textdraw.
 
-| Ime      | Deskripcija                                     |
-| -------- | ----------------------------------------------- |
-| playerid | ID igrača čiji će player-textdraw biti uništen. |
-| text     | ID textdrawa za uništiti.                       |
+| Ime             | Deskripcija                                     |
+| --------------- | ----------------------------------------------- |
+| playerid        | ID igrača čiji će player-textdraw biti uništen. |
+| PlayerText:text | ID textdrawa za uništiti.                       |
 
 ## Returns
 

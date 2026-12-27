@@ -15,13 +15,13 @@ tags: ["vehicle"]
 
 获取载具的损坏状态信息
 
-| 参数                                                    | 说明                     |
-| ------------------------------------------------------- | ------------------------ |
-| vehicleid                                               | 要获取损坏状态的载具 ID  |
-| VEHICLE_PANEL_STATUS:[panels](../resources/panelstates) | 包含面板损坏状态的位集合 |
-| VEHICLE_DOOR_STATUS:[doors](../resources/doorstates)    | 包含车门损坏状态的位集合 |
-| VEHICLE_LIGHT_STATUS:[lights](../resources/lightstates) | 包含车灯损坏状态的位集合 |
-| VEHICLE_TIRE_STATUS:[tires](../resources/tirestates)    | 包含轮胎损坏状态的位集合 |
+| 参数                                                     | 说明                     |
+| -------------------------------------------------------- | ------------------------ |
+| vehicleid                                                | 要获取损坏状态的载具 ID  |
+| &VEHICLE_PANEL_STATUS:[panels](../resources/panelstates) | 包含面板损坏状态的位集合 |
+| &VEHICLE_DOOR_STATUS:[doors](../resources/doorstates)    | 包含车门损坏状态的位集合 |
+| &VEHICLE_LIGHT_STATUS:[lights](../resources/lightstates) | 包含车灯损坏状态的位集合 |
+| &VEHICLE_TIRE_STATUS:[tires](../resources/tirestates)    | 包含轮胎损坏状态的位集合 |
 
 ## 返回值
 

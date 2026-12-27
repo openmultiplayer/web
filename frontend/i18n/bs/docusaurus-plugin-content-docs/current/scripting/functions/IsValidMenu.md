@@ -9,9 +9,9 @@ tags: ["menu"]
 
 Provjerava da li je ID menija važeći.
 
-| Ime    | Deskripcija              |
-| ------ | ------------------------ |
-| menuid | ID menija ta provjeriti. |
+| Ime         | Deskripcija              |
+| ----------- | ------------------------ |
+| Menu:menuid | ID menija ta provjeriti. |
 
 ## Returns
 

@@ -30,7 +30,7 @@ Sedikit penjelasan tentang argumen [CreateMenu](../scripting/functions/CreateMen
 
 | Parameter       | Menentukan                                                            |
 | --------------- | --------------------------------------------------------------------- |
-| title           | Judul menu                                                            |
+| const title[]   | Judul menu                                                            |
 | columns         | Angka yang menentukan berapa banyak kolom yang digunakan (maksimal 2) |
 | Float:x         | Untuk menentukan posisi tinggi dari menu pada layar (kiri ke kanan)   |
 | Float:y         | Untuk menentukan lebar dari menu pada layar (atas dan bawah)          |
@@ -59,11 +59,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 Penjelasan mengenai [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parameter | Menentukan                                         |
-| --------- | -------------------------------------------------- |
-| menuid    | menuid dari menu yang dimana item akan ditampilkan |
-| column    | Kolom tempat item akan ditampilkan                 |
-| text      | Teks dari item                                     |
+| Parameter    | Menentukan                                         |
+| ------------ | -------------------------------------------------- |
+| Menu:menuid  | menuid dari menu yang dimana item akan ditampilkan |
+| column       | Kolom tempat item akan ditampilkan                 |
+| const text[] | Teks dari item                                     |
 
 ## Membuat efek pada item
 

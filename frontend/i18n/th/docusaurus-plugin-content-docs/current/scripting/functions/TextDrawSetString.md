@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Changes the text on a textdraw.
 
-| Name     | Description                     |
-| -------- | ------------------------------- |
-| text     | The TextDraw to change          |
-| string[] | The new string for the TextDraw |
+| Name      | Description                     |
+| --------- | ------------------------------- |
+| Text:text | The TextDraw to change          |
+| string[]  | The new string for the TextDraw |
 
 ## ส่งคืน
 

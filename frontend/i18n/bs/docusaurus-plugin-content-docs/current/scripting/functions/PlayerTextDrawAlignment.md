@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavlja poravnanje teksta player-textdrawa.
 
-| Ime       | Deskripcija                                               |
-| --------- | --------------------------------------------------------- |
-| playerid  | ID igrača čijem se player-textdrawu postavlja poravnanje. |
-| Text:text | ID player-textdrawa za postaviti poravnanje.              |
-| alignment | **1**-lijevo **2**-centrirano **3**-desno                 |
+| Ime             | Deskripcija                                               |
+| --------------- | --------------------------------------------------------- |
+| playerid        | ID igrača čijem se player-textdrawu postavlja poravnanje. |
+| PlayerText:text | ID player-textdrawa za postaviti poravnanje.              |
+| alignment       | **1**-lijevo **2**-centrirano **3**-desno                 |
 
 ## Returns
 

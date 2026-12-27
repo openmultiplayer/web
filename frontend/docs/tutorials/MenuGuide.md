@@ -28,14 +28,14 @@ Now a bit of an explanation about the [CreateMenu](../scripting/functions/Create
 
 **Parameters:**
 
-| Parameter       | Specifies                                                        |
-| --------------- | ---------------------------------------------------------------- |
-| title           | The heading of the menu                                          |
-| columns         | The number here defines how many columns are used (2 is maximum) |
-| Float:x         | The horizontal position of the menu on screen (left to right)    |
-| Float:y         | The vertical position of the menu on screen (up and down)        |
-| Float:col1width | The width of the first column                                    |
-| Float:col2width | The width of the second column                                   |
+| Parameter       | Specifies                                                         |
+| --------------- | ----------------------------------------------------------------- |
+| const title[]   | The heading of the menu.                                          |
+| columns         | The number here defines how many columns are used (2 is maximum). |
+| Float:x         | The horizontal position of the menu on screen (left to right).    |
+| Float:y         | The vertical position of the menu on screen (up and down).        |
+| Float:col1width | The width of the first column.                                    |
+| Float:col2width | The width of the second column.                                   |
 
 ## Add some menu items
 
@@ -59,11 +59,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 The explanation for [AddMenuItem](../scripting/functions/AddMenuItem):
 
-| Parameter | Specifies                                                |
-| --------- | -------------------------------------------------------- |
-| menuid    | The menuid of the menu where the item shall be displayed |
-| column    | The column in which the item shall be shown              |
-| text      | The text of the item                                     |
+| Parameter    | Specifies                                                 |
+| ------------ | --------------------------------------------------------- |
+| Menu:menuid  | The menuid of the menu where the item shall be displayed. |
+| column       | The column in which the item shall be shown.              |
+| const text[] | The text of the item.                                     |
 
 ## Creating the effects for the items
 

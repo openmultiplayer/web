@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Podesite boju pozadine player-textdrawa.
 
-| Ime      | Deskripcija                                                    |
-| -------- | -------------------------------------------------------------- |
-| playerid | ID igrača čijem će se player-textdraw postaviti boja pozadine. |
-| text     | ID player-textdrawa za postaviti boju pozadine.                |
-| color    | Boja koja će biti postavljena.                                 |
+| Ime             | Deskripcija                                                    |
+| --------------- | -------------------------------------------------------------- |
+| playerid        | ID igrača čijem će se player-textdraw postaviti boja pozadine. |
+| PlayerText:text | ID player-textdrawa za postaviti boju pozadine.                |
+| color           | Boja koja će biti postavljena.                                 |
 
 ## Returns
 
