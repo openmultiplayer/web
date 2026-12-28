@@ -25,7 +25,9 @@ Dozvoljava ti da otvoriš i zatvoriš vrata vozila.
 
 ## Returns
 
-[edit]
+**true** - Funkcija je uspješno izvršena.
+
+**false** - Funkcija nije izvršena jer vozilo ne postoji.
 
 ## Srodne Funkcije
 

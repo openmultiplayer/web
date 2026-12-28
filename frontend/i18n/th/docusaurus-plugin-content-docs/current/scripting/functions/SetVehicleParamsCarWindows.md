@@ -25,7 +25,9 @@ Allows you to open and close the windows of a vehicle.
 
 ## ส่งคืน
 
-[edit]
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. This means the vehicle does not exist.
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
