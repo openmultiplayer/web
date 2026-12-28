@@ -2,7 +2,7 @@
 title: OnVehicleDamageStatusUpdate
 sidebar_label: OnVehicleDamageStatusUpdate
 description: This callback is called when a vehicle element such as doors, tyres, panels, or lights change their damage status.
-tags: ["vehicle"]
+tags: ["vehicle", "damage"]
 ---
 
 :::tip

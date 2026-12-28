@@ -2,7 +2,7 @@
 title: GetVehicleVirtualWorld
 sidebar_label: GetVehicleVirtualWorld
 description: Get the virtual world of a vehicle.
-tags: ["vehicle"]
+tags: ["vehicle", "virtual world"]
 ---
 
 ## Description

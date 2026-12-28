@@ -2,7 +2,7 @@
 title: SetVehicleVirtualWorld
 sidebar_label: SetVehicleVirtualWorld
 description: Sets the 'virtual world' of a vehicle.
-tags: ["vehicle"]
+tags: ["vehicle", "virtual world"]
 ---
 
 ## Description

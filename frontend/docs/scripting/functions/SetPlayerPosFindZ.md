@@ -2,7 +2,7 @@
 title: SetPlayerPosFindZ
 sidebar_label: SetPlayerPosFindZ
 description: This sets the players position then adjusts the players z-coordinate to the nearest solid ground under the position.
-tags: ["player"]
+tags: ["player", "position"]
 ---
 
 ## Description

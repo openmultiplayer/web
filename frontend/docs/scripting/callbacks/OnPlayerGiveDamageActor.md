@@ -2,7 +2,7 @@
 title: OnPlayerGiveDamageActor
 sidebar_label: OnPlayerGiveDamageActor
 description: This callback is called when a player gives damage to an actor.
-tags: ["player", "actor"]
+tags: ["player", "actor", "damage"]
 ---
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />

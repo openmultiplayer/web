@@ -2,7 +2,7 @@
 title: SetPlayerObjectRot
 sidebar_label: SetPlayerObjectRot
 description: Set the rotation of an object on the X, Y and Z axis.
-tags: ["player", "object", "playerobject"]
+tags: ["player", "object", "playerobject", "rotation"]
 ---
 
 ## Description

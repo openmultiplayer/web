@@ -2,7 +2,7 @@
 title: SetVehicleAngularVelocity
 sidebar_label: SetVehicleAngularVelocity
 description: Sets the angular X, Y and Z velocity of a vehicle.
-tags: ["vehicle"]
+tags: ["vehicle", "velocity"]
 ---
 
 :::info

@@ -2,7 +2,7 @@
 title: IsObjectMoving
 sidebar_label: IsObjectMoving
 description: Checks if the given objectid is moving.
-tags: ["object"]
+tags: ["object", "movement"]
 ---
 
 ## Description

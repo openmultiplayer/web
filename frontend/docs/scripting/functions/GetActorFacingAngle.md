@@ -2,7 +2,7 @@
 title: GetActorFacingAngle
 sidebar_label: GetActorFacingAngle
 description: Get the facing angle of an actor.
-tags: ["actor"]
+tags: ["actor", "angle"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
