@@ -1,13 +1,13 @@
 ---
 title: GetPlayerSkin
 sidebar_label: GetPlayerSkin
-description: Vraća klasu skina igrača.
+description: Vraća ID skina igrača.
 tags: ["player"]
 ---
 
 ## Deskripcija
 
-Vraća klasu skina igrača.
+Vraća ID skina igrača.
 
 | Ime      | Deskripcija                       |
 | -------- | --------------------------------- |

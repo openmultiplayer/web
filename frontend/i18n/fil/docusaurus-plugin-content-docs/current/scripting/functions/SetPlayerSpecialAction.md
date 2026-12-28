@@ -1,7 +1,7 @@
 ---
 title: SetPlayerSpecialAction
 sidebar_label: SetPlayerSpecialAction
-description: Ang function na ito ay nagbibigay-daan upang i-set ang mga player ng special action.
+description: I-set ang special action ng player.
 tags: ["player"]
 ---
 

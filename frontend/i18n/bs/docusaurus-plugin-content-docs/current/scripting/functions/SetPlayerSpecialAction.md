@@ -1,7 +1,7 @@
 ---
 title: SetPlayerSpecialAction
 sidebar_label: SetPlayerSpecialAction
-description: Ova funkcija dozvoljava da postavite igraču specijalnu akciju.
+description: Postavi specijalnu akciju igrača.
 tags: ["player"]
 ---
 

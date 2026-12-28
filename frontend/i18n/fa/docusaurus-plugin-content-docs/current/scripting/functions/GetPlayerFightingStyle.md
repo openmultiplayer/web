@@ -1,7 +1,7 @@
 ---
 title: GetPlayerFightingStyle
 sidebar_label: GetPlayerFightingStyle
-description: استایل جنگی که در حال حاضر بازیکن از آن استفاده می‌کند را دریافت کنید.
+description: استایل جنگی بازیکن را دریافت کنید.
 tags: ["player"]
 ---
 
