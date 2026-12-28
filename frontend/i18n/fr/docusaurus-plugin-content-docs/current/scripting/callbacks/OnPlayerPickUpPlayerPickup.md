@@ -61,4 +61,4 @@ Les rappels suivants peuvent être utiles, car ils sont liés à ce rappel d'une
 Les fonctions suivantes peuvent être utiles, car elles sont liées à ce rappel d'une manière ou d'une autre.
 
 - [CreatePlayerPickup](../functions/CreatePlayerPickup): Crée un objet joueur-pickup qui sera visible pour un seul joueur.
-- [DestroyPlayerPickup](../functions/DestroyPlayerPickup): Destroy a player-pickup.
+- [DestroyPlayerPickup](../functions/DestroyPlayerPickup): Détruit un objet joueur-pickup.

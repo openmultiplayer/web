@@ -50,10 +50,10 @@ Postoji limit od 1000 objekata (`MAX_OBJECTS`). Da biste zaobišli ovo ograniče
 - [GetObjectPos](GetObjectPos): Lociraj objekat.
 - [GetObjectRot](GetObjectRot): Provjeri rotaciju objekta.
 - [AttachObjectToPlayer](AttachObjectToPlayer): Prikvači objekat za igrača.
-- [SetObjectMaterialText](SetObjectMaterialText): Replace the texture of an object with text.
+- [SetObjectMaterialText](SetObjectMaterialText): Zamijeni teksturu objekta sa tekstom.
 - [SetObjectMaterial](SetObjectMaterial): Zamijeni teksturu objekta sa teksturom drugog modela iz igre.
 - [CreatePlayerObject](CreatePlayerObject): Kreiraj objekat za samo jednog igrača.
-- [DestroyPlayerObject](DestroyPlayerObject): Destroy a player object.
+- [DestroyPlayerObject](DestroyPlayerObject): Uništi player objekat.
 - [IsValidPlayerObject](IsValidPlayerObject): Provjeri da li je određeni player objekat validan.
 - [MovePlayerObject](MovePlayerObject): Pomjeri player objekat.
 - [StopPlayerObject](StopPlayerObject): Zaustavi player objekat od kretanja.

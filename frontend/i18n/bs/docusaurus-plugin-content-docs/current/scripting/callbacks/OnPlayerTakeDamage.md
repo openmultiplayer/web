@@ -82,8 +82,8 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
 ## Srodne Callbacks
 
-- [OnPlayerGiveDamage](OnPlayerGiveDamage): This callback is called when a player gives damage.
-- [OnPlayerWeaponShot](OnPlayerWeaponShot): This callback is called when a player fires a weapon.
+- [OnPlayerGiveDamage](OnPlayerGiveDamage): Ovaj callback je pozvan kada igrač daje ozljede.
+- [OnPlayerWeaponShot](OnPlayerWeaponShot): Ovaj callback je pozvan kada igrač ispali hitac iz oružja.
 
 ## Srodne Resources
 

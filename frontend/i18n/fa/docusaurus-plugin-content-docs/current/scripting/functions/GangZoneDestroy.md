@@ -39,12 +39,12 @@ public OnGameModeExit()
 
 ## Related Functions
 
-- [GangZoneCreate](GangZoneCreate): Create a gangzone.
-- [GangZoneShowForPlayer](GangZoneShowForPlayer): Show a gangzone for a player.
-- [GangZoneShowForAll](GangZoneShowForAll): Show a gangzone for all players.
-- [GangZoneHideForPlayer](GangZoneHideForPlayer): Hide a gangzone for a player.
-- [GangZoneHideForAll](GangZoneHideForAll): Hide a gangzone for all players.
-- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): Make a gangzone flash for a player.
-- [GangZoneFlashForAll](GangZoneFlashForAll): Make a gangzone flash for all players.
-- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): Stop a gangzone flashing for a player.
-- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): Stop a gangzone flashing for all players.
+- [GangZoneCreate](GangZoneCreate): ایجاد یک گنگ زون (ناحیه رنگی رادار).
+- [GangZoneShowForPlayer](GangZoneShowForPlayer): نمایش گنگ زون برای بازیکن.
+- [GangZoneShowForAll](GangZoneShowForAll): نمایش گنگ زون برای تمام بازیکنان.
+- [GangZoneHideForPlayer](GangZoneHideForPlayer): پنهان کردن گنگ زون برای بازیکن.
+- [GangZoneHideForAll](GangZoneHideForAll): پنهان کردن گنگ زون برای تمام بازیکنان.
+- [GangZoneFlashForPlayer](GangZoneFlashForPlayer): چشمک زدن گنگ زون برای بازیکن.
+- [GangZoneFlashForAll](GangZoneFlashForAll): چشمک زدن گنگ زون برای تمام بازیکنان.
+- [GangZoneStopFlashForPlayer](GangZoneStopFlashForPlayer): متوقف کردن چشمک زدن گنگ زون برای بازیکن.
+- [GangZoneStopFlashForAll](GangZoneStopFlashForAll): متوقف کردن چشمک زدن گنگ زون برای تمام بازیکنان.

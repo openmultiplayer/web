@@ -43,7 +43,7 @@ if (IsPlayerObjectMoving(playerid, objectid))
 - [DestroyObject](DestroyObject): Uništi objekat.
 - [IsValidObject](IsValidObject): Provjeri da li je određeni objekat validan.
 - [MoveObject](MoveObject): Pomjeri objekat.
-- [IsObjectMoving](IsObjectMoving): Check if the object is moving.
+- [IsObjectMoving](IsObjectMoving): Provjeri da li se objekat kreće.
 - [StopObject](StopObject): Zaustavi objekat od kretanja.
 - [SetObjectPos](SetObjectPos): Postavi poziciju objekta.
 - [SetObjectRot](SetObjectRot): Postavi rotaciju objekta.

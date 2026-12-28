@@ -40,7 +40,7 @@ Quando a variável é excluída, tentativas de recuperar o valor irão retornar 
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Define um integer para uma variável do servidor.
-- [GetSVarInt](GetSVarInt): Obtém o servidor do jogador como um integer. Get a player server as an integer.
+- [GetSVarInt](GetSVarInt): Obtenha o número inteiro definido anteriormente de uma variável do servidor.
 - [SetSVarString](SetSVarString): Define uma string para uma variável do servidor.
 - [GetSVarString](GetSVarString): Obtém a string definida anteriormente de uma variável do servidor.
 - [SetSVarFloat](SetSVarFloat): Define um float para uma variável do servidor.

@@ -44,6 +44,6 @@ Prvo morate stvoriti player-objekt, prije nego što pokušate za to prikvačiti 
 
 ## Srodne Funkcije
 
-- [AttachCameraToObject](AttachCameraToObject): Attach the player's camera to a global object.
-- [SetPlayerCameraPos](SetPlayerCameraPos): Set a player's camera position.
-- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): Set where a player's camera should face.
+- [AttachCameraToObject](AttachCameraToObject): Prikvači kameru igrača za globalni objekat.
+- [SetPlayerCameraPos](SetPlayerCameraPos): Postavi poziciju kamere igrača.
+- [SetPlayerCameraLookAt](SetPlayerCameraLookAt): Postavite gdje će igračeva kamera gledati.
