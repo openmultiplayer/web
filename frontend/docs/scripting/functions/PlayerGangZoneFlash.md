@@ -36,7 +36,7 @@ public OnPlayerConnect(playerid)
     gGangZoneID[playerid] = CreatePlayerGangZone(playerid, 2236.1475, 2424.7266, 2319.1636, 2502.4348);
 
     // Show the gangzone player
-    PlayerGangZoneShow(playerid, gGangZoneID[playerid]);
+    PlayerGangZoneShow(playerid, gGangZoneID[playerid], 0xFF000096);
 
     // Start player gangzone flash
     PlayerGangZoneFlash(playerid, gGangZoneID[playerid], 0xFF00FFFF);
