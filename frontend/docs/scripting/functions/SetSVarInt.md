@@ -34,7 +34,7 @@ printf("Version: %d", GetSVarInt("Version"));
 
 ## Related Functions
 
-- [GetSVarInt](GetSVarInt): Get a player server as an integer.
+- [GetSVarInt](GetSVarInt): Get the previously set integer from a server variable.
 - [SetSVarString](SetSVarString): Set a string for a server variable.
 - [GetSVarString](GetSVarString): Get the previously set string from a server variable.
 - [SetSVarFloat](SetSVarFloat): Set a float for a server variable.

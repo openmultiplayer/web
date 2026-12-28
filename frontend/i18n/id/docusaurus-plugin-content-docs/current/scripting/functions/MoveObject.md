@@ -9,7 +9,7 @@ tags: ["object"]
 
 Memindahkan [Object](CreateObject) ke posisi baru dengan kecepatan yang ditentukan. Pemain/kendaraan akan 'menjelajah' Object saat bergerak.
 
-| Name        | Description                                |
+| Nama        | Deskripsi                                  |
 | ----------- | ------------------------------------------ |
 | objectid    | ID Object yang akan di pindahkan.          |
 | Float:X     | Koordinat X untuk memindahkan Object ke.   |

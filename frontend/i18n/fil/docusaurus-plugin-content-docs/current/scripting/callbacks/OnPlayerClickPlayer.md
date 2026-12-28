@@ -5,11 +5,11 @@ description: Called when a player double-clicks on a player on the scoreboard.
 tags: ["player"]
 ---
 
-## Description
+## Deskripsyon
 
 Itinatawag kapag ang player ay nag-double-click sa isang player sa scoreboard. (Tab)
 
-| Name            | Description                                                   |
+| Pangalan        | Deskripsyon                                                   |
 | --------------- | ------------------------------------------------------------- |
 | playerid        | Ang ID ng player na nag-pindot ng isang player sa scoreboard. |
 | clickedplayerid | Ang ID ng player na ipinindot.                                |
@@ -23,7 +23,7 @@ Itinatawag kapag ang player ay nag-double-click sa isang player sa scoreboard. (
 
 Ito ay palaging itinatawag una sa mga filterscripts.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)

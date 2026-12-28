@@ -4,7 +4,7 @@ description: Este callback se llama cuando un jugador cambia de estado.
 tags: ["player"]
 ---
 
-## Description
+## Descripción
 
 Este callback se llama cuando un jugador cambia de [estado](../resources/playerstates). Por ejemplo, cuando pasa de ser conductor a estár a pie (bajándose de vehículo).
 

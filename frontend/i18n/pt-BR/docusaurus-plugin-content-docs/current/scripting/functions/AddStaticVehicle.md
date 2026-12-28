@@ -9,7 +9,7 @@ tags: ["vehicle"]
 
 Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao gamemode.
 
-| Name                                  | Descrição                                  |
+| Nome                                  | Descrição                                  |
 | ------------------------------------- | ------------------------------------------ |
 | [modelid](../resources/vehicleid)     | O ID do modelo para o veículo.                |
 | Float:spawn_X                         | A coordenada-X para o veículo.             |

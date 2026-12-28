@@ -13,7 +13,7 @@ Apelat când un jucător iese dintr-un meniu.
 | -------- | ---------------------------------------- |
 | playerid | ID-ul jucătorului care a ieșit din meniu |
 
-## Returns
+## Returnări
 
 Acest callback nu se ocupă de returnări.
 

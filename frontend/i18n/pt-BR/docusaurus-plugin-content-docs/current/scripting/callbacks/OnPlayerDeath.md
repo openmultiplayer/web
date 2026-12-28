@@ -68,7 +68,7 @@ Os seguintes callbacks podem ser úteis, pois estão relacionados a este callbac
 
 - [OnPlayerSpawn](OnPlayerSpawn): Este evento é chamado quando um jogador spawna.
 
-## Related Functions
+## Funções Relacionadas
 
 - [SendDeathMessage](../functions/SendDeathMessage): Adiciona a kill para a lista de mortes.
 - [SetPlayerHealth](../functions/SetPlayerHealth): Define a vida de um jogador.

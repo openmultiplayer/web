@@ -5,7 +5,7 @@ description: This callback is triggered when the gamemode starts.
 tags: ["gamemode"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay nag-ti-trigger kapag nagsisimulang mag run ang isang gamemode.
 
@@ -15,7 +15,7 @@ Hindi nag rereturn ang callback na ito.
 
 Ito ay palaging itinatawag una sa mga gamemode.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnGameModeInit()

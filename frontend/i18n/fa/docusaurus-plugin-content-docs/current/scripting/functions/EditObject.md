@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [CreateObject](CreateObject): ایجاد یک آبجکت.
 - [DestroyObject](DestroyObject): نابودی یک آبجکت.
 - [MoveObject](MoveObject): حرکت دادن یک آبجکت.
-- [EditPlayerObject](EditPlayerObject): ویرایش یک آبجکت.
+- [EditPlayerObject](EditPlayerObject): ویرایش یک آبجکت بازیکن.
 - [EditAttachedObject](EditAttachedObject): ویرایش آبجکت چسبانده شده.
 - [SelectObject](SelectObject): انتخاب یک آبجکت.
 - [CancelEdit](CancelEdit): لغو ویرایش یک آبجکت.

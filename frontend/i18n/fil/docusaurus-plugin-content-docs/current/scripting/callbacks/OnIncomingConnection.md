@@ -5,11 +5,11 @@ description: This callback is called when an IP address attempts a connection to
 tags: ["player", "network monitoring", "ip address"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay itinatawag kapag mayroong IP address na nag-tatangkang kumonek sa server.
 
-| Name         | Description                                       |
+| Pangalan     | Deskripsyon                                       |
 | ------------ | ------------------------------------------------- |
 | playerid     | Ang ID ng player na nagtatangkang kumonek         |
 | ip_address[] | Ang IP address ng player na nagtatangkang kumonek |

@@ -20,7 +20,7 @@ Acest callback nu se ocupă de returnări.
 
 Este întotdeauna numit primul în filterscript-uri.
 
-## Examples
+## Exemple
 
 ```pawn
 public OnPlayerStreamOut(playerid, forplayerid)

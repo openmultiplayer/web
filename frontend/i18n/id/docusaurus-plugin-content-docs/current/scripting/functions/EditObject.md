@@ -9,7 +9,7 @@ tags: ["player", "object"]
 
 Memungkinkan Player untuk mengedit object (posisi dan rotasi) menggunakan mouse mereka pada GUI (Graphical User Interface).
 
-| Name     | Description                         |
+| Nama     | Deskripsi                           |
 | -------- | ----------------------------------- |
 | playerid | ID Player yang mengedit Object.     |
 | objectid | ID Object yang di edit oleh Player. |
@@ -55,7 +55,7 @@ Anda dapat menggerakkan kamera saat mengedit dengan menekan dan menahan **spasi*
 - [CreateObject](CreateObject): Membuat suatu Object.
 - [DestroyObject](DestroyObject): Menghapus suatu Object.
 - [MoveObject](MoveObject): Memindahkan suatu Object.
-- [EditPlayerObject](EditPlayerObject): Mengedit suatu Object.
+- [EditPlayerObject](EditPlayerObject): Mengedit suatu Player Object.
 - [EditAttachedObject](EditAttachedObject): Mengedit suatu Attached Object.
 - [SelectObject](SelectObject): Memilih suatu Object.
 - [CancelEdit](CancelEdit): Membatalkan mengedit suatu Object.

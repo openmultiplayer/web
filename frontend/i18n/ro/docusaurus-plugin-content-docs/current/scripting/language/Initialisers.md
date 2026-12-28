@@ -666,7 +666,7 @@ Acest lucru este, evident, mult mai rapid decât utilizarea CallLocalFunction sa
 
 ## `static`
 
-O variabilă statică este ca o nouă variabilă globală, dar cu un domeniu de aplicare mai limitat. Când statica este utilizată global, variabilele create rezultate sunt limitate doar la secțiunea în care au fost create (a se vedea # secțiune). Așadar, luând exemplul „nou” anterior:
+O variabilă statică este ca o nouă variabilă globală, dar cu un domeniu de aplicare mai limitat. Când statica este utilizată global, variabilele create rezultate sunt limitate doar la secțiunea în care au fost create (a se vedea # secțiune). Așadar, luând exemplul `new` anterior:
 
 **file1.pwn**
 
@@ -738,7 +738,7 @@ MyFunc3()
 
 Aceasta înseamnă că puteți avea doi globali cu același nume în fișiere diferite.
 
-Dacă utilizați static local (adică într-o funcție), atunci variabila, ca și variabilele locale create cu nou, poate fi utilizată numai în cadrul domeniului (bazat pe paranteze - consultați secțiunea despre „nou”) în care a fost declarată. Cu toate acestea, spre deosebire de variabilele „noi”, variabilele „statice” nu își pierd valoarea între apeluri.
+Dacă utilizați static local (adică într-o funcție), atunci variabila, ca și variabilele locale create cu `new`, poate fi utilizată numai în cadrul domeniului (bazat pe paranteze - consultați secțiunea despre `new`) în care a fost declarată. Cu toate acestea, spre deosebire de variabilele `new`, variabilele `static` nu își pierd valoarea între apeluri.
 
 ```pawn
 main()
@@ -772,7 +772,7 @@ De fiecare dată când funcția este numită i este resetată la 0, astfel înc�
 1
 ```
 
-Dacă înlocuim „noul” cu „static” obținem:
+Dacă înlocuim `new` cu `static` obținem:
 
 ```pawn
 main()

@@ -64,7 +64,7 @@ Players will be able to scale objects up to a very large or negative value size.
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): Remove an attached object from a player
 - [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): Check whether an object is attached to a player in a specified index
 - [EditObject](EditObject): Edit an object.
-- [EditPlayerObject](EditPlayerObject): Edit an object.
+- [EditPlayerObject](EditPlayerObject): Edit a player-object.
 - [SelectObject](SelectObject): Select an object.
 - [CancelEdit](CancelEdit): Cancel the edition of an object.
 

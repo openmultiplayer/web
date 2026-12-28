@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SelectObject](SelectObject): Egy objektumot kiválasztása.
 - [EditObject](EditObject): Egy objektum szerkesztése.
-- [EditPlayerObject](EditPlayerObject): Egy objektum szerkesztése.
+- [EditPlayerObject](EditPlayerObject): Egy játékosobjektum szerkesztése.
 - [EditAttachedObject](EditAttachedObject): Egy csatolt objektum szerkesztése.
 - [CreateObject](CreateObject): Egy objektum létrehozása.
 - [DestroyObject](DestroyObject): Egy objektum eltávolítása.

@@ -46,12 +46,12 @@ La callback est appelée lorsque le joueur **modifie la peinture DANS** le trans
 
 Les fonctions suivantes peuvent être utiles, car elles sont liées à ce rappel d'une manière ou d'une autre.
 
-- [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Change the paintjob on a vehicle.
-- [ChangeVehicleColor](../functions/ChangeVehicleColor): Set the color of a vehicle.
+- [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Change la peinture d'un véhicule.
+- [ChangeVehicleColor](../functions/ChangeVehicleColor): Modifie la couleur d'un véhicule.
 
 ## Callbacks connexes
 
 Les Callbacks ci-dessous sont indirectement ou directement liées à cette Callback.
 
-- [OnVehicleRespray](OnVehicleRespray): Called when a vehicle is resprayed.
-- [OnVehicleMod](OnVehicleMod): Called when a vehicle is modded.
+- [OnVehicleRespray](OnVehicleRespray): Appelée lorsqu'un véhicule est repeint.
+- [OnVehicleMod](OnVehicleMod): Appelée lorsqu'un véhicule est modifié.

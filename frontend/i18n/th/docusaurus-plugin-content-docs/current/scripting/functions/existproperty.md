@@ -1,13 +1,13 @@
 ---
 title: existproperty
 sidebar_label: existproperty
-description: Check if a property exist.
+description: Check if a property exists.
 tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
 
-Check if a property exist.
+Check if a property exists.
 
 | Name         | Description                                                                                             |
 | ------------ | ------------------------------------------------------------------------------------------------------- |

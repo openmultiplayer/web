@@ -5,7 +5,7 @@ description: Acest callback este apelat atunci când un jucător introduce o com
 tags: ["player"]
 ---
 
-## Description
+## Descriere
 
 Acest callback este apelat atunci când un jucător introduce o comandă în chat. Comenzile sunt orice încep cu o bară oblică înainte, de ex. /ajutor.
 
@@ -14,11 +14,11 @@ Acest callback este apelat atunci când un jucător introduce o comandă în cha
 | playerid  | ID-ul jucătorului care a introdus o comandă.          |
 | cmdtext[] | Comanda care a fost introdusă (inclusiv bara oblică). |
 
-## Returns
+## Returnări
 
 Este întotdeauna numit primul în filterscript-uri, astfel încât returnarea **1** blochează alte scripturi să-l vadă.
 
-## Examples
+## Exemple
 
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])

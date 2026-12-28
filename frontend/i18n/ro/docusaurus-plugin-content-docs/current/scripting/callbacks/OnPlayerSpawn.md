@@ -9,7 +9,7 @@ tags: ["player"]
 
 Acest callback este apelat atunci când apare un jucător.
 
-| Name     | Descriere                        |
+| Nume     | Descriere                        |
 | -------- | -------------------------------- |
 | playerid | ID-ul jucătorului care a apărut. |
 

@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - DestroyObject: Destroy an object.
 - MoveObject: Move an object.
 - EditObject: Edit an object.
-- EditPlayerObject: Edit an object.
+- EditPlayerObject: Edit a player-object.
 - EditAttachedObject: Edit an attached object.
 - CancelEdit: Cancel the edition of an object.
 - OnPlayerSelectObject: Called when a player selected an object.

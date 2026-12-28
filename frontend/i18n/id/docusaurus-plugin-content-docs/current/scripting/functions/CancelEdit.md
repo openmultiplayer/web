@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SelectObject](SelectObject): Untuk memilih objek.
 - [EditObject](EditObject): Untuk mengedit objek.
-- [EditPlayerObject](EditPlayerObject): Untuk mengedit objek
+- [EditPlayerObject](EditPlayerObject): Untuk mengedit objek pemain.
 - [EditAttachedObject](EditAttachedObject): Untuk menempelkan objek.
 - [CreateObject](CreateObject): Untuk membuat object.
 - [DestroyObject](DestroyObject): Untuk menghapus objek.

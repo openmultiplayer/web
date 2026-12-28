@@ -45,6 +45,6 @@ Oyuncunun kamerasını objeye bağlamadan önce oyuncu objesi oluşturulmalıdı
 
 ## Bağlantılı Fonksiyonlar
 
-- [AttachCameraToObject](AttachCameraToObject): Oyuncunun kamerasını statik bir nesneye bağlama.
+- [AttachCameraToObject](AttachCameraToObject): Oyuncunun kamerasını global bir nesneye bağlama.
 - [SetPlayerCameraPos](SetPlayerCameraPos): Bir oyuncunun kamera konumunu ayarlama.
 - [SetPlayerCameraLookAt](SetPlayerCameraLookAt): Bir oyuncunun kamerasının nereye bakacağını ayarlama.

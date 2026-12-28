@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [DestroyObject](DestroyObject): نابودی object.
 - [MoveObject](MoveObject): حرکت دادن object.
 - [EditObject](EditObject): ویرایش object.
-- [EditPlayerObject](EditPlayerObject): ویرایش object.
+- [EditPlayerObject](EditPlayerObject): ویرایش player object.
 - [EditAttachedObject](EditAttachedObject): ویرایش attached object.
 - [CancelEdit](CancelEdit): لغو ویرایش object.
 

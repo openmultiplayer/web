@@ -9,7 +9,7 @@ tags: ["weapon", "interior"]
 
 Define se o uso de armas no interior é permitido ou não.
 
-| Name  | Descrição                                                                                                     |
+| Nome  | Descrição                                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------------------------- |
 | allow | **1** para habilitar armas em interiores (habilitado por padrão), **0** para desabilitar armas em interiores. |
 

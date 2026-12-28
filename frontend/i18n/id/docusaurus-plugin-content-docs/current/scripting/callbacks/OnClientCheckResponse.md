@@ -5,11 +5,11 @@ description: This callback is called when a SendClientCheck request completes
 tags: ["player", "anti-cheat"]
 ---
 
-## Description
+## Deskripsi
 
 This callback is called when a SendClientCheck request completes.
 
-| Name     | Description              |
+| Nama     | Deskripsi                |
 | -------- | ------------------------ |
 | playerid | ID player yang dicek.    |
 | actionid | Tipe cek yang dilakukan. |

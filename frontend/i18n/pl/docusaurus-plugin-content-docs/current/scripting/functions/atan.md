@@ -17,7 +17,7 @@ Podaje odwróconą wartość arcus tangensa w radianach.
 
 Odwrócona wartość arcus tangensa w radianach.
 
-## Examples
+## Przykłady
 
 ```pawn
 public OnGameModeInit()
@@ -30,7 +30,7 @@ public OnGameModeInit()
 }
 ```
 
-## Related Functions
+## Powiązane funkcje
 
 - [floatsin](floatsin): Podaje sinus dla konkretnego kąta.
 - [floatcos](floatcos): Podaje cosinus dla konkretnego kąta.

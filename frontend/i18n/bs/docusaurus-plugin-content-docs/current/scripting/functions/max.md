@@ -16,7 +16,7 @@ Funkcija korištena za usporedbu vrijednosti.
 
 ## Returns
 
-Returna/vraća najmanji od a i b. Ako su oba ekvivalentna, vraća se a.
+Vraća veću od vrijednosti `a` i `b`. Ako su jednake, vraća se `a`.
 
 ## Primjeri
 
@@ -30,7 +30,7 @@ public OnGameModeInit()
     a = 5;
     b = 10;
     rezultat = max(a, b);
-    printf("max(a,b) =", param, rezultat);
+    printf("max(%d, %d) = %d", a, b, rezultat);
     return 0;
 }
 ```

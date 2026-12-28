@@ -40,7 +40,7 @@ public OnPlayerDisconnect(playerid, reason)
         "Kick/Ban"
     };
 
-    format(szString, sizeof szString, "%s sunucudan ayrıldı. (%s).", playerName, szDisconnectReason[reason]);
+    format(szString, sizeof szString, "%s sunucudan ayrıldı (%s).", playerName, szDisconnectReason[reason]);
 
     SendClientMessageToAll(0xC4C4C4FF, szString);
     return 1;

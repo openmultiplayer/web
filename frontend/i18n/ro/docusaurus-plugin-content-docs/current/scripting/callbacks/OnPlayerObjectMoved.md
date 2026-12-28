@@ -9,7 +9,7 @@ tags: ["player", "object", "playerobject"]
 
 Acest callback este apelat atunci când un obiect player este mutat după MovePlayerObject (când se oprește din mișcare).
 
-| Name     | Descriere                                  |
+| Nume     | Descriere                                  |
 | -------- | ------------------------------------------ |
 | playerid | Playerul căruia i este alocat obiectul     |
 | objectid | ID-ul obiectului jucător care a fost mutat |

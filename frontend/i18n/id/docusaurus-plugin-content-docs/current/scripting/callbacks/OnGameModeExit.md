@@ -41,6 +41,6 @@ Callback berikut mungkin berguna, karena terkait dengan callback ini dalam satu 
 
 - [OnFilterScriptExit](OnFilterScriptExit): Callback ini akan terpanggil ketika filterscript dibongkar.
 
-## Related Functions
+## Fungsi Terkait
 
 - [GameModeExit](../functions/GameModeExit): Keluar dari gamemode saat ini.

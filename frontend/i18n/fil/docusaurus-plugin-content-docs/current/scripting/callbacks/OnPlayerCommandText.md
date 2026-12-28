@@ -5,11 +5,11 @@ description: This callback is called when a player enters a command into the cli
 tags: ["player"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay itinatawag kapag ang player ay nag-input ng command sa client chat window. Ang command ay lahat ng mensahe na itinatype sa client chat window na nagsisimula s aforward slash '/', e.g. /help.
 
-| Name      | Description                                                 |
+| Pangalan  | Deskripsyon                                                 |
 | --------- | ----------------------------------------------------------- |
 | playerid  | Ang ID ng player na nagtype ng command.                     |
 | cmdtext[] | Ang command na itinype. (kasama dito ang forward slash '/') |
@@ -18,7 +18,7 @@ Ang callback na ito ay itinatawag kapag ang player ay nag-input ng command sa cl
 
 Ito ay palaging itinatawag una sa mga filterscript, kaya ang pag return ng **1** ay ipinagbabawal ang ibang script na makita ito.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
@@ -41,6 +41,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 <NoteNPCCallbacks />
 
-## Related Functions
+## Mga Kaugnay na Functions
 
 - [SendRconCommand](../functions/SendRconCommand): Mag send ng RCON command gamit ang script.

@@ -9,7 +9,7 @@ tags: ["player"]
 
 Terpanggil ketika pemain mengklik dua kali pemain yang berada di scoreboard.
 
-| Name            | Description                                                    |
+| Nama            | Deskripsi                                                      |
 | --------------- | -------------------------------------------------------------- |
 | playerid        | ID dari pemain yang mengklik pemain yang berada di scoreboard. |
 | clickedplayerid | ID dari pemain yang di klik oleh playerid.                     |

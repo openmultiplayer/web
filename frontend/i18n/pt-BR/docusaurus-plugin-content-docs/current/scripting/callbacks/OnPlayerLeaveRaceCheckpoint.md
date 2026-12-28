@@ -19,7 +19,7 @@ Este callback não lida com retornos.
 
 É sempre chamado primeiro nos filterscripts.
 
-## Examples
+## Exemplos
 
 ```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)

@@ -32,7 +32,7 @@ public OnGameModeInit()
 }
 ```
 
-## Related Functions
+## Powiązane funkcje
 
 - [floatsin](floatsin): Podaje sinus dla określonego kąta.
 - [floatcos](floatcos): Podaje cosinus dla określonego kąta.

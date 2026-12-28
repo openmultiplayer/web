@@ -5,11 +5,11 @@ description: This callback is called when a player dies, either by suicide or by
 tags: ["player"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay itinatawag kapag ang isang player ay namatay. Sa mga dahilan na pwedeng namatay ang player sa kanyang sariling gawa o napatay ng iba pang player.
 
-| Name          | Description                                                               |
+| Pangalan      | Deskripsyon                                                               |
 | ------------- | ------------------------------------------------------------------------- |
 | playerid      | Ang ID ng player na namatay.                                              |
 | killerid      | Ang ID ng player na nam-patay sa playerid, `INVALID_PLAYER_ID` kung wala. |
@@ -23,7 +23,7 @@ Ang callback na ito ay itinatawag kapag ang isang player ay namatay. Sa mga dahi
 
 Ito ay palaging unang tinatawag sa mga filterscripts.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 new PlayerDeaths[MAX_PLAYERS];
@@ -68,7 +68,7 @@ Maaaring maging kapaki-pakinabang ang mga sumusunod na callback, dahil nauugnay 
 
 - [OnPlayerSpawn](OnPlayerSpawn): Tinatawag ang callback na ito kapag nag-spawn ang isang player.
 
-## Related Functions
+## Mga Kaugnay na Functions
 
 - [SendDeathMessage](../functions/SendDeathMessage): Dagdagan ng kill sa Death list.
 - [SetPlayerHealth](../functions/SetPlayerHealth): I set ang health ng player.

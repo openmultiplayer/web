@@ -5,7 +5,7 @@ description: Afișează jucătorlui un dialog sincron (doar unul o dată).
 tags: ["player", "dialog"]
 ---
 
-## Description
+## Descriere
 
 Afișează jucătorlui un dialog sincron (doar unul o dată).
 

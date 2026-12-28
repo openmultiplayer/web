@@ -5,7 +5,7 @@ description: Banuj igrača koji je trenutno na serveru.
 tags: ["player", "administration"]
 ---
 
-## Description
+## Deskripcija
 
 Banuj igrača koji je trenutno na serveru. On se više nikada neće moći pridružiti serveru. Zabrana će se zasnivati na IP-u i bit će spremljena u datoteku **bans.json** u korijenskom direktoriju poslužitelja. [BanEx](BanEx) se može koristiti za obrazloženje zabrane. IP zabrane mogu se dodati / ukloniti pomoću naredbi RCON `banip` i `unbanip` ([SendRconCommand](SendRconCommand)).
 
@@ -17,7 +17,7 @@ Banuj igrača koji je trenutno na serveru. On se više nikada neće moći pridru
 
 Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
 
-## Examples
+## Primjeri
 
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])

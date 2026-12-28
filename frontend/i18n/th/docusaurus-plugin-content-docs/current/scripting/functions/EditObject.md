@@ -55,7 +55,7 @@ You can move the camera while editing by pressing and holding the **spacebar** (
 - [CreateObject](CreateObject): Create an object.
 - [DestroyObject](DestroyObject): Destroy an object.
 - [MoveObject](MoveObject): Move an object.
-- [EditPlayerObject](EditPlayerObject): Edit an object.
+- [EditPlayerObject](EditPlayerObject): Edit a player-object.
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [SelectObject](SelectObject): Select an object.
 - [CancelEdit](CancelEdit): Cancel the edition of an object.

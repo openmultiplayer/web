@@ -9,7 +9,7 @@ tags: ["player", "checkpoint"]
 
 Acest callback este apelat atunci când un jucător intră în punctul de control setat pentru acel jucător.
 
-| Name     | Descriere                              |
+| Nume     | Descriere                              |
 | -------- | -------------------------------------- |
 | playerid | Jucătorul care a intrat în checkpoint. |
 

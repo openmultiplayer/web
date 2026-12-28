@@ -44,6 +44,6 @@ The player-object must be [created](CreatePlayerObject) before attempting to att
 
 ## Related Functions
 
-- [AttachCameraToObject](AttachCameraToObject): Attachs the player's camera on an global object.
+- [AttachCameraToObject](AttachCameraToObject): Attach the player's camera to a global object.
 - [SetPlayerCameraPos](SetPlayerCameraPos): Set a player's camera position.
 - [SetPlayerCameraLookAt](SetPlayerCameraLookAt): Set where a player's camera should face.

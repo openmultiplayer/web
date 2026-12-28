@@ -19,7 +19,7 @@ Poziva javnu funkciju u bilo kojoj skripti koja se učita.
 
 Vrijednost koju je vratila **zadnja** javna funkcija.
 
-## Examples
+## Primjeri
 
 ```pawn
 forward CallMe(number, const string[]);

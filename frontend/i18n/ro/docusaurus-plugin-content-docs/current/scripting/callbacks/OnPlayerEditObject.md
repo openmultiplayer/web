@@ -90,7 +90,7 @@ Când utilizați `EDIT_RESPONSE_UPDATE`, rețineți că acest callback nu va fi 
 
 :::
 
-## Related Functions
+## Funcții similare
 
 - [EditObject](../functions/EditObject): Editați un obiect.
 - [CreateObject](../functions/CreateObject): Creați un obiect.

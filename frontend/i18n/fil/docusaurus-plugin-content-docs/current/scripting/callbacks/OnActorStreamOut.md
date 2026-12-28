@@ -7,7 +7,7 @@ tags: ["actor"]
 
 <VersionWarn name='callback' version='SA-MP 0.3.7' />
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay natatawag kapag ang actor ay na streamed-out na sa player.
 
@@ -22,7 +22,7 @@ Hindi nag rereturn ang callback na ito.
 
 Lagi itong na tatawag una sa mga filterscript.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnActorStreamOut(actorid, forplayerid)
