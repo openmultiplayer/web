@@ -17,6 +17,8 @@ Obtém o nome de um jogador.
 
 ## Retorno
 
+Retorna o comprimento do nome do jogador ou 0 se o jogador não existir.
+
 O nome do jogador é armazenado na array especificada.
 
 ## Exemplos

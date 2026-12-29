@@ -18,7 +18,7 @@ Create a gangzone (colored radar area).
 
 ## Returns
 
-The ID of the created zone, returns -1 if not created
+The ID of the created zone, returns **-1** if not created
 
 ## Examples
 

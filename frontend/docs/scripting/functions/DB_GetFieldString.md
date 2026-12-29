@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Description
 
-Get the content of a field from DB_ExecuteQuery
+Get the content of a field from [DB_ExecuteQuery](DB_ExecuteQuery)
 
 | Name                   | Description                      |
 | ---------------------- | -------------------------------- |
@@ -63,7 +63,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)

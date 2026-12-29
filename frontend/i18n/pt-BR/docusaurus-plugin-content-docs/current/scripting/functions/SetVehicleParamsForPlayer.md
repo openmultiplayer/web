@@ -11,10 +11,10 @@ Defina os parâmetros de um veículo para um jogador.
 
 | Nome        | Descrição                                                                                                                                 |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| vehicle     | O ID do veículo para definir os parâmetros.                                                                                               |
+| vehicleid   | O ID do veículo para definir os parâmetros.                                                                                               |
 | playerid    | O ID do jogador para o qual definir os parâmetros do veículo.                                                                             |
 | objective   | `VEHICLE_PARAMS_OFF` para desativar o objetivo ou `VEHICLE_PARAMS_ON` para mostrá-lo. Esta é uma seta amarela oscilante acima do veículo. |
-| doorslocked | `VEHICLE_PARAMS_OFF` para destravar as portas ou `VEHICLE_PARAMS_ON` para travá-las.                                                      |
+| doors       | `VEHICLE_PARAMS_OFF` para destravar as portas ou `VEHICLE_PARAMS_ON` para travá-las.                                                      |
 
 ## Retornos
 

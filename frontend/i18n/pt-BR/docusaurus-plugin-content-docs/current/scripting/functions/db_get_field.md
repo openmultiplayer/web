@@ -63,7 +63,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)

@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 调整文本绘图区域的背景颜色（仅影响轮廓/阴影部分，盒子背景颜色需使用[TextDrawBoxColor](TextDrawBoxColor)）。
 
-| 参数             | 说明                        |
-| ---------------- | --------------------------- |
-| Text:textid      | 要设置背景颜色的文本绘图 ID |
-| backgroundColour | 目标背景颜色值              |
+| 参数            | 说明                        |
+| --------------- | --------------------------- |
+| Text:textid     | 要设置背景颜色的文本绘图 ID |
+| backgroundColor | 目标背景颜色值              |
 
 ## 返回值
 

@@ -21,11 +21,11 @@ This callback is called when an NPC takes damage from a player or another NPC.
 
 ## Returns
 
-**1** - Callback will not be called in other filterscripts.
+**1** - Allows the damage to be applied to the NPC.
 
-**0** - Allows this callback to be called in other filterscripts.
+**0** - Prevents the damage from being applied to the NPC.
 
-It is always called first in filterscripts so returning 1 there blocks other filterscripts from processing it.
+It is always called first in gamemode. All filterscripts receive this callback. Only the return value of the last script is used.
 
 ## Examples
 
@@ -40,16 +40,8 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 
         if (PlayerNPC[playerid] == npcid)
         {
-            if (issuerid == INVALID_PLAYER_ID)
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage (weapon: %d, bodypart: %d)",
-                    npcid, amount, _:weaponid, bodypart);
-            }
-            else
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage from player %d (weapon: %d, bodypart: %d)",
-                    npcid, amount, issuerid, _:weaponid, bodypart);
-            }
+            SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage from player %d (weapon: %d, bodypart: %d)",
+                npcid, amount, issuerid, _:weaponid, bodypart);
         }
     }
     return 1;
@@ -59,8 +51,6 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 ## Good to know
 
 - This callback is called before the damage is actually applied to the NPC
-- Returning `false` will NOT prevent the damage from being applied
-- The `issuerid` parameter will be `INVALID_PLAYER_ID` if damage is not caused by player
 - Body parts use the same constants as `OnPlayerTakeDamage`
 
 ## Related Functions

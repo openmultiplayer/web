@@ -7,11 +7,11 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Moves to the next row of the result allocated from db_query.
+Moves to the next row of the result allocated from [db_query](db_query).
 
-| Name              | Description             |
-| ----------------- | ----------------------- |
-| DBResult:dbresult | The result of db_query. |
+| Name              | Description                         |
+| ----------------- | ----------------------------------- |
+| DBResult:dbresult | The result of [db_query](db_query). |
 
 ## ส่งคืน
 
@@ -32,6 +32,13 @@ public OnPlayerCommandText(playerid, cmdtext[])
         // Select the join list of the player "Woet"
         db_result = db_query(db_handle, "SELECT * FROM `join_log` WHERE `name`='Woet'");
 
+        if (!db_result) return 1;
+        if (!db_num_rows(db_result))
+        {
+            db_free_result(db_result);
+            return 1;
+        }
+
         // Do these
         do
         {
@@ -47,6 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
         // While next row has been fetched
         while (db_next_row(db_result));
+        db_free_result(db_result);
 
         // Returns 1
         return 1;
@@ -61,7 +69,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_query](db_query). But it's protected against _NULL_ references.
 
 :::
 

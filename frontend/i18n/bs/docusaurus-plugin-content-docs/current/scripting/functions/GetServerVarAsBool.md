@@ -15,9 +15,9 @@ This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsBool](G
 
 Dobij boolean vrijednost server varijable.
 
-| Ime          | Deskripcija                                 |
-| ------------ | ------------------------------------------- |
-| const cvar[] | Ime boolean varijable za dobiti vrijednost. |
+| Ime             | Deskripcija                                 |
+| --------------- | ------------------------------------------- |
+| const varname[] | Ime boolean varijable za dobiti vrijednost. |
 
 ## Returns
 

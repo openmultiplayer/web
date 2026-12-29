@@ -13,7 +13,7 @@ Sets the color of a textdraw's box ([PlayerTextDrawUseBox](PlayerTextDrawUseBox)
 | ----------------- | ------------------------------------------------------------ |
 | playerid          | The ID of the player whose textdraw to set the box color of. |
 | PlayerText:textid | The ID of the player textdraw to set the box colour of.      |
-| boxColour         | The colour to set. Alpha (transparency) is supported.        |
+| boxColor          | The colour to set. Alpha (transparency) is supported.        |
 
 ## Returns
 

@@ -6,7 +6,7 @@ tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
 
-<VersionWarn version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
@@ -15,11 +15,11 @@ Define o estado do trem de pouso da aeronave NPC ao pilotar uma aeronave.
 | Nome      | Descrição                                                                                       |
 | --------- | ----------------------------------------------------------------------------------------------- |
 | npcid     | O ID do NPC                                                                                     |
-| gearstate | O estado do trem de pouso a ser definido (`LANDING_GEAR_STATE_DOWN` ou `LANDING_GEAR_STATE_UP`) |
+| gearState | O estado do trem de pouso a ser definido (`LANDING_GEAR_STATE_DOWN` ou `LANDING_GEAR_STATE_UP`) |
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+Retorna `1` para um NPC válido ou `0` se o NPC for inválido.
 
 ## Exemplos
 

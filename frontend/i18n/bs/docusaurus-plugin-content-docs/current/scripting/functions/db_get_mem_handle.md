@@ -17,7 +17,7 @@ Dobiva **memorijski upravitelj** za vezu SQLite databaze koja je otvorena s [db_
 
 | Ime   | Deskripcija                                           |
 | ----- | ----------------------------------------------------- |
-| DB:db | Indeks upita (returna/vraća ga [db_query](db_query)). |
+| DB:db | Indeks veze (returna/vraća ga [db_open](db_open)).    |
 
 ## Returns
 

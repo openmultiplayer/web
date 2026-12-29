@@ -18,7 +18,7 @@ Obtenha o valor float de uma variável de console.
 
 O valor da variável de console especificada.
 
-0.0 se a variável de console especificada não for um float ou não existir.
+0.0 se a variável de console especificada não for um número de ponto flutuante ou não existir.
 
 ## Exemplos
 

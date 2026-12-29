@@ -11,6 +11,10 @@ A função obtém o número de resultados de banco de dados abertos.
 
 A função não tem parâmetros.
 
+## Retorno
+
+O número de conjuntos de resultados abertos.
+
 ## Exemplos
 
 ```pawn

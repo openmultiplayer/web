@@ -18,7 +18,7 @@ Retorna o nome de um campo em um índice específico.
 
 ## Retorno
 
-Retorna **1** se o handle do conjunto de resultados é válido, caso contrário **0**.
+Retorna **1** se o handle do conjunto de resultados for válido e a coluna existir, caso contrário **0**.
 
 ## Exemplos
 
@@ -36,7 +36,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Seleciona a primeira entrada na tabela "join_log"
-        new DBResult:db_result_set = db_query(g_DBConnection, "SELECT * FROM `join_log` LIMIT 1");
+        new DBResult:db_result_set = db_query(gDBConnectionHandle, "SELECT * FROM `join_log` LIMIT 1");
 
         // Se o handle do conjunto de resultados é válido
         if (db_result_set)
@@ -48,9 +48,9 @@ public OnGameModeInit()
             new field_name[32];
 
             // Itera através de todos os índices de colunas
-            for (new column_index; index < column_index; index++)
+            for (new index; index < columns; index++)
             {
-                // Armazena o nome da coluna indexada i em "field_name"
+                // Armazena o nome da coluna atual em "field_name"
                 db_field_name(db_result_set, index, field_name, sizeof field_name);
 
                 // Imprime "field_name"

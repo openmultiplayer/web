@@ -43,7 +43,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Successfully created a connection to the database
-        new DBResult:result_set = db_query("SELECT * FROM `examples`");
+        new DBResult:result_set = db_query(gDBConnectionHandle, "SELECT * FROM `examples`");
         print("Successfully created a connection to database \"example.db\".");
         if (result_set)
         {

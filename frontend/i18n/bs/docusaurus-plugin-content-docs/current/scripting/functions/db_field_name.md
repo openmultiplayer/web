@@ -36,7 +36,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Izaberite prvi unos u tabeli "join_log"
-        new DBResult:db_result_set = db_query(g_DBConnection, "SELECT * FROM `join_log` LIMIT 1");
+        new DBResult:db_result_set = db_query(gDBConnectionHandle, "SELECT * FROM `join_log` LIMIT 1");
 
         // Ako je upravitelj skupa rezultata važeći
         if (db_result_set)
@@ -48,9 +48,9 @@ public OnGameModeInit()
             new field_name[32];
 
             // Prelistajte sve indekse stupaca
-            for (new column_index; index < column_index; index++)
+            for (new index; index < columns; index++)
             {
-                // Pohranite ime indeksiranog imena stupca u "field_name"
+                // Pohranite ime trenutnog stupca u "field_name"
                 db_field_name(db_result_set, index, field_name, sizeof field_name);
 
                 // Ispiši "field_name"

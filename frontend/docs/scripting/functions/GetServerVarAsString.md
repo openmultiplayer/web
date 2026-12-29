@@ -17,7 +17,7 @@ Get the string value of a server variable.
 
 | Name                  | Description                                                  |
 | --------------------- | ------------------------------------------------------------ |
-| const cvar[]          | The name of the string variable to get the value of.         |
+| const varname[]       | The name of the string variable to get the value of.         |
 | buffer[]              | An array into which to store the value, passed by reference. |
 | len = sizeof (buffer) | The length of the string that should be stored.              |
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 
 :::warning
 
-When _filterscripts_ or _plugins_ are specified as the `cvar`, this function only returns the name of the first specified filterscript or plugin. This is a bug.
+When _filterscripts_ or _plugins_ are specified as the `varname`, this function only returns the name of the first specified filterscript or plugin. This is a bug.
 
 :::
 

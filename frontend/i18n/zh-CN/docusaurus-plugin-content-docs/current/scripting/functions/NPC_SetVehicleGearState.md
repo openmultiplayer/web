@@ -5,7 +5,7 @@ description: 设置 NPC 驾驶飞机时的起落架状态。
 tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarn version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## 描述
 
@@ -14,11 +14,11 @@ tags: ["npc", "vehicle", "aircraft", "landing gear"]
 | 参数      | 说明                                                                       |
 | --------- | -------------------------------------------------------------------------- |
 | npcid     | NPC 的 ID                                                                  |
-| gearstate | 要设置的起落架状态（`LANDING_GEAR_STATE_DOWN` 或 `LANDING_GEAR_STATE_UP`） |
+| gearState | 要设置的起落架状态（`LANDING_GEAR_STATE_DOWN` 或 `LANDING_GEAR_STATE_UP`） |
 
 ## 返回值
 
-此函数不返回特定值。
+NPC 有效时返回 `1`，无效时返回 `0`。
 
 ## 示例
 

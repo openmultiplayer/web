@@ -9,8 +9,17 @@ tags: ["sqlite"]
 
 Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 
-| Ime | Deskripcija |
-| --- | ----------- |
+Ova funkcija nema parametara.
+
+## Returns
+
+Broj otvorenih veza s bazom podataka.
+
+## Primjeri
+
+```pawn
+printf("Broj otvorenih veza: %d", db_debug_openfiles());
+```
 
 ## Srodne Funkcije
 

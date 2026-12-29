@@ -14,7 +14,7 @@ Ajuste a cor de fundo de um player-textdraw.
 | ----------------- | --------------------------------------------------------------- |
 | playerid          | O ID do jogador cujo player-textdraw definirá a cor de fundo de |
 | PlayerText:textid | O ID do player-textdraw para definir a cor de fundo de          |
-| backgroundColour  | A cor com a qual o textdraw deve ser definido.                  |
+| backgroundColor   | A cor com a qual o textdraw deve ser definido.                  |
 
 ## Retornos
 

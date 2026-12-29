@@ -19,7 +19,7 @@ Define a distância de desenho do rótulo de texto 3D.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+Retorna **true** se o texto 3D existir ou **false** caso contrário.
 
 ## Exemplos
 

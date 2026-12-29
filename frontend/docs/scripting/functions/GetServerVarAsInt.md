@@ -15,9 +15,9 @@ This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsInt](Ge
 
 Get the integer value of a server variable.
 
-| Name         | Description                                           |
-| ------------ | ----------------------------------------------------- |
-| const cvar[] | The name of the integer variable to get the value of. |
+| Name            | Description                                           |
+| --------------- | ----------------------------------------------------- |
+| const varname[] | The name of the integer variable to get the value of. |
 
 ## Returns
 

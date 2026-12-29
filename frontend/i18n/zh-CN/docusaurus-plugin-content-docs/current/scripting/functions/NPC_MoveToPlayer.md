@@ -15,7 +15,7 @@ tags: ["npc", "movement", "player", "follow"]
 | ---------------------- | --------------------------------------------- |
 | npcid                  | NPC 的 ID。                                   |
 | playerid               | 要移向的玩家的 ID。                           |
-| NPC_MOVE_TYPE:moveType | 移动类型（默认: `NPC_MOVE_TYPE_JOG`）。       |
+| NPC_MOVE_TYPE:moveType | 移动类型（默认: `NPC_MOVE_TYPE_AUTO`）。      |
 | Float:moveSpeed        | 移动速度（默认: `NPC_MOVE_SPEED_AUTO`）。     |
 | Float:stopRange        | 距离玩家的停止距离（默认: 0.2）               |
 | updateDelayMS          | 位置检查更新延迟，以毫秒为单位（默认: 500）。 |

@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | --------------------------------------- |
 | playerid          | آی‌دی بازیکنی که textdraw متعلق بهش هست |
 | PlayerText:textid | TextDraw که باید تغییر کنه.             |
-| textColour        | رنگ در فرمت هگزادسیمال.                 |
+| textColor         | رنگ در فرمت هگزادسیمال.                 |
 
 ## مقادیر بازگشتی
 

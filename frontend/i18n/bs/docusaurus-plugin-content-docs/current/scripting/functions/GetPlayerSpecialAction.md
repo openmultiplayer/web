@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## Deskripcija
 
-Dohvaća trenutnu [specijalnu akciju](../resources/specialactions) igrača.
+Dohvaća trenutnu specijalnu akciju igrača.
 
 | Ime      | Deskripcija                            |
 | -------- | -------------------------------------- |
@@ -15,7 +15,7 @@ Dohvaća trenutnu [specijalnu akciju](../resources/specialactions) igrača.
 
 ## Returns
 
-Specijalnu akciju igrača.
+[Specijalnu akciju](../resources/specialactions) igrača.
 
 ## Primjeri
 

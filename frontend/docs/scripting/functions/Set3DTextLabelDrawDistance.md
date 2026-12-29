@@ -18,7 +18,7 @@ Sets the 3D text label draw distance.
 
 ## Returns
 
-This function always returns **true**.
+Returns **true** if the 3D text label exists, otherwise **false**.
 
 ## Examples
 

@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
         // Start monitoring if not already running
-        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER_ID)
+        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER)
         {
             PlayerEnterVehicleMonitor[playerid] = SetTimerEx("CheckNPCEnteringVehicle", 200, true, "i", playerid);
             PlayerWasEnteringVehicle[playerid] = false;

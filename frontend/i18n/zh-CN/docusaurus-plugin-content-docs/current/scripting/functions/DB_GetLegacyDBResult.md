@@ -35,7 +35,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // 执行数据库查询
-        new DBResult:result_set = DB_ExecuteQuery("SELECT * FROM `examples`");
+        new DBResult:result_set = DB_ExecuteQuery(gDBConnectionHandle, "SELECT * FROM `examples`");
         print("成功连接数据库 \"example.db\"");
 
         if (result_set)

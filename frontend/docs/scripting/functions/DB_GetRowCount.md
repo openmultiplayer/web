@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Description
 
-Returns the number of rows from a DB_ExecuteQuery
+Returns the number of rows from a [DB_ExecuteQuery](DB_ExecuteQuery).
 
 | Name              | Description                                      |
 | ----------------- | ------------------------------------------------ |
@@ -27,7 +27,7 @@ The number of rows in the result.
 Examples_CountVehicles(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `uid` FROM `vehicles`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `uid` FROM `vehicles`");
 
     // If database result set is valid
     if (db_result_set)
@@ -37,7 +37,7 @@ Examples_CountVehicles(DB:dbConnectionHandle)
         // Free result set
         DB_FreeResultSet(db_result_set);
 
-        return rowcount;
+        return row_count;
     }
     return 0;
 }

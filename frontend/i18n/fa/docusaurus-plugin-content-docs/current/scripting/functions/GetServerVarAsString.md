@@ -17,7 +17,7 @@ tags: ["server", "console variable"]
 
 | نام                   | توضیحات                                                        |
 | --------------------- | -------------------------------------------------------------- |
-| const cvar[]          | اسم متغیر string که می‌خوای مقدارش رو دریافت کنی.              |
+| const varname[]       | اسم متغیر string که می‌خوای مقدارش رو دریافت کنی.              |
 | buffer[]              | آرایه‌ای برای ذخیره مقدار که به صورت reference پاس داده می‌شه. |
 | len = sizeof (buffer) | طول string که باید ذخیره بشه.                                  |
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 
 :::warning
 
-وقتی _filterscripts_ یا _plugins_ به عنوان cvar مشخص می‌شه، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه. این یه bug هست.
+وقتی _filterscripts_ یا _plugins_ به عنوان varname مشخص می‌شه، این تابع فقط اسم اولین filterscript یا plugin مشخص شده رو برمی‌گردونه. این یه bug هست.
 
 :::
 

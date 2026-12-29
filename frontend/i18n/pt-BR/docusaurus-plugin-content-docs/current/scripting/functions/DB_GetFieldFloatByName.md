@@ -31,7 +31,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
     new Float:ret;
 
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)

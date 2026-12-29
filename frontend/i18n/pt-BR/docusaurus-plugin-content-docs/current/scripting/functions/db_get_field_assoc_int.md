@@ -31,7 +31,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = db_query("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)

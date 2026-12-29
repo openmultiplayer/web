@@ -37,7 +37,7 @@ public OnGameModeInit()
 
 :::warning
 
-Crashuje kada se proslijedi nevažeći ID menija.
+Crashuje kada se proslijedi nevažeći ID menija. (Ispravljeno u open.mp)
 
 :::
 

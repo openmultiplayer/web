@@ -13,17 +13,17 @@ Statik 'aktör' oluşturun. Aktörler NPC'lere benzer, ancak işlevleri sınırl
 
 | Parametre      | Açıklama                              |
 | -------------- | ------------------------------------- |
-| modelid        | Aktöre ait olacak model (Skin) ID'si. |
+| skin           | Aktöre ait olacak model (Skin) ID'si. |
 | Float:x        | Aktörün oluşturulacağı X koordinatı.  |
 | Float:y        | Aktörün oluşturulacağı Y koordinatı.  |
 | Float:z        | Aktörün oluşturulacağı Z koordinatı.  |
-| Float:Rotation | Aktöre ait olan açı.                  |
+| Float:angle    | Aktöre ait olan açı.                  |
 
 ## Çalışınca Vereceği Sonuçlar
 
-**1**: Aktör başarıyla oluşturuldu. (ID 0'dan başlar).
+Oluşturulan aktörün ID’sini döndürür. ID’ler 0’dan başlar.
 
-**0**: Aktör oluşturulamadı. (Eğer aktör limitine (1000) ulaşılırsa)
+Aktör oluşturulamazsa (örneğin 1000 aktör sınırına ulaşılırsa) `INVALID_ACTOR_ID` (65535) döndürür.
 
 ## Örnekler
 

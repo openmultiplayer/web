@@ -5,7 +5,7 @@ description: Sets an NPC's aircraft landing gear state.
 tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarn version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## Description
 
@@ -14,11 +14,11 @@ Sets an NPC's aircraft landing gear state when piloting an aircraft.
 | Name      | Description                                                                          |
 | --------- | ------------------------------------------------------------------------------------ |
 | npcid     | The ID of the NPC                                                                    |
-| gearstate | The landing gear state to set (`LANDING_GEAR_STATE_DOWN` or `LANDING_GEAR_STATE_UP`) |
+| gearState | The landing gear state to set (`LANDING_GEAR_STATE_DOWN` or `LANDING_GEAR_STATE_UP`) |
 
 ## Returns
 
-This function does not return any specific value.
+Returns `1` for a valid NPC or `0` if the NPC is invalid.
 
 ## Examples
 

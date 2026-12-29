@@ -21,11 +21,9 @@ tags: ["npc", "damage"]
 
 ## 返回值
 
-**1** - 此回调不会在其他滤镜脚本中被调用。
+返回 **1** 或 **0** 都允许在其他滤镜脚本中调用此回调。
 
-**0** - 允许在其他滤镜脚本中调用此回调。
-
-此回调始终在滤镜脚本中最先被调用，因此在滤镜脚本中返回 1 会阻止其他滤镜脚本处理此回调。
+此回调始终在游戏模式中优先触发
 
 ## 示例
 
@@ -50,7 +48,6 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 
 ## 值得了解
 
-- 此回调在伤害实际应用到玩家之前调用
 - 返回 `false` 并不会阻止伤害生效
 - `bodypart` 参数使用与 `OnPlayerTakeDamage` 相同的值
 

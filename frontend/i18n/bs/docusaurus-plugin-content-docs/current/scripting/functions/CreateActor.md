@@ -17,11 +17,11 @@ Kreiraj statičnog aktora u svijetu. Ovi aktori su kao NPC-ovi, kakogod imaju og
 
 | Ime            | Deskripcija                                                     |
 | -------------- | --------------------------------------------------------------- |
-| modelid        | ID modela ([skin ID](../resources/skins)) kojeg će aktor imati. |
+| skin           | ID modela ([skin ID](../resources/skins)) kojeg će aktor imati. |
 | Float:x        | X kordinata na kojoj će se kreirati aktor.                      |
 | Float:y        | Y kordinata na kojoj će se kreirati aktor.                      |
 | Float:z        | Z kordinata na kojoj će se kreirati aktor.                      |
-| Float:Rotation | Smjer gledanja (rotacija) kojeg će imati aktor.                 |
+| Float:angle    | Smjer gledanja (rotacija) kojeg će imati aktor.                 |
 
 ## Returns
 

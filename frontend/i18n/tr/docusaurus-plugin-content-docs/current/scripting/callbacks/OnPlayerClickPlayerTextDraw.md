@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Oluşturulan textdrawı seçilebilir yap.
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Textdrawı oyuncuya göster.
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

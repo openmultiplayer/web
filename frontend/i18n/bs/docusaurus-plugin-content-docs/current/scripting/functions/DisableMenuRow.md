@@ -39,7 +39,7 @@ if (!strcmp(cmdtext, "/disablemenu", true))
 
 :::warning
 
-Ruši se kada se proslijedi nevažeći ID menija.
+Ruši se kada se proslijedi nevažeći ID menija. (Ispravljeno u open.mp)
 
 :::
 

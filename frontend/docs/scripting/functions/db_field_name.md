@@ -42,7 +42,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Select first entry in table "join_log"
-        new DBResult:db_result_set = db_query(g_DBConnection, "SELECT * FROM `join_log` LIMIT 1");
+        new DBResult:db_result_set = db_query(gDBConnectionHandle, "SELECT * FROM `join_log` LIMIT 1");
 
         // If result set handle is valid
         if (db_result_set)
@@ -54,9 +54,9 @@ public OnGameModeInit()
             new field_name[32];
 
             // Iterate through all column indices
-            for (new column_index; index < column_index; index++)
+            for (new index; index < columns; index++)
             {
-                // Store the name of the i indexed column name into "field_name"
+                // Store the current column name in "field_name"
                 db_field_name(db_result_set, index, field_name, sizeof field_name);
 
                 // Print "field_name"

@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | ----------------------------------------- |
 | playerid          | 要设置背景颜色的玩家文本绘图所属玩家的 ID |
 | PlayerText:textid | 要设置背景颜色的玩家文本绘图的 ID         |
-| backgroundColour  | 需要设置的背景颜色数值                    |
+| backgroundColor   | 需要设置的背景颜色数值                    |
 
 ## 返回值
 

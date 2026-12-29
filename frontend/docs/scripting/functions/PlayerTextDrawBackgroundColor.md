@@ -13,7 +13,7 @@ Adjust the background color of a player-textdraw.
 | ----------------- | ------------------------------------------------------------------------- |
 | playerid          | The ID of the player whose player-textdraw to set the background color of |
 | PlayerText:textid | The ID of the player-textdraw to set the background color of              |
-| backgroundColour  | The color that the textdraw should be set to.                             |
+| backgroundColor   | The color that the textdraw should be set to.                             |
 
 ## Returns
 

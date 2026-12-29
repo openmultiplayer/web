@@ -19,7 +19,7 @@ Get the x/y screen position of the menu.
 
 ## Returns
 
-This function always returns **true**.
+Returns **true** if the menu exists, otherwise **false**.
 
 ## Examples
 

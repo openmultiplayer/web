@@ -36,7 +36,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // انتخاب اولین ورودی در جدول "join_log"
-        new DBResult:db_result_set = db_query(g_DBConnection, "SELECT * FROM `join_log` LIMIT 1");
+        new DBResult:db_result_set = db_query(gDBConnectionHandle, "SELECT * FROM `join_log` LIMIT 1");
 
         // اگر دستگیره مجموعه نتیجه معتبر است
         if (db_result_set)
@@ -48,9 +48,9 @@ public OnGameModeInit()
             new field_name[32];
 
             // تکرار در تمام شاخص های ستون
-            for (new column_index; index < column_index; index++)
+            for (new index; index < columns; index++)
             {
-                // ذخیره نام ستون با شاخص i در "field_name"
+                // ذخیره نام ستون فعلی در "field_name"
                 db_field_name(db_result_set, index, field_name, sizeof field_name);
 
                 // چاپ "field_name"

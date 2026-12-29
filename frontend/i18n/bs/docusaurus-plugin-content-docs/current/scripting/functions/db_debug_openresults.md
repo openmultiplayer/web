@@ -9,8 +9,17 @@ tags: ["sqlite"]
 
 Dobiva broj rezultata otvorene databaze.
 
-| Ime | Deskripcija |
-| --- | ----------- |
+Ova funkcija nema parametara.
+
+## Returns
+
+Broj otvorenih skupova rezultata.
+
+## Primjeri
+
+```pawn
+printf("Broj otvorenih skupova rezultata: %d", db_debug_openresults());
+```
 
 ## Srodne Funkcije
 

@@ -24,11 +24,13 @@ Número de linhas no resultado.
 
 Examples_ListNames(DB:dbConnectionHandle)
 {
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     if (db_result_set)
     {
         new result[256];
+        new rows = db_num_rows(db_result_set);
+        printf("Número de linhas: %d", rows);
 
         do
         {

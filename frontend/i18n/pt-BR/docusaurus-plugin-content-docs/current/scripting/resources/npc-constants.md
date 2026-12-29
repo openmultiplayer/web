@@ -28,15 +28,15 @@ Esta página lista todas as constantes específicas para funções NPC em open.m
 
 Usado por funções como [NPC_Move](../functions/NPC_Move), [NPC_MoveByPath](../functions/NPC_MoveByPath), [NPC_EnterVehicle](../functions/NPC_EnterVehicle) e [NPC_PlayNode](../functions/NPC_PlayNode).
 
-| Valor | Constante | Descrição |
-| ----- | --------------------- | ---------------------------------------------------- |
-| -1 | UNKNOWN_NPC_MOVE_TYPE | Tipo de movimento desconhecido |
-| 0 | NPC_MOVE_TYPE_NONE | Nenhum movimento |
-| 1 | NPC_MOVE_TYPE_WALK | NPC caminha até o destino |
-| 2 | NPC_MOVE_TYPE_JOG | NPC avança para o destino (padrão para a maioria das funções) |
-| 3 | NPC_MOVE_TYPE_SPRINT | NPC corre para o destino |
-| 4 | NPC_MOVE_TYPE_DRIVE | NPC dirige até o destino (movimento do veículo) |
-| 5 | NPC_MOVE_TYPE_AUTO | Tipo de movimento automático |
+| Valor | Constante             | Descrição                                       |
+| ----- | --------------------- | ----------------------------------------------- |
+| -1    | UNKNOWN_NPC_MOVE_TYPE | Tipo de movimento desconhecido                  |
+| 0     | NPC_MOVE_TYPE_NONE    | Nenhum movimento                                |
+| 1     | NPC_MOVE_TYPE_WALK    | NPC caminha até o destino                       |
+| 2     | NPC_MOVE_TYPE_JOG     | O NPC trota até o destino                       |
+| 3     | NPC_MOVE_TYPE_SPRINT  | NPC corre para o destino                        |
+| 4     | NPC_MOVE_TYPE_DRIVE   | NPC dirige até o destino (movimento do veículo) |
+| 5     | NPC_MOVE_TYPE_AUTO    | Tipo de movimento automático (padrão)           |
 
 ## Velocidade de Movimento
 

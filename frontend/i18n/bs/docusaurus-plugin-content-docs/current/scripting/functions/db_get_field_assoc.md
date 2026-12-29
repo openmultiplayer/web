@@ -30,7 +30,7 @@ Vraća **1** ako je upravitelj skupa rezultata važeći i stupac dostupan, inač
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Skup rezultata rezultata baze podataka
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // Ako je zbir rezultata rezultata baze podataka valjan
     if (db_result_set)

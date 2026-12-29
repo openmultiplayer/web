@@ -17,11 +17,11 @@ Create a static 'actor' in the world. These 'actors' are like NPCs, however they
 
 | Name           | Description                                        |
 | -------------- | -------------------------------------------------- |
-| modelid        | The model ID (skin ID) the actor should have.      |
+| skin           | The model ID (skin ID) the actor should have.      |
 | Float:x        | The X coordinate to create the actor at.           |
 | Float:y        | The Y coordinate to create the actor at.           |
 | Float:z        | The Z coordinate to create the actor at.           |
-| Float:Rotation | The facing angle (rotation) for the actor to have. |
+| Float:angle    | The facing angle (rotation) for the actor to have. |
 
 ## ส่งคืน
 

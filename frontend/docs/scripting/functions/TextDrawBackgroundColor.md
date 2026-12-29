@@ -12,7 +12,7 @@ Adjusts the text draw area background color (the outline/shadow - NOT the box. F
 | Name             | Description                                           |
 | ---------------- | ----------------------------------------------------- |
 | Text:textid      | The ID of the textdraw to set the background color of |
-| backgroundColour | The color that the textdraw should be set to.         |
+| backgroundColor  | The color that the textdraw should be set to.         |
 
 ## Returns
 

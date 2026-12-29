@@ -24,7 +24,7 @@ Retorna **1** se o handle do resultado for válido e ainda não for a última li
 
 Examples_ListNames(DB:dbConnectionHandle)
 {
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     if (db_result_set)
     {

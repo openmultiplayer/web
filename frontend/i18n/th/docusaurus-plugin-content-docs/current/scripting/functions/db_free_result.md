@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Frees result memory allocated from db_query.
+Frees result memory allocated from [db_query](db_query).
 
 | Name              | Description        |
 | ----------------- | ------------------ |
@@ -34,6 +34,7 @@ GetNameBySpawnID(spawn_id)
 
     // Selects the player name by using "spawn_id"
     db_result = db_query(db_handle, query);
+    if (!db_result) return p_name;
 
     // If there is any valid entry
     if (db_num_rows(db_result))

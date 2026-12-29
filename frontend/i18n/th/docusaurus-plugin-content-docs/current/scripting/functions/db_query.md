@@ -30,13 +30,13 @@ public OnGameModeInit()
     {
         // Error
         print("Failed to open a connection to \"example.db\".");
-        SendRconCommand("exit");
     }
     else
     {
         // Success
         // Creates a "player spawn log" table, if it doesn't exists, and frees the result
-        db_free_result(db_query(db_handle, "CREATE TABLE IF NOT EXISTS `spawn_log`(`ID` INTEGER PRIMARY KEY AUTOINCREMENT,`PlayerID` INTEGER NOT NULL,`PlayerName` VARCHAR(24) NOT NULL)"));
+        new DBResult:db_result = db_query(db_handle, "CREATE TABLE IF NOT EXISTS `spawn_log`(`ID` INTEGER PRIMARY KEY AUTOINCREMENT,`PlayerID` INTEGER NOT NULL,`PlayerName` VARCHAR(24) NOT NULL)");
+        if (db_result) db_free_result(db_result);
         print("Successfully created a connection to \"example.db\".");
     }
     // ...
@@ -53,6 +53,8 @@ public OnGameModeExit()
 
 public OnPlayerSpawn(playerid)
 {
+    if (!db_handle) return 1;
+
     // Declare "query" and "p_name"
     static query[98], p_name[MAX_PLAYER_NAME + 1];
 
@@ -63,7 +65,8 @@ public OnPlayerSpawn(playerid)
     format(query, sizeof query, "INSERT INTO `spawn_log` (`PlayerID`,`PlayerName`) VALUES (%d,'%s')", playerid, p_name);
 
     // Inserts something into "spawn_log" and frees the result
-    db_free_result(db_query(db_handle, query));
+    new DBResult:db_result = db_query(db_handle, query);
+    if (db_result) db_free_result(db_result);
     // ...
     return 1;
 }
@@ -82,6 +85,7 @@ GetNameBySpawnID(spawn_id)
 
     // Selects the player name by using "spawn_id"
     db_result = db_query(db_handle, query);
+    if (!db_result) return p_name;
 
     // If there is any valid entry
     if (db_num_rows(db_result))

@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Get the content of a field as a float from db_query.
+Get the content of a field as a float from [db_query](db_query).
 
 | Name              | Description                      |
 | ----------------- | -------------------------------- |
@@ -64,7 +64,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
     new Float:ret;
 
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_query](db_query). But it's protected against _NULL_ references.
 
 :::
 

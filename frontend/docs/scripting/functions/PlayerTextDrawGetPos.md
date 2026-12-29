@@ -14,7 +14,7 @@ Gets the position (in-screen x & y) of a player-textdraw.
 | Name              | Description                                                             |
 | ----------------- | ----------------------------------------------------------------------- |
 | playerid          | The ID of the player.                                                   |
-| Playertext:textid | The ID of the player-textdraw to get the position of.                   |
+| PlayerText:textid | The ID of the player-textdraw to get the position of.                   |
 | &Float:x          | A float variable into which to store X coordinate, passed by reference. |
 | &Float:y          | A float variable into which to store Y coordinate, passed by reference. |
 

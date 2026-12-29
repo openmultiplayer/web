@@ -27,7 +27,7 @@ tags: ["sqlite"]
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // مجموعه نتایج پایگاه داده
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // اگر مجموعه نتایج پایگاه داده معتبر است
     if (db_result_set)

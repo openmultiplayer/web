@@ -76,7 +76,7 @@ tags: ["server", "configuration"]
 | logqueries     | bool   | 0          | 否       | 否   | 切换是否记录玩家发送给服务器的所有查询请求。在防御 DDoS 攻击时非常有用                                                                                                                                        |
 | chatlogging    | int\*  | 1          | 否       | 否   | 切换是否在服务器控制台显示玩家聊天内容。若已有其他聊天记录方案，可禁用此功能以减少日志膨胀                                                                                                                    |
 | db_logging     | int\*  | 0          | 否       | 否   | 记录 sqlite db\_\* 函数错误到服务器控制台<br /><br />**注意：** 此服务器变量在 0.3.7 R2 版本添加，旧版本无效                                                                                                  |
-| db_log_queries | int\*  | 0          | 否       | 否   | 记录所有 sqlite db_query 调用（包含查询语句）<br /><br />**注意：** 此服务器变量在 0.3.7 R2 版本添加，旧版本无效                                                                                              |
+| db_log_queries | int\*  | 0          | 否       | 否   | 记录所有 sqlite [db_query](../scripting/functions/db_query) 调用（包含查询语句）<br /><br />**注意：** 此服务器变量在 0.3.7 R2 版本添加，旧版本无效                                                           |
 
 > [*] 部分设置项的实际类型可能与标注类型不符
 

@@ -14,7 +14,7 @@ Sets the position (in-screen x & y) of a player-textdraw.
 | Name              | Description                                           |
 | ----------------- | ----------------------------------------------------- |
 | playerid          | The ID of the player.                                 |
-| Playertext:textid | The ID of the player-textdraw to set the position of. |
+| PlayerText:textid | The ID of the player-textdraw to set the position of. |
 | Float:x           | The X coordinate.                                     |
 | Float:y           | The Y coordinate.                                     |
 

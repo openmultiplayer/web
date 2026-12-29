@@ -15,7 +15,7 @@ Makes an NPC move toward and follow a player.
 | ---------------------- | ------------------------------------------------------------ |
 | npcid                  | The ID of the NPC.                                           |
 | playerid               | The ID of the player to move toward.                         |
-| NPC_MOVE_TYPE:moveType | Movement type (default: `NPC_MOVE_TYPE_JOG`).                |
+| NPC_MOVE_TYPE:moveType | Movement type (default: `NPC_MOVE_TYPE_AUTO`).               |
 | Float:moveSpeed        | Movement speed (default: `NPC_MOVE_SPEED_AUTO`).             |
 | Float:stopRange        | Distance to stop from player (default: 0.2)                  |
 | updateDelayMS          | Position check update delay in milliseconds (default: 500).  |

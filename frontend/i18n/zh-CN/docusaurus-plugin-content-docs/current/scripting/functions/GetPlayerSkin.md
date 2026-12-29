@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## 返回值
 
-返回玩家的[皮肤 ID](../resources/skins)。0 表示玩家无效。
+返回玩家的[皮肤 ID](../resources/skins)。**0** 表示玩家无效。
 
 ## 示例代码
 

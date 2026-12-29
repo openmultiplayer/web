@@ -15,11 +15,11 @@ Ghost mode disables the collision between player models.
 | Name        | Description                                    |
 | ----------- | ---------------------------------------------- |
 | playerid    | The ID of the player to toggle the ghost mode. |
-| bool:toggle | true for enable and false for disable.         |
+| bool:enable | true for enable and false for disable.         |
 
 ## Returns
 
-This function always returns **true**.
+Returns **true** if the player is connected, otherwise **false**.
 
 ## Examples
 

@@ -25,7 +25,7 @@ Returna/vraća **1** ako je obrada skupa rezultata važeća, u suprotnom **0**.
 EntityStorage_SpawnAll(DB:connectionHandle)
 {
     // Select all entries in table "entities"
-    new DBResult:db_result_set = db_query(db_handle, "SELECT * FROM `entities`");
+    new DBResult:db_result_set = db_query(connectionHandle, "SELECT * FROM `entities`");
 
     // Ako je upravitelj skupa rezultata databaze važeći
     if (db_result_set)
@@ -59,7 +59,7 @@ public OnGameModeInit()
     {
         // Uspješno kreirana konekcija do databaze
         print("Uspješno stvorena veza s bazom podataka \"example.db\".");
-        EntityStorage_SpawnAll();
+        EntityStorage_SpawnAll(gDBConnectionHandle);
     }
     else
     {

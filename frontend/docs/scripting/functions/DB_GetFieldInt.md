@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Description
 
-Get the content of a field as an integer from DB_ExecuteQuery
+Get the content of a field as an integer from [DB_ExecuteQuery](DB_ExecuteQuery)
 
 | Name            | Description                      |
 | --------------- | -------------------------------- |
@@ -64,7 +64,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)

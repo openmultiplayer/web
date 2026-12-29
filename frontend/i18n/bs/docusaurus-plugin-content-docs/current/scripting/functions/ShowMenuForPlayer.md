@@ -42,7 +42,7 @@ if (strcmp(cmdtext, "/tele", true) == 0)
 
 :::warning
 
-Crashuje (ruši) i server i igrača ako se proslijedi nevažeći ID menija.
+Crashuje (ruši) i server i igrača ako se proslijedi nevažeći ID menija. (Ispravljeno u open.mp)
 
 :::
 

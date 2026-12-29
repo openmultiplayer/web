@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Descrição
 
-Libera a memória do resultado alocada de DB_ExecuteQuery.
+Libera a memória do resultado alocada de [DB_ExecuteQuery](DB_ExecuteQuery).
 
 | Nome              | Descrição                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------ |

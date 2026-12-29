@@ -24,7 +24,7 @@ Retorna **true** se o handle do resultado for válido e ainda não estiver na ú
 
 Examples_ListNames(DB:dbConnectionHandle)
 {
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     if (db_result_set)
     {

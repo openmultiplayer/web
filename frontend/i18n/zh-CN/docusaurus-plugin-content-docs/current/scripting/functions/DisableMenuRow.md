@@ -16,7 +16,7 @@ tags: ["menu"]
 
 ## 返回值
 
-此函数始终返回 1（即使操作失败）。
+此函数始终返回 **1**（即使操作失败）。
 
 如果指定无效行序号，不会有任何效果。
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         DisableMenuRow(WeaponMenu, 2); // 禁用「Minigun」行
         return 1;
     }
-    return 1;
+    return 0;
 }
 ```
 

@@ -18,7 +18,7 @@ Obtenha o valor da string de uma variável de servidor.
 
 | Nome                  | Descrição                                                     |
 | --------------------- | ------------------------------------------------------------- |
-| const cvar[]          | O nome da variável de string da qual obter o valor.           |
+| const varname[]       | O nome da variável de string da qual obter o valor.           |
 | buffer[]              | Uma matriz na qual armazenar o valor, passado por referência. |
 | len = sizeof (buffer) | O comprimento da string que deve ser armazenada.              |
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 
 :::warning
 
-Quando _filterscripts_ ou _plugins_ são especificados como `cvar`, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
+Quando _filterscripts_ ou _plugins_ são especificados como `varname`, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
 
 :::
 

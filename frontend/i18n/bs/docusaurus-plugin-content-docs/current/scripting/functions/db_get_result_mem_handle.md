@@ -41,7 +41,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Uspješno kreirana konekcija do databaze
-        new DBResult:result_set = db_query("SELECT * FROM `examples`");
+        new DBResult:result_set = db_query(gDBConnectionHandle, "SELECT * FROM `examples`");
         print("Uspješno stvorena veza s bazom podataka \"example.db\".");
         if (result_set)
         {

@@ -33,13 +33,15 @@ The number of rows in the result.
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
     {
         // Allocate some memory to store results
         new result[256];
+        new rows = db_num_rows(db_result_set);
+        printf("Number of rows: %d", rows);
 
         // Do operations
         do

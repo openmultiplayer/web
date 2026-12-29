@@ -28,7 +28,7 @@ tags: ["player", "object", "playerobject"]
 
 `true` - 函数执行成功
 
-`false` - 函数执行失败（第一个物体不存在，不检测第二个物体是否存在）
+`false` - 函数执行失败（第一个物体不存在）
 
 ## 示例
 

@@ -35,7 +35,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ```pawn
 // Edit class id 10
-EditPlayerClass(10, TEAM_NONE, 299, -253.8291, 2602.9312, 62.8527, -90.0000, WEAPON_KNIFE, 1, WEAPON_MP5, 100, WEAPON_COLT45, 20);
+EditPlayerClass(10, NO_TEAM, 299, -253.8291, 2602.9312, 62.8527, -90.0000, WEAPON_KNIFE, 1, WEAPON_MP5, 100, WEAPON_COLT45, 20);
 ```
 
 ## Related Functions

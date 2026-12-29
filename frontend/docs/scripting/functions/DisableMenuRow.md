@@ -16,7 +16,7 @@ Disable a specific row in a menu **for all players**. It will be greyed-out and 
 
 ## Returns
 
-This function always returns 1, even if the function fails.
+This function always returns **1**, even if the function fails.
 
 If an invalid row is specified, nothing will happen.
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         DisableMenuRow(WeaponMenu, 2); //Disable the "Minigun" row
         return 1;
     }
-    return 1;
+    return 0;
 }
 ```
 

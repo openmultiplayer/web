@@ -14,7 +14,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | اسم               | توضیحات                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
 | playerid          | شناسه بازیکن.                                                            |
-| Playertext:textid | شناسه player-textdraw که می‌خوای position رو ازش بگیری.                  |
+| PlayerText:textid | شناسه player-textdraw که می‌خوای position رو ازش بگیری.                  |
 | &Float:x          | متغیر float برای ذخیره X coordinate، که به صورت reference پاس داده میشه. |
 | &Float:y          | متغیر float برای ذخیره Y coordinate، که به صورت reference پاس داده میشه. |
 

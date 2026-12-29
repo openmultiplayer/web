@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## توضیحات
 
-محتوای یک فیلد رو به عنوان یک عدد صحیح از DB_ExecuteQuery دریافت می‌کنه.
+محتوای یک فیلد رو به عنوان یک عدد صحیح از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت می‌کنه.
 
 | نام             | توضیحات                                |
 | --------------- | -------------------------------------- |
@@ -64,7 +64,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)

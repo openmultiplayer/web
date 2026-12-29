@@ -12,7 +12,6 @@ tags: ["sqlite"]
 | 参数                                                                | 说明                                       |
 | ------------------------------------------------------------------- | ------------------------------------------ |
 | const name[]                                                        | 数据库文件名                               |
-| SQLITE_OPEN:flags = SQLITE_OPEN_READWRITE &#124; SQLITE_OPEN_CREATE | [权限标志](../resources/sqlite-open-flags) |
 
 ## 返回值
 

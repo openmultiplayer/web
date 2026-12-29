@@ -16,7 +16,7 @@ Faz com que um NPC siga um caminho predefinido com várias opções de movimento
 | --------------- | ------------------------------------------------------- |
 | npcid           | O ID do NPC                                             |
 | pathid          | O ID do caminho a seguir                                |
-| moveType        | O tipo de movimento (padrão: `NPC_MOVE_TYPE_JOG`)       |
+| moveType        | O tipo de movimento (padrão: `NPC_MOVE_TYPE_AUTO`)      |
 | Float:moveSpeed | Velocidade de movimento (padrão: `NPC_MOVE_SPEED_AUTO`) |
 | bool:reversed   | Se deve seguir o caminho inverso (padrão: false)        |
 
@@ -35,11 +35,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (npcid == INVALID_NPC_ID)
             return SendClientMessage(playerid, 0xFF0000FF, "You are not debugging a NPC.");
 
-        new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
-
-        if (NPC_IsValidPath(PlayerPatrolPath[playerid]))
+        if (NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK))
         {
-            NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK);
+            new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
             SendClientMessage(playerid, 0x00FF00FF, "NPC %d started patrol route with %d points", npcid, count);
 
             StopPlayerPatrolTimer(playerid);

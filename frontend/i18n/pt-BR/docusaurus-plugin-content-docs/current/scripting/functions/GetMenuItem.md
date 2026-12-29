@@ -22,7 +22,7 @@ Obtenha o texto na célula especificada - endereçado por coluna e linha.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+Retorna **true** se o menu existir ou **false** caso contrário.
 
 ## Exemplos
 
