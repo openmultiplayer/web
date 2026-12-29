@@ -31,7 +31,7 @@ You can use this function to attach objects to other objects. The objects will f
 
 **1**: The function executed successfully.
 
-**0**: The function failed to execute. This means the first object (objectid) does not exist. There are no internal checks to verify that the second object (attachtoid) exists.
+**0**: The function failed to execute. This means the first object (objectid) does not exist.
 
 ## ตัวอย่าง
 

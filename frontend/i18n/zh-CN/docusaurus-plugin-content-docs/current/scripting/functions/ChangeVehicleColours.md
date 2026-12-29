@@ -11,11 +11,11 @@ tags: ["vehicle"]
 
 修改指定载具的主色和副色
 
-| 参数      | 说明          |
-| --------- | ------------- |
-| vehicleid | 目标载具 ID   |
-| colour1   | 新的主颜色 ID |
-| colour2   | 新的副颜色 ID |
+| 参数        | 说明                                      |
+| --------- | --------------------------------------- |
+| vehicleid | 目标载具 ID                                 |
+| colour1   | 新的主[颜色 ID](../resources/vehiclecolorid) |
+| colour2   | 新的副[颜色 ID](../resources/vehiclecolorid) |
 
 ## 返回值
 

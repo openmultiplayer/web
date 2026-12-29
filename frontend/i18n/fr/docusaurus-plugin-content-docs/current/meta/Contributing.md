@@ -129,10 +129,10 @@ La structure de la table répond à des règles précises lorsque vous lui mette
   |         |                              |
   | ------- | ---------------------------- |
   | HP      | État du véhicule             |
-  | 650     | Bon état                     |
-  | 650-550 | Fumée blanche                |
-  | 550-390 | Fumée grise                  |
-  | 390-250 | Fumée noire                  |
+  | > 650   | Bon état                     |
+  | 550-650 | Fumée blanche                |
+  | 390-550 | Fumée grise                  |
+  | 250-390 | Fumée noire                  |
   | < 250   | En feu (explosion imminente) |
   ```
 
@@ -141,10 +141,10 @@ La structure de la table répond à des règles précises lorsque vous lui mette
   ```md
   | HP      | État du véhicule             |
   | ------- | ---------------------------- |
-  | 650     | Bon état                     |
-  | 650-550 | Fumée blanche                |
-  | 550-390 | Fumée grise                  |
-  | 390-250 | Fumée noire                  |
+  | > 650   | Bon état                     |
+  | 550-650 | Fumée blanche                |
+  | 390-550 | Fumée grise                  |
+  | 250-390 | Fumée noire                  |
   | < 250   | En feu (explosion imminente) |
   ```
 

@@ -128,10 +128,10 @@ Kung ang table ay walang headings, it ay mapupunta sa taas na parte.
   |         |                               |
   | ------- | ----------------------------- |
   | Health  | Engine Status                 |
-  | 650     | Undamaged                     |
-  | 650-550 | White Smoke                   |
-  | 550-390 | Grey Smoke                    |
-  | 390-250 | Black Smoke                   |
+  | > 650   | Undamaged                     |
+  | 550-650 | White Smoke                   |
+  | 390-550 | Grey Smoke                    |
+  | 250-390 | Black Smoke                   |
   | < 250   | On fire (Sasabog mamaya maya) |
   ```
 
@@ -140,10 +140,10 @@ Kung ang table ay walang headings, it ay mapupunta sa taas na parte.
   ```md
   | Health  | Engine Status                 |
   | ------- | ----------------------------- |
-  | 650     | Undamaged                     |
-  | 650-550 | White Smoke                   |
-  | 550-390 | Grey Smoke                    |
-  | 390-250 | Black Smoke                   |
+  | > 650   | Undamaged                     |
+  | 550-650 | White Smoke                   |
+  | 390-550 | Grey Smoke                    |
+  | 250-390 | Black Smoke                   |
   | < 250   | On fire (Sasabog mamaya maya) |
   ```
 

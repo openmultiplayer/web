@@ -142,10 +142,10 @@ Jeżeli tabela ma nagłówki, trafiają one do jej górnej części:
   |         |                                          |
   | ------- | ---------------------------------------- |
   | Życie   | Status silnika                           |
-  | 650     | Niezniszczony                            |
-  | 650-550 | Biały dym                                |
-  | 550-390 | Szary dym                                |
-  | 390-250 | Czarny dym                               |
+  | > 650   | Niezniszczony                            |
+  | 550-650 | Biały dym                                |
+  | 390-550 | Szary dym                                |
+  | 250-390 | Czarny dym                               |
   | < 250   | Płonie (eksploduje kilka sekund później) |
   ```
 
@@ -154,10 +154,10 @@ Jeżeli tabela ma nagłówki, trafiają one do jej górnej części:
   ```md
   | Życie   | Status silnika                           |
   | ------- | ---------------------------------------- |
-  | 650     | Niezniszczony                            |
-  | 650-550 | Biały dym                                |
-  | 550-390 | Szary dym                                |
-  | 390-250 | Czarny dym                               |
+  | > 650   | Niezniszczony                            |
+  | 550-650 | Biały dym                                |
+  | 390-550 | Szary dym                                |
+  | 250-390 | Czarny dym                               |
   | < 250   | Płonie (eksploduje kilka sekund później) |
   ```
 

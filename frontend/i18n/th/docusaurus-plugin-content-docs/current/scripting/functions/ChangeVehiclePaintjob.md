@@ -22,7 +22,10 @@ This function always returns **1** (success), even if the vehicle passed is not 
 
 ```pawn
 new rand = random(3); // Will either be 0 1 or 2 (all valid)
-ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // changes the paintjob of the player's current vehicle to a random one
+new vehicleid = GetPlayerVehicleID(playerid);
+
+ChangeVehicleColor(vehicleid, 1, 1); // making sure it is white for better result
+ChangeVehiclePaintjob(vehicleid, rand); // changes the paintjob of the player's current vehicle to a random one
 ```
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน

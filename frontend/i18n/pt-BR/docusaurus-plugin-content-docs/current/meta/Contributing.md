@@ -140,10 +140,10 @@ Se a tabela tem títulos, eles vão na parte de cima:
   |         |                          |
   | ------- | ------------------------ |
   | Vida    | Estado do Motor          |
-  | 650     | Sem dano                 |
-  | 650-550 | Fumaça Branca            |
-  | 550-390 | Fumaça Cinza             |
-  | 390-250 | Fumaça Preta             |
+  | > 650   | Sem dano                 |
+  | 550-650 | Fumaça Branca            |
+  | 390-550 | Fumaça Cinza             |
+  | 250-390 | Fumaça Preta             |
   | < 250   | Em chamas (irá explodir) |
   ```
 
@@ -152,10 +152,10 @@ Se a tabela tem títulos, eles vão na parte de cima:
   ```md
   | Vida    | Estado do Motor          |
   | ------- | ------------------------ |
-  | 650     | Sem dano                 |
-  | 650-550 | Fumaça Branca            |
-  | 550-390 | Fumaça Cinza             |
-  | 390-250 | Fumaça Preta             |
+  | > 650   | Sem dano                 |
+  | 550-650 | Fumaça Branca            |
+  | 390-550 | Fumaça Cinza             |
+  | 250-390 | Fumaça Preta             |
   | < 250   | Em chamas (irá explodir) |
   ```
 

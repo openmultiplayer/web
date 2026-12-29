@@ -82,6 +82,7 @@ public OnPlayerUpdate(playerid)
 
         SetPVarFloat(playerid, "faPlayerHealth", fHealth);
     }
+    return 1; // Gửi cập nhật này cho các người chơi khác
 }
 ```
 

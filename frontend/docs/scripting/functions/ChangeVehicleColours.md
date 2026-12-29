@@ -11,11 +11,11 @@ tags: ["vehicle"]
 
 Change a vehicle's primary and secondary colours.
 
-| Name      | Description                                     |
-| --------- | ----------------------------------------------- |
-| vehicleid | The ID of the vehicle to change the colours of. |
-| colour1   | The new vehicle's primary Colour ID.            |
-| colour2   | The new vehicle's secondary Colour ID.          |
+| Name      | Description                                                           |
+| --------- | --------------------------------------------------------------------- |
+| vehicleid | The ID of the vehicle to change the colours of.                       |
+| colour1   | The new vehicle's primary [colour ID](../resources/vehiclecolorid).   |
+| colour2   | The new vehicle's secondary [colour ID](../resources/vehiclecolorid). |
 
 ## Returns
 

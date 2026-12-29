@@ -142,10 +142,10 @@ Si una tabla tiene títulos, éstos van en la parte superior:
   |         |                                      |
   | ------- | ------------------------------------ |
   | Health  | Engine Status                        |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
+  | > 650   | Undamaged                            |
+  | 550-650 | White Smoke                          |
+  | 390-550 | Grey Smoke                           |
+  | 250-390 | Black Smoke                          |
   | < 250   | On fire (will explode seconds later) |
   ```
 
@@ -154,10 +154,10 @@ Si una tabla tiene títulos, éstos van en la parte superior:
   ```md
   | Health  | Engine Status                        |
   | ------- | ------------------------------------ |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
+  | > 650   | Undamaged                            |
+  | 550-650 | White Smoke                          |
+  | 390-550 | Grey Smoke                           |
+  | 250-390 | Black Smoke                          |
   | < 250   | On fire (will explode seconds later) |
   ```
 

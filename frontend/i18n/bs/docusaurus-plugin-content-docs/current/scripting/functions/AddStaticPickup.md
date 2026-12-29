@@ -16,7 +16,7 @@ Ova funkcija kreira 'statični' pickup u igru. Ovi pickup-ovi podržavaju oružj
 | Float:X                          | X kordinata na koju kreirate pickup.                                                                    |
 | Float:Y                          | Y kordinata na koju kreirate pickup.                                                                    |
 | Float:Z                          | Z kordinata na koju kreirate pickup.                                                                    |
-| virtualworld                     | ID Virtualnog svijeta(world) u kojeg stavljate taj pickup. Koristi -1 da ga prikažeš u svim svjetovima. |
+| virtualworld                     | ID virtualnog svijeta(world) u kojeg stavljate taj pickup. Koristi -1 da ga prikažeš u svim svjetovima. |
 
 ## Returns
 

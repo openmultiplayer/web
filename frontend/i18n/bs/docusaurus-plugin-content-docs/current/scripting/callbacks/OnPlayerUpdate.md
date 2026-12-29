@@ -74,6 +74,7 @@ public OnPlayerUpdate(playerid)
 
         SetPVarFloat(playerid, "faPlayerHealth", fHealth);
     }
+    return 1; // pošalji ažuriranje drugim igračima
 }
 ```
 

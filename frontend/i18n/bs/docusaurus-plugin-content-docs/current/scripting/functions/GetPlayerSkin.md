@@ -20,7 +20,7 @@ ID skina (0 ako je nevažeći)
 ## Primjeri
 
 ```pawn
-playerskin = GetPlayerSkin(playerid);
+new playerSkin = GetPlayerSkin(playerid);
 ```
 
 ## Dobro je znati

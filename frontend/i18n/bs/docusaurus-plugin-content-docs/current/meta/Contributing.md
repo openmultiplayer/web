@@ -142,10 +142,10 @@ Ako tabela ima naslove, onda ide na prvo mjesto
   |          |                                                      |
   | -------- | ---------------------------------------------------- |
   | Zdravlje | Stanje Motora                                        |
-  | 650      | Neoštećen                                            |
-  | 650-550  | Bijeli dim                                           |
-  | 550-390  | Sivi dim                                             |
-  | 390-250  | Crni dim                                             |
+  | > 650    | Neoštećen                                            |
+  | 550-650  | Bijeli dim                                           |
+  | 390-550  | Sivi dim                                             |
+  | 250-390  | Crni dim                                             |
   | < 250    | Zapaljeno (eksplodirati će nekoliko sekundi kasnije) |
   ```
 
@@ -154,10 +154,10 @@ Ako tabela ima naslove, onda ide na prvo mjesto
   ```md
   | Zdravlje | Stanje motora                                        |
   | -------- | ---------------------------------------------------- |
-  | 650      | Neoštećen                                            |
-  | 650-550  | Bijeli dim                                           |
-  | 550-390  | Sivi dim                                             |
-  | 390-250  | Crni dim                                             |
+  | > 650    | Neoštećen                                            |
+  | 550-650  | Bijeli dim                                           |
+  | 390-550  | Sivi dim                                             |
+  | 250-390  | Crni dim                                             |
   | < 250    | Zapaljeno (eksplodirati će nekoliko sekundi kasnije) |
   ```
 

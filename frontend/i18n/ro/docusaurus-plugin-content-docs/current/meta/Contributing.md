@@ -139,10 +139,10 @@ Nu utilizați adrese URL absolute pentru link-uri inter-site. Folosiți căi rel
   |         |                                      |
   | ------- | ------------------------------------ |
   | Health  | Engine Status                        |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
+  | > 650   | Undamaged                            |
+  | 550-650 | White Smoke                          |
+  | 390-550 | Grey Smoke                           |
+  | 250-390 | Black Smoke                          |
   | < 250   | On fire (will explode seconds later) |
   ```
 
@@ -151,10 +151,10 @@ Nu utilizați adrese URL absolute pentru link-uri inter-site. Folosiți căi rel
   ```md
   | Health  | Engine Status                        |
   | ------- | ------------------------------------ |
-  | 650     | Undamaged                            |
-  | 650-550 | White Smoke                          |
-  | 550-390 | Grey Smoke                           |
-  | 390-250 | Black Smoke                          |
+  | > 650   | Undamaged                            |
+  | 550-650 | White Smoke                          |
+  | 390-550 | Grey Smoke                           |
+  | 250-390 | Black Smoke                          |
   | < 250   | On fire (will explode seconds later) |
   ```
 
