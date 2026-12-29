@@ -17,6 +17,10 @@ Obtém o [estado do trem de pouso](../resources/landinggearstate) do veículo at
 | -------- | ---------------- |
 | playerid | O ID do jogador. |
 
+## Retornos
+
+O [estado do trem de pouso](../resources/landinggearstate) do veículo do jogador. Retorna `0` se o jogador não existir ou não estiver em um veículo.
+
 ## Exemplos
 
 ```pawn

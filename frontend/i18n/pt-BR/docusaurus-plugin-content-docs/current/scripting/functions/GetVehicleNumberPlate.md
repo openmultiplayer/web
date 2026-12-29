@@ -12,10 +12,6 @@ tags: ["vehicle"]
 
 Obtenha a placa de um veículo.
 
-## Retornos
-
-Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
-
 ## Parâmetros
 
 | Nome | Descrição |
@@ -23,6 +19,10 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 | vehicleid | O ID do veículo.                                      |
 | plate[] | Uma matriz na qual armazenar o nome, passado por referência. |
 | len = sizeof (plate) | O comprimento da placa que deve ser armazenada.              |
+
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 

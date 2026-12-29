@@ -18,6 +18,10 @@ tags: ["vehicle"]
 | index        | [载具颜色索引](../resources/vehiclecolorid) |
 | alpha = 0xFF | Alpha 通道（默认值为 0xFF）                 |
 
+## 返回值
+
+指定颜色索引对应的 RGBA 颜色值。
+
 ## 示例
 
 ```pawn

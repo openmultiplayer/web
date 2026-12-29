@@ -17,6 +17,10 @@ tags: ["3dtextlabel"]
 | &parentPlayerid  | یه متغیر که parentPlayerid رو توش ذخیره میکنیم، با reference پاس میشه.  |
 | &parentVehicleid | یه متغیر که parentVehicleid رو توش ذخیره میکنیم، با reference پاس میشه. |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 یه مثال برای **parentPlayerid**:

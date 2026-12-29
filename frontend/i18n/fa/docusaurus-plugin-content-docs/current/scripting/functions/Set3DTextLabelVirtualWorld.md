@@ -16,6 +16,10 @@ virtual world id ای 3D text label رو تنظیم می‌کنه.
 | Text3D:textid | ID ای از 3D text label برای تنظیم virtual world id. |
 | virtualWorld  | virtual world که در اون می‌تونی 3D Text رو ببینی    |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

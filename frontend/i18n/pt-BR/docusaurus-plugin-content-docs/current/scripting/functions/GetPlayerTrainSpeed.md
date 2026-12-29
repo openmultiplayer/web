@@ -17,6 +17,10 @@ Obtém a velocidade do trem do jogador.
 | -------- | ---------------- |
 | playerid | O ID do jogador. |
 
+## Retornos
+
+A velocidade do trem do jogador. Retorna `0.0` se o jogador não existir ou não estiver em um veículo.
+
 ## Exemplos
 
 ```pawn

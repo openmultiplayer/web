@@ -19,6 +19,10 @@ tags: ["textdraw"]
 | &Float:rotationZ | متغیر float که مختصات rotationZ توش ذخیره می‌شه، به صورت reference پاس داده می‌شه. |
 | &Float:zoom      | متغیر float که مقدار zoom توش ذخیره می‌شه، به صورت reference پاس داده می‌شه.       |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## 返回值
 
-返回玩家的特殊动作状态（参见：[特殊动作 ID 列表](../resources/specialactions)）
+返回玩家的特殊动作状态
 
 ## 示例代码
 

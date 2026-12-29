@@ -16,6 +16,10 @@ line-of-sight ای 3D text label رو تنظیم می‌کنه.
 | Text3D:textid | ID ای از 3D text label برای تنظیم line-of-sight.                      |
 | bool:enable   | (false/true) تست line-of-sight تا این متن نتونه از پشت اجسام دیده بشه |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

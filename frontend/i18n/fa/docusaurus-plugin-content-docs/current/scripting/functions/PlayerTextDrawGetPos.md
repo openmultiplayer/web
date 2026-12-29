@@ -18,6 +18,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | &Float:x          | متغیر float برای ذخیره X coordinate، که به صورت reference پاس داده میشه. |
 | &Float:y          | متغیر float برای ذخیره Y coordinate، که به صورت reference پاس داده میشه. |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

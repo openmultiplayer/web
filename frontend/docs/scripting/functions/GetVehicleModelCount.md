@@ -11,15 +11,15 @@ tags: ["vehicle"]
 
 Gets the model count of a vehicle model.
 
-## Returns
-
-The number of vehicles with the specified model. `0` if the model ID is not a valid vehicle model (400-611).
-
 ## Parameters
 
 | Name    | Description                                            |
 | ------- | ------------------------------------------------------ |
 | modelid | The ID of the [vehicle model](../resources/vehicleid). |
+
+## Returns
+
+The number of vehicles with the specified model. `0` if the model ID is not a valid vehicle model (400-611).
 
 ## Examples
 

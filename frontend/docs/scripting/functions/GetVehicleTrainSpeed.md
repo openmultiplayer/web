@@ -11,15 +11,15 @@ tags: ["vehicle"]
 
 Gets the speed of the train.
 
-## Returns
-
-The speed of the train. `0.0` if the vehicle does not exist.
-
 ## Parameters
 
 | Name      | Description            |
 | --------- | ---------------------- |
 | vehicleid | The ID of the vehicle. |
+
+## Returns
+
+The speed of the train. `0.0` if the vehicle does not exist.
 
 ## Examples
 

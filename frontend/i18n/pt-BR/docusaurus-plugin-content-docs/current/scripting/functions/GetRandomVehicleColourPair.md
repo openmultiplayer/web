@@ -12,10 +12,6 @@ tags: ["vehicle"]
 
 Obtenha índices de cores aleatórios válidos para um determinado modelo de veículo.
 
-## Retornos
-
-Esta função sempre retorna **true**.
-
 ## Parâmetros
 
 | Nome | Descrição |
@@ -25,6 +21,10 @@ Esta função sempre retorna **true**.
 | &colour2 | Uma variável na qual armazenar o valor color2, passado por referência. |
 | &colour3 = 0 | Uma variável na qual armazenar o valor color3, passado por referência. |
 | &colour4 = 0 | Uma variável na qual armazenar o valor color4, passado por referência. |
+
+## Retornos
+
+Esta função sempre retorna **true**.
 
 ## Exemplos
 

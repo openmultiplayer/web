@@ -11,16 +11,16 @@ tags: ["vehicle"]
 
 Convert a car colour index to a HEX colour (RGBA).
 
-## Returns
-
-The colour (RGBA) for the specified colour index.
-
 ## Parameters
 
 | Name         | Description                                    |
 | ------------ | ---------------------------------------------- |
 | index        | [Vehicle colour](../resources/vehiclecolorid). |
 | alpha = 0xFF | Alpha channel.                                 |
+
+## Returns
+
+The colour (RGBA) for the specified colour index.
 
 ## Examples
 

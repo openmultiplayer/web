@@ -17,6 +17,10 @@ Obtém o ângulo do reator do hydra do veículo.
 | --------- | ---------------- |
 | vehicleid | O ID do veículo. |
 
+## Retornos
+
+O ângulo do reator do Hydra. Retorna `0` se o veículo não existir.
+
 ## Exemplos
 
 ```pawn

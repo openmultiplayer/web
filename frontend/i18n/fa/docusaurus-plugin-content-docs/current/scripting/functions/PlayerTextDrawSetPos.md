@@ -18,6 +18,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | Float:x           | مختصات X.                                                    |
 | Float:y           | مختصات Y.                                                    |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

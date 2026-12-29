@@ -16,7 +16,7 @@ Recupera a [ação especial](../resources/specialactions) atual de um jogador.
 
 ## Retornos
 
-A ação especial do jogador (consulte: [Ações Especiais](../resources/specialactions)).
+A ação especial do jogador.
 
 ## Exemplos
 

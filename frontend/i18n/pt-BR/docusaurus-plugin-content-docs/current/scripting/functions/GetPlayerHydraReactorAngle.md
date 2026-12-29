@@ -17,6 +17,10 @@ Obtém o ângulo do reator do hydra do veículo do jogador.
 | -------- | ---------------- |
 | playerid | O ID do jogador. |
 
+## Retornos
+
+O ângulo do reator do Hydra do jogador. Retorna `0` se o jogador não existir ou não estiver em um veículo.
+
 ## Exemplos
 
 ```pawn

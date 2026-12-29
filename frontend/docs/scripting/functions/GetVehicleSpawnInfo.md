@@ -11,10 +11,6 @@ tags: ["vehicle"]
 
 Gets the vehicle spawn location and colours.
 
-## Returns
-
-Returns `true` if the operation was successful, `false` otherwise.
-
 ## Parameters
 
 | Name          | Description                                                                    |
@@ -26,6 +22,10 @@ Returns `true` if the operation was successful, `false` otherwise.
 | &Float:angle  | A float variable in which to store the angle coordinate, passed by reference.  |
 | &colour1      | A variable in which to store the colour1 value, passed by reference.           |
 | &colour2      | A variable in which to store the colour2 value, passed by reference.           |
+
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 

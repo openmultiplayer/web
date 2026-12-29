@@ -11,16 +11,16 @@ tags: ["vehicle"]
 
 Set the respawn delay of a vehicle.
 
-## Returns
-
-Returns `true` if the operation was successful, `false` otherwise.
-
 ## Parameters
 
 | Name         | Description                            |
 | ------------ | -------------------------------------- |
 | vehicleid    | The ID of the vehicle.                 |
 | respawnDelay | The respawn delay (in seconds) to set. |
+
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 

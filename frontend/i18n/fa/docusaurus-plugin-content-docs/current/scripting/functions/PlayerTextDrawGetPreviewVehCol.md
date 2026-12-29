@@ -18,6 +18,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | &colour1          | متغیری برای ذخیره colour1، که به صورت reference پاس داده میشه. |
 | &colour2          | متغیری برای ذخیره colour2، که به صورت reference پاس داده میشه. |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn

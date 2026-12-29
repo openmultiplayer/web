@@ -15,7 +15,7 @@ Retrieves a player's current [special action](../resources/specialactions).
 
 ## Returns
 
-The special action of the player (see: [Special Actions](../resources/specialactions)).
+The special action of the player.
 
 ## Examples
 

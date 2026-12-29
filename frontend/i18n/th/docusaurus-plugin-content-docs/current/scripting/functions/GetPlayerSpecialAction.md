@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## คำอธิบาย
 
-Retrieves a player's current special action.
+Retrieves a player's current [special action](../resources/specialactions).
 
 | Name     | Description                                        |
 | -------- | -------------------------------------------------- |
@@ -15,7 +15,7 @@ Retrieves a player's current special action.
 
 ## ส่งคืน
 
-The special action of the player (see: [Special Actions](../resources/specialactions)).
+The special action of the player.
 
 ## ตัวอย่าง
 
