@@ -401,6 +401,30 @@
     "message": "Ez a(z) {name} a(z) {version} verzióban jelent meg. Korábbi verziókban nem működik!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Elavult",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Ez a függvény a SA-MP NPC-szkriptekhez készült include-jából származik ({include}). Nem része az open.mp szabványos könyvtárának.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Ez a callback a SA-MP NPC-szkriptekhez készült include-jából származik ({include}). Nem része az open.mp szabványos könyvtárának.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Használd helyette ezt: {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Nincs közvetlen helyettesítője.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Nincs közvetlen helyettesítője. Ha a {plugin} plugint használod, hívd meg helyette ezt: {function}.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "A(z) {serverName} felkerült a várólistára. Ha 48 órán belül nem jelenik meg, keress minket Discordon.",
     "description": "Toast message shown after submitting a server to the pending list"

@@ -401,6 +401,30 @@
     "message": "Deze {name} is toegevoegd in {version} en werkt niet in oudere versies!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Verouderd",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Deze functie komt uit {include}, de SA-MP-include voor NPC-scripts. Ze maakt geen deel uit van de standaardbibliotheek van open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Deze callback komt uit {include}, de SA-MP-include voor NPC-scripts. Hij maakt geen deel uit van de standaardbibliotheek van open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Gebruik in plaats daarvan {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Er is geen directe vervanging.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Er is geen directe vervanging. Gebruik je {plugin}, roep dan {function} aan.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "{serverName} staat op onze wachtlijst. Verschijnt de server niet binnen 48 uur? Neem contact op via Discord.",
     "description": "Toast message shown after submitting a server to the pending list"

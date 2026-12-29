@@ -401,6 +401,30 @@
     "message": "Додато у верзији {version}. Ова ставка не ради у старијим верзијама. Врста: {name}.",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Застарело",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Ова функција је из {include}, SA-MP include фајла за NPC скрипте. Није део стандардне библиотеке open.mp-а.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Овај callback је из {include}, SA-MP include фајла за NPC скрипте. Није део стандардне библиотеке open.mp-а.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Уместо тога користите {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Не постоји директна замена.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Не постоји директна замена. Ако користите {plugin}, уместо тога позовите {function}.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "Сервер {serverName} је на листи чекања. Ако се не појави у року од 48 сати, пиши нам на Discord-у.",
     "description": "Toast message shown after submitting a server to the pending list"

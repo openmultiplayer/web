@@ -401,6 +401,30 @@
     "message": "Đã thêm {name} trong phiên bản {version}. Mục này không hoạt động trên các phiên bản cũ hơn!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Đã lỗi thời",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Hàm này thuộc {include}, tệp include của SA-MP dành cho script NPC. Hàm này không nằm trong thư viện chuẩn của open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Callback này thuộc {include}, tệp include của SA-MP dành cho script NPC. Callback này không nằm trong thư viện chuẩn của open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Hãy dùng {replacement} để thay thế.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Không có phương án thay thế trực tiếp.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Không có phương án thay thế trực tiếp. Nếu bạn dùng {plugin}, hãy gọi {function} để thay thế.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "Đã đưa {serverName} vào danh sách chờ. Nếu máy chủ không xuất hiện sau 48 giờ, hãy liên hệ với chúng tôi trên Discord.",
     "description": "Toast message shown after submitting a server to the pending list"

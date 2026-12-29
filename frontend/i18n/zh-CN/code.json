@@ -886,6 +886,30 @@
     "message": "此{name}于 {version} 版本中添加，在更早的版本中无法使用！",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "已弃用",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "此函数来自 {include}，即 SA-MP 用于 NPC 脚本的 include 文件。它不属于 open.mp 标准库。",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "此回调来自 {include}，即 SA-MP 用于 NPC 脚本的 include 文件。它不属于 open.mp 标准库。",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "请改用 {replacement}。",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "没有直接的替代项。",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "没有直接的替代项。如果您使用 {plugin}，请改为调用 {function}。",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "carousel.previous": {
     "message": "上一张",
     "description": "Carousel previous button"

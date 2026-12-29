@@ -1,5 +1,6 @@
 import VersionWarn from "./version-warning";
 import NoteNPCCallbacks from "./npc-callbacks-note";
+import DeprecatedNPC from "./deprecated-npc";
 
 import VersionWarnID from "./translations/id/version-warning";
 import NoteNPCCallbacksID from "./translations/id/npc-callbacks-note";
@@ -19,6 +20,7 @@ import NoteNPCCallbacksFA from "./translations/fa/npc-callbacks-note";
 const templates = {
   VersionWarn,
   NoteNPCCallbacks,
+  DeprecatedNPC,
   VersionWarnID,
   NoteNPCCallbacksID,
   VersionWarnES,

@@ -401,6 +401,30 @@
     "message": "{name} என்பது {version} பதிப்பில் சேர்க்கப்பட்டது. இது முந்தைய பதிப்புகளில் இயங்காது!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "வழக்கொழிந்தது",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "இந்த function, NPC script-களுக்கான SA-MP include ஆன {include}-இல் இருந்து வந்தது. இது open.mp standard library-இன் பகுதி அல்ல.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "இந்த callback, NPC script-களுக்கான SA-MP include ஆன {include}-இல் இருந்து வந்தது. இது open.mp standard library-இன் பகுதி அல்ல.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "இதற்குப் பதிலாக {replacement} பயன்படுத்தவும்.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "நேரடி மாற்று இல்லை.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "நேரடி மாற்று இல்லை. நீங்கள் {plugin} பயன்படுத்தினால், அதற்குப் பதிலாக {function} அழைக்கவும்.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "{serverName} காத்திருப்புப் பட்டியலில் சேர்க்கப்பட்டது. 48 மணி நேரத்துக்குள் தோன்றாவிட்டால் Discord-இல் எங்களைத் தொடர்புகொள்ளுங்கள்.",
     "description": "Toast message shown after submitting a server to the pending list"

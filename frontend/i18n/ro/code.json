@@ -401,6 +401,30 @@
     "message": "Disponibil din versiunea {version}. Versiunile anterioare nu acceptă acest element. Tip: {name}.",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Învechit",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Această funcție provine din {include}, include-ul SA-MP pentru scripturi NPC. Nu face parte din biblioteca standard open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Acest callback provine din {include}, include-ul SA-MP pentru scripturi NPC. Nu face parte din biblioteca standard open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Folosește în schimb {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Nu există un înlocuitor direct.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Nu există un înlocuitor direct. Dacă folosești {plugin}, apelează în schimb {function}.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "{serverName} a fost adăugat pe lista de așteptare. Dacă nu apare în 48 de ore, contactează-ne pe Discord.",
     "description": "Toast message shown after submitting a server to the pending list"

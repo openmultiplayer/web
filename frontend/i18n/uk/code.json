@@ -457,6 +457,30 @@
     "message": "Цей елемент ({name}) додано у версії {version}, і в попередніх версіях він не працюватиме!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Застаріло",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Ця функція з {include}, інклуда SA-MP для NPC-скриптів. Вона не входить до стандартної бібліотеки open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Цей колбек з {include}, інклуда SA-MP для NPC-скриптів. Він не входить до стандартної бібліотеки open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Натомість використовуйте {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Прямої заміни немає.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Прямої заміни немає. Якщо ви використовуєте {plugin}, натомість викликайте {function}.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "carousel.previous": {
     "message": "Попередній",
     "description": "Carousel previous button"

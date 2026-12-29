@@ -401,6 +401,30 @@
     "message": "این {name} در نسخه {version} اضافه شده و در نسخه‌های قبلی کار نخواهد کرد!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "منسوخ شده",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "این تابع از {include} است، include مربوط به اسکریپت‌های NPC در SA-MP. این تابع بخشی از کتابخانه استاندارد open.mp نیست.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "این کالبک از {include} است، include مربوط به اسکریپت‌های NPC در SA-MP. این کالبک بخشی از کتابخانه استاندارد open.mp نیست.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "به جای آن از {replacement} استفاده کنید.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "جایگزین مستقیمی وجود ندارد.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "جایگزین مستقیمی وجود ندارد. اگر از {plugin} استفاده می‌کنید، به جای آن {function} را فراخوانی کنید.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "{serverName} به فهرست انتظار ما اضافه شد. اگر پس از حداکثر ۴۸ ساعت در دسترس نبود، می‌توانید در Discord با ما تماس بگیرید!",
     "description": "Toast message shown after submitting a server to the pending list"

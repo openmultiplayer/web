@@ -508,6 +508,30 @@
     "message": "{name}นี้ถูกเพิ่มใน {version} และจะไม่ทำงานในเวอร์ชันก่อนหน้า!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "เลิกใช้แล้ว",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "ฟังก์ชันนี้มาจาก {include} ซึ่งเป็น include ของ SA-MP สำหรับสคริปต์ NPC และไม่ได้เป็นส่วนหนึ่งของไลบรารีมาตรฐานของ open.mp",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Callback นี้มาจาก {include} ซึ่งเป็น include ของ SA-MP สำหรับสคริปต์ NPC และไม่ได้เป็นส่วนหนึ่งของไลบรารีมาตรฐานของ open.mp",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "ให้ใช้ {replacement} แทน",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "ไม่มีตัวแทนที่โดยตรง",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "ไม่มีตัวแทนที่โดยตรง หากคุณใช้ {plugin} ให้เรียก {function} แทน",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "carousel.previous": {
     "message": "ก่อนหน้า",
     "description": "Carousel previous button"

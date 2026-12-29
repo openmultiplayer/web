@@ -260,6 +260,30 @@
     "message": "Esta {name} foi adicionada no {version} e não funcionará em versões anteriores!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Obsoleto",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Esta função é do {include}, o include do SA-MP para scripts de NPC. Ela não faz parte da biblioteca padrão do open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Esta callback é do {include}, o include do SA-MP para scripts de NPC. Ela não faz parte da biblioteca padrão do open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Use {replacement} em vez disso.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Não há um substituto direto.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Não há um substituto direto. Se você usa o {plugin}, chame {function} em vez disso.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "uid.page.title": {
     "message": "Gerador de UID",
     "description": "UID generator page title"

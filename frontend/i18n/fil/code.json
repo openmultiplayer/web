@@ -401,6 +401,30 @@
     "message": "Idinagdag ang {name} sa bersyong {version}. Hindi ito gagana sa mga naunang bersyon!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Deprecated",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Ang function na ito ay mula sa {include}, ang include ng SA-MP para sa mga NPC script. Hindi ito bahagi ng standard library ng open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Ang callback na ito ay mula sa {include}, ang include ng SA-MP para sa mga NPC script. Hindi ito bahagi ng standard library ng open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Gamitin na lang ang {replacement}.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Walang direktang kapalit.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Walang direktang kapalit. Kung gumagamit ka ng {plugin}, tawagin na lang ang {function}.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "Nasa listahan na ng naghihintay ang {serverName}. Kung hindi lumitaw sa loob ng 48 oras, kontakin kami sa Discord.",
     "description": "Toast message shown after submitting a server to the pending list"

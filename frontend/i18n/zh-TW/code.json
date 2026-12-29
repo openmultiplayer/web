@@ -401,6 +401,30 @@
     "message": "此{name}於 {version} 版本中新增，在更早的版本中無法使用！",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "已棄用",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "此函式來自 {include}，即 SA-MP 用於 NPC 腳本的 include 檔案。它不屬於 open.mp 標準函式庫。",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "此回呼來自 {include}，即 SA-MP 用於 NPC 腳本的 include 檔案。它不屬於 open.mp 標準函式庫。",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "請改用 {replacement}。",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "沒有直接的替代項。",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "沒有直接的替代項。如果您使用 {plugin}，請改為呼叫 {function}。",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "servers.add.successMessage": {
     "message": "{serverName} 已新增到我們的待審核清單中。如果最多 48 小時後仍未顯示，你可以到 Discord 聯絡我們！",
     "description": "Toast message shown after submitting a server to the pending list"

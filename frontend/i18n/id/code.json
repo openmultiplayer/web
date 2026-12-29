@@ -508,6 +508,30 @@
     "message": "{name} ini ditambahkan di {version} dan tidak akan berfungsi di versi sebelumnya!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Usang",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Fungsi ini berasal dari {include}, include SA-MP untuk skrip NPC. Fungsi ini bukan bagian dari pustaka standar open.mp.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Callback ini berasal dari {include}, include SA-MP untuk skrip NPC. Callback ini bukan bagian dari pustaka standar open.mp.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Gunakan {replacement} sebagai gantinya.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Tidak ada pengganti langsung.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Tidak ada pengganti langsung. Jika Anda memakai {plugin}, panggil {function} sebagai gantinya.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "carousel.previous": {
     "message": "Sebelumnya",
     "description": "Carousel previous button"

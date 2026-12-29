@@ -457,6 +457,30 @@
     "message": "Bu {name} {version} sürümünde eklendi ve önceki sürümlerde çalışmaz!",
     "description": "Warning shown on scripting docs pages for APIs added in a specific server version"
   },
+  "deprecatedNpc.title": {
+    "message": "Kullanımdan kaldırıldı",
+    "description": "Title of the warning on old SA-MP NPC script pages"
+  },
+  "deprecatedNpc.function": {
+    "message": "Bu fonksiyon, SA-MP'nin NPC scriptleri için include dosyası olan {include} içinden gelir. open.mp standart kütüphanesinin parçası değildir.",
+    "description": "Why an old SA-MP NPC script function is deprecated"
+  },
+  "deprecatedNpc.callback": {
+    "message": "Bu callback, SA-MP'nin NPC scriptleri için include dosyası olan {include} içinden gelir. open.mp standart kütüphanesinin parçası değildir.",
+    "description": "Why an old SA-MP NPC script callback is deprecated"
+  },
+  "deprecatedNpc.replacement": {
+    "message": "Bunun yerine {replacement} kullanın.",
+    "description": "Points to the open.mp equivalent of an old NPC function or callback"
+  },
+  "deprecatedNpc.none": {
+    "message": "Doğrudan bir karşılığı yoktur.",
+    "description": "Shown when an old NPC function or callback has no open.mp equivalent"
+  },
+  "deprecatedNpc.command": {
+    "message": "Doğrudan bir karşılığı yoktur. {plugin} kullanıyorsanız bunun yerine {function} çağırın.",
+    "description": "Replacement hint for the old SendCommand NPC function"
+  },
   "carousel.previous": {
     "message": "Önceki",
     "description": "Carousel previous button"
