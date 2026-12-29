@@ -93,6 +93,7 @@ public CheckNPCEnteringVehicle(playerid)
 - [NPC_EnterVehicle](NPC_EnterVehicle): 使 NPC 进入载具
 - [NPC_GetVehicle](NPC_GetVehicle): 获取 NPC 当前载具
 - [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): 检查 NPC 是否正在进入载具
+- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): 获取 NPC 正在进入的载具 ID
 - [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): 获取正在进入的载具座位
 
 ## 相关回调

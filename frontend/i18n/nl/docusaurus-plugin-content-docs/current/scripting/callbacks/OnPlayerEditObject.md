@@ -97,6 +97,8 @@ Bij gebruik van `EDIT_RESPONSE_UPDATE` wordt deze callback niet aangeroepen bij 
 - [CreateObject](../functions/CreateObject): Maak een object.
 - [DestroyObject](../functions/DestroyObject): Vernietig een object.
 - [MoveObject](../functions/MoveObject): Verplaats een object.
+- [EditObject](../functions/EditObject): Bewerk een object.
+- [EditPlayerObject](../functions/EditPlayerObject): Bewerk een player-object.
 
 ## Gerelateerde Resources
 

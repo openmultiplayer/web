@@ -57,3 +57,4 @@ Kameru možete pomicati tijekom uređivanja pritiskom i držanjem **razmaknice**
 - [EditAttachedObject](EditAttachedObject): Uredi prikvačeni objekat.
 - [SelectObject](SelectObject): odaberi objekat.
 - [CancelEdit](CancelEdit): Prekini uređivanje objekta.
+- [EditObject](EditObject): Uredi objekat.

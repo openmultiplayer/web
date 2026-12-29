@@ -42,5 +42,6 @@ Some vehicles have only a primary color and some can not have the color changed 
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
+- [GetVehicleColours](GetVehicleColours): Gets the vehicle colours.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Change the paintjob on a vehicle.
 - [OnVehicleRespray](../callbacks/OnVehicleRespray): Called when a vehicle is resprayed.

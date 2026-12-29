@@ -42,5 +42,6 @@ Neka vozilo imaju samo primarnu boju i nekim vozilima se boje ne mogu promjeniti
 
 ## Srodne Funkcije
 
+- [GetVehicleColours](GetVehicleColours): Dohvati boje vozila.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Promjena paintjob-a na vozilu.
 - [OnVehicleRespray](../callbacks/OnVehicleRespray): Poziva se kada je vozilo preprskano.

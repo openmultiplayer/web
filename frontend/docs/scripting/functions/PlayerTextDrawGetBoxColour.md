@@ -43,6 +43,7 @@ public OnPlayerConnect(playerid)
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): Create a player-textdraw.
 - [PlayerTextDrawDestroy](PlayerTextDrawDestroy): Destroy a player-textdraw.
 - [PlayerTextDrawBoxColour](PlayerTextDrawBoxColour): Set the colour of a player-textdraw's box.
+- [PlayerTextDrawColour](PlayerTextDrawColour): Set the colour of the text in a player-textdraw.
 - [PlayerTextDrawBackgroundColour](PlayerTextDrawBackgroundColour): Set the background colour of a player-textdraw.
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): Set the alignment of a player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): Set the font of a player-textdraw.

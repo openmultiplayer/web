@@ -40,3 +40,5 @@ else
 
 - [SetVehicleParamsSirenState](SetVehicleParamsSirenState): روشن یا خاموش کردن آژیر ماشین.
 - [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): روشن یا خاموش کردن آژیر ماشین.
+- [GetVehicleSirenState](GetVehicleSirenState): وضعیت آژیر وسیله نقلیه رو بدست میاره.
+- [GetPlayerSirenState](GetPlayerSirenState): وضعیت آژیر وسیله نقلیه بازیکن رو بدست میاره.

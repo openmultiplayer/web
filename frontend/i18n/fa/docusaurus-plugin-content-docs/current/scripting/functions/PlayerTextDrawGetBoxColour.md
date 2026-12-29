@@ -43,6 +43,7 @@ public OnPlayerConnect(playerid)
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): ساخت یک player-textdraw.
 - [PlayerTextDrawDestroy](PlayerTextDrawDestroy): پاک کردن یک player-textdraw.
 - [PlayerTextDrawBoxColour](PlayerTextDrawBoxColour): تنظیم رنگ جعبه player-textdraw.
+- [PlayerTextDrawColour](PlayerTextDrawColour): تنظیم رنگ متن در یک textdraw بازیکن.
 - [PlayerTextDrawBackgroundColour](PlayerTextDrawBackgroundColour): تنظیم رنگ background یک player-textdraw.
 - [PlayerTextDrawAlignment](PlayerTextDrawAlignment): تنظیم alignment یک player-textdraw.
 - [PlayerTextDrawFont](PlayerTextDrawFont): تنظیم فونت یک player-textdraw.

@@ -60,3 +60,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): یک شی‌ء متصل شده را ویرایش می‌کند.
 - [BeginObjectSelecting](BeginObjectSelecting): یک شی‌ء را انتخاب می‌کند.
 - [EndObjectEditing](EndObjectEditing): ویرایش یک شی‌ء را لغو می‌کند.
+- [BeginObjectEditing](BeginObjectEditing): ویرایش یک آبجکت.

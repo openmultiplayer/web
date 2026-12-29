@@ -42,6 +42,7 @@ Alguns veículos apenas possuem uma cor primária e outros não podem ter a cor 
 
 ## Funções Relacionadas
 
+- [GetVehicleColours](GetVehicleColours): Obtém as cores do veículo.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Mude o paintjob de um veículo.
 
 ## Callbacks Relacionadas

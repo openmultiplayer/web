@@ -60,3 +60,4 @@ You can move the camera while editing by pressing and holding the **spacebar** (
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [BeginObjectSelecting](BeginObjectSelecting): Select an object.
 - [EndObjectEditing](EndObjectEditing): Cancel the edition of an object.
+- [BeginObjectEditing](BeginObjectEditing): Edit an object.

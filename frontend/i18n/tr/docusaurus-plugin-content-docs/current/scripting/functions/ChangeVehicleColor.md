@@ -42,6 +42,7 @@ Bazı araçlar tek renge sahiptir bu yüzden ikincil rengi olmadığı için de�
 
 ## Bağlantılı Fonksiyonlar
 
+- [GetVehicleColours](GetVehicleColours): Aracın renklerini alır.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Aracın kaplamasını değiştirme.
 
 ## Bağlantılı Geri Çağırmalar

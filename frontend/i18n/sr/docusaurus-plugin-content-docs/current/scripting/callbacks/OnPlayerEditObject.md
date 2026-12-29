@@ -100,6 +100,8 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 - [CreateObject](../functions/CreateObject): Креирај објекат.
 - [DestroyObject](../functions/DestroyObject): Уништи објекат.
 - [MoveObject](../functions/MoveObject): Помери објекат.
+- [EditObject](../functions/EditObject): Едитуј објекат.
+- [EditPlayerObject](../functions/EditPlayerObject): Едитуј играчев објекат.
 
 ## Повезани ресурси
 

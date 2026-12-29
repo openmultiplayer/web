@@ -100,6 +100,8 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 - [CreateObject](../functions/CreateObject): ایجاد یک آبجکت.
 - [DestroyObject](../functions/DestroyObject): حذف یک آبجکت.
 - [MoveObject](../functions/MoveObject): حرکت دادن یک آبجکت.
+- [EditObject](../functions/EditObject): ویرایش یک آبجکت.
+- [EditPlayerObject](../functions/EditPlayerObject): ویرایش یک player-object.
 
 ## منابع مرتبط
 

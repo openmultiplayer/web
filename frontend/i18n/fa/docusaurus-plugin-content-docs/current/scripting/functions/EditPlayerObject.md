@@ -57,3 +57,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): ویرایش آبجکت چسبانده شده.
 - [SelectObject](SelectObject): انتخاب یک آبجکت.
 - [CancelEdit](CancelEdit): لغو ویرایش یک آبجکت.
+- [EditObject](EditObject): ویرایش یک آبجکت.

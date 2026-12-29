@@ -40,3 +40,5 @@ else
 
 - [SetVehicleParamsSirenState](SetVehicleParamsSirenState): Liga ou desliga a sirene de um veículo.
 - [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): Liga ou desliga a sirene de um veículo.
+- [GetVehicleSirenState](GetVehicleSirenState): Obtém o estado da sirene do veículo.
+- [GetPlayerSirenState](GetPlayerSirenState): Obtém o estado da sirene do veículo do jogador.

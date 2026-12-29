@@ -60,3 +60,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
 - [BeginObjectSelecting](BeginObjectSelecting): 选择物体
 - [EndObjectEditing](EndObjectEditing): 取消物体编辑
+- [BeginObjectEditing](BeginObjectEditing): 编辑物体

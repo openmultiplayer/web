@@ -66,6 +66,7 @@ Durante a edição, você pode mover a câmera mantendo pressionada a **barra de
 - [EditAttachedObject](EditAttachedObject): Edita objetos anexados ao jogador
 - [SelectObject](SelectObject): Permite selecionar objetos no mundo
 - [CancelEdit](CancelEdit): Cancela o modo de edição atual
+- [EditObject](EditObject): Edita um objeto.
 
 ## Callbacks Relacionadas
 
