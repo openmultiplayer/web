@@ -41,7 +41,7 @@
   font-weight: 600;
 }
 
-/* Hero: the map lives here and only here, fading out into the page. */
+/* Hero: the map, fading out into the page (.omp-backdrop in ui.css does the same elsewhere). */
 .hero {
   position: relative;
 }

@@ -785,7 +785,7 @@ const ServerInfoPage = ({ ip, from }: { ip: string; from?: string }) => {
     <Layout title={title} description={description}>
       <div className="server-page">
       {data && <ServerBackdrop data={data} />}
-      <Page>
+      <Page backdrop={false}>
         <div className="server-nav">
           <BackLink to={from === "partners" ? "/partners" : "/servers"} />
           <ServerNav ip={ip} from={from} />

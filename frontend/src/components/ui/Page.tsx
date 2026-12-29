@@ -6,12 +6,16 @@ import React, { type ReactNode } from "react";
 export const Page = ({
   children,
   narrow = false,
+  backdrop = true,
 }: {
   children: ReactNode;
   narrow?: boolean;
-}): React.ReactElement => (
-  <main className={clsx("omp-page", narrow && "omp-page--narrow")}>{children}</main>
-);
+  /** The map fading out behind the top; off for pages with a backdrop of their own */
+  backdrop?: boolean;
+}): React.ReactElement => {
+  const main = <main className={clsx("omp-page", narrow && "omp-page--narrow")}>{children}</main>;
+  return backdrop ? <div className="omp-backdrop">{main}</div> : main;
+};
 
 export const PageHeader = ({
   title,

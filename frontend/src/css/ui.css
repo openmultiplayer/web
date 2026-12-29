@@ -13,6 +13,27 @@
   max-width: 60rem;
 }
 
+/* The homepage hero's map, fading out behind the top of the page */
+.omp-backdrop {
+  position: relative;
+}
+
+.omp-backdrop::before {
+  position: absolute;
+  height: 34rem;
+  max-height: 100%;
+  background: url(/images/assets/map.png) center 30% / cover no-repeat;
+  content: "";
+  inset: 0 0 auto;
+  -webkit-mask-image: linear-gradient(#000 40%, transparent);
+  mask-image: linear-gradient(#000 40%, transparent);
+  pointer-events: none;
+}
+
+.omp-backdrop > * {
+  position: relative;
+}
+
 .omp-page-head {
   display: flex;
   flex-wrap: wrap;
