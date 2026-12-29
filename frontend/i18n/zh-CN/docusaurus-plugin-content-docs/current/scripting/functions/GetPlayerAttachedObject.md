@@ -31,7 +31,7 @@ tags: ["player", "object", "attachment"]
 
 ## 返回值
 
-总是返回 true。
+总是返回 **true**。
 
 ## 示例代码
 

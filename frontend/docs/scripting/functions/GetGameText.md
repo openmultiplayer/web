@@ -22,9 +22,9 @@ Returns all the information on the given game text style.
 
 ## Returns
 
-true - The function was executed successfully.
+**true** - The function was executed successfully.
 
-false - The function failed to execute. This means the player specified does not exist or the style is invalid.
+**false** - The function failed to execute. This means the player specified does not exist or the style is invalid.
 
 ## Examples
 

@@ -24,7 +24,7 @@ Get the contents of field with specified name.
 
 ## Returns
 
-Returns 1 if result set handle is valid and the column is available, otherwise 0.
+Returns **1** if result set handle is valid and the column is available, otherwise **0**.
 
 ## Examples
 

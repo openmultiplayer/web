@@ -17,7 +17,7 @@ Checks if a nick name is valid.
 
 ## Returns
 
-Returns true if the nick name is valid, otherwise false.
+Returns **true** if the nick name is valid, otherwise **false**.
 
 ## Examples
 

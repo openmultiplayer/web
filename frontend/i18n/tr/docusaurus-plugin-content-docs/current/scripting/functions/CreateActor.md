@@ -21,9 +21,9 @@ Statik 'aktör' oluşturun. Aktörler NPC'lere benzer, ancak işlevleri sınırl
 
 ## Çalışınca Vereceği Sonuçlar
 
-1: Aktör başarıyla oluşturuldu. (ID 0'dan başlar).
+**1**: Aktör başarıyla oluşturuldu. (ID 0'dan başlar).
 
-0: Aktör oluşturulamadı. (Eğer aktör limitine (1000) ulaşılırsa)
+**0**: Aktör oluşturulamadı. (Eğer aktör limitine (1000) ulaşılırsa)
 
 ## Örnekler
 

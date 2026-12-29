@@ -18,7 +18,7 @@ Dobiva sadržaj polja kao string s navedenim imenom polja.
 
 ## Returns
 
-Vraća 1 ako je upravitelj skupa rezultata važeći i stupac dostupan, inače 0.
+Vraća **1** ako je upravitelj skupa rezultata važeći i stupac dostupan, inače **0**.
 
 ## Primjeri
 

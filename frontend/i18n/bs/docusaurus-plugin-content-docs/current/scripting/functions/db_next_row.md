@@ -15,7 +15,7 @@ Premješta se na sljedeći red skupa rezultata dodijeljen s [db_query](db_query)
 
 ## Returns
 
-Vraća 1 ako je upravitelj skupa rezultata važeći, a zadnji redak još nije postignut, inače 0.
+Vraća **1** ako je upravitelj skupa rezultata važeći, a zadnji redak još nije postignut, inače **0**.
 
 ## Primjeri
 

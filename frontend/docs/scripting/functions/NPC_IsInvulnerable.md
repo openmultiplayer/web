@@ -17,7 +17,7 @@ Checks if an NPC is invulnerable to damage.
 
 ## Returns
 
-Returns true if the NPC is invulnerable, false otherwise.
+Returns **true** if the NPC is invulnerable, **false** otherwise.
 
 ## Examples
 

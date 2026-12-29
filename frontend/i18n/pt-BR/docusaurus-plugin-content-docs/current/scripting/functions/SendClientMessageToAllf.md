@@ -28,7 +28,7 @@ Exibe uma mensagem formatada no chat para todos os jogadores. Este é um equival
 
 ## Retornos
 
-Esta função sempre retorna true (1).
+Esta função sempre retorna **true (1)**.
 
 ## Exemplos
 

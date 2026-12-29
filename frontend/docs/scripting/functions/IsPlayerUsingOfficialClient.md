@@ -17,7 +17,7 @@ Check if the player is using the official SA-MP client.
 
 ## Returns
 
-Returns 1 if the player is using the official client, otherwise 0.
+Returns **1** if the player is using the official client, otherwise **0**.
 
 ## Examples
 

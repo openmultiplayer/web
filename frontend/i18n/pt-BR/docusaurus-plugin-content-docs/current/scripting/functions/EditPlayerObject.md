@@ -16,9 +16,9 @@ Permite que um jogador edite um objeto criado para ele (objeto de jogador) ajust
 
 ## Retornos
 
-**1**: A função foi executada com sucesso.
+`1`: A função foi executada com sucesso.
 
-**0**: A função falhou ao executar (jogador ou objeto inválido).
+`0`: A função falhou ao executar (jogador ou objeto inválido).
 
 ## Exemplos
 

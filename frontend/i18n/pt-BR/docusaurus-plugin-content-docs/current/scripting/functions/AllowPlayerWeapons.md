@@ -18,7 +18,7 @@ Ativar/Desativar armas para um jogador.
 
 ## Retorno
 
-Esta função sempre retorna true.
+Esta função sempre retorna **true**.
 
 ## Exemplos
 

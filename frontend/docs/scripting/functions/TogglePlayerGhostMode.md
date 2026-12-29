@@ -19,7 +19,7 @@ Ghost mode disables the collision between player models.
 
 ## Returns
 
-This function always returns true.
+This function always returns **true**.
 
 ## Examples
 

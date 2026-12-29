@@ -18,7 +18,7 @@ Verifica se um NPC é invulnerável a danos.
 
 ## Retornos
 
-Retorna true se NPC for invulnerável, false caso contrário.
+Retorna **true** se NPC for invulnerável, **false** caso contrário.
 
 ## Exemplos
 

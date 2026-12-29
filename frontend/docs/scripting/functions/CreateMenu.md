@@ -21,7 +21,7 @@ Creates a menu.
 
 ## Returns
 
-The ID of the new menu or **-1** on failure.
+The ID of the new menu or -1 on failure.
 
 ## Examples
 

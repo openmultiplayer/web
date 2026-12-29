@@ -17,7 +17,7 @@ Checks if the player special action is cuffed.
 
 ## Returns
 
-Returns true if the player is cuffed, otherwise false.
+Returns **true** if the player is cuffed, otherwise **false**.
 
 ## Examples
 

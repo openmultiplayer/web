@@ -15,7 +15,7 @@ A função avança para a próxima linha do resultado obtido com [db_query](db_q
 
 ## retorno
 
-Retorna 1 se o handle do resultado for válido e ainda não for a última linha. Retorna 0 caso contrário.
+Retorna **1** se o handle do resultado for válido e ainda não for a última linha. Retorna **0** caso contrário.
 
 ## exemplo
 

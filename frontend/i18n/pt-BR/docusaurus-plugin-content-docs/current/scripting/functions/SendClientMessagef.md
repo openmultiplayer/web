@@ -29,9 +29,9 @@ Esta função envia uma mensagem formatada para um jogador específico com uma c
 
 ## Retornos
 
-1: A função foi executada com sucesso. O sucesso é relatado quando a string tem mais de 144 caracteres, mas a mensagem não será enviada.
+**1**: A função foi executada com sucesso. O sucesso é relatado quando a string tem mais de 144 caracteres, mas a mensagem não será enviada.
 
-0: A função não foi executada. O jogador não está conectado.
+**0**: A função não foi executada. O jogador não está conectado.
 
 ## Especificadores de formato
 

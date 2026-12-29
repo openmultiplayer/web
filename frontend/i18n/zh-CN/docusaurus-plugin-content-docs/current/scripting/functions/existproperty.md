@@ -17,7 +17,7 @@ tags: ["core", "property"]
 
 ## 返回值
 
-如果属性存在返回 true，否则返回 false。
+如果属性存在返回 **true**，否则返回 **false**。
 
 ## 示例
 

@@ -15,7 +15,7 @@ Uništava navedeni meni.
 
 ## Returns
 
-Tačno ukoliko je uspješno uništen, u protivnom netačno
+**true** ukoliko je uspješno uništen, u protivnom **false**
 
 ## Primjeri
 

@@ -18,7 +18,7 @@ Vraća ime polja u navedenom indeksu.
 
 ## Returns
 
-Vraća 1 ako je upravitelj skupa rezultata važeći i stupac dostupan, inače 0.
+Vraća **1** ako je upravitelj skupa rezultata važeći i stupac dostupan, inače **0**.
 
 ## Primjeri
 

@@ -32,7 +32,7 @@ Obtém os dados do objeto de anexo do jogador por índice.
 
 ## Retornos
 
-Sempre retorna true.
+Sempre retorna **true**.
 
 ## Exemplos
 

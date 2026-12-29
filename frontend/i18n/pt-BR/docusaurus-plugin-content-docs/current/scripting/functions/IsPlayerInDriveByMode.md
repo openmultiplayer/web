@@ -18,7 +18,7 @@ Verifique se o jogador está no modo driveby.
 
 ## Retornos
 
-Retorna true se o jogador estiver no modo driveby, caso contrário, false.
+Retorna **true** se o jogador estiver no modo driveby, caso contrário, **false**.
 
 ## Exemplos
 

@@ -19,9 +19,9 @@ Sets the delay between loading main scripts, in seconds.
 
 ## Return Values
 
-1 - Function executed successfully.
+**1** - Function executed successfully.
 
-0 - Function failed to execute. This means that the specified seconds should not be less than 1.
+**0** - Function failed to execute. This means that the specified seconds should not be less than 1.
 
 ## Examples
 

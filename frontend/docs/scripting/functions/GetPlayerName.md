@@ -17,9 +17,7 @@ Get a player's name.
 
 ## Return Values
 
-Returns the length of the player's name.
-
-**0** if player specified doesn't exist.
+Returns the length of the player's name. 0 if player specified doesn't exist.
 
 The player's name is stored in the specified array.
 

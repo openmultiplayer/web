@@ -19,7 +19,7 @@ Get the x/y screen position of the menu.
 
 ## Returns
 
-This function always returns true.
+This function always returns **true**.
 
 ## Examples
 

@@ -19,7 +19,7 @@ Adicionar uma regra do servidor.
 
 ## Retorno
 
-Retorna true se a função foi executada com sucesso, caso contrário false.
+Retorna **true** se a função foi executada com sucesso, caso contrário **false**.
 
 ## Exemplos
 

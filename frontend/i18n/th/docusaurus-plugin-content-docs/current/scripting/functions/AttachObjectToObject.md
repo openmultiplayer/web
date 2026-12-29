@@ -29,9 +29,9 @@ You can use this function to attach objects to other objects. The objects will f
 
 ## ส่งคืน
 
-**1**: The function executed successfully.
+`1`: The function executed successfully.
 
-**0**: The function failed to execute. This means the first object (objectid) does not exist.
+`0`: The function failed to execute. This means the first object (objectid) does not exist.
 
 ## ตัวอย่าง
 

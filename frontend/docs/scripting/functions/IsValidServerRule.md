@@ -17,7 +17,7 @@ Checks if the given server rule is valid.
 
 ## Returns
 
-Returns true if the server rule is valid, otherwise false.
+Returns **true** if the server rule is valid, otherwise **false**.
 
 ## Examples
 

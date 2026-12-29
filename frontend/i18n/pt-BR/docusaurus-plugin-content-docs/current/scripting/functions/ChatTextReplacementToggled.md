@@ -13,9 +13,9 @@ Verifica se a filtragem de entrada do chat está habilitada ou desabilitada.
 
 ## Retorno
 
-true: Habilitado.
+**true**: Habilitado.
 
-false: Desabilitado.
+**false**: Desabilitado.
 
 ## Exemplos
 

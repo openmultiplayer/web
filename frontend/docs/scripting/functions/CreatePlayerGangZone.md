@@ -21,7 +21,7 @@ Create player gangzone. This can be used as a way around the global gangzone lim
 
 ## Returns
 
-The ID of the created player gangzone, returns **-1** if not created
+The ID of the created player gangzone, returns -1 if not created
 
 ## Examples
 

@@ -16,9 +16,9 @@ Esta função retorna o ID de uma função pública pelo seu nome.
 
 ## Retornos
 
-O ID da função (IDs começa em **0**).
+O ID da função (IDs começa em 0).
 
-**-1** se a função não existir.
+-1 se a função não existir.
 
 ## Exemplos
 

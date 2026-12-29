@@ -19,9 +19,9 @@ Alterna a colisão da câmera do objeto do jogador.
 
 ## Retornos
 
-1: A função foi executada com sucesso.
+`1`: A função foi executada com sucesso.
 
-0: A função não foi executada. O objeto especificado não existe.
+`0`: A função não foi executada. O objeto especificado não existe.
 
 ## Exemplos
 

@@ -23,9 +23,9 @@ You can use this function to attach objects to other objects. The objects will f
 
 ## Returns
 
-**true** - The function executed successfully.
+`true` - The function executed successfully.
 
-**false** - The function failed to execute. This means the first object (objectid) does not exist.
+`false` - The function failed to execute. This means the first object (objectid) does not exist.
 
 ## Examples
 

@@ -24,7 +24,7 @@ Get the content of a field from [db_query](db_query).
 
 ## Returns
 
-Returns 1 if result set handle is valid and the column is available, otherwise 0.
+Returns **1** if result set handle is valid and the column is available, otherwise **0**.
 
 ## Example
 

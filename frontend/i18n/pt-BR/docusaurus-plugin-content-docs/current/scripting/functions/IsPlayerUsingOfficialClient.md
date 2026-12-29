@@ -18,7 +18,7 @@ Verifique se o jogador está usando o cliente oficial SA-MP.
 
 ## Retornos
 
-Retorna 1 se o jogador estiver usando o cliente oficial, caso contrário, 0.
+Retorna **1** se o jogador estiver usando o cliente oficial, caso contrário, **0**.
 
 ## Exemplos
 

@@ -18,7 +18,7 @@ Retorna o nome de um campo em um índice específico.
 
 ## Retorno
 
-Retorna 1 se o handle do conjunto de resultados é válido, caso contrário 0.
+Retorna **1** se o handle do conjunto de resultados é válido, caso contrário **0**.
 
 ## Exemplos
 

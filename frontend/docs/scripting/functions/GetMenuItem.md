@@ -21,7 +21,7 @@ Get the text in the specified cell - addressed by column and row.
 
 ## Returns
 
-This function always returns true.
+This function always returns **true**.
 
 ## Examples
 

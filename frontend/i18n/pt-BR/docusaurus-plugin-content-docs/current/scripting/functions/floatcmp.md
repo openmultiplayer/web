@@ -17,7 +17,7 @@ floatcmp pode ser usado para comparar valores float entre si, para validar a com
 
 ## Retornos
 
-**0** se o valor corresponder, **1** se o primeiro valor for maior e **-1** se o segundo valor for maior.
+0 se o valor corresponder, 1 se o primeiro valor for maior e -1 se o segundo valor for maior.
 
 ## Exemplos
 

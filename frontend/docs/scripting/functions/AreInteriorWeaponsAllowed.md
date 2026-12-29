@@ -13,9 +13,9 @@ Can weapons be used in interiors?
 
 ## Returns
 
-true: Allowed.
+**true**: Allowed.
 
-false: Not allowed.
+**false**: Not allowed.
 
 ## Examples
 

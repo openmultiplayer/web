@@ -13,9 +13,9 @@ Checks if the RCON admins allowed to teleport by right-clicking on the map.
 
 ## Returns
 
-true: Allowed.
+**true**: Allowed.
 
-false: Not allowed.
+**false**: Not allowed.
 
 ## Examples
 

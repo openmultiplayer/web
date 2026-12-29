@@ -17,7 +17,7 @@ Check if the player is in driveby mode.
 
 ## Returns
 
-Returns true if the player is in driveby mode, otherwise false.
+Returns **true** if the player is in driveby mode, otherwise **false**.
 
 ## Examples
 

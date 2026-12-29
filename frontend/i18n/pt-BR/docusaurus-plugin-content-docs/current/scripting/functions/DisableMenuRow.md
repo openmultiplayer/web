@@ -16,7 +16,7 @@ Desativa uma linha específica num menu **para todos os jogadores**. A linha fic
 
 ## Retornos
 
-Esta função sempre retorna **1**, mesmo quando falha.
+Esta função sempre retorna 1, mesmo quando falha.
 
 - Se uma linha inválida for especificada, nada acontece
 

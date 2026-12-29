@@ -15,7 +15,7 @@ tags: ["menu"]
 
 ## 返回值
 
-**true** 销毁成功返回 true，否则返回 false
+销毁成功返回 **true**，否则返回 **false**
 
 ## 示例
 

@@ -27,7 +27,7 @@ Displays a formatted message in chat to all players. This is a multi-player equi
 
 ## Returns
 
-This function always returns true (1).
+This function always returns **true (1)**.
 
 ## Examples
 

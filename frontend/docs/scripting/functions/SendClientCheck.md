@@ -19,9 +19,9 @@ Perform a memory check on the client.
 
 ## Returns
 
-1: The function was executed successfully.
+**1**: The function was executed successfully.
 
-0: The function failed to execute. The player is not connected.
+**0**: The function failed to execute. The player is not connected.
 
 ## Examples
 

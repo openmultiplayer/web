@@ -21,7 +21,7 @@ Cria uma gangzone de jogador. Isso pode ser usado como uma alternativa ao limite
 
 ## Retorno
 
-O ID da gangzone de jogador criada, retorna **-1** se não foi criada
+O ID da gangzone de jogador criada, retorna -1 se não foi criada
 
 ## Exemplos
 

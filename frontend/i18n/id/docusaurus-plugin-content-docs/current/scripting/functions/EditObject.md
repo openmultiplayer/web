@@ -16,9 +16,9 @@ Memungkinkan Player untuk mengedit object (posisi dan rotasi) menggunakan mouse 
 
 ## Returns
 
-**1**: Function berhasil dijalankan. Sukses akan di laporkan ketika Object tidak di tentukan, Tetapi tidak akan terjadi apa-apa.
+`1`: Function berhasil dijalankan. Sukses akan di laporkan ketika Object tidak di tentukan, Tetapi tidak akan terjadi apa-apa.
 
-**0**: Function gagal di jalankan. Karena pemain tidak terhubung.
+`0`: Function gagal di jalankan. Karena pemain tidak terhubung.
 
 ## Contoh
 

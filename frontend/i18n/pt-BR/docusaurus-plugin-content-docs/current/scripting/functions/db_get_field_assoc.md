@@ -18,7 +18,7 @@ Obtém o conteúdo do campo com nome especificado.
 
 ## Retorno
 
-Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário 0.
+Retorna **1** se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário **0**.
 
 ## Exemplos
 

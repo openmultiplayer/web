@@ -22,9 +22,9 @@ Uključuje/isključuje sudar kamere predmeta igrača.
 
 ## Returns
 
-1: Funkcija uspješno izvršena.
+`1`: Funkcija uspješno izvršena.
 
-0: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
+`0`: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
 
 ## Primjeri
 

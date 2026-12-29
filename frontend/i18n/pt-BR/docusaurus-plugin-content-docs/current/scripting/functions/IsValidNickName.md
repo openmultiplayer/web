@@ -18,7 +18,7 @@ Verifica se um apelido é válido.
 
 ## Retornos
 
-Retorna true se o apelido for válido, caso contrário, false.
+Retorna **true** se o apelido for válido, caso contrário, **false**.
 
 ## Exemplos
 

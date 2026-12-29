@@ -21,7 +21,7 @@ The function moves to the next row of the result set allocated with [db_query](d
 
 ## Returns
 
-Returns 1 if result set handle is valid and the last row is not reached yet, otherwise 0.
+Returns **1** if result set handle is valid and the last row is not reached yet, otherwise **0**.
 
 ## Examples
 

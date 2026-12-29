@@ -15,7 +15,7 @@ Oslobađa memoriju rezultata dodijeljenu iz [db_query](db_query).
 
 ## Returns
 
-Returna/vraća 1 ako je obrada skupa rezultata važeća, u suprotnom 0.
+Returna/vraća **1** ako je obrada skupa rezultata važeća, u suprotnom **0**.
 
 ## Primjeri
 

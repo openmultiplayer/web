@@ -20,9 +20,9 @@ Define o atraso entre o carregamento dos scripts principais, em segundos.
 
 ## Valores de retorno
 
-1 - Função executada com sucesso.
+**1** - Função executada com sucesso.
 
-0 - A função não foi executada. Isso significa que os segundos especificados não devem ser inferiores a 1.
+**0** - A função não foi executada. Isso significa que os segundos especificados não devem ser inferiores a 1.
 
 ## Exemplos
 

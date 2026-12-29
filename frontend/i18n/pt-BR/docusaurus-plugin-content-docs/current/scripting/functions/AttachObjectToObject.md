@@ -23,9 +23,9 @@ Você pode usar esta função para anexar objetos a outros objetos. Os objetos s
 
 ## Retorno
 
-**true** - A função foi executada com sucesso.
+`true` - A função foi executada com sucesso.
 
-**false** - A função falhou ao executar. Isso significa que o primeiro objeto (objectid) não existe.
+`false` - A função falhou ao executar. Isso significa que o primeiro objeto (objectid) não existe.
 
 ## Exemplos
 

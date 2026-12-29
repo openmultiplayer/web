@@ -13,9 +13,9 @@ tags: ["weapon", "interior"]
 
 ## 返回值
 
-true：允许使用武器
+**true**：允许使用武器
 
-false：禁止使用武器
+**false**：禁止使用武器
 
 ## 示例
 

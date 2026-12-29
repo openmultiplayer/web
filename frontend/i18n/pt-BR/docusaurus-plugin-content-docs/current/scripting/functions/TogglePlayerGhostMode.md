@@ -20,7 +20,7 @@ O modo fantasma desativa a colisão entre modelos de jogadores.
 
 ## Retornos
 
-Esta função sempre retorna true.
+Esta função sempre retorna **true**.
 
 ## Exemplos
 

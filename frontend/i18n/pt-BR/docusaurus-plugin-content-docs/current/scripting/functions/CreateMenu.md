@@ -21,7 +21,7 @@ Cria um menu.
 
 ## Retorno
 
-O ID do novo menu ou **-1** em caso de falha.
+O ID do novo menu ou -1 em caso de falha.
 
 ## Exemplos
 

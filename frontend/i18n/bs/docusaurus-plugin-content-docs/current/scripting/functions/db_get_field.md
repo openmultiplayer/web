@@ -18,7 +18,7 @@ Preuzmite sadržaj polja iz [db_query](db_query).
 
 ## Returns
 
-Vraća 1 ako je upravitelj skupa rezultata važeći i stupac dostupan, inače 0.
+Vraća **1** ako je upravitelj skupa rezultata važeći i stupac dostupan, inače **0**.
 
 ## Example
 

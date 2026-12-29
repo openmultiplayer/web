@@ -13,9 +13,9 @@ Checks if the chat input filtering is enabled or disabled.
 
 ## Returns
 
-true: Enable.
+**true**: Enable.
 
-false: Disable.
+**false**: Disable.
 
 ## Examples
 
