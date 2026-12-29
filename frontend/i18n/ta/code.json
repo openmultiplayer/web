@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "நூலகம்:"
   },
-  "animations.selectLibrary": {
-    "message": "ஒரு நூலகத்தைத் தேர்ந்தெடுக்கவும்…"
-  },
-  "animations.animation": {
-    "message": "அசைவூட்டம்:"
-  },
-  "animations.selectAnimation": {
-    "message": "ஓர் அசைவூட்டத்தைத் தேர்ந்தெடுக்கவும்…"
-  },
   "animations.index": {
     "message": "குறியெண்:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "வினாடிகள்"
   },
-  "animations.description": {
-    "message": "விளக்கம்:"
-  },
   "animations.notes": {
     "message": "குறிப்புகள்:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "பயன்பாட்டு எடுத்துக்காட்டுகள்:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "முன்னோட்டத்தைக் காண மேலுள்ள பட்டியலிலிருந்து ஓர் அசைவூட்டத்தைத் தேர்ந்தெடுக்கவும்."
-  },
-  "animations.browsePrompt": {
-    "message": "கிடைக்கும் அனைத்து அசைவூட்டங்களையும் உலாவி முன்னோட்டம் பார்க்கவும்."
-  },
-  "animations.usedByFunctions": {
-    "message": "இவற்றை ApplyAnimation/ApplyActorAnimation செயல்பாடுகள் பயன்படுத்துகின்றன."
   },
   "loadingBanner.followingTrain": {
     "message": "அந்தச் சனியன் பிடித்த ரயிலைத் துரத்துகிறது…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "காணொளி கிடைக்கவில்லை",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// வீரர்களுக்கு",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// கதாபாத்திரங்களுக்கு",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "San Andreas Multiplayer உடன் முழுப் பின்னோக்கி இணக்கமுள்ள Grand Theft Auto: San Andreas பல்வீரர் மோட்",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "SA-MP 0.3.7 RC3-இல் சேர்க்கப்பட்டது; பழைய கிளையன்ட்களில் இல்லை",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "நூலகம், பெயர், விளக்கம் அல்லது குறியீட்டெண் மூலம் தேடுக",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{total} அனிமேஷன்களில் {shown}",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "எதுவும் பொருந்தவில்லை. வேறு சொற்களை முயலவும் அல்லது எல்லா வகைகளையும் காட்டவும்.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

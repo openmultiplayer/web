@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Biblioteka:"
   },
-  "animations.selectLibrary": {
-    "message": "Odaberi biblioteku…"
-  },
-  "animations.animation": {
-    "message": "Animacija:"
-  },
-  "animations.selectAnimation": {
-    "message": "Odaberi animaciju…"
-  },
   "animations.index": {
     "message": "Indeks:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "sek."
   },
-  "animations.description": {
-    "message": "Opis:"
-  },
   "animations.notes": {
     "message": "Napomene:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Primjeri upotrebe:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Odaberi animaciju iz menija iznad da je pregledaš."
-  },
-  "animations.browsePrompt": {
-    "message": "Pregledaj i isprobaj sve dostupne animacije."
-  },
-  "animations.usedByFunctions": {
-    "message": "Ove animacije koriste funkcije ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "U potjeri za prokletim vozom…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Video nije dostupan",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Za igrače",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Za aktore",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Mod za više igrača za Grand Theft Auto: San Andreas koji je potpuno kompatibilan sa San Andreas Multiplayerom",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "Dodano u SA-MP 0.3.7 RC3; stariji klijenti ga nemaju",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Traži po biblioteci, nazivu, opisu ili indeksu",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} od {total} animacija",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Nema rezultata. Pokušajte s drugim riječima ili prikažite sve kategorije.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

@@ -118,15 +118,6 @@
   "animations.library": {
     "message": "Pustaka:"
   },
-  "animations.selectLibrary": {
-    "message": "Pilih pustaka..."
-  },
-  "animations.animation": {
-    "message": "Animasi:"
-  },
-  "animations.selectAnimation": {
-    "message": "Pilih animasi..."
-  },
   "animations.index": {
     "message": "Indeks:"
   },
@@ -139,9 +130,6 @@
   "animations.seconds": {
     "message": "detik"
   },
-  "animations.description": {
-    "message": "Deskripsi:"
-  },
   "animations.notes": {
     "message": "Catatan:"
   },
@@ -150,15 +138,6 @@
   },
   "animations.usageExamples": {
     "message": "Contoh Penggunaan:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Pilih animasi dari dropdown di atas untuk melihat pratinjau."
-  },
-  "animations.browsePrompt": {
-    "message": "Jelajahi dan lihat semua animasi yang tersedia."
-  },
-  "animations.usedByFunctions": {
-    "message": "Ini digunakan oleh fungsi ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Mengikuti kereta sialan itu..."
@@ -271,14 +250,6 @@
   "animations.videoUnavailable": {
     "message": "Video tidak tersedia",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Untuk pemain",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Untuk aktor",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Mod multiplayer untuk Grand Theft Auto: San Andreas yang sepenuhnya kompatibel mundur dengan San Andreas Multiplayer",

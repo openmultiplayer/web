@@ -122,15 +122,6 @@
   "animations.library": {
     "message": "Biblioteca:"
   },
-  "animations.selectLibrary": {
-    "message": "Selecione uma biblioteca..."
-  },
-  "animations.animation": {
-    "message": "Animação:"
-  },
-  "animations.selectAnimation": {
-    "message": "Selecione uma animação..."
-  },
   "animations.index": {
     "message": "Índice:"
   },
@@ -143,9 +134,6 @@
   "animations.seconds": {
     "message": "segundos"
   },
-  "animations.description": {
-    "message": "Descrição:"
-  },
   "animations.notes": {
     "message": "Notas:"
   },
@@ -154,15 +142,6 @@
   },
   "animations.usageExamples": {
     "message": "Exemplos de Uso:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Selecione uma animação no menu suspenso acima para ver a pré-visualização."
-  },
-  "animations.browsePrompt": {
-    "message": "Navegue e visualize todas as animações disponíveis."
-  },
-  "animations.usedByFunctions": {
-    "message": "Estas são usadas pelas funções ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Seguindo o maldito trem..."
@@ -415,14 +394,6 @@
   "animations.videoUnavailable": {
     "message": "Vídeo indisponível",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Para jogadores",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Para atores",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.social.discord": {
     "message": "Ícone do Discord",

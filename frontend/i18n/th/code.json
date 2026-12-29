@@ -118,15 +118,6 @@
   "animations.library": {
     "message": "ไลบรารี:"
   },
-  "animations.selectLibrary": {
-    "message": "เลือกไลบรารี..."
-  },
-  "animations.animation": {
-    "message": "แอนิเมชัน:"
-  },
-  "animations.selectAnimation": {
-    "message": "เลือกแอนิเมชัน..."
-  },
   "animations.index": {
     "message": "ดัชนี:"
   },
@@ -139,9 +130,6 @@
   "animations.seconds": {
     "message": "วินาที"
   },
-  "animations.description": {
-    "message": "คำอธิบาย:"
-  },
   "animations.notes": {
     "message": "หมายเหตุ:"
   },
@@ -150,15 +138,6 @@
   },
   "animations.usageExamples": {
     "message": "ตัวอย่างการใช้งาน:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "เลือกแอนิเมชันจากเมนูด้านบนเพื่อดูตัวอย่าง"
-  },
-  "animations.browsePrompt": {
-    "message": "สำรวจและดูแอนิเมชันทั้งหมดที่มีอยู่"
-  },
-  "animations.usedByFunctions": {
-    "message": "สิ่งเหล่านี้ถูกใช้โดยฟังก์ชัน ApplyAnimation/ApplyActorAnimation"
   },
   "loadingBanner.followingTrain": {
     "message": "กำลังตามรถไฟนั่นอยู่..."
@@ -271,14 +250,6 @@
   "animations.videoUnavailable": {
     "message": "ไม่มีวิดีโอ",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// สำหรับผู้เล่น",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// สำหรับแอคเตอร์",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "ม็อดหลายผู้เล่นสำหรับ Grand Theft Auto: San Andreas ที่รองรับการทำงานย้อนหลังได้เต็มที่กับ San Andreas Multiplayer",

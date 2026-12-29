@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "المكتبة:"
   },
-  "animations.selectLibrary": {
-    "message": "اختر مكتبة…"
-  },
-  "animations.animation": {
-    "message": "الحركة:"
-  },
-  "animations.selectAnimation": {
-    "message": "اختر حركة…"
-  },
   "animations.index": {
     "message": "الفهرس:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "ثانية"
   },
-  "animations.description": {
-    "message": "الوصف:"
-  },
   "animations.notes": {
     "message": "الملاحظات:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "أمثلة الاستخدام:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "اختر حركة من القائمة أعلاه لمعاينتها."
-  },
-  "animations.browsePrompt": {
-    "message": "تصفّح جميع الحركات المتوفرة وعاينها."
-  },
-  "animations.usedByFunctions": {
-    "message": "تستخدم الدالتان ApplyAnimation/ApplyActorAnimation هذه الحركات."
   },
   "loadingBanner.followingTrain": {
     "message": "نلاحق ذلك القطار اللعين…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "الفيديو غير متاح",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// للاعبين",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// للشخصيات",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "تعديل متعدد اللاعبين للعبة Grand Theft Auto: San Andreas متوافق تمامًا مع San Andreas Multiplayer",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "أُضيفت في SA-MP 0.3.7 RC3؛ العملاء الأقدم لا يملكونها",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "ابحث بالمكتبة أو الاسم أو الوصف أو الفهرس",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} من {total} رسوم متحركة",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "لا توجد نتائج. جرّب كلمات أخرى أو اعرض كل الفئات.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

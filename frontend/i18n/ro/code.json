@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Bibliotecă:"
   },
-  "animations.selectLibrary": {
-    "message": "Alege o bibliotecă…"
-  },
-  "animations.animation": {
-    "message": "Animație:"
-  },
-  "animations.selectAnimation": {
-    "message": "Alege o animație…"
-  },
   "animations.index": {
     "message": "Index:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "secunde"
   },
-  "animations.description": {
-    "message": "Descriere:"
-  },
   "animations.notes": {
     "message": "Note:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Exemple de utilizare:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Alege o animație din meniul de mai sus pentru a o previzualiza."
-  },
-  "animations.browsePrompt": {
-    "message": "Explorează și previzualizează toate animațiile disponibile."
-  },
-  "animations.usedByFunctions": {
-    "message": "Aceste animații sunt folosite de funcțiile ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Pe urmele blestematului de tren…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Clip indisponibil",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Pentru jucători",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Pentru actori",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Un mod multiplayer pentru Grand Theft Auto: San Andreas, pe deplin compatibil cu San Andreas Multiplayer",

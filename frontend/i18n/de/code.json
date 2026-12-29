@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Bibliothek:"
   },
-  "animations.selectLibrary": {
-    "message": "Bibliothek auswählen …"
-  },
-  "animations.animation": {
-    "message": "Animation:"
-  },
-  "animations.selectAnimation": {
-    "message": "Animation auswählen …"
-  },
   "animations.index": {
     "message": "Index:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "Sekunden"
   },
-  "animations.description": {
-    "message": "Beschreibung:"
-  },
   "animations.notes": {
     "message": "Anmerkungen:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Anwendungsbeispiele:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Wähle oben eine Animation aus, um eine Vorschau zu sehen."
-  },
-  "animations.browsePrompt": {
-    "message": "Durchsuche alle verfügbaren Animationen und sieh sie dir an."
-  },
-  "animations.usedByFunctions": {
-    "message": "Diese Animationen werden von den Funktionen ApplyAnimation/ApplyActorAnimation verwendet."
   },
   "loadingBanner.followingTrain": {
     "message": "Dem verdammten Zug auf der Spur …"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Video nicht verfügbar",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Für Spieler",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Für Akteure",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Eine Mehrspieler-Mod für Grand Theft Auto: San Andreas, die vollständig mit San Andreas Multiplayer abwärtskompatibel ist",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "Neu in SA-MP 0.3.7 RC3; ältere Clients haben ihn nicht",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Nach Bibliothek, Name, Beschreibung oder Index suchen",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} von {total} Animationen",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Keine Treffer. Versuch andere Wörter oder zeig alle Kategorien.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

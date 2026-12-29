@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Könyvtár:"
   },
-  "animations.selectLibrary": {
-    "message": "Válassz könyvtárat…"
-  },
-  "animations.animation": {
-    "message": "Animáció:"
-  },
-  "animations.selectAnimation": {
-    "message": "Válassz animációt…"
-  },
   "animations.index": {
     "message": "Index:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "másodperc"
   },
-  "animations.description": {
-    "message": "Leírás:"
-  },
   "animations.notes": {
     "message": "Megjegyzések:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Használati példák:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Az előnézethez válassz animációt a fenti menüből."
-  },
-  "animations.browsePrompt": {
-    "message": "Böngéssz az animációk között, és nézd meg az előnézetüket."
-  },
-  "animations.usedByFunctions": {
-    "message": "Ezeket az animációkat az ApplyAnimation/ApplyActorAnimation függvények használják."
   },
   "loadingBanner.followingTrain": {
     "message": "A nyavalyás vonat nyomában…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "A videó nem érhető el",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Játékosokhoz",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Szereplőkhöz",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Többjátékos mod a Grand Theft Auto: San Andreashoz, teljes visszamenőleges kompatibilitással a San Andreas Multiplayerrel",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "A SA-MP 0.3.7 RC3-ban jelent meg; a régebbi kliensekben nincs meg",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Keresés könyvtár, név, leírás vagy index alapján",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} / {total} animáció",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Nincs találat. Próbálj más szavakat, vagy jelenítsd meg az összes kategóriát.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

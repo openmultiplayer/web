@@ -16323,16 +16323,6 @@ export const animations: Animation[] = [
   },
 ];
 
-// Get unique libraries
-export const getLibraries = (): string[] => {
-  return [...new Set(animations.map((anim) => anim.library))].sort();
-};
-
-// Get animations by library
-export const getAnimationsByLibrary = (library: string): Animation[] => {
-  return animations.filter((anim) => anim.library === library);
-};
-
 // Get animation by library and name
 export const getAnimation = (
   library: string,
@@ -16345,7 +16335,7 @@ export const getAnimation = (
 
 // Get video path for an animation
 export const getVideoPath = (library: string, name: string): string => {
-  return `http://assets.open.mp/assets/anims/${library}/${name}.webm`;
+  return `https://assets.open.mp/assets/anims/${library}/${name}.webm`;
 };
 
 export type AnimationTranslation = { description?: string; notes?: string };

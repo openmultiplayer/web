@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "動畫庫："
   },
-  "animations.selectLibrary": {
-    "message": "選擇動畫庫..."
-  },
-  "animations.animation": {
-    "message": "動畫："
-  },
-  "animations.selectAnimation": {
-    "message": "選擇動畫..."
-  },
   "animations.index": {
     "message": "索引："
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "秒"
   },
-  "animations.description": {
-    "message": "描述："
-  },
   "animations.notes": {
     "message": "備註："
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "使用範例："
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "從上方下拉選單選擇動畫即可預覽"
-  },
-  "animations.browsePrompt": {
-    "message": "瀏覽查看所有可用動畫"
-  },
-  "animations.usedByFunctions": {
-    "message": "ApplyAnimation 和 ApplyActorAnimation 函式會使用這些動畫。"
   },
   "loadingBanner.followingTrain": {
     "message": "正在追趕那輛該死的火車..."
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "無法播放影片",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// 適用於玩家",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// 適用於演員",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "《俠盜獵車手：聖安地列斯》的多人模組，與 San Andreas Multiplayer 完全向下相容。",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "於 SA-MP 0.3.7 RC3 新增，舊版用戶端沒有",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "依動畫庫、名稱、描述或索引搜尋",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} / {total} 個動畫",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "沒有符合的結果。請嘗試其他字詞，或顯示所有分類。",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

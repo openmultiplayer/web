@@ -138,18 +138,6 @@
     "message": "动画库：",
     "description": "Library label"
   },
-  "animations.selectLibrary": {
-    "message": "选择动画库...",
-    "description": "Select library option"
-  },
-  "animations.animation": {
-    "message": "动画：",
-    "description": "Animation label"
-  },
-  "animations.selectAnimation": {
-    "message": "选择动画...",
-    "description": "Select animation option"
-  },
   "animations.index": {
     "message": "索引：",
     "description": "Index label"
@@ -166,10 +154,6 @@
     "message": "秒",
     "description": "Seconds label"
   },
-  "animations.description": {
-    "message": "描述：",
-    "description": "Description label"
-  },
   "animations.notes": {
     "message": "备注：",
     "description": "Notes label"
@@ -181,18 +165,6 @@
   "animations.usageExamples": {
     "message": "使用示例：",
     "description": "Usage examples heading"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "从上方下拉菜单选择动画即可预览",
-    "description": "Prompt to select animation"
-  },
-  "animations.browsePrompt": {
-    "message": "浏览查看所有可用动画",
-    "description": "Browse animations prompt"
-  },
-  "animations.usedByFunctions": {
-    "message": "这些动画通过ApplyAnimation/ApplyActorAnimation函数调用",
-    "description": "Used by functions note"
   },
   "loadingBanner.followingTrain": {
     "message": "正在追赶那辆该死的火车...",
@@ -437,14 +409,6 @@
   "animations.videoUnavailable": {
     "message": "视频不可用",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// 适用于玩家",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// 适用于演员",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.social.discord": {
     "message": "Discord 图标",

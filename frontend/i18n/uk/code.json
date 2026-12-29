@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Бібліотека:"
   },
-  "animations.selectLibrary": {
-    "message": "Оберіть бібліотеку..."
-  },
-  "animations.animation": {
-    "message": "Анімація:"
-  },
-  "animations.selectAnimation": {
-    "message": "Оберіть анімацію..."
-  },
   "animations.index": {
     "message": "Індекс:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "секунд"
   },
-  "animations.description": {
-    "message": "Опис:"
-  },
   "animations.notes": {
     "message": "Примітки:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Приклади використання:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Оберіть анімацію з випадного списку вище для попереднього перегляду."
-  },
-  "animations.browsePrompt": {
-    "message": "Переглядайте та перевіряйте всі доступні анімації."
-  },
-  "animations.usedByFunctions": {
-    "message": "Вони використовуються функціями ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Слідуємо за тим клятим потягом..."
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Відео недоступне",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Для гравців",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Для акторів",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Мультиплеєрний мод для Grand Theft Auto: San Andreas, повністю зворотно сумісний із San Andreas Multiplayer",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "Додано в SA-MP 0.3.7 RC3; у старіших клієнтах його немає",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Пошук за бібліотекою, назвою, описом або індексом",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} з {total} анімацій",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Нічого не знайдено. Спробуйте інші слова або покажіть усі категорії.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

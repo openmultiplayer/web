@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "کتابخانه:"
   },
-  "animations.selectLibrary": {
-    "message": "یک کتابخانه انتخاب کنید..."
-  },
-  "animations.animation": {
-    "message": "انیمیشن:"
-  },
-  "animations.selectAnimation": {
-    "message": "یک انیمیشن انتخاب کنید..."
-  },
   "animations.index": {
     "message": "شاخص:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "ثانیه"
   },
-  "animations.description": {
-    "message": "توضیحات:"
-  },
   "animations.notes": {
     "message": "یادداشت‌ها:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "نمونه‌های استفاده:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "یک انیمیشن از منوی کشویی بالا انتخاب کنید تا پیش‌نمایش را ببینید."
-  },
-  "animations.browsePrompt": {
-    "message": "همه انیمیشن‌های موجود را مرور و مشاهده کنید."
-  },
-  "animations.usedByFunctions": {
-    "message": "این‌ها توسط توابع ApplyAnimation/ApplyActorAnimation استفاده می‌شوند."
   },
   "loadingBanner.followingTrain": {
     "message": "در حال دنبال کردن قطار لعنتی..."
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "ویدیو در دسترس نیست",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// برای بازیکنان",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// برای اکتورها",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "یک ماد چندنفره برای Grand Theft Auto: San Andreas که کاملاً با San Andreas Multiplayer سازگار است",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "در SA-MP 0.3.7 RC3 اضافه شده؛ کلاینت‌های قدیمی‌تر آن را ندارند",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "جستجو بر اساس کتابخانه، نام، توضیحات یا شماره",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} از {total} انیمیشن",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "چیزی پیدا نشد. کلمات دیگری را امتحان کنید یا همه دسته‌ها را نمایش دهید.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

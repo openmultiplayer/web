@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Thư viện:"
   },
-  "animations.selectLibrary": {
-    "message": "Chọn một thư viện…"
-  },
-  "animations.animation": {
-    "message": "Hoạt ảnh:"
-  },
-  "animations.selectAnimation": {
-    "message": "Chọn một hoạt ảnh…"
-  },
   "animations.index": {
     "message": "Chỉ mục:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "giây"
   },
-  "animations.description": {
-    "message": "Mô tả:"
-  },
   "animations.notes": {
     "message": "Ghi chú:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Ví dụ sử dụng:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Chọn một hoạt ảnh từ danh sách trên để xem trước."
-  },
-  "animations.browsePrompt": {
-    "message": "Duyệt và xem trước tất cả hoạt ảnh hiện có."
-  },
-  "animations.usedByFunctions": {
-    "message": "Các hàm ApplyAnimation/ApplyActorAnimation sử dụng những hoạt ảnh này."
   },
   "loadingBanner.followingTrain": {
     "message": "Đang đuổi theo cái tàu chết tiệt…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Video không có sẵn",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Cho người chơi",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Cho nhân vật",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Bản mod nhiều người chơi dành cho Grand Theft Auto: San Andreas, tương thích ngược hoàn toàn với San Andreas Multiplayer",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "Thêm vào SA-MP 0.3.7 RC3; client cũ hơn không có",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Tìm theo thư viện, tên, mô tả hoặc chỉ số",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} trên {total} hoạt ảnh",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Không có kết quả. Hãy thử từ khác hoặc hiển thị mọi danh mục.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

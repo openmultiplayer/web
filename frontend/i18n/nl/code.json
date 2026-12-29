@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Bibliotheek:"
   },
-  "animations.selectLibrary": {
-    "message": "Kies een bibliotheek…"
-  },
-  "animations.animation": {
-    "message": "Animatie:"
-  },
-  "animations.selectAnimation": {
-    "message": "Kies een animatie…"
-  },
   "animations.index": {
     "message": "Index:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "seconden"
   },
-  "animations.description": {
-    "message": "Beschrijving:"
-  },
   "animations.notes": {
     "message": "Opmerkingen:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Gebruiksvoorbeelden:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Kies bovenaan een animatie om het voorbeeld te bekijken."
-  },
-  "animations.browsePrompt": {
-    "message": "Blader door alle beschikbare animaties en bekijk ze."
-  },
-  "animations.usedByFunctions": {
-    "message": "Deze animaties worden gebruikt door de functies ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Achter die verdomde trein aan…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Video niet beschikbaar",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Voor spelers",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Voor acteurs",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Een multiplayermod voor Grand Theft Auto: San Andreas die volledig achterwaarts compatibel is met San Andreas Multiplayer",

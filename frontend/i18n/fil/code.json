@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Library:"
   },
-  "animations.selectLibrary": {
-    "message": "Pumili ng library…"
-  },
-  "animations.animation": {
-    "message": "Animasyon:"
-  },
-  "animations.selectAnimation": {
-    "message": "Pumili ng animasyon…"
-  },
   "animations.index": {
     "message": "Indeks:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "segundo"
   },
-  "animations.description": {
-    "message": "Paglalarawan:"
-  },
   "animations.notes": {
     "message": "Mga tala:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Mga halimbawa ng paggamit:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Pumili ng animasyon sa menu sa itaas para makita ito."
-  },
-  "animations.browsePrompt": {
-    "message": "Mag-browse at tingnan ang lahat ng animasyong available."
-  },
-  "animations.usedByFunctions": {
-    "message": "Ginagamit ito ng mga function na ApplyAnimation/ApplyActorAnimation."
   },
   "loadingBanner.followingTrain": {
     "message": "Hinahabol ang lintik na tren…"
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Hindi available ang video",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Para sa mga manlalaro",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Para sa mga aktor",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Multiplayer mod para sa Grand Theft Auto: San Andreas na ganap na tugma sa mga dating bersyon ng San Andreas Multiplayer",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "Idinagdag sa SA-MP 0.3.7 RC3; wala ito sa mas lumang client",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Maghanap ayon sa library, pangalan, paglalarawan o index",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} sa {total} animation",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Walang tumugma. Sumubok ng ibang salita o ipakita ang lahat ng kategorya.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }

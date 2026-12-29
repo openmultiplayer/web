@@ -112,15 +112,6 @@
   "animations.library": {
     "message": "Kütüphane:"
   },
-  "animations.selectLibrary": {
-    "message": "Bir kütüphane seçin..."
-  },
-  "animations.animation": {
-    "message": "Animasyon:"
-  },
-  "animations.selectAnimation": {
-    "message": "Bir animasyon seçin..."
-  },
   "animations.index": {
     "message": "Dizin:"
   },
@@ -133,9 +124,6 @@
   "animations.seconds": {
     "message": "saniye"
   },
-  "animations.description": {
-    "message": "Açıklama:"
-  },
   "animations.notes": {
     "message": "Notlar:"
   },
@@ -144,15 +132,6 @@
   },
   "animations.usageExamples": {
     "message": "Kullanım örnekleri:"
-  },
-  "animations.selectAnimationPrompt": {
-    "message": "Önizleme için yukarıdaki açılır menüden bir animasyon seçin."
-  },
-  "animations.browsePrompt": {
-    "message": "Tüm mevcut animasyonlara göz atın ve önizleyin."
-  },
-  "animations.usedByFunctions": {
-    "message": "Bunlar ApplyAnimation/ApplyActorAnimation fonksiyonları tarafından kullanılır."
   },
   "loadingBanner.followingTrain": {
     "message": "Lanet tren takip ediliyor..."
@@ -220,14 +199,6 @@
   "animations.videoUnavailable": {
     "message": "Video mevcut değil",
     "description": "Fallback message when an animation video fails to load"
-  },
-  "animations.code.forPlayers": {
-    "message": "// Oyuncular için",
-    "description": "Comment in animation usage example for player animations"
-  },
-  "animations.code.forActors": {
-    "message": "// Aktörler için",
-    "description": "Comment in animation usage example for actor animations"
   },
   "homepage.layoutDescription": {
     "message": "Grand Theft Auto: San Andreas için San Andreas Multiplayer ile tamamen geriye dönük uyumlu bir çok oyunculu mod",
@@ -1470,5 +1441,17 @@
   "skins.additionalHint": {
     "message": "SA-MP 0.3.7 RC3'te eklendi; eski istemcilerde yok",
     "description": "Tooltip on the badge of skins 300 to 311"
+  },
+  "idBrowser.animations.search": {
+    "message": "Kütüphane, ad, açıklama veya indekse göre ara",
+    "description": "Placeholder of the animation search box"
+  },
+  "idBrowser.animations.count": {
+    "message": "{shown} / {total} animasyon",
+    "description": "How many animations the search shows. {shown} and {total} are numbers."
+  },
+  "idBrowser.none": {
+    "message": "Eşleşme yok. Başka kelimeler deneyin veya tüm kategorileri gösterin.",
+    "description": "Shown when nothing in an ID browser matches the search and filters"
   }
 }
