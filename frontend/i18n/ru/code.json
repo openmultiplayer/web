@@ -508,10 +508,6 @@
     "message": "Посмотреть все изменения",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Открыть выпуск на GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Открыть выпуск на GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Для версии DynSSL в дистрибутиве Linux должна быть установлена libssl.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Скрыть старые выпуски",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Показать ещё выпуски ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Предыдущие версии",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "У каждого выпуска открытый код. Собери его из исходников или скачай с GitHub.",

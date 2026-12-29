@@ -508,10 +508,6 @@
     "message": "查看完整更新記錄",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "在 GitHub 上查看發布",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "在 GitHub 上查看發布",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* DynSSL 版本要求你的 Linux 發行版中已安裝 libssl。",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "隱藏較舊版本",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "查看 {count} 個較舊版本",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "舊版本",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "每個版本都開放原始碼。你可以自行編譯，或直接從 GitHub 下載。",

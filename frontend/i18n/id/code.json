@@ -202,17 +202,12 @@
   "downloads.release.viewChangelog": {
     "message": "Lihat changelog lengkap"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Lihat rilis di GitHub"
-  },
   "downloads.release.github": {
     "message": "GitHub"
   },
-  "downloads.showOlderReleases": {
-    "message": "Lihat {count} rilis lama"
-  },
-  "downloads.hideOlderReleases": {
-    "message": "Sembunyikan rilis lama"
+  "downloads.olderReleases": {
+    "message": "Rilis lama",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Semua rilis adalah open source. Kompilasi dari kode sumber atau unduh langsung dari GitHub."

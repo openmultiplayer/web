@@ -508,10 +508,6 @@
     "message": "Ver todos los cambios",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Ver la versión en GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Ver la versión en GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* La versión DynSSL requiere tener libssl instalado en tu distribución de Linux.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Ocultar versiones anteriores",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Ver {count} versiones anteriores",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Versiones anteriores",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Todas las versiones son de código abierto. Compílalas desde el código fuente o descárgalas directamente de GitHub.",

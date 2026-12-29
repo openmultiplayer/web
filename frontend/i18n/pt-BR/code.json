@@ -206,17 +206,12 @@
   "downloads.release.viewChangelog": {
     "message": "Ver changelog completo"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Ver release no GitHub"
-  },
   "downloads.release.github": {
     "message": "GitHub"
   },
-  "downloads.showOlderReleases": {
-    "message": "Ver {count} releases antigos"
-  },
-  "downloads.hideOlderReleases": {
-    "message": "Ocultar releases antigos"
+  "downloads.olderReleases": {
+    "message": "Releases antigos",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Todas as releases são open source. Compile do código-fonte ou baixe diretamente do GitHub."

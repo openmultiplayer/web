@@ -508,10 +508,6 @@
     "message": "A teljes változásnapló megtekintése",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "A kiadás megtekintése a GitHubon",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "A kiadás megtekintése a GitHubon",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* A DynSSL verzióhoz telepíteni kell a libssl könyvtárat a Linux-disztribúcióra.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Régebbi kiadások elrejtése",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "{count} régebbi kiadás megtekintése",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Korábbi kiadások",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Minden kiadás nyílt forráskódú. Fordítsd le forrásból, vagy töltsd le közvetlenül a GitHubról.",

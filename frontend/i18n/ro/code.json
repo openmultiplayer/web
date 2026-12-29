@@ -508,10 +508,6 @@
     "message": "Vezi lista completă a modificărilor",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Vezi versiunea pe GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Vezi versiunea pe GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Versiunea DynSSL necesită biblioteca libssl instalată în distribuția ta Linux.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Ascunde versiunile mai vechi",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Vezi versiunile mai vechi ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Versiuni mai vechi",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Toate versiunile au codul deschis. Compilează din surse sau descarcă direct de pe GitHub.",

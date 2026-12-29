@@ -3,17 +3,14 @@
   margin-bottom: 0.75rem;
 }
 
-.release {
-  margin-bottom: 0.75rem;
-}
-
-.productTitle {
+.latestTitle {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
   margin: 0;
   color: var(--omp-ink);
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   font-weight: 800;
 }
 
@@ -26,7 +23,7 @@
   font-weight: 700;
 }
 
-.versionInfo {
+.date {
   margin: 0.15rem 0 1.25rem;
   color: var(--omp-faint);
   font-size: 0.9rem;
@@ -36,68 +33,122 @@
   margin-bottom: 1rem;
 }
 
-.keyFeatures {
-  margin-bottom: 1rem;
+.downloadRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
-.keyFeaturesTitle {
+.downloadButton,
+.githubButton {
+  min-height: 2.875rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  white-space: normal;
+}
+
+.downloadButton {
+  flex: 1 1 14rem;
+}
+
+.downloadButton svg,
+.githubButton svg {
+  flex: none;
+  font-size: 1.1rem;
+}
+
+.downloadLabel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+}
+
+.buttonSize {
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.dynSslNote {
+  margin: 0.75rem 0 0;
+  color: var(--omp-faint);
+  font-size: 0.85rem;
+}
+
+.highlights {
+  margin-top: 1.5rem;
+}
+
+.highlightsTitle {
   margin: 0 0 0.4rem;
   color: var(--omp-ink);
   font-size: 1rem;
   font-weight: 700;
 }
 
-.keyFeaturesList {
+.highlights ul {
   margin: 0;
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
   color: var(--omp-muted);
   line-height: 1.5;
 }
 
-.keyFeaturesList li {
+.highlights li {
   margin-bottom: 0.25rem;
 }
 
-.changelogDetails {
-  margin-bottom: 1rem;
+/* Expandable rows: the latest release's changelog, and each older release */
+.changelog {
+  margin-top: 1.25rem;
   border-radius: var(--omp-radius-small);
   background: var(--omp-surface);
 }
 
-.changelogSummary {
+.changelog summary,
+.older summary {
   display: flex;
   align-items: center;
   gap: 0.6rem;
   padding: 0.65rem 0.875rem;
+  border-radius: var(--omp-radius-small);
   color: var(--omp-ink);
   font-weight: 600;
   list-style: none;
   cursor: pointer;
-  user-select: none;
 }
 
-.changelogSummary::-webkit-details-marker {
+.changelog summary::-webkit-details-marker,
+.older summary::-webkit-details-marker {
   display: none;
 }
 
-.changelogSummary::before {
-  content: "\25B6";
+.chevron {
+  flex: none;
   color: var(--omp-accent);
-  font-size: 0.625rem;
   transition: transform 0.2s ease;
 }
 
-.changelogDetails[open] .changelogSummary::before {
+[dir="rtl"] .chevron {
+  transform: scaleX(-1);
+}
+
+details[open] > summary > .chevron,
+[dir="rtl"] details[open] > summary > .chevron {
   transform: rotate(90deg);
 }
 
-.changelogContent {
+.changelog .changelogContent {
   max-height: 31rem;
   padding: 0.25rem 0.875rem 0.875rem;
   overflow-y: auto;
+}
+
+.changelogContent {
   color: var(--omp-muted);
   font-size: 0.9rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .changelogContent h1,
@@ -108,15 +159,13 @@
   font-size: 1rem;
 }
 
-.changelogContent h1:first-child,
-.changelogContent h2:first-child,
-.changelogContent h3:first-child {
+.changelog .changelogContent > :first-child {
   margin-top: 0;
 }
 
 .changelogContent ul {
   margin: 0.4rem 0;
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 
 .changelogContent p {
@@ -127,94 +176,60 @@
   color: var(--omp-accent);
 }
 
-.downloadRow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
-  gap: 0.5rem;
+.olderTitle {
+  margin: 2.25rem 0 0.75rem;
+  color: var(--omp-ink);
+  font-size: 1.25rem;
 }
 
-.downloadButton {
-  display: flex;
-  min-height: 2.875rem;
-  flex: 1 1 14rem;
-  align-items: center;
-  justify-content: center;
-  white-space: normal;
+.olderList {
+  overflow: hidden;
+  border-radius: var(--omp-radius);
+  background: var(--omp-item);
 }
 
-.downloadLabel {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: center;
-  gap: 0 0.5rem;
+.older + .older {
+  border-top: 1px solid var(--omp-line);
 }
 
-.buttonSize {
-  font-weight: 400;
-  opacity: 0.85;
+.older summary {
+  padding: 0.8rem 1.5rem;
 }
 
-.githubLink {
-  display: flex;
-  min-height: 2.875rem;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  padding: 0 0.875rem;
-  border-radius: var(--omp-radius-small);
+.older summary:hover {
   background: var(--omp-row);
-  color: var(--omp-ink) !important;
-  font-size: 0.875rem;
-  font-weight: 600;
-  text-decoration: none !important;
 }
 
-.githubLink:hover {
-  background: var(--omp-line);
+.older summary:focus-visible {
+  outline: 2px solid var(--omp-accent);
+  outline-offset: -2px;
 }
 
-.dynSslNote {
-  margin: 0.75rem 0 0;
+.olderDate {
+  margin-inline-start: auto;
   color: var(--omp-faint);
-  font-size: 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 400;
 }
 
-.showMoreWrapper {
-  display: flex;
-  justify-content: center;
-  margin: 1rem 0;
+.olderBody {
+  padding: 0.5rem 1.5rem 1.25rem;
 }
 
-/* The open-source note under the releases, centred */
 .trust {
-  margin-top: 0.75rem;
+  margin: 1.5rem 0 0;
+  color: var(--omp-muted);
   text-align: center;
 }
 
-.trustText {
-  margin: 0;
-  color: var(--omp-muted);
-}
-
-.trustActions {
-  display: flex;
-  justify-content: center;
-  margin-top: 0.875rem;
-}
-
 @media (max-width: 768px) {
-  .githubLink {
+  .downloadButton,
+  .githubButton {
     flex: 1 1 100%;
   }
 
-  .productTitle {
-    justify-content: center;
-  }
-
-  .versionInfo,
-  .keyFeaturesTitle {
-    text-align: center;
+  .older summary,
+  .olderBody {
+    padding-inline: 1.125rem;
   }
 }

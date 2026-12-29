@@ -508,10 +508,6 @@
     "message": "Погледај све измене",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Погледај издање на GitHub-у",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Погледај издање на GitHub-у",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* За верзију DynSSL мораш да инсталираш libssl на својој Linux дистрибуцији.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Сакриј старија издања",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Погледај старија издања ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Старија издања",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Свако издање има отворен код. Изгради га из изворног кода или преузми директно са GitHub-а.",

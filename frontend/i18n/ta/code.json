@@ -508,10 +508,6 @@
     "message": "முழு மாற்றப் பதிவைப் பார்க்கவும்",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "GitHub-இல் வெளியீட்டைப் பார்க்கவும்",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "GitHub-இல் வெளியீட்டைப் பார்க்கவும்",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* DynSSL பதிப்புக்கு உங்கள் Linux வழங்கலில் libssl நிறுவப்பட்டிருக்க வேண்டும்.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "பழைய வெளியீடுகளை மறைக்கவும்",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "பழைய வெளியீடுகளைக் காண்க ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "பழைய வெளியீடுகள்",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "ஒவ்வொரு வெளியீடும் திறந்த மூலமானது. மூலக் குறியீட்டிலிருந்து உருவாக்குங்கள் அல்லது GitHub-இலிருந்து நேரடியாகப் பதிவிறக்குங்கள்.",

@@ -508,10 +508,6 @@
     "message": "Xem toàn bộ thay đổi",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Xem bản phát hành trên GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Xem bản phát hành trên GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Bản DynSSL yêu cầu cài đặt libssl trên bản phân phối Linux của bạn.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Ẩn bản phát hành cũ",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Xem thêm {count} bản phát hành cũ",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Các bản phát hành cũ hơn",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Tất cả bản phát hành đều có mã nguồn mở. Biên dịch từ mã nguồn hoặc tải trực tiếp từ GitHub.",

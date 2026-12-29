@@ -202,17 +202,12 @@
   "downloads.release.viewChangelog": {
     "message": "ดูบันทึกการเปลี่ยนแปลงแบบเต็ม"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "ดูเวอร์ชันบน GitHub"
-  },
   "downloads.release.github": {
     "message": "GitHub"
   },
-  "downloads.showOlderReleases": {
-    "message": "ดูเวอร์ชันเก่า {count} เวอร์ชัน"
-  },
-  "downloads.hideOlderReleases": {
-    "message": "ซ่อนเวอร์ชันเก่า"
+  "downloads.olderReleases": {
+    "message": "รุ่นเก่า",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "ทุกเวอร์ชันเป็นโอเพนซอร์ส คอมไพล์จากซอร์สโค้ด หรือดาวน์โหลดโดยตรงจาก GitHub"

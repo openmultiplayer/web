@@ -508,10 +508,6 @@
     "message": "Volledige lijst met wijzigingen bekijken",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Versie op GitHub bekijken",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Versie op GitHub bekijken",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Voor de DynSSL-versie moet libssl op je Linux-distributie geïnstalleerd zijn.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Oudere versies verbergen",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Bekijk {count} oudere versies",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Oudere releases",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Alle versies zijn opensource. Bouw ze vanuit de broncode of download ze direct van GitHub.",

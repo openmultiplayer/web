@@ -508,10 +508,6 @@
     "message": "Prikaži sve izmjene",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Pogledaj izdanje na GitHubu",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Pogledaj izdanje na GitHubu",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Verzija DynSSL zahtijeva da na distribuciji Linuxa bude instaliran libssl.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Sakrij starija izdanja",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Pogledaj starija izdanja ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Starija izdanja",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Svako izdanje ima otvoren kod. Izgradi ga iz izvornog koda ili preuzmi direktno s GitHuba.",

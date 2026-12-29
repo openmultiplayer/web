@@ -508,10 +508,6 @@
     "message": "Tingnan ang buong tala ng mga pagbabago",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Tingnan ang bersyon sa GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Tingnan ang bersyon sa GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* Kailangang naka-install ang libssl sa iyong Linux distribution para sa bersyong DynSSL.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Itago ang mga lumang bersyon",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Tingnan ang {count} mas lumang bersyon",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Mga mas lumang release",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Bukas ang source code ng bawat bersyon. I-build mula sa source code o i-download mismo sa GitHub.",

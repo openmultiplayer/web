@@ -476,10 +476,6 @@
     "message": "Переглянути повний список змін",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "Переглянути випуск на GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "Переглянути випуск на GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -492,13 +488,9 @@
     "message": "* Версія DynSSL потребує встановленої бібліотеки libssl у вашому дистрибутиві Linux.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "Сховати старіші випуски",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "Показати старіші випуски ({count})",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "Попередні версії",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "Кожен випуск має відкритий вихідний код. Зберіть його самостійно або завантажте безпосередньо з GitHub.",

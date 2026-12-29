@@ -508,10 +508,6 @@
     "message": "عرض سجل التغييرات الكامل",
     "description": "Expandable changelog summary"
   },
-  "downloads.release.viewOnGitHub": {
-    "message": "عرض الإصدار على GitHub",
-    "description": "Fallback button per release"
-  },
   "downloads.release.githubTitle": {
     "message": "عرض الإصدار على GitHub",
     "description": "Title attribute for the GitHub release link"
@@ -524,13 +520,9 @@
     "message": "* يتطلب إصدار DynSSL تثبيت libssl على توزيعة Linux لديك.",
     "description": "Note about DynSSL version requiring libssl"
   },
-  "downloads.hideOlderReleases": {
-    "message": "إخفاء الإصدارات الأقدم",
-    "description": "Button to hide older releases"
-  },
-  "downloads.showOlderReleases": {
-    "message": "عرض الإصدارات الأقدم وعددها {count}",
-    "description": "Button to show older releases"
+  "downloads.olderReleases": {
+    "message": "الإصدارات الأقدم",
+    "description": "Heading above the list of older releases"
   },
   "downloads.opensourceTrust": {
     "message": "جميع الإصدارات مفتوحة المصدر. ابنها من الشفرة المصدرية أو نزّلها مباشرةً من GitHub.",
