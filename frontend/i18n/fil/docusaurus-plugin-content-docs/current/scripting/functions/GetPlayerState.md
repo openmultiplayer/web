@@ -37,4 +37,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
 
 - [GetPlayerSpecialAction](GetPlayerSpecialAction): Kunin ang kasalukuyang special action ng manlalaro.
 - [SetPlayerSpecialAction](SetPlayerSpecialAction): Magtakda ng special action ng manlalaro.
+
+## Related Callbacks
+
 - [OnPlayerStateChange](../callbacks/OnPlayerStateChange): Tinatawag kapag binago ng player ang estado.

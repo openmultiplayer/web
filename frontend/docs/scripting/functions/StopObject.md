@@ -2,7 +2,7 @@
 title: StopObject
 sidebar_label: StopObject
 description: Stop a moving object after MoveObject has been used.
-tags: ["object"]
+tags: ["object", "movement"]
 ---
 
 ## Description
@@ -62,4 +62,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [GetPlayerObjectPos](GetPlayerObjectPos): Locate a player object.
 - [GetPlayerObjectRot](GetPlayerObjectRot): Check the rotation of a player object.
 - [AttachPlayerObjectToPlayer](AttachPlayerObjectToPlayer): Attach a player object to a player.
+
+## Related Callbacks
+
 - [OnObjectMoved](../callbacks/OnObjectMoved): Called when an object stops moving.

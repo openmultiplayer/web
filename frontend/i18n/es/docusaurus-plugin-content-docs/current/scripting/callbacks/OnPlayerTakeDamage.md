@@ -8,13 +8,13 @@ tags: ["player"]
 
 Este callback se llama cuando un jugador sufre daño.
 
-| Nombre          | Descripción                                                               |
-| --------------- | ------------------------------------------------------------------------- |
-| playerid        | El ID del jugador que sufrió daño.                                        |
-| issuerid        | El ID del jugador que causó el daño. O INVALID_PLAYER_ID si fue él mismo. |
-| Float:amount    | La cantidad de daño que sufrió el jugador (salud y chaleco combinados).   |
-| WEAPON:weaponid | El ID del arma/origen del daño.                                           |
-| bodypart        | La parte del cuerpo del impacto.                                          |
+| Nombre          | Descripción                                                                 |
+| --------------- | --------------------------------------------------------------------------- |
+| playerid        | El ID del jugador que sufrió daño.                                          |
+| issuerid        | El ID del jugador que causó el daño. O `INVALID_PLAYER_ID` si fue él mismo. |
+| Float:amount    | La cantidad de daño que sufrió el jugador (salud y chaleco combinados).     |
+| WEAPON:weaponid | El ID del arma/origen del daño.                                             |
+| bodypart        | La parte del cuerpo del impacto.                                            |
 
 ## Devoluciones
 

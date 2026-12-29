@@ -9,7 +9,7 @@ tags: ["player"]
 
 Appelé lorsqu'un joueur change d'intérieur. Peut être déclenché par [SetPlayerInterior](../functions/SetPlayerInterior), ou bien quand un joueur entre / sort d'un bâtiment.
 
-| Name                | Description                                |
+| Nom                 | Description                                |
 | ------------------- | ------------------------------------------ |
 | `int` playerid      | Joueur qui change d'intérieur              |
 | `int` newinteriorid | Nouvel intérieur dans lequel le joueur est |

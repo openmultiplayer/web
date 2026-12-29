@@ -18,6 +18,10 @@ Obtém o texto do rótulo de texto 3D.
 | const text[] | Uma matriz na qual armazenar o texto, passado por referência. |
 | len | O comprimento do texto que deve ser armazenado.               |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

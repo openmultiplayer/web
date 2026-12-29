@@ -17,6 +17,10 @@ Este callback é chamado quando um NPC termina a reprodução de um arquivo grav
 | npcid    | O ID do NPC que finalizou a reprodução |
 | recordid | O ID do disco que terminou de tocar    |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

@@ -11,8 +11,8 @@ Poziva javnu funkciju iz skripte u kojoj se koristi.
 
 | Ime                | Deskripcija                                   |
 | ------------------ | --------------------------------------------- |
-| function[]         | Ime javne funkcije                            |
-| format[]           | Oznaka / format svake varijable               |
+| const function[]   | Ime javne funkcije                            |
+| const format[]     | Oznaka / format svake varijable               |
 | \ \{Float, \_}:... | 'Neodređeni' broj argumenata bilo koje oznake |
 
 ## Returns

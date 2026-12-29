@@ -15,6 +15,8 @@ Este callback se llama cuando un jugador **comienza** a salir de un vehículo.
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos
@@ -34,7 +36,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 :::warning
 
 - No se llama si el jugador se cae de una moto o es removido del vehículo por otros medios como usando SetPlayerPos.
-- Debes usar [OnPlayerStateChange](OnPlayerStateChange) y comprobar si su estado anterior es PLAYER_STATE_DRIVER o PLAYER_STATE_PASSENGER y su nuevo estado es PLAYER_STATE_ONFOOT.
+- Debes usar [OnPlayerStateChange](OnPlayerStateChange) y comprobar si su estado anterior es `PLAYER_STATE_DRIVER` o `PLAYER_STATE_PASSENGER` y su nuevo estado es `PLAYER_STATE_ONFOOT`.
 
 :::
 

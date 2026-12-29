@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Sets the thickness of a textdraw's text's outline. TextDrawBackgroundColor can be used to change the color.
 
-| Name | Description                                                    |
-| ---- | -------------------------------------------------------------- |
-| text | The ID of the text draw to set the outline thickness of.       |
-| size | The thickness of the outline, as an integer. 0 for no outline. |
+| Name      | Description                                                    |
+| --------- | -------------------------------------------------------------- |
+| Text:text | The ID of the text draw to set the outline thickness of.       |
+| size      | The thickness of the outline, as an integer. 0 for no outline. |
 
 ## ส่งคืน
 

@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Callback ini akan terpanggil ketika filterscript tidak dimuat lagi. Ini hanya terpanggil di dalam filterscript yang akan dibongkar.
 
+## Returns
+
+Callback ini tidak mengelola pengembalian nilai.
+
 ## Contoh
 
 ```pawn

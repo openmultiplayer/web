@@ -15,6 +15,8 @@ Callback ini terpanggil ketika seorang pemain memasuki checkpoint untuk pemain i
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama di filterscript.
 
 ## Contoh

@@ -11,8 +11,8 @@ Calls a public function in any script that is loaded.
 
 | Name               | Description                                 |
 | ------------------ | ------------------------------------------- |
-| function[]         | Public function's name.                     |
-| format[]           | Tag/format of each variable                 |
+| const function[]   | Public function's name.                     |
+| const format[]     | Tag/format of each variable                 |
 | \ \{Float, \_}:... | 'Indefinite' number of arguments of any tag |
 
 ## ส่งคืน

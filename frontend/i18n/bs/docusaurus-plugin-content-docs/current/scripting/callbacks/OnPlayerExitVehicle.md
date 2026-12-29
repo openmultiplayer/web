@@ -16,6 +16,8 @@ Ovaj callback je pozvan kada igrač **krene** da izlazi iz vozila.
 
 ## Return-ovi
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
@@ -35,7 +37,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 :::warning
 
 - Nije pozvan kada igrač spadne sa bicikla ili ako je uklonjen iz vozila iz drugih namjera ili načina kao npr. korištenjem funkcije [SetPlayerPos](../functions/SetPlayerPos).
-- Moraš koristiti [OnPlayerStateChange](OnPlayerStateChange) i provjeriti da li je igračevo posljednje stanje PLAYER_STATE_DRIVER ili PLAYER_STATE_PASSENGER i da li je njihovo novo stanje PLAYER_STATE_ONFOOT.
+- Moraš koristiti [OnPlayerStateChange](OnPlayerStateChange) i provjeriti da li je igračevo posljednje stanje `PLAYER_STATE_DRIVER` ili `PLAYER_STATE_PASSENGER` i da li je njihovo novo stanje `PLAYER_STATE_ONFOOT`.
 
 :::
 

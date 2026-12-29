@@ -9,10 +9,10 @@ tags: ["player variable", "pvar"]
 
 Gets the type (integer, float or string) of a player variable.
 
-| Name     | Description                                                    |
-| -------- | -------------------------------------------------------------- |
-| playerid | The ID of the player whose player variable to get the type of. |
-| varname  | The name of the player variable to get the type of.            |
+| Name      | Description                                                    |
+| --------- | -------------------------------------------------------------- |
+| playerid  | The ID of the player whose player variable to get the type of. |
+| varname[] | The name of the player variable to get the type of.            |
 
 ## ส่งคืน
 

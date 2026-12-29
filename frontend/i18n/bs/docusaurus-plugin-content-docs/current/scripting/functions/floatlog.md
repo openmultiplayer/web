@@ -12,7 +12,7 @@ Ova funkcija vam omogućuje da dobijete [logaritam](https://en.wikipedia.org/wik
 | Ime         | Deskripcija                             |
 | ----------- | --------------------------------------- |
 | Float:value | Vrijednost koje treba dobiti logaritam. |
-| Float:base  | Baza logaritma.                         |
+| Float:base  | Baza logaritma (default: 10.0).         |
 
 ## Returns
 

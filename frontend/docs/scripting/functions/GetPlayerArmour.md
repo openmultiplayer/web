@@ -2,7 +2,7 @@
 title: GetPlayerArmour
 sidebar_label: GetPlayerArmour
 description: This function stores the armour of a player into a variable.
-tags: ["player"]
+tags: ["player", "armour"]
 ---
 
 ## Description

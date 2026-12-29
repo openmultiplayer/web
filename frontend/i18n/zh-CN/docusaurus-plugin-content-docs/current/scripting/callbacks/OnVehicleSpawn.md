@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 :::warning
 
-此回调**仅**在载具**重新**生成时触发！使用CreateVehicle和AddStaticVehicle(Ex)创建载具**不会**触发此回调
+此回调**仅**在载具**重新**生成时触发！使用[CreateVehicle](../functions/CreateVehicle)和[AddStaticVehicle](../functions/AddStaticVehicle)([Ex](../functions/AddStaticVehicleEx))创建载具**不会**触发此回调
 
 :::
 

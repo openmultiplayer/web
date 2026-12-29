@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een voertuig uit beeld streamt bij de cl
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

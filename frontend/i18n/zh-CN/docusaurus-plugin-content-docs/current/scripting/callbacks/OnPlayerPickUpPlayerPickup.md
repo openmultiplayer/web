@@ -18,6 +18,8 @@ tags: ["player", "pickup", "playerpickup"]
 
 ## 返回值
 
+此回调不处理返回值。
+
 此回调始终在游戏模式中优先触发
 
 ## 示例

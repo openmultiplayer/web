@@ -21,7 +21,7 @@ OnPlayerClickMap se llama cuando un jugador pone un objetivo/marca en el mapa de
 
 **0** - Indica que este callback será pasado al siguiente filterscript.
 
-Siempre se llama primero en filterscripts.
+Siempre se llama primero en el gamemode.
 
 ## Ejemplos
 

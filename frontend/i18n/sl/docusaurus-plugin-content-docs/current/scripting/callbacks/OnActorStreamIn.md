@@ -22,6 +22,8 @@ Ta "callback" se pokliče, ko se "actor" pojavi v igralčevi "client".
 
 ## Returns
 
+Ta "callback" se ne obdeluje (return).
+
 Vedno je bila povabljena prva v "filterscript".
 
 ## Primeri

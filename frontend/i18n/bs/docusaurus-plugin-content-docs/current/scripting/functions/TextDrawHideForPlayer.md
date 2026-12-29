@@ -9,10 +9,10 @@ tags: ["player", "textdraw"]
 
 Sakriva textdraw za određenog igrača.
 
-| Ime      | Deskripcija                                   |
-| -------- | --------------------------------------------- |
-| playerid | ID igrača za kojeg će textdraw biti sakriven. |
-| text     | ID textdrawa za sakriti.                      |
+| Ime       | Deskripcija                                   |
+| --------- | --------------------------------------------- |
+| playerid  | ID igrača za kojeg će textdraw biti sakriven. |
+| Text:text | ID textdrawa za sakriti.                      |
 
 ## Returns
 

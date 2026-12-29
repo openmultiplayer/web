@@ -7,7 +7,7 @@ tags: ["textdraw"]
 
 ## Description
 
-Appears to scale text spacing to a proportional ratio. Useful when using TextDrawLetterSize to ensure the text has even character spacing.
+Appears to scale text spacing to a proportional ratio. Useful when using [TextDrawLetterSize](TextDrawLetterSize) to ensure the text has even character spacing.
 
 | Name              | Description                                           |
 | ----------------- | ----------------------------------------------------- |

@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-Bu fonksiyon [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw)'ı ile INVALID_TEXT_DRAW(65535) çağırır. Bu işlevi OnPlayerClickTextDraw içinde bu duruma yakalanmadan kullanmak, istemcilerin sonsuz bir döngüye girmesine neden olur.
+Bu fonksiyon [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw)'ı ile `INVALID_TEXT_DRAW` (65535) çağırır. Bu işlevi OnPlayerClickTextDraw içinde bu duruma yakalanmadan kullanmak, istemcilerin sonsuz bir döngüye girmesine neden olur.
 
 :::
 
@@ -44,4 +44,7 @@ Bu fonksiyon [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw)'ı ile 
 
 - [SelectTextDraw](SelectTextDraw): Oyuncunun bir TextDraw seçmesi için faresini etkinleştirme.
 - [TextDrawSetSelectable](TextDrawSetSelectable): Bir TextDraw'ın seçilebilirliğini düzenleme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerClickTextDraw](../callbacks/OnPlayerClickTextDraw): Bu fonksiyon, bir oyuncu bir TextDraw'a tıkladığında çağrılır.

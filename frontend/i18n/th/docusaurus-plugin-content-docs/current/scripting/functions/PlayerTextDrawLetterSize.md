@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Sets the width and height of the letters in a player-textdraw.
 
-| Name     | Description                                                          |
-| -------- | -------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to set the letter size of |
-| text     | The ID of the player-textdraw to change the letter size of           |
-| Float:x  | Width of a char.                                                     |
-| Float:y  | Height of a char.                                                    |
+| Name            | Description                                                          |
+| --------------- | -------------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the letter size of |
+| PlayerText:text | The ID of the player-textdraw to change the letter size of           |
+| Float:x         | Width of a char.                                                     |
+| Float:y         | Height of a char.                                                    |
 
 ## ส่งคืน
 
@@ -31,7 +31,7 @@ PlayerTextDrawLetterSize(playerid, MyTextDraw, 3.2, 5.1);
 
 :::tip
 
-- When using this function purely for the benefit of affecting the textdraw box, multiply 'Y' by 0.135 to convert to TextDrawTextSize-like measurements
+- When using this function purely for the benefit of affecting the textdraw box, multiply 'Y' by 0.135 to convert to [TextDrawTextSize](TextDrawTextSize)-like measurements.
 - Fonts appear to look the best with an X to Y ratio of 1 to 4 (e.g. if x is 0.5 then y should be 2).
 
 :::

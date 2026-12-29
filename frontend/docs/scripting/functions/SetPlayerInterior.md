@@ -2,7 +2,7 @@
 title: SetPlayerInterior
 sidebar_label: SetPlayerInterior
 description: Set a player's interior.
-tags: ["player"]
+tags: ["player", "interior"]
 ---
 
 ## Description
@@ -31,6 +31,9 @@ SetPlayerInterior(playerid, 0);
 
 - [GetPlayerInterior](GetPlayerInterior): Get the current interior of a player.
 - [LinkVehicleToInterior](LinkVehicleToInterior): Change the interior that a vehicle is seen in.
+
+## Related Callbacks
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): Called when a player changes interior.
 
 ## Related Resources

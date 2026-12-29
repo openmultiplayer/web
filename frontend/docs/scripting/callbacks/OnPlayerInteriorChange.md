@@ -2,7 +2,7 @@
 title: OnPlayerInteriorChange
 sidebar_label: OnPlayerInteriorChange
 description: This callback is called when a player changes interior.
-tags: ["player"]
+tags: ["player", "interior"]
 ---
 
 ## Description
@@ -16,6 +16,8 @@ This callback is called when a player changes interior. Can be triggered by [Set
 | oldinteriorid | The interior the player was in before. |
 
 ## Returns
+
+This callback does not handle returns.
 
 It is always called first in gamemode.
 

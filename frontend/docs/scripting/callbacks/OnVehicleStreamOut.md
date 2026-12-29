@@ -16,6 +16,8 @@ This callback is called when a vehicle streams out for a player's client (it's s
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

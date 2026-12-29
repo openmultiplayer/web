@@ -9,9 +9,9 @@ tags: ["string", "floating-point"]
 
 Konvertuje string u float.
 
-| Ime    | Deskripcija                     |
-| ------ | ------------------------------- |
-| string | String za konvertovati u float. |
+| Ime            | Deskripcija                     |
+| -------------- | ------------------------------- |
+| const string[] | String za konvertovati u float. |
 
 ## Returns
 

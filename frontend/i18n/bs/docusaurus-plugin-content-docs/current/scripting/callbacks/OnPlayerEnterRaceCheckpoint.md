@@ -15,6 +15,8 @@ Ovaj callback je pozvan kada igrač uđe u trkački checkpoint.
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

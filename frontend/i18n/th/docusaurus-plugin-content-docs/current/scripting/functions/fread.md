@@ -9,12 +9,12 @@ tags: ["file management"]
 
 Read a single line from a file.
 
-| Name   | Description                                                    |
-| ------ | -------------------------------------------------------------- |
-| handle | The handle of the file to read from (returned by fopen).       |
-| string | A string array to store the read text in, passed by reference. |
-| size   | The number of bytes to read.                                   |
-| pack   | Should the string be packed? True/false.                       |
+| Name        | Description                                                       |
+| ----------- | ----------------------------------------------------------------- |
+| File:handle | The handle of the file to read from (returned by [fopen](fopen)). |
+| string[]    | A string array to store the read text in, passed by reference.    |
+| size        | The number of bytes to read.                                      |
+| bool:pack   | Should the string be packed? True/false.                          |
 
 ## ส่งคืน
 
@@ -82,7 +82,7 @@ else
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using fopen or ftemp.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

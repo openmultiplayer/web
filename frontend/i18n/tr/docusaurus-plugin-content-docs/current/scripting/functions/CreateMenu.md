@@ -11,7 +11,7 @@ Menü oluşturma.
 
 | Parametre       | Açıklama                                                          |
 | --------------- | ----------------------------------------------------------------- |
-| title[]         | Menünün başlık metni.                                             |
+| const title[]   | Menünün başlık metni.                                             |
 | columns         | Menü içerisinde kaç sütun olacağı.                                |
 | Float:x         | Menünün X konumu. (640x460 tuval - 0 menüyü en sola yerleştirir). |
 | Float:y         | Menünün Y konumu. (640x460 tuval - 0 menüyü en üste koyar.).      |
@@ -57,5 +57,8 @@ There is a limit of 12 items per menu, and a limit of 128 menus in total.
 - [DestroyMenu](DestroyMenu): Menüyü silme.
 - [ShowMenuForPlayer](ShowMenuForPlayer): Menüyü oyuncu gösterme.
 - [HideMenuForPlayer](HideMenuForPlayer): Menüyü oyuncu için gizleme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Fonksiyon, bir oyuncu menü içerisinde bir satır seçtiğinde çağrılır.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Fonksiyon, oyuncu menüden çıkış yaptığında çağrılır.

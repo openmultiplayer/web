@@ -29,7 +29,7 @@ Există două moduri de a crea pickup-uri. [CreatePickup](../scripting/functions
 | Float:X      | Coordonata X pentru afișarea preluării.                                                                       |
 | Float:Y      | Coordonata Y pentru afișarea preluării.                                                                       |
 | Float:Z      | Coordonata Z pentru afișarea preluării.                                                                       |
-| Virtualworld | ID-ul lumii virtuale a ridicării. O valoare -1 va determina ridicarea să se afișeze în toate lumile virtuale. |
+| virtualworld | ID-ul lumii virtuale a ridicării. O valoare -1 va determina ridicarea să se afișeze în toate lumile virtuale. |
 
 Pentru acest exemplu, vom crea o ridicare în numerar la Grove Street.
 

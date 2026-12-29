@@ -2,7 +2,7 @@
 title: GetPlayerCameraPos
 sidebar_label: GetPlayerCameraPos
 description: Get the position of the player's camera.
-tags: ["player", "camera"]
+tags: ["player", "camera", "position"]
 ---
 
 ## Description
@@ -18,7 +18,11 @@ Get the position of the player's camera.
 
 ## Returns
 
-The player's position is stored in the specified variables.
+**true** on success.
+
+**false** on failure (i.e. player not connected).
+
+The position is stored in the specified variables.
 
 ## Examples
 

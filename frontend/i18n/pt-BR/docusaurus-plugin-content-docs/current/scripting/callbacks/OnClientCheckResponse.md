@@ -7,7 +7,7 @@ tags: ["player", "anti-cheat"]
 
 ## Descrição
 
-Essa callback é executada quando a requisição enviada pela função SendClientCheck é completa.
+Essa callback é executada quando a requisição enviada pela função [SendClientCheck](../functions/SendClientCheck) é completa.
 
 | Nome     | Descrição               |
 | -------- | ----------------------- |
@@ -17,6 +17,8 @@ Essa callback é executada quando a requisição enviada pela função SendClien
 | retndata | Resultado da checagem.  |
 
 ## Retorno
+
+Esta callback não lida com retornos.
 
 Sempre a primeira a ser declarada em filterscripts.
 

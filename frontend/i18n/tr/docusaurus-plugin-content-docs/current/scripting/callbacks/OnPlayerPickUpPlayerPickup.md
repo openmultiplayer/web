@@ -18,6 +18,8 @@ Bu geri çağırma, [CreatePlayerPickup](../functions/CreatePlayerPickup) ile ol
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman gamemode'da ilk olarak çağrılır.
 
 ## Örnek

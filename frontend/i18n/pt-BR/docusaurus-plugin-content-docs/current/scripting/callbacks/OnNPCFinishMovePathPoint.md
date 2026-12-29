@@ -18,6 +18,10 @@ Esse callback é chamado quando um NPC termina de se mover para um ponto especí
 | pathid  | O ID do caminho que está sendo seguido    |
 | pointid | O índice do ponto alcançado               |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

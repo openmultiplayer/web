@@ -12,7 +12,7 @@ Binibigyang-daan ka ng function na ito na makuha ang [logarithm](https://en.wiki
 | Name        | Description                                 |
 | ----------- | ------------------------------------------- |
 | Float:value | Ang value kung saan makukuha ang logarithm. |
-| Float:base  | Ang logarithm base.                         |
+| Float:base  | Ang logarithm base (10.0 bilang default).   |
 
 ## Returns
 

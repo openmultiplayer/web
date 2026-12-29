@@ -11,6 +11,10 @@ The function gets the number of open database results.
 
 The function has no parameters.
 
+## Returns
+
+The number of open database results.
+
 ## Examples
 
 ```pawn

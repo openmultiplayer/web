@@ -17,6 +17,10 @@ This callback is called when an NPC finishes moving to a specific point in a pat
 | pathid  | The ID of the path being followed              |
 | pointid | The index of the point that was reached        |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

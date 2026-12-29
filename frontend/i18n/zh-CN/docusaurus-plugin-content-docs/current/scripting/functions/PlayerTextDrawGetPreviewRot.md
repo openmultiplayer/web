@@ -20,6 +20,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | &Float:rotationZ  | 用于存储 Z 轴旋转角度的浮点变量，通过引用传递 |
 | &Float:zoom       | 用于存储缩放值的浮点变量，通过引用传递        |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

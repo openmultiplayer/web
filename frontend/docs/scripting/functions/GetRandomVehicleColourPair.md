@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Get random colour indexes that are valid for the given vehicle model.
 
+## Returns
+
+This function always returns **true**.
+
 ## Parameters
 
 | Name         | Description                                                          |

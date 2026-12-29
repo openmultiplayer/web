@@ -2,7 +2,7 @@
 title: SetActorFacingAngle
 sidebar_label: SetActorFacingAngle
 description: Set the facing angle of an actor.
-tags: ["actor"]
+tags: ["actor", "angle"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />

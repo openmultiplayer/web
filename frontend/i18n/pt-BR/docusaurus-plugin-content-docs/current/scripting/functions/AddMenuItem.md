@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Esta função adiciona um item a um menu especificado.
 
-| Nome    | Descrição                                    |
-| ------- | -------------------------------------------- |
-| menuid  | O ID do menu ao qual o item será adicionado. |
-| column  | A coluna em que o item será adicionado.      |
-| title[] | O título do novo item de menu.               |
+| Nome          | Descrição                                    |
+| ------------- | -------------------------------------------- |
+| Menu:menuid   | O ID do menu ao qual o item será adicionado. |
+| column        | A coluna em que o item será adicionado.      |
+| const title[] | O título do novo item de menu.               |
 
 ## Retornos
 
@@ -54,5 +54,8 @@ Gera um crash quando é passado um ID de menu inválido. (Corrigido em open.mp)
 - [CreateMenu](CreateMenu): Cria um menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Define o cabeçalho de uma das colunas de um menu.
 - [DestroyMenu](DestroyMenu): Destrói um menu.
+
+## Callbacks Relacionadas
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Chamado quando um jogador seleciona uma linha em um menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Chamado quando um jogador sai de um menu.

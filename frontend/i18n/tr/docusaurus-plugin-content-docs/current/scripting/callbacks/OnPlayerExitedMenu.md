@@ -15,6 +15,8 @@ Oyuncu bir menüden çıktığında çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman öncelikle oyun modunda çağrılır.
 
 ## Örnek

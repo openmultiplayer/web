@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Sets a player textdraw 2D preview sprite of a specified model ID.
 
-| Name       | Description                                       |
-| ---------- | ------------------------------------------------- |
-| playerid   | The PlayerTextDraw player ID.                     |
-| text       | The textdraw id that will display the 3D preview. |
-| modelindex | The GTA SA or SA:MP model ID to display.          |
+| Name            | Description                                       |
+| --------------- | ------------------------------------------------- |
+| playerid        | The PlayerTextDraw player ID.                     |
+| PlayerText:text | The textdraw id that will display the 3D preview. |
+| modelindex      | The GTA SA or SA:MP model ID to display.          |
 
 ## ส่งคืน
 

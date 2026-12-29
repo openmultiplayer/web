@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 :::warning
 
-این کالبک **فقط** زمانی فراخوانده می‌شود که وسیله نقلیه **دوباره** اسپان شود! CreateVehicle و AddStaticVehicle(Ex) این کالبک را فعال **نمی‌کنند**.
+این کالبک **فقط** زمانی فراخوانده می‌شود که وسیله نقلیه **دوباره** اسپان شود! [CreateVehicle](../functions/CreateVehicle) و [AddStaticVehicle](../functions/AddStaticVehicle)([Ex](../functions/AddStaticVehicleEx)) این کالبک را فعال **نمی‌کنند**.
 
 :::
 

@@ -16,6 +16,8 @@ Ovaj callback je pozvan kada se igrač prestane pojavljivati u klijentu drugog i
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvo u filterskripti.
 
 ## Primjeri

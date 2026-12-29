@@ -43,4 +43,7 @@ Bazı araçlar tek renge sahiptir bu yüzden ikincil rengi olmadığı için de�
 ## Bağlantılı Fonksiyonlar
 
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Aracın kaplamasını değiştirme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnVehicleRespray](../callbacks/OnVehicleRespray): Bu fonksiyon araç respray noktasına girdiğinde çağrılır.

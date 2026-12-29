@@ -2,20 +2,20 @@
 title: OnPlayerTakeDamage
 sidebar_label: OnPlayerTakeDamage
 description: This callback is called when a player takes damage.
-tags: ["player"]
+tags: ["player", "damage"]
 ---
 
 ## Description
 
 This callback is called when a player takes damage.
 
-| Name            | Description                                                                       |
-| --------------- | --------------------------------------------------------------------------------- |
-| playerid        | The ID of the player that took damage.                                            |
-| issuerid        | The ID of the player that caused the damage. INVALID_PLAYER_ID if self-inflicted. |
-| Float:amount    | The amount of damage the player took (health and armour combined).                |
-| WEAPON:weaponid | The ID of the [weapon/reason](../resources/weaponids) for the damage.             |
-| bodypart        | The [body part](../resources/bodyparts) that was hit.                             |
+| Name            | Description                                                                         |
+| --------------- | ----------------------------------------------------------------------------------- |
+| playerid        | The ID of the player that took damage.                                              |
+| issuerid        | The ID of the player that caused the damage. `INVALID_PLAYER_ID` if self-inflicted. |
+| Float:amount    | The amount of damage the player took (health and armour combined).                  |
+| WEAPON:weaponid | The ID of the [weapon/reason](../resources/weaponids) for the damage.               |
+| bodypart        | The [body part](../resources/bodyparts) that was hit.                               |
 
 ## Returns
 

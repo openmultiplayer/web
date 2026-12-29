@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 Ako je model vozila korišten u 3D textdraw pregledu (3D preview textdraw), ovo postavlja dvije vrijednosti boja za to vozilo.
 
-| Ime    | Deskripcija                                                                |
-| ------ | -------------------------------------------------------------------------- |
-| text   | ID textdrawa koji je postavljen za prikazivanje pregleda 3D modela vozila. |
-| color1 | ID primarne boje za postaviti vozilu.                                      |
-| color2 | ID sekundarne boje za postaviti vozilu.                                    |
+| Ime       | Deskripcija                                                                |
+| --------- | -------------------------------------------------------------------------- |
+| Text:text | ID textdrawa koji je postavljen za prikazivanje pregleda 3D modela vozila. |
+| color1    | ID primarne boje za postaviti vozilu.                                      |
+| color2    | ID sekundarne boje za postaviti vozilu.                                    |
 
 ## Returns
 
@@ -43,7 +43,7 @@ public OnGameModeInit()
 
 :::warning
 
-Textdraw MORA korisiti tip fonta TEXT_DRAW_FONT_MODEL_PREVIEW kako bi ova funkcija imala efekta.
+Textdraw MORA korisiti tip fonta `TEXT_DRAW_FONT_MODEL_PREVIEW` kako bi ova funkcija imala efekta.
 
 :::
 

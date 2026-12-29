@@ -9,7 +9,7 @@ tags: ["object"]
 
 ## Deskripcija
 
-Dobij ID modela određenog objekta ([CreateObject](CreateObject)).
+Dobij [ID modela](https://models.open.mp/?cat=objects) određenog objekta ([CreateObject](CreateObject)).
 
 | Ime      | Deskripcija                    |
 | -------- | ------------------------------ |

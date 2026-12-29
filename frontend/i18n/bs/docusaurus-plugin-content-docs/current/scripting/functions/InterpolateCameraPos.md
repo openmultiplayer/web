@@ -9,17 +9,17 @@ tags: ["player", "interpolate"]
 
 Pomjerite kameru igrača od jedne pozicije do druge, unutar postavljenog vremena. Korisno za scenarije cut scnea
 
-| Ime         | Deskripcija                                                                                                                             |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| playerid    | ID igrača čija će se kamera pomjerati.                                                                                                  |
-| Float:FromX | X pozicija kamere gdje bi se trebala početi pomicati.                                                                                   |
-| Float:FromY | Y pozicija kamere gdje bi se trebala početi pomicati.                                                                                   |
-| Float:FromZ | Z pozicija kamere gdje bi se trebala početi pomicati.                                                                                   |
-| Float:ToX   | X pozicija kamere gdje bi se trebala pomaketi.                                                                                          |
-| Float:ToY   | Y pozicija kamere gdje bi se trebala pomaketi.                                                                                          |
-| Float:ToZ   | Z pozicija kamere gdje bi se trebala pomaketi.                                                                                          |
-| time        | Vrijeme u milisekundama.                                                                                                                |
-| cut         | ['Jumpcut'](../resources/cameracutstyles) za koristiti. Zadano na CAMERA_CUT (besmisleno). Postavi na CAMERA_MOVE za glatko pomjeranje. |
+| Ime         | Deskripcija                                                                                                                                 |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid    | ID igrača čija će se kamera pomjerati.                                                                                                      |
+| Float:FromX | X pozicija kamere gdje bi se trebala početi pomicati.                                                                                       |
+| Float:FromY | Y pozicija kamere gdje bi se trebala početi pomicati.                                                                                       |
+| Float:FromZ | Z pozicija kamere gdje bi se trebala početi pomicati.                                                                                       |
+| Float:ToX   | X pozicija kamere gdje bi se trebala pomaketi.                                                                                              |
+| Float:ToY   | Y pozicija kamere gdje bi se trebala pomaketi.                                                                                              |
+| Float:ToZ   | Z pozicija kamere gdje bi se trebala pomaketi.                                                                                              |
+| time        | Vrijeme u milisekundama.                                                                                                                    |
+| cut         | ['Jumpcut'](../resources/cameracutstyles) za koristiti. Zadano na `CAMERA_CUT` (besmisleno). Postavi na `CAMERA_MOVE` za glatko pomjeranje. |
 
 ## Returns
 

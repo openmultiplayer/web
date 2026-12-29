@@ -17,6 +17,10 @@ tags: ["npc", "weapon"]
 | newstate | 新的武器状态   |
 | oldstate | 之前的武器状态 |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

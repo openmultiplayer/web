@@ -7,7 +7,7 @@ tags: ["player", "anti-cheat"]
 
 ## 描述
 
-当SendClientCheck请求完成时触发此回调。
+当[SendClientCheck](../functions/SendClientCheck)请求完成时触发此回调。
 
 | 参数     | 说明           |
 | -------- | -------------- |
@@ -17,6 +17,8 @@ tags: ["player", "anti-cheat"]
 | retndata | 检测结果       |
 
 ## 返回值
+
+此回调不处理返回值。
 
 在滤镜脚本中总是优先被调用。
 

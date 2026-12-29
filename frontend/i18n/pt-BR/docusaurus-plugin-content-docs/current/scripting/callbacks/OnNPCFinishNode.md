@@ -17,6 +17,10 @@ Esse callback é chamado quando um NPC termina de navegar em um nó completo dur
 | npcid  | O ID do NPC que finalizou o nó |
 | nodeid | O ID do nó que foi concluído   |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

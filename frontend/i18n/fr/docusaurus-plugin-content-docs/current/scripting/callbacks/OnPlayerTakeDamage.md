@@ -9,13 +9,13 @@ tags: ["player"]
 
 Cette callback est appelée lorsqu'un joueur prends des degats..
 
-| Nom                   | Description                                                                                           |
-| --------------------- | ----------------------------------------------------------------------------------------------------- |
-| `int` playerid        | L'ID du joueur qui prends les dégats.                                                                 |
-| `int` issuerid        | L'ID du joueur qui cause les dégats. Si il vaut INVALID_PLAYER_ID, le joueur les a infligés lui même. |
-| `float` Float:amount  | Le montant des dégats reçus _(vie et armure combinés)_.                                               |
-| `int` WEAPON:weaponid | L'ID de l'arme/la raison qui a causé les dégats.                                                      |
-| `int` bodypart        | La partie du corps qui s'est faite touchée.                                                           |
+| Nom                   | Description                                                                                             |
+| --------------------- | ------------------------------------------------------------------------------------------------------- |
+| `int` playerid        | L'ID du joueur qui prends les dégats.                                                                   |
+| `int` issuerid        | L'ID du joueur qui cause les dégats. Si il vaut `INVALID_PLAYER_ID`, le joueur les a infligés lui même. |
+| `float` Float:amount  | Le montant des dégats reçus _(vie et armure combinés)_.                                                 |
+| `int` WEAPON:weaponid | L'ID de l'arme/la raison qui a causé les dégats.                                                        |
+| `int` bodypart        | La partie du corps qui s'est faite touchée.                                                             |
 
 ## Valeur de retour
 

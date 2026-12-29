@@ -9,10 +9,10 @@ tags: ["player", "textdraw"]
 
 Hides a textdraw for a specific player.
 
-| Name     | Description                                                 |
-| -------- | ----------------------------------------------------------- |
-| playerid | The ID of the player that the textdraw should be hidden for |
-| text     | The ID of the textdraw to hide                              |
+| Name      | Description                                                 |
+| --------- | ----------------------------------------------------------- |
+| playerid  | The ID of the player that the textdraw should be hidden for |
+| Text:text | The ID of the textdraw to hide                              |
 
 ## ส่งคืน
 

@@ -17,6 +17,8 @@ This callback is called when someone attempts to log in to RCON in-game; success
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง

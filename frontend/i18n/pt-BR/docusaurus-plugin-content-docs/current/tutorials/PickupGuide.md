@@ -29,7 +29,7 @@ Existem duas maneiras de criar pickups. [CreatePickup](../scripting/functions/Cr
 | Float:X      | A coordenada X para o pickup aparecer.                                                              |
 | Float:Y      | A coordenada Y para o pickup aparecer.                                                              |
 | Float:Z      | A coordenada Z para o pickup aparecer.                                                              |
-| Virtualworld | O ID do mundo virtual do pickup. Um valor de -1 fará o pickup aparecer em todos os mundos virtuais. |
+| virtualworld | O ID do mundo virtual do pickup. Um valor de -1 fará o pickup aparecer em todos os mundos virtuais. |
 
 Para este exemplo, criaremos um pickup de dinheiro na Grove Street.
 

@@ -24,6 +24,6 @@ Para ser usado com [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponShot).
 
 :::caution
 
-BULLET_HIT_TYPE_PLAYER também é chamado para NPCs. Atores são ignorados por esta callback e detetados como BULLET_HIT_TYPE_NONE.
+`BULLET_HIT_TYPE_PLAYER` também é chamado para NPCs. Atores são ignorados por esta callback e detetados como `BULLET_HIT_TYPE_NONE`.
 
 :::

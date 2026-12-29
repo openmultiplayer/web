@@ -15,6 +15,8 @@ Se llama cuando un jugador recoge un pickup creado con CreatePickup.
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en el gamemode.
 
 ## Ejemplos

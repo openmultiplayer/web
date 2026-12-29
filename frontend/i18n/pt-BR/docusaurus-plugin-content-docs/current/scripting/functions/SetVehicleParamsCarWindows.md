@@ -21,7 +21,9 @@ Permite abrir e fechar as janelas de um veículo.
 
 ## Retorno
 
-[edit]
+**true** - A função foi executada com sucesso.
+
+**false** - A função falhou porque o veículo não existe.
 
 ## Funções Relacionadas
 

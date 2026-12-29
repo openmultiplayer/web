@@ -11,7 +11,7 @@ tags: ["object"]
 
 ## توضیحات
 
-شناسه مدل یه آبجکت رو برمیگردونه ([CreateObject](CreateObject)).
+[شناسه مدل](https://models.open.mp/?cat=objects) یه آبجکت رو برمیگردونه ([CreateObject](CreateObject)).
 
 | اسم      | توضیح                                 |
 | -------- | ------------------------------------- |

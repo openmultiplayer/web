@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 If a vehicle model is used in a 3D preview textdraw, this sets the two colour values for that vehicle.
 
-| Name   | Description                                                        |
-| ------ | ------------------------------------------------------------------ |
-| text   | The textdraw id that is set to display a 3D vehicle model preview. |
-| color1 | The primary color ID to set the vehicle to.                        |
-| color2 | The secondary color ID to set the vehicle to.                      |
+| Name      | Description                                                        |
+| --------- | ------------------------------------------------------------------ |
+| Text:text | The textdraw id that is set to display a 3D vehicle model preview. |
+| color1    | The primary color ID to set the vehicle to.                        |
+| color2    | The secondary color ID to set the vehicle to.                      |
 
 ## ส่งคืน
 
@@ -43,7 +43,7 @@ public OnGameModeInit()
 
 :::warning
 
-The textdraw MUST use the font type TEXT_DRAW_FONT_MODEL_PREVIEW in order for this function to have effect.
+The textdraw MUST use the font type `TEXT_DRAW_FONT_MODEL_PREVIEW` in order for this function to have effect.
 
 :::
 

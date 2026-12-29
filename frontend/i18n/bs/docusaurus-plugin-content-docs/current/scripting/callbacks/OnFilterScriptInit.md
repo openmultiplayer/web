@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Ovaj callback se poziva kada se filterskripta pokrenula. Poziva se samo unutar filterskripte koja se pokreće.
 
+## Returns
+
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 ## Primjeri
 
 ```pawn

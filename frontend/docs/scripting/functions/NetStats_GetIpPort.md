@@ -17,6 +17,10 @@ Get a player's IP **and port**.
 
 ## Returns
 
+The length of the string.
+
+**-1:** The function failed to execute.
+
 The player's IP and port is stored in the specified array.
 
 ## Examples

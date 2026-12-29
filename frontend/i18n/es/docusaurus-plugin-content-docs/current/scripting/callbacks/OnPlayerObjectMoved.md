@@ -15,6 +15,8 @@ Este callback se llama cuando un objeto de jugador es movido después de MovePla
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

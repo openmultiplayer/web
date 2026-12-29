@@ -9,10 +9,10 @@ tags: ["player variable", "pvar"]
 
 Dobija tip (cijli broj, float ili string) igračeve varijable.
 
-| Ime      | Deskripcija                                            |
-| -------- | ------------------------------------------------------ |
-| playerid | ID igrača od čije igračeve varijable treba dobiti tip. |
-| varname  | Ime igračeve varijable za dobiti tip.                  |
+| Ime       | Deskripcija                                            |
+| --------- | ------------------------------------------------------ |
+| playerid  | ID igrača od čije igračeve varijable treba dobiti tip. |
+| varname[] | Ime igračeve varijable za dobiti tip.                  |
 
 ## Returns
 

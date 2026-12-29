@@ -9,7 +9,7 @@ tags: ["dialog"]
 
 ## Описание
 
-Этот коллбэк вызывается, когда игрок взаимодействует с диалогом, показанным ему через ShowPlayerDialog.
+Коллбэк вызывается, когда игрок отвечает на диалог, показанный с помощью ShowPlayerDialog. Игрок может нажать кнопку диалога, клавишу Enter или Esc либо дважды щёлкнуть по пункту списка.
 
 | Аргумент    | Описание                                                                                                                                 |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -21,7 +21,10 @@ tags: ["dialog"]
 
 ## Результат
 
-Коллбэк всегда срабатывает в filterscript'ах первее, поэтому `return 1` не позволяет другим фильтрскриптам вызвать этот коллбэк
+Сначала коллбэк вызывается в фильтрскриптах, затем в игровом режиме.
+
+- Верните **1**, если вы обработали ответ на диалог. Тогда другие фильтрскрипты его не получат.
+- Верните **0**, если ваш скрипт не обрабатывает этот диалог. Тогда ответ сможет обработать следующий фильтрскрипт.
 
 ## Пример
 
@@ -32,7 +35,7 @@ tags: ["dialog"]
 #define DIALOG_RULES 1
 
 // В каком-либо месте кода
-ShowPlayerDialog(playerid, DIALOG_RULES, DIALOG_STYLE_MSGBOX, "Правила сервера", "- Нет читам!\n- Не спамить\n- Уважать администрации\n\nВы принимаете данные правила?", "Да", "Нет");
+ShowPlayerDialog(playerid, DIALOG_RULES, DIALOG_STYLE_MSGBOX, "Правила сервера", "- Нет читам!\n- Не спамить\n- Уважать администрацию\n\nВы принимаете данные правила?", "Да", "Нет");
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 {
@@ -40,7 +43,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
     {
         if (response) // Если игрок нажал на 'Да' или нажал Enter
         {
-            SendClientMessage(playerid, COLOR_GREEN, "Thank you for agreeing to the server rules!");
+            SendClientMessage(playerid, COLOR_GREEN, "Спасибо, что приняли правила сервера!");
         }
         else // Если игрок нажал на 'Нет' или нажал Esc
         {
@@ -95,7 +98,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 ```pawn
 #define DIALOG_WEAPONS 3
 
-// In some command
+// В обработчике команды
 ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_LIST, "Оружие", "Desert Eagle\nAK-47\nБоевой дробовик", "Выбрать", "Закрыть");
 
 public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
@@ -109,7 +112,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
             {
                 case 0: GivePlayerWeapon(playerid, WEAPON_DEAGLE, 14); // Выдаём desert eagle
                 case 1: GivePlayerWeapon(playerid, WEAPON_AK47, 120); // Выдаём AK-47
-                case 2: GivePlayerWeapon(playerid, WEAPON_SHOTGSPA, 28); // Выдаём Боевой дробовик
+                case 2: GivePlayerWeapon(playerid, WEAPON_SHOTGSPA, 28); // Выдаём боевой дробовик
             }
         }
         return 1; // Мы обработали диалог, поэтому возвращаем 1. Прямо как в OnPlayerCommandText.
@@ -124,9 +127,9 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 ```pawn
 #define DIALOG_WEAPONS 3
 
-// In some command
-ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Weapons",
-"Weapon\tAmmo\tPrice\n\
+// В обработчике команды
+ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Оружие",
+"Оружие\tПатроны\tЦена\n\
 M4\t120\t500\n\
 MP5\t90\t350\n\
 AK-47\t120\t400",
@@ -169,7 +172,7 @@ public OnDialogResponse(playerid, dialogid, response, listitem, inputtext[])
 
 :::warning
 
-Диалог, показанный игроку, не скрывается при рестарте сервера, что приводит к предупреждению: "Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID" if a player responded to this dialog after restart."
+При перезапуске игрового режима диалог у игрока не закрывается автоматически. Если игрок ответит на него после перезапуска, сервер выведет предупреждение `Warning: PlayerDialogResponse PlayerId: 0 dialog ID doesn't match last sent dialog ID`.
 
 :::
 

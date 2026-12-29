@@ -9,9 +9,9 @@ tags: ["administration", "ip address"]
 
 Unblock an IP address that was previously blocked using BlockIpAddress.
 
-| Name       | Description                |
-| ---------- | -------------------------- |
-| ip_address | The IP address to unblock. |
+| Name         | Description                |
+| ------------ | -------------------------- |
+| ip_address[] | The IP address to unblock. |
 
 ## ส่งคืน
 

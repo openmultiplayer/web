@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Sets the text color of a textdraw
 
-| Name  | Description                                     |
-| ----- | ----------------------------------------------- |
-| text  | The ID of the textdraw to change the color of.. |
-| color | The color to set the textdraw to.               |
+| Name      | Description                                     |
+| --------- | ----------------------------------------------- |
+| Text:text | The ID of the textdraw to change the color of.. |
+| color     | The color to set the textdraw to.               |
 
 ## ส่งคืน
 

@@ -8,10 +8,10 @@ tags: ["player", "textdraw"]
 
 Este callback se llama cuando un jugador clickea en un textdraw o cancela el modo de selección con la tecla ESC.
 
-| Name      | Description                                                                   |
-| --------- | ----------------------------------------------------------------------------- |
-| playerid  | The ID of the player that clicked on the textdraw.                            |
-| clickedid | The ID of the clicked textdraw. INVALID_TEXT_DRAW if selection was cancelled. |
+| Name      | Description                                                                     |
+| --------- | ------------------------------------------------------------------------------- |
+| playerid  | The ID of the player that clicked on the textdraw.                              |
+| clickedid | The ID of the clicked textdraw. `INVALID_TEXT_DRAW` if selection was cancelled. |
 
 ## Devoluciones
 

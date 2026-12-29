@@ -7,7 +7,7 @@ tags: ["vehicle"]
 
 :::warning
 
-Essa callback **só é chamada** quando um veículo **re**nasce. CreateVehicle e AddStaticVehicleEx **não chamarão** essa callback.
+Essa callback **só é chamada** quando um veículo **re**nasce. [CreateVehicle](../functions/CreateVehicle) e [AddStaticVehicleEx](../functions/AddStaticVehicleEx) **não chamarão** essa callback.
 
 :::
 
@@ -25,7 +25,7 @@ Essa callback é chamada quando um veículo **re**nasce.
 
 **1** - Indica que essa callback vai ser passada para outros Filterscripts em seguida.
 
-Sempre é chamada primeiro em Filterscripts.
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

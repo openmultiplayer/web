@@ -13,10 +13,7 @@ tags: ["actor"]
 
 ## คำอธิบาย
 
-Gets the highest actorid created on the server.
-
-| Name | Description |
-| ---- | ----------- |
+Gets the highest actorid created on the server. Note that in SA:MP this function is broken and will return `0` even when there are no actors. open.mp correct this to return `-1`, but also deprecate the function in favour of `MAX_ACTORS` or `foreach`.
 
 ## ตัวอย่าง
 

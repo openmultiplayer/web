@@ -16,7 +16,9 @@ Esta callback é chamada quano um jogador seleciona um item de um menu ([ShowMen
 
 ## Retorno
 
-Sempre é chamada primeiro na Gamemode.
+Esta callback não lida com retornos.
+
+Sempre é chamada primeiro na gamemode.
 
 ## Exemplo
 

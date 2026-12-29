@@ -16,6 +16,8 @@ Bir araç, oyuncunun işlem alanının dışına çıktığında çağırılır 
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek

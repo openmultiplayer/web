@@ -10,11 +10,11 @@ tags: ["core", "property"]
 
 Verifique se existe uma propriedade.
 
-| Nome   | Descrição                                                                                                                  |
-| ------ | -------------------------------------------------------------------------------------------------------------------------- |
-| id     | A [máquina virtual](https://en.wikipedia.org/wiki/Virtual_machine) a ser usada, você deve manter este zero. _(opcional=0)_ |
-| name[] | O nome da propriedade, você deve manter este "".                                                                           |
-| value  | O ID exclusivo da propriedade. Use a função hash para calculá-lo a partir de uma string. _(opcional=cellmin)_              |
+| Nome         | Descrição                                                                                                                  |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| id           | A [máquina virtual](https://en.wikipedia.org/wiki/Virtual_machine) a ser usada, você deve manter este zero. _(opcional=0)_ |
+| const name[] | O nome da propriedade, você deve manter este "".                                                                           |
+| value        | O ID exclusivo da propriedade. Use a função hash para calculá-lo a partir de uma string. _(opcional=cellmin)_              |
 
 ## Retornos
 

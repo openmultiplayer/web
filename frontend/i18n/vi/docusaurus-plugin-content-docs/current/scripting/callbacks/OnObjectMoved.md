@@ -15,6 +15,8 @@ Callback này được gọi khi một đối tượng di chuyển sau khi MoveO
 
 ## Trả Về
 
+Callback này không xử lý trả về.
+
 Callback này luôn được gọi đầu tiên trong các filterscript.
 
 ## Ví Dụ

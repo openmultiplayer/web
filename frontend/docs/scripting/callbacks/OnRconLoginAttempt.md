@@ -17,6 +17,8 @@ This callback is called when someone attempts to log in to RCON in-game, regardl
 
 ## Returns
 
+This callback does not handle returns.
+
 This callback is always called first in filterscripts.
 
 ## Examples

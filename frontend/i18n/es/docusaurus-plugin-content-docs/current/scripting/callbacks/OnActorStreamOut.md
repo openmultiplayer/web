@@ -17,6 +17,8 @@ Este callback se llama cuando un actor se deja de transmitir por el cliente de u
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

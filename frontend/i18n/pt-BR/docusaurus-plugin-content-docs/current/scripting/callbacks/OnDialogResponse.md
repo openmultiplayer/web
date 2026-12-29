@@ -175,4 +175,4 @@ Um dialog de jogador não é escondido ao reiniciar o gamemode, ocasionando em u
 
 As seguintes funções podem ser úteis, pois estão relacionadas a esta callback.
 
-- [ShowPlayerDialog](../functions/ShowPlayerDialog): Show a dialog to a player.
+- [ShowPlayerDialog](../functions/ShowPlayerDialog): Mostra ao jogador uma caixa de diálogo síncrona (apenas uma por vez).

@@ -5,7 +5,7 @@ description: Bir araca 3D text label bağlar.
 tags: ["vehicle", "3dtextlabel"]
 ---
 
-## Description
+## Açıklama
 
 Bu fonksiyon bir araca 3D text label bağlamanızı sağlar.
 
@@ -46,7 +46,7 @@ public OnGameModeExit()
 
 - [Create3DTextLabel](Create3DTextLabel): 3D text label oluşturun.
 - [Delete3DTextLabel](Delete3DTextLabel): 3D text label silin.
-- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): Attach a 3D text label to a player.
+- [Attach3DTextLabelToPlayer](Attach3DTextLabelToPlayer): 3D Metin etiketini oyuncuya bağlar.
 - [Update3DTextLabelText](Update3DTextLabelText): Bir 3D text labelin metnini değiştirin.
 - [CreatePlayer3DTextLabel](CreatePlayer3DTextLabel): Sadece bir oyuncuya özel 3D text label oluşturun.
 - [DeletePlayer3DTextLabel](DeletePlayer3DTextLabel): Oyuncuya bağlı 3D text labeli silin.

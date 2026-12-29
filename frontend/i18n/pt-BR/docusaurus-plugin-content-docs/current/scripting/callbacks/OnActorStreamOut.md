@@ -18,6 +18,8 @@ Esta callback é chamada quando um ator é descarregado (torna-se invisível) pa
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos

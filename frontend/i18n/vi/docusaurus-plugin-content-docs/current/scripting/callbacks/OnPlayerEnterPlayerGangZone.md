@@ -18,6 +18,8 @@ Callback này được gọi khi một người chơi vào khu vực băng nhóm
 
 ## Trả Về
 
+Callback này không xử lý các giá trị trả về.
+
 Callback này luôn được gọi đầu tiên trong gamemode.
 
 ## Ví Dụ

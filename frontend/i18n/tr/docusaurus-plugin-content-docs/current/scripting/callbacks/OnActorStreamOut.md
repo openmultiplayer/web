@@ -22,6 +22,8 @@ Bu geri çağırma, bir aktör oyuncunun akış alanından ayrıldığında teti
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman filterscript'lerde ilk olarak çağrılır.
 
 ## Örnek

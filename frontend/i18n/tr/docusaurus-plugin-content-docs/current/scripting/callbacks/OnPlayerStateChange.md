@@ -17,7 +17,9 @@ Bu fonksiyon, bir oyuncu [durumunu](../resources/playerstates) değiştirdiğind
 
 ## Çalışınca Vereceği Sonuçlar
 
-Filtercsript komutlarında her zaman ilk olarak çağrılır.
+Bu geri çağırma dönüşleri ele almaz.
+
+Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
 

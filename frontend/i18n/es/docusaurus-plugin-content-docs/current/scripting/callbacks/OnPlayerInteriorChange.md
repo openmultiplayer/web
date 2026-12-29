@@ -16,6 +16,8 @@ Se llama cuando un jugador cambia de interior. Puede ser desencadenada por SetPl
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en el gamemode.
 
 ## Ejemplos

@@ -53,7 +53,7 @@ Preporučuje se upotreba CIJELIH brojeva umjesto decimalnih mjesta prilikom krei
 
 :::warning
 
-Kodovi mapiranja tipkovnice (kao što je `~k~~VEHICLE_ENTER_EXIT~` Ne radi duže od 255. znaka).
+Kodovi mapiranja tastature (kao što je ~k~~VEHICLE_ENTER_EXIT~) ne rade poslije 255. znaka.
 
 :::
 

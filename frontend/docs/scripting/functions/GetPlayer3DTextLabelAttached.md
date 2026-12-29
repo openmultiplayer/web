@@ -22,6 +22,10 @@ Gets the player's 3D text label attached data.
 | &parentPlayerid     | A variable into which to store the parentPlayerid, passed by reference.  |
 | &parentVehicleid    | A variable into which to store the parentVehicleid, passed by reference. |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 An example for parentPlayerid:

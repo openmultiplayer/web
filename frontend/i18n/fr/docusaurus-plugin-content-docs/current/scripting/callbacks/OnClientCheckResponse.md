@@ -18,6 +18,8 @@ Ce rappel est appelé lorsque la demande SendClientCheck est terminée.
 
 ## Retours
 
+Ce rappel ne gère pas les retours.
+
 Il est toujours appelé en premier dans les filtrescripts.
 
 ## Exemples

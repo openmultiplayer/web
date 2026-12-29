@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Dodaje sjenku na donju desnu stranu teksta u player-textdrawu. Font sjene odgovara fontu teksta.
 
-| Ime      | Deskripcija                                                   |
-| -------- | ------------------------------------------------------------- |
-| playerid | ID igrača čijem se player-textdrawu postavlja veličina sjene. |
-| text     | ID player-textdrawa za izmijeniti.                            |
-| size     | Veličina sjene. 0 će sakriti sjenu.                           |
+| Ime             | Deskripcija                                                   |
+| --------------- | ------------------------------------------------------------- |
+| playerid        | ID igrača čijem se player-textdrawu postavlja veličina sjene. |
+| PlayerText:text | ID player-textdrawa za izmijeniti.                            |
+| size            | Veličina sjene. 0 će sakriti sjenu.                           |
 
 ## Returns
 

@@ -17,6 +17,8 @@ Pozvan kada igrač promijeni enterijer. Može biti izazvano od strane [SetPlayer
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u gamemode-u.
 
 ## Primjeri

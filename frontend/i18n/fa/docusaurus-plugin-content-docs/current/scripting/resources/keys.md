@@ -50,7 +50,7 @@ tags: ["player", "keys"]
 ```
 
 <div dir="rtl" style={{ textAlign: "right" }}>
-یا از KEY_HANDBRAKE استفاده کنید.
+یا از `KEY_HANDBRAKE` استفاده کنید.
 
 **(2)** این کلید وقتی که پلیر در [حالت تماشاگر](../functions/TogglePlayerSpectating) تشخیص داده نمیشود.
 

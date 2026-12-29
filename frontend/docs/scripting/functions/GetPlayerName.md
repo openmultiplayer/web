@@ -9,17 +9,19 @@ tags: ["player"]
 
 Get a player's name.
 
-| Name     | Description                                                                                                                                     |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| playerid | The ID of the player to get the name of.                                                                                                        |
-| name[]   | An array into which to store the name, passed by reference.                                                                                     |
-| len      | The length of the string that should be stored. Recommended to be MAX_PLAYER_NAME + 1. The + 1 is necessary to account for the null terminator. |
+| Name     | Description                                                                                                                                       |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid | The ID of the player to get the name of.                                                                                                          |
+| name[]   | An array into which to store the name, passed by reference.                                                                                       |
+| len      | The length of the string that should be stored. Recommended to be `MAX_PLAYER_NAME` + 1. The + 1 is necessary to account for the null terminator. |
 
 ## Return Values
 
 Returns the length of the player's name.
 
 **0** if player specified doesn't exist.
+
+The player's name is stored in the specified array.
 
 ## Examples
 

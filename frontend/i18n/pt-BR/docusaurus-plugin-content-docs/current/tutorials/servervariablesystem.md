@@ -40,7 +40,7 @@ O sistema SVar é o mesmo que as PVars, porém as variáveis criadas são globai
 ## Funções Relacionadas
 
 - [SetSVarInt](../scripting/functions/SetSVarInt): define um inteiro para uma variável de servidor.
-- [GetSVarInt](../scripting/functions/GetSVarInt): obtém uma variável de servidor como inteiro.
+- [GetSVarInt](../scripting/functions/GetSVarInt): obtém o inteiro previamente definido de uma variável de servidor.
 - [SetSVarString](../scripting/functions/SetSVarString): define uma string para uma variável de servidor.
 - [GetSVarString](../scripting/functions/GetSVarString): obtém a string previamente definida de uma variável de servidor.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): define um float para uma variável de servidor.

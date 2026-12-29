@@ -27,6 +27,10 @@ tags: ["class"]
 | WEAPON:weapon3 | 第三把生成武器                         |
 | ammo3          | 第三把武器弹药量                       |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

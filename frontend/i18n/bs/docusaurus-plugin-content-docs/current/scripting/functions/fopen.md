@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Otvorite datoteku (za čitanje ili pisanje).
 
-| Ime    | Deskripcija                                                                                                                            |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| name[] | Path do datoteke koju treba otvoriti (ako je navedeno samo ime datoteke, otvorit će datoteku s imenom navedenim u mapi 'scriptfiles'). |
-| mode   | Režim kojim treba otvoriti datoteku (zadano: io_readwrite).                                                                            |
+| Ime          | Deskripcija                                                                                                                            |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| const name[] | Path do datoteke koju treba otvoriti (ako je navedeno samo ime datoteke, otvorit će datoteku s imenom navedenim u mapi 'scriptfiles'). |
+| mode         | Režim kojim treba otvoriti datoteku (zadano: io_readwrite).                                                                            |
 
 ## Returns
 

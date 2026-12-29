@@ -51,4 +51,7 @@ public OnGameModeInit()
 
 - [CreatePickup](CreatePickup): Создать пикап.
 - [DestroyPickup](DestroyPickup): Уничтожить пикап.
+
+## Связанные автовызываемые функции
+
 - [OnPlayerPickUpPickup](../callbacks/OnPlayerPickUpPickup): Вызывается когда игрок подбирает пикап.

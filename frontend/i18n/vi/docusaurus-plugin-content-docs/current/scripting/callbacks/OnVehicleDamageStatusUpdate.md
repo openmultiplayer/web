@@ -25,6 +25,8 @@ Callback này được gọi khi một phần tử của xe như cửa, lốp, t
 
 **0** - Cho biết rằng callback này sẽ được truyền đến filterscript tiếp theo.
 
+Callback này luôn được gọi đầu tiên trong filterscripts.
+
 ## Ví dụ
 
 ```pawn

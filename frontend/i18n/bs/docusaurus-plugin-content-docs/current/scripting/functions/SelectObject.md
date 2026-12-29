@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [DestroyObject](DestroyObject): Uništi objekat.
 - [MoveObject](MoveObject): Pomjeri objekat.
 - [EditObject](EditObject): Uredi objekat.
-- [EditPlayerObject](EditPlayerObject): Uredi objekat.
+- [EditPlayerObject](EditPlayerObject): Uredi player objekat.
 - [EditAttachedObject](EditAttachedObject): Uredi prikvačeni objekat.
 - [CancelEdit](CancelEdit): Prekini uređivanje objekta.
 - [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): Pozvano kada igrač odabere objekat.

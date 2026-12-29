@@ -2,7 +2,7 @@
 title: SetPlayerCameraPos
 sidebar_label: SetPlayerCameraPos
 description: Sets the camera to a specific position for a player.
-tags: ["player", "camera"]
+tags: ["player", "camera", "position"]
 ---
 
 ## Description

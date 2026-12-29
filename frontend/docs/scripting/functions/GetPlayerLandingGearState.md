@@ -11,6 +11,10 @@ tags: ["player", "vehicle"]
 
 Gets the [landing gear state](../resources/landinggearstate) of the current player's vehicle.
 
+## Returns
+
+The [landing gear state](../resources/landinggearstate) of the player's vehicle. `0` if the player does not exist or is not in a vehicle.
+
 ## Parameters
 
 | Name     | Description           |

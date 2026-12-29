@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 设置玩家文本绘图的尺寸（当启用[PlayerTextDrawUseBox](PlayerTextDrawUseBox)时的方框尺寸，或用于[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)的可点击区域）
 
-| 参数              | 说明                                                                  |
-| ----------------- | --------------------------------------------------------------------- |
-| playerid          | 要设置尺寸的玩家 ID                                                   |
-| PlayerText:textid | 要设置尺寸的玩家文本绘图的 ID                                         |
-| Float:width       | X 轴尺寸（左右方向），遵循与 TextDrawCreate 相同的 640x480 网格坐标系 |
-| Float:height      | Y 轴尺寸（上下方向），遵循与 TextDrawCreate 相同的 640x480 网格坐标系 |
+| 参数              | 说明                                                                                    |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| playerid          | 要设置尺寸的玩家 ID                                                                     |
+| PlayerText:textid | 要设置尺寸的玩家文本绘图的 ID                                                           |
+| Float:width       | X 轴尺寸（左右方向），遵循与 [TextDrawCreate](TextDrawCreate) 相同的 640x480 网格坐标系 |
+| Float:height      | Y 轴尺寸（上下方向），遵循与 [TextDrawCreate](TextDrawCreate) 相同的 640x480 网格坐标系 |
 
 ## 返回值
 
@@ -44,7 +44,7 @@ public OnPlayerConnect(playerid)
   - 对齐方式 2（居中）: 需交换 width/height 参数，width 表示方框总宽度
   - 对齐方式 3（右对齐）: width/height 表示方框左边界起始坐标
 - 特殊字体处理：使用[字体类型](PlayerTextDrawFont) 4（精灵图）和 5（模型预览）时，width/height 参数将从角点坐标转换为宽高偏移量
-- 坐标系原点：方框从 TextDrawCreate 坐标点向上 10.0 单位、向左 5.0 单位处开始
+- 坐标系原点：方框从 [TextDrawCreate](TextDrawCreate) 坐标点向上 10.0 单位、向左 5.0 单位处开始
 - 交互区域定义：此函数定义的区域将作为[PlayerTextDrawSetSelectable](PlayerTextDrawSetSelectable)的可点击区域（无论是否显示方框）
 
 :::

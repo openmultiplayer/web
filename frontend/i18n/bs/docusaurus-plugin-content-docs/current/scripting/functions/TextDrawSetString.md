@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Mijenja tekst na textdrawu.
 
-| Ime      | Deskripcija              |
-| -------- | ------------------------ |
-| text     | textdraw za izmijeniti.  |
-| string[] | Novi string za textdraw. |
+| Ime       | Deskripcija              |
+| --------- | ------------------------ |
+| Text:text | textdraw za izmijeniti.  |
+| string[]  | Novi string za textdraw. |
 
 ## Returns
 

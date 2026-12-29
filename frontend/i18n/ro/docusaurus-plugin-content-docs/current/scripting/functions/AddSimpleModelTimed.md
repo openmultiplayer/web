@@ -16,8 +16,8 @@ Adaugă un nou model de obiect simplu personalizat pentru descărcare. Fișierel
 | virtualworld | ID-ul lumii virtuale pentru a face modelul disponibil la. Folosiți -1 pentru toate lumile.                                                            |
 | baseid       | [ID-ul modelului de obiect](https://models.open.mp/?cat=objects) de bază de utilizat (obiectul original de utilizat atunci când descărcarea eșuează). |
 | newid        | ID-ul noului model de obiect a variat de la -1000 la -30000 (29000 de sloturi) pentru a fi utilizat ulterior cu CreateObject sau CreatePlayerObject.  |
-| dffname      | Numele fișierului de coliziune a modelului **.dff** situat în dosarul serverului de modele în mod implicit (setare artpath).                          |
-| txdname      | Numele fișierului de textură model **.txd** situat în dosarul serverului modele în mod implicit (setare artpath).                                     |
+| dffname[]    | Numele fișierului de coliziune a modelului **.dff** situat în dosarul serverului de modele în mod implicit (setare artpath).                          |
+| txdname[]    | Numele fișierului de textură model **.txd** situat în dosarul serverului modele în mod implicit (setare artpath).                                     |
 | timeon       | Ora jocului mondial (ora) va apărea acest obiect                                                                                                      |
 | timeoff      | Timpul de joc mondial (ora) acestui obiect va dispărea                                                                                                |
 
@@ -55,4 +55,7 @@ public OnGameModeInit()
 ## Funcții conexe
 
 - [AddSimpleModel](AddSimpleModel): Adaugă un nou model de obiect simplu personalizat pentru descărcare.
+
+## Callback-uri similare
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Apelat când un jucător termină de descărcat modele personalizate.

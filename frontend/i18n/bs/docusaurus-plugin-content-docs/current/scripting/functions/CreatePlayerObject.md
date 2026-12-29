@@ -23,7 +23,7 @@ Kreira objekat koji će biti vidljiv samo jednom igraču.
 
 ## Returns
 
-ID objekta koji je kreiran, ili INVALID_OBJECT_ID ako je dostignut limit objekata (MAX_OBJECTS).
+ID objekta koji je kreiran, ili `INVALID_OBJECT_ID` ako je dostignut limit objekata (`MAX_OBJECTS`).
 
 ## Primjeri
 
@@ -48,7 +48,7 @@ public OnPlayerDisconnect(playerid, reason)
 
 ## Srodne Funkcije
 
-- [DestroyPlayerObject](DestroyPlayerObject): Destroy a player object.
+- [DestroyPlayerObject](DestroyPlayerObject): Uništi player objekat.
 - [IsValidPlayerObject](IsValidPlayerObject): Provjeri da li je određeni player objekat validan.
 - [MovePlayerObject](MovePlayerObject): Pomjeri player objekat.
 - [StopPlayerObject](StopPlayerObject): Zaustavi player objekat od kretanja.

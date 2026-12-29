@@ -58,5 +58,8 @@ Utilizarea unui ID de componentă nevalid blochează jocul jucătorului. Nu exis
 - [RemoveVehicleComponent](RemoveVehicleComponent): Scoateți o componentă dintr-un vehicul.
 - [GetVehicleComponentInSlot](GetVehicleComponentInSlot): Verificați ce componente are un vehicul.
 - [GetVehicleComponentType](GetVehicleComponentType): Verificați tipul de componentă prin ID.
+
+## Callback-uri similare
+
 - [OnVehicleMod](../callbacks/OnVehicleMod): Apelat când un vehicul este modificat.
 - [OnEnterExitModShop](../callbacks/OnEnterExitModShop): Apelat când un vehicul intră sau iese dintr-un magazin de moduri.

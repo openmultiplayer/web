@@ -53,14 +53,14 @@ Bu fonksiyon hasar almayan NPC'lerde çağırılmaz, (NPC'ler varsayılan olarak
 
 ## Bağlantılı Fonksiyonlar
 
-- [CreateActor](../functions/CreateActor): Create an actor (static NPC).
-- [SetActorInvulnerable](../functions/SetActorInvulnerable): Set actor invulnerable.
-- [SetActorHealth](../functions/SetActorHealth): Set the health of an actor.
-- [GetActorHealth](../functions/GetActorHealth): Gets the health of an actor.
-- [IsActorInvulnerable](../functions/IsActorInvulnerable): Check if actor is invulnerable.
-- [IsValidActor](../functions/IsValidActor): Check if actor id is valid.
+- [CreateActor](../functions/CreateActor): Aktör oluşturma (statik NPC).
+- [SetActorInvulnerable](../functions/SetActorInvulnerable): Aktörün dokunulmazlığını düzenleme.
+- [SetActorHealth](../functions/SetActorHealth): Aktörün can değerini düzenleme.
+- [GetActorHealth](../functions/GetActorHealth): Aktörün can değerini kontrol etme.
+- [IsActorInvulnerable](../functions/IsActorInvulnerable): Aktörün dokunulmazlığını kontrol etme.
+- [IsValidActor](../functions/IsValidActor): Aktörün oluşturulup oluşturulmadığını kontrol etme.
 
 ## Bağlantılı Geri Çağırmalar
 
-- [OnActorStreamOut](OnActorStreamOut): Called when an actor streams out by a player.
-- [OnPlayerStreamIn](OnPlayerStreamIn): Called when a player streams in for another player.
+- [OnActorStreamOut](OnActorStreamOut): Bu callback, bir aktör oyuncunun akış alanından ayrıldığında tetiklenir.
+- [OnPlayerStreamIn](OnPlayerStreamIn): Bu fonksiyon, bir oyuncu başka bir oyuncunun streamer bölgesinde yayınlandığında çağrılır.

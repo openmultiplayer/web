@@ -58,4 +58,6 @@ Each paintjob has information about vehicle's ID and name.
 - [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Change a vehicle's paintjob.
 - [ChangeVehicleColor](../functions/ChangeVehicleColor): Set the color of a vehicle.
 
-- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Called when a vehicle's paintjob is changed.
+## Related Callbacks
+
+- [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Called when a player previews a vehicle paintjob in a mod shop.

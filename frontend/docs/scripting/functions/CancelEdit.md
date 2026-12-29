@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SelectObject](SelectObject): Select an object.
 - [EditObject](EditObject): Edit an object.
-- [EditPlayerObject](EditPlayerObject): Edit an object.
+- [EditPlayerObject](EditPlayerObject): Edit a player-object.
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [CreateObject](CreateObject): Create an object.
 - [DestroyObject](DestroyObject): Destroy an object.

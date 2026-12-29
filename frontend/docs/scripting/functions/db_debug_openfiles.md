@@ -15,6 +15,10 @@ This function is deprecated. Please see [DB_GetDatabaseConnectionCount](DB_GetDa
 
 The function gets the number of open database connections for debugging purposes.
 
+## Returns
+
+The number of open database connections.
+
 ## Related Functions
 
 - [db_open](db_open): Open a connection to an SQLite database

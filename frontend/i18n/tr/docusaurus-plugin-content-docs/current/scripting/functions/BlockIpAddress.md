@@ -9,10 +9,10 @@ tags: ["ip address"]
 
 IP adresini sunucudan bloklar. Belirtilen oyuncu girmeye çalıştığında sunucudan bloklandığına dair mesaj alır ve giremez. Belirtilen IP'ye sahip birisi eğer sunucu üzerinde aktifse bir kaç saniye içerisinde yasaklanır ve zaman aşımına uğrar, bir süre sonra tekrar girmeye çalıştığında yasaklandığına dair mesaj alır ve sunucuyla bağlantı kuramaz.
 
-| Parametre  | Açıklama                                                                                    |
-| ---------- | ------------------------------------------------------------------------------------------- |
-| ip_address | Bloklanacak IP adresi.                                                                      |
-| timems     | IP'nin engelleneceği süre (milisaniye cinsinden). 0, belirsiz bir süre için kullanılabilir. |
+| Parametre    | Açıklama                                                                                    |
+| ------------ | ------------------------------------------------------------------------------------------- |
+| ip_address[] | Bloklanacak IP adresi.                                                                      |
+| timems       | IP'nin engelleneceği süre (milisaniye cinsinden). 0, belirsiz bir süre için kullanılabilir. |
 
 ## Çalışınca Vereceği Sonuçlar
 
@@ -42,4 +42,7 @@ Joker karakterler bu fonksiyonla kullanılabilir, örneğin `6.9.*.*` IP'sinin e
 ## Bağlantılı Fonksiyonlar
 
 - [UnBlockIpAddress](UnBlockIpAddress): Bloklanmış bir IP'nin bloklanmasını kaldırma.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): Bu fonksiyon, bir oyuncu sunucuya bağlanmaya çalışırken çağrılır.

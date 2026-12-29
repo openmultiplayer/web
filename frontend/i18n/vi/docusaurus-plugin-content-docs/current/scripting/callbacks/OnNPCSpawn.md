@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Callback này được gọi khi một NPC được sinh ra.
 
+## Trả Về
+
+Callback này không xử lý các giá trị trả về.
+
 ## Ví Dụ
 
 ```pawn

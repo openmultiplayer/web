@@ -16,6 +16,8 @@ Callback này được gọi khi một đối tượng của người chơi đư
 
 ## Trả Về
 
+Callback này không xử lý trả về.
+
 Callback này luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví Dụ

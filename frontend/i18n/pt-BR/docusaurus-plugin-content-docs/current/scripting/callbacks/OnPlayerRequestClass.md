@@ -18,7 +18,7 @@ Chamado quando um jogador muda de classe na seleção de classe (e quando a sele
 
 Retornando **0** nesta callback irá impedir que o player spawne. O player pode ser forçado a spawnar quando [SpawnPlayer](../functions/SpawnPlayer) for usado.
 
-Sempre é chamada primeiro em Filterscripts.
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

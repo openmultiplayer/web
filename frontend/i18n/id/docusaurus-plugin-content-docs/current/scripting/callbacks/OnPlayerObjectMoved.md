@@ -16,6 +16,8 @@ Callback ini dipanggil ketika objek pemain dipindahkan setelah MovePlayerObject 
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Selalu terpanggil pertama di filterscript.
 
 ## Contoh

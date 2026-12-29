@@ -41,14 +41,14 @@ public OnPlayerRequestDownload(playerid, type, crc)
     if (!IsPlayerConnected(playerid)) return 0;
 
     if (type == DOWNLOAD_REQUEST_TEXTURE_FILE) {
-        foundfilename = FindTextureFileNameFromCRC(crc, dlfilename, 64);
+        foundfilename = FindTextureFileNameFromCRC(crc, dlfilename, sizeof(dlfilename));
     }
     else if (type == DOWNLOAD_REQUEST_MODEL_FILE) {
-        foundfilename = FindModelFileNameFromCRC(crc, dlfilename, 64);
+        foundfilename = FindModelFileNameFromCRC(crc, dlfilename, sizeof(dlfilename));
     }
 
     if (foundfilename) {
-        format(fullurl, 256, "%s/%s", baseurl, dlfilename);
+        format(fullurl, sizeof(fullurl), "%s/%s", baseurl, dlfilename);
         RedirectDownload(playerid, fullurl);
     }
 

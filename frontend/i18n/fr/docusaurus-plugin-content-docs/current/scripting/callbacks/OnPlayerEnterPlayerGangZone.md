@@ -18,6 +18,8 @@ Ce rappel est appelé lorsqu'un joueur entre dans une zone de gang de joueur.
 
 ## Retours
 
+Ce rappel ne gère pas les retours.
+
 Il est toujours appelé en premier dans le gamemode.
 
 ## Exemples

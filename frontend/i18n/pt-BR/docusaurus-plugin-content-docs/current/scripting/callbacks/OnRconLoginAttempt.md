@@ -17,6 +17,8 @@ Essa callback é executada quando algum jogador tenta login na RCON; seja ele be
 
 ## Retornos
 
+Esta callback não lida com retornos.
+
 Sempre executada primeiro nos filterscripts.
 
 ## Exemplos

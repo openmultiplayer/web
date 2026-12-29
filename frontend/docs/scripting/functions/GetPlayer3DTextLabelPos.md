@@ -19,6 +19,10 @@ Gets the player's 3D text label position.
 | &Float:y            | An float variable into which to store the Y coordinate, passed by reference. |
 | &Float:z            | An float variable into which to store the Z coordinate, passed by reference. |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

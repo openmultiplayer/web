@@ -11,7 +11,7 @@ Postavi Model za textdraw prikaz modela. Klikni ovdje da vidiš efekat ove funkc
 
 | Ime        | Deskripcija                                |
 | ---------- | ------------------------------------------ |
-| text       | ID textdrawa koji će prikazati 3D pregled. |
+| Text:text  | ID textdrawa koji će prikazati 3D pregled. |
 | modelindex | GTA SA ili SA:MP model ID za prikazati.    |
 
 ## Returns

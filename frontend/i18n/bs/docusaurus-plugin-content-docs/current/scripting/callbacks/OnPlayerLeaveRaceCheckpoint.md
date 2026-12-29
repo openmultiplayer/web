@@ -15,6 +15,8 @@ Ovaj callback se poziva kada igrač napusti race checkpoint.
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

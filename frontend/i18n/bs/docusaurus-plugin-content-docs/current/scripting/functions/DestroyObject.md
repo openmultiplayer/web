@@ -39,7 +39,7 @@ public OnObjectMoved(objectid)
 - [GetObjectRot](GetObjectRot): Provjeri rotaciju objekta.
 - [AttachObjectToPlayer](AttachObjectToPlayer): Prikvači objekat za igrača.
 - [CreatePlayerObject](CreatePlayerObject): Kreiraj objekat za samo jednog igrača.
-- [DestroyPlayerObject](DestroyPlayerObject): Destroy a player object.
+- [DestroyPlayerObject](DestroyPlayerObject): Uništi player objekat.
 - [IsValidPlayerObject](IsValidPlayerObject): Provjeri da li je određeni player objekat validan.
 - [MovePlayerObject](MovePlayerObject): Pomjeri player objekat.
 - [StopPlayerObject](StopPlayerObject): Zaustavi player objekat od kretanja.

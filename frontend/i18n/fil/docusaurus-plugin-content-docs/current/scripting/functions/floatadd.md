@@ -11,8 +11,8 @@ Nagdaragdag ng dalawang float nang magkasama. Ang function na ito ay kalabisan d
 
 | Name          | Description        |
 | ------------- | ------------------ |
-| Float:Number1 | Unang float.       |
-| Float:Number2 | Pangalawang float. |
+| Float:oper1   | Unang float.       |
+| Float:oper2   | Pangalawang float. |
 
 ## Returns
 

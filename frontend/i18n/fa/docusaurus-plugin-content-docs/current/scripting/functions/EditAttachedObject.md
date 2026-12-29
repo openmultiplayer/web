@@ -58,7 +58,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [RemovePlayerAttachedObject](RemovePlayerAttachedObject): حذف آبجکت چسبانده شده از بازیکن
 - [IsPlayerAttachedObjectSlotUsed](IsPlayerAttachedObjectSlotUsed): بررسی چسبانده بودن آبجکت به بازیکن در ایندکس مشخص
 - [EditObject](EditObject): ویرایش یک آبجکت.
-- [EditPlayerObject](EditPlayerObject): ویرایش یک آبجکت.
+- [EditPlayerObject](EditPlayerObject): ویرایش یک آبجکت بازیکن.
 - [SelectObject](SelectObject): انتخاب یک آبجکت.
 - [CancelEdit](CancelEdit): لغو ویرایش یک آبجکت.
 

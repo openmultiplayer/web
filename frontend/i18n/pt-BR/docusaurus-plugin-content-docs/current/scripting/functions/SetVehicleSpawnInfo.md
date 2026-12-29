@@ -12,6 +12,10 @@ tags: ["vehicle"]
 
 Ajusta o modelo do veículo, localização de spawn, cores, atraso de reaparecimento e interior.
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Parâmetros
 
 | Nome | Descrição |

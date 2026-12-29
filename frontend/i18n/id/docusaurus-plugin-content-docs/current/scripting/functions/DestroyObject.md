@@ -9,7 +9,7 @@ tags: ["object"]
 
 Menghancurkan (menghapus) Object yang dibuat menggunakan [CreateObject](CreateObject).
 
-| Name     | Description                                                                      |
+| Nama     | Deskripsi                                                                        |
 | -------- | -------------------------------------------------------------------------------- |
 | objectid | ID Object yang akan dihancurkan. Dikembalikan oleh [CreateObject](CreateObject). |
 

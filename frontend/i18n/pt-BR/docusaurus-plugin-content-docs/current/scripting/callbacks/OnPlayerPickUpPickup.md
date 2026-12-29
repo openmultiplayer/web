@@ -16,6 +16,8 @@ Esta callback é chamada quando um jogador coleta um pickup criado com [CreatePi
 
 ## Retorno
 
+Este callback não lida com retornos.
+
 Sempre é chamado primeiro na gamemode.
 
 ## Exemplos

@@ -12,7 +12,7 @@ Get the contents of field as an integer with specified name.
 | Name              | Description                        |
 | ----------------- | ---------------------------------- |
 | DBResult:dbresult | The result to get the data from    |
-| field[]           | The fieldname to get the data from |
+| const field[]     | The fieldname to get the data from |
 
 ## ส่งคืน
 

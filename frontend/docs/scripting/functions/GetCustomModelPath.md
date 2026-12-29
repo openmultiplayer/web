@@ -19,6 +19,10 @@ Get a custom model path.
 | txdPath[] | An array in which to store the txdPath in, passed by reference. |
 | txdSize   | The length of the txdPath that should be stored.                |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

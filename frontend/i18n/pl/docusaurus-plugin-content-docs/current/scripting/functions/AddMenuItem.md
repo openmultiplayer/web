@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Dodaje element do konkretnego menu.
 
-| Nazwa   | Opis                                              |
-| ------- | ------------------------------------------------- |
-| menuid  | ID menu, do którego element ma zostać dodany.     |
-| column  | Kolumna, do której dana pozycja ma zostać dodana. |
-| title[] | Tytuł nowego elementu w menu.                     |
+| Nazwa         | Opis                                              |
+| ------------- | ------------------------------------------------- |
+| Menu:menuid   | ID menu, do którego element ma zostać dodany.     |
+| column        | Kolumna, do której dana pozycja ma zostać dodana. |
+| const title[] | Tytuł nowego elementu w menu.                     |
 
 ## Zwracane wartości
 
@@ -55,5 +55,8 @@ Podanie nieprawidłowego ID menu powoduje crash.
 - [CreateMenu](CreateMenu): Tworzy menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Ustawia nagłówek dla jednej z kolumn w menu.
 - [DestroyMenu](DestroyMenu): Kasuje menu.
+
+## Powiązane callbacki
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Wywoływane, gdy gracz wybrał rząd w menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Wywoływane, gdy gracz zamknie menu.

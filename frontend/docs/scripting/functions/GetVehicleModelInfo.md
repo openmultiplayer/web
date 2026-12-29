@@ -19,6 +19,10 @@ Retrieve information about a specific vehicle model such as the size or position
 
 ## Returns
 
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute.
+
 The vehicle info is stored in the specified variables.
 
 ## Examples

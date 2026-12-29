@@ -16,14 +16,14 @@ Adds a 'static' vehicle (models are pre-loaded for players)to the gamemode. Diff
 | Float:spawn_Y                         | The Y-coordinate for the vehicle.                                                             |
 | Float:spawn_Z                         | The Z-coordinate for the vehicle.                                                             |
 | Float:z_angle                         | The facing - angle for the vehicle.                                                           |
-| [color1](../resources/vehiclecolorid) | The primary color ID.                                                                         |
-| [color2](../resources/vehiclecolorid) | The secondary color ID.                                                                       |
+| [color1](../resources/vehiclecolorid) | The primary color ID. -1 for random.                                                          |
+| [color2](../resources/vehiclecolorid) | The secondary color ID. -1 for random.                                                        |
 | respawn_delay                         | The delay until the car is respawned without a driver, in seconds.                            |
 | addsiren                              | Has a default value 0. Enables the vehicle to have a siren, providing the vehicle has a horn. |
 
 ## ส่งคืน
 
-The vehicle ID of the vehicle created (1 - MAX_VEHICLES).
+The vehicle ID of the vehicle created (1 - `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** if vehicle was not created (vehicle limit reached or invalid vehicle model ID passed).
 

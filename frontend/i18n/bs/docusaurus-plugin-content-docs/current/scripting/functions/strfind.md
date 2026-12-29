@@ -9,12 +9,12 @@ tags: ["string"]
 
 Potraži podstring u stringu.
 
-| Ime                   | Deskripcija                                                                                                                       |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| const string[]        | String u kojem želite tražiti (haystack).                                                                                         |
-| const sub[]           | String kojeg želite tražiti (needle).                                                                                             |
-| ignorecase (optional) | Kada je postavljeno na 'true', velika slova nemaju veze - HeLLo je isto kao Hello. Kada je postavljeno na 'false', oni nisu isti. |
-| Position (optional)   | Pomak od kojeg treba započeti pretragu.                                                                                           |
+| Ime                        | Deskripcija                                                                                                                       |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| const string[]             | String u kojem želite tražiti (haystack).                                                                                         |
+| const sub[]                | String kojeg želite tražiti (needle).                                                                                             |
+| bool:ignorecase (optional) | Kada je postavljeno na 'true', velika slova nemaju veze - HeLLo je isto kao Hello. Kada je postavljeno na 'false', oni nisu isti. |
+| pos (optional)             | Pomak od kojeg treba započeti pretragu.                                                                                           |
 
 ## Returns
 

@@ -2,7 +2,7 @@
 title: SetActorVirtualWorld
 sidebar_label: SetActorVirtualWorld
 description: Set the virtual world of an actor.
-tags: ["actor"]
+tags: ["actor", "virtual world"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />

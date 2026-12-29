@@ -56,12 +56,12 @@ KBits per second received: 2.7
 ## Funções Relacionadas
 
 - [GetPlayerNetworkStats](GetPlayerNetworkStats): Obtém as estatísticas de rede de um jogador e as salva em uma string.
-- [NetStats_GetConnectedTime](NetStats_GetConnectedTime): Obtém o tempo que um jogador es Get the time that a player has been connected for.
-- [NetStats_MessagesReceived](NetStats_MessagesReceived): Get the number of network messages the server has received from the player.
-- [NetStats_BytesReceived](NetStats_BytesReceived): Get the amount of information (in bytes) that the server has received from the player.
-- [NetStats_MessagesSent](NetStats_MessagesSent): Get the number of network messages the server has sent to the player.
-- [NetStats_BytesSent](NetStats_BytesSent): Get the amount of information (in bytes) that the server has sent to the player.
-- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): Get the number of network messages the server has received from the player in the last second.
+- [NetStats_GetConnectedTime](NetStats_GetConnectedTime): Obtenha o tempo durante o qual um jogador esteve conectado.
+- [NetStats_MessagesReceived](NetStats_MessagesReceived): Obtenha o número de mensagens de rede que o servidor recebeu do jogador.
+- [NetStats_BytesReceived](NetStats_BytesReceived): Obtenha a quantidade de informações (em bytes) que o servidor recebeu do jogador.
+- [NetStats_MessagesSent](NetStats_MessagesSent): Obtenha o número de mensagens de rede que o servidor enviou ao jogador.
+- [NetStats_BytesSent](NetStats_BytesSent): Obtenha a quantidade de informações (em bytes) que o servidor enviou ao jogador.
+- [NetStats_MessagesRecvPerSecond](NetStats_MessagesRecvPerSecond): Obtenha o número de mensagens de rede que o servidor recebeu do jogador no último segundo.
 - [NetStats_PacketLossPercent](NetStats_PacketLossPercent): Obtém a percentagem de perda de pacotes (packet loss) de um jogador.
 - [NetStats_ConnectionStatus](NetStats_ConnectionStatus): Obtém o status de conexão de um jogador.
 - [NetStats_GetIpPort](NetStats_GetIpPort): Obtém o IP e porta de um jogador.

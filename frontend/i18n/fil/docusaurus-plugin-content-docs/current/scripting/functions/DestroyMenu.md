@@ -9,9 +9,9 @@ tags: ["menu"]
 
 Sinisira ang tinukoy na menu.
 
-| Name   | Description             |
-| ------ | ----------------------- |
-| menuid | Ang menu ID ng sisirain |
+| Name        | Description             |
+| ----------- | ----------------------- |
+| Menu:menuid | Ang menu ID ng sisirain |
 
 ## Returns
 
@@ -32,5 +32,8 @@ DestroyMenu(examplemenu);
 - [CreateMenu](CreateMenu): Gumawa ng menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Itakda ang header para sa isa sa mga column sa isang menu.
 - [AddMenuItem](AddMenuItem): Magdagdag ng item sa isang menu.
+
+## Related Callbacks
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Tinatawag kapag pumili ang isang manlalaro ng row sa isang menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Tinatawag kapag lumabas ang isang player sa isang menu.

@@ -16,8 +16,8 @@ Adiciona um novo [modelo de objeto](CreateObject) simples personalizado para dow
 | virtualworld | O [ID do mundo virtual](SetPlayerVirtualWorld) ao qual pretende colocar o modelo. Use -1 para todos os mundos.                                                                         |
 | baseid       | O [ID do modelo do objeto](https://models.open.mp/?cat=objects) original a ser usado como base (objeto original é usado se o download falhar).                                         |
 | newid        | O ID do modelo do novo objeto. Varia entre -1000 a -30000 (29000 slots) para serem usados posteriormente com [CreateObject](CreateObject) ou [CreatePlayerObject](CreatePlayerObject). |
-| dffname      | Nome do arquivo de extensão **.dff** localizado na pasta do servidor de modelos por padrão (configuração [artpath](../../server/server.cfg#modelos-personalizados)).                   |
-| txdname      | Nome do arquivo de textura de extensão **.txd** localizado na pasta do servidor de modelos por padrão (configuração [artpath](../../server/server.cfg#modelos-personalizados)).        |
+| dffname[]    | Nome do arquivo de extensão **.dff** localizado na pasta do servidor de modelos por padrão (configuração [artpath](../../server/server.cfg#modelos-personalizados)).                   |
+| txdname[]    | Nome do arquivo de textura de extensão **.txd** localizado na pasta do servidor de modelos por padrão (configuração [artpath](../../server/server.cfg#modelos-personalizados)).        |
 | timeon       | O horário do jogo (em horas) em que este objeto irá aparecer.                                                                                                                          |
 | timeoff      | O horário do jogo (em horas) em que este objecto irá desaparecer.                                                                                                                      |
 
@@ -54,4 +54,7 @@ Atualmente não há restrições sobre quando você pode chamar esta função, m
 ## Funções Relacionadas
 
 - [AddSimpleModel](AddSimpleModel): Adiciona um novo modelo de objeto simples personalizado para download.
+
+## Callbacks Relacionadas
+
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): É chamada quando um jogador termina o download dos modelos personalizados.

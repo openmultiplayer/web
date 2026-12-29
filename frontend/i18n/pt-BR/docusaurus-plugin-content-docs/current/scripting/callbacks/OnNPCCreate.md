@@ -16,6 +16,10 @@ Esse callback é chamado quando um NPC é criado e adicionado com êxito ao serv
 | ----- | -------------------------- |
 | npcid | O ID do NPC que foi criado |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

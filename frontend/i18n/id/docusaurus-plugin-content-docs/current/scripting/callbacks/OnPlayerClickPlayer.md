@@ -9,7 +9,7 @@ tags: ["player"]
 
 Terpanggil ketika pemain mengklik dua kali pemain yang berada di scoreboard.
 
-| Name            | Description                                                    |
+| Nama            | Deskripsi                                                      |
 | --------------- | -------------------------------------------------------------- |
 | playerid        | ID dari pemain yang mengklik pemain yang berada di scoreboard. |
 | clickedplayerid | ID dari pemain yang di klik oleh playerid.                     |
@@ -39,7 +39,7 @@ public OnPlayerClickPlayer(playerid, clickedplayerid, CLICK_SOURCE:source)
 
 :::note
 
-Saat ini hanya ada satu 'source' (0 - CLICK_SOURCE_SCOREBOARD). Keberadaan argumen ini menunjukkan akan adanya sumber lain yang akan didukung di masa depan nanti.
+Saat ini hanya ada satu 'source' (0 - `CLICK_SOURCE_SCOREBOARD`). Keberadaan argumen ini menunjukkan akan adanya sumber lain yang akan didukung di masa depan nanti.
 
 :::
 

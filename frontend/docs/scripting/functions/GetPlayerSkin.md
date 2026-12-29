@@ -1,13 +1,13 @@
 ---
 title: GetPlayerSkin
 sidebar_label: GetPlayerSkin
-description: Returns the class of the players skin.
+description: Get a player's skin ID.
 tags: ["player"]
 ---
 
 ## Description
 
-Returns the class of the players skin
+Returns the ID of the players skin.
 
 | Name     | Description                              |
 | -------- | ---------------------------------------- |

@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Belirli bir menüye öğe ekler.
 
-| İsim    | Açıklama                       |
-| ------- | ------------------------------ |
-| menuid  | Öğe eklemek için menü kimliği. |
-| column  | Öğenin ekleneceği sütun.       |
-| title[] | Yeni menü öğesinin başlığı.    |
+| İsim          | Açıklama                       |
+| ------------- | ------------------------------ |
+| Menu:menuid   | Öğe eklemek için menü kimliği. |
+| column        | Öğenin ekleneceği sütun.       |
+| const title[] | Yeni menü öğesinin başlığı.    |
 
 ## Çalışınca Vereceği Sonuçlar
 
@@ -55,5 +55,8 @@ Geçersiz bir menü kimliği geçtiğinde çöker.
 - [CreateMenu](CreateMenu): Menü oluşturmak.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Menüdeki sütunlardan birinin başlığını ayarlayın.
 - [DestroyMenu](DestroyMenu): Menüyü yok et.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Oynatıcı menüde bir satır seçtiğinde çağrılır.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Oynatıcı menüden çıktığında çağırılır.

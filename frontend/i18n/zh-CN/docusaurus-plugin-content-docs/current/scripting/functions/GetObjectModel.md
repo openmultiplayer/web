@@ -9,7 +9,7 @@ tags: ["object"]
 
 ## 描述
 
-获取通过 [CreateObject](CreateObject) 创建的物体模型 ID。
+获取通过 [CreateObject](CreateObject) 创建的物体[模型 ID](https://models.open.mp/?cat=objects)。
 
 | 参数     | 说明                         |
 | -------- | ---------------------------- |

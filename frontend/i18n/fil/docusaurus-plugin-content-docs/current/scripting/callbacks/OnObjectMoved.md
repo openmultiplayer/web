@@ -5,19 +5,21 @@ description: This callback is called when an object is moved after MoveObject (w
 tags: ["object"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay itinatawag kapag ang object ay iginalaw pagkatapos ang MoveObject (kapag natapos na itong gumalaw).
 
-| Name     | Description                  |
+| Pangalan | Deskripsyon                  |
 | -------- | ---------------------------- |
 | objectid | Ang ID ng object na iginalaw |
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Palagi itong tinatawag una sa mga filterscripts.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnObjectMoved(objectid)

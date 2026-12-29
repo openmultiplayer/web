@@ -16,6 +16,10 @@ Este callback é chamado quando um NPC reaparece.
 | ----- | -------------------------- |
 | npcid | O ID do NPC que reapareceu |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

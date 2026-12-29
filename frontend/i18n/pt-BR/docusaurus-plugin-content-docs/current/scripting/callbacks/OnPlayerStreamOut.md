@@ -16,6 +16,8 @@ Este callback é chamado quando um jogador é destreado pelo cliente de outro jo
 
 ## Retornos
 
+Este callback não lida com retornos.
+
 Ele é sempre chamado primeiro em filtroscripts.
 
 ## Exemplos

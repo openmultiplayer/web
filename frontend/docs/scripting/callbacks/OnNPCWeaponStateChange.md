@@ -17,6 +17,10 @@ This callback is called when an NPC's weapon state changes (e.g., reloading, run
 | newstate | The new weapon state      |
 | oldstate | The previous weapon state |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

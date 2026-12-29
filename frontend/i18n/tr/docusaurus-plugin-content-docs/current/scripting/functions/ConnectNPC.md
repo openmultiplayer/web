@@ -39,4 +39,7 @@ Bağlanan NPC'lerin isim etiketleri bulunmaz. [Attach3DTextLabelToPlayer](Attach
 ## Bağlantılı Fonksiyonlar
 
 - [IsPlayerNPC](IsPlayerNPC): Bir oyuncunun bir NPC veya gerçek bir oyuncu olup olmadığını kontrol etme.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerConnect](../callbacks/OnPlayerConnect): Bu fonksiyon, bir oyuncu sunucuya bağlandığında çağrılır.

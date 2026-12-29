@@ -2,12 +2,12 @@
 title: GetPlayerHealth
 sidebar_label: GetPlayerHealth
 description: The function GetPlayerHealth allows you to retrieve the health of a player.
-tags: ["player"]
+tags: ["player", "health"]
 ---
 
 ## Description
 
-The function GetPlayerHealth allows you to retrieve the health of a player. Useful for cheat detection, among other things.
+The function GetPlayerHealth allows you to retrieve the health of a player.
 
 | Name          | Description                                 |
 | ------------- | ------------------------------------------- |

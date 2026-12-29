@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 - PAWN is case‑sensitive: `GetPlayerIP` werkt niet.
 - SA‑MP server: werkt niet in [OnPlayerDisconnect](../callbacks/OnPlayerDisconnect); gebruik [OnPlayerConnect](../callbacks/OnPlayerConnect). In open.mp werkt dit wél in `OnPlayerDisconnect`.
 
-## Gerelateerd
+## Gerelateerde Functies
 
 - [NetStats_GetIpPort](NetStats_GetIpPort)
 - [GetPlayerRawIp](GetPlayerRawIp)

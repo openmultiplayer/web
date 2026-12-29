@@ -23,6 +23,6 @@ tags: ["custom model", "custom skin", "simple model"]
 
 **0:** تابع موفق به اجرا نشد.
 
-## توابع مرتبط
+## کالبک‌های مرتبط
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): زمانی صدا زده میشه که بازیکن دانلود مدل‌های کاستوم رو تموم کنه.

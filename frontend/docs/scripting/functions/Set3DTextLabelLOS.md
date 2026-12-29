@@ -16,6 +16,10 @@ Sets the 3D text label line-of-sight.
 | Text3D:textid | The ID of the 3D text label to set the line-of-sight.                          |
 | bool:enable   | (false/true) Test the line-of-sight so this text can't be seen through objects |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

@@ -15,6 +15,8 @@ Este callback se llama cuando un jugador se deja de cargar (ya no es visible) po
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

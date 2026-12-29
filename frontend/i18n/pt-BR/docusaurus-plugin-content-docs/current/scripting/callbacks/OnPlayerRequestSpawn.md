@@ -17,7 +17,7 @@ Chamada quando um jogador tenta spawnar através da seleção de classe pression
 
 Retornando **0** nesta callback irá impedir que o player spawne.
 
-Sempre é chamada primeiro em Filterscripts.
+Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos
 

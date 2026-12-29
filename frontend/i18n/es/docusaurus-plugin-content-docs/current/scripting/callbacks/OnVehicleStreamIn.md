@@ -15,6 +15,8 @@ Se llama cuando un vehículo es cargado (se hace visible) en el cliente de un ju
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

@@ -28,6 +28,10 @@ Obtenha os dados da classe.
 | &WEAPON:weapon3 | Uma variável na qual armazenar a arma3, passada por referência.                |
 | &ammo3 | Uma variável na qual armazenar a munição3, passada por referência.                  |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

@@ -9,12 +9,12 @@ tags: ["string"]
 
 Upoređuje dva stringa kako pi vidjelo da li su isti
 
-| Ime                   | Deskripcija                                                                                                                             |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| string1               | Prvi string za uporediti.                                                                                                               |
-| string2               | Drugi string za uporediti.                                                                                                              |
-| ignorecase (optional) | Kada je postavljeno na 'true', velika slova nemaju veze - HeLLo je isto kao Hello. Kada je postavljeno na 'false', oni nisu isti.       |
-| length (optional)     | Kada se postavi ova dužina, uspoređivat će se prvih x znakova - izvođenje "Hello" i "Hell No" s dužinom od 4 reći će da je to isti niz. |
+| Ime                        | Deskripcija                                                                                                                             |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| const string1[]            | Prvi string za uporediti.                                                                                                               |
+| const string2[]            | Drugi string za uporediti.                                                                                                              |
+| bool:ignorecase (optional) | Kada je postavljeno na 'true', velika slova nemaju veze - HeLLo je isto kao Hello. Kada je postavljeno na 'false', oni nisu isti.       |
+| length (optional)          | Kada se postavi ova dužina, uspoređivat će se prvih x znakova - izvođenje "Hello" i "Hell No" s dužinom od 4 reći će da je to isti niz. |
 
 ## Returns
 

@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Get the number of used vehicle models on the server.
 
+## Returns
+
+The number of different vehicle models in use on the server.
+
 ## Examples
 
 ```pawn

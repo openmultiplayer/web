@@ -18,6 +18,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | &Float:x          | 用于存储 X 坐标的浮点变量，通过引用传递 |
 | &Float:y          | 用于存储 Y 坐标的浮点变量，通过引用传递 |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

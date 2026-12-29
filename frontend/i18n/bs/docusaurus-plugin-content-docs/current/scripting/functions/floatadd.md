@@ -11,8 +11,8 @@ Dodaje dva floata zajedno. Ova je funkcija suvišna jer standardni operater (+) 
 
 | Ime           | Deskripcija  |
 | ------------- | ------------ |
-| Float:Number1 | Prvi float.  |
-| Float:Number2 | Drugi float. |
+| Float:oper1   | Prvi float.  |
+| Float:oper2   | Drugi float. |
 
 ## Returns
 

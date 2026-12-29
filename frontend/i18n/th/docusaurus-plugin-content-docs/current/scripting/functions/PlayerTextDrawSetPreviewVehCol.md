@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Set the color of a vehicle in a player-textdraw model preview (if a vehicle is shown).
 
-| Name     | Description                                           |
-| -------- | ----------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to change. |
-| text     | The ID of the player's player-textdraw to change.     |
-| color1   | The color to set the vehicle's primary color to.      |
-| color2   | The color to set the vehicle's secondary color to.    |
+| Name            | Description                                           |
+| --------------- | ----------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to change. |
+| PlayerText:text | The ID of the player's player-textdraw to change.     |
+| color1          | The color to set the vehicle's primary color to.      |
+| color2          | The color to set the vehicle's secondary color to.    |
 
 ## ส่งคืน
 
@@ -24,7 +24,7 @@ This function does not return any specific values.
 
 :::warning
 
-The textdraw MUST use the font TEXT_DRAW_FONT_MODEL_PREVIEW and be showing a vehicle in order for this function to have effect.
+The textdraw MUST use the font `TEXT_DRAW_FONT_MODEL_PREVIEW` and be showing a vehicle in order for this function to have effect.
 
 :::
 

@@ -21,7 +21,7 @@ Dodaje „statyczny” pojazd (pojazdy są wstępnie ładowane dla graczy) do ga
 
 ## Zwracane wartości
 
-ID stworzonego pojazdu (pomiędzy 1, a MAX_VEHICLES).
+ID stworzonego pojazdu (pomiędzy 1, a `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** jeżeli pojazd nie został utworzony (osiągnięto limit pojazdów lub podano nieprawidłowe ID modelu).
 

@@ -1,19 +1,19 @@
 ---
 title: existproperty
 sidebar_label: existproperty
-description: Check if a property exist.
+description: Check if a property exists.
 tags: ["core", "property"]
 ---
 
 ## คำอธิบาย
 
-Check if a property exist.
+Check if a property exists.
 
-| Name   | Description                                                                                             |
-| ------ | ------------------------------------------------------------------------------------------------------- |
-| id     | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. |
-| name[] | The property's name, you should keep this "".                                                           |
-| value  | The property's unique ID. Use the hash-function to calculate it from a string.                          |
+| Name         | Description                                                                                             |
+| ------------ | ------------------------------------------------------------------------------------------------------- |
+| id           | The [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) to use, you should keep this zero. |
+| const name[] | The property's name, you should keep this "".                                                           |
+| value        | The property's unique ID. Use the hash-function to calculate it from a string.                          |
 
 ## ส่งคืน
 

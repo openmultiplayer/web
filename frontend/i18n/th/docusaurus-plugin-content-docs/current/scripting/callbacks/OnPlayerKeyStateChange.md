@@ -17,6 +17,8 @@ This callback is called when the state of any supported key is changed (pressed/
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในเกมโหมดก่อนเสมอ
 
 ## ตัวอย่าง

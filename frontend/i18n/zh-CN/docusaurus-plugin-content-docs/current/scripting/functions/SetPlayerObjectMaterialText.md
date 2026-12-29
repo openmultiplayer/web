@@ -13,7 +13,7 @@ tags: ["player", "object", "playerobject"]
 | ---------------------------------------- | ------------------------------------------------------------------ |
 | playerid                                 | 目标玩家 ID                                                        |
 | objectid                                 | 要设置文本的物体 ID                                                |
-| text[]                                   | 要显示的文本内容                                                   |
+| text[]                                   | 要显示的文本内容（最大 2048 字符）                                 |
 | materialIndex                            | 材质索引（默认：0）                                                |
 | OBJECT_MATERIAL_SIZE:materialSize        | 材质[尺寸](../resources/materialtextsizes)（默认：256x128）        |
 | const fontFace[]                         | 字体名称（默认：Arial）                                            |

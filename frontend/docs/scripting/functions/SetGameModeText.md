@@ -11,7 +11,7 @@ Set the name of the game mode, which appears in the server browser.
 
 | Name             | Description                                |
 | ---------------- | ------------------------------------------ |
-| format[]         | The gamemode name to display.              |
+| const format[]   | The gamemode name to display.              |
 | OPEN_MP_TAGS:... | Indefinite number of arguments of any tag. |
 
 ## Returns

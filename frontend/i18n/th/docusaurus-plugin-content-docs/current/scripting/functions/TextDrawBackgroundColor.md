@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Adjusts the text draw area background color (the outline/shadow - NOT the box. For box color, see TextDrawBoxColor).
 
-| Name  | Description                                           |
-| ----- | ----------------------------------------------------- |
-| text  | The ID of the textdraw to set the background color of |
-| color | The color that the textdraw should be set to.         |
+| Name      | Description                                           |
+| --------- | ----------------------------------------------------- |
+| Text:text | The ID of the textdraw to set the background color of |
+| color     | The color that the textdraw should be set to.         |
 
 ## ส่งคืน
 

@@ -11,7 +11,7 @@ Outputs a formatted string on the console (the server window, not the in-game ch
 
 | Name               | Description                               |
 | ------------------ | ----------------------------------------- |
-| format[]           | The format string                         |
+| const format[]     | The format string                         |
 | \ \{Float, \_}:... | Indefinite number of arguments of any tag |
 
 ## ส่งคืน

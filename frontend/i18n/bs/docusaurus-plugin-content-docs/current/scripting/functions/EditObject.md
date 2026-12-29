@@ -55,7 +55,7 @@ Kameru možete pomicati tijekom uređivanja pritiskom i držanjem **razmaknice**
 - [CreateObject](CreateObject): Kreiraj objekat.
 - [DestroyObject](DestroyObject): Uništi objekat.
 - [MoveObject](MoveObject): Pomjeri objekat.
-- [EditPlayerObject](EditPlayerObject): Uredi objekat.
+- [EditPlayerObject](EditPlayerObject): Uredi player objekat.
 - [EditAttachedObject](EditAttachedObject): Uredi prikvačeni objekat.
 - [SelectObject](SelectObject): odaberi objekat.
 - [CancelEdit](CancelEdit): Prekini uređivanje objekta.

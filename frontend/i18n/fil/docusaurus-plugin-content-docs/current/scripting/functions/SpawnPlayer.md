@@ -41,4 +41,7 @@ Pinapatay ang manlalaro kung sila ay nasa sasakyan at mag i-spawn ng may hawak n
 
 - [SetSpawnInfo](SetSpawnInfo): I-set ang setting ng spawn para sa isang manlalaro.
 - [AddPlayerClass](AddPlayerClass): Maglagay ng class.
+
+## Related Callbacks
+
 - [OnPlayerSpawn](../callbacks/OnPlayerSpawn): Tinatawag kapag nag-spawn ang isang manlalaro.

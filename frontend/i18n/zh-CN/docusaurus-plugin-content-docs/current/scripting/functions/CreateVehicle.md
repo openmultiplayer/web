@@ -16,8 +16,8 @@ tags: ["vehicle"]
 | Float:spawnY                           | 载具生成的 Y 轴坐标                                          |
 | Float:spawnZ                           | 载具生成的 Z 轴坐标                                          |
 | Float:angle                            | 载具初始朝向角度                                             |
-| [colour1](../resources/vehiclecolorid) | 主颜色 ID                                                    |
-| [colour2](../resources/vehiclecolorid) | 副颜色 ID                                                    |
+| [colour1](../resources/vehiclecolorid) | 主颜色 ID（-1 表示随机）                                     |
+| [colour2](../resources/vehiclecolorid) | 副颜色 ID（-1 表示随机）                                     |
 | respawnDelay                           | 无驾驶员时载具重生延迟（**秒**）。使用 **-1** 将禁用自动重生 |
 | bool:addSiren                          | 默认值'false'。为载具启用警报器功能（需载具自带喇叭）        |
 

@@ -18,6 +18,10 @@ Esse callback é chamado quando um NPC atinge um ponto específico durante a nav
 | nodeid  | O ID do nó que está sendo navegado         |
 | pointid | O ID do ponto específico que foi alcançado |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

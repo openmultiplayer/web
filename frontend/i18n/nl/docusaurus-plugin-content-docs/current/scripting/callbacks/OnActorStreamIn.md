@@ -18,6 +18,8 @@ Deze callback wordt aangeroepen wanneer een actor wordt gestreamd door de client
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

@@ -2,7 +2,7 @@
 title: GetActorPos
 sidebar_label: GetActorPos
 description: Get the position of an actor.
-tags: ["actor"]
+tags: ["actor", "position"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />

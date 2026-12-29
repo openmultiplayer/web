@@ -22,6 +22,8 @@ Bu geri çağırma, bir aktör başka bir oyuncunun akış alanına girdiğinde 
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman filterscript'lerde ilk olarak çağrılır.
 
 ## Örnek

@@ -9,10 +9,10 @@ tags: ["player", "administration"]
 
 Ban a player with a reason.
 
-| Name     | Description                  |
-| -------- | ---------------------------- |
-| playerid | The ID of the player to ban. |
-| reason   | The reason for the ban.      |
+| Name           | Description                  |
+| -------------- | ---------------------------- |
+| playerid       | The ID of the player to ban. |
+| const reason[] | The reason for the ban.      |
 
 ## ส่งคืน
 

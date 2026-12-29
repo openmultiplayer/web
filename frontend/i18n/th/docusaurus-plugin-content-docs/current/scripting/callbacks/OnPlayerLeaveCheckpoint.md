@@ -15,6 +15,8 @@ This callback is called when a player leaves the checkpoint set for them by SetP
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง

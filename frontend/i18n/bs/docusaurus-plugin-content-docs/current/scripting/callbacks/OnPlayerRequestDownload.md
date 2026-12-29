@@ -18,7 +18,7 @@ Ovaj callback je pozvan kada igrač zatraži preuzimanje custom modela.
 | Ime      | Deskripcija                                                                                               |
 | -------- | --------------------------------------------------------------------------------------------------------- |
 | playerid | ID igrača koji je zatražio preuzimanje custom modela.                                                     |
-| type     | Tip zahtjevaThe type of the request (pogledaj ispod).                                                     |
+| type     | Tip zahtjeva (pogledaj ispod).                                                                            |
 | crc      | [CRC](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) kontrolna suma datoteke prilagođenog modela. |
 
 ## Returns
@@ -45,14 +45,14 @@ public OnPlayerRequestDownload(playerid, type, crc)
     if (!IsPlayerConnected(playerid)) return 0;
 
     if (type == DOWNLOAD_REQUEST_TEXTURE_FILE) {
-        foundfilename = FindTextureFileNameFromCRC(crc, dlfilename, 64);
+        foundfilename = FindTextureFileNameFromCRC(crc, dlfilename, sizeof(dlfilename));
     }
     else if (type == DOWNLOAD_REQUEST_MODEL_FILE) {
-        foundfilename = FindModelFileNameFromCRC(crc, dlfilename, 64);
+        foundfilename = FindModelFileNameFromCRC(crc, dlfilename, sizeof(dlfilename));
     }
 
     if (foundfilename) {
-        format(fullurl, 256, "%s/%s", baseurl, dlfilename);
+        format(fullurl, sizeof(fullurl), "%s/%s", baseurl, dlfilename);
         RedirectDownload(playerid, fullurl);
     }
 

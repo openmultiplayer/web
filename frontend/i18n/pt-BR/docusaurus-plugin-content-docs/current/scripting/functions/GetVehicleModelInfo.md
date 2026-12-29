@@ -20,6 +20,10 @@ Recuperar informações sobre um modelo de veículo específico, como tamanho ou
 
 ## Retornos
 
+**true** – A função foi executada com sucesso.
+
+**false** - Falha na execução da função.
+
 As informações do veículo são armazenadas nas variáveis especificadas.
 
 ## Exemplos

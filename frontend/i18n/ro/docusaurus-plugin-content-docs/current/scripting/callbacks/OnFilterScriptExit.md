@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Acest callback este apelat atunci când un script de filtru este descărcat. Este apelat doar în interiorul filterscript-ului care este descărcat.
 
+## Returnări
+
+Acest callback nu se ocupă de returnări.
+
 ## Exemple
 
 ```pawn

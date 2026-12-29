@@ -16,6 +16,8 @@ Ovaj callback je pozvan kada se vozilo unište - bilo eksplozijom ili utapanjem 
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri

@@ -2,7 +2,7 @@
 title: OnPlayerObjectMoved
 sidebar_label: OnPlayerObjectMoved
 description: This callback is called when a player object is moved after MovePlayerObject (when it stops moving).
-tags: ["player", "object", "playerobject"]
+tags: ["player", "object", "playerobject", "movement"]
 ---
 
 ## Description
@@ -15,6 +15,8 @@ This callback is called when a player object is moved after [MovePlayerObject](.
 | objectid | The ID of the player object that was moved |
 
 ## Returns
+
+This callback does not handle returns.
 
 It is always called first in filterscripts.
 

@@ -40,7 +40,7 @@ Sistem SVar ini mirip seperti PVars, tetapi variabel dibuat secara keseluruhan s
 ## Fungsi yang Berelasi
 
 - [SetSVarInt](../scripting/functions/SetSVarInt): mengatur sebuah nilai integer didalam variabel server.
-- [GetSVarInt](../scripting/functions/GetSVarInt): mengambil nilai pemain yang sedang bermain dala bentuk integer.
+- [GetSVarInt](../scripting/functions/GetSVarInt): mengambil nilai integer yang sebelumnya telah diatur dari variabel server.
 - [SetSVarString](../scripting/functions/SetSVarString): mengatur sebuah nilai string didalam variabel server.
 - [GetSVarString](../scripting/functions/GetSVarString): mengambil nilai yang sebelumnya telah diatur stringnya di dalam variabel server.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): mengatur sebuah nilai float didalam server variabel.

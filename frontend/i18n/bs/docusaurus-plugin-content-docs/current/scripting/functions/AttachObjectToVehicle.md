@@ -46,7 +46,7 @@ Kada se vozilo [uništi](DestroyVehicle) ili [respawnuje](../callbacks/OnVehicle
 
 :::
 
-## Related Functions
+## Srodne Funkcije
 
 - [AttachObjectToPlayer](AttachObjectToPlayer): Prikvači objekat za igrača.
 - [AttachObjectToObject](AttachObjectToObject): Prikvači objekat za objekat.

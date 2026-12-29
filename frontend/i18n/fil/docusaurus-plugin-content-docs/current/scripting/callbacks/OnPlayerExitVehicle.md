@@ -18,6 +18,8 @@ Ang callback na ito ay natatawag kapag ang isang manlalaro ay lumabas sa sasakya
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Lagi itong na tatawag una sa mga filterscript.
 
 ## Halimbawa ng Paggamit
@@ -37,7 +39,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 :::warning
 
 - Hindi tinawag kung ang manlalaro ay nahulog mula sa isang bisikleta o inalis mula sa isang sasakyan sa pamamagitan ng iba pang paraan tulad ng paggamit ng [SetPlayerPos](../functions/SetPlayerPos).
-- Dapat mong gamitin ang [OnPlayerStateChange](OnPlayerStateChange) at tingnan kung ang kanilang lumang estado ay PLAYER_STATE_DRIVER o PLAYER_STATE_PASSENGER at ang kanilang bagong estado ay PLAYER_STATE_ONFOOT.
+- Dapat mong gamitin ang [OnPlayerStateChange](OnPlayerStateChange) at tingnan kung ang kanilang lumang estado ay `PLAYER_STATE_DRIVER` o `PLAYER_STATE_PASSENGER` at ang kanilang bagong estado ay `PLAYER_STATE_ONFOOT`.
 
 :::
 

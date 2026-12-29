@@ -9,7 +9,7 @@ tags: ["weapon", "interior"]
 
 Define se o uso de armas no interior é permitido ou não.
 
-| Name  | Descrição                                                                                                     |
+| Nome  | Descrição                                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------------------------- |
 | allow | **1** para habilitar armas em interiores (habilitado por padrão), **0** para desabilitar armas em interiores. |
 
@@ -40,4 +40,7 @@ Esta função não funciona na atual versão do SA:MP!
 
 - [SetPlayerInterior](SetPlayerInterior): Define o interior de um jogador.
 - [GetPlayerInterior](GetPlayerInterior): Obtém o atual interior de um jogador.
+
+## Callbacks Relacionadas
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): É chamado quando um jogador muda de interior.

@@ -18,6 +18,8 @@ Deze callback wordt aangeroepen wanneer een speler een player gangzone verlaat.
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden

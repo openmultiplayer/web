@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Gets the vehicle spawn location and colours.
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Parameters
 
 | Name          | Description                                                                    |

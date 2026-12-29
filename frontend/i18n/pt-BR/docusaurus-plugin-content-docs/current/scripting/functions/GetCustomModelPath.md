@@ -20,6 +20,10 @@ Obtenha um caminho de modelo personalizado.
 | txdPath[] | Uma matriz na qual armazenar o txdPath, passado por referência. |
 | txdSize | O comprimento do txdPath que deve ser armazenado.                |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

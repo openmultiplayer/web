@@ -2,7 +2,7 @@
 title: GetPlayerObjectRot
 sidebar_label: GetPlayerObjectRot
 description: Use this function to get the object's current rotation.
-tags: ["player"]
+tags: ["player", "rotation"]
 ---
 
 ## Description
@@ -18,6 +18,10 @@ Use this function to get the object's current rotation. The rotation is saved by
 | &Float:rotationZ | The variable to store the Z rotation, passed by reference.    |
 
 ## Returns
+
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player and/or the object don't exist.
 
 The object's rotation is stored in the specified variables.
 

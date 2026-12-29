@@ -9,13 +9,13 @@ tags: ["player"]
 
 Bu fonksiyon, oyuncu hasar aldığında çağrılır.
 
-| Parametre       | Açıklama                                                                                             |
-| --------------- | ---------------------------------------------------------------------------------------------------- |
-| playerid        | Hasar alan oyuncunun ID'si.                                                                          |
-| issuerid        | Hasarı veren oyuncunun ID'si. Eğer kişi kendi kendine hasar vermişse INVALID_PLAYER_ID olarak geçer. |
-| Float:amount    | Oyuncunun aldığı hasar miktarı. (can ve zırh birbirine kombinlidir)                                  |
-| WEAPON:weaponid | Hasarı veren silahın ID'si.                                                                          |
-| bodypart        | Vurulan vücut bölgesi.                                                                               |
+| Parametre       | Açıklama                                                                                               |
+| --------------- | ------------------------------------------------------------------------------------------------------ |
+| playerid        | Hasar alan oyuncunun ID'si.                                                                            |
+| issuerid        | Hasarı veren oyuncunun ID'si. Eğer kişi kendi kendine hasar vermişse `INVALID_PLAYER_ID` olarak geçer. |
+| Float:amount    | Oyuncunun aldığı hasar miktarı. (can ve zırh birbirine kombinlidir)                                    |
+| WEAPON:weaponid | Hasarı veren silahın ID'si.                                                                            |
+| bodypart        | Vurulan vücut bölgesi.                                                                                 |
 
 ## Çalışınca Vereceği Sonuçlar
 

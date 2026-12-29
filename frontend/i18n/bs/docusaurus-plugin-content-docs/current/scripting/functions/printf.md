@@ -11,7 +11,7 @@ Ispisuje formatirani niz na konzoli (prozor servera, a ne chat u igri).
 
 | Ime                | Deskripcija                                    |
 | ------------------ | ---------------------------------------------- |
-| format[]           | Formatirani string.                            |
+| const format[]     | Formatirani string.                            |
 | \ \{Float, \_}:... | Neograničeni broj argumenata bilo koje oznake. |
 
 ## Returns

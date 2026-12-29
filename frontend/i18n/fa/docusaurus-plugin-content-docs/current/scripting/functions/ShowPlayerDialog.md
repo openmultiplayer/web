@@ -83,6 +83,13 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy We
 </div>
 
 - [TextDrawShowForPlayer](TextDrawShowForPlayer)
+
+<div dir="rtl" style={{ textAlign: "right" }}>
+
+## کالبک‌های مرتبط
+
+</div>
+
 - [OnDialogResponse](../callbacks/OnDialogResponse)
 
 <div dir="rtl" style={{ textAlign: "right" }}>

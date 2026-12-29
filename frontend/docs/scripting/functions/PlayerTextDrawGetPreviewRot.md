@@ -20,6 +20,10 @@ Gets the rotation and zoom of a 3D model preview player-textdraw.
 | &Float:rotationZ  | A float variable into which to store rotationZ coordinate, passed by reference. |
 | &Float:zoom       | A float variable into which to store zoom value, passed by reference.           |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

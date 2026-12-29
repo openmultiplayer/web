@@ -17,7 +17,7 @@ Obtém o interior atual de um jogador. Uma lista com os interiores atualmente co
 
 O ID do interior onde o jogador está atualmente.
 
-## Examples
+## Exemplos
 
 ```pawn
 public OnPlayerCommandText(playerid, text[])

@@ -12,6 +12,10 @@ tags: ["vehicle"]
 
 Obtenha índices de cores aleatórios válidos para um determinado modelo de veículo.
 
+## Retornos
+
+Esta função sempre retorna **true**.
+
 ## Parâmetros
 
 | Nome | Descrição |

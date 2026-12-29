@@ -17,6 +17,8 @@ This callback is called when a player changes [state](../resources/playerstates)
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

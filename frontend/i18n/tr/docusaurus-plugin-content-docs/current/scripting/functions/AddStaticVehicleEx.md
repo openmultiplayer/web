@@ -16,14 +16,14 @@ Oyun modunda oyuncular için modeli daha önceden yüklenmiş olan statik araç 
 | Float:spawn_Y        | aracın spawn olacağı Y koordinatı.                                      |
 | Float:spawn_Z        | aracın spawn olacağı Z koordinatı.                                      |
 | Float:z_angle        | aracın spawn olduğunda bakacağı rotasyon.                               |
-| color1               | birinci renk.                                                           |
-| color2               | ikinci renk.                                                            |
+| color1               | birinci renk. rastgele için -1.                                         |
+| color2               | ikinci renk. rastgele için -1.                                          |
 | respawn_delay        | respawn delay süresi. (kaç saniye sonra re-spawn olacak (saniye bazlı)) |
 | addsiren (opsiyonel) | siren değeri. (0 yok, 1 var)                                            |
 
 ## Çalışınca Vereceği Sonuçlar
 
-Oluşturulan aracın ID'si: (1 - MAX_VEHICLES) araç oluşturuldu.
+Oluşturulan aracın ID'si: (1 - `MAX_VEHICLES`) araç oluşturuldu.
 
 **INVALID_VEHICLE_ID (65535)**: araç oluşturulamadı. (hatalı model ya da araç limiti aşıldığı için).
 

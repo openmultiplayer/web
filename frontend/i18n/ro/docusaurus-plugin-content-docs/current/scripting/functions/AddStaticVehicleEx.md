@@ -16,14 +16,14 @@ Adaugă un vehicul 'static' (modelele sunt preîncărcate pentru jucători) la m
 | Float:spawn_Y                         | Coordonata Y pentru vehicul.                                                                                                                                             |
 | Float:spawn_Z                         | Coordonata Z pentru vehicul.                                                                                                                                             |
 | Float:z_angle                         | Unghiul de orientare pentru vehicul.                                                                                                                                     |
-| [color1](../resources/vehiclecolorid) | ID-ul culorii primare.                                                                                                                                                   |
-| [color2](../resources/vehiclecolorid) | Codul secundar de culoare.                                                                                                                                               |
+| [color1](../resources/vehiclecolorid) | ID-ul culorii primare. -1 pentru aleatoriu.                                                                                                                              |
+| [color2](../resources/vehiclecolorid) | Codul secundar de culoare. -1 pentru aleatoare.                                                                                                                          |
 | respawn_delay                         | Întârzierea până la respingerea mașinii fără șofer în câteva secunde.                                                                                                    |
 | addsiren                              | Adăugat în 0.3.7; nu va funcționa în versiunile anterioare. Are o valoare implicită 0. Permite vehiculului să aibă o sirenă, cu condiția ca vehiculul să aibă un claxon. |
 
 ## Se intoarce
 
-Codul vehiculului vehiculului creat (1 - MAX_VEHICLES).
+Codul vehiculului vehiculului creat (1 - `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** dacă vehiculul nu a fost creat (limita vehiculului a fost atinsă sau ID-ul modelului vehiculului nevalid a fost trecut).
 

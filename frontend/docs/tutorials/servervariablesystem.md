@@ -40,7 +40,7 @@ The SVar system is the same as the PVars, although the variables created are ser
 ## Related Functions
 
 - [SetSVarInt](../scripting/functions/SetSVarInt): set an integer for a server variable.
-- [GetSVarInt](../scripting/functions/GetSVarInt): get a player server as an integer.
+- [GetSVarInt](../scripting/functions/GetSVarInt): get the previously set integer from a server variable.
 - [SetSVarString](../scripting/functions/SetSVarString): set a string for a server variable.
 - [GetSVarString](../scripting/functions/GetSVarString): get the previously set string from a server variable.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): set a float for a server variable.

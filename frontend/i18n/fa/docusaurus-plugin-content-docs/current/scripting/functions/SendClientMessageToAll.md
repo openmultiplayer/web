@@ -11,7 +11,7 @@ tags: ["player", "chat"]
 
 یک پیام را برای همه بازیکن ها نشان میدهد. این معادل چند نفره [SendClientMessage](SendClientMessage) است.
 
-| Name            | Description                                         |
+| اسم             | توضیح                                               |
 | --------------- | --------------------------------------------------- |
 | color           | رنگ پیام (0xRRGGBBAA Hex format).                   |
 | const message[] | متنی که نمایش داده می شود **(حداکثر 144 کاراکتر)**. |

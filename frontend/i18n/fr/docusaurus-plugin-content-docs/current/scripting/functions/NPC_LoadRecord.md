@@ -11,9 +11,9 @@ tags: ["npc", "recording", "playback"]
 
 Charge un fichier d'enregistrement NPC pour l'utiliser en lecture.
 
-| Name           | Description                    |
-| -------------- | ------------------------------ |
-| const filePath | Le chemin vers le fichier d'enregistrement |
+| Name             | Description                    |
+| ---------------- | ------------------------------ |
+| const filePath[] | Le chemin vers le fichier d'enregistrement |
 
 ## Returns
 

@@ -9,6 +9,10 @@ tags: ["player", "nametag"]
 
 DOnemogućava provjeru linije naziva vidljivosti kako bi igrači mogli vidjeti oznake imena kroz objekte.
 
+## Returns
+
+Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+
 ## Primjeri
 
 ```pawn

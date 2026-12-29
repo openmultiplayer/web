@@ -17,6 +17,10 @@ tags: ["3dtextlabel"]
 | &parentPlayerid  | 用于存储父级玩家 ID 的变量（按引用传递） |
 | &parentVehicleid | 用于存储父级载具 ID 的变量（按引用传递） |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 **父级玩家 ID** 示例：

@@ -18,6 +18,8 @@ Esta callback é chamada quando um ator é carregado (torna-se visível) para um
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplos

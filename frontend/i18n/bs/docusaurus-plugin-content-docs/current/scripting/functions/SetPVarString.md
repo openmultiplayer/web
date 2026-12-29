@@ -9,11 +9,11 @@ tags: ["player variable", "pvar"]
 
 Čuva string player (igračevu) varijablu.
 
-| Ime          | Deskripcija                                          |
-| ------------ | ---------------------------------------------------- |
-| playerid     | ID igrača čija će player varijabla biti postavljena. |
-| varname      | Ime player varijable.                                |
-| string_value | String kojeg želite sačuvati u player varijablu.     |
+| Ime            | Deskripcija                                          |
+| -------------- | ---------------------------------------------------- |
+| playerid       | ID igrača čija će player varijabla biti postavljena. |
+| varname[]      | Ime player varijable.                                |
+| string_value[] | String kojeg želite sačuvati u player varijablu.     |
 
 ## Returns
 
@@ -26,7 +26,7 @@ public OnPlayerConnect(playerid)
 {
     new h, m, s, str[50];
     gettime(h, m, s); // Dobij vrijeme
-    format(str, 50, "Connected: %d:%d:%d", h, m, s); // kreiraj string sa povezanim vremenom
+    format(str, sizeof(str), "Connected: %d:%d:%d", h, m, s); // kreiraj string sa povezanim vremenom
     SetPVarString(playerid, "timeconnected", str); // sačuvaj string u varijablu igrača
     return 1;
 }

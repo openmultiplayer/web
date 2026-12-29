@@ -18,6 +18,10 @@ tags: ["player", "3dtextlabel"]
 | &parentPlayerid     | 存储父玩家 ID 的变量，通过引用传递    |
 | &parentVehicleid    | 存储父载具 ID 的变量，通过引用传递    |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例代码
 
 ### 父玩家 ID 示例

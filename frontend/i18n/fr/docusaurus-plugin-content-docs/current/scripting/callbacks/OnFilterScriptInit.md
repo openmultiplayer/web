@@ -9,6 +9,10 @@ tags: [filterscript, load, chargé, loaded]
 
 Cette callback est appelée quand un filterscript est chargé. Elle n'est appelée que dans le filterscript qui a été chargé.
 
+## Retours
+
+Ce rappel ne gère pas les retours.
+
 ## Exemple
 
 ```pawn

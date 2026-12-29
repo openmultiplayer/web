@@ -25,7 +25,9 @@ Postavlja različite statuse vizuelnog oštećenja vozila, kao što su ispucale 
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeno vozilo ne postoji.
 
 ## Primjeri
 

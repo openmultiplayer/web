@@ -15,6 +15,8 @@ This callback is called when a player enters the checkpoint set for that player.
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

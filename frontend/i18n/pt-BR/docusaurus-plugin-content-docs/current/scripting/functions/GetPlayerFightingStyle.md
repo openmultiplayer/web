@@ -1,7 +1,7 @@
 ---
 title: GetPlayerFightingStyle
 sidebar_label: GetPlayerFightingStyle
-description: "Obtenha o estilo de luta que o jogador está usando atualmente."
+description: "Obtenha o estilo de luta do jogador."
 tags: ["player"]
 ---
 

@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Adds a shadow to the bottom-right side of the text in a player-textdraw. The shadow font matches the text font.
 
-| Name     | Description                                                           |
-| -------- | --------------------------------------------------------------------- |
-| playerid | The ID of the player whose player-textdraw to set the shadow size of. |
-| text     | The ID of the player-textdraw to change the shadow of                 |
-| size     | The size of the shadow. 0 will hide the shadow.                       |
+| Name            | Description                                                           |
+| --------------- | --------------------------------------------------------------------- |
+| playerid        | The ID of the player whose player-textdraw to set the shadow size of. |
+| PlayerText:text | The ID of the player-textdraw to change the shadow of                 |
+| size            | The size of the shadow. 0 will hide the shadow.                       |
 
 ## ส่งคืน
 

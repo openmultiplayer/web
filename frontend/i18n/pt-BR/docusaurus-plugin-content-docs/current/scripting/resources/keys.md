@@ -49,7 +49,7 @@ SA-MP usa bitmasking para determinar quais teclas estão pressionadas e quais n�
 #define KEY_AIM KEY_HANDBRAKE
 ```
 
-ou usar KEY_HANDBRAKE.
+ou usar `KEY_HANDBRAKE`.
 
 **(2):** Essa tecla não pode ser detectada quando o jogador está no [modo espectador](../functions/TogglePlayerSpectating).
 

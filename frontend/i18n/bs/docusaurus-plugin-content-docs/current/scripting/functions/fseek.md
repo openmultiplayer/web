@@ -9,14 +9,11 @@ tags: ["file management"]
 
 Promijenite trenutni položaj u datoteci. Kroz datoteku možete tražiti unaprijed ili unatrag.
 
-| Ime          | Deskripcija                                                                                                        |
-| ------------ | ------------------------------------------------------------------------------------------------------------------ |
-| handle       | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).                                                       |
-| position     | Nova pozicija u datoteci, u odnosu na parametar odakle (vidi dolje).                                               |
-| whence       | Početni položaj na koji se odnosi položaj parametra.                                                               |
-| seek_start   | Postavite položaj datoteke u odnosu na početak datoteke (parametar položaja mora biti pozitivan).                  |
-| seek_current | Postavite položaj datoteke u odnosu na trenutni položaj datoteke: parametar položaja dodaje se u trenutni položaj. |
-| seek_end     | Postavite položaj datoteke u odnosu na kraj datoteke (položaj parametra mora biti nula ili negativan).             |
+| Ime                | Deskripcija                                                                 |
+| ------------------ | --------------------------------------------------------------------------- |
+| File:handle        | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).                |
+| position           | Nova pozicija u datoteci, u odnosu na parametar `whence` (zadano: 0).       |
+| seek_whence:whence | Početni položaj na koji se odnosi položaj parametra (zadano: `seek_start`). |
 
 ## Returns
 

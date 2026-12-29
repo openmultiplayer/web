@@ -11,8 +11,8 @@ Adds two floats together. This function is redundant as the standard operator (+
 
 | Name          | Description   |
 | ------------- | ------------- |
-| Float:Number1 | First float.  |
-| Float:Number2 | Second float. |
+| Float:oper1   | First float.  |
+| Float:oper2   | Second float. |
 
 ## ส่งคืน
 

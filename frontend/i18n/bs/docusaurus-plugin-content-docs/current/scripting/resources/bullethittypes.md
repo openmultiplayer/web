@@ -24,6 +24,6 @@ Ova stranica sadrži sve tipove pogodaka mecima koje koristi [OnPlayerWeaponShot
 
 :::caution
 
-BULLET_HIT_TYPE_PLAYER je također pozvan za NPC-ove. Ovaj callback ignorira aktore i detektuje ih kao BULLET_HIT_TYPE_NONE.
+`BULLET_HIT_TYPE_PLAYER` je također pozvan za NPC-ove. Ovaj callback ignorira aktore i detektuje ih kao `BULLET_HIT_TYPE_NONE`.
 
 :::

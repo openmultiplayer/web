@@ -40,4 +40,7 @@ Bu fonksiyon şu anki SA:MP sürümünde çalışmamakta!
 
 - [SetPlayerInterior](SetPlayerInterior): Oyuncunun interiorunu değiştirin.
 - [GetPlayerInterior](GetPlayerInterior): Oyuncunun interiorunu öğrenin.
+
+## Bağlantılı Geri Çağırmalar
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): Bu callback oyuncunun interioru değiştiğinde çağrılır.

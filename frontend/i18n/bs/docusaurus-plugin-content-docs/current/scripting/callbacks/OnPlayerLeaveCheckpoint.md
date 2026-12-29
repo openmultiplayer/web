@@ -15,6 +15,8 @@ Ovaj callback je pozvan kada igrač napusti checkpoint koji mu je postavljen sa 
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

@@ -9,11 +9,11 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavite outline za player-textdraw. Boja outline-a ne može biti promijenjena osim ako se [PlayerTextDrawBackgroundColor](PlayerTextDrawBackgroundColor) ne koristi.
 
-| Ime      | Deskripcija                                          |
-| -------- | ---------------------------------------------------- |
-| playerid | ID igrača čijem player-textdrawu se stavlja outline. |
-| text     | ID player-textdrawa za postaviti outline             |
-| size     | Debljina outline-a.                                  |
+| Ime             | Deskripcija                                          |
+| --------------- | ---------------------------------------------------- |
+| playerid        | ID igrača čijem player-textdrawu se stavlja outline. |
+| PlayerText:text | ID player-textdrawa za postaviti outline             |
+| size            | Debljina outline-a.                                  |
 
 ## Returns
 

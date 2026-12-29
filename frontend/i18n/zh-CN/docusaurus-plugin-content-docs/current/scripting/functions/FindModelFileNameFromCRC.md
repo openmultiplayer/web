@@ -23,6 +23,6 @@ tags: ["custom model", "custom skin", "simple model"]
 
 **0:** 函数执行失败。
 
-## 相关函数
+## 相关回调
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): 当玩家完成自定义模型下载时触发

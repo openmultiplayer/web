@@ -39,6 +39,9 @@ ChangeVehiclePaintjob(GetPlayerVehicleID(playerid), rand); // Altera o paintjob 
 ## Funções Relacionadas
 
 - [ChangeVehicleColor](ChangeVehicleColor): Define a cor de um veículo.
+
+## Callbacks Relacionadas
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): É chamado quando o paintjob de um veículo é alterado.
 
 ## Recursos relacionados

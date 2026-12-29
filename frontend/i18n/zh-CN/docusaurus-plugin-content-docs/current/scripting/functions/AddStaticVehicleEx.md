@@ -18,8 +18,8 @@ tags: ["vehicle"]
 | Float:spawnY                           | 生成点的 Y 坐标                                       |
 | Float:spawnZ                           | 生成点的 Z 坐标                                       |
 | Float:angle                            | 载具初始朝向角度                                      |
-| [colour1](../resources/vehiclecolorid) | 主颜色 ID                                             |
-| [colour2](../resources/vehiclecolorid) | 副颜色 ID                                             |
+| [colour1](../resources/vehiclecolorid) | 主颜色 ID（-1 表示随机）                              |
+| [colour2](../resources/vehiclecolorid) | 副颜色 ID（-1 表示随机）                              |
 | respawnDelay                           | 载具无人驾驶后的重生延迟（单位：秒）                  |
 | bool:addSiren                          | 默认值'false'。为载具添加警报器功能（需载具自带喇叭） |
 

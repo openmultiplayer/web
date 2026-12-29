@@ -17,6 +17,10 @@ Bu geri çağırma, bir oyuncu modifiye garajlarından birine giriş veya çık�
 
 ## Çalışınca Vereceği Sonuçlar
 
+**0** - Diğer filterscriptlerin bu geri çağırmayı çağırmasını engeller.
+
+**1** - Bu geri çağırmanın sonraki filterscriptlere geçeceğini belirtir.
+
 Her zaman öncelikle filterscriptler içerisinde çağrılır.
 
 ## Örnek

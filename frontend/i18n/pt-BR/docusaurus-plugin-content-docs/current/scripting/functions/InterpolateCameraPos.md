@@ -20,7 +20,7 @@ Mova a câmera de um jogador de uma posição para outra, dentro do tempo defini
 | Float:toY | A posição Y para a qual a câmera deve se mover |
 | Float:toZ | A posição Z para a qual a câmera deve se mover |
 | time | Tempo em milissegundos |
-| CAM_MOVE:cut | O [jumpcut](../resources/cameracutstyles) a ser usado. O padrão é CAMERA_CUT. Defina como CAMERA_MOVE para um movimento suave |
+| CAM_MOVE:cut | O [jumpcut](../resources/cameracutstyles) a ser usado. O padrão é `CAMERA_CUT`. Defina como `CAMERA_MOVE` para um movimento suave |
 
 ## Retornos
 

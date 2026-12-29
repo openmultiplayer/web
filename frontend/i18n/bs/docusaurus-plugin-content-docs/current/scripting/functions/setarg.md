@@ -17,7 +17,7 @@ Postavite argument koji je proslijeđen funkciji.
 
 ## Returns
 
-[edit]
+**1** ako je funkcija uspješno izvršena ili **0** ako argument ili indeks nije ispravan.
 
 ## Srodne Funkcije
 

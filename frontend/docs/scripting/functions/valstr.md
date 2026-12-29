@@ -9,11 +9,11 @@ tags: ["string"]
 
 Convert an integer into a string.
 
-| Name              | Description                                       |
-| ----------------- | ------------------------------------------------- |
-| dest              | The destination of the string.                    |
-| value             | The value to convert to a string.                 |
-| pack _(optional)_ | Whether to pack the destination (off by default). |
+| Name                   | Description                                       |
+| ---------------------- | ------------------------------------------------- |
+| dest[]                 | The destination of the string.                    |
+| value                  | The value to convert to a string.                 |
+| bool:pack _(optional)_ | Whether to pack the destination (off by default). |
 
 ## Returns
 

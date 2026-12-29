@@ -18,6 +18,10 @@ Gets the preview vehicle colors of a 3D preview player-textdraw.
 | &colour1          | A variable into which to store the colour1, passed by reference. |
 | &colour2          | A variable into which to store the colour2, passed by reference. |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

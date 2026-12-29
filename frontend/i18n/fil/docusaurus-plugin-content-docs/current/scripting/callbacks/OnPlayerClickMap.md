@@ -5,11 +5,11 @@ description: OnPlayerClickMap is called when a player places a target/waypoint o
 tags: ["player"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang OnPlayerClickMap ay itinatawag kapag ang player ay naglagay ng isang target o waypoint sa kanyang pause menu map. (Sa pag right-click)
 
-| Name     | Description                                                                         |
+| Pangalan | Deskripsyon                                                                         |
 | -------- | ----------------------------------------------------------------------------------- |
 | playerid | Ang ID ng player na naglagay ng target o waypoint                                   |
 | Float:fX | Ang X float coordinate kung saan pumindot ang player.                               |
@@ -24,7 +24,7 @@ Ang OnPlayerClickMap ay itinatawag kapag ang player ay naglagay ng isang target 
 
 Ito ay palaging itinatawag una sa mga gamemode.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)

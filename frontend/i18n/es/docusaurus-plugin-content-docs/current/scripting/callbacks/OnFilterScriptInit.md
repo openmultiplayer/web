@@ -8,6 +8,10 @@ tags: ["filterscript"]
 
 Este callback se llama cuando un filterscript es inicializado (cargado). Solo se llama adentro del filterscript que está siendo iniciado.
 
+## Devoluciones
+
+Este callback no controla devoluciones.
+
 ## Ejemplos
 
 ```pawn

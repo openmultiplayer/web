@@ -15,6 +15,8 @@ Deze callback wordt aangeroepen wanneer een object is verplaatst na MoveObject (
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

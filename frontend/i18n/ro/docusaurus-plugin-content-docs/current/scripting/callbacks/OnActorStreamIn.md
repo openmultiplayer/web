@@ -22,6 +22,8 @@ Acest callback este apelat atunci când un actor este transmis în flux (streame
 
 ## Returnări
 
+Acest callback nu se ocupă de returnări.
+
 Mereu este apelat primul în filterscript-uri.
 
 ## Exemple

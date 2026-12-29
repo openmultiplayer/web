@@ -16,6 +16,8 @@ Callback này được gọi khi người chơi chọn một mục từ menu ([S
 
 ## Giá trị trả về
 
+Callback này không xử lý trả về.
+
 Nó luôn được gọi đầu tiên trong gamemode.
 
 ## Ví dụ

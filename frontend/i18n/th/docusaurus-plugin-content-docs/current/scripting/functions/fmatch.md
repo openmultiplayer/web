@@ -9,12 +9,12 @@ tags: ["file management"]
 
 Find a filename matching a pattern.
 
-| Name          | Description                                                    |
-| ------------- | -------------------------------------------------------------- |
-| name          | The string to hold the result in, returned as a packed string. |
-| const pattern | The pattern that should be matched. May contain wildcards.     |
-| index         | The number of the file, in case there are multiple matches.    |
-| size          | The maximum size of parameter _name_                           |
+| Name                 | Description                                                    |
+| -------------------- | -------------------------------------------------------------- |
+| name[]               | The string to hold the result in, returned as a packed string. |
+| const pattern[]      | The pattern that should be matched. May contain wildcards.     |
+| index = 0            | The number of the file, in case there are multiple matches.    |
+| size = sizeof (name) | The maximum size of parameter _name_                           |
 
 ## ส่งคืน
 

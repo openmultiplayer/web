@@ -17,6 +17,8 @@ Bu fonksiyon, bir oyuncu RCON olarak oturum açmaya çalıştığında giriş de
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek

@@ -9,10 +9,10 @@ tags: ["player", "administration"]
 
 Oyuncuyu özel bir nedenle yasaklama.
 
-| Parametre | Açıklama                      |
-| --------- | ----------------------------- |
-| playerid  | Yasaklanacak oyuncunun ID'si. |
-| reason    | Yasaklamanın özel nedeni.     |
+| Parametre      | Açıklama                      |
+| -------------- | ----------------------------- |
+| playerid       | Yasaklanacak oyuncunun ID'si. |
+| const reason[] | Yasaklamanın özel nedeni.     |
 
 ## Çalışınca Vereceği Sonuçlar
 

@@ -18,6 +18,8 @@ Deze callback wordt aangeroepen wanneer een speler een player-pickup oppakt die 
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden

@@ -24,6 +24,6 @@ ID ini untuk digunakan dengan [OnPlayerWeaponShot](../callbacks/OnPlayerWeaponSh
 
 :::caution
 
-BULLET_HIT_TYPE_PLAYER juga digunakan untuk NPC. Actor diabaikan oleh callback ini dan terdeteksi sebagai BULLET_HIT_TYPE_NONE.
+`BULLET_HIT_TYPE_PLAYER` juga digunakan untuk NPC. Actor diabaikan oleh callback ini dan terdeteksi sebagai `BULLET_HIT_TYPE_NONE`.
 
 :::

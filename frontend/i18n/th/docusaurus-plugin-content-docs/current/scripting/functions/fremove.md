@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Delete a file.
 
-| Name   | Description                                                   |
-| ------ | ------------------------------------------------------------- |
-| name[] | The **path** of the file to delete. (NOTE: NOT a file handle) |
+| Name         | Description                                                   |
+| ------------ | ------------------------------------------------------------- |
+| const name[] | The **path** of the file to delete. (NOTE: NOT a file handle) |
 
 ## ส่งคืน
 
@@ -29,7 +29,7 @@ fremove("Example.txt");
 
 :::note
 
-Files that are currently open (fopen) must be closed first (fclose) to be deleted.
+Files that are currently open ([fopen](fopen)) must be closed first ([fclose](fclose)) to be deleted.
 
 :::
 

@@ -7,12 +7,12 @@ tags: ["textdraw"]
 
 ## คำอธิบาย
 
-Adjusts the text box colour (only used if TextDrawUseBox 'use' parameter is 'true').
+Adjusts the text box colour (only used if [TextDrawUseBox](TextDrawUseBox) 'use' parameter is 'true').
 
-| Name  | Description                                                                                                                                                                    |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| text  | The TextDraw to change                                                                                                                                                         |
-| color | The colour. Opacity is set by the alpha intensity of colour (eg. color 0x000000FF has a solid black box opacity, whereas 0x000000AA has a semi-transparent black box opacity). |
+| Name      | Description                                                                                                                                                                    |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Text:text | The TextDraw to change                                                                                                                                                         |
+| color     | The colour. Opacity is set by the alpha intensity of colour (eg. color 0x000000FF has a solid black box opacity, whereas 0x000000AA has a semi-transparent black box opacity). |
 
 ## ส่งคืน
 

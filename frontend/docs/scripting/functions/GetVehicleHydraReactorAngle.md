@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Gets the hydra reactor angle of the vehicle.
 
+## Returns
+
+The hydra reactor angle of the vehicle. `0` if the vehicle does not exist.
+
 ## Parameters
 
 | Name      | Description            |

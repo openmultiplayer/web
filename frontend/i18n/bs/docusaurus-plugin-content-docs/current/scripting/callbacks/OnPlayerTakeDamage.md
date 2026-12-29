@@ -9,13 +9,13 @@ tags: ["player"]
 
 Ovaj callback je pozvan kada igrač prvimi povredu (damage).
 
-| Ime             | Deskripcija                                                                        |
-| --------------- | ---------------------------------------------------------------------------------- |
-| playerid        | ID igrača koji je primio povredu (damage).                                         |
-| issuerid        | ID igrača koji je uzrokovao povredu. INVALID_PLAYER_ID ako je sam sebe povrijedio. |
-| Float:amount    | Količina povrede (damage-a) koje je igrač primio (health i armor kombinirano).     |
-| WEAPON:weaponid | ID oružja/razlog zbog kojeg je primio povredu (damage).                            |
-| bodypart        | [Dio tijela](../resources/bodyparts) u koji je igrač pogođen.                      |
+| Ime             | Deskripcija                                                                          |
+| --------------- | ------------------------------------------------------------------------------------ |
+| playerid        | ID igrača koji je primio povredu (damage).                                           |
+| issuerid        | ID igrača koji je uzrokovao povredu. `INVALID_PLAYER_ID` ako je sam sebe povrijedio. |
+| Float:amount    | Količina povrede (damage-a) koje je igrač primio (health i armor kombinirano).       |
+| WEAPON:weaponid | ID oružja/razlog zbog kojeg je primio povredu (damage).                              |
+| bodypart        | [Dio tijela](../resources/bodyparts) u koji je igrač pogođen.                        |
 
 ## Returns
 
@@ -82,8 +82,8 @@ public OnPlayerTakeDamage(playerid, issuerid, Float:amount, WEAPON:weaponid, bod
 
 ## Srodne Callbacks
 
-- [OnPlayerGiveDamage](OnPlayerGiveDamage): This callback is called when a player gives damage.
-- [OnPlayerWeaponShot](OnPlayerWeaponShot): This callback is called when a player fires a weapon.
+- [OnPlayerGiveDamage](OnPlayerGiveDamage): Ovaj callback je pozvan kada igrač daje ozljede.
+- [OnPlayerWeaponShot](OnPlayerWeaponShot): Ovaj callback je pozvan kada igrač ispali hitac iz oružja.
 
 ## Srodne Resources
 

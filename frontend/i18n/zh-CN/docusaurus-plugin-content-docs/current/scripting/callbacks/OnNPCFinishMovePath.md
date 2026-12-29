@@ -16,6 +16,10 @@ tags: ["npc", "movement", "path"]
 | npcid  | 完成路径的 NPC 的 ID |
 | pathid | 已完成的路径的 ID    |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

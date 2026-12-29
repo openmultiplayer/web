@@ -16,6 +16,8 @@ This callback is called when a player selects an item from a menu ([ShowMenuForP
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in gamemode.
 
 ## Examples

@@ -30,7 +30,7 @@ teleportmenu = CreateMenu("Teleportmenu", 2, 200.0, 100.0, 150.0, 150.0);
 
 | 参数            | 说明                     |
 | --------------- | ------------------------ |
-| title           | 菜单标题                 |
+| const title[]   | 菜单标题                 |
 | columns         | 定义列数（最大值为 2）   |
 | Float:x         | 菜单水平坐标（从左到右） |
 | Float:y         | 菜单垂直坐标（从上到下） |
@@ -59,11 +59,11 @@ AddMenuItem(teleportmenu, 1, "Come-a-Lot");
 
 [AddMenuItem](../scripting/functions/AddMenuItem)参数说明：
 
-| 参数   | 说明          |
-| ------ | ------------- |
-| menuid | 目标菜单的 ID |
-| column | 显示项的列号  |
-| text   | 项文本        |
+| 参数         | 说明          |
+| ------------ | ------------- |
+| Menu:menuid  | 目标菜单的 ID |
+| column       | 显示项的列号  |
+| const text[] | 项文本        |
 
 ## 创建选项效果
 

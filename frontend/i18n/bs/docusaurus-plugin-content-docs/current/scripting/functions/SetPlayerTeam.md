@@ -9,10 +9,10 @@ tags: ["player"]
 
 Postavi tim igrača.
 
-| Ime      | Deskripcija                                                                   |
-| -------- | ----------------------------------------------------------------------------- |
-| playerid | ID igrača kojem želite postaviti tim.                                         |
-| teamid   | Tim za ubaciti igrača. Koristi NO_TEAM da uklonite igrača iz bilo kojeg tima. |
+| Ime      | Deskripcija                                                                     |
+| -------- | ------------------------------------------------------------------------------- |
+| playerid | ID igrača kojem želite postaviti tim.                                           |
+| teamid   | Tim za ubaciti igrača. Koristi `NO_TEAM` da uklonite igrača iz bilo kojeg tima. |
 
 ## Returns
 
@@ -34,7 +34,7 @@ public OnPlayerSpawn(playerid)
 :::note
 
 - Igrači ne mogu oštetiti / ubiti igrače iz istog tima, osim ako nožem ne prerežu grkljan. Od SA-MP 0.3x, igrači takođe ne mogu oštetiti vozila koja vozi igrač iz istog tima. To se može omogućiti pomoću [EnableVehicleFriendlyFire](EnableVehicleFriendlyFire).
-- 255 (ili NO_TEAM) je zadani tim koji može pucati na druge igrače, a ne na 0.
+- 255 (ili `NO_TEAM`) je zadani tim koji može pucati na druge igrače, a ne na 0.
 
 :::
 

@@ -22,7 +22,7 @@ OnPlayerClickMap akan terpanggil ketika pemain menaruh target/waypoint saat jeda
 
 **0** - Mengindikasikan bahwa callback ini akan dilanjutkan ke filtercript lain.
 
-Selalu terpanggil pertama di filterscripts.
+Selalu terpanggil pertama di gamemode.
 
 ## Contoh
 

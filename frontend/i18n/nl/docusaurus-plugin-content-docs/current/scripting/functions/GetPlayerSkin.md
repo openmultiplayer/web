@@ -1,7 +1,7 @@
 ---
 title: GetPlayerSkin
 sidebar_label: GetPlayerSkin
-description: Haal de skin van een speler op.
+description: Geeft de skin‑ID van een speler terug.
 tags: ["player"]
 ---
 

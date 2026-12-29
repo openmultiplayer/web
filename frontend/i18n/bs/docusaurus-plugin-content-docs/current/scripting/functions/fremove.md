@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Obriši datoteku.
 
-| Ime    | Deskripcija                                                               |
-| ------ | ------------------------------------------------------------------------- |
-| name[] | **Path** do datoteke koju želite izbrisati. (NOTE: Ne upravljač datoteke) |
+| Ime          | Deskripcija                                                               |
+| ------------ | ------------------------------------------------------------------------- |
+| const name[] | **Path** do datoteke koju želite izbrisati. (NOTE: Ne upravljač datoteke) |
 
 ## Returns
 

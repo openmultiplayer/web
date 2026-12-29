@@ -14,7 +14,7 @@ Substitua a textura de um objeto de jogador por texto.
 | ---------------------------------------- | -------------------------------------------------------------------------------- |
 | playerid                                 | O ID do jogador cujo jogador se opõe a definir o texto.                          |
 | objectid                                 | O ID do objeto no qual o texto será colocado.                                    |
-| text[]                                   | O texto a ser definido.                                                          |
+| text[]                                   | O texto a ser definido (máximo de 2048 caracteres).                              |
 | materialIndex                            | O índice do material a ser substituído por texto (padrão: 0).                    |
 | OBJECT_MATERIAL_SIZE:materialSize        | O [tamanho](../resources/materialtextsizes) do material (padrão: 256x128).       |
 | const fontFace[]                         | A fonte a ser usada (padrão: Arial).                                             |

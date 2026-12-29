@@ -18,6 +18,8 @@ Este callback é chamado quando um jogador entra em uma gangzone.
 
 ## Retornos
 
+Esta callback não lida com retornos.
+
 Ele é sempre chamado primeiro no modo de jogo.
 
 ## Exemplos

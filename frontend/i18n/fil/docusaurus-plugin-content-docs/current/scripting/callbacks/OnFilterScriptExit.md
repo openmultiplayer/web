@@ -5,11 +5,15 @@ description: This callback is called when a filterscript is unloaded.
 tags: ["filterscript"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay natatawag kapag ang filterscript ay in-unload sa server.
 
-## Examples
+## Returns
+
+Hindi nag rereturn ang callback na ito.
+
+## Mga Halimbawa
 
 ```pawn
 public OnFilterScriptExit()

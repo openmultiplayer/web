@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Deze callback wordt aangeroepen wanneer een filterscript wordt geïnitialiseerd (geladen). Het wordt alleen aangeroepen binnen het filterscript dat start.
 
+## Returns
+
+Deze callback behandelt geen returns.
+
 ## Voorbeelden
 
 ```pawn

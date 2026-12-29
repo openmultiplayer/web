@@ -15,6 +15,8 @@ Deze callback wordt aangeroepen wanneer een speler de checkpoint verlaat die met
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

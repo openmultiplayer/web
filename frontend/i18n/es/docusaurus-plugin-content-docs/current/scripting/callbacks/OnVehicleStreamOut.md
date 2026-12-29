@@ -15,6 +15,8 @@ Este callback se llama cuando un vehículo es dejado de cargar (deja de ser visi
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

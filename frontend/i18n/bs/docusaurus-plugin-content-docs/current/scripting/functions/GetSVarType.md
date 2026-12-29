@@ -9,9 +9,9 @@ tags: ["server variable", "svar"]
 
 Dobija tip (cijeli broj, float or string) server varijable.
 
-| Ime     | Deskripcija                         |
-| ------- | ----------------------------------- |
-| varname | Ime server varijable za dobiti tip. |
+| Ime       | Deskripcija                         |
+| --------- | ----------------------------------- |
+| varname[] | Ime server varijable za dobiti tip. |
 
 ## Returns
 

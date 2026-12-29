@@ -17,6 +17,8 @@ Chamada quando um jogador muda de interior. Pode ser chamada pela função [SetP
 
 ## Retorno
 
+Este callback não lida com retornos.
+
 É sempre chamado primeiro no gamemode.
 
 ## Exemplos

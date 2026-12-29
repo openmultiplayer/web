@@ -17,6 +17,10 @@ Acest callback este apelat când un jucâtor intră sau iese dintr-un mod shop.
 
 ## Returnări
 
+**0** - Va împiedica alte filterscript-uri să primească acest callback.
+
+**1** - Indică faptul că acest callback va fi transmis următorului filterscript.
+
 Mereu este apelat primul în filterscript-uri.
 
 ## Exemple

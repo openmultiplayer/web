@@ -9,9 +9,9 @@ tags: ["administration", "ip address"]
 
 Deblokirajte IP adresu koja je prethodno bila blokirana pomoću [BlockIpAddress](BlockIpAddress).
 
-| Ime        | Deskripcija                |
-| ---------- | -------------------------- |
-| ip_address | IP addresa za deblokirati. |
+| Ime          | Deskripcija                |
+| ------------ | -------------------------- |
+| ip_address[] | IP addresa za deblokirati. |
 
 ## Returns
 
@@ -29,5 +29,5 @@ public OnGameModeInit()
 
 ## Srodne Funkcije
 
-- [BlockIpAddress](BlockIpAddress): Block an IP address from connecting to the server for a set amount of time.
+- [BlockIpAddress](BlockIpAddress): Blokirajte IP adresu od konektovanja na server za postavljeno vrijeme.
 - [OnIncomingConnection](../callbacks/OnIncomingConnection): Pozvano kada igrač pokušava da se konektuje na server.

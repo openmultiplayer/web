@@ -17,6 +17,10 @@ tags: ["textdraw"]
 | Float:x     | 浮点型 X 坐标值           |
 | Float:y     | 浮点型 Y 坐标值           |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

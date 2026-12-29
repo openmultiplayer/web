@@ -20,6 +20,10 @@ Obtém a rotação e o zoom de um textdraw de visualização de modelo 3D.
 | &Float:rotationZ | Uma variável float na qual armazenar a coordenada de rotaçãoZ, passada por referência. |
 | &Float:zoom | Uma variável float na qual armazenar o valor de zoom, passada por referência.           |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

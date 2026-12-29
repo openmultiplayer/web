@@ -12,7 +12,7 @@ Dobiva sadržaj polja kao float broj s navedenim imenom polja.
 | Ime               | Deskripcija                               |
 | ----------------- | ----------------------------------------- |
 | DBResult:dbresult | Rezultat iz kojeg se mogu dobiti podaci.  |
-| field[]           | Naziv polja iz kojeg ćete dobiti podatke. |
+| const field[]     | Naziv polja iz kojeg ćete dobiti podatke. |
 
 ## Returns
 

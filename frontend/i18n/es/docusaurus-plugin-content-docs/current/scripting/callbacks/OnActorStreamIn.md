@@ -17,6 +17,8 @@ Este callback se llama cuando un actor es cargado (se hace visible) por el clien
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

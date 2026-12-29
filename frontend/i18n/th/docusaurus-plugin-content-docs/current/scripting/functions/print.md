@@ -9,9 +9,9 @@ tags: ["console"]
 
 Prints a string to the server console (not in-game chat) and logs (log.txt).
 
-| Name     | Description          |
-| -------- | -------------------- |
-| string[] | The string to print. |
+| Name           | Description          |
+| -------------- | -------------------- |
+| const string[] | The string to print. |
 
 ## ส่งคืน
 

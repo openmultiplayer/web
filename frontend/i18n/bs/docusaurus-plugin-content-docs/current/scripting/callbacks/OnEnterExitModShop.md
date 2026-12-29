@@ -17,6 +17,10 @@ Ovaj callback se poziva kada igrač uđe ili izađe iz mod shopa.
 
 ## Returns
 
+**0** - Spriječiti će da druge filterskripte primaju ovaj callback.
+
+**1** - Govori da će ovaj callback biti proslijeđen do naredne filterskripte.
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

@@ -16,6 +16,10 @@ This callback is called when an NPC finishes playback of a recorded file.
 | npcid    | The ID of the NPC that finished playback   |
 | recordid | The ID of the record that finished playing |
 
+## Returns
+
+This callback does not handle returns.
+
 ## Examples
 
 ```pawn

@@ -5,19 +5,14 @@ description: This callback is called when a player clicks on a textdraw or cance
 tags: ["player", "textdraw"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay natatawag kapag ang player ay pumindot sa isang textdraw o nag cancel sa select mode gamit ang `ESC` key.
 
-| Name      | Description                                                                   |
+| Pangalan  | Deskripsyon                                                                   |
 | --------- | ----------------------------------------------------------------------------- |
-| playerid  | The ID of the player that clicked on the textdraw.                            |
-| clickedid | The ID of the clicked textdraw. INVALID_TEXT_DRAW if selection was cancelled. |
-
-| Pangalan  | Deskripsyon                                                                 |
-| --------- | --------------------------------------------------------------------------- |
-| playerid  | Ang ID ng player na pumindot sa textdraw.                                   |
-| clickedid | Ang ID ng textdraw na pinindot ng player. INVALID_TEXT_DRAW kapag cinancel. |
+| playerid  | Ang ID ng player na pumindot sa textdraw.                                     |
+| clickedid | Ang ID ng textdraw na pinindot ng player. `INVALID_TEXT_DRAW` kapag cinancel. |
 
 ## Returns
 
@@ -75,7 +70,7 @@ public OnPlayerClickTextDraw(playerid, Text:clickedid)
 
 :::
 
-## Related Functions
+## Mga Kaugnay na Functions
 
 - [OnPlayerClickPlayerTextDraw](OnPlayerClickPlayerTextDraw): Natatawag kapag ang player ay pumindot sa isang player-textdraw.
 - [OnPlayerClickPlayer](OnPlayerClickPlayer): Natatawag kapag ang player ay pinindot ang ibang player.

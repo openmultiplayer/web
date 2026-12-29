@@ -9,10 +9,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Prikaži player-textdraw igraču za kojeg je kreiran.
 
-| Ime      | Deskripcija                      |
-| -------- | -------------------------------- |
-| playerid | ID igrača za prikazati textdraw. |
-| text     | ID textdraw za prikazati.        |
+| Ime             | Deskripcija                      |
+| --------------- | -------------------------------- |
+| playerid        | ID igrača za prikazati textdraw. |
+| PlayerText:text | ID textdraw za prikazati.        |
 
 ## Returns
 

@@ -18,6 +18,8 @@ Haal de snelheid van een speler op langs de X‑, Y‑ en Z‑as (componenten).
 
 ## Retourneert
 
+**true** bij succes, **false** bij falen (speler niet verbonden).
+
 De componenten worden in de variabelen opgeslagen.
 
 ## Voorbeeld

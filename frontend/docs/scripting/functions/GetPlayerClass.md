@@ -27,6 +27,10 @@ Get the class data.
 | &WEAPON:weapon3 | A variable in which to store the weapon3 in, passed by reference.                |
 | &ammo3          | A variable in which to store the ammo3 in, passed by reference.                  |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

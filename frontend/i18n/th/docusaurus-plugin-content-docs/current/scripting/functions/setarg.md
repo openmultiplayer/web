@@ -17,7 +17,7 @@ Set an argument that was passed to a function.
 
 ## ส่งคืน
 
-[edit]
+**1** on success and **0** if the argument or the index are invalid.
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 

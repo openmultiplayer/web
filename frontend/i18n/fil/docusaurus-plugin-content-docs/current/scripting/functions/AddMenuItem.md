@@ -9,11 +9,11 @@ tags: ["menu"]
 
 Adds an item to a specified menu.
 
-| Name    | Description                              |
-| ------- | ---------------------------------------- |
-| menuid  | Ang menu id upang magdagdag ng item.     |
-| column  | Ang column kung saan idaragdag ang item. |
-| title[] | Ang pamagat para sa bagong item sa menu. |
+| Name          | Description                              |
+| ------------- | ---------------------------------------- |
+| Menu:menuid   | Ang menu id upang magdagdag ng item.     |
+| column        | Ang column kung saan idaragdag ang item. |
+| const title[] | Ang pamagat para sa bagong item sa menu. |
 
 ## Returns
 
@@ -55,5 +55,8 @@ Nag-crash kapag naipasa ang isang di-wastong ID ng menu.
 - [CreateMenu](CreateMenu): Gumawa ng menu.
 - [SetMenuColumnHeader](SetMenuColumnHeader): Itakda ang header para sa isa sa mga column sa isang menu.
 - [DestroyMenu](DestroyMenu): Sirain ang menu.
+
+## Related Callbacks
+
 - [OnPlayerSelectedMenuRow](../callbacks/OnPlayerSelectedMenuRow): Tinatawag kapag ang manlalaro ay pumili ng isang row sa menu.
 - [OnPlayerExitedMenu](../callbacks/OnPlayerExitedMenu): Tinatawag kapag umalis ang manlalaro sa menu.

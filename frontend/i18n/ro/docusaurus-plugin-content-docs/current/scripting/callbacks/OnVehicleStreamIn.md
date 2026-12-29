@@ -16,6 +16,8 @@ Numit atunci când un vehicul este transmis în flux la clientul unui jucător.
 
 ## Returnari
 
+Acest callback nu se ocupă de returnări.
+
 Acesta este întotdeauna numit primul în filterscripts.
 
 ## Exemple

@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Ce rappel est appelé lorsqu'un PNJ apparaît.
 
+## Valeur de retour
+
+Ce rappel ne gère pas les retours.
+
 ## Exemples
 
 ```pawn

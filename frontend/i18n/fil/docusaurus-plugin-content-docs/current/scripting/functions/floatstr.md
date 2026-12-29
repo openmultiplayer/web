@@ -9,9 +9,9 @@ tags: ["string", "floating-point"]
 
 Converts a string to a float.
 
-| Name   | Description                             |
-| ------ | --------------------------------------- |
-| string | Ang string na i-convert sa isang float. |
+| Name           | Description                             |
+| -------------- | --------------------------------------- |
+| const string[] | Ang string na i-convert sa isang float. |
 
 ## Returns
 

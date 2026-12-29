@@ -40,9 +40,9 @@ Sistemul SVar este același cu PVars, deși variabilele create sunt la nivel de 
 ## Funcții relatate acestui subiect
 
 - [SetSVarInt](../scripting/functions/SetSVarInt): setați un număr întreg pentru o variabilă de server.
-- [GetSVarInt](../scripting/functions/GetSVarInt): obțineți un server de jucător ca număr întreg.
+- [GetSVarInt](../scripting/functions/GetSVarInt): obțineți numărul întreg setat anterior de la o variabilă de server.
 - [SetSVarString](../scripting/functions/SetSVarString): setați un șir pentru o variabilă de server.
 - [GetSVarString](../scripting/functions/GetSVarString): obțineți șirul stabilit anterior de la o variabilă de server.
 - [SetSVarFloat](../scripting/functions/SetSVarFloat): setați un float pentru o variabilă de server.
-- [GetSVarFloat](../scripting/functions/GetSVarFloat): obțineți plutitorul setat anterior de la o variabilă de server
+- [GetSVarFloat](../scripting/functions/GetSVarFloat): obțineți plutitorul setat anterior de la o variabilă de server.
 - [DeleteSVar](../scripting/functions/DeleteSVar): ștergeți o variabilă de server.

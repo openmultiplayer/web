@@ -16,6 +16,8 @@ Ang callback na ito ay tinatawag kapag ang isang sasakyan ay na-stream sa client
 
 ## Returns
 
+Hindi nag rereturn ang callback na ito.
+
 Palaging una itong tinatawag sa mga filterscript.
 
 ## Examples

@@ -17,6 +17,8 @@ Deze callback wordt aangeroepen wanneer een speler van [staat](../resources/play
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

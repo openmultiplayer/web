@@ -19,6 +19,10 @@ tags: ["textdraw"]
 | &Float:rotationZ | 存储 Z 轴旋转角度的浮点变量（按引用传递） |
 | &Float:zoom      | 存储缩放比例的浮点变量（按引用传递）      |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

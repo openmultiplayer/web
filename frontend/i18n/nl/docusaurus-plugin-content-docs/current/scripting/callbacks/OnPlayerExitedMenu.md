@@ -15,6 +15,8 @@ Deze callback wordt aangeroepen wanneer een speler een menu verlaat.
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in gamemode.
 
 ## Voorbeelden

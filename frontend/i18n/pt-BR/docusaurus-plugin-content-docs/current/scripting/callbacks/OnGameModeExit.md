@@ -13,6 +13,8 @@ Esta callback é chamada quando uma gamemode finaliza, também através do 'gmx'
 
 Esta callback não lida com retornos.
 
+Sempre é chamada primeiro na gamemode.
+
 ## Exemplos
 
 ```pawn

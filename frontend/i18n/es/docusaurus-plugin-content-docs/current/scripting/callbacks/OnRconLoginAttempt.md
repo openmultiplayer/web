@@ -16,6 +16,8 @@ Este callback se llama cuando alguien intenta identificarse como RCON adentro de
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

@@ -11,6 +11,7 @@ Postavlja rotaciju i zumiranje 3D pregleda modela (3D model preview) textdrawa.
 
 | Ime         | Deskripcija                                                                                                                        |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Text:text   | ID textdrawa za izmijeniti.                                                                                                        |
 | Float:fRotX | X vrijednost rotacije.                                                                                                             |
 | Float:fRotY | Y vrijednost rotacije.                                                                                                             |
 | Float:fRotZ | Z vrijednost rotacije.                                                                                                             |
@@ -43,7 +44,7 @@ public OnGameModeInit()
 
 :::warning
 
-Textdraw MORA koristiti tip fonta TEXT_DRAW_FONT_MODEL_PREVIEW kako bi ova funkcija imala efekta.
+Textdraw MORA koristiti tip fonta `TEXT_DRAW_FONT_MODEL_PREVIEW` kako bi ova funkcija imala efekta.
 
 :::
 

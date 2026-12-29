@@ -16,6 +16,10 @@ tags: ["3dtextlabel"]
 | Text3D:textid | 要设置虚拟世界 ID 的 3D 文本标签 ID |
 | virtualWorld  | 可以看见该 3D 文本的虚拟世界 ID     |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例代码
 
 ```pawn

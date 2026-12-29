@@ -16,6 +16,8 @@ This callback is called when a player picks up a pickup created with [CreatePick
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in gamemode.
 
 ## Examples

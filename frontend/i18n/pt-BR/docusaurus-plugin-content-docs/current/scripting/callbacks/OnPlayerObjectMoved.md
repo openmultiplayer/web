@@ -16,6 +16,8 @@ Esta callback é chamada quando o objeto de um jogador é movido após o [MovePl
 
 ## Retorno
 
+Este callback não lida com retornos.
+
 É sempre chamado primeiro nos filterscripts.
 
 ## Exemplos

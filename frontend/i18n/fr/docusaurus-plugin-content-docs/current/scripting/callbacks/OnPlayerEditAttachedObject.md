@@ -9,7 +9,7 @@ tags: ["player", "object", "attachment"]
 
 Cette callback est appelée quand un joueur en a fini avec le mode édition des attach objects.
 
-| Name                         | Description                                                                       |
+| Nom                          | Description                                                                       |
 | ---------------------------- | --------------------------------------------------------------------------------- |
 | `int` playerid               | ID du joueur en mode édition                                                      |
 | `int` EDIT_RESPONSE:response | **0** si annulé (ECHAP) ou **1** si le joueur a cliqué sur l'icône de sauvegarde. |

@@ -9,10 +9,10 @@ tags: ["player", "administration"]
 
 Melarang player dengan alasan.
 
-| Name     | Description                            |
-| -------- | -------------------------------------- |
-| playerid | ID player yang ingin dilarang bermain. |
-| reason   | Alasan dilarang bermain.               |
+| Name           | Description                            |
+| -------------- | -------------------------------------- |
+| playerid       | ID player yang ingin dilarang bermain. |
+| const reason[] | Alasan dilarang bermain.               |
 
 ## Returns
 

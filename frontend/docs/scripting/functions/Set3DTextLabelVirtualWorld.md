@@ -16,6 +16,10 @@ Sets the 3D text label virtual world id.
 | Text3D:textid | The ID of the 3D text label to set the virtual world id.   |
 | virtualWorld  | The virtual world in which you are able to see the 3D Text |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

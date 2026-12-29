@@ -9,10 +9,10 @@ tags: ["textdraw"]
 
 Postavlja debljinu outline-a od texta u textdrawu. [TextDrawBackgroundColor](TextDrawBackgroundColor) se može koristiti kako biste promijenili boju.
 
-| Ime  | Deskripcija                                              |
-| ---- | -------------------------------------------------------- |
-| text | ID textdrawa za postaviti debljinu outline-a.            |
-| size | Debljina outline-a, kao cijeli broj. 0 za bez outline-a. |
+| Ime       | Deskripcija                                              |
+| --------- | -------------------------------------------------------- |
+| Text:text | ID textdrawa za postaviti debljinu outline-a.            |
+| size      | Debljina outline-a, kao cijeli broj. 0 za bez outline-a. |
 
 ## Returns
 

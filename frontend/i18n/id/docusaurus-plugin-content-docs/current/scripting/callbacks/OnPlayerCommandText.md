@@ -51,6 +51,6 @@ Callback berikut mungkin berguna, karena terkait dengan callback ini dalam satu 
 
 - [OnPlayerText](OnPlayerText): Callback ini akan terpanggil ketika pemain mengirimkan pesan chat.
 
-## Related Functions
+## Fungsi Terkait
 
 - [SendRconCommand](../functions/SendRconCommand): Mengirimkan perintah RCON melalui skrip.

@@ -23,6 +23,6 @@ Maghanap ng umiiral nang custom [skin](AddCharModel) o simple [object](AddSimple
 
 **0**: Nabigo ang function na isagawa.
 
-## Related Functions
+## Related Callbacks
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Tinatawag kapag natapos ng player ang pag-download ng mga custom model.

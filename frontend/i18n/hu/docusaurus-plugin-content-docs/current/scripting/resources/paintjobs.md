@@ -55,4 +55,6 @@ Ez az oldal az elérhető összes festőmunkát tartalmazza. Minden festőmunka 
 - [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Megváltoztatja a jármű festőmunkáját.
 - [ChangeVehicleColor](../functions/ChangeVehicleColor): Beállítja a jármű színét.
 
+## Kapcsolódó visszahívások
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Visszahívja, ha a jármű festőmunkája megváltozik.

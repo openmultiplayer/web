@@ -23,6 +23,6 @@ Encontra um arquivo de modelo existente de [skin](AddCharModel) customizada ou [
 
 **0:** A função falhou ao executar.
 
-## Funções Relacionadas
+## Callbacks Relacionadas
 
 - [OnPlayerFinishedDownloading](../callbacks/OnPlayerFinishedDownloading): Chamada quando um jogador termina de baixar modelos customizados.

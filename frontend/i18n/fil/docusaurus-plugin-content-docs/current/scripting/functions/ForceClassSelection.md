@@ -33,7 +33,7 @@ if (!strcmp(cmdtext, "/class", true))
 
 :::warning
 
-Ang function na ito ay hindi nagsasagawa ng pagbabago ng estado sa PLAYER_STATE_WASTED kapag pinagsama sa TogglePlayerSpectating (tingnan ang halimbawa sa ibaba), tulad ng nakalista dito.
+Ang function na ito ay hindi nagsasagawa ng pagbabago ng estado sa `PLAYER_STATE_WASTED` kapag pinagsama sa TogglePlayerSpectating (tingnan ang halimbawa sa ibaba), tulad ng nakalista dito.
 
 :::
 
@@ -42,4 +42,7 @@ Ang function na ito ay hindi nagsasagawa ng pagbabago ng estado sa PLAYER_STATE_
 - [AddPlayerClass](AddPlayerClass): Magdagdag ng class.
 - [SetPlayerSkin](SetPlayerSkin): Magtakda ng skin ng manlalaro.
 - [GetPlayerSkin](GetPlayerSkin): Kunin ang kasalukuyang skin ng manlalaro.
+
+## Related Callbacks
+
 - [OnPlayerRequestClass](../callbacks/OnPlayerRequestClass): Tinatawag kapag nagpalit ng class ang manlalaro sa class selection.

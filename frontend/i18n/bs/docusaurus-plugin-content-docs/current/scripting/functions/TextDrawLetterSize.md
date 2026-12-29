@@ -9,11 +9,11 @@ tags: ["textdraw"]
 
 Postavlja širinu i visinu slova.
 
-| Ime     | Deskripcija             |
-| ------- | ----------------------- |
-| text    | TextDraw za izmijeniti. |
-| Float:x | Širina karaktera.       |
-| Float:y | Visina karaktera.       |
+| Ime       | Deskripcija             |
+| --------- | ----------------------- |
+| Text:text | TextDraw za izmijeniti. |
+| Float:x   | Širina karaktera.       |
+| Float:y   | Visina karaktera.       |
 
 ## Returns
 

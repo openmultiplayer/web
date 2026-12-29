@@ -53,7 +53,7 @@ public OnPlayerConnect(playerid)
 :::warning
 
 - 存在约 1000 个物体/行的移除限制，目前没有解决方案
-- 重复为玩家移除相同物体会导致崩溃。常见于玩家重连服务器时，服务器在 OnPlayerConnect 回调中执行建筑移除的情况
+- 重复为玩家移除相同物体会导致崩溃。常见于玩家重连服务器时，服务器在 [OnPlayerConnect](../callbacks/OnPlayerConnect) 回调中执行建筑移除的情况
 
 :::
 

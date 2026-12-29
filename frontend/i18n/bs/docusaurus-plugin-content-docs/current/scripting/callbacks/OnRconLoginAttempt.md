@@ -17,6 +17,8 @@ Ovaj callback je potvan kada neko pokuša da se uloguje/da pristupi RCONu in-gam
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvo u filterskriptama.
 
 ## Primjeri

@@ -9,6 +9,12 @@ tags: ["gamemode"]
 
 Ovaj callback se aktivira kada se gamemode pokrene.
 
+## Returns
+
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
+Uvijek je pozvana prva u gamemode-u.
+
 ## Primjeri
 
 ```pawn

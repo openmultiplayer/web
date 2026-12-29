@@ -9,9 +9,9 @@ tags: ["gamemode", "server"]
 
 Set the name of the game mode, which appears in the server browser.
 
-| Name     | Description                   |
-| -------- | ----------------------------- |
-| string[] | The gamemode name to display. |
+| Name           | Description                   |
+| -------------- | ----------------------------- |
+| const string[] | The gamemode name to display. |
 
 ## ส่งคืน
 

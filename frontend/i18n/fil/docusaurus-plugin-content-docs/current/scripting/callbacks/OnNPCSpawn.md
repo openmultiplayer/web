@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Tinatawag ang callback na ito kapag nagkaroon ng NPC.
 
+## Returns
+
+Hindi nag rereturn ang callback na ito.
+
 ## Examples
 
 ```pawn

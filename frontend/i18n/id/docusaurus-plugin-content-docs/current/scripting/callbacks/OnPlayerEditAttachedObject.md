@@ -9,7 +9,7 @@ tags: ["player", "object", "attachment"]
 
 Callback ini terpanggil ketika player sudah selesai mengedit attached object dengan edit mode.
 
-| Name                   | Description                                                              |
+| Nama                   | Deskripsi                                                                |
 | ---------------------- | ------------------------------------------------------------------------ |
 | playerid               | ID player yang telah selesai mengedit attached object                    |
 | EDIT_RESPONSE:response | **0** jika mereka membatalkan (ESC) atau **1** jika mereka mengklik save |
@@ -89,7 +89,7 @@ Edit harus dibatalkan jika responsenya 0. Ini harus dilakukan dengan menyimpan o
 
 :::
 
-## Related Functions
+## Fungsi Terkait
 
 - [EditAttachedObject](../functions/EditAttachedObject): Mengedit object yang sudah diattach.
 - [SetPlayerAttachedObject](../functions/SetPlayerAttachedObject): Attach sebuah objek ke player.

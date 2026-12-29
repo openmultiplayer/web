@@ -14,6 +14,8 @@ Este callback se llama cuando un jugador sale de un checkpoint de carreras.
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

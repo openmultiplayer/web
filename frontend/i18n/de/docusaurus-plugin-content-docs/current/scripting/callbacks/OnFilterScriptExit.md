@@ -9,6 +9,10 @@ tags: ["filterscript"]
 
 Wird aufgerufen wenn ein Filterscript deaktiviert wird. Wird nur im entsprechenden Filterscript ausgeführt.
 
+## Rückgabe(return value)
+
+Dieses Callback hat keinen Rückgabewert.
+
 ## Beispiele
 
 ```pawn

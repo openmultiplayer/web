@@ -16,14 +16,14 @@ Adiciona um veículo 'fixo' (modelos são pré-carregados para os jogadores) ao 
 | Float:spawn_Y                         | A coordenada-Y para o veículo.                                                                                                                                    |
 | Float:spawn_Z                         | A coordenada-Z para o veículo.                                                                                                                                    |
 | Float:z_angle                         | Direção do veículo - Ângulo.                                                                                                                                      |
-| [color1](../resources/vehiclecolorid) | O ID da cor primária.                                                                                                                                             |
-| [color2](../resources/vehiclecolorid) | O ID da cor secundária.                                                                                                                                           |
+| [color1](../resources/vehiclecolorid) | O ID da cor primária. -1 para aleatório.                                                                                                                          |
+| [color2](../resources/vehiclecolorid) | O ID da cor secundária. -1 para aleatório.                                                                                                                        |
 | respawn_delay                         | O delay em segundos, em que o carro pode permanecer sem condutor antes de re-spawnar.                                                                             |
 | addsiren                              | Adicionado na 0.3.7; Não irá funcionar em versões anteriores. Tem um valor padrão de 0. Permite que o veículo tenha uma sirene, desde que o veículo tenha buzina. |
 
 ## Retorno
 
-O ID do veículo criado (1 - MAX_VEHICLES).
+O ID do veículo criado (1 - `MAX_VEHICLES`).
 
 **INVALID_VEHICLE_ID (65535)** caso o veículo não tenha sido criado (limite de veículos alcançado ou modelo inválido).
 

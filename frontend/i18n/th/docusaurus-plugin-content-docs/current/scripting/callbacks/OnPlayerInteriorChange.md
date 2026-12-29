@@ -17,6 +17,8 @@ Called when a player changes interior. Can be triggered by SetPlayerInterior or 
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในเกมโหมดก่อนเสมอ
 
 ## ตัวอย่าง

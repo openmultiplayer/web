@@ -58,7 +58,7 @@ Preporučuje se upotreba CIJELIH brojeva umjesto decimalnih mjesta prilikom krei
 
 :::warning
 
-Kodovi preslikavanja tipki na tipkovnici (kao npr `~k~~VEHICLE_ENTER_EXIT~` ne rade preko 255-og karaktera.
+Kodovi mapiranja tastature (kao što je ~k~~VEHICLE_ENTER_EXIT~) ne rade poslije 255. znaka.
 
 :::
 

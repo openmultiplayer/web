@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een speler uit beeld streamt bij de clie
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

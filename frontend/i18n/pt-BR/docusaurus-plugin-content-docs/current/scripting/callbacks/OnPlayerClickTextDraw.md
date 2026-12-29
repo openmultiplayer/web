@@ -9,10 +9,10 @@ tags: ["player", "textdraw"]
 
 Esta callback é chamada quando um jogador clica em uma textdraw ou cancela a seleção pressionando ESC.
 
-| Nome      | Descrição                                                                            |
-| --------- | ------------------------------------------------------------------------------------ |
-| playerid  | O ID do jogador que clicou na TextDraw                                               |
-| clickedid | O ID da TextDraw que recebeu o clique. INVALID_TEXT_DRAW Se a seleção for cancelada. |
+| Nome      | Descrição                                                                              |
+| --------- | -------------------------------------------------------------------------------------- |
+| playerid  | O ID do jogador que clicou na TextDraw                                                 |
+| clickedid | O ID da TextDraw que recebeu o clique. `INVALID_TEXT_DRAW` Se a seleção for cancelada. |
 
 ## Retorno
 

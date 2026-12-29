@@ -38,7 +38,10 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [DestroyObject](DestroyObject): نابودی object.
 - [MoveObject](MoveObject): حرکت دادن object.
 - [EditObject](EditObject): ویرایش object.
-- [EditPlayerObject](EditPlayerObject): ویرایش object.
+- [EditPlayerObject](EditPlayerObject): ویرایش player object.
 - [EditAttachedObject](EditAttachedObject): ویرایش attached object.
 - [CancelEdit](CancelEdit): لغو ویرایش object.
+
+## کالبک‌های مرتبط
+
 - [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): وقتی بازیکن object انتخاب می‌کنه صدا زده می‌شه.

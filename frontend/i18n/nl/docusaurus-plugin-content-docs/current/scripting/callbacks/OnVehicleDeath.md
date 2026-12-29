@@ -16,6 +16,8 @@ Deze callback wordt aangeroepen wanneer een voertuig wordt vernietigd - door een
 
 ## Returns
 
+Deze callback behandelt geen returns.
+
 Wordt altijd als eerste aangeroepen in filterscripts.
 
 ## Voorbeelden

@@ -27,6 +27,10 @@ Edit a class data.
 | WEAPON:weapon3 | The third spawn-weapon for the player.                           |
 | ammo3          | The amount of ammunition for the third spawn weapon.             |
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Examples
 
 ```pawn

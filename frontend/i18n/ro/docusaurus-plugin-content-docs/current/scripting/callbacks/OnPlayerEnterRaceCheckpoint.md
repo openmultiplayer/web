@@ -9,11 +9,13 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 Acest callback este apelat atunci când un jucător intră într-un checkpoint al unei curse.
 
-| Name     | Descriere                                                |
+| Nume     | Descriere                                                |
 | -------- | -------------------------------------------------------- |
 | playerid | ID-ul jucătorului care a intrat în checkpoint-ul cursei. |
 
 ## Returnări
+
+Acest callback nu se ocupă de returnări.
 
 Este întotdeauna numit primul în filterscript-uri.
 

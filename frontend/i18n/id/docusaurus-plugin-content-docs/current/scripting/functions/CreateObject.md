@@ -9,7 +9,7 @@ tags: ["object"]
 
 Membuat Object pada koordinat tertentu di dalam game.
 
-| Name               | Description                                                                                                   |
+| Nama               | Deskripsi                                                                                                     |
 | ------------------ | ------------------------------------------------------------------------------------------------------------- |
 | modelid            | [Model Object](https://models.open.mp/?cat=objects) yang ingin di buat.                                       |
 | Float:X            | Cordinat X untuk membuat suatu Object.                                                                        |

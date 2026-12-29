@@ -9,10 +9,10 @@ tags: ["file management"]
 
 Napišite tekst u datoteku.
 
-| Ime    | Deskripcija                                                  |
-| ------ | ------------------------------------------------------------ |
-| handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
-| string | String za upisati u fajl.                                    |
+| Ime            | Deskripcija                                                  |
+| -------------- | ------------------------------------------------------------ |
+| File:handle    | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen). |
+| const string[] | String za upisati u fajl.                                    |
 
 ## Returns
 

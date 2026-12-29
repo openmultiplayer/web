@@ -15,6 +15,8 @@ Bu geri çağırma, bir oyuncu kendisi için oluşturulan checkpointe giriş yap
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek

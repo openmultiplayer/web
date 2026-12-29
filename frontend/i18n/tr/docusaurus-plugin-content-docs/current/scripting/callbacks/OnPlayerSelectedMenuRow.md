@@ -16,6 +16,8 @@ Bu fonksiyon, bir oyuncu menüden bir öğe seçtiğinde (ShowMenuForPlayer) ça
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Oyun modunda her zaman ilk olarak çağrılır.
 
 ## Örnek

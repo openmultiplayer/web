@@ -1,7 +1,7 @@
 ---
 title: SetPlayerSpecialAction
 sidebar_label: SetPlayerSpecialAction
-description: "Esta função permite definir ações especiais dos jogadores."
+description: "Defina a ação especial do jogador."
 tags: ["player"]
 ---
 

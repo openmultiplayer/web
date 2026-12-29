@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Adjusts vehicle model, spawn location, colours, respawn delay and interior.
 
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
+
 ## Parameters
 
 | Name              | Description                                                 |

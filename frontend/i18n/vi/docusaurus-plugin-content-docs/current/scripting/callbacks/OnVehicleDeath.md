@@ -15,6 +15,8 @@ Callback này được gọi khi một xe bị phá hủy - có thể là do n�
 
 ## Trả về
 
+Callback này không xử lý trả về.
+
 Luôn được gọi đầu tiên trong filterscripts.
 
 ## Ví dụ

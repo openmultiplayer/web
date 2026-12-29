@@ -39,7 +39,7 @@ public OnPlayerConnect(playerid)
 
 :::tip
 
-- Ao usar esta função apenas para afetar a caixa de textdraw, multiplique 'Y' por 0.135 para converter para medidas semelhantes a TextDrawTextSize
+- Ao usar esta função apenas para afetar a caixa de textdraw, multiplique 'Y' por 0.135 para converter para medidas semelhantes a [TextDrawTextSize](TextDrawTextSize).
 - As fontes parecem ter melhor aparência com uma proporção de X para Y de 1 para 4 (por exemplo, se x for 0.5, y deverá ser 2).
 
 :::

@@ -12,6 +12,10 @@ Disables the nametag Line-Of-Sight checking so that players can see nametags thr
 | Name | Description |
 | ---- | ----------- |
 
+## ส่งคืน
+
+This function does not return any specific values.
+
 ## ตัวอย่าง
 
 ```pawn

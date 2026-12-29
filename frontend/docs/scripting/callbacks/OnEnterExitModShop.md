@@ -17,6 +17,10 @@ This callback is called when a player enters or exits a mod shop.
 
 ## Returns
 
+**0** - Will prevent other filterscripts from receiving this callback.
+
+**1** - Indicates that this callback will be passed to the next filterscript.
+
 It is always called first in filterscripts.
 
 ## Examples

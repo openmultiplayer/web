@@ -17,6 +17,10 @@ tags: ["3dtextlabel"]
 | const text[]  | 用于存储文字的字符数组（按引用传递）               |
 | len           | 文字缓冲区最大容量（建议使用 sizeof 获取数组长度） |
 
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
+
 ## 示例
 
 ```pawn

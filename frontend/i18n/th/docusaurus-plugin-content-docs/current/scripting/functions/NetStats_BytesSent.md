@@ -15,7 +15,9 @@ Gets the amount of data (in bytes) that the server has sent to the player.
 
 ## ส่งคืน
 
-[edit]
+This function returns the number of bytes the server has sent to the player.
+
+0 is returned if the player is not connected.
 
 ## ตัวอย่าง
 
@@ -25,7 +27,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     if (!strcmp(cmdtext, "/bytes_sent"))
     {
         new szString[144];
-        format(szString, sizeof(szString), "You have sent %i bytes of information to the server.", NetStats_BytesSent(playerid));
+        format(szString, sizeof(szString), "The server has sent you %i bytes of information.", NetStats_BytesSent(playerid));
         SendClientMessage(playerid, -1, szString);
     }
     return 1;

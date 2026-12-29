@@ -59,4 +59,6 @@ Cada pintura contém informações sobre o ID e o nome do veículo.
 - [ChangeVehiclePaintjob](../functions/ChangeVehiclePaintjob): Altere a pintura de um veículo.
 - [ChangeVehicleColor](../functions/ChangeVehicleColor): Defina a cor de um veículo.
 
+## Callbacks Relacionadas
+
 - [OnVehiclePaintjob](../callbacks/OnVehiclePaintjob): Chamado quando a pintura de um veículo é alterada.

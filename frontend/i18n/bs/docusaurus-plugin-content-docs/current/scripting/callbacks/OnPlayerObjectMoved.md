@@ -16,6 +16,8 @@ Ovaj callback je pozvana kada player object biva premješten nakon [MovePlayerOb
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri
@@ -36,7 +38,7 @@ Ovaj callback pozvat će i NPC.
 
 :::
 
-## Related Functions
+## Srodne Funkcije
 
 - [MovePlayerObject](../functions/MovePlayerObject): Pomjeri player object.
 - [IsPlayerObjectMoving](../functions/IsPlayerObjectMoving): Provjeri da li se player object kreće.

@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [SelectObject](SelectObject): یک شی‌ء را انتخاب می‌کند.
 - [EditObject](EditObject): یک شی‌ء را ویرایش می‌کند.
-- [EditPlayerObject](EditPlayerObject): یک شی‌ء را ویرایش می‌کند.
+- [EditPlayerObject](EditPlayerObject): یک شی‌ء مخصوص بازیکن را ویرایش می‌کند.
 - [EditAttachedObject](EditAttachedObject): یک شی‌ء متصل شده را ویرایش می‌کند.
 - [CreateObject](CreateObject): یک شی‌ء ایجاد می‌کند.
 - [DestroyObject](DestroyObject): یک شی‌ء را نابود می‌کند.

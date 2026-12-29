@@ -18,6 +18,8 @@ This callback is called when an actor streams out by a player's client.
 
 ## Returns
 
+This callback does not handle returns.
+
 It is always called first in filterscripts.
 
 ## Examples

@@ -17,6 +17,10 @@ Esse callback é chamado quando um NPC termina de se mover ao longo de um caminh
 | npcid  | O ID do NPC que finalizou o caminho |
 | pathid | O ID do caminho que foi concluído   |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

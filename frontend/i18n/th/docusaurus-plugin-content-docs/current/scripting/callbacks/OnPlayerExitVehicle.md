@@ -16,6 +16,8 @@ This callback is called when a player **starts** to exit a vehicle.
 
 ## ส่งคืน
 
+Callback นี้ไม่มีการส่งค่ากลับ
+
 มันถูกเรียกในฟิลเตอร์สคริปต์ก่อนเสมอ
 
 ## ตัวอย่าง
@@ -35,7 +37,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 :::warning
 
 - Not called if the player falls off a bike or is removed from a vehicle by other means such as using SetPlayerPos.
-- You must use OnPlayerStateChange and check if their old state is PLAYER_STATE_DRIVER or PLAYER_STATE_PASSENGER and their new state is PLAYER_STATE_ONFOOT.
+- You must use OnPlayerStateChange and check if their old state is `PLAYER_STATE_DRIVER` or `PLAYER_STATE_PASSENGER` and their new state is `PLAYER_STATE_ONFOOT`.
 
 :::
 

@@ -9,7 +9,7 @@ tags: ["vehicle"]
 
 Acest callback este apelat atunci când clientul unui jucător actualizează/sincronizează poziția unui vehicul pe care nu îl conduce. Acest lucru se poate întâmpla în afara vehiculului sau când jucătorul este pasagerul unui vehicul care nu are șofer.
 
-| Name           | Descriere                                                                                                                                                                             |
+| Nume           | Descriere                                                                                                                                                                             |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | vehicleid      | ID-ul jucătorului care a trimis o actualizare de sincronizare a poziției vehiculului.                                                                                                 |
 | playerid       | ID-ul jucătorului care a trimis o sincronizare a poziției vehiculului                                                                                                                 |

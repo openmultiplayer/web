@@ -11,6 +11,10 @@ tags: ["vehicle"]
 
 Gets the current vehicle [landing gear state](../resources/landinggearstate) from the latest driver.
 
+## Returns
+
+The [landing gear state](../resources/landinggearstate) of the vehicle. `0` if the vehicle does not exist.
+
 ## Parameters
 
 | Name      | Description            |

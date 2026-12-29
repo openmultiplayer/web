@@ -7,12 +7,12 @@ tags: ["textdraw"]
 
 ## Deskripcija
 
-Prilagođava boju okvira za tekst (koristi se samo ako je parametar 'use' TextDrawUseBox 'true').
+Prilagođava boju okvira za tekst (koristi se samo ako je parametar 'use' [TextDrawUseBox](TextDrawUseBox) 'true').
 
-| Ime   | Deskripcija                                                                                                                                      |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| text  | Textdraw za izmijeniti.                                                                                                                          |
-| color | Boja. Neprozirnost se postavlja alfa intenzitetom boje (npr. Boja 0x000000FF ima neproziran crni box, dok 0x000000AA ima poluproziran crni box). |
+| Ime       | Deskripcija                                                                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Text:text | Textdraw za izmijeniti.                                                                                                                          |
+| color     | Boja. Neprozirnost se postavlja alfa intenzitetom boje (npr. Boja 0x000000FF ima neproziran crni box, dok 0x000000AA ima poluproziran crni box). |
 
 ## Returns
 

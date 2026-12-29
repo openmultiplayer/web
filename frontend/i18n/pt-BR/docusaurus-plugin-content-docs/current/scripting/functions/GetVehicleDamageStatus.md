@@ -17,12 +17,12 @@ Para algumas funções úteis para trabalhar com valores de danos a veículos, c
 Recuperar os status de danos de um veículo.
 
 | Nome | Descrição |
-| --------------------------- | ---------------------------------------------------------------------------------------------- |
+| ---------------------------- | ---------------------------------------------------------------------------------------------- |
 | vehicleid | O ID do veículo do qual obter o status dos danos.                                           |
-| VEHICLE_PANEL_STATUS:panels | Um conjunto de bits contendo o status de dano do painel. Consulte [Estados do Painel](../resources/panelstates) |
-| VEHICLE_DOOR_STATUS:doors | Um conjunto de bits contendo o status de dano da porta. Consulte [Estados da porta](../resources/doorstates) |
-| VEHICLE_LIGHT_STATUS:lights | Um conjunto de bits contendo o status de dano leve. Consulte [Estados luminosos](../resources/lightstates) |
-| VEHICLE_TIRE_STATUS:tires | Um conjunto de bits contendo o status de danos ao pneu. Consulte [Estados dos pneus](../resources/tirestates) |
+| &VEHICLE_PANEL_STATUS:panels | Um conjunto de bits contendo o status de dano do painel. Consulte [Estados do Painel](../resources/panelstates) |
+| &VEHICLE_DOOR_STATUS:doors | Um conjunto de bits contendo o status de dano da porta. Consulte [Estados da porta](../resources/doorstates) |
+| &VEHICLE_LIGHT_STATUS:lights | Um conjunto de bits contendo o status de dano leve. Consulte [Estados luminosos](../resources/lightstates) |
+| &VEHICLE_TIRE_STATUS:tires | Um conjunto de bits contendo o status de danos ao pneu. Consulte [Estados dos pneus](../resources/tirestates) |
 
 ## Retornos
 

@@ -58,5 +58,8 @@ Użycie nieprawidłwego ID komponentu powoduje zcrashowanie klienta. Nie ma żad
 - [RemoveVehicleComponent](RemoveVehicleComponent): Usuwa komponent z pojazdu.
 - [GetVehicleComponentInSlot](GetVehicleComponentInSlot): Sprawdza, jakie komponenty pojazd posiada.
 - [GetVehicleComponentType](GetVehicleComponentType): Sprawdza typ komponentu po ID.
+
+## Powiązane callbacki
+
 - [OnVehicleMod](../callbacks/OnVehicleMod): Wywoływane, kiedy pojazd jest tuningowany.
 - [OnEnterExitModShop](../callbacks/OnEnterExitModShop): Wywoływane, gdy pojazd wjedzie lub wyjedzie z warsztatu tuningowego.

@@ -62,7 +62,7 @@ Recomenda-se usar números INTEIROS em vez de posições decimais ao criar textd
 
 :::warning
 
-Os códigos de mapeamento de teclas do teclado (como `~k~~VEHICLE_ENTER_EXIT~`) não funcionam além do 255º caractere.
+Os códigos de mapeamento de teclas (como ~k~~VEHICLE_ENTER_EXIT~) não funcionam após o 255º caractere.
 
 :::
 

@@ -5,11 +5,11 @@ description: This callback is called when a player connects to the server.
 tags: ["player"]
 ---
 
-## Description
+## Deskripsyon
 
 Ang callback na ito ay itinatawag kapag ang isang player ay kumonek sa server.
 
-| Name     | Description                            |
+| Pangalan | Deskripsyon                            |
 | -------- | -------------------------------------- |
 | playerid | Ang ID ng player na kumonek sa server. |
 
@@ -21,7 +21,7 @@ Ang callback na ito ay itinatawag kapag ang isang player ay kumonek sa server.
 
 Ito ay palaging unang tinatawag sa mga filterscript.
 
-## Examples
+## Mga Halimbawa
 
 ```pawn
 public OnPlayerConnect(playerid)

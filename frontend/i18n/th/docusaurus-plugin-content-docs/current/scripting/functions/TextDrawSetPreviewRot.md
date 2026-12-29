@@ -11,6 +11,7 @@ Sets the rotation and zoom of a 3D model preview textdraw.
 
 | Name        | Description                                                                                                              |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Text:text   | The ID of the textdraw to change.                                                                                        |
 | Float:fRotX | The X rotation value.                                                                                                    |
 | Float:fRotY | The Y rotation value.                                                                                                    |
 | Float:fRotZ | The Z rotation value.                                                                                                    |
@@ -43,7 +44,7 @@ public OnGameModeInit()
 
 :::warning
 
-The textdraw MUST use the font type TEXT_DRAW_FONT_MODEL_PREVIEW and already have a model set in order for this function to have effect.
+The textdraw MUST use the font type `TEXT_DRAW_FONT_MODEL_PREVIEW` and already have a model set in order for this function to have effect.
 
 :::
 

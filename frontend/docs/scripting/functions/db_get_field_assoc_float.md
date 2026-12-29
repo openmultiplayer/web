@@ -18,7 +18,7 @@ The function gets the contents of the field as a floating point number from the 
 | Name              | Description                         |
 | ----------------- | ----------------------------------- |
 | DBResult:dbresult | The result to get the data from     |
-| field[]           | The field name to get the data from |
+| const field[]     | The field name to get the data from |
 
 ## Returns
 

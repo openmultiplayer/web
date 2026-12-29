@@ -18,7 +18,9 @@ Defina o nível de habilidade de um determinado tipo de arma para um jogador.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** – A função foi executada com sucesso.
+
+**false** - Falha na execução da função. Isso significa que o jogador não está conectado.
 
 ## Exemplos
 

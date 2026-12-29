@@ -9,6 +9,12 @@ tags: ["gamemode"]
 
 Ovaj callback se poziva kada se gamemode završava, bilo to preko 'gmx', kada god se server ugasi, ili pod [GameModeExit](../functions/GameModeExit).
 
+## Returns
+
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
+Uvijek je pozvana prva u gamemode-u.
+
 ## Primjeri
 
 ```pawn

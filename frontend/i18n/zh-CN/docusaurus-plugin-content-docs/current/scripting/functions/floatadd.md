@@ -11,8 +11,8 @@ tags: ["math", "floating-point"]
 
 | 参数          | 说明         |
 | ------------- | ------------ |
-| Float:Number1 | 第一个浮点数 |
-| Float:Number2 | 第二个浮点数 |
+| Float:oper1   | 第一个浮点数 |
+| Float:oper2   | 第二个浮点数 |
 
 ## 返回值
 

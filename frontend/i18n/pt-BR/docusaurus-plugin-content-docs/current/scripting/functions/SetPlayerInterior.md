@@ -31,6 +31,9 @@ SetPlayerInterior(playerid, 0);
 
 - [GetPlayerInterior](GetPlayerInterior): Obtenha o interior atual de um jogador.
 - [LinkVehicleToInterior](LinkVehicleToInterior): Altere o interior em que um veículo é visto.
+
+## Callbacks Relacionadas
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): Chamado quando um jogador muda de interior.
 
 ## Recursos relacionados

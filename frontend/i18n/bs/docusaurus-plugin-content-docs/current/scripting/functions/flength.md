@@ -9,9 +9,9 @@ tags: ["file management"]
 
 Vraća dužinu datoteke.
 
-| Ime    | Deskripcija                                                   |
-| ------ | ------------------------------------------------------------- |
-| handle | Upravitelj datoteke vraćena [fopen](fopen) ili [ftemp](ftemp) |
+| Ime         | Deskripcija                                                   |
+| ----------- | ------------------------------------------------------------- |
+| File:handle | Upravitelj datoteke vraćena [fopen](fopen) ili [ftemp](ftemp) |
 
 ## Returns
 

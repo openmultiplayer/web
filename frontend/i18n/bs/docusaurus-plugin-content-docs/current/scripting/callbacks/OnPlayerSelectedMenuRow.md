@@ -16,6 +16,8 @@ Ovaj callback je pozvan kada igrač selektuje određenu stavku (item) iz menija 
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvan prvi u gamemode-u.
 
 ## Primjeri

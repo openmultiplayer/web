@@ -19,6 +19,8 @@ This callback is called when a player responds to a dialog shown using [ShowPlay
 
 ## Returns
 
+Returning **0** in this callback will pass the dialog to another script in case no matching code were found in your callback.
+
 This callback is always called first in filterscripts. Returning 1 blocks other filterscripts from processing it.
 
 ## Examples

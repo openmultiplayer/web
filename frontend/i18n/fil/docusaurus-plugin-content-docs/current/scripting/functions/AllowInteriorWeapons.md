@@ -40,4 +40,7 @@ Hindi gumagana ang function na ito sa kasalukuyang bersyon ng SA:MP!
 
 - [SetPlayerInterior](SetPlayerInterior): Magtakda ng interior ng player.
 - [GetPlayerInterior](GetPlayerInterior): Kunin ang kasalukuyang interior ng isang player.
+
+## Related Callbacks
+
 - [OnPlayerInteriorChange](../callbacks/OnPlayerInteriorChange): Tinatawag kapag nagpalit ng interior ang isang player.

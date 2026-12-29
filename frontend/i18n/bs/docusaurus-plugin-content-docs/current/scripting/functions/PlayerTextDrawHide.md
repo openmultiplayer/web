@@ -9,10 +9,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Sakrij player-textdraw za igrača kojem je kreiran.
 
-| Ime      | Deskripcija                    |
-| -------- | ------------------------------ |
-| playerid | ID igrača za sakriti textdraw. |
-| text     | ID textdrawa za sakriti.       |
+| Ime             | Deskripcija                    |
+| --------------- | ------------------------------ |
+| playerid        | ID igrača za sakriti textdraw. |
+| PlayerText:text | ID textdrawa za sakriti.       |
 
 ## Returns
 

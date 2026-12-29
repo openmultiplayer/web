@@ -17,6 +17,8 @@ Esta callback é chamada quando o [estado](../resources/playerstates) de um joga
 
 ## Retorno
 
+Esta callback não lida com retornos.
+
 Sempre é chamada primeiro em filterscripts.
 
 ## Exemplo

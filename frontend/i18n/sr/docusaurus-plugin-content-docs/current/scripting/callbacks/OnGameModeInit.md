@@ -37,6 +37,6 @@ public OnGameModeInit()
 
 Следеће повратне функције могу бити корисне, јер су на неки начин повезане са овом повратном функцијом.
 
-- [OnGameModeExit](OnGameModeExit): This callback is called when a gamemode ends.
-- [OnFilterScriptInit](OnFilterScriptInit): This callback is called when a filterscript is loaded.
-- [OnFilterScriptExit](OnFilterScriptExit): This callback is called when a filterscript is unloaded.
+- [OnGameModeExit](OnGameModeExit): Ова повратна функција се позива када се gamemode заврши.
+- [OnFilterScriptInit](OnFilterScriptInit): Ова повратна функција се позива када се филтер скрипта учита.
+- [OnFilterScriptExit](OnFilterScriptExit): Ова повратна функција се позива када се филтер скрипта искључи.

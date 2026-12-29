@@ -272,7 +272,7 @@ That will divide the value by 4.
 
 ---
 
-An array is a variable in which you can store multiple pieces of data at once and access them dynamically. An array is declared to a set size at compile time so you need to know how many pieces of data you need to store in advance, a good example of this is the very common MAX_PLAYERS array, this will have one slot for every possibly connected player, so you know data for one player will not interfere with data for another player (more on defines later).
+An array is a variable in which you can store multiple pieces of data at once and access them dynamically. An array is declared to a set size at compile time so you need to know how many pieces of data you need to store in advance, a good example of this is the very common `MAX_PLAYERS` array, this will have one slot for every possibly connected player, so you know data for one player will not interfere with data for another player (more on defines later).
 
 ```pawn
 new
@@ -355,7 +355,7 @@ myArray[2]++;
 
 ### Example
 
-As mentioned above a common type of array is the MAX_PLAYERS array. MAX_PLAYERS is not a variable, it's a define which is explained later, but for now accept that it is a constant number equal to the max number of players a server can hold (this by default is 500, even if you change the number in your config.json file). The following code uses normal variables to hold data for 4 players and do something with those players in a function (for simplicity's sake assume MAX_PLAYERS is 4 for now):
+As mentioned above a common type of array is the `MAX_PLAYERS` array. `MAX_PLAYERS` is not a variable, it's a define which is explained later, but for now accept that it is a constant number equal to the max number of players a server can hold (this by default is 500, even if you change the number in your config.json file). The following code uses normal variables to hold data for 4 players and do something with those players in a function (for simplicity's sake assume `MAX_PLAYERS` is 4 for now):
 
 ```pawn
 new

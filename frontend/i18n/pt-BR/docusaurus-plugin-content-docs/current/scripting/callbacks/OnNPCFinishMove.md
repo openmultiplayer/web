@@ -16,6 +16,10 @@ Esse callback é chamado quando um NPC termina de se mover para seu destino.
 | ----- | ------------------------------------ |
 | npcid | O ID do NPC que terminou de se mover |
 
+## Retornos
+
+Esta callback não lida com retornos.
+
 ## Exemplos
 
 ```pawn

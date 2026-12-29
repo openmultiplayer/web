@@ -13,10 +13,7 @@ tags: ["player"]
 
 ## คำอธิบาย
 
-Gets the highest playerid currently in use on the server.
-
-| Name | Description |
-| ---- | ----------- |
+Gets the highest playerid currently in use on the server. Note that in SA:MP this function is broken and will return `0` even when there are no players. open.mp correct this to return `-1`, but also deprecate the function in favour of `MAX_PLAYERS` or `foreach`.
 
 ## ตัวอย่าง
 

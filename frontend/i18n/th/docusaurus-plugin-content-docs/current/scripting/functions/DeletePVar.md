@@ -9,10 +9,10 @@ tags: ["player variable", "pvar"]
 
 Deletes a previously set player variable.
 
-| Name     | Description                                           |
-| -------- | ----------------------------------------------------- |
-| playerid | The ID of the player whose player variable to delete. |
-| varname  | The name of the player variable to delete.            |
+| Name      | Description                                           |
+| --------- | ----------------------------------------------------- |
+| playerid  | The ID of the player whose player variable to delete. |
+| varname[] | The name of the player variable to delete.            |
 
 ## ส่งคืน
 

@@ -12,7 +12,7 @@ Postavi float vrijednost player (igračeve) varijable.
 | Ime               | Deskripcija                                          |
 | ----------------- | ---------------------------------------------------- |
 | playerid          | ID igrača čija će player varijabla biti postavljena. |
-| varname           | Ime player varijable.                                |
+| varname[]         | Ime player varijable.                                |
 | Float:float_value | Float za pohraniti u player varijablu.               |
 
 ## Returns

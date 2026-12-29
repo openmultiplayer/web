@@ -22,7 +22,7 @@ Acest callback este apelat atunci când un jucător a trimis o actualizare a tra
 
 Este întotdeauna numit primul în filterscript-uri.
 
-## Examples
+## Exemple
 
 ```pawn
 public OnTrailerUpdate(playerid, vehicleid)

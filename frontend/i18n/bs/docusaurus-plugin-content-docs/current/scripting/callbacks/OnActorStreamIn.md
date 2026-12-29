@@ -22,6 +22,8 @@ Ovaj callback se poziva kada se aktor pojavi u igračevom klijentu.
 
 ## Returns
 
+Ovaj callback ne obrađuje povratne vrijednosti (returnove).
+
 Uvijek je pozvana prva u filterskripti.
 
 ## Primjeri

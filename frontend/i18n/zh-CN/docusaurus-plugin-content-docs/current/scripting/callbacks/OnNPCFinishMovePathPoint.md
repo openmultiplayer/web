@@ -17,6 +17,10 @@ tags: ["npc", "path", "movement"]
 | pathid  | 正在遵循的路径的 ID        |
 | pointid | 已到达的路径点的索引       |
 
+## 返回值
+
+此回调不处理返回值。
+
 ## 示例
 
 ```pawn

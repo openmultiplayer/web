@@ -9,13 +9,13 @@ tags: ["vehicle"]
 
 Retrieve the damage statuses of a vehicle.
 
-| Name                        | Description                                                        |
-| --------------------------- | ------------------------------------------------------------------ |
-| vehicleid                   | The ID of the vehicle to get the damage statuses of.               |
-| VEHICLE_PANEL_STATUS:panels | A variable to store the panel damage data in, passed by reference. |
-| VEHICLE_DOOR_STATUS:doors   | A variable to store the door damage data in, passed by reference.  |
-| VEHICLE_LIGHT_STATUS:lights | A variable to store the light damage data in, passed by reference. |
-| VEHICLE_TYRE_STATUS:tyres   | A variable to store the tire damage data in, passed by reference.  |
+| Name                         | Description                                                        |
+| ---------------------------- | ------------------------------------------------------------------ |
+| vehicleid                    | The ID of the vehicle to get the damage statuses of.               |
+| &VEHICLE_PANEL_STATUS:panels | A variable to store the panel damage data in, passed by reference. |
+| &VEHICLE_DOOR_STATUS:doors   | A variable to store the door damage data in, passed by reference.  |
+| &VEHICLE_LIGHT_STATUS:lights | A variable to store the light damage data in, passed by reference. |
+| &VEHICLE_TYRE_STATUS:tyres   | A variable to store the tire damage data in, passed by reference.  |
 
 ## ส่งคืน
 

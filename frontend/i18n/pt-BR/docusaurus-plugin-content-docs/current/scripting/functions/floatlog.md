@@ -10,10 +10,10 @@ tags: ["math", "floating-point"]
 
 Esta função permite obter o [logaritmo](https://en.wikipedia.org/wiki/Logarithm) de um valor float.
 
-| Nome        | Descrição                          |
-| ----------- | ---------------------------------- |
-| Float:value | O valor do qual obter o logaritmo. |
-| Float:base  | A base do logaritmo.               |
+| Nome        | Descrição                           |
+| ----------- | ----------------------------------- |
+| Float:value | O valor do qual obter o logaritmo.  |
+| Float:base  | A base do logaritmo (padrão: 10.0). |
 
 ## Retornos
 

@@ -9,6 +9,10 @@ tags: ["npc"]
 
 Bu geri çağırma, bir NPC doğduğunda çağrılır.
 
+## Çalışınca Vereceği Sonuçlar
+
+Bu geri çağırma dönüşleri ele almaz.
+
 ## Örnek
 
 ```pawn

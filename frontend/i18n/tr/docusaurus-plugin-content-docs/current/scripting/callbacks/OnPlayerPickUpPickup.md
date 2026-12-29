@@ -16,6 +16,8 @@ Fonksiyon, oyuncu CreatePickup ile oluşturulan bir işaretin (pickup) üstüne 
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Oyun modunda her zaman ilk olarak çağrılır.
 
 ## Örnek

@@ -30,7 +30,7 @@ tags: ["pickup"]
 | 13 | Invisível. Aciona o som do checkpoint quando coletado com um veículo, mas não aciona OnPlayerPickUpPickup (pickup flutuante) |
 | 14 | Desaparece após a coleta e só pode ser coletado com um veículo. Aciona o som do checkpoint (pickup flutuante) |
 | 15 | Igual ao tipo 2, porém o pickup reaparecerá após 12 minutos. Se o ID do modelo for um suborno, ele reaparecerá após apenas 5 minutos.                                                                                                                                                                     |
-| 18 | Semelhante ao tipo 1. Pressionar Tab (KEY_ACTION) faz com que ele desapareça, mas o pressionamento da tecla não aciona OnPlayerPickUpPickup (usado para propriedades) |
+| 18 | Semelhante ao tipo 1. Pressionar Tab (`KEY_ACTION`) faz com que ele desapareça, mas o pressionamento da tecla não aciona OnPlayerPickUpPickup (usado para propriedades) |
 | 19 | Desaparece após a coleta, mas não reaparece. Faz som de "retirada de dinheiro" se for recolhido |
 | 20 | Semelhante ao tipo 1. Desaparece quando você tira uma foto dele com a arma Câmera, o que aciona a mensagem "Instantâneo # fora de 0". Tirar uma foto não aciona OnPlayerPickUpPickup (usado para locais de instantâneos) |
 | 22 | Igual ao tipo 3 (usado para missões) |

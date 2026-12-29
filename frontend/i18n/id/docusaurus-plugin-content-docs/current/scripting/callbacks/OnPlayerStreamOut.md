@@ -16,6 +16,8 @@ Callback ini akan terpanggil ketika pemain lain keluar dari jangkauan stream dar
 
 ## Returns
 
+Callback ini tidak mengelola pengembalian nilai.
+
 Ini akan selalu terpanggil pertama di filterscripts
 
 ## Contoh

@@ -16,6 +16,8 @@ Bu geri çağırma, araçta bulunan bir oyuncu bir araçtan inmeye **başladığ
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Her zaman ilk olarak filterscriptlerde çağırılır.
 
 ## Örnek
@@ -35,7 +37,7 @@ public OnPlayerExitVehicle(playerid, vehicleid)
 :::warning
 
 - Bu geri çağırma, oyuncu motordan düştüğünde veya SetPlayerPos gibi fonksiyonlar kullanılarak araçtan başka bir şekilde çıkartıldığında çağırılmaz.
-- Bunu sağlamak için [OnPlayerStateChange](OnPlayerStateChange)'de eski durumlarının PLAYER_STATE_DRIVER veya PLAYER_STATE_PASSENGER ve yeni durumlarının PLAYER_STATE_ONFOOT olup olmadığına bakmalısınız.
+- Bunu sağlamak için [OnPlayerStateChange](OnPlayerStateChange)'de eski durumlarının `PLAYER_STATE_DRIVER` veya `PLAYER_STATE_PASSENGER` ve yeni durumlarının `PLAYER_STATE_ONFOOT` olup olmadığına bakmalısınız.
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: GetPlayerFightingStyle
 sidebar_label: GetPlayerFightingStyle
-description: 获取玩家当前使用的战斗风格
+description: 获取玩家的战斗风格
 tags: ["player"]
 ---
 

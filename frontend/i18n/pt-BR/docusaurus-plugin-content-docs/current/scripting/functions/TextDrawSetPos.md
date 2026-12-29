@@ -18,6 +18,10 @@ Define a posição (na tela x e y) de um textdraw.
 | Float:x     | A coordenada X.                          |
 | Float:y     | A coordenada Y.                          |
 
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+
 ## Exemplos
 
 ```pawn

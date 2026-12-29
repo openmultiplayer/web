@@ -1,7 +1,7 @@
 ---
 title: SetPlayerSpecialAction
 sidebar_label: SetPlayerSpecialAction
-description: این تابع اجازه می‌ده special action پلیر رو تنظیم کنی.
+description: special action پلیر رو تنظیم کن.
 tags: ["player"]
 ---
 

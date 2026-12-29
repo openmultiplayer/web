@@ -17,6 +17,8 @@ Este callback se llama cuando una función SendClientCheck es completada.
 
 ## Devoluciones
 
+Este callback no controla devoluciones.
+
 Siempre se llama primero en filterscripts.
 
 ## Ejemplos

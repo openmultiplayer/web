@@ -33,12 +33,12 @@ if (strcmp(cmdtext, "/repair", true) == 0)
 
     GetVehicleHealth(playerVehicleId, vehicleHealth);
 
-    if (vehicleHealth > 500)
+    if (vehicleHealth > 500.0)
     {
         return SendClientMessage(playerid, COLOR_RED, "Vozilo ne treba popravak!");
     }
 
-    SetVehicleHealth(playerVehicleId, 1000);
+    SetVehicleHealth(playerVehicleId, 1000.0);
     SendClientMessage(playerid, COLOR_GREEN, "Vozilo popravljeno!");
 }
 ```

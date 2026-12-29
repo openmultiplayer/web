@@ -15,9 +15,11 @@ Esta callback é chamada quando um jogador sai de um checkpoint de corrida
 
 ## Retorno
 
+Este callback não lida com retornos.
+
 É sempre chamado primeiro nos filterscripts.
 
-## Examples
+## Exemplos
 
 ```pawn
 public OnPlayerLeaveRaceCheckpoint(playerid)

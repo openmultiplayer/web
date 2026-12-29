@@ -29,7 +29,7 @@ Ada dua cara untuk membuat pickup. [CreatePickup](../scripting/functions/CreateP
 | Float:X      | Koordinat titik X munculnya pickup.                                                                    |
 | Float:Y      | Koordinat titik Y munculnya pickup.                                                                    |
 | Float:Z      | Koordinat titik Z munculnya pickup.                                                                    |
-| Virtualworld | Virtual world ID pickupnya. Jika nilainya -1 maka akan menampilkan pickupnya di seluruh virtual world. |
+| virtualworld | Virtual world ID pickupnya. Jika nilainya -1 maka akan menampilkan pickupnya di seluruh virtual world. |
 
 Untuk contohnya kita akan membuat cash pickup di Grove Street.
 

@@ -16,6 +16,8 @@ Fonksiyon, bir oyuncu objesi MovePlayerObject'den sonra hareket ettirildiğinde 
 
 ## Çalışınca Vereceği Sonuçlar
 
+Bu geri çağırma dönüşleri ele almaz.
+
 Filterscript komutlarında her zaman ilk olarak çağrılır.
 
 ## Örnek
