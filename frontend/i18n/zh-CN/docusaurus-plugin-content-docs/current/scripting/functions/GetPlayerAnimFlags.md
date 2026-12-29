@@ -28,9 +28,9 @@ new flags = GetPlayerAnimFlags(playerid);
 通过位掩码操作获取各个标志位：
 
 ```pawn
-#define ANIM_FREEZE_FLAG   0b0000000000000100  // 冻结动画标志
-#define ANIM_LOCK_X_FLAG   0b0010000000000     // X轴锁定标志
-#define ANIM_LOCK_Y_FLAG   0b0001000000000     // Y轴锁定标志
+#define ANIM_FREEZE_FLAG   0b0100000000000     // 冻结动画标志
+#define ANIM_LOCK_X_FLAG   0b0001000000000     // X轴锁定标志
+#define ANIM_LOCK_Y_FLAG   0b0010000000000     // Y轴锁定标志
 #define ANIM_LOOP_FLAG     0b0000100000000     // 循环播放标志
 
 public OnPlayerCommandText(playerid, cmdtext[])
