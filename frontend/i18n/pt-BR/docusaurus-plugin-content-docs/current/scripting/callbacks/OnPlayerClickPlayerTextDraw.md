@@ -16,9 +16,9 @@ Esta callback é chamada quando um jogador clica em uma player-textdraw. Não é
 
 ## Retorno
 
-1 - Irá previnir que outro filterscript receba esta callback.
+**1** - Irá previnir que outro filterscript receba esta callback.
 
-0 - Indica que esta callback será passada para o próximo filterscript.
+**0** - Indica que esta callback será passada para o próximo filterscript.
 
 Sempre é chamada primeiro em filterscripts.
 

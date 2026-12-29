@@ -16,7 +16,7 @@ Ovaj callback se poziva kada igrač klikne na textdraw ili napusti select mode p
 
 ## Returns
 
-Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale skripte da je vide.
+Uvijek je pozvana prva u filterskripti tako da return-ovanje **1** tu blokira ostale skripte da je vide.
 
 ## Primjeri
 

@@ -21,9 +21,9 @@ Ovaj callback je pozvan kada igrač ispali hitac iz oružja. Samo oružja sa mec
 
 ## Returns
 
-0 - Spriječi da metak nanese povredu.
+**0** - Spriječi da metak nanese povredu.
 
-1 - Dozvoli da metak nanese povredu.
+**1** - Dozvoli da metak nanese povredu.
 
 Uvijek je pozvan prvo u flterskripti te će return-ovanje 0 ovdje blokirati ostale skripte da ga vide.
 

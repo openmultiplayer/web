@@ -41,7 +41,7 @@ public OnPlayerText(playerid, text[])
 
 :::tip
 
-By default, this callback sends a message containing the content of the message, the player's name, and their ID. Returning 0 will ignore this default behaviour, as demonstrated in the code example above.
+By default, this callback sends a message containing the content of the message, the player's name, and their ID. Returning **0** will ignore this default behaviour, as demonstrated in the code example above.
 
 :::
 

@@ -19,7 +19,7 @@ Acest callback este apelat când un jucător răspunde unui dialog afișat prin 
 
 ## Returnări
 
-Mereu este apelat primul în filterscript-uri deci returnează 1 și blochează alte filterscript-uri din a vedea răspunsul.
+Mereu este apelat primul în filterscript-uri deci returnează **1** și blochează alte filterscript-uri din a vedea răspunsul.
 
 ## Exemple
 

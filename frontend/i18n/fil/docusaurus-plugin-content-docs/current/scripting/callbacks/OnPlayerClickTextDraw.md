@@ -16,7 +16,7 @@ Ang callback na ito ay natatawag kapag ang player ay pumindot sa isang textdraw 
 
 ## Returns
 
-Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay ibloblock nito ang ibang script mula sa pagtingin dito.
+Lagi itong natatawag una sa mga filterscript kaya kapag nag return **1** ay ibloblock nito ang ibang script mula sa pagtingin dito.
 
 ## Mga Halimbawa
 

@@ -21,9 +21,9 @@ Acest callback este apelat atunci când un jucător trage o lovitură dintr-o ar
 
 ## Returnări
 
-0 - Preveniți glonțul să provoace daune.
+**0** - Preveniți glonțul să provoace daune.
 
-1 - Lăsați glonțul să provoace daune.
+**1** - Lăsați glonțul să provoace daune.
 
 Este întotdeauna numit primul în filterscript-uri, așa că returnarea 0 acolo blochează și alte scripturi să-l vadă.
 

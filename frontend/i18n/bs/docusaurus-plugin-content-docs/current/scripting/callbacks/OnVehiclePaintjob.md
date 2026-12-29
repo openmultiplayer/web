@@ -17,7 +17,7 @@ Pozvano kada igrač pregleda paintjob vozila unutar mod shopa. Pripazi, ovaj cal
 
 ## Returns
 
-Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje 0 ovdje blokirati ostale skripte da ga vide.
+Uvijek je pozvan prvo u gamemodeu tako da će return-ovanje **0** ovdje blokirati ostale skripte da ga vide.
 
 ## Primjeri
 

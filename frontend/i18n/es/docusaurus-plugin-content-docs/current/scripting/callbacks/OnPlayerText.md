@@ -17,9 +17,9 @@ Se llama cuando un jugador envía un mensaje en el chat.
 
 Retornar **0** en esta callback evitará que el texto escrito se muestre en el chat.
 
-0 - Prevendrá a otros filterscripts de recibir este callback.
+**0** - Prevendrá a otros filterscripts de recibir este callback.
 
-1 - Indica que este callback será pasado al siguiente filterscript.
+**1** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 

@@ -19,9 +19,9 @@ Acest callback este apelat atunci când un jucător solicită descărcarea unui 
 
 ## Returnări
 
-0 - Respinge solicitarea de descărcare
+**0** - Respinge solicitarea de descărcare
 
-1 - Acceptați cererea de descărcare
+**1** - Acceptați cererea de descărcare
 
 ## Exemple
 

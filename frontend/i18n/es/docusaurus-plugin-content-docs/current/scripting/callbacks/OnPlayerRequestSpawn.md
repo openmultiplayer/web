@@ -14,11 +14,11 @@ Se llama cuando un jugador intenta spawnear vía selección de clase ya sea pres
 
 ## Devoluciones
 
-**0** impedira que el jugador spawnee.
+Retornar **0** en esta devolución de llamada impedirá que el jugador spawnee.
 
-0 - Prevendrá a otros filterscripts de recibir este callback.
+**0** - Prevendrá a otros filterscripts de recibir este callback.
 
-1 - Indica que este callback será pasado al siguiente filterscript.
+**1** - Indica que este callback será pasado al siguiente filterscript.
 
 Siempre se llama primero en filterscripts.
 

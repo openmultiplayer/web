@@ -21,9 +21,9 @@ Callback ini dipanggil ketika pemain melepaskan tembakan dari senjata. Hanya sen
 
 ## Returns
 
-0 - Mencegah peluru menyebabkan kerusakan.
+**0** - Mencegah peluru menyebabkan kerusakan.
 
-1 - Membiarkan peluru menyebabkan kerusakan.
+**1** - Membiarkan peluru menyebabkan kerusakan.
 
 Itu selalu disebut pertama dalam filterscript sehingga mengembalikan 0 di sana juga memblokir skrip lain agar tidak melihatnya.
 

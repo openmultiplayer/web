@@ -19,9 +19,9 @@ This callback is called when a player request for custom model downloads.
 
 ## Returns
 
-0 - Deny the download request
+**0** - Deny the download request
 
-1 - Accept the download request
+**1** - Accept the download request
 
 ## Examples
 

@@ -17,7 +17,7 @@ Fonksiyon, oyuncu bulunduğu araca kaplama uygulandığında çağrılır. Dikka
 
 ## Çalışınca Vereceği Sonuçlar
 
-Oyun modunda her zaman ilk olarak çağrılır, bu nedenle 0 döndürülürse diğer filterscriptleri görmesi engellenir.
+Oyun modunda her zaman ilk olarak çağrılır, bu nedenle **0** döndürülürse diğer filterscriptleri görmesi engellenir.
 
 ## Örnek
 

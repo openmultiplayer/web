@@ -16,7 +16,7 @@ Bu geri çağırma, bir oyuncu bir player-textdrawa tıkladığı zaman çağır
 
 ## Çalışınca Vereceği Sonuçlar
 
-Filterscriptlerde her zaman ilk çağırılır, 1 değerini döndürmek diğer filterscriptlerin görmesini engeller.
+Filterscriptlerde her zaman ilk çağırılır, **1** değerini döndürmek diğer filterscriptlerin görmesini engeller.
 
 ## Örnek
 

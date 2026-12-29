@@ -19,9 +19,9 @@ Esta callback é chamada quando um jogador solicita o download de modelos person
 
 ## Retornos
 
-0 - Nega o download do modelo
+**0** - Nega o download do modelo
 
-1 - Aceita o download requisitado
+**1** - Aceita o download requisitado
 
 ## Exemplos
 

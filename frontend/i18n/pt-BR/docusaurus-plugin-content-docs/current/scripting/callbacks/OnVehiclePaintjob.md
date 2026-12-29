@@ -23,7 +23,7 @@ Executada quando um jogador pré-visualiza um paintjob na garagem (modshop). Cui
 
 ## Retornos
 
-Sempre executada primeiro no gamemode, retornar 0 irá impedir outros scripts de acessar a mesma.
+Sempre executada primeiro no gamemode, retornar **0** irá impedir outros scripts de acessar a mesma.
 
 ## Exemplos
 

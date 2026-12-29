@@ -16,7 +16,7 @@ Acest callback este apelat atunci când un jucător face clic pe un textdraw sau
 
 ## Returnări
 
-Este întotdeauna numit primul în filterscripts, așa că returnarea 1 acolo blochează și alte scripturi să-l vadă.
+Este întotdeauna numit primul în filterscripts, așa că returnarea **1** acolo blochează și alte scripturi să-l vadă.
 
 ## Exemple
 

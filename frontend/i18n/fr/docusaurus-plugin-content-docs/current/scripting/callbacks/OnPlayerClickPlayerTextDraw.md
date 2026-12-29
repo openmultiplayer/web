@@ -16,7 +16,7 @@ Cette callback est appelée quand un joueur clique sur un player-textdraw. Mais 
 
 ## Valeur de retour
 
-La callback est toujours appelée en premier dans les filterscripts, donc return 1, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
+La callback est toujours appelée en premier dans les filterscripts, donc return **1**, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
 
 ## Exemple
 

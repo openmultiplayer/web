@@ -17,7 +17,7 @@ Deze callback wordt aangeroepen wanneer een speler een voertuig paintjob bekijkt
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in gamemode; return 0 blokkeert andere filterscripts.
+Wordt altijd als eerste aangeroepen in gamemode; return **0** blokkeert andere filterscripts.
 
 ## Voorbeelden
 

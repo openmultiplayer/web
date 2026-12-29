@@ -21,9 +21,9 @@ This callback is called when a player fires a shot from a weapon. Only bullet we
 
 ## ส่งคืน
 
-0 - Prevent the bullet from causing damage.
+**0** - Prevent the bullet from causing damage.
 
-1 - Allow the bullet to cause damage.
+**1** - Allow the bullet to cause damage.
 
 It is always called first in filterscripts so returning 0 there also blocks other scripts from seeing it.
 

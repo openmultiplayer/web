@@ -19,7 +19,7 @@ Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan [ShowPlay
 
 ## Returns
 
-Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale filterskripte da je vide.
+Uvijek je pozvana prva u filterskripti tako da return-ovanje **1** tu blokira ostale filterskripte da je vide.
 
 ## Primjeri
 

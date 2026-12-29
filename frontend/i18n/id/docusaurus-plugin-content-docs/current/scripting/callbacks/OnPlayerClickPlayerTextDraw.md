@@ -16,7 +16,7 @@ Callback ini terpanggil ketika pemain mengklik sebuah player-textdraw. Ini tidak
 
 ## Returns
 
-Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai 1 akan melarang filterscript lain untuk melihatnya.
+Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai **1** akan melarang filterscript lain untuk melihatnya.
 
 ## Contoh
 

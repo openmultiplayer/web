@@ -21,9 +21,9 @@ Bu fonksiyon, oyuncu ateş ettiğinde çağrılır. Bu fonksiyon ateşli silahla
 
 ## Çalışınca Vereceği Sonuçlar
 
-0 - Merminin hasar vermesini önleyin.
+**0** - Merminin hasar vermesini önleyin.
 
-1 - Merminin hasar vermesini sağlayın.
+**1** - Merminin hasar vermesini sağlayın.
 
 Filterscript komut dosyalarında her zaman ilk olarak çağrılır, bu nedenle 0 döndürmek, diğer komut dosyalarının da görmesini engeller.
 

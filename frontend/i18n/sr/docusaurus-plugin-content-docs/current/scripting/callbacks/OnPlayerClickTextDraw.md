@@ -16,7 +16,7 @@ tags: ["player", "textdraw"]
 
 ## Враћа
 
-It is always called first in filterscripts so returning 1 there also blocks other scripts from seeing it.
+Увек се прво позива у филтерскриптама, тако да враћање **1** такође блокира друге скрипте од примања овог позива.
 
 ## Пример
 

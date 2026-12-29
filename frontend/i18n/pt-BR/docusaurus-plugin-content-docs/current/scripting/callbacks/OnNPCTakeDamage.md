@@ -22,9 +22,9 @@ Este callback é chamado quando um NPC sofre dano de um jogador ou de outro NPC.
 
 ## Retornos
 
-1 - Callback não será chamado em outros filterscripts.
+**1** - Callback não será chamado em outros filterscripts.
 
-0 - Permite que esse callback seja chamado em outros filterscripts.
+**0** - Permite que esse callback seja chamado em outros filterscripts.
 
 Ele é sempre chamado primeiro em filterscripts, portanto, retornar 1 impede que outros filterscripts o processem.
 

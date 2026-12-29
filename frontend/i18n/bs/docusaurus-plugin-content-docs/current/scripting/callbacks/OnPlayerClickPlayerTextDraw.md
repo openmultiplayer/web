@@ -16,7 +16,7 @@ Ovaj callback je pozvan kada igrač klikne na player-textdraw. Nije pozvan kada 
 
 ## Returns
 
-Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale skripte da je vide.
+Uvijek je pozvana prva u filterskripti tako da return-ovanje **1** tu blokira ostale skripte da je vide.
 
 ## Primjeri
 
