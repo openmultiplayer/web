@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: "Cancele o modo de edição de objetos para um jogador."
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 

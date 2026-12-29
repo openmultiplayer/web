@@ -17,13 +17,13 @@ This function was deprecated.
 
 ## Description
 
-Displays a formatted message in chat to all players. This is a multi-player equivalent of SendClientMessage.
+Displays a formatted message in chat to all players. This is a multi-player equivalent of [SendClientMessage](SendClientMessage).
 
-| Name              | Description                                       |
-| ----------------- | ------------------------------------------------- |
-| color             | The color of the message (0xRRGGBBAA Hex format). |
-| const message[]   | The message to show (max 144 characters).         |
-| \{Float, \_\}:... | Indefinite number of arguments of any tag         |
+| Name             | Description                                       |
+| ---------------- | ------------------------------------------------- |
+| color            | The color of the message (0xRRGGBBAA Hex format). |
+| const format[]   | The message to show **(max 144 characters)**.     |
+| OPEN_MP_TAGS:... | Indefinite number of arguments of any tag.        |
 
 ## Returns
 
@@ -45,3 +45,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
+## Good to know
+
+:::warning
+
+Avoid using format specifiers in your messages without formatting the string that is sent. It will result in crashes otherwise.
+
+:::
+
+## Related Functions
+
+- [SendClientMessage](SendClientMessage): Send a message to a certain player.
+- [SendPlayerMessageToAll](SendPlayerMessageToAll): Force a player to send text for all players.

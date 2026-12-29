@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: "Desative as colisões entre as câmeras dos jogadores e o objeto especificado."
-tags: ["camera"]
+tags: ["object", "camera"]
 ---
 
 

@@ -86,7 +86,7 @@ public CheckNPCEnteringVehicle(playerid)
 
 - Retorna INVALID_VEHICLE_ID se NPC não estiver entrando em um veículo no momento
 - Isso é diferente do veículo em que o NPC já está
-- O NPC deve estar em processo de digitação para que isso retorne um ID válido
+- O NPC deve estar entrando em um veículo para que a função retorne um ID válido
 
 ## Funções Relacionadas
 

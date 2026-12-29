@@ -26,7 +26,7 @@ tags: ["player", "3dtextlabel"]
 
 ## مثال‌ها
 
-مثال برای parentPlayerid:
+مثال برای **parentPlayerid**:
 
 </div>
 
@@ -47,7 +47,7 @@ GetPlayer3DTextLabelAttached(playerid, playerTextId, parentPlayerid, parentVehic
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-مثال برای parentVehicleid:
+مثال برای **parentVehicleid**:
 
 </div>
 

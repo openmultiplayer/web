@@ -1,13 +1,13 @@
 ---
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
-description: Adjusts the text box colour (only used if TextDrawUseBox 'use' parameter is 1).
+description: Adjusts the text box colour.
 tags: ["textdraw"]
 ---
 
 ## Description
 
-Adjusts the text box colour (only used if [TextDrawUseBox](TextDrawUseBox) 'use' parameter is 'true').
+Adjusts the text box colour (only used if [TextDrawUseBox](TextDrawUseBox) 'enableBox' parameter is 'true').
 
 | Name        | Description                                                                                                                                                                    |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

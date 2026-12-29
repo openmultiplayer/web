@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: به بازیکنان اجازه ویرایش آبجکت بازیکن (موقعیت و چرخش) با GUI و ماوس را می‌دهد.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## توضیحات

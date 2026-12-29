@@ -35,6 +35,12 @@ public OnGameModeInit()
 
 ## Good to know
 
+:::tip
+
+You can also use [GameText colours](../resources/gametextstyles) in textdraws.
+
+:::
+
 :::note
 
 If the TextDraw is already shown, it must be re-shown ([TextDrawShowForAll](TextDrawShowForAll)/[TextDrawShowForPlayer](TextDrawShowForPlayer)) for the changes of this function to take effect.

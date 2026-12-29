@@ -11,13 +11,13 @@ tags: ["vehicle"]
 
 Obtém o ID do cavalo mecânico anexado a um veículo.
 
-| Name      | Description                                      |
+| Nome      | Descrição                                        |
 | --------- | ------------------------------------------------ |
 | vehicleid | O ID do veículo do qual obter o cavalo mecânico. |
 
 ## Retorno
 
-O ID do veículo do cavalo mecânico ou **0** se nenhum estiver anexado.
+O ID do cavalo mecânico ou `INVALID_VEHICLE_ID` se o veículo for inválido ou não houver um cavalo mecânico anexado.
 
 ## Exemplos
 

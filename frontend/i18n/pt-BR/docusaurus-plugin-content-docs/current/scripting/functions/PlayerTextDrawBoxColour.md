@@ -1,7 +1,7 @@
 ---
 title: PlayerTextDrawBoxColour
 sidebar_label: PlayerTextDrawBoxColour
-description: "Define a cor da caixa de um textdraw (PlayerTextDrawUseBox )."
+description: "Define a cor da caixa de um textdraw (PlayerTextDrawUseBox)."
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 

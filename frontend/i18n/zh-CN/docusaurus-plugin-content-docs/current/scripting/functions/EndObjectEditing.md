@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: 取消玩家的物体编辑模式。
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />

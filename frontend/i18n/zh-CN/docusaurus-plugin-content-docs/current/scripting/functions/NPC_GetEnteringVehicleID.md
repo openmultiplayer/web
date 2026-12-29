@@ -84,9 +84,9 @@ public CheckNPCEnteringVehicle(playerid)
 
 ## 值得了解
 
-- 此函数与 NPC_GetEnteringVehicle 类似
+- 此函数与 [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle) 类似
 - 若 NPC 未在进入载具的过程中，则返回 `INVALID_VEHICLE_ID`
-- 一旦 NPC 成功进入载具，该值变为 0
+- NPC 进入载具后，此函数返回 `INVALID_VEHICLE_ID`。请使用 [NPC_GetVehicle](NPC_GetVehicle) 获取当前载具。
 
 ## 相关函数
 

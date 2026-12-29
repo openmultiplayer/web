@@ -17,14 +17,14 @@ tags: ["player", "chat"]
 
 ## 描述
 
-向指定玩家发送格式化的彩色聊天信息。整行文字将使用设定颜色显示，除非使用颜色嵌入功能。
+向指定玩家发送格式化的彩色聊天信息。整行文字将使用设定颜色显示，除非使用[颜色嵌入](../resources/colorslist#颜色嵌入)功能。
 
-| 参数              | 说明                                |
-| ----------------- | ----------------------------------- |
-| playerid          | 接收信息的玩家 ID                   |
-| color             | 信息颜色（0xRRGGBBAA 十六进制格式） |
-| const message[]   | 显示文本（最大 144 字符）           |
-| \{Float, \_\}:... | 不定数量的任意标签类型参数          |
+| 参数               | 说明                      |
+| ---------------- | ----------------------- |
+| playerid         | 接收信息的玩家 ID              |
+| color            | 信息颜色（0xRRGGBBAA 十六进制格式） |
+| const format[]   | 显示文本（**最多 144 个字符**）    |
+| OPEN_MP_TAGS:... | 可变参数列表（支持任意类型参数）        |
 
 ## 返回值
 
@@ -63,13 +63,20 @@ public OnPlayerConnect(playerid)
 
 :::tip
 
-- 可使用颜色嵌入实现多色文本效果
-- 使用-1 作为颜色值时文本将显示为白色（十六进制表示为 0xFFFFFFFF）
+- 可使用[颜色嵌入](../resources/colorslist#颜色嵌入)技术在一条消息中显示多种颜色
+- 使用-1 作为颜色值时，消息将显示为白色（[十六进制表示](../resources/hexcolors)为 0xFFFFFFFF）
 
 :::
 
 :::warning
 
-- 超过 144 字符的信息不会被发送，可使用截断或分多行显示解决
+- 超过 144 个字符的消息将不会被发送，建议使用截断或多行显示
+- 避免在消息文本中直接使用百分号（或格式说明符），如需使用请正确转义为 %%。否则会导致崩溃
 
 :::
+
+## 相关函数
+
+- [SendClientMessageToAll](SendClientMessageToAll): 向所有玩家发送消息
+- [SendPlayerMessageToPlayer](SendPlayerMessageToPlayer): 向指定玩家发送玩家消息
+- [SendPlayerMessageToAll](SendPlayerMessageToAll): 模拟玩家发送全服消息

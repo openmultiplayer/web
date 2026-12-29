@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-如果使用 [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) 且尺寸大于 0，轮廓颜色会与 PlayerTextDrawBackgroundColour 中使用的颜色一致。修改颜色值似乎会改变 [PlayerTextDrawColour](PlayerTextDrawColour) 中使用的颜色。
+如果使用 [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) 且尺寸大于 0，轮廓颜色会与 PlayerTextDrawBackgroundColor 中使用的颜色一致。修改颜色值似乎会改变 [PlayerTextDrawColor](PlayerTextDrawColor) 中使用的颜色。
 
 :::
 

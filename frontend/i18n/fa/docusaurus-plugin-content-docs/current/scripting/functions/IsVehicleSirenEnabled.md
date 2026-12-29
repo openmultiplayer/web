@@ -40,4 +40,3 @@ else
 
 - [SetVehicleParamsSirenState](SetVehicleParamsSirenState): روشن یا خاموش کردن آژیر ماشین.
 - [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): روشن یا خاموش کردن آژیر ماشین.
-- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): چک کردن اینکه آژیر ماشین روشنه یا خاموش.

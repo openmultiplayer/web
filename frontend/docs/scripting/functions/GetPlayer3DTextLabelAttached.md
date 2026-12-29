@@ -28,7 +28,7 @@ Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 
-An example for parentPlayerid:
+An example for **parentPlayerid**:
 
 ```pawn
 new PlayerText3D:playerTextId;
@@ -45,7 +45,7 @@ GetPlayer3DTextLabelAttached(playerid, playerTextId, parentPlayerid, parentVehic
 // The `parentPlayerid` will be '37'
 ```
 
-An example for parentVehicleid:
+An example for **parentVehicleid**:
 
 ```pawn
 new PlayerText3D:gVehicle3dText[MAX_VEHICLES];

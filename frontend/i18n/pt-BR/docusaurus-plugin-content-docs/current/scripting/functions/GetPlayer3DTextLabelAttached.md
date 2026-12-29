@@ -29,7 +29,7 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 
-Um exemplo para parentPlayerid:
+Um exemplo para **parentPlayerid**:
 
 ```pawn
 new PlayerText3D:playerTextId;
@@ -45,7 +45,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 GetPlayer3DTextLabelAttached(playerid, playerTextId, parentPlayerid, parentVehicleid);
 // O `parentPlayerid` será '37'
 ```
-Um exemplo para parentVehicleid:
+Um exemplo para **parentVehicleid**:
 
 ```pawn
 new PlayerText3D:gVehicle3dText[MAX_VEHICLES];

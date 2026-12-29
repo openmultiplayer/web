@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: برخورد بین دوربین بازیکن‌ها و object مشخص شده رو غیرفعال می‌کنه.
-tags: ["camera"]
+tags: ["object", "camera"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />

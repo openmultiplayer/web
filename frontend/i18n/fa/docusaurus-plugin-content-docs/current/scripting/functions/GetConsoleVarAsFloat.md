@@ -17,13 +17,13 @@ tags: ["server", "console variable"]
 
 مقدار متغیر کنسول مشخص شده.
 
-اگر متغیر کنسول مشخص شده عدد صحیح نباشه یا وجود نداشته باشه، 0.0 برمی‌گردونه.
+اگر متغیر کنسول مشخص شده عدد اعشاری نباشه یا وجود نداشته باشه، 0.0 برمی‌گردونه.
 
 ## مثال‌ها
 
 ```pawn
-new Float:radius = GetConsoleVarAsInt("game.nametag_draw_radius");
-printf("Nametag Draw Radius: %i", radius);
+new Float:radius = GetConsoleVarAsFloat("game.nametag_draw_radius");
+printf("Nametag Draw Radius: %.2f", radius);
 ```
 
 ## خوب است بدانید

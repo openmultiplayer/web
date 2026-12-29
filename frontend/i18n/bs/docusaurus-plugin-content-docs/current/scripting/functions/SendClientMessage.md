@@ -9,11 +9,12 @@ tags: ["player", "chat"]
 
 Ova funkcija šalje poruku navedenom igraču sa odabranom bojom u chatu. Cijela linija u chatboxu će biti u postavljenoj boji sve dok se ne koristi ugrađivanje boja u tekstu.
 
-| Ime             | Deskripcija                                 |
-| --------------- | ------------------------------------------- |
-| playerid        | ID igrača za prikazati poruku.              |
-| color           | Boja poruke (0xRRGGBBAA Hex format).        |
-| const message[] | Tekst za prikazati **(max 144 karaktera)**. |
+| Ime              | Deskripcija                                  |
+| ---------------- | -------------------------------------------- |
+| playerid         | ID igrača za prikazati poruku.               |
+| color            | Boja poruke (0xRRGGBBAA Hex format).         |
+| const format[]   | Tekst za prikazati **(max 144 karaktera)**.  |
+| OPEN_MP_TAGS:... | Proizvoljan broj argumenata bilo kojeg tipa. |
 
 ## Returns
 

@@ -35,6 +35,12 @@ public OnGameModeInit()
 
 ## 值得了解
 
+:::tip
+
+可在文本内容中使用[游戏文本颜色代码](../resources/gametextstyles)
+
+:::
+
 :::note
 
 若文本绘图已显示，必须重新显示（[TextDrawShowForAll](TextDrawShowForAll)/[TextDrawShowForPlayer](TextDrawShowForPlayer)）才能使此函数修改生效

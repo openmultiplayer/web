@@ -16,9 +16,9 @@ Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte [GetConsoleVarAsIn
 
 Obtenha o valor inteiro de uma variável de servidor.
 
-| Nome            | Descrição                                         |
-| --------------- | ------------------------------------------------- |
-| const varname[] | O nome da variável inteira da qual obter o valor. |
+| Nome         | Descrição                                         |
+| ------------ | ------------------------------------------------- |
+| const cvar[] | O nome da variável inteira da qual obter o valor. |
 
 ## Retornos
 

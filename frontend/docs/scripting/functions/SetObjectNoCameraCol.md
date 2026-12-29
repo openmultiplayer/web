@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: Disable collisions between players' cameras and the specified object.
-tags: ["camera"]
+tags: ["object", "camera"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />

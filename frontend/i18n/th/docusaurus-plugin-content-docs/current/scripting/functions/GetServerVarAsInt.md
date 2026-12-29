@@ -15,9 +15,9 @@ This function, as of 0.3.7 R2, is deprecated. Please see GetConsoleVarAsInt
 
 Get the integer value of a server variable.
 
-| Name            | Description                                           |
-| --------------- | ----------------------------------------------------- |
-| const varname[] | The name of the integer variable to get the value of. |
+| Name         | Description                                           |
+| ------------ | ----------------------------------------------------- |
+| const cvar[] | The name of the integer variable to get the value of. |
 
 ## ส่งคืน
 
@@ -40,5 +40,5 @@ Type 'varlist' in the server console to display a list of available server varia
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
-- GetServerVarAsString: Retreive a server variable as a string.
-- GetServerVarAsBool: Retreive a server variable as a boolean.
+- [GetServerVarAsString](GetServerVarAsString): Retrieve a server variable as a string.
+- [GetServerVarAsBool](GetServerVarAsBool): Retrieve a server variable as a boolean.

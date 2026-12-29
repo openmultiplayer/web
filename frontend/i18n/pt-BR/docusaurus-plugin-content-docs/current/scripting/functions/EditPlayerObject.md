@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: Permite que jogadores editem um objeto de jogador (posição e rotação) através de uma interface gráfica e mouse.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descrição

@@ -27,7 +27,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 425.0, "This is an example textdraw");
     TextDrawUseBox(gMyTextdraw, true);
-    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
+    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of gMyTextdraw to white
     // rang-e pas-zamine-ye MyTextdraw ro be sefid tanzim kon
     return 1;
 }

@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: حالت ویرایش آبجکت را برای بازیکن لغو می‌کند.
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />

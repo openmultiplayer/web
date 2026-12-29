@@ -9,9 +9,9 @@ tags: ["server", "console variable"]
 
 Get the boolean value of a console variable.
 
-| Name            | Description                                           |
-| --------------- | ----------------------------------------------------- |
-| const varname[] | The name of the boolean variable to get the value of. |
+| Name         | Description                                           |
+| ------------ | ----------------------------------------------------- |
+| const cvar[] | The name of the boolean variable to get the value of. |
 
 ## ส่งคืน
 

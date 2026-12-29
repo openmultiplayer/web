@@ -84,9 +84,9 @@ public CheckNPCEnteringVehicle(playerid)
 
 ## Good to know
 
-- This function is similar to NPC_GetEnteringVehicle
+- This function is similar to [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle)
 - Returns INVALID_VEHICLE_ID if the NPC is not in the process of entering a vehicle
-- The value becomes 0 once the NPC successfully enters the vehicle
+- Once the NPC has entered the vehicle, this function returns `INVALID_VEHICLE_ID`. Use [NPC_GetVehicle](NPC_GetVehicle) for the current vehicle.
 
 ## Related Functions
 

@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-Você pode mover a câmera enquanto edita pressionando e segurando a barra de espaço (ou W no veículo) e movendo o mouse.
+Você pode mover a câmera enquanto edita pressionando e segurando a **barra de espaço** (ou **W** no veículo) e movendo o mouse.
 
 :::
 
@@ -58,7 +58,7 @@ Você pode mover a câmera enquanto edita pressionando e segurando a barra de es
 - [CreateObject](CreateObject): Cria um objeto.
 - [DestroyObject](DestroyObject): Destrói um objeto.
 - [MoveObject](MoveObject): Move um objeto.
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edita um objeto.
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edita um objeto de jogador.
 - [EditAttachedObject](EditAttachedObject): Edita um objeto anexado.
 - [BeginObjectSelecting](BeginObjectSelecting): Seleciona um objeto.
 - [EndObjectEditing](EndObjectEditing): Cancela a edição de um objeto.

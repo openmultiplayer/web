@@ -92,7 +92,7 @@ Kada koristite `EDIT_RESPONSE_UPDATE` budite svjesni da ovaj callback neče biti
 
 ## Srodne Funkcije
 
-- [EditObject](../functions/EditObject): UrRedi objekat.
+- [EditObject](../functions/EditObject): Uredi objekat.
 - [CreateObject](../functions/CreateObject): Kreiraj objekat.
 - [DestroyObject](../functions/DestroyObject): Uništi objekat.
 - [MoveObject](../functions/MoveObject): Pomjeri objekat.

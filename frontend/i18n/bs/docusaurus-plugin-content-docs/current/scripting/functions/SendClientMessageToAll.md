@@ -9,10 +9,11 @@ tags: ["player", "chat"]
 
 Prikazuje poruku u chatu za sve igrače. Ovo je ekvivalent [SendClientMessage](SendClientMessage) za više igrača.
 
-| Ime             | Deskripcija                                  |
-| --------------- | -------------------------------------------- |
-| color           | Boja poruke (0xRRGGBBAA Hex format).         |
-| const message[] | Poruka za prikazati **(max 144 karaktera)**. |
+| Ime              | Deskripcija                                  |
+| ---------------- | -------------------------------------------- |
+| color            | Boja poruke (0xRRGGBBAA Hex format).         |
+| const format[]   | Poruka za prikazati **(max 144 karaktera)**. |
+| OPEN_MP_TAGS:... | Proizvoljan broj argumenata bilo kojeg tipa. |
 
 ## Returns
 

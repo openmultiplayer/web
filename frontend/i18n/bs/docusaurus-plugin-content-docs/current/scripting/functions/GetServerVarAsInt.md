@@ -15,9 +15,9 @@ This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsInt](Ge
 
 Dobij cjelobrojnu vrijednost server varijable.
 
-| Ime             | Deskripcija                                     |
-| --------------- | ----------------------------------------------- |
-| const varname[] | Ime cjelobrojne varijable za dobiti vrijednost. |
+| Ime          | Deskripcija                                     |
+| ------------ | ----------------------------------------------- |
+| const cvar[] | Ime cjelobrojne varijable za dobiti vrijednost. |
 
 ## Returns
 

@@ -9,9 +9,9 @@ tags: ["server", "console variable"]
 
 Dobij bool(ean) vrijednost varijable iz konzole.
 
-| Ime             | Deskripcija                                     |
-| --------------- | ----------------------------------------------- |
-| const varname[] | Ime boolean varijable za dobijanje vrijednosti. |
+| Ime          | Deskripcija                                     |
+| ------------ | ----------------------------------------------- |
+| const cvar[] | Ime boolean varijable za dobijanje vrijednosti. |
 
 ## Returns
 

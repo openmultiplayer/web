@@ -9,12 +9,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Postavlja boju vozila prikaza modela u player-textdrawu (ako je prikazano vozilo).
 
-| Ime             | Deskripcija                                      |
-| --------------- | ------------------------------------------------ |
-| playerid        | ID igrača čiji player-textdraw treba izmijeniti. |
-| PlayerText:text | ID igračevog player-textdrawaza izmijeniti.      |
-| color1          | Boja za postaviti primarnu boju vozila.          |
-| color2          | Boja za postaviti sekundarnu boju vozila.        |
+| Ime             | Deskripcija                                                              |
+| --------------- | ------------------------------------------------------------------------ |
+| playerid        | ID igrača čiji player-textdraw treba izmijeniti.                         |
+| PlayerText:text | ID igračevog player-textdrawaza izmijeniti.                              |
+| color1          | [Boja](../resources/vehiclecolorid) za postaviti primarnu boju vozila.   |
+| color2          | [Boja](../resources/vehiclecolorid) za postaviti sekundarnu boju vozila. |
 
 ## Returns
 

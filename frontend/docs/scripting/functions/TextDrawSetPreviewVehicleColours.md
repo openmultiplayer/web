@@ -11,11 +11,11 @@ tags: ["textdraw"]
 
 If a vehicle model is used in a 3D preview textdraw, this sets the two colour values for that vehicle.
 
-| Name        | Description                                                        |
-| ----------- | ------------------------------------------------------------------ |
-| Text:textid | The textdraw id that is set to display a 3D vehicle model preview. |
-| colour1     | The primary color ID to set the vehicle to.                        |
-| colour2     | The secondary color ID to set the vehicle to.                      |
+| Name        | Description                                                                   |
+| ----------- | ----------------------------------------------------------------------------- |
+| Text:textid | The textdraw id that is set to display a 3D vehicle model preview.            |
+| colour1     | The primary [colour ID](../resources/vehiclecolorid) to set the vehicle to.   |
+| colour2     | The secondary [colour ID](../resources/vehiclecolorid) to set the vehicle to. |
 
 ## Returns
 
@@ -30,7 +30,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 240.0, "_");
     TextDrawFont(gMyTextdraw, TEXT_DRAW_FONT_MODEL_PREVIEW);
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBoxColor(gMyTextdraw, 0x000000FF);
     TextDrawTextSize(gMyTextdraw, 40.0, 40.0);
     TextDrawSetPreviewModel(gMyTextdraw, 411); // Display model 411 (Infernus)

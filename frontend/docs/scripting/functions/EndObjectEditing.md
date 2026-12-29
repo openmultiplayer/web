@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: Cancel object edition mode for a player.
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -38,7 +38,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - [BeginObjectSelecting](BeginObjectSelecting): Select an object.
 - [BeginObjectEditing](BeginObjectEditing): Edit an object.
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit an player-object.
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit a player-object.
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [CreateObject](CreateObject): Create an object.
 - [DestroyObject](DestroyObject): Destroy an object.
