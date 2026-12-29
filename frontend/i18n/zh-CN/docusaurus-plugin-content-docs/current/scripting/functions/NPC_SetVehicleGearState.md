@@ -11,10 +11,10 @@ tags: ["npc", "vehicle", "aircraft", "landing gear"]
 
 设置 NPC 驾驶飞机时的起落架状态。
 
-| 参数      | 说明                                                                   |
-| --------- | ---------------------------------------------------------------------- |
-| npcid     | NPC 的 ID                                                              |
-| gearstate | 要设置的起落架状态（LANDING_GEAR_STATE_DOWN 或 LANDING_GEAR_STATE_UP） |
+| 参数      | 说明                                                                       |
+| --------- | -------------------------------------------------------------------------- |
+| npcid     | NPC 的 ID                                                                  |
+| gearstate | 要设置的起落架状态（`LANDING_GEAR_STATE_DOWN` 或 `LANDING_GEAR_STATE_UP`） |
 
 ## 返回值
 

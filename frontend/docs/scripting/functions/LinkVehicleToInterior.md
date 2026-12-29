@@ -12,7 +12,7 @@ Links a vehicle to an interior. Vehicles can only be seen by players in the same
 | Name       | Description                                                |
 | ---------- | ---------------------------------------------------------- |
 | vehicleid  | The ID of the vehicle to link to an interior.              |
-| interiorid | The [Interior ID](../resources/interiorids) to link it to. |
+| interiorid | The [interior ID](../resources/interiorids) to link it to. |
 
 ## Returns
 

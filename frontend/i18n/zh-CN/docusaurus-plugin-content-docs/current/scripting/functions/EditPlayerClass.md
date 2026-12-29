@@ -11,21 +11,21 @@ tags: ["class"]
 
 编辑已定义的玩家职业数据。
 
-| 参数           | 说明                                   |
-| -------------- | -------------------------------------- |
-| classid        | 要编辑的职业 ID                        |
-| team           | 玩家生成时所属队伍                     |
-| skin           | 生成时使用的[皮肤](../resources/skins) |
-| Float:spawnX   | 生成点 X 坐标                          |
-| Float:spawnY   | 生成点 Y 坐标                          |
-| Float:spawnZ   | 生成点 Z 坐标                          |
-| Float:angle    | 生成时面朝方向（角度）                 |
-| WEAPON:weapon1 | 首把生成武器                           |
-| ammo1          | 首把武器弹药量                         |
-| WEAPON:weapon2 | 第二把生成武器                         |
-| ammo2          | 第二把武器弹药量                       |
-| WEAPON:weapon3 | 第三把生成武器                         |
-| ammo3          | 第三把武器弹药量                       |
+| 参数           | 说明                                     |
+| -------------- | ---------------------------------------- |
+| classid        | 要编辑的职业 ID                          |
+| team           | 玩家生成时所属队伍                       |
+| skin           | 生成时使用的[皮肤](../resources/skins)   |
+| Float:spawnX   | 生成点 X 坐标                            |
+| Float:spawnY   | 生成点 Y 坐标                            |
+| Float:spawnZ   | 生成点 Z 坐标                            |
+| Float:angle    | 生成时面朝方向（角度）                   |
+| WEAPON:weapon1 | 首把生成[武器](../resources/weaponids)   |
+| ammo1          | 首把武器弹药量                           |
+| WEAPON:weapon2 | 第二把生成[武器](../resources/weaponids) |
+| ammo2          | 第二把武器弹药量                         |
+| WEAPON:weapon3 | 第三把生成[武器](../resources/weaponids) |
+| ammo3          | 第三把武器弹药量                         |
 
 ## 返回值
 

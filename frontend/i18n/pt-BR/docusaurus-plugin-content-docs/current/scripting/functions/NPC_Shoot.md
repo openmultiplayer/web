@@ -12,20 +12,20 @@ tags: ["npc", "weapon", "shooting", "combat"]
 
 Faz um NPC disparar um tiro de arma.
 
-| Nome | Descrição |
-| ------------------- | --------------------------------------------------------- |
-| npcid | O ID do NPC |
-| weapon | O ID da arma para usar para atirar |
-| hitId | O ID da entidade alvo sendo baleada |
-| hitType | O tipo de entidade atingida (jogador, NPC, veículo, etc.) |
-| Float:endPointX | Coordenada X do ponto final do marcador |
-| Float:endPointY | Coordenada Y do ponto final do marcador |
-| Float:endPointZ | Coordenada Z do ponto final do marcador |
-| Float:offsetX | Deslocamento X do ponto de acerto |
-| Float:offsetY | Deslocamento Y do ponto de acerto |
-| Float:offsetZ | Deslocamento Z do ponto de acerto |
-| bool:isHit | Se o tiro realmente atinge o alvo |
-| checkInBetweenFlags | Sinalizadores de verificação de entidade (padrão: NPC_ENTITY_CHECK_ALL) |
+| Nome                | Descrição                                                                 |
+| ------------------- | ------------------------------------------------------------------------- |
+| npcid               | O ID do NPC                                                               |
+| weapon              | O ID da arma para usar para atirar                                        |
+| hitId               | O ID da entidade alvo sendo baleada                                       |
+| hitType             | O tipo de entidade atingida (jogador, NPC, veículo, etc.)                 |
+| Float:endPointX     | Coordenada X do ponto final do marcador                                   |
+| Float:endPointY     | Coordenada Y do ponto final do marcador                                   |
+| Float:endPointZ     | Coordenada Z do ponto final do marcador                                   |
+| Float:offsetX       | Deslocamento X do ponto de acerto                                         |
+| Float:offsetY       | Deslocamento Y do ponto de acerto                                         |
+| Float:offsetZ       | Deslocamento Z do ponto de acerto                                         |
+| bool:isHit          | Se o tiro realmente atinge o alvo                                         |
+| checkInBetweenFlags | Sinalizadores de verificação de entidade (padrão: `NPC_ENTITY_CHECK_ALL`) |
 
 ## Retornos
 

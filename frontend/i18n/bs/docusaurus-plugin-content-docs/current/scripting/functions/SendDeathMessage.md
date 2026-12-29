@@ -9,11 +9,11 @@ tags: ["player", "death"]
 
 Dodaje smrt 'killfeedu' s desne strane ekrana za sve igrače.
 
-| Ime      | Deskripcija                                                                                                           |
-| -------- | --------------------------------------------------------------------------------------------------------------------- |
-| killer   | ID ubice (može biti `INVALID_PLAYER_ID`).                                                                             |
-| playerid | ID igrača koji je umro.                                                                                               |
-| weapon   | Razlog (ne uvijek oružje) smrti žrtve. Specijalne se ikonice također mogu koristiti (ICON_CONNECT i ICON_DISCONNECT). |
+| Ime      | Deskripcija                                                                                                               |
+| -------- | ------------------------------------------------------------------------------------------------------------------------- |
+| killer   | ID ubice (može biti `INVALID_PLAYER_ID`).                                                                                 |
+| playerid | ID igrača koji je umro.                                                                                                   |
+| weapon   | Razlog (ne uvijek oružje) smrti žrtve. Specijalne se ikonice također mogu koristiti (`ICON_CONNECT` i `ICON_DISCONNECT`). |
 
 ## Returns
 

@@ -9,12 +9,12 @@ tags: ["player", "vehicle"]
 
 为指定玩家设置载具参数。
 
-| 参数        | 说明                                                                                          |
-| ----------- | --------------------------------------------------------------------------------------------- |
-| vehicle     | 目标载具的 ID                                                                                 |
-| playerid    | 需要设置参数的玩家 ID                                                                         |
-| objective   | **VEHICLE_PARAMS_OFF** 隐藏目标箭头，**VEHICLE_PARAMS_ON** 显示（载具上方上下浮动的黄色箭头） |
-| doorslocked | **VEHICLE_PARAMS_OFF** 解锁车门，**VEHICLE_PARAMS_ON** 上锁                                   |
+| 参数        | 说明                                                                                      |
+| ----------- | ----------------------------------------------------------------------------------------- |
+| vehicle     | 目标载具的 ID                                                                             |
+| playerid    | 需要设置参数的玩家 ID                                                                     |
+| objective   | `VEHICLE_PARAMS_OFF` 隐藏目标箭头，`VEHICLE_PARAMS_ON` 显示（载具上方上下浮动的黄色箭头） |
+| doorslocked | `VEHICLE_PARAMS_OFF` 解锁车门，`VEHICLE_PARAMS_ON` 上锁                                   |
 
 ## 返回值
 

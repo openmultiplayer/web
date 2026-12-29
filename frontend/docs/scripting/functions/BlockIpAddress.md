@@ -7,7 +7,7 @@ tags: ["ip address"]
 
 ## Description
 
-Blocks an IP address from further communication with the server for a set amount of time (with wildcards allowed). Players trying to connect to the server with a blocked IP address will receive the generic "You are banned from this server." message. Players that are online on the specified IP before the block will timeout after a few seconds and, upon reconnect, will receive the same message.
+Blocks an IP address from further communication with the server for a set amount of time (with wildcards allowed). Players trying to connect to the server with a blocked IP address will receive the generic `You are banned from this server.` message. Players that are online on the specified IP before the block will timeout after a few seconds and, upon reconnect, will receive the same message.
 
 | Name              | Description                                                                                                |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |

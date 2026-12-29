@@ -54,9 +54,9 @@ Você pode mover a câmera enquanto edita pressionando e segurando a **barra de 
 
 ## Funções Relacionadas
 
-- [CreatePlayerObject](CreatePlayerObject): Cria um objeto exclusivo para um jogador
-- [DestroyPlayerObject](DestroyPlayerObject): Remove um objeto de jogador
-- [MovePlayerObject](MovePlayerObject): Move um objeto de jogador suavemente
+- [CreateObject](CreateObject): Cria um objeto.
+- [DestroyObject](DestroyObject): Destrói um objeto.
+- [MoveObject](MoveObject): Move um objeto.
 - [EditAttachedObject](EditAttachedObject): Edita um objeto anexado.
 - [BeginObjectSelecting](BeginObjectSelecting): Seleciona um objeto.
 - [EndObjectEditing](EndObjectEditing): Cancela a edição de um objeto.

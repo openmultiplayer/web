@@ -11,10 +11,10 @@ tags: ["npc", "vehicle", "aircraft", "landing gear"]
 
 Sets an NPC's aircraft landing gear state when piloting an aircraft.
 
-| Name      | Description                                                                      |
-| --------- | -------------------------------------------------------------------------------- |
-| npcid     | The ID of the NPC                                                                |
-| gearstate | The landing gear state to set (LANDING_GEAR_STATE_DOWN or LANDING_GEAR_STATE_UP) |
+| Name      | Description                                                                          |
+| --------- | ------------------------------------------------------------------------------------ |
+| npcid     | The ID of the NPC                                                                    |
+| gearstate | The landing gear state to set (`LANDING_GEAR_STATE_DOWN` or `LANDING_GEAR_STATE_UP`) |
 
 ## Returns
 

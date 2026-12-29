@@ -28,7 +28,7 @@ public OnPlayerConnect(playerid)
 {
     MyTextdraw = CreatePlayerTextDraw(playerid, 320.0, 425.0, "This is an example textdraw");
     PlayerTextDrawUseBox(playerid, MyTextdraw, 1);
-    PlayerTextDrawBackgroundColor(playerid, MyTextdraw, 0xFFFFFFFF); // Set the background color of gMyTextdraw to white
+    PlayerTextDrawBackgroundColor(playerid, MyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
     return 1;
 }
 ```

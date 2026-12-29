@@ -26,7 +26,7 @@ Este întotdeauna numit primul în filterscript-uri.
 ```pawn
 public OnPlayerUpdate(playerid)
 {
-    nou iCurWeap = GetPlayerWeapon(playerid); // Returnează arma curentă a jucătorului
+    new iCurWeap = GetPlayerWeapon(playerid); // Returnează arma curentă a jucătorului
     if (iCurWeap != GetPVarInt(playerid, "iCurrentWeapon")) // Dacă a schimbat armele de la ultima actualizare
     {
         // Să apelăm un apel invers numit OnPlayerChangeWeapon
@@ -54,7 +54,7 @@ stock OnPlayerChangeWeapon(playerid, oldweapon, newweapon)
 ```pawn
 public OnPlayerUpdate(playerid)
 {
-    nou Float:fHealth;
+    new Float:fHealth;
 
     GetPlayerHealth(playerid, fHealth);
 

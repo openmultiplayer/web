@@ -18,11 +18,11 @@ tags: ["player"]
 | Float:spawnY   | 生成点的 Y 坐标                             |
 | Float:spawnZ   | 生成点的 Z 坐标                             |
 | Float:angle    | 生成后的面朝方向（角度制）                  |
-| WEAPON:weapon1 | 第一把[生成武器 ID](../resources/weaponids) |
+| WEAPON:weapon1 | 第一把生成[武器](../resources/weaponids) ID |
 | ammo1          | 第一把生成武器弹药量                        |
-| WEAPON:weapon2 | 第二把[生成武器 ID](../resources/weaponids) |
+| WEAPON:weapon2 | 第二把生成[武器](../resources/weaponids) ID |
 | ammo2          | 第二把生成武器弹药量                        |
-| WEAPON:weapon3 | 第三把[生成武器 ID](../resources/weaponids) |
+| WEAPON:weapon3 | 第三把生成[武器](../resources/weaponids) ID |
 | ammo3          | 第三把生成武器弹药量                        |
 
 ## 返回值
