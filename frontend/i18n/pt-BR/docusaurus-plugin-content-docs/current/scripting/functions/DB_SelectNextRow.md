@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 A função avança para a próxima linha do conjunto de resultados obtido com [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Nome              | Descrição                                                     |
-| ----------------- | ------------------------------------------------------------- |
-| DBResult:dbresult | O resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery). |
+| Nome            | Descrição                                                     |
+| --------------- | ------------------------------------------------------------- |
+| DBResult:result | O resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery). |
 
 ## retorno
 

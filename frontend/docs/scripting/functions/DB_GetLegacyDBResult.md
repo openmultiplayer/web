@@ -39,7 +39,7 @@ public OnGameModeInit()
         print("Successfully created a connection to database \"example.db\".");
         if (result_set)
         {
-            printf("Database connection memory handle: 0x%x", DB_GetLegacyDBResult(result_set));
+            printf("Result set memory handle: 0x%x", DB_GetLegacyDBResult(result_set));
             DB_FreeResultSet(result_set);
         }
     }
@@ -73,7 +73,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
+Get a valid result set handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
 
 :::
 

@@ -78,7 +78,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Add value from "value" field to the return value variable
                 ret += db_get_field_float(db_result_set, target_field_index);
             }
 
@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از **هندل نامعتبر** غیر از صفر باعث کرش سرورت می‌شه! یه هندل اتصال معتبر به پایگاه داده با استفاده از [db_query](db_query) دریافت کن.
+استفاده از **هندل نامعتبر** غیر از صفر باعث کرش سرورت می‌شه! یه هندل معتبر مجموعه نتایج با استفاده از [db_query](db_query) دریافت کن.
 
 :::
 

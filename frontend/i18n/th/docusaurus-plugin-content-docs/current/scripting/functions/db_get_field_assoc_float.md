@@ -39,7 +39,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
         // Do operations
         do
         {
-            // Add value from "example" field to the return value variable
+            // Add value from "value" field to the return value variable
             ret += db_get_field_assoc_float(db_result_set, "value");
         }
 

@@ -78,7 +78,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Add value from "value" field to the return value variable
                 ret += DB_GetFieldInt(db_result_set, target_field_index);
             }
 
@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از یک handle نامعتبر غیر از صفر سرور شما رو کرش می‌کنه! یک handle اتصال پایگاه داده معتبر رو با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کنید.
+برای دریافت هندل معتبر مجموعه نتایج از [DB_ExecuteQuery](DB_ExecuteQuery) استفاده کنید.
 
 :::
 

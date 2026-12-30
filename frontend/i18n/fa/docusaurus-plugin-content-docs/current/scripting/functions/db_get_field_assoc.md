@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // انجام عملیات ها
         do
         {
-            // اضافه کردن مقدار از فیلد "example" به متغیر مقدار بازگشتی
+            // ذخیره مقدار فیلد "name" در "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -109,7 +109,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره اتصال معتبر پایگاه داده از [db_query](db_query) استفاده کنید.
+استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره معتبر مجموعه نتایج از [db_query](db_query) استفاده کنید.
 
 :::
 

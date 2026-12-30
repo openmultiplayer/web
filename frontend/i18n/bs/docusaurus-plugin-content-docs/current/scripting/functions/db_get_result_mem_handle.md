@@ -1,7 +1,7 @@
 ---
 title: db_get_result_mem_handle
 sidebar_label: db_get_result_mem_handle
-description: Dobiva memorijski upravitelj za vezu SQLite databaze koja je dodijeljena sa s `db_query`.
+description: Dobiva memorijski upravitelj za skup rezultata SQLite upita koji vraća `db_query`.
 tags: ["sqlite"]
 ---
 
@@ -13,7 +13,7 @@ Ova funkcija je dodana u SA-MP 0.3.7 R1 i ne radi u nižim verzijama!
 
 ## Deskripcija
 
-Dobiva **memorijski upravitelj** za vezu SQLite databaze koja je dodijeljena sa s [db_query](db_query).
+Dobiva **memorijski upravitelj** za skup rezultata SQLite upita koji vraća [db_query](db_query).
 
 | Ime             | Deskripcija                                           |
 | --------------- | ----------------------------------------------------- |
@@ -21,7 +21,7 @@ Dobiva **memorijski upravitelj** za vezu SQLite databaze koja je dodijeljena sa 
 
 ## Returns
 
-Vraća memorijski upravitelj konekcije databaze.
+Vraća memorijski upravitelj skupa rezultata.
 
 ## Primjeri
 
@@ -45,7 +45,7 @@ public OnGameModeInit()
         print("Uspješno stvorena veza s bazom podataka \"example.db\".");
         if (result_set)
         {
-            printf("Database connection memory handle: 0x%x", db_get_result_mem_handle(result_set));
+            printf("Result set memory handle: 0x%x", db_get_result_mem_handle(result_set));
             db_free_result(result_set);
         }
     }
@@ -79,7 +79,7 @@ public OnGameModeExit()
 
 :::warning
 
-Upotreba nevaljanog upravitelja databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći identifikator skupa rezultata pomoću [db_query](db_query).
 
 :::
 

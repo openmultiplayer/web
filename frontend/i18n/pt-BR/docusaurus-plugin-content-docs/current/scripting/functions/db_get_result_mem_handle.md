@@ -41,7 +41,7 @@ public OnGameModeInit()
         print("Criou com sucesso uma conexão com o banco de dados \"example.db\".");
         if (result_set)
         {
-            printf("Handle de memória da conexão do banco de dados: 0x%x", db_get_result_mem_handle(result_set));
+            printf("Handle de memória do resultado: 0x%x", db_get_result_mem_handle(result_set));
             db_free_result(result_set);
         }
     }
@@ -75,7 +75,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um handle inválido diferente de zero irá crashar o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero irá crashar o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // Faz operações
         do
         {
-            // Adiciona o valor do campo "example" à variável de valor de retorno
+            // Armazena o conteúdo do campo "name" em "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -109,7 +109,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

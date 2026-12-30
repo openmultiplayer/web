@@ -78,7 +78,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
             // Faz operações
             do
             {
-                // Adiciona o valor do campo "example" à variável de valor de retorno
+                // Adiciona o valor do campo "value" à variável de valor de retorno
                 ret += db_get_field_int(db_result_set, target_field_index);
             }
 
@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **handle inválido** diferente de zero irá crashar o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero irá crashar o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

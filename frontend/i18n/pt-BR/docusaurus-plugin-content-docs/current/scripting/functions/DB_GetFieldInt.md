@@ -78,7 +78,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
             // Faz operações
             do
             {
-                // Adiciona o valor do campo "example" à variável de retorno
+                // Adiciona o valor do campo "value" à variável de retorno
                 ret += DB_GetFieldInt(db_result_set, target_field_index);
             }
 

@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 Returns the number of rows from a [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Name              | Description                                      |
-| ----------------- | ------------------------------------------------ |
-| DBResult:dbresult | The result of [DB_ExecuteQuery](DB_ExecuteQuery) |
+| Name            | Description                                      |
+| --------------- | ------------------------------------------------ |
+| DBResult:result | The result of [DB_ExecuteQuery](DB_ExecuteQuery) |
 
 ## Returns
 
@@ -98,7 +98,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
+Get a valid result set handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
 
 :::
 

@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 Retorna o número de linhas de um resultado de [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Nome              | Descrição                                                  |
-| ----------------- | ---------------------------------------------------------- |
-| DBResult:dbresult | Resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery) |
+| Nome            | Descrição                                                  |
+| --------------- | ---------------------------------------------------------- |
+| DBResult:result | Resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery) |
 
 ## Retorno
 

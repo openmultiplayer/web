@@ -99,7 +99,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用零以外的非法结果集句柄将导致服务器崩溃！请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
+请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
 
 :::
 

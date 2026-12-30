@@ -77,7 +77,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
             // Radi operacije
             do
             {
-                // Dodajte vrijednost iz polja "primjer" u varijablu povratne vrijednosti
+                // Dodajte vrijednost iz polja "value" u varijablu povratne vrijednosti
                 ret += db_get_field_float(db_result_set, target_field_index);
             }
 
@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći identifikator skupa rezultata pomoću [db_query](db_query).
 
 :::
 
@@ -169,6 +169,6 @@ Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš ser
 - [db_get_field_float](db_get_field_float): Dobijte sadržaj polja kao float broj s navedenim imenom iz trenutnog reda rezultata.
 - [db_get_field_assoc_float](db_get_field_assoc_float): Dobij sadržaj polja kao float broj s navedenim imenom polja.
 - [db_get_mem_handle](db_get_mem_handle): Dobij memorijski upravitelj za vezu SQLite databaze koja je otvorena s `db_open`.
-- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za vezu SQLite databaze koja je dodijeljena sa s `db_query`.
+- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za skup rezultata SQLite upita koji vraća `db_query`.
 - [db_debug_openfiles](db_debug_openfiles): Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 - [db_debug_openresults](db_debug_openresults): Dobiva broj rezultata otvorene databaze.

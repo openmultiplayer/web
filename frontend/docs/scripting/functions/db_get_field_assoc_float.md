@@ -45,7 +45,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
         // Do operations
         do
         {
-            // Add value from "example" field to the return value variable
+            // Add value from "value" field to the return value variable
             ret += db_get_field_assoc_float(db_result_set, "value");
         }
 
@@ -116,7 +116,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid result set handle by using [db_query](db_query).
 
 :::
 

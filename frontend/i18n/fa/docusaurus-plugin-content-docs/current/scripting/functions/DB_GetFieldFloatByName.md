@@ -39,7 +39,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
         // Do operations
         do
         {
-            // Add value from "example" field to the return value variable
+            // Add value from "value" field to the return value variable
             ret += DB_GetFieldFloatByName(db_result_set, "value");
         }
 
@@ -110,7 +110,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از هندل نامعتبر غیر از صفر باعث کرش سرورت می‌شه! یه هندل اتصال معتبر به پایگاه داده با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کن.
+برای دریافت هندل معتبر مجموعه نتایج از [DB_ExecuteQuery](DB_ExecuteQuery) استفاده کنید.
 
 :::
 
