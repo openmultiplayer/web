@@ -23,7 +23,7 @@ Remove an attached object from a player.
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strmp(cmdtext, "/remove", true)) // Remove Attached Objects
+    if (!strcmp(cmdtext, "/remove", true)) // Remove Attached Objects
     {
         for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
         {

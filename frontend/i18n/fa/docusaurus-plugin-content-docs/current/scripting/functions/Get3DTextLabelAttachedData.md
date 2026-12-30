@@ -30,7 +30,7 @@ new Text3D:gMyLabel;
 new parentPlayerid;
 new parentVehicleid;
 
-gMyLabel = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, false);
+gMyLabel = Create3DTextLabel("Hello, I am new here!", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
 Attach3DTextLabelToPlayer(gMyLabel, playerid, 0.0, 0.0, 0.7);
 
 Get3DTextLabelAttachedData(gMyLabel, parentPlayerid, parentVehicleid);

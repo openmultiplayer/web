@@ -33,7 +33,7 @@ Możesz używać tej funkcji, aby przyczepiać obiekty do innych obiektów. Obie
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
-AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
+AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
 ## Warto wiedzieć

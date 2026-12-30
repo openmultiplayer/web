@@ -21,7 +21,7 @@ tags: ["gamemode", "server"]
 
 **1** - 函数执行成功
 
-**0** - 函数执行失败（秒数不能小于 1）
+**0** - 函数执行失败（秒数不能小于 0.001）
 
 ## 示例代码
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         }
 
         SetModeRestartTime(5.0);
-        SendClientMessage(playerid, -1, "[SERVER]: 服务器将在5秒后重启。");
+        SendClientMessage(playerid, -1, "[SERVER]: 服务器重启延迟为5秒。");
         return 1;
     }
     return 0;

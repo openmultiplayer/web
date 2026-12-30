@@ -22,7 +22,9 @@ Prikvači [objekat](CreateObject) za [vozilo](CreateVehicle).
 
 ## Returns
 
-Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
+`1` - Funkcija uspješno izvršena.
+
+`0` - Funkcija nije uspjela da se izvrši. Ovo znači da objekat (objectid) ne postoji.
 
 ## Primjeri
 

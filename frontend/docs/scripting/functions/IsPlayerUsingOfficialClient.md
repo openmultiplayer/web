@@ -24,9 +24,9 @@ Returns **1** if the player is using the official client, otherwise **0**.
 ```pawn
 public OnPlayerConnect(playerid)
 {
-    if (IsPlayerUsingOfficialClient(playerid) == 0)
+    if (!IsPlayerUsingOfficialClient(playerid))
     {
-        SendClientMessage(playerid, 0xFF0000FF, "[KICK]: You doesn't seem to be using the official sa-mp client!");
+        SendClientMessage(playerid, 0xFF0000FF, "[KICK]: You don't seem to be using the official sa-mp client!");
         Kick(playerid);
     }
 

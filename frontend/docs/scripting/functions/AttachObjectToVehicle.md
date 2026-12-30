@@ -22,7 +22,9 @@ Attach an [object](CreateObject) to a [vehicle](CreateVehicle).
 
 ## Returns
 
-This function does not return any specific values.
+`true` - The function executed successfully.
+
+`false` - The function failed to execute. This means the object (objectid) does not exist.
 
 ## Examples
 

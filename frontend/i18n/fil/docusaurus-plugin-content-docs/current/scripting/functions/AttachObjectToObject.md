@@ -33,7 +33,7 @@ Maaari mong gamitin ang function na ito upang ilagay ang mga object sa iba pang 
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
-AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
+AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
 ## Mabuting malaman

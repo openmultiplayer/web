@@ -17,7 +17,9 @@ Exibe o cursor e permite ao jogador selecionar um objeto. [OnPlayerSelectObject]
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+`true` - A função foi executada com sucesso.
+
+`false` - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 

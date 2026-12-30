@@ -18,9 +18,9 @@ Permite a um jogador editar um objeto (posição e rotação) usando o mouse em 
 
 ## Retorno
 
-`true` - A função foi executada com sucesso. Sucesso é reportado quando um objeto inexistente é especificado, mas nada acontecerá.
+`true` - A função foi executada com sucesso.
 
-`false` - A função falhou ao executar. O jogador não está conectado.
+`false` - A função falhou ao executar. Jogador ou objeto não válido.
 
 ## Exemplos
 

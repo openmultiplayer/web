@@ -22,7 +22,9 @@ Anexa um [objeto](CreateObject) a um [veículo](CreateVehicle).
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+`true` - A função foi executada com sucesso.
+
+`false` - A função falhou ao executar. Isso significa que o objeto (objectid) não existe.
 
 ## Exemplos
 

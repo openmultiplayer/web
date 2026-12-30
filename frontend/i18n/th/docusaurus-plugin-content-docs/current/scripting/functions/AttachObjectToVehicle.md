@@ -22,7 +22,9 @@ Attach an object to a vehicle.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+`1` - The function executed successfully.
+
+`0` - The function failed to execute. This means the object (objectid) does not exist.
 
 ## ตัวอย่าง
 

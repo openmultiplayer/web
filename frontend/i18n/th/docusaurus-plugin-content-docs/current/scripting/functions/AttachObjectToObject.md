@@ -39,7 +39,7 @@ You can use this function to attach objects to other objects. The objects will f
 new objectid = CreateObject(...);
 new attachtoid = CreateObject(...);
 
-AttachObjectToObject(objectid, attachtoid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
+AttachObjectToObject(objectid, attachtoid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
 ## ควรรู้

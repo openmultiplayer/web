@@ -24,7 +24,7 @@ tags: ["player"]
 ```pawn
 public OnPlayerConnect(playerid)
 {
-    if (IsPlayerUsingOfficialClient(playerid) == 0)
+    if (!IsPlayerUsingOfficialClient(playerid))
     {
         SendClientMessage(playerid, 0xFF0000FF, "[踢出]: 检测到你未使用官方SA-MP客户端！");
         Kick(playerid);

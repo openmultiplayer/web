@@ -21,7 +21,7 @@ Sets the delay between loading main scripts, in seconds.
 
 **1** - Function executed successfully.
 
-**0** - Function failed to execute. This means that the specified seconds should not be less than 1.
+**0** - Function failed to execute. This means that the specified seconds should not be less than 0.001.
 
 ## Examples
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         }
 
         SetModeRestartTime(5.0);
-        SendClientMessage(playerid, -1, "[SERVER]: The server will restart in 5 seconds.");
+        SendClientMessage(playerid, -1, "[SERVER]: The server restart delay is 5 seconds.");
         return 1;
     }
     return 0;

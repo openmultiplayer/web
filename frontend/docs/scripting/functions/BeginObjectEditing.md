@@ -18,9 +18,9 @@ Allows a player to edit an object (position and rotation) using their mouse on a
 
 ## Returns
 
-`true` - The function executed successfully. Success is reported when a non-existent object is specified, but nothing will happen.
+`true` - The function executed successfully.
 
-`false` - The function failed to execute. The player is not connected.
+`false` - The function failed to execute. Player or object not valid.
 
 ## Examples
 

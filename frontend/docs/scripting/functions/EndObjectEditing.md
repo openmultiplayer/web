@@ -17,7 +17,9 @@ Cancel object edition mode for a player
 
 ## Returns
 
-This function does not return any specific values.
+`true` - The function executed successfully.
+
+`false` - The function failed to execute. The player is not connected.
 
 ## Examples
 

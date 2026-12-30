@@ -12,11 +12,11 @@ tags: ["3dtextlabel"]
 
 Obtém o texto do rótulo de texto 3D.
 
-| Nome | Descrição |
-| ------------- | ----------------------------------------------------------- |
+| Nome          | Descrição                                                     |
+| ------------- | ------------------------------------------------------------- |
 | Text3D:textid | O ID do rótulo de texto 3D do qual obter o texto.             |
-| const text[] | Uma matriz na qual armazenar o texto, passado por referência. |
-| len | O comprimento do texto que deve ser armazenado.               |
+| text[]        | Uma matriz na qual armazenar o texto, passado por referência. |
+| len           | O comprimento do texto que deve ser armazenado.               |
 
 ## Retornos
 
