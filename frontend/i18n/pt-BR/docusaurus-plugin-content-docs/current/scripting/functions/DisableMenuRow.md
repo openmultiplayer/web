@@ -9,10 +9,10 @@ tags: ["menu"]
 
 Desativa uma linha específica num menu **para todos os jogadores**. A linha ficará acinzentada e não poderá ser selecionada.
 
-| Parâmetro   | Descrição                                                                                                |
-| ----------- | -------------------------------------------------------------------------------------------------------- |
-| Menu:menuid | O ID do menu onde a linha será desativada. Deve ser válido, pois IDs inválidos causam crash no servidor. |
-| row         | O ID da linha a ser desativada (começando em 0).                                                         |
+| Parâmetro   | Descrição                                        |
+| ----------- | ------------------------------------------------ |
+| Menu:menuid | O ID do menu onde a linha será desativada.       |
+| row         | O ID da linha a ser desativada (começando em 0). |
 
 ## Retornos
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         DisableMenuRow(WeaponMenu, 2); // Desativa a linha "Minigun"
         return 1;
     }
-    return 1;
+    return 0;
 }
 ```
 

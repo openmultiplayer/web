@@ -1,18 +1,18 @@
 ---
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
-description: 调整文本框颜色（仅在TextDrawUseBox的'use'参数为1时生效）。
+description: 调整文本框颜色。
 tags: ["textdraw"]
 ---
 
 ## 描述
 
-调整文本框颜色（仅在 [TextDrawUseBox](TextDrawUseBox) 的'use'参数为'true'时生效）。
+调整文本框颜色（仅在 [TextDrawUseBox](TextDrawUseBox) 的'enableBox'参数为'true'时生效）。
 
 | 参数        | 说明                                                                                                            |
 | ----------- | --------------------------------------------------------------------------------------------------------------- |
 | Text:textid | 需要修改的文本绘图                                                                                              |
-| boxColour   | 颜色值。透明度由颜色的 alpha 通道决定（例如 0x000000FF 表示完全不透明的黑色，而 0x000000AA 表示半透明的黑色）。 |
+| boxColor    | 颜色值。透明度由颜色的 alpha 通道决定（例如 0x000000FF 表示完全不透明的黑色，而 0x000000AA 表示半透明的黑色）。 |
 
 ## 返回值
 

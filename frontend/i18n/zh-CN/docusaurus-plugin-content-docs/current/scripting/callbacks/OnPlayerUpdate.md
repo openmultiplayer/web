@@ -81,6 +81,7 @@ public OnPlayerUpdate(playerid)
 
         SetPVarFloat(playerid, "faPlayerHealth", fHealth);
     }
+    return 1; // 允许更新同步给其他玩家
 }
 ```
 

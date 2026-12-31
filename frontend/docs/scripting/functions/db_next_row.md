@@ -21,7 +21,7 @@ The function moves to the next row of the result set allocated with [db_query](d
 
 ## Returns
 
-Returns 1 if result set handle is valid and the last row is not reached yet, otherwise 0.
+Returns **1** if result set handle is valid and the last row is not reached yet, otherwise **0**.
 
 ## Examples
 
@@ -33,7 +33,7 @@ Returns 1 if result set handle is valid and the last row is not reached yet, oth
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -44,7 +44,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // Do operations
         do
         {
-            // Add value from "example" field to the return value variable
+            // Read the "name" field into "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -112,7 +112,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid result set handle by using [db_query](db_query).
 
 :::
 

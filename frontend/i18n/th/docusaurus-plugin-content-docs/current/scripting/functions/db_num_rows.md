@@ -7,11 +7,11 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Returns the number of rows from a db_query.
+Returns the number of rows from a [db_query](db_query).
 
-| Name              | Description            |
-| ----------------- | ---------------------- |
-| DBResult:dbresult | The result of db_query |
+| Name              | Description                        |
+| ----------------- | ---------------------------------- |
+| DBResult:dbresult | The result of [db_query](db_query) |
 
 ## ส่งคืน
 
@@ -34,6 +34,7 @@ GetNameBySpawnID(spawn_id)
 
     // Selects the player name by using "spawn_id"
     db_result = db_query(db_handle, query);
+    if (!db_result) return p_name;
 
     // If there is any valid entry
     if (db_num_rows(db_result))
@@ -54,7 +55,7 @@ GetNameBySpawnID(spawn_id)
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_query](db_query). But it's protected against _NULL_ references.
 
 :::
 

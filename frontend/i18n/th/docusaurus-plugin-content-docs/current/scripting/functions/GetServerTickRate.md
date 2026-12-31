@@ -9,8 +9,9 @@ tags: ["server", "network monitoring"]
 
 Gets the tick rate (like FPS) of the server.
 
-| Name | Description |
-| ---- | ----------- |
+## ส่งคืน
+
+The server tick rate (per second). Returns 0 when the server is just started.
 
 ## ตัวอย่าง
 

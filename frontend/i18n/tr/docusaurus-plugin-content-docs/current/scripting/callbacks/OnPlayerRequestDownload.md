@@ -19,9 +19,9 @@ Fonksiyon, bir oyuncu özel model indirmeleri istediğinde çağrılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
-0 - İndirme isteği reddedildi.
+**0** - İndirme isteği reddedildi.
 
-1 - İndirme isteği kabul edildi.
+**1** - İndirme isteği kabul edildi.
 
 ## Örnek
 

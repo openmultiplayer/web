@@ -13,11 +13,11 @@ This function was added in SA-MP 0.3.7 R1 and will not work in earlier versions!
 
 ## คำอธิบาย
 
-Get **memory handle** for an SQLite query that was executed with db_query.
+Get **memory handle** for an SQLite query that was executed with [db_query](db_query).
 
-| Name            | Description                                    |
-| --------------- | ---------------------------------------------- |
-| DBResult:result | The index of the query (returned by db_query). |
+| Name            | Description                                                |
+| --------------- | ---------------------------------------------------------- |
+| DBResult:result | The index of the query (returned by [db_query](db_query)). |
 
 ## ส่งคืน
 
@@ -41,11 +41,11 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Successfully created a connection to the database
-        new DBResult:result_set = db_query("SELECT * FROM `examples`");
+        new DBResult:result_set = db_query(gDBConnectionHandle, "SELECT * FROM `examples`");
         print("Successfully created a connection to database \"example.db\".");
         if (result_set)
         {
-            printf("Database connection memory handle: 0x%x", db_get_result_mem_handle(result_set));
+            printf("Result set memory handle: 0x%x", db_get_result_mem_handle(result_set));
             db_free_result(result_set);
         }
     }
@@ -79,7 +79,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a **valid handle** by using [db_query](db_query).
 
 :::
 

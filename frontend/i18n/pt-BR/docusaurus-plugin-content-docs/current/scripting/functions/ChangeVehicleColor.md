@@ -9,11 +9,11 @@ tags: ["vehicle"]
 
 Altere a cor primária e secundária de um veículo.
 
-| Nome                                  | Descrição                                    |
-| ------------------------------------- | -------------------------------------------- |
-| vehicleid                             | O ID do veículo cujas cores serão alteradas. |
-| [color1](../resources/vehiclecolorid) | O ID da nova cor primária do veículo.        |
-| [color2](../resources/vehiclecolorid) | O ID da nova cor secundária do veículo.      |
+| Nome      | Descrição                                                              |
+| --------- | ---------------------------------------------------------------------- |
+| vehicleid | O ID do veículo cujas cores serão alteradas.                           |
+| color1    | O novo [ID da cor](../resources/vehiclecolorid) primária do veículo.   |
+| color2    | O novo [ID da cor](../resources/vehiclecolorid) secundária do veículo. |
 
 ## Retorno
 
@@ -42,6 +42,7 @@ Alguns veículos apenas possuem uma cor primária e outros não podem ter a cor 
 
 ## Funções Relacionadas
 
+- [GetVehicleColours](GetVehicleColours): Obtém as cores do veículo.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Mude o paintjob de um veículo.
 
 ## Callbacks Relacionadas

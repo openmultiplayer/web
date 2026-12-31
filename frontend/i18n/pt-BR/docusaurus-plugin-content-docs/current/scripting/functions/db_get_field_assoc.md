@@ -18,7 +18,7 @@ Obtém o conteúdo do campo com nome especificado.
 
 ## Retorno
 
-Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário 0.
+Retorna **1** se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário **0**.
 
 ## Exemplos
 
@@ -30,7 +30,7 @@ Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disp
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)
@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // Faz operações
         do
         {
-            // Adiciona o valor do campo "example" à variável de valor de retorno
+            // Armazena o conteúdo do campo "name" em "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -109,7 +109,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

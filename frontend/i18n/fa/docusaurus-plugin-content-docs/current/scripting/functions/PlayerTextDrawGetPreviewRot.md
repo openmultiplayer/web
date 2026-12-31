@@ -20,6 +20,10 @@ tags: ["player", "textdraw", "playertextdraw"]
 | &Float:rotationZ  | متغیر float برای ذخیره rotationZ coordinate، که به صورت reference پاس داده میشه. |
 | &Float:zoom       | متغیر float برای ذخیره zoom value، که به صورت reference پاس داده میشه.           |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
 ```pawn
@@ -29,7 +33,7 @@ public OnPlayerConnect(playerid)
 {
     gMyTextdraw[playerid] = CreatePlayerTextDraw(playerid, 320.0, 240.0, "_");
     PlayerTextDrawFont(playerid, gMyTextdraw[playerid], TEXT_DRAW_FONT_MODEL_PREVIEW);
-    PlayerTextDrawUseBox(playerid, gMyTextdraw[playerid], 1);
+    PlayerTextDrawUseBox(playerid, gMyTextdraw[playerid], true);
     PlayerTextDrawBoxColor(playerid, gMyTextdraw[playerid], 0x000000FF);
     PlayerTextDrawTextSize(playerid, gMyTextdraw[playerid], 40.0, 40.0);
     PlayerTextDrawSetPreviewModel(playerid, gMyTextdraw[playerid], 411);

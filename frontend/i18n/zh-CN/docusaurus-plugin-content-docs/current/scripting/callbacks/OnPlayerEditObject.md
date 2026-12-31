@@ -101,6 +101,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 - [DestroyObject](../functions/DestroyObject): 销毁物体
 - [MoveObject](../functions/MoveObject): 移动物体
 - [EditObject](../functions/EditObject): 编辑物体
+- [EditPlayerObject](../functions/EditPlayerObject): 编辑玩家物体
 
 ## 相关资源
 

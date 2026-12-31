@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-Você pode mover a câmera enquanto edita pressionando e segurando a barra de espaço (ou W no veículo) e movendo o mouse.
+Você pode mover a câmera enquanto edita pressionando e segurando a **barra de espaço** (ou **W** no veículo) e movendo o mouse.
 
 :::
 
@@ -60,3 +60,9 @@ Você pode mover a câmera enquanto edita pressionando e segurando a barra de es
 - [EditAttachedObject](EditAttachedObject): Edita um objeto anexado.
 - [BeginObjectSelecting](BeginObjectSelecting): Seleciona um objeto.
 - [EndObjectEditing](EndObjectEditing): Cancela a edição de um objeto.
+- [BeginObjectEditing](BeginObjectEditing): Edita um objeto.
+
+## Callbacks Relacionadas
+
+- [OnPlayerEditObject](../callbacks/OnPlayerEditObject): Chamado quando o jogador termina de editar um objeto
+- [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject): Chamado quando o jogador seleciona um objeto

@@ -13,9 +13,9 @@ Armas podem ser usadas em interiores?
 
 ## Retorno
 
-true: Permitido.
+**true**: Permitido.
 
-false: Não permitido.
+**false**: Não permitido.
 
 ## Exemplos
 

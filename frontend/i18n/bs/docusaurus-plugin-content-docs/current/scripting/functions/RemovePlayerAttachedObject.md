@@ -16,14 +16,14 @@ Ukloni prikvačeni objekat sa igrača.
 
 ## Returns
 
-1 uspješno, 0 pri grešci.
+**1** uspješno, **0** pri grešci.
 
 ## Primjeri
 
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strmp(cmdtext, "/remao", true)) // Ukloni prikvačene objekte
+    if (!strcmp(cmdtext, "/remao", true)) // Ukloni prikvačene objekte
     {
         for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
         {

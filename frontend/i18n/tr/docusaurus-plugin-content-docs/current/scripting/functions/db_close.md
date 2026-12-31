@@ -11,13 +11,13 @@ Daha önceden [db_open](db_open) fonksiyonu ile açılmış olan veritabanı ba�
 
 | İsim  | Açıklama                                                                          |
 | ----- | --------------------------------------------------------------------------------- |
-| DB:db | Kapatılacak veritabanı bağlantısı adı. ([db_open](db_open)'dan geri döndürülür.). |
+| DB:db | Kapatılacak veritabanı bağlantı indeksi ([db_open](db_open)'dan geri döndürülür). |
 
 ## Çalışınca Vereceği Sonuçlar
 
 **1**: Fonksiyon başarılı bir şekilde gerçekleştirildi.
 
-**0**: Fonksiyon gerçekleştirilemedi. Bu, veritabanı bağlantı adı geçersiz anlamına gelebilir.
+**0**: Fonksiyon gerçekleştirilemedi. Bu, veritabanı bağlantı indeksinin geçersiz olduğu anlamına gelebilir.
 
 ## Örnekler
 

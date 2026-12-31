@@ -13,9 +13,9 @@ As animações ausentes em algumas versões estão habilitadas?
 
 ## Retorno
 
-true: Habilitado.
+**true**: Habilitado.
 
-false: Desabilitado.
+**false**: Desabilitado.
 
 ## Exemplos
 

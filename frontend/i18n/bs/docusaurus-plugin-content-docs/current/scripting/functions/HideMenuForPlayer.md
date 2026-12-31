@@ -35,7 +35,7 @@ if (strcmp(cmdtext, "/menuhide", true) == 0)
 
 :::warning
 
-Ruši/crasha i server i igrača ako je dat nevažeći ID menija.
+Ruši/crasha i server i igrača ako je dat nevažeći ID menija. (Ispravljeno u open.mp)
 
 :::
 

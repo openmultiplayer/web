@@ -19,9 +19,9 @@ Deze callback wordt aangeroepen wanneer een speler vraagt om aangepaste modellen
 
 ## Returns
 
-0 - Weiger de downloadaanvraag
+**0** - Weiger de downloadaanvraag
 
-1 - Accepteer de downloadaanvraag
+**1** - Accepteer de downloadaanvraag
 
 ## Voorbeelden
 

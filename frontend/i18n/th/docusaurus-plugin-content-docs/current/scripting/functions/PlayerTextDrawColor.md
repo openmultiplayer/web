@@ -26,7 +26,7 @@ new PlayerText:pTextdraw[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
 {
-    pTextdraw[playerid] = CreatePlayerTextDraw(playerid, x, y, "...");
+    pTextdraw[playerid] = CreatePlayerTextDraw(playerid, 320.0, 240.0, "...");
     PlayerTextDrawColor(playerid, pTextdraw[playerid], 0xFF0000FF); // Red text
     PlayerTextDrawShow(playerid, pTextdraw[playerid]);
     return 1;

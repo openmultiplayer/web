@@ -16,14 +16,14 @@ Remove an attached object from a player.
 
 ## ส่งคืน
 
-1 on success, 0 on failure.
+**1** on success, **0** on failure.
 
 ## ตัวอย่าง
 
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strmp(cmdtext, "/remao", true)) // Remove Attached Objects
+    if (!strcmp(cmdtext, "/remao", true)) // Remove Attached Objects
     {
         for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
         {

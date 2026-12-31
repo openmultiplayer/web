@@ -33,13 +33,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (npcid == INVALID_NPC_ID)
             return SendClientMessage(playerid, 0xFF0000FF, "You are not debugging a NPC.");
 
-        new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
-
-        if (NPC_IsValidPath(PlayerPatrolPath[playerid]))
+        if (NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK))
         {
-            NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK);
+            new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
             SendClientMessage(playerid, 0x00FF00FF, "NPC %d started patrol route with %d points", npcid, count);
 
+            StopPlayerPatrolTimer(playerid);
             PlayerPatrolTimer[playerid] = SetTimerEx("CheckPathProgress", 2000, true, "i", playerid);
         }
         else

@@ -10,8 +10,8 @@ tags: ["sqlite"]
 این فانکشن تعداد فیلدهای مجموعه نتایج مشخص شده که با [DB_ExecuteQuery](DB_ExecuteQuery) تخصیص یافته رو دریافت می‌کنه.
 
 | نام               | توضیحات                                   |
-| ----------------- | ----------------------------------------- |
-| DBResult:dbresult | نتیجه [DB_ExecuteQuery](DB_ExecuteQuery). |
+| --------------- | ----------------------------------------- |
+| DBResult:result | نتیجه [DB_ExecuteQuery](DB_ExecuteQuery). |
 
 ## مقدار بازگشتی
 
@@ -63,7 +63,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
     new Float:ret;
 
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -77,7 +77,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Add value from "value" field to the return value variable
                 ret += DB_GetFieldFloat(db_result_set, target_field_index);
             }
 
@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از هندل نامعتبر غیر از صفر باعث کرش سرورت می‌شه! یه هندل اتصال معتبر به پایگاه داده با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کن.
+برای دریافت هندل معتبر مجموعه نتایج از [DB_ExecuteQuery](DB_ExecuteQuery) استفاده کنید.
 
 :::
 

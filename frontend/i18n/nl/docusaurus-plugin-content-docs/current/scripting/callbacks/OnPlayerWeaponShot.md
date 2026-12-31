@@ -21,9 +21,9 @@ Deze callback wordt aangeroepen wanneer een speler een wapen afvuurt. Alleen fir
 
 ## Returns
 
-0 - Voorkom dat de kogel schade veroorzaakt.
+**0** - Voorkom dat de kogel schade veroorzaakt.
 
-1 - Sta toe dat de kogel schade veroorzaakt.
+**1** - Sta toe dat de kogel schade veroorzaakt.
 
 Wordt altijd als eerste aangeroepen in filterscripts; return 0 blokkeert ook andere scripts.
 

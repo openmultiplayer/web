@@ -16,7 +16,7 @@ This callback is called when a player clicks on a textdraw or cancels the select
 
 ## ส่งคืน
 
-It is always called first in filterscripts so returning 1 there also blocks other scripts from seeing it.
+It is always called first in filterscripts so returning **1** there also blocks other scripts from seeing it.
 
 ## ตัวอย่าง
 
@@ -32,9 +32,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

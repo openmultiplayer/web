@@ -11,10 +11,6 @@ tags: ["vehicle"]
 
 Get random colour indexes that are valid for the given vehicle model.
 
-## Returns
-
-This function always returns **true**.
-
 ## Parameters
 
 | Name         | Description                                                          |
@@ -24,6 +20,10 @@ This function always returns **true**.
 | &colour2     | A variable in which to store the colour2 value, passed by reference. |
 | &colour3 = 0 | A variable in which to store the colour3 value, passed by reference. |
 | &colour4 = 0 | A variable in which to store the colour4 value, passed by reference. |
+
+## Returns
+
+This function always returns **true**.
 
 ## Examples
 

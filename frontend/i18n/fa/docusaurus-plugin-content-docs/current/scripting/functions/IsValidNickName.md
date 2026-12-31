@@ -17,7 +17,7 @@ tags: ["player", "name", "validation"]
 
 ## مقادیر برگشتی
 
-true برمی‌گردونه اگه nick name معتبر باشه، وگرنه false.
+**true** برمی‌گردونه اگه nick name معتبر باشه، وگرنه **false**.
 
 ## مثال‌ها
 

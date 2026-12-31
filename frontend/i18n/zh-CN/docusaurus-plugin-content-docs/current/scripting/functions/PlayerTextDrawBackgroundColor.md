@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | ----------------------------------------- |
 | playerid          | 要设置背景颜色的玩家文本绘图所属玩家的 ID |
 | PlayerText:textid | 要设置背景颜色的玩家文本绘图的 ID         |
-| backgroundColour  | 需要设置的背景颜色数值                    |
+| backgroundColor   | 需要设置的背景颜色数值                    |
 
 ## 返回值
 
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-如果使用 [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) 且尺寸大于 0，轮廓颜色会与 PlayerTextDrawBackgroundColour 中使用的颜色一致。修改颜色值似乎会改变 [PlayerTextDrawColour](PlayerTextDrawColour) 中使用的颜色。
+如果使用 [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) 且尺寸大于 0，轮廓颜色会与 PlayerTextDrawBackgroundColor 中使用的颜色一致。修改颜色值似乎会改变 [PlayerTextDrawColor](PlayerTextDrawColor) 中使用的颜色。
 
 :::
 

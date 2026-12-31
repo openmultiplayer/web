@@ -9,11 +9,11 @@ tags: ["vehicle"]
 
 Aracın birincil ve ikincil rengini değiştirme.
 
-| Parametre | Açıklama                         |
-| --------- | -------------------------------- |
-| vehicleid | Rengi değişecek aracın ID'si.    |
-| color1    | Değişecek birincil rengin ID'si. |
-| color2    | Değişecek ikincil rengin ID'si.  |
+| Parametre | Açıklama                                                        |
+| --------- | --------------------------------------------------------------- |
+| vehicleid | Rengi değişecek aracın ID'si.                                   |
+| color1    | Değişecek birincil [rengin ID'si](../resources/vehiclecolorid). |
+| color2    | Değişecek ikincil [rengin ID'si](../resources/vehiclecolorid).  |
 
 ## Çalşınca Vereceği Sonuçlar
 
@@ -42,6 +42,7 @@ Bazı araçlar tek renge sahiptir bu yüzden ikincil rengi olmadığı için de�
 
 ## Bağlantılı Fonksiyonlar
 
+- [GetVehicleColours](GetVehicleColours): Aracın renklerini alır.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Aracın kaplamasını değiştirme.
 
 ## Bağlantılı Geri Çağırmalar

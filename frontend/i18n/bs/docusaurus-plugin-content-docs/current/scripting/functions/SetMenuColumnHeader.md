@@ -38,7 +38,7 @@ AddMenuItem(gTestMenu, 1, "Row2 Item1");
 
 :::warning
 
-- Crashuje kada se proslijedi nevažeći ID menija.
+- Crashuje kada se proslijedi nevažeći ID menija. (Ispravljeno u open.mp)
 - Imajte na umu da pomoću AddMenuItem možete dodati samo 12 predmeta/stavki. 13. objekt menija zamijenio bi zaglavlje stupca koje je pravilno postavljeno ovom funkcijom.
 
 :::

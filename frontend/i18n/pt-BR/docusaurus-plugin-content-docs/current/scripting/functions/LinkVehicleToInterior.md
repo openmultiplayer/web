@@ -10,9 +10,9 @@ tags: ["vehicle"]
 
 Vincula um veículo a um interior. Os veículos só podem ser vistos pelos jogadores no mesmo interior ([SetPlayerInterior](SetPlayerInterior)).
 
-| Nome | Descrição |
-| ---------- | ---------------------------------------------------------- |
-| vehicleid | O ID do veículo para vincular a um interior.              |
+| Nome       | Descrição                                                        |
+| ---------- | ---------------------------------------------------------------- |
+| vehicleid  | O ID do veículo para vincular a um interior.                     |
 | interiorid | O [ID do interior](../resources/interiorids) ao qual vinculá-lo. |
 
 ## Retornos

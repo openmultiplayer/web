@@ -9,6 +9,10 @@ tags: ["server", "network monitoring"]
 
 Obtém a taxa de ticks (como FPS) do servidor.
 
+## Retornos
+
+O número de ticks do servidor por segundo. Retorna **0** logo após a inicialização do servidor.
+
 ## Exemplos
 
 ```pawn

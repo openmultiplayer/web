@@ -16,7 +16,7 @@ Cette callback est appelée quand un joueur clique sur un textdraw ou le quitte 
 
 ## Valeur de retour
 
-La callback est toujours appelée en premier dans les filterscripts, donc return 1, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
+La callback est toujours appelée en premier dans les filterscripts, donc return **1**, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
 
 ## Exemple
 
@@ -32,9 +32,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

@@ -14,7 +14,7 @@ Gets the 3D text label text.
 | Name          | Description                                                 |
 | ------------- | ----------------------------------------------------------- |
 | Text3D:textid | The ID of the 3D text label to get the text of.             |
-| const text[]  | An array into which to store the text, passed by reference. |
+| text[]        | An array into which to store the text, passed by reference. |
 | len           | The length of the text that should be stored.               |
 
 ## Returns

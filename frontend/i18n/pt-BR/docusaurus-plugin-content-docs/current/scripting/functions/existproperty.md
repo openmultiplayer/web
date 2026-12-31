@@ -18,7 +18,7 @@ Verifique se existe uma propriedade.
 
 ## Retornos
 
-True se a propriedade existir e false caso contrário.
+**true** se a propriedade existir e **false** caso contrário.
 
 ## Exemplos
 

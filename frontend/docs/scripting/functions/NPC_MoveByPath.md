@@ -15,8 +15,8 @@ Makes an NPC follow a predefined path with various movement options.
 | --------------- | -------------------------------------------------- |
 | npcid           | The ID of the NPC                                  |
 | pathid          | The ID of the path to follow                       |
-| moveType        | The movement type (default: NPC_MOVE_TYPE_JOG)     |
-| Float:moveSpeed | Movement speed (default: NPC_MOVE_SPEED_AUTO)      |
+| moveType        | The movement type (default: `NPC_MOVE_TYPE_AUTO`)  |
+| Float:moveSpeed | Movement speed (default: `NPC_MOVE_SPEED_AUTO`)    |
 | bool:reversed   | Whether to follow path in reverse (default: false) |
 
 ## Returns
@@ -34,11 +34,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (npcid == INVALID_NPC_ID)
             return SendClientMessage(playerid, 0xFF0000FF, "You are not debugging a NPC.");
 
-        new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
-
-        if (NPC_IsValidPath(PlayerPatrolPath[playerid]))
+        if (NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK))
         {
-            NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK);
+            new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
             SendClientMessage(playerid, 0x00FF00FF, "NPC %d started patrol route with %d points", npcid, count);
 
             StopPlayerPatrolTimer(playerid);

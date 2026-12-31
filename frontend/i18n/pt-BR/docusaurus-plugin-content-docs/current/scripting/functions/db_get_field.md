@@ -18,7 +18,7 @@ Obtém o conteúdo de um campo de [db_query](db_query).
 
 ## Retorno
 
-Retorna 1 se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário 0.
+Retorna **1** se o handle do conjunto de resultados é válido e a coluna está disponível, caso contrário **0**.
 
 ## Exemplo
 
@@ -63,7 +63,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)
@@ -80,7 +80,7 @@ Examples_ListNames(DB:dbConnectionHandle)
             // Faz operações
             do
             {
-                // Adiciona o valor do campo "example" à variável de valor de retorno
+                // Armazena o conteúdo do campo "name" em "result"
                 db_get_field(db_result_set, target_field_index, result, sizeof result);
             }
 
@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

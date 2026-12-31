@@ -23,9 +23,9 @@ Retorna todas as informações sobre o estilo de texto do jogo determinado.
 
 ## Retornos
 
-true – A função foi executada com sucesso.
+**true** – A função foi executada com sucesso.
 
-false - Falha na execução da função. Isto significa que o jogador especificado não existe ou o estilo é inválido.
+**false** - Falha na execução da função. Isto significa que o jogador especificado não existe ou o estilo é inválido.
 
 ## Exemplos
 

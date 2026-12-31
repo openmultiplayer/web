@@ -40,4 +40,5 @@ else
 
 - [SetVehicleParamsSirenState](SetVehicleParamsSirenState): 设置载具警报器状态
 - [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): 切换载具警报器状态
-- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): 检测载具警报器是否启用
+- [GetVehicleSirenState](GetVehicleSirenState): 获取载具的警报器状态
+- [GetPlayerSirenState](GetPlayerSirenState): 获取玩家载具警报器状态

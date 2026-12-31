@@ -15,7 +15,7 @@ Libera a memória do resultado alocada de [db_query](db_query).
 
 ## Retorno
 
-Retorna 1 se o handle do conjunto de resultados é válido, caso contrário 0.
+Retorna **1** se o handle do conjunto de resultados é válido, caso contrário **0**.
 
 ## Exemplos
 

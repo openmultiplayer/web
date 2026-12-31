@@ -9,8 +9,17 @@ tags: ["sqlite"]
 
 A função obtém o número de conexões de banco de dados abertas para fins de depuração.
 
-| Nome | Descrição |
-| ---- | --------- |
+A função não tem parâmetros.
+
+## Retorno
+
+O número de conexões abertas com o banco de dados.
+
+## Exemplos
+
+```pawn
+printf("Contagem de conexões do banco de dados: %d", db_debug_openfiles());
+```
 
 ## Funções Relacionadas
 

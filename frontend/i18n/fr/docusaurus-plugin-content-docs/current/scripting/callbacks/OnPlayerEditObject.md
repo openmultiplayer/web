@@ -91,6 +91,7 @@ Lorsque vous utilisez `EDIT_RESPONSE_UPDATE`, sachez que la callback ne sera pas
 ## Fonctions connexes
 
 - [EditObject](../functions/EditObject): Édite un objet.
+- [EditPlayerObject](../functions/EditPlayerObject): Édite un objet du joueur.
 - [CreateObject](../functions/CreateObject): Créer un objet.
 - [DestroyObject](../functions/DestroyObject): Détruit un objet.
 - [MoveObject](../functions/MoveObject): Déplace un objet.

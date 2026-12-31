@@ -9,6 +9,10 @@ tags: ["server", "network monitoring"]
 
 Dobiva brzinu označavanja (poput FPS-a) servera.
 
+## Returns
+
+Broj otkucaja servera u sekundi. Vraća **0** odmah nakon pokretanja servera.
+
 ## Primjeri
 
 ```pawn

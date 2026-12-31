@@ -16,7 +16,7 @@ This callback is called when a player clicks on a player-textdraw. It is not cal
 
 ## ส่งคืน
 
-It is always called first in filterscripts so returning 1 there also blocks other scripts from seeing it.
+It is always called first in filterscripts so returning **1** there also blocks other scripts from seeing it.
 
 ## ตัวอย่าง
 
@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Make it selectable
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Show it to the player
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

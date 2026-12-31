@@ -21,9 +21,9 @@ Essa callback é executada todas as vezes que o player realiza um disparo com um
 
 ## Retornos
 
-0 - Previne a bala de causar danos ao acertar.
+**0** - Previne a bala de causar danos ao acertar.
 
-1 - Permite a bala causar danos ao acertar.
+**1** - Permite a bala causar danos ao acertar.
 
 Sempre executada primeiro em filterscripts, retorne 0 para bloquear que outros filterscripts a vejam.
 

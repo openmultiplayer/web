@@ -16,7 +16,7 @@ Ang callback na ito ay natatawag kapag ang player ay pumindot sa isang textdraw 
 
 ## Returns
 
-Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay ibloblock nito ang ibang script mula sa pagtingin dito.
+Lagi itong natatawag una sa mga filterscript kaya kapag nag return **1** ay ibloblock nito ang ibang script mula sa pagtingin dito.
 
 ## Mga Halimbawa
 
@@ -33,9 +33,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

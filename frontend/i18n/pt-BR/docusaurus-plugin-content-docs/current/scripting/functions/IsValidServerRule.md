@@ -18,7 +18,7 @@ Verifica se a regra do servidor fornecida é válida.
 
 ## Retornos
 
-Retorna true se a regra do servidor for válida, caso contrário, false.
+Retorna **true** se a regra do servidor for válida, caso contrário, **false**.
 
 ## Exemplos
 

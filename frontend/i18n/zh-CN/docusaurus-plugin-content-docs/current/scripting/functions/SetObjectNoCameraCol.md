@@ -2,7 +2,7 @@
 title: SetObjectNoCameraCol
 sidebar_label: SetObjectNoCameraCol
 description: 禁用玩家视角与指定物体的碰撞检测。
-tags: ["camera"]
+tags: ["object", "camera"]
 ---
 
 <VersionWarn version='SA-MP 0.3.7' />
@@ -17,9 +17,9 @@ tags: ["camera"]
 
 ## 返回值
 
-**1** - 函数执行成功
+`1` - 函数执行成功
 
-**0** - 函数执行失败（指定的物体不存在）
+`0` - 函数执行失败（指定的物体不存在）
 
 ## 示例代码
 

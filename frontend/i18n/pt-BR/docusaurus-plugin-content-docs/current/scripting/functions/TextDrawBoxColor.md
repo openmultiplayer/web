@@ -1,19 +1,19 @@
 ---
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
-description: "Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'use' de TextDrawUseBox for 1)."
+description: "Ajusta a cor da caixa de texto."
 tags: ["textdraw"]
 ---
 
 
 ## Descrição
 
-Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'use' de [TextDrawUseBox](TextDrawUseBox) for 'true').
+Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'enableBox' de [TextDrawUseBox](TextDrawUseBox) for 'true').
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Text:textid | O TextDraw para mudar |
-| boxColour | A cor. A opacidade é definida pela intensidade alfa da cor (por exemplo, a cor 0x000000FF tem uma opacidade de caixa preta sólida, enquanto 0x000000AA tem uma opacidade de caixa preta semitransparente). |
+| Nome        | Descrição                                                                                                                                                                                                  |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Text:textid | O TextDraw para mudar                                                                                                                                                                                      |
+| boxColor    | A cor. A opacidade é definida pela intensidade alfa da cor (por exemplo, a cor 0x000000FF tem uma opacidade de caixa preta sólida, enquanto 0x000000AA tem uma opacidade de caixa preta semitransparente). |
 
 ## Retornos
 

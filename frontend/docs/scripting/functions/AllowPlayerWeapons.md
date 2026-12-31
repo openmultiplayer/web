@@ -18,7 +18,7 @@ Enable/Disable weapons for a player.
 
 ## Returns
 
-This function always returns true.
+Returns **true** if the player is connected, otherwise **false**.
 
 ## Examples
 

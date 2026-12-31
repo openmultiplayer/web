@@ -18,7 +18,7 @@ Remova a regra do servidor.
 
 ## Retornos
 
-Retorna true se a função foi executada com sucesso, caso contrário, false.
+Retorna **true** se a função foi executada com sucesso, caso contrário, **false**.
 
 ## Exemplos
 

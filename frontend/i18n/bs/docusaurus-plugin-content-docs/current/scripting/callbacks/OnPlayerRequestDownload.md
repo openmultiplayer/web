@@ -23,9 +23,9 @@ Ovaj callback je pozvan kada igrač zatraži preuzimanje custom modela.
 
 ## Returns
 
-0 - Odbij zahtjev za preuzimanje
+**0** - Odbij zahtjev za preuzimanje
 
-1 - Prihvati zahtjev za preuzimanje
+**1** - Prihvati zahtjev za preuzimanje
 
 ## Primjeri
 

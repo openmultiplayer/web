@@ -7,11 +7,11 @@ tags: ["sqlite"]
 
 ## Description
 
-Frees result memory allocated from DB_ExecuteQuery.
+Frees result memory allocated from [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Name              | Description                                                            |
-| ----------------- | ---------------------------------------------------------------------- |
-| DBResult:dbresult | The result set to free allocated by [DB_ExecuteQuery](DB_ExecuteQuery) |
+| Name            | Description                                                            |
+| --------------- | ---------------------------------------------------------------------- |
+| DBResult:result | The result set to free allocated by [DB_ExecuteQuery](DB_ExecuteQuery) |
 
 ## Returns
 

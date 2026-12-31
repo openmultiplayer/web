@@ -17,7 +17,7 @@ Descobre em qual assento um jogador está.
 
 O ID do assento em que o jogador está.
 
-**-1** indica que não está em um veículo, **0** é o motorista, **1** é o passageiro da frente, e **2** e **3** são os passageiros traseiros.
+-1 indica que não está em um veículo, 0 é o motorista, 1 é o passageiro da frente, e 2 e 3 são os passageiros traseiros.
 
 ## Exemplos
 

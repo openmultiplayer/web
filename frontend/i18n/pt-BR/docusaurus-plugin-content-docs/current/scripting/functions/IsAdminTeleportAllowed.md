@@ -14,9 +14,9 @@ Verifica se os administradores do RCON têm permissão para se teletransportar c
 
 ## Retornos
 
-true: Permitido.
+**true**: Permitido.
 
-false: Não permitido.
+**false**: Não permitido.
 
 ## Exemplos
 

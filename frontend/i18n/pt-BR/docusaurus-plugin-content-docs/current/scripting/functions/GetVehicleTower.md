@@ -22,7 +22,7 @@ Obtenha o ID da cabine acoplada a um veículo.
 
 ## Retornos
 
-O ID da cabine ou **0** se nenhuma cabine estiver anexada.
+O ID do cavalo mecânico ou `INVALID_VEHICLE_ID` se o veículo for inválido ou não houver um cavalo mecânico anexado.
 
 ## Exemplos
 

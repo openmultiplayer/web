@@ -22,7 +22,9 @@ Toggles a player object camera collision.
 
 ## ส่งคืน
 
-1 - Regardless of if the object exists or not.
+`1`: The function was executed successfully.
+
+`0`: The function failed to execute. The object specified does not exist.
 
 ## ตัวอย่าง
 

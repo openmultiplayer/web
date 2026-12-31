@@ -10,9 +10,9 @@ tags: ["textdraw"]
 رنگ پس‌زمینه textdraw رو تنظیم می‌کنه (outline/shadow - نه رنگ باکس. برای رنگ باکس، [TextDrawBoxColor](TextDrawBoxColor) رو ببین).
 
 | نام              | توضیحات                                               |
-| ---------------- | ----------------------------------------------------- |
-| Text:textid      | ID textdraw ای که می‌خوای رنگ پس‌زمینه‌ش رو تنظیم کنی |
-| backgroundColour | رنگی که می‌خوای textdraw روش تنظیم بشه.               |
+| --------------- | ----------------------------------------------------- |
+| Text:textid     | ID textdraw ای که می‌خوای رنگ پس‌زمینه‌ش رو تنظیم کنی |
+| backgroundColor | رنگی که می‌خوای textdraw روش تنظیم بشه.               |
 
 ## مقدار برگشتی
 
@@ -27,7 +27,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 425.0, "This is an example textdraw");
     TextDrawUseBox(gMyTextdraw, true);
-    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
+    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of gMyTextdraw to white
     // rang-e pas-zamine-ye MyTextdraw ro be sefid tanzim kon
     return 1;
 }

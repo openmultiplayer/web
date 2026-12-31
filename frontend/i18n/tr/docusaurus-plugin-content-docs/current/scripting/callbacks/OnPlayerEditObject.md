@@ -93,6 +93,7 @@ public OnPlayerEditObject(playerid, playerobject, objectid, EDIT_RESPONSE:respon
 ## Bağlantılı Fonksiyonlar
 
 - [EditObject](../functions/EditObject): Bir objeyi düzenler.
+- [EditPlayerObject](../functions/EditPlayerObject): Bir oyuncu objesini düzenler.
 - [CreateObject](../functions/CreateObject): Bir obje oluşturur.
 - [DestroyObject](../functions/DestroyObject): Bir objeyi yok eder.
 - [MoveObject](../functions/MoveObject): Bir objeyi hareket ettirir.

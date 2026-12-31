@@ -29,9 +29,9 @@ You can use this function to attach objects to other objects. The objects will f
 
 ## ส่งคืน
 
-**1**: The function executed successfully.
+`1`: The function executed successfully.
 
-**0**: The function failed to execute. This means the first object (objectid) does not exist. There are no internal checks to verify that the second object (attachtoid) exists.
+`0`: The function failed to execute. This means the first object (objectid) does not exist.
 
 ## ตัวอย่าง
 
@@ -39,7 +39,7 @@ You can use this function to attach objects to other objects. The objects will f
 new objectid = CreateObject(...);
 new attachtoid = CreateObject(...);
 
-AttachObjectToObject(objectid, attachtoid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
+AttachObjectToObject(objectid, attachtoid, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
 ## ควรรู้

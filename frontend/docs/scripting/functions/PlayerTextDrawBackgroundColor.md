@@ -13,7 +13,7 @@ Adjust the background color of a player-textdraw.
 | ----------------- | ------------------------------------------------------------------------- |
 | playerid          | The ID of the player whose player-textdraw to set the background color of |
 | PlayerText:textid | The ID of the player-textdraw to set the background color of              |
-| backgroundColour  | The color that the textdraw should be set to.                             |
+| backgroundColor   | The color that the textdraw should be set to.                             |
 
 ## Returns
 
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-If [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) is used with size > 0, the outline colour will match the colour used in PlayerTextDrawBackgroundColour. Changing the value of colour seems to alter the colour used in [PlayerTextDrawColour](PlayerTextDrawColour).
+If [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) is used with size > 0, the outline colour will match the colour used in PlayerTextDrawBackgroundColor. Changing the value of colour seems to alter the colour used in [PlayerTextDrawColor](PlayerTextDrawColor).
 
 :::
 

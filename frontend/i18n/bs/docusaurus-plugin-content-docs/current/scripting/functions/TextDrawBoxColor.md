@@ -1,13 +1,13 @@
 ---
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
-description: Prilagođava boju okvira za tekst (koristi se samo ako je parametar 'use' TextDrawUseBox 1).
+description: Prilagođava boju okvira za tekst.
 tags: ["textdraw"]
 ---
 
 ## Deskripcija
 
-Prilagođava boju okvira za tekst (koristi se samo ako je parametar 'use' [TextDrawUseBox](TextDrawUseBox) 'true').
+Prilagođava boju okvira za tekst (koristi se samo ako je parametar 'enableBox' [TextDrawUseBox](TextDrawUseBox) 'true').
 
 | Ime       | Deskripcija                                                                                                                                      |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |

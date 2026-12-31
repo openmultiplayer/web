@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Frees result memory allocated from db_query.
+Frees result memory allocated from [db_query](db_query).
 
 | Name              | Description        |
 | ----------------- | ------------------ |
@@ -15,7 +15,7 @@ Frees result memory allocated from db_query.
 
 ## ส่งคืน
 
-If **DBResult:dbhandle** is a valid handle, it returns 1, otherwise 0 if **DBResult:dbhandle** is a _NULL_ reference.
+If **DBResult:dbresult** is a valid handle, it returns 1, otherwise 0 if **DBResult:dbresult** is a _NULL_ reference.
 
 ## ตัวอย่าง
 
@@ -34,6 +34,7 @@ GetNameBySpawnID(spawn_id)
 
     // Selects the player name by using "spawn_id"
     db_result = db_query(db_handle, query);
+    if (!db_result) return p_name;
 
     // If there is any valid entry
     if (db_num_rows(db_result))

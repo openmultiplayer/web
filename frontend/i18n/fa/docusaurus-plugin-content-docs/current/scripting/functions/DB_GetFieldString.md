@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## توضیحات
 
-محتوای یک فیلد رو از DB_ExecuteQuery دریافت می‌کنه.
+محتوای یک فیلد رو از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت می‌کنه.
 
 | نام                    | توضیحات                                |
 | ---------------------- | -------------------------------------- |
@@ -63,7 +63,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -80,7 +80,7 @@ Examples_ListNames(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Read the "name" field into "result"
                 DB_GetFieldString(db_result_set, target_field_index, result, sizeof result);
             }
 
@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از یک handle نامعتبر غیر از صفر سرور شما رو کرش می‌کنه! یک handle اتصال پایگاه داده معتبر رو با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کنید.
+برای دریافت هندل معتبر مجموعه نتایج از [DB_ExecuteQuery](DB_ExecuteQuery) استفاده کنید.
 
 :::
 

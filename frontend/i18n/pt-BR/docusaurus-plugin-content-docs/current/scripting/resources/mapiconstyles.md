@@ -1,7 +1,7 @@
 ---
 title: Estilos de Ícone de Mapa
 sidebar_label: Estilos de Ícone de Mapa
-description: Uma lista de ícones de mapa
+description: Uma lista de estilos de ícones de mapa
 tags: ["map icon"]
 ---
 

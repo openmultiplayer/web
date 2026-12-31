@@ -27,15 +27,15 @@ tags: ["npc", "constants"]
 
 用于 [NPC_Move](../functions/NPC_Move)、[NPC_MoveByPath](../functions/NPC_MoveByPath)、[NPC_EnterVehicle](../functions/NPC_EnterVehicle) 和 [NPC_PlayNode](../functions/NPC_PlayNode) 等函数。
 
-| 值  | 常量                  | 说明                                   |
-| --- | --------------------- | -------------------------------------- |
-| -1  | UNKNOWN_NPC_MOVE_TYPE | 未知移动类型                           |
-| 0   | NPC_MOVE_TYPE_NONE    | 无移动                                 |
-| 1   | NPC_MOVE_TYPE_WALK    | NPC 步行前往目标                       |
-| 2   | NPC_MOVE_TYPE_JOG     | NPC 慢跑前往目标（大多数函数的默认值） |
-| 3   | NPC_MOVE_TYPE_SPRINT  | NPC 冲刺前往目标                       |
-| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（载具移动）           |
-| 5   | NPC_MOVE_TYPE_AUTO    | 自动移动类型                           |
+| 值  | 常量                  | 说明                         |
+| --- | --------------------- | ---------------------------- |
+| -1  | UNKNOWN_NPC_MOVE_TYPE | 未知移动类型                 |
+| 0   | NPC_MOVE_TYPE_NONE    | 无移动                       |
+| 1   | NPC_MOVE_TYPE_WALK    | NPC 步行前往目标             |
+| 2   | NPC_MOVE_TYPE_JOG     | NPC 慢跑前往目标             |
+| 3   | NPC_MOVE_TYPE_SPRINT  | NPC 冲刺前往目标             |
+| 4   | NPC_MOVE_TYPE_DRIVE   | NPC 驾驶前往目标（载具移动） |
+| 5   | NPC_MOVE_TYPE_AUTO    | 自动选择移动类型（默认值）   |
 
 ## 移动速度
 

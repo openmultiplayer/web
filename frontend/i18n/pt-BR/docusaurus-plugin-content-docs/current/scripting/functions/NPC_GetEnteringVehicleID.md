@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
         // Comece a monitorar se ainda não estiver em execução
-        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER_ID)
+        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER)
         {
             PlayerEnterVehicleMonitor[playerid] = SetTimerEx("CheckNPCEnteringVehicle", 200, true, "i", playerid);
             PlayerWasEnteringVehicle[playerid] = false;
@@ -84,13 +84,13 @@ public CheckNPCEnteringVehicle(playerid)
 ```
 ## Bom saber
 
-- Esta função é semelhante a NPC_GetEnteringVehicle
+- Esta função é semelhante a [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle)
 - Retorna INVALID_VEHICLE_ID se NPC não estiver em processo de entrada em um veículo
-- O valor torna-se 0 quando o NPC entra com sucesso no veículo
+- Após a entrada do NPC no veículo, esta função retorna `INVALID_VEHICLE_ID`. Use [NPC_GetVehicle](NPC_GetVehicle) para obter o veículo atual.
 
 ## Funções Relacionadas
 
-- [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle): Entrar no veículo
+- [NPC_GetEnteringVehicle](NPC_GetEnteringVehicle): Obtém o veículo em que o NPC está entrando
 - [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): Entrar no assento do veículo
 - [NPC_EnterVehicle](NPC_EnterVehicle): Faça NPC entrar no veículo
 - [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): Verifique se está entrando no veículo

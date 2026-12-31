@@ -13,11 +13,11 @@ This function was added in SA-MP 0.3.7 R1 and will not work in earlier versions!
 
 ## คำอธิบาย
 
-Get **memory handle** for an SQLite database that was opened with db_open.
+Get **memory handle** for an SQLite database that was opened with [db_open](db_open).
 
-| Name  | Description                                                 |
-| ----- | ----------------------------------------------------------- |
-| DB:db | The index of the database connection (returned by db_open). |
+| Name  | Description                                                            |
+| ----- | ---------------------------------------------------------------------- |
+| DB:db | The index of the database connection (returned by [db_open](db_open)). |
 
 ## ส่งคืน
 
@@ -74,7 +74,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [db_open](db_open).
 
 :::
 

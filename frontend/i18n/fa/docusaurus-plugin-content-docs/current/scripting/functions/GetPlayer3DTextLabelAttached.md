@@ -24,9 +24,13 @@ tags: ["player", "3dtextlabel"]
 | &parentPlayerid     | متغیری که parentPlayerid توش ذخیره میشه، با reference پاس داده میشه.  |
 | &parentVehicleid    | متغیری که parentVehicleid توش ذخیره میشه، با reference پاس داده میشه. |
 
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
+
 ## مثال‌ها
 
-مثال برای parentPlayerid:
+مثال برای **parentPlayerid**:
 
 </div>
 
@@ -47,7 +51,7 @@ GetPlayer3DTextLabelAttached(playerid, playerTextId, parentPlayerid, parentVehic
 
 <div dir="rtl" style={{ textAlign: "right" }}>
 
-مثال برای parentVehicleid:
+مثال برای **parentVehicleid**:
 
 </div>
 

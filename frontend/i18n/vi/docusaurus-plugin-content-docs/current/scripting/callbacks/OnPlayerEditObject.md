@@ -98,6 +98,8 @@ Khi sử dụng `EDIT_RESPONSE_UPDATE`, hãy lưu ý rằng callback này sẽ k
 - [CreateObject](../functions/CreateObject): Tạo một đối tượng.
 - [DestroyObject](../functions/DestroyObject): Hủy một đối tượng.
 - [MoveObject](../functions/MoveObject): Di chuyển một đối tượng.
+- [EditObject](../functions/EditObject): Chỉnh sửa một đối tượng.
+- [EditPlayerObject](../functions/EditPlayerObject): Chỉnh sửa một đối tượng của người chơi.
 
 ## Tài Nguyên Liên Quan
 

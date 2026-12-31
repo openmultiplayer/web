@@ -2,14 +2,14 @@
 title: BeginObjectSelecting
 sidebar_label: BeginObjectSelecting
 description: 显示光标并允许玩家选择物体。
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## 描述
 
-显示光标并允许玩家选择物体。当玩家选择物体时会触发 OnPlayerSelectObject 回调函数。
+显示光标并允许玩家选择物体。当玩家选择物体时会触发 [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject) 回调函数。
 
 | 参数     | 说明                    |
 | -------- | ----------------------- |
@@ -17,7 +17,9 @@ tags: ["object"]
 
 ## 返回值
 
-此函数不返回特定值。
+`true` - 函数执行成功
+
+`false` - 函数执行失败（玩家未连接）
 
 ## 示例代码
 

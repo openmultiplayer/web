@@ -20,7 +20,7 @@ ID скина или **0**, если значение недействитель
 ## Примеры
 
 ```pawn
-playerskin = GetPlayerSkin(playerid);
+new playerSkin = GetPlayerSkin(playerid);
 ```
 
 ## Полезно знать

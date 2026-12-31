@@ -19,7 +19,7 @@ Ang callback na ito ay na cacall kapag ang player ay nag respond sa isang dialog
 
 ## Returns
 
-Lagi itong na cacall una sa mga filterscript kaya kapag nag return ng 1 binoblock ang ibang filterscript mula sa pagtingin dito.
+Lagi itong na cacall una sa mga filterscript kaya kapag nag return ng **1** binoblock ang ibang filterscript mula sa pagtingin dito.
 
 ## Mga Halimbawa
 

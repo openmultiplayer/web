@@ -18,6 +18,10 @@ Obtenha o atraso de reaparecimento de um veículo.
 | --------- | ---------------- |
 | vehicleid | O ID do veículo. |
 
+## Retornos
+
+O tempo de espera para o veículo reaparecer, em segundos. Retorna `0` se o veículo não existir.
+
 ## Exemplos
 
 ```pawn

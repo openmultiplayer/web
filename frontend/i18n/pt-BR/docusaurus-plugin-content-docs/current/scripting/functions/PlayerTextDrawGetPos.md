@@ -12,12 +12,12 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 Obtém a posição (na tela x e y) de um player-textdraw.
 
-| Nome | Descrição |
-| ----------------- | ----------------------------------------------------------------------- |
-| playerid | O ID do jogador.                                                   |
-| Playertext:textid | O ID do player-textdraw para obter a posição.                   |
-| &Float:x | Uma variável float na qual armazenar a coordenada X, passada por referência. |
-| &Float:y | Uma variável float na qual armazenar a coordenada Y, passada por referência. |
+| Nome              | Descrição                                                                    |
+| ----------------- | ---------------------------------------------------------------------------- |
+| playerid          | O ID do jogador.                                                             |
+| PlayerText:textid | O ID do player-textdraw para obter a posição.                                |
+| &Float:x          | Uma variável float na qual armazenar a coordenada X, passada por referência. |
+| &Float:y          | Uma variável float na qual armazenar a coordenada Y, passada por referência. |
 
 ## Retornos
 

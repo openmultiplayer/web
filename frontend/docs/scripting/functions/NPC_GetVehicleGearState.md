@@ -5,7 +5,7 @@ description: Gets the landing gear state of an NPC's aircraft.
 tags: ["npc", "vehicle", "aircraft", "landing gear"]
 ---
 
-<VersionWarn version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.5.8.3079' />
 
 ## Description
 

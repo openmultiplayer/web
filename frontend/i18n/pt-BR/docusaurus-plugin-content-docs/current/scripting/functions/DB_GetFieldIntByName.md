@@ -31,7 +31,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)
@@ -39,7 +39,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
         // Faz operações
         do
         {
-            // Adiciona o valor do campo "example" à variável de valor de retorno
+            // Adiciona o valor do campo "value" à variável de valor de retorno
             ret += DB_GetFieldIntByName(db_result_set, "value");
         }
 

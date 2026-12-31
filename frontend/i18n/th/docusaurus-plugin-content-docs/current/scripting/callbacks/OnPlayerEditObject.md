@@ -83,6 +83,7 @@ When using `EDIT_RESPONSE_UPDATE` be aware that this callback will not be called
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
 - [EditObject](../functions/EditObject): Edit an object.
+- [EditPlayerObject](../functions/EditPlayerObject): Edit a player-object.
 - [CreateObject](../functions/CreateObject): Create an object.
 - [DestroyObject](../functions/DestroyObject): Destroy an object.
 - [MoveObject](../functions/MoveObject): Move an object.

@@ -22,11 +22,9 @@ Este callback é chamado quando um NPC causa dano a um jogador.
 
 ## Retornos
 
-1 - Callback não será chamado em outros filterscripts.
+Retornar **1** ou **0** permite que esse callback seja chamado em outros filterscripts.
 
-0 - Permite que esse callback seja chamado em outros filterscripts.
-
-Ele é sempre chamado primeiro em filterscripts, portanto, retornar 1 impede que outros filterscripts o processem.
+Ele é sempre chamado primeiro no modo de jogo.
 
 ## Exemplos
 
@@ -50,7 +48,6 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 ```
 ## Bom saber
 
-- Este callback é chamado antes do dano ser realmente aplicado ao jogador
 - Retornar `false` não impedirá que o dano seja aplicado
 - O parâmetro `bodypart` utiliza os mesmos valores de `OnPlayerTakeDamage`
 

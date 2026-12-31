@@ -14,9 +14,13 @@ tags: ["player", "textdraw", "playertextdraw"]
 | اسم               | توضیحات                                                      |
 | ----------------- | ------------------------------------------------------------ |
 | playerid          | شناسه بازیکن.                                                |
-| Playertext:textid | شناسه player-textdraw که می‌خوای position رو براش تنظیم کنی. |
+| PlayerText:textid | شناسه player-textdraw که می‌خوای position رو براش تنظیم کنی. |
 | Float:x           | مختصات X.                                                    |
 | Float:y           | مختصات Y.                                                    |
+
+## مقادیر برگشتی
+
+اگر عملیات موفق باشه، `true` و در غیر این صورت `false` برمی‌گردونه.
 
 ## مثال‌ها
 

@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Descrição
 
-Obtém o conteúdo de um campo a partir do resultado de DB_ExecuteQuery.
+Obtém o conteúdo de um campo a partir do resultado de [DB_ExecuteQuery](DB_ExecuteQuery).
 
 | Nome                  | Descrição                            |
 | --------------------- | ------------------------------------ |

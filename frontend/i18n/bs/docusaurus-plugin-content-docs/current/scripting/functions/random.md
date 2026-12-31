@@ -15,7 +15,7 @@ Dobij [(pseudo-)slučajni broj](https://en.wikipedia.org/wiki/Pseudorandom_numbe
 
 ## Returns
 
-Slučajan broj u rasponu od 0 do max-1.
+Slučajan broj u rasponu od 0 do **max**-1.
 
 ## Primjeri
 

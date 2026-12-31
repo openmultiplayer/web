@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-编辑过程中按住空格键（载具中按 W 键）并移动鼠标可以控制视角移动
+编辑过程中按住**空格键**（载具中按 **W** 键）并移动鼠标可以控制视角移动
 
 :::
 
@@ -60,3 +60,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): 编辑附加物体
 - [BeginObjectSelecting](BeginObjectSelecting): 选择物体
 - [EndObjectEditing](EndObjectEditing): 取消物体编辑
+- [BeginObjectEditing](BeginObjectEditing): 编辑物体

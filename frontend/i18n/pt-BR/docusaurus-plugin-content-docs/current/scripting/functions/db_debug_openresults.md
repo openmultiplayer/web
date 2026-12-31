@@ -9,8 +9,17 @@ tags: ["sqlite"]
 
 A função obtém o número de resultados de banco de dados abertos.
 
-| Nome | Descrição |
-| ---- | --------- |
+A função não tem parâmetros.
+
+## Retorno
+
+O número de conjuntos de resultados abertos.
+
+## Exemplos
+
+```pawn
+printf("Contagem de conjuntos de resultados do banco de dados: %d", db_debug_openresults());
+```
 
 ## Funções Relacionadas
 

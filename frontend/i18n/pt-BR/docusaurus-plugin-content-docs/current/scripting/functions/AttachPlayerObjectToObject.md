@@ -28,7 +28,7 @@ Você pode usar esta função para anexar objetos de jogador a outros objetos de
 
 `true` - A função foi executada com sucesso.
 
-`false` - A função falhou ao executar. Isso significa que o primeiro objeto (objectid) não existe. Não há verificações internas para verificar se o segundo objeto (parentid) existe.
+`false` - A função falhou ao executar. Isso significa que o primeiro objeto (objectid) não existe.
 
 ## Exemplos
 

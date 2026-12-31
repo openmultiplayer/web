@@ -11,10 +11,6 @@ tags: ["vehicle"]
 
 Adjusts vehicle model, spawn location, colours, respawn delay and interior.
 
-## Returns
-
-Returns `true` if the operation was successful, `false` otherwise.
-
 ## Parameters
 
 | Name              | Description                                                 |
@@ -29,6 +25,10 @@ Returns `true` if the operation was successful, `false` otherwise.
 | colour2           | The [vehicle colour](../resources/vehiclecolorid) 2 to set. |
 | respawnDelay = -2 | The vehicle respawn delay to set.                           |
 | interior = -2     | The interior id to set.                                     |
+
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 

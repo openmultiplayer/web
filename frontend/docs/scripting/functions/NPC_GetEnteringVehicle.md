@@ -34,7 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
             return SendClientMessage(playerid, 0xFF0000FF, "Invalid NPC.");
 
         // Start monitoring if not already running
-        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER_ID)
+        if (PlayerEnterVehicleMonitor[playerid] == INVALID_TIMER)
         {
             PlayerEnterVehicleMonitor[playerid] = SetTimerEx("CheckNPCEnteringVehicle", 200, true, "i", playerid);
             PlayerWasEnteringVehicle[playerid] = false;
@@ -93,6 +93,7 @@ public CheckNPCEnteringVehicle(playerid)
 - [NPC_EnterVehicle](NPC_EnterVehicle): Make NPC enter a vehicle
 - [NPC_GetVehicle](NPC_GetVehicle): Get NPC's current vehicle
 - [NPC_IsEnteringVehicle](NPC_IsEnteringVehicle): Check if NPC is entering vehicle
+- [NPC_GetEnteringVehicleID](NPC_GetEnteringVehicleID): Get the ID of the vehicle the NPC is entering
 - [NPC_GetEnteringVehicleSeat](NPC_GetEnteringVehicleSeat): Get entering vehicle seat
 
 ## Related Callbacks

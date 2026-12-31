@@ -19,9 +19,9 @@ Callback này được gọi khi một người chơi yêu cầu tải xuống m
 
 ## Trả Về
 
-0 - Từ chối yêu cầu tải xuống
+**0** - Từ chối yêu cầu tải xuống
 
-1 - Chấp nhận yêu cầu tải xuống
+**1** - Chấp nhận yêu cầu tải xuống
 
 ## Ví Dụ
 

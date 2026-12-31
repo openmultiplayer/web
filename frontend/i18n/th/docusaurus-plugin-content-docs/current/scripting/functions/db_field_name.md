@@ -9,12 +9,12 @@ tags: ["sqlite"]
 
 Returns the name of a field at a particular index.
 
-| Name              | Description                                            |
-| ----------------- | ------------------------------------------------------ |
-| DBResult:dbresult | The result to get the data from; returned by db_query. |
-| field             | The index of the field to get the name of.             |
-| result[]          | The result.                                            |
-| maxlength         | The max length of the field.                           |
+| Name              | Description                                                        |
+| ----------------- | ------------------------------------------------------------------ |
+| DBResult:dbresult | The result to get the data from; returned by [db_query](db_query). |
+| field             | The index of the field to get the name of.                         |
+| result[]          | The result.                                                        |
+| maxlength         | The max length of the field.                                       |
 
 ## ส่งคืน
 
@@ -30,7 +30,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
     if (!strcmp(cmdtext, "/getfieldnames", true, 14))
     {
         // Declare "db_result", "i", and "columns"
-        new DBResult:db_result = db_query(db_handle, "SELECT * FROM `join_log`"), i, columns = db_num_fields(db_result), info[30];
+        new DBResult:db_result = db_query(db_handle, "SELECT * FROM `join_log`");
+        if (!db_result) return 1;
+        new i, columns = db_num_fields(db_result), info[30];
 
         // Iterate from 0 to "columns-1"
         for (; i < columns; i++)
@@ -58,7 +60,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_query](db_query). But it's protected against _NULL_ references.
 
 :::
 

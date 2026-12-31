@@ -18,7 +18,7 @@ tags: ["sqlite"]
 
 ## مقادیر بازگشتی
 
-اگر دستگیره مجموعه نتیجه معتبر و ستون در دسترس باشد 1 را برمی گرداند، در غیر این صورت 0.
+اگر دستگیره مجموعه نتیجه معتبر و ستون در دسترس باشد **1** را برمی گرداند، در غیر این صورت **0**.
 
 ## مثال ها
 
@@ -30,7 +30,7 @@ tags: ["sqlite"]
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // مجموعه نتیجه پایگاه داده
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // اگر مجموعه نتیجه پایگاه داده معتبر است
     if (db_result_set)
@@ -41,7 +41,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // انجام عملیات ها
         do
         {
-            // اضافه کردن مقدار از فیلد "example" به متغیر مقدار بازگشتی
+            // ذخیره مقدار فیلد "name" در "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -109,7 +109,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره اتصال معتبر پایگاه داده از [db_query](db_query) استفاده کنید.
+استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره معتبر مجموعه نتایج از [db_query](db_query) استفاده کنید.
 
 :::
 

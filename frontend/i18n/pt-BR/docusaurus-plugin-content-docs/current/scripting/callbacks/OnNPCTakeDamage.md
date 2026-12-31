@@ -22,11 +22,11 @@ Este callback é chamado quando um NPC sofre dano de um jogador ou de outro NPC.
 
 ## Retornos
 
-1 - Callback não será chamado em outros filterscripts.
+**1** - Permite que o dano seja aplicado ao NPC.
 
-0 - Permite que esse callback seja chamado em outros filterscripts.
+**0** - Impede que o dano seja aplicado ao NPC.
 
-Ele é sempre chamado primeiro em filterscripts, portanto, retornar 1 impede que outros filterscripts o processem.
+Ele é sempre chamado primeiro no modo de jogo. Todos os filterscripts recebem este callback. Apenas o retorno do último script é usado.
 
 ## Exemplos
 
@@ -41,16 +41,8 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 
         if (PlayerNPC[playerid] == npcid)
         {
-            if (issuerid == INVALID_PLAYER_ID)
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage (weapon: %d, bodypart: %d)",
-                    npcid, amount, _:weaponid, bodypart);
-            }
-            else
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage from player %d (weapon: %d, bodypart: %d)",
-                    npcid, amount, issuerid, _:weaponid, bodypart);
-            }
+            SendClientMessage(playerid, 0xFF8800FF, "NPC %d took %.1f damage from player %d (weapon: %d, bodypart: %d)",
+                npcid, amount, issuerid, _:weaponid, bodypart);
         }
     }
     return 1;
@@ -59,8 +51,6 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 ## Bom saber
 
 - Este callback é chamado antes que o dano seja realmente aplicado ao NPC
-- Retornar `false` não impedirá que o dano seja aplicado
-- O parâmetro `issuerid` será `INVALID_PLAYER_ID` se o dano não for causado pelo jogador
 - As partes do corpo usam as mesmas constantes que `OnPlayerTakeDamage`
 
 ## Funções Relacionadas

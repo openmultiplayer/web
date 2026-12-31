@@ -26,7 +26,7 @@ new Text:MyTextdraw;
 public OnGameModeInit()
 {
     MyTextdraw = TextDrawCreate(320.0, 425.0, "This is an example textdraw");
-    TextDrawUseBox(MyTextdraw, 1);
+    TextDrawUseBox(MyTextdraw, true);
     TextDrawBackgroundColor(MyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
     return 1;
 }
@@ -36,7 +36,7 @@ public OnGameModeInit()
 
 :::note
 
-If TextDrawSetOutline is used with size > 0, the outline color will match the color used in TextDrawBackgroundColor. Changing the value of color seems to alter the color used in TextDrawColor
+If [TextDrawSetOutline](TextDrawSetOutline) is used with size > 0, the outline color will match the color used in TextDrawBackgroundColor. Changing the value of color seems to alter the color used in [TextDrawColor](TextDrawColor)
 
 :::
 

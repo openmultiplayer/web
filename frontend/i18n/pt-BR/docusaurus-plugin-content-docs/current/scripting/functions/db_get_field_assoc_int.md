@@ -31,7 +31,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = db_query("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // Se o conjunto de resultados do banco de dados é válido
     if (db_result_set)
@@ -39,7 +39,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
         // Faz operações
         do
         {
-            // Adiciona o valor do campo "example" à variável de valor de retorno
+            // Adiciona o valor do campo "value" à variável de valor de retorno
             ret += db_get_field_assoc_int(db_result_set, "value");
         }
 
@@ -110,7 +110,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [db_query](db_query).
+Usar um **handle inválido** diferente de zero crasha o seu servidor! Obtenha um handle de conjunto de resultados válido usando [db_query](db_query).
 
 :::
 

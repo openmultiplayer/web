@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: به بازیکنان اجازه ویرایش آبجکت بازیکن (موقعیت و چرخش) با GUI و ماوس را می‌دهد.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## توضیحات
@@ -16,9 +16,9 @@ tags: ["player"]
 
 ## مقادیر بازگشتی
 
-**1**: تابع با موفقیت اجرا شد.
+`1`: تابع با موفقیت اجرا شد.
 
-**0**: تابع در اجرا ناموفق بود. بازیکن یا آبجکت معتبر نیست.
+`0`: تابع در اجرا ناموفق بود. بازیکن یا آبجکت معتبر نیست.
 
 ## مثال‌ها
 
@@ -57,3 +57,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): ویرایش آبجکت چسبانده شده.
 - [SelectObject](SelectObject): انتخاب یک آبجکت.
 - [CancelEdit](CancelEdit): لغو ویرایش یک آبجکت.
+- [EditObject](EditObject): ویرایش یک آبجکت.

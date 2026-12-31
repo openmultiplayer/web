@@ -19,7 +19,7 @@ Callback này được gọi khi một người chơi phản hồi một hộp t
 
 ## Trả Về
 
-Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy trả về 1 ở đó sẽ chặn các filterscripts khác không nhìn thấy nó.
+Callback này luôn được gọi đầu tiên trong filterscripts, vì vậy trả về **1** ở đó sẽ chặn các filterscripts khác không nhìn thấy nó.
 
 ## Ví Dụ
 

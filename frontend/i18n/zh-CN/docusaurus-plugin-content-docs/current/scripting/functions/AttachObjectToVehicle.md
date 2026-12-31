@@ -9,20 +9,22 @@ tags: ["object", "vehicle"]
 
 将[物体](CreateObject)附加到[载具](CreateVehicle)上。
 
-| 参数            | 说明                                                |
-| --------------- | --------------------------------------------------- |
-| objectid        | 要附加的物体 ID（必须是已创建的物体 ID，非模型 ID） |
-| parentid        | 目标载具 ID                                         |
-| Float:offsetX   | 载具坐标系的 X 轴偏移量                             |
-| Float:offsetY   | 载具坐标系的 Y 轴偏移量                             |
-| Float:offsetZ   | 载具坐标系的 Z 轴偏移量                             |
-| Float:rotationX | 物体 X 轴旋转偏移量                                 |
-| Float:rotationY | 物体 Y 轴旋转偏移量                                 |
-| Float:rotationZ | 物体 Z 轴旋转偏移量                                 |
+| 参数            | 说明                                        |
+| --------------- | ------------------------------------------- |
+| objectid        | 要附加的物体 ID（必须是物体 ID，非模型 ID） |
+| parentid        | 目标载具 ID                                 |
+| Float:offsetX   | 载具坐标系的 X 轴偏移量                     |
+| Float:offsetY   | 载具坐标系的 Y 轴偏移量                     |
+| Float:offsetZ   | 载具坐标系的 Z 轴偏移量                     |
+| Float:rotationX | 物体 X 轴旋转偏移量                         |
+| Float:rotationY | 物体 Y 轴旋转偏移量                         |
+| Float:rotationZ | 物体 Z 轴旋转偏移量                         |
 
 ## 返回值
 
-此函数不返回特定值。
+`true` - 函数执行成功
+
+`false` - 函数执行失败（物体不存在）
 
 ## 示例
 

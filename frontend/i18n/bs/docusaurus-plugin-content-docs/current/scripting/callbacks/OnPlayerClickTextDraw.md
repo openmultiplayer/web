@@ -16,7 +16,7 @@ Ovaj callback se poziva kada igrač klikne na textdraw ili napusti select mode p
 
 ## Returns
 
-Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale skripte da je vide.
+Uvijek je pozvana prva u filterskripti tako da return-ovanje **1** tu blokira ostale skripte da je vide.
 
 ## Primjeri
 
@@ -32,9 +32,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

@@ -1,18 +1,18 @@
 ---
 title: TextDrawBoxColor
 sidebar_label: TextDrawBoxColor
-description: Adjusts the text box colour (only used if TextDrawUseBox 'use' parameter is 1).
+description: Adjusts the text box colour.
 tags: ["textdraw"]
 ---
 
 ## Description
 
-Adjusts the text box colour (only used if [TextDrawUseBox](TextDrawUseBox) 'use' parameter is 'true').
+Adjusts the text box colour (only used if [TextDrawUseBox](TextDrawUseBox) 'enableBox' parameter is 'true').
 
 | Name        | Description                                                                                                                                                                    |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Text:textid | The TextDraw to change                                                                                                                                                         |
-| boxColour   | The colour. Opacity is set by the alpha intensity of colour (eg. color 0x000000FF has a solid black box opacity, whereas 0x000000AA has a semi-transparent black box opacity). |
+| boxColor    | The colour. Opacity is set by the alpha intensity of colour (eg. color 0x000000FF has a solid black box opacity, whereas 0x000000AA has a semi-transparent black box opacity). |
 
 ## Returns
 

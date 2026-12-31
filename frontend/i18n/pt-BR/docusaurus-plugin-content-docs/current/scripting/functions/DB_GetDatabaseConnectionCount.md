@@ -11,6 +11,10 @@ A função obtém o número de conexões de banco de dados abertas para fins de 
 
 A função não tem parâmetros.
 
+## Retorno
+
+O número de conexões abertas com o banco de dados.
+
 ## Exemplos
 
 ```pawn

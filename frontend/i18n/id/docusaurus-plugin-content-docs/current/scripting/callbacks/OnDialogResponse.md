@@ -19,7 +19,7 @@ Callback ini akan terpanggil ketika pemain merespon kepada dialog yang muncul me
 
 ## Returns
 
-Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai 1 akan melarang filterscript lain untuk melihatnya.
+Ini akan selalu terpanggil pertama di filterscripts jadi mengembalikan nilai **1** akan melarang filterscript lain untuk melihatnya.
 
 ## Contoh
 

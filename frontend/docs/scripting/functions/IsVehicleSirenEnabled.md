@@ -40,4 +40,5 @@ else
 
 - [SetVehicleParamsSirenState](SetVehicleParamsSirenState): Turn the siren for a vehicle on or off.
 - [ToggleVehicleSirenEnabled](ToggleVehicleSirenEnabled): Turn the siren for a vehicle on or off.
-- [IsVehicleSirenEnabled](IsVehicleSirenEnabled): Checks if a vehicle siren is on or off.
+- [GetVehicleSirenState](GetVehicleSirenState): Gets the siren state of the vehicle.
+- [GetPlayerSirenState](GetPlayerSirenState): Gets the siren state of the player's vehicle.

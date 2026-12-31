@@ -13,9 +13,9 @@ Are the animations missing from some versions enabled?
 
 ## Returns
 
-true: Enabled.
+**true**: Enabled.
 
-false: Disabled.
+**false**: Disabled.
 
 ## Examples
 

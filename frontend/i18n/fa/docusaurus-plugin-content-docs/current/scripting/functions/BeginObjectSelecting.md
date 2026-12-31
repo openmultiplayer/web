@@ -2,14 +2,14 @@
 title: BeginObjectSelecting
 sidebar_label: BeginObjectSelecting
 description: مکان‌نما را نمایش می‌دهد و به بازیکن اجازه انتخاب یک شی‌ء را می‌دهد.
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## توضیحات
 
-مکان‌نما را نمایش می‌دهد و به بازیکن اجازه انتخاب یک شی‌ء را می‌دهد. زمانی که بازیکن شی‌ءای را انتخاب کند OnPlayerSelectObject فراخوانی می‌شود.
+مکان‌نما را نمایش می‌دهد و به بازیکن اجازه انتخاب یک شی‌ء را می‌دهد. زمانی که بازیکن شی‌ءای را انتخاب کند [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject) فراخوانی می‌شود.
 
 | نام      | توضیحات                                        |
 | -------- | ---------------------------------------------- |
@@ -17,7 +17,9 @@ tags: ["object"]
 
 ## مقادیر بازگشتی
 
-این تابع هیچ مقدار خاصی برنمی‌گرداند.
+`true` - تابع با موفقیت اجرا شد.
+
+`false` - تابع در اجرا ناموفق بود. بازیکن متصل نیست.
 
 ## مثال‌ها
 
@@ -40,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [DestroyObject](DestroyObject): یک شی‌ء را نابود می‌کند.
 - [MoveObject](MoveObject): یک شی‌ء را حرکت می‌دهد.
 - [BeginObjectEditing](BeginObjectEditing): یک شی‌ء را ویرایش می‌کند.
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): یک شی‌ء را ویرایش می‌کند.
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): یک شی‌ء مخصوص بازیکن را ویرایش می‌کند.
 - [EditAttachedObject](EditAttachedObject): یک شی‌ء متصل شده را ویرایش می‌کند.
 - [EndObjectEditing](EndObjectEditing): ویرایش یک شی‌ء را لغو می‌کند.
 

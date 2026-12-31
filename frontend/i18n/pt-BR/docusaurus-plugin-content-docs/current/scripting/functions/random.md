@@ -15,7 +15,7 @@ Obtenha um [número pseudo-aleatório](https://en.wikipedia.org/wiki/Pseudorando
 
 ## Retornos
 
-Um número aleatório variando de 0 a no máximo 1.
+Um número aleatório variando de 0 a **max**-1.
 
 ## Exemplos
 

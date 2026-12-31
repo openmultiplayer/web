@@ -36,21 +36,21 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // Select first entry in table "join_log"
-        new DBResult:db_result_set = DB_ExecuteQuery(g_DBConnection, "SELECT * FROM `join_log` LIMIT 1");
+        new DBResult:db_result_set = DB_ExecuteQuery(gDBConnectionHandle, "SELECT * FROM `join_log` LIMIT 1");
 
         // If result set handle is valid
         if (db_result_set)
         {
             // Get the number of fields from result set
-            new columns = DB_GetRowCount(db_result_set);
+            new columns = DB_GetFieldCount(db_result_set);
 
             // Allocate some memory for storing field names
             new field_name[32];
 
             // Iterate through all column indices
-            for (new column_index; index < column_index; index++)
+            for (new index; index < columns; index++)
             {
-                // Store the name of the i indexed column name into "field_name"
+                // Store the current column name in "field_name"
                 DB_GetFieldName(db_result_set, index, field_name, sizeof field_name);
 
                 // Print "field_name"
@@ -87,7 +87,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an invalid handle other than zero will crash your server! Get a valid database connection handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
+Get a valid result set handle by using [DB_ExecuteQuery](DB_ExecuteQuery).
 
 :::
 

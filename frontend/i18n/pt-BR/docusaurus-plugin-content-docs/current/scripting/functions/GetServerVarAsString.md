@@ -16,11 +16,11 @@ Esta função, a partir de 0.3.7 R2, está obsoleta. Consulte [GetConsoleVarAsSt
 
 Obtenha o valor da string de uma variável de servidor.
 
-| Nome | Descrição |
-| --------------- | ------------------------------------------------------------ |
-| const varname[] | O nome da variável de string da qual obter o valor.         |
-| buffer[] | Uma matriz na qual armazenar o valor, passado por referência. |
-| len | O comprimento da string que deve ser armazenada.              |
+| Nome                  | Descrição                                                     |
+| --------------------- | ------------------------------------------------------------- |
+| const varname[]       | O nome da variável de string da qual obter o valor.           |
+| buffer[]              | Uma matriz na qual armazenar o valor, passado por referência. |
+| len = sizeof (buffer) | O comprimento da string que deve ser armazenada.              |
 
 ## Retornos
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 
 :::warning
 
-Quando _filterscripts_ ou _plugins_ são especificados como varname, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
+Quando _filterscripts_ ou _plugins_ são especificados como `varname`, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado. Isso é um bug.
 
 :::
 

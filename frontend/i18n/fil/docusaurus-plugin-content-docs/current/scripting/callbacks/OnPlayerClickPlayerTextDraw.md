@@ -16,7 +16,7 @@ Ang callback na ito ay natatawag kapag ang player ay pumindot sa isang player-te
 
 ## Returns
 
-Lagi itong natatawag una sa mga filterscript kaya kapag nag return 1 ay ibloblock nito ang ibang script mula sa pagtingin dito.
+Lagi itong natatawag una sa mga filterscript kaya kapag nag return **1** ay ibloblock nito ang ibang script mula sa pagtingin dito.
 
 ## Mga Halimbawa
 
@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Gawing napipindot
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Ipakita sa player
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

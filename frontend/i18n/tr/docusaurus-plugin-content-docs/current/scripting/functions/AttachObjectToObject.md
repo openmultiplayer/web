@@ -23,10 +23,9 @@ Bu fonksiyon, objeleri diğer objelere bağlar.
 
 ## Çalışınca Vereceği Sonuçlar
 
-**1**: Fonksiyon başarıyla çalıştı.
+`1`: Fonksiyon başarıyla çalıştı.
 
-**0**: Fonksiyon çalışmadı. Bu, ilk (bağlanacak - objectid) objenin mevcut olmadığı anlamına gelir.
-Bağlanılacak ana objenin (bağlanılacak - attachtoid) oluşturulup oluşturulmadığının herhangi bir kontrolü yoktur.
+`0`: Fonksiyon çalışmadı. Bu, ilk (bağlanacak - objectid) objenin mevcut olmadığı anlamına gelir.
 
 ## Örnekler
 
@@ -34,7 +33,7 @@ Bağlanılacak ana objenin (bağlanılacak - attachtoid) oluşturulup oluşturul
 new gObjectId = CreateObject(...);
 new gAttachToId = CreateObject(...);
 
-AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1);
+AttachObjectToObject(gObjectId, gAttachToId, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, true);
 ```
 
 ## Bilmekte fayda var

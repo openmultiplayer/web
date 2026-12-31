@@ -16,9 +16,9 @@ Esta callback é chamada quando um jogador clica em uma player-textdraw. Não é
 
 ## Retorno
 
-1 - Irá previnir que outro filterscript receba esta callback.
+**1** - Irá previnir que outro filterscript receba esta callback.
 
-0 - Indica que esta callback será passada para o próximo filterscript.
+**0** - Indica que esta callback será passada para o próximo filterscript.
 
 Sempre é chamada primeiro em filterscripts.
 
@@ -37,11 +37,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Torna-a selecionável
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Mostra para o jogador
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

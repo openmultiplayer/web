@@ -15,7 +15,7 @@ Desativa (esconde/remove) o checkpoint ativo de um jogador. Cada jogador pode te
 
 ## Retornos
 
-**true** - A função foi executada com sucesso. Também retorna true se o jogador já não tinha um checkpoint visível.
+**true** - A função foi executada com sucesso. Também retorna **true** se o jogador já não tinha um checkpoint visível.
 
 **false** - A função falhou ao executar. Isso ocorre quando o jogador especificado não está conectado.
 

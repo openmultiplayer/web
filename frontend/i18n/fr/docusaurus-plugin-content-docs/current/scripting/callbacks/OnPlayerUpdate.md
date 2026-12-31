@@ -73,6 +73,7 @@ public OnPlayerUpdate(playerid)
 
 	    SetPVarFloat(playerid, "faPlayerHealth", fHealth);
 	}
+	return 1; // Envoi de la mise à jour à tous les joueurs
 }
 ```
 

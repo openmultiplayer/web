@@ -24,7 +24,7 @@ Get the content of a field from [db_query](db_query).
 
 ## Returns
 
-Returns 1 if result set handle is valid and the column is available, otherwise 0.
+Returns **1** if result set handle is valid and the column is available, otherwise **0**.
 
 ## Example
 
@@ -69,7 +69,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -86,7 +86,7 @@ Examples_ListNames(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Read the "name" field into "result"
                 db_get_field(db_result_set, target_field_index, result, sizeof result);
             }
 
@@ -155,7 +155,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid result set handle by using [db_query](db_query).
 
 :::
 

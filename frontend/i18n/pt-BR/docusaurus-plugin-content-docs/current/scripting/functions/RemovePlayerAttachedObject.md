@@ -24,7 +24,7 @@ Remova um objeto anexado de um jogador.
 ```pawn
 public OnPlayerCommandText(playerid, cmdtext[])
 {
-    if (!strmp(cmdtext, "/remove", true)) // Remover objetos anexados
+    if (!strcmp(cmdtext, "/remove", true)) // Remover objetos anexados
     {
         for (new i = 0; i < MAX_PLAYER_ATTACHED_OBJECTS; i++)
         {

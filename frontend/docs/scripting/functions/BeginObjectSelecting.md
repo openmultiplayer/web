@@ -2,14 +2,14 @@
 title: BeginObjectSelecting
 sidebar_label: BeginObjectSelecting
 description: Display the cursor and allow the player to select an object.
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Description
 
-Display the cursor and allow the player to select an object. OnPlayerSelectObject is called when the player selects an object.
+Display the cursor and allow the player to select an object. [OnPlayerSelectObject](../callbacks/OnPlayerSelectObject) is called when the player selects an object.
 
 | Name     | Description                                                   |
 | -------- | ------------------------------------------------------------- |
@@ -17,7 +17,9 @@ Display the cursor and allow the player to select an object. OnPlayerSelectObjec
 
 ## Returns
 
-This function does not return any specific values.
+`true` - The function executed successfully.
+
+`false` - The function failed to execute. The player is not connected.
 
 ## Examples
 
@@ -40,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [DestroyObject](DestroyObject): Destroy an object.
 - [MoveObject](MoveObject): Move an object.
 - [BeginObjectEditing](BeginObjectEditing): Edit an object.
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit an object.
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit a player-object.
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [EndObjectEditing](EndObjectEditing): Cancel the edition of an object.
 

@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 Retorna o número de linhas de um resultado de [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Nome              | Descrição                                                  |
-| ----------------- | ---------------------------------------------------------- |
-| DBResult:dbresult | Resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery) |
+| Nome            | Descrição                                                  |
+| --------------- | ---------------------------------------------------------- |
+| DBResult:result | Resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery) |
 
 ## Retorno
 
@@ -24,7 +24,7 @@ Número de linhas no resultado.
 
 Examples_ListNames(DB:dbConnectionHandle)
 {
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     if (db_result_set)
     {

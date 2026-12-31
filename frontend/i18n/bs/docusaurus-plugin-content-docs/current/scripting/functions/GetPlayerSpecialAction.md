@@ -15,7 +15,7 @@ Dohvaća trenutnu specijalnu akciju igrača.
 
 ## Returns
 
-Specijalnu akciju igrača (pogledaj: [Specijalne Akcije](../resources/specialactions)).
+[Specijalnu akciju](../resources/specialactions) igrača.
 
 ## Primjeri
 

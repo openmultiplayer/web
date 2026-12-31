@@ -17,6 +17,10 @@ Obtém a velocidade do trem.
 | --------- | ---------------- |
 | vehicleid | O ID do veículo. |
 
+## Retornos
+
+A velocidade do trem. Retorna `0.0` se o veículo não existir.
+
 ## Exemplos
 
 ```pawn

@@ -17,6 +17,10 @@ tags: ["player", "vehicle"]
 | -------- | ----------------- |
 | playerid | 需要检测的玩家 ID |
 
+## 返回值
+
+玩家当前载具的[起落架状态](../resources/landinggearstate)。若玩家不存在或未乘坐载具，则返回 `0`。
+
 ## 示例代码
 
 ```pawn

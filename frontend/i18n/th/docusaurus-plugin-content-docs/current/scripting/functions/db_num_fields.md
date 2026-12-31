@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 Get the number of fields in a result.
 
-| Name              | Description             |
-| ----------------- | ----------------------- |
-| DBResult:dbresult | The result of db_query. |
+| Name              | Description                         |
+| ----------------- | ----------------------------------- |
+| DBResult:dbresult | The result of [db_query](db_query). |
 
 ## ส่งคืน
 
@@ -24,20 +24,26 @@ The number of fields in the result.
 // Declare "db_result" and select all rows and columns from "spawn_list"
 new DBResult:db_result = db_query(db_handle, "SELECT * FROM `spawn_list` WHERE 1;");
 
-// Print the amount of columns selected
-printf("Selected columns: %d", db_num_fields(db_result));
-
-// Do...
-do
+if (db_result)
 {
-    // ...
+    // Print the amount of columns selected
+    printf("Selected columns: %d", db_num_fields(db_result));
+
+    if (db_num_rows(db_result) > 0)
+    {
+        // Do...
+        do
+        {
+            // ...
+        }
+
+        // While next row has been fetched
+        while (db_next_row(db_result));
+    }
+
+    // Frees result
+    db_free_result(db_result);
 }
-
-// While next row has been fetched
-while (db_next_row(db_handle));
-
-// Frees result
-db_free_result(db_result);
 // ...
 ```
 
@@ -45,7 +51,7 @@ db_free_result(db_result);
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_query](db_query). But it's protected against _NULL_ references.
 
 :::
 

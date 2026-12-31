@@ -21,9 +21,9 @@ Callback này được gọi khi một người chơi bắn từ một vũ khí.
 
 ## Giá trị trả về
 
-0 - Ngăn viên đạn gây thiệt hại.
+**0** - Ngăn viên đạn gây thiệt hại.
 
-1 - Cho phép viên đạn gây thiệt hại.
+**1** - Cho phép viên đạn gây thiệt hại.
 
 Nó luôn được gọi đầu tiên trong filterscripts nên việc trả về 0 cũng sẽ ngăn các script khác thấy nó.
 

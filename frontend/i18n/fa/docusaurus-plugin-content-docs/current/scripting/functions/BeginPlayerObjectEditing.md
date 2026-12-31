@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-می‌توانید دوربین را حین ویرایش با فشردن و نگه داشتن کلید فاصله (یا W در وسیله نقلیه) و حرکت ماوس حرکت دهید.
+می‌توانید دوربین را حین ویرایش با فشردن و نگه داشتن **کلید فاصله** (یا **W** در وسیله نقلیه) و حرکت ماوس حرکت دهید.
 
 :::
 
@@ -60,3 +60,4 @@ public OnPlayerCommandText(playerid, cmdtext[])
 - [EditAttachedObject](EditAttachedObject): یک شی‌ء متصل شده را ویرایش می‌کند.
 - [BeginObjectSelecting](BeginObjectSelecting): یک شی‌ء را انتخاب می‌کند.
 - [EndObjectEditing](EndObjectEditing): ویرایش یک شی‌ء را لغو می‌کند.
+- [BeginObjectEditing](BeginObjectEditing): ویرایش یک آبجکت.

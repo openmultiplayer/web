@@ -17,7 +17,7 @@ Appelée lorsqu'un joueur change la peinture de son véhicule _(dans un transfen
 
 ## Valeur de retour
 
-Cette fonction ne retourne pas de valeur spécifique.
+Retournez **0** pour empêcher la modification d'être visible pour les autres joueurs.
 
 ## Exemple
 

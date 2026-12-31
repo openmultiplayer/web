@@ -21,11 +21,11 @@ tags: ["npc", "damage"]
 
 ## 返回值
 
-**1** - 此回调不会在其他滤镜脚本中被调用。
+**1** - 允许对 NPC 造成伤害。
 
-**0** - 允许在其他滤镜脚本中调用此回调。
+**0** - 阻止对 NPC 造成伤害。
 
-此回调始终在滤镜脚本中最先被调用，因此在滤镜脚本中返回 1 会阻止其他滤镜脚本处理此回调。
+此回调始终在游戏模式中优先触发。所有滤镜脚本都会收到此回调。只有最后一个脚本的返回值生效。
 
 ## 示例
 
@@ -40,16 +40,8 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 
         if (PlayerNPC[playerid] == npcid)
         {
-            if (issuerid == INVALID_PLAYER_ID)
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d 受到 %.1f 点伤害（武器：%d，身体部位：%d）",
-                    npcid, amount, _:weaponid, bodypart);
-            }
-            else
-            {
-                SendClientMessage(playerid, 0xFF8800FF, "NPC %d 受到了 %.1f 点伤害，来源玩家 %d（武器：%d，身体部位：%d）",
-                    npcid, amount, issuerid, _:weaponid, bodypart);
-            }
+            SendClientMessage(playerid, 0xFF8800FF, "NPC %d 受到了 %.1f 点伤害，来源玩家 %d（武器：%d，身体部位：%d）",
+                npcid, amount, issuerid, _:weaponid, bodypart);
         }
     }
     return 1;
@@ -59,8 +51,6 @@ public OnNPCTakeDamage(npcid, issuerid, Float:amount, WEAPON:weaponid, bodypart)
 ## 值得了解
 
 - 此回调在伤害实际应用到 NPC 之前调用
-- 返回 `false` 并不会阻止伤害生效
-- 如果伤害不是由玩家造成的，`issuerid` 参数将为 `INVALID_PLAYER_ID`
 - 身体部位使用与 `OnPlayerTakeDamage` 相同的常量
 
 ## 相关函数

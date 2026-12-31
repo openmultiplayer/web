@@ -18,16 +18,16 @@ Verifique se o jogador está usando o cliente oficial SA-MP.
 
 ## Retornos
 
-Retorna 1 se o jogador estiver usando o cliente oficial, caso contrário, 0.
+Retorna **1** se o jogador estiver usando o cliente oficial, caso contrário, **0**.
 
 ## Exemplos
 
 ```pawn
 public OnPlayerConnect(playerid)
 {
-    if (IsPlayerUsingOfficialClient(playerid) == 0)
+    if (!IsPlayerUsingOfficialClient(playerid))
     {
-        SendClientMessage(playerid, 0xFF0000FF, "[KICK]: You doesn't seem to be using the official sa-mp client!");
+        SendClientMessage(playerid, 0xFF0000FF, "[KICK]: You don't seem to be using the official sa-mp client!");
         Kick(playerid);
     }
 

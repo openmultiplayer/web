@@ -7,11 +7,11 @@ tags: ["sqlite"]
 
 ## คำอธิบาย
 
-Closes an SQLite database that was opened with db_open.
+Closes an SQLite database that was opened with [db_open](db_open).
 
-| Name  | Description                                                           |
-| ----- | --------------------------------------------------------------------- |
-| DB:db | The handle of the database connection to close (returned by db_open). |
+| Name  | Description                                                                      |
+| ----- | -------------------------------------------------------------------------------- |
+| DB:db | The handle of the database connection to close (returned by [db_open](db_open)). |
 
 ## ส่งคืน
 
@@ -31,7 +31,6 @@ public OnGameModeInit()
     {
         // Error
         print("Failed to open a connection to \"example.db\".");
-        SendRconCommand("exit");
     }
     else
     {
@@ -45,7 +44,7 @@ public OnGameModeInit()
 public OnGameModeExit()
 {
     // Close the connection to the database
-    db_close(db_handle);
+    if (db_handle) db_close(db_handle);
     // ...
     return 1;
 }
@@ -55,7 +54,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_open. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! Get a **valid handle** by using [db_open](db_open). But it's protected against _NULL_ references.
 
 :::
 

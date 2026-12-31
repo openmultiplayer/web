@@ -13,9 +13,9 @@ tags: ["rcon", "administration"]
 
 ## مقادیر برگشتی
 
-true: مجازه.
+**true**: مجازه.
 
-false: مجاز نیست.
+**false**: مجاز نیست.
 
 ## مثال‌ها
 

@@ -7,7 +7,7 @@ tags: ["dialog"]
 
 ## Deskripcija
 
-Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan [ShowPlayerDialog](../functions/ShowPlayerDialog) funkcijom bilo klikom dugmeta, klikom ENTER7ESC tipke ili duplim klikom na list item (ukoliko koristite list style dijalog).
+Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan [ShowPlayerDialog](../functions/ShowPlayerDialog) funkcijom bilo klikom dugmeta, klikom ENTER/ESC tipke ili duplim klikom na list item (ukoliko koristite list style dijalog).
 
 | Ime         | Deskripcija                                                                                                                            |
 | ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ Ovaj callback se poziva kada igrač odgovori na dijalog koji je pozvan [ShowPlay
 
 ## Returns
 
-Uvijek je pozvana prva u filterskripti tako da return-ovanje 1 tu blokira ostale filterskripte da je vide.
+Uvijek je pozvana prva u filterskripti tako da return-ovanje **1** tu blokira ostale filterskripte da je vide.
 
 ## Primjeri
 

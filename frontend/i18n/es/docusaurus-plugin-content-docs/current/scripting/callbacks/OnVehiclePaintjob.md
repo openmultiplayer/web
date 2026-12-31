@@ -16,7 +16,7 @@ Se llama cuando un jugador obtiene una vista previa de una capa de pintura adent
 
 ## Devoluciones
 
-0 - Prevendrá a filterscripts de recibir este callback.
+**0** - Prevendrá a filterscripts de recibir este callback.
 
 Siempre se llama primero en el gamemode.
 

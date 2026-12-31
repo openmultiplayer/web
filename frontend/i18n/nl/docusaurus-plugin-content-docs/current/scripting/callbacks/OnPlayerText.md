@@ -39,7 +39,7 @@ public OnPlayerText(playerid, text[])
 
 :::tip
 
-Standaard verstuurt deze callback een bericht met de inhoud van het bericht, de naam van de speler en hun ID. Return 0 negeert dit standaard gedrag, zoals gedemonstreerd in het codevoorbeeld hierboven.
+Standaard verstuurt deze callback een bericht met de inhoud van het bericht, de naam van de speler en hun ID. Return **0** negeert dit standaard gedrag, zoals gedemonstreerd in het codevoorbeeld hierboven.
 
 :::
 

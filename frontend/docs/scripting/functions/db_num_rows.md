@@ -33,18 +33,20 @@ The number of rows in the result.
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
     {
         // Allocate some memory to store results
         new result[256];
+        new rows = db_num_rows(db_result_set);
+        printf("Number of rows: %d", rows);
 
         // Do operations
         do
         {
-            // Add value from "example" field to the return value variable
+            // Read the "name" field into "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -112,7 +114,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** other than zero will crash your server! Get a valid database connection handle by using [db_query](db_query).
+Using an **invalid handle** other than zero will crash your server! Get a valid result set handle by using [db_query](db_query).
 
 :::
 

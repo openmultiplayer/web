@@ -16,7 +16,7 @@ Deze callback wordt aangeroepen wanneer een speler op een textdraw klikt of de s
 
 ## Returns
 
-Wordt altijd als eerste aangeroepen in filterscripts, dus return 1 blokkeert ook andere scripts om het te verwerken.
+Wordt altijd als eerste aangeroepen in filterscripts, dus return **1** blokkeert ook andere scripts om het te verwerken.
 
 ## Voorbeelden
 

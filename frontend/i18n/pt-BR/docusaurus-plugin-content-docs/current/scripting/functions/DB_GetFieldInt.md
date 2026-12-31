@@ -7,7 +7,7 @@ tags: ["sqlite"]
 
 ## Descrição
 
-Obtém o conteúdo de um campo como um número inteiro a partir de DB_ExecuteQuery.
+Obtém o conteúdo de um campo como um número inteiro a partir de [DB_ExecuteQuery](DB_ExecuteQuery).
 
 | Nome            | Descrição                           |
 | --------------- | ----------------------------------- |
@@ -64,7 +64,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Conjunto de resultados do banco de dados
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // Se o conjunto de resultados é válido
     if (db_result_set)
@@ -78,7 +78,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
             // Faz operações
             do
             {
-                // Adiciona o valor do campo "example" à variável de retorno
+                // Adiciona o valor do campo "value" à variável de retorno
                 ret += DB_GetFieldInt(db_result_set, target_field_index);
             }
 

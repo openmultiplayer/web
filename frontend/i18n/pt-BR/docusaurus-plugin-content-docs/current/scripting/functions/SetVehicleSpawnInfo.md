@@ -12,10 +12,6 @@ tags: ["vehicle"]
 
 Ajusta o modelo do veículo, localização de spawn, cores, atraso de reaparecimento e interior.
 
-## Retornos
-
-Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
-
 ## Parâmetros
 
 | Nome | Descrição |
@@ -30,6 +26,10 @@ Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 | colour2 | A [cor do veículo](../resources/vehiclecolorid) 2 a ser definida. |
 | respawnDelay = -2 | O atraso de reaparecimento do veículo será definido.                           |
 | interior = -2 | O ID interno a ser definido.                                     |
+
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 

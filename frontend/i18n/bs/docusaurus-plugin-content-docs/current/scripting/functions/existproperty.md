@@ -17,7 +17,7 @@ Provjeri da li imovina postoji.
 
 ## Returns
 
-Tačno (true) ako imovina postoji, uostalom netačno (false).
+Tačno (**true**) ako imovina postoji, uostalom netačno (**false**).
 
 ## Primjeri
 

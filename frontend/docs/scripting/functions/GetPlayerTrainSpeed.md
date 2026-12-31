@@ -11,15 +11,15 @@ tags: ["player", "vehicle"]
 
 Gets the speed of the player's train.
 
-## Returns
-
-The speed of the player's train. `0.0` if the player does not exist or is not in a vehicle.
-
 ## Parameters
 
 | Name     | Description           |
 | -------- | --------------------- |
 | playerid | The ID of the player. |
+
+## Returns
+
+The speed of the player's train. `0.0` if the player does not exist or is not in a vehicle.
 
 ## Examples
 

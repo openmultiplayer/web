@@ -15,7 +15,7 @@ Get a [pseudo-random number](https://en.wikipedia.org/wiki/Pseudorandom_number_g
 
 ## ส่งคืน
 
-A random number ranging from 0 to max-1.
+A random number ranging from 0 to **max**-1.
 
 ## ตัวอย่าง
 

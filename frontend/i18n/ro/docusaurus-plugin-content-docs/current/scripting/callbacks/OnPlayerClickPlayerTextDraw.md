@@ -16,7 +16,7 @@ Acest callback este apelat atunci când un jucător dă clic pe un player-textdr
 
 ## Returnări
 
-Este întotdeauna numit primul în filterscripts, așa că returnarea 1 acolo blochează și alte scripturi să-l vadă.
+Este întotdeauna numit primul în filterscripts, așa că returnarea **1** acolo blochează și alte scripturi să-l vadă.
 
 ## Exemple
 
@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Faceți-l selectabil
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Arată-l jucătorului
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

@@ -93,6 +93,7 @@ Când utilizați `EDIT_RESPONSE_UPDATE`, rețineți că acest callback nu va fi 
 ## Funcții similare
 
 - [EditObject](../functions/EditObject): Editați un obiect.
+- [EditPlayerObject](../functions/EditPlayerObject): Editați un obiect al jucătorului.
 - [CreateObject](../functions/CreateObject): Creați un obiect.
 - [DestroyObject](../functions/DestroyObject): Distruge un obiect.
 - [MoveObject](../functions/MoveObject): Mutați un obiect.

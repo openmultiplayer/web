@@ -19,7 +19,7 @@ Dieses Callback wird ausgeführt wenn ein Spieler einem Dialog antwortet(benutzt
 
 ## Rückgabe(return value)
 
-Wird in Filterscripts immer zuerst ausgeführt. Bei Nutzung von return 1 können andere Filterscripts es nicht erkennen.
+Wird in Filterscripts immer zuerst ausgeführt. Bei Nutzung von return **1** können andere Filterscripts es nicht erkennen.
 
 ## Beispiele
 

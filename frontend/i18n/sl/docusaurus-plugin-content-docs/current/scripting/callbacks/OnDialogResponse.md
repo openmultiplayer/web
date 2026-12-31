@@ -19,7 +19,7 @@ Ta "callback" se pokliče, ko se predvajalnik odzove na pogovorno okno s funkcij
 
 ## Returns
 
-Vedno je bila povabljena prva v "filterscript" torej vrnite 1 tam blokira ostale "filterscript" da glej jo.
+Vedno je bila povabljena prva v "filterscript" torej vrnite **1** tam blokira ostale "filterscript" da glej jo.
 
 ## Primeri
 

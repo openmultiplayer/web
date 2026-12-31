@@ -1,7 +1,7 @@
 ---
 title: TextDrawBoxColour
 sidebar_label: TextDrawBoxColour
-description: "Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'enableBox' de TextDrawUseBox for 'true')."
+description: "Ajusta a cor da caixa de texto."
 tags: ["textdraw"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["textdraw"]
 
 ## Descrição
 
-Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'enableBox' de TextDrawUseBox for 'true').
+Ajusta a cor da caixa de texto (usado apenas se o parâmetro 'enableBox' de [TextDrawUseBox](TextDrawUseBox) for 'true').
 
 | Nome | Descrição |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

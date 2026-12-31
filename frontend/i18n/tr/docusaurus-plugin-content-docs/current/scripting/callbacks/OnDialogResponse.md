@@ -19,9 +19,9 @@ Bu geri çağırma, bir oyuncu ShowPlayerDialog kullanılarak gösterilen bir di
 
 ## Çalışınca Vereceği Sonuçlar
 
-Her zaman öncelikle filterscriptlerde çağrılır.
+Filterscriptler içerisinde **1** olarak döndürmek diğer filterscripts'lerin bunu okumasını engeller.
 
-Filterscriptler içerisinde 1 olarak döndürmek diğer filterscripts'lerin bunu okumasını engeller.
+Her zaman öncelikle filterscriptlerde çağrılır.
 
 ## Örnek
 

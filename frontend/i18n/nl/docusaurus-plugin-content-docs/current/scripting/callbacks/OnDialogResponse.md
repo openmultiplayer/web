@@ -19,7 +19,7 @@ Deze callback wordt aangeroepen wanneer een speler reageert op een dialog die is
 
 ## Returns
 
-Deze callback wordt altijd als eerste aangeroepen in filterscripts. Return 1 blokkeert verwerking in andere filterscripts.
+Deze callback wordt altijd als eerste aangeroepen in filterscripts. Return **1** blokkeert verwerking in andere filterscripts.
 
 ## Voorbeelden
 

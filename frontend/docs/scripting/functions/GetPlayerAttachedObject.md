@@ -31,7 +31,7 @@ Gets the player attachment object data by index.
 
 ## Returns
 
-Always returns true.
+Returns **false** if the player or their object data is unavailable, otherwise **true**.
 
 ## Examples
 

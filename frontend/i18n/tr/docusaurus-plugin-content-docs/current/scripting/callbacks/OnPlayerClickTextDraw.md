@@ -16,7 +16,7 @@ Bu geri çağırma bir oyuncu bir textdrawa tıkladığında ya da ESC tuşu ile
 
 ## Çalışınca Vereceği Sonuçlar
 
-Filterscriptlerde her zaman ilk çağırılır, 1 değerini döndürmek diğer filterscriptlerin görmesini engeller.
+Filterscriptlerde her zaman ilk çağırılır, **1** değerini döndürmek diğer filterscriptlerin görmesini engeller.
 
 ## Örnek
 
@@ -32,9 +32,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

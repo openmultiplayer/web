@@ -175,8 +175,8 @@ Put column names in the header row, not in the first row of data:
 |         |                 |
 | ------- | --------------- |
 | Health  | Engine Status   |
-| 650     | Undamaged       |
-| 650-550 | White Smoke     |
+| > 650   | Undamaged       |
+| 550-650 | White Smoke     |
 ```
 
 **Do:**
@@ -184,8 +184,8 @@ Put column names in the header row, not in the first row of data:
 ```md
 | Health  | Engine Status   |
 | ------- | --------------- |
-| 650     | Undamaged       |
-| 650-550 | White Smoke     |
+| > 650   | Undamaged       |
+| 550-650 | White Smoke     |
 ```
 
 ### Images

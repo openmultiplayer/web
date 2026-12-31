@@ -16,7 +16,7 @@ Cette callback est appelée quand un joueur clique sur un player-textdraw. Mais 
 
 ## Valeur de retour
 
-La callback est toujours appelée en premier dans les filterscripts, donc return 1, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
+La callback est toujours appelée en premier dans les filterscripts, donc return **1**, faute de quoi les autres scripts ne pourront pas communiquer avec cette callback.
 
 ## Exemple
 
@@ -33,11 +33,11 @@ public OnPlayerConnect(playerid)
     PlayerTextDrawFont(playerid, gPlayerTextDraw[playerid], 1);
     PlayerTextDrawLetterSize(playerid, gPlayerTextDraw[playerid], 0.250000, 1.000000);
     PlayerTextDrawColor(playerid, gPlayerTextDraw[playerid], 0xffffffff);
-    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetProportional(playerid, gPlayerTextDraw[playerid], true);
     PlayerTextDrawSetShadow(playerid, gPlayerTextDraw[playerid], 1);
 
     // Le rendre sélectionnable
-    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], 1);
+    PlayerTextDrawSetSelectable(playerid, gPlayerTextDraw[playerid], true);
 
     // Le montrer au joueur
     PlayerTextDrawShow(playerid, gPlayerTextDraw[playerid]);

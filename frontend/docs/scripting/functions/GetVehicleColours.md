@@ -11,10 +11,6 @@ tags: ["vehicle"]
 
 Gets the vehicle colours.
 
-## Returns
-
-Returns `true` if the operation was successful, `false` otherwise.
-
 ## Parameters
 
 | Name      | Description                                                          |
@@ -22,6 +18,10 @@ Returns `true` if the operation was successful, `false` otherwise.
 | vehicleid | The ID of the vehicle.                                               |
 | &colour1  | A variable in which to store the colour1 value, passed by reference. |
 | &colour2  | A variable in which to store the colour2 value, passed by reference. |
+
+## Returns
+
+Returns `true` if the operation was successful, `false` otherwise.
 
 ## Examples
 

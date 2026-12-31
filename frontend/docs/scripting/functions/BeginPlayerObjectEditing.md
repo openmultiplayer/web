@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-You can move the camera while editing by pressing and holding the spacebar (or W in vehicle) and moving your mouse.
+You can move the camera while editing by pressing and holding the **spacebar** (or **W** in vehicle) and moving your mouse.
 
 :::
 
@@ -60,3 +60,4 @@ You can move the camera while editing by pressing and holding the spacebar (or W
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [BeginObjectSelecting](BeginObjectSelecting): Select an object.
 - [EndObjectEditing](EndObjectEditing): Cancel the edition of an object.
+- [BeginObjectEditing](BeginObjectEditing): Edit an object.

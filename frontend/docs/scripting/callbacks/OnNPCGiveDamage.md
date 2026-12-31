@@ -21,11 +21,9 @@ This callback is called when an NPC gives damage to a player.
 
 ## Returns
 
-1 - Callback will not be called in other filterscripts.
+Returning **1** or **0** allows this callback to be called in other filterscripts.
 
-0 - Allows this callback to be called in other filterscripts.
-
-It is always called first in filterscripts so returning 1 there blocks other filterscripts from processing it.
+It is always called first in gamemode.
 
 ## Examples
 
@@ -50,7 +48,6 @@ public OnNPCGiveDamage(npcid, damagedid, Float:amount, WEAPON:weaponid, bodypart
 
 ## Good to know
 
-- This callback is called before the damage is actually applied to the player
 - Returning `false` will NOT prevent the damage from being applied
 - The `bodypart` parameter uses the same values as `OnPlayerTakeDamage`
 

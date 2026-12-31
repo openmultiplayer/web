@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | ------------------------------------------------------------ |
 | playerid          | آی‌دی بازیکنی که player-textdraw متعلق بهش هست               |
 | PlayerText:textid | آی‌دی player-textdraw که می‌خوای رنگ پس زمینه‌ش رو تنظیم کنی |
-| backgroundColour  | رنگی که textdraw باهاش تنظیم می‌شه.                          |
+| backgroundColor   | رنگی که textdraw باهاش تنظیم می‌شه.                          |
 
 ## مقادیر بازگشتی
 
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-اگه از [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) با اندازه > 0 استفاده کنی، رنگ outline با رنگی که در PlayerTextDrawBackgroundColour استفاده شده مطابقت می‌کنه. تغییر مقدار رنگ به نظر می‌رسه که رنگ استفاده شده در [PlayerTextDrawColour](PlayerTextDrawColour) رو تغییر می‌ده.
+اگه از [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) با اندازه > 0 استفاده کنی، رنگ outline با رنگی که در PlayerTextDrawBackgroundColor استفاده شده مطابقت می‌کنه. تغییر مقدار رنگ به نظر می‌رسه که رنگ استفاده شده در [PlayerTextDrawColor](PlayerTextDrawColor) رو تغییر می‌ده.
 
 :::
 

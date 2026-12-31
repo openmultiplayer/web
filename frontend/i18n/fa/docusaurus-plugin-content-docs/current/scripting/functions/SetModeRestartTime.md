@@ -19,9 +19,9 @@ tags: ["gamemode", "server"]
 
 ## مقادیر بازگشتی
 
-1 - تابع با موفقیت اجرا شد.
+**1** - تابع با موفقیت اجرا شد.
 
-0 - تابع در اجرا ناکام بود. این به معنی آن است که ثانیه‌های مشخص شده نباید کمتر از 1 باشد.
+**0** - تابع در اجرا ناکام بود. این به معنی آن است که ثانیه‌های مشخص شده نباید کمتر از 0.001 باشد.
 
 ## مثال‌ها
 
@@ -36,7 +36,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         }
 
         SetModeRestartTime(5.0);
-        SendClientMessage(playerid, -1, "[SERVER]: The server will restart in 5 seconds.");
+        SendClientMessage(playerid, -1, "[SERVER]: The server restart delay is 5 seconds.");
         return 1;
     }
     return 0;

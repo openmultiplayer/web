@@ -12,7 +12,7 @@ Adjusts the text draw area background color (the outline/shadow - NOT the box. F
 | Name             | Description                                           |
 | ---------------- | ----------------------------------------------------- |
 | Text:textid      | The ID of the textdraw to set the background color of |
-| backgroundColour | The color that the textdraw should be set to.         |
+| backgroundColor  | The color that the textdraw should be set to.         |
 
 ## Returns
 
@@ -27,7 +27,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 425.0, "This is an example textdraw");
     TextDrawUseBox(gMyTextdraw, true);
-    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
+    TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Set the background color of gMyTextdraw to white
     return 1;
 }
 ```

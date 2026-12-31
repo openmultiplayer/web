@@ -9,9 +9,9 @@ tags: ["server", "console variable"]
 
 Dobij cjelobrojnu (integer) vrijednost varijable iz konzole.
 
-| Ime             | Deskripcija                                     |
-| --------------- | ----------------------------------------------- |
-| const varname[] | Ime integer varijable za dobijanje vrijednosti. |
+| Ime          | Deskripcija                                     |
+| ------------ | ----------------------------------------------- |
+| const cvar[] | Ime integer varijable za dobijanje vrijednosti. |
 
 ## Returns
 

@@ -35,7 +35,7 @@ public OnGameModeInit()
     if (gDBConnectionHandle)
     {
         // 执行数据库查询
-        new DBResult:result_set = DB_ExecuteQuery("SELECT * FROM `examples`");
+        new DBResult:result_set = DB_ExecuteQuery(gDBConnectionHandle, "SELECT * FROM `examples`");
         print("成功连接数据库 \"example.db\"");
 
         if (result_set)
@@ -69,7 +69,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用零以外的非法结果集句柄将导致服务器崩溃！请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
+请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
 
 :::
 

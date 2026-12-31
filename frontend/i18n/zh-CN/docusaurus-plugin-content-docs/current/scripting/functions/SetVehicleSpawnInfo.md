@@ -11,10 +11,6 @@ tags: ["vehicle"]
 
 调整载具模型、生成位置、颜色、重生延迟与室内空间。
 
-## 返回值
-
-如果操作成功则返回`true`，否则返回`false`。
-
 ## 参数
 
 | 参数              | 说明                                          |
@@ -29,6 +25,10 @@ tags: ["vehicle"]
 | colour2           | 副[载具颜色](../resources/vehiclecolorid)     |
 | respawnDelay = -2 | 要设置的载具重生延迟                          |
 | interior = -2     | 要设置的室内空间 ID                           |
+
+## 返回值
+
+如果操作成功则返回`true`，否则返回`false`。
 
 ## 示例
 

@@ -29,7 +29,6 @@ public OnGameModeInit()
     {
         // Error
         print("Failed to open a connection to \"example.db\".");
-        SendRconCommand("exit");
     }
     else
     {
@@ -43,7 +42,7 @@ public OnGameModeInit()
 public OnGameModeExit()
 {
     // Close the connection to the database
-    db_close(db_handle);
+    if (db_handle) db_close(db_handle);
     // ...
     return 1;
 }

@@ -7,7 +7,7 @@ tags: ["player"]
 
 ## 描述
 
-获取玩家当前激活的[特殊动作](../resources/specialactions)状态
+获取玩家当前激活的特殊动作状态
 
 | 参数名   | 说明              |
 | -------- | ----------------- |
@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## 返回值
 
-返回玩家的特殊动作状态（参见：[特殊动作 ID 列表](../resources/specialactions)）
+返回玩家的[特殊动作](../resources/specialactions)状态
 
 ## 示例代码
 

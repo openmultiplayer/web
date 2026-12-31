@@ -1,7 +1,7 @@
 ---
 title: TextDrawBoxColour
 sidebar_label: TextDrawBoxColour
-description: 调整文本绘图的方框颜色（仅在 TextDrawUseBox 的 'enableBox' 参数为 'true' 时生效）。
+description: 调整文本绘图的方框颜色。
 tags: ["textdraw"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["textdraw"]
 
 ## 描述
 
-调整文本绘图的方框颜色（仅在 TextDrawUseBox 的 'enableBox' 参数设置为 'true' 时生效）。
+调整文本绘图的方框颜色（仅在 [TextDrawUseBox](TextDrawUseBox) 的 'enableBox' 参数设置为 'true' 时生效）。
 
 | 参数        | 说明                                                                                                                   |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------- |

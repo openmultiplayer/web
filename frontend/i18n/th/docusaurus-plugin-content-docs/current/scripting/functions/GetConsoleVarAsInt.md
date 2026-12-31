@@ -9,9 +9,9 @@ tags: ["server", "console variable"]
 
 Get the integer value of a console variable.
 
-| Name            | Description                                           |
-| --------------- | ----------------------------------------------------- |
-| const varname[] | The name of the integer variable to get the value of. |
+| Name         | Description                                           |
+| ------------ | ----------------------------------------------------- |
+| const cvar[] | The name of the integer variable to get the value of. |
 
 ## ส่งคืน
 

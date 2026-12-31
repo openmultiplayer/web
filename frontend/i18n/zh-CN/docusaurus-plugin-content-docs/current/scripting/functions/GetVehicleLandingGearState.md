@@ -17,6 +17,10 @@ tags: ["vehicle"]
 | --------- | ----------- |
 | vehicleid | 载具的 ID。 |
 
+## 返回值
+
+载具的[起落架状态](../resources/landinggearstate)。若载具不存在，则返回 `0`。
+
 ## 示例代码
 
 ```pawn

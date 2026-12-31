@@ -11,15 +11,15 @@ tags: ["vehicle"]
 
 Gets the hydra reactor angle of the vehicle.
 
-## Returns
-
-The hydra reactor angle of the vehicle. `0` if the vehicle does not exist.
-
 ## Parameters
 
 | Name      | Description            |
 | --------- | ---------------------- |
 | vehicleid | The ID of the vehicle. |
+
+## Returns
+
+The hydra reactor angle of the vehicle. `0` if the vehicle does not exist.
 
 ## Examples
 
@@ -31,7 +31,7 @@ new reactorAngle = GetVehicleHydraReactorAngle(vehicleid);
 
 :::note
 
-The default value is 5000 if the angle hasn’t changed, and 0 if it is fully up. Otherwise, it seems to be returning random values.
+The default value is **5000** if the angle hasn’t changed, and **0** if it is fully up. Otherwise, it seems to be returning random values.
 
 :::
 

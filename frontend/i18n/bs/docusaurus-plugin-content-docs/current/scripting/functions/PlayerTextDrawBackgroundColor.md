@@ -27,7 +27,7 @@ new PlayerText:gMyTextdraw;
 public OnPlayerConnect(playerid)
 {
     gMyTextdraw = CreatePlayerTextDraw(playerid, 320.0, 425.0, "Ovo je primjer textdrawa");
-    PlayerTextDrawUseBox(playerid, gMyTextdraw, 1);
+    PlayerTextDrawUseBox(playerid, gMyTextdraw, true);
     PlayerTextDrawBackgroundColor(playerid, gMyTextdraw, 0xFFFFFFFF); // Postavi mu boju pozadine na bijelu
     return 1;
 }

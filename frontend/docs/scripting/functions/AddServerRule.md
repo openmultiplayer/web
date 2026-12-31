@@ -19,7 +19,7 @@ Add a server rule.
 
 ## Returns
 
-Returns true if the function executed successfully, otherwise false.
+Returns **true** if the function executed successfully, otherwise **false**.
 
 ## Examples
 

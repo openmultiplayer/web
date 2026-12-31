@@ -64,7 +64,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
     new ret;
 
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -78,7 +78,7 @@ Examples_CalculateSum(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Add value from "value" field to the return value variable
                 ret += db_get_field_int(db_result_set, target_field_index);
             }
 
@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از یک **handle نامعتبر** غیر از صفر سرور شما رو کرش می‌کنه! یک handle اتصال پایگاه داده معتبر رو با استفاده از [db_query](db_query) دریافت کنید.
+استفاده از یک **handle نامعتبر** غیر از صفر سرور شما رو کرش می‌کنه! یک handle معتبر مجموعه نتایج رو با استفاده از [db_query](db_query) دریافت کنید.
 
 :::
 

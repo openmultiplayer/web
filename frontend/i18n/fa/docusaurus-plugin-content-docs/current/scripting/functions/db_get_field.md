@@ -18,7 +18,7 @@ tags: ["sqlite"]
 
 ## مقدار بازگشتی
 
-اگر handle نتیجه معتبر باشه و ستون در دسترس باشه 1 برمی‌گردونه، وگرنه 0.
+اگر handle نتیجه معتبر باشه و ستون در دسترس باشه **1** برمی‌گردونه، وگرنه **0**.
 
 ## مثال
 
@@ -63,7 +63,7 @@ static FindFieldIndexByName(DBResult:dbResultSet, const fieldName[])
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Database result set
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // If database result set is valid
     if (db_result_set)
@@ -80,7 +80,7 @@ Examples_ListNames(DB:dbConnectionHandle)
             // Do operations
             do
             {
-                // Add value from "example" field to the return value variable
+                // Read the "name" field into "result"
                 db_get_field(db_result_set, target_field_index, result, sizeof result);
             }
 
@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از یک **handle نامعتبر** غیر از صفر سرور شما رو کرش می‌کنه! یک handle اتصال پایگاه داده معتبر رو با استفاده از [db_query](db_query) دریافت کنید.
+استفاده از یک **handle نامعتبر** غیر از صفر سرور شما رو کرش می‌کنه! یک handle معتبر مجموعه نتایج رو با استفاده از [db_query](db_query) دریافت کنید.
 
 :::
 

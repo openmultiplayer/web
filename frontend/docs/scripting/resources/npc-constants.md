@@ -27,15 +27,15 @@ This page lists all constants specific to NPC functions in open.mp.
 
 Used by functions like [NPC_Move](../functions/NPC_Move), [NPC_MoveByPath](../functions/NPC_MoveByPath), [NPC_EnterVehicle](../functions/NPC_EnterVehicle), and [NPC_PlayNode](../functions/NPC_PlayNode).
 
-| Value | Constant              | Description                                          |
-| ----- | --------------------- | ---------------------------------------------------- |
-| -1    | UNKNOWN_NPC_MOVE_TYPE | Unknown movement type                                |
-| 0     | NPC_MOVE_TYPE_NONE    | No movement                                          |
-| 1     | NPC_MOVE_TYPE_WALK    | NPC walks to destination                             |
-| 2     | NPC_MOVE_TYPE_JOG     | NPC jogs to destination (default for most functions) |
-| 3     | NPC_MOVE_TYPE_SPRINT  | NPC sprints to destination                           |
-| 4     | NPC_MOVE_TYPE_DRIVE   | NPC drives to destination (vehicle movement)         |
-| 5     | NPC_MOVE_TYPE_AUTO    | Automatic movement type                              |
+| Value | Constant              | Description                                  |
+| ----- | --------------------- | -------------------------------------------- |
+| -1    | UNKNOWN_NPC_MOVE_TYPE | Unknown movement type                        |
+| 0     | NPC_MOVE_TYPE_NONE    | No movement                                  |
+| 1     | NPC_MOVE_TYPE_WALK    | NPC walks to destination                     |
+| 2     | NPC_MOVE_TYPE_JOG     | NPC jogs to destination                      |
+| 3     | NPC_MOVE_TYPE_SPRINT  | NPC sprints to destination                   |
+| 4     | NPC_MOVE_TYPE_DRIVE   | NPC drives to destination (vehicle movement) |
+| 5     | NPC_MOVE_TYPE_AUTO    | Automatic movement type (default)            |
 
 ## Movement Speed
 

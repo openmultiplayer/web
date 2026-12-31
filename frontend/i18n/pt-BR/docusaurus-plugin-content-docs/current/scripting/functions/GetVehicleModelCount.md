@@ -18,6 +18,10 @@ Obtém a contagem de modelos de um modelo de veículo.
 | ------- | ---------------------------------------------------- |
 | modelid | O ID do [modelo do veículo](../resources/vehicleid). |
 
+## Retornos
+
+A quantidade de veículos do modelo especificado. Retorna `0` se o ID do modelo estiver fora do intervalo válido (400 a 611).
+
 ## Exemplos
 
 ```pawn

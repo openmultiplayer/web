@@ -47,5 +47,5 @@ Type 'varlist' in the server console to display a list of available server varia
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
-- GetServerVarAsString: Retreive a server variable as a string.
-- GetServerVarAsInt: Retreive a server variable as an integer.
+- [GetServerVarAsString](GetServerVarAsString): Retrieve a server variable as a string.
+- [GetServerVarAsInt](GetServerVarAsInt): Retrieve a server variable as an integer.

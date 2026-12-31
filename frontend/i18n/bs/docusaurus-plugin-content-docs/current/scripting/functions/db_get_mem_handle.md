@@ -17,7 +17,7 @@ Dobiva **memorijski upravitelj** za vezu SQLite databaze koja je otvorena s [db_
 
 | Ime   | Deskripcija                                           |
 | ----- | ----------------------------------------------------- |
-| DB:db | Indeks upita (returna/vraća ga [db_query](db_query)). |
+| DB:db | Indeks veze (returna/vraća ga [db_open](db_open)).    |
 
 ## Returns
 
@@ -94,6 +94,6 @@ Upotreba nevaljanog upravitelja databaze koja nije nula srušit će vaš server!
 - [db_get_field_assoc_int](db_get_field_assoc_int): Dobijte sadržaj polja kao cijeli broj s navedenim imenom iz trenutnog reda rezultata.
 - [db_get_field_float](db_get_field_float): Dobijte sadržaj polja kao float broj s navedenim imenom iz trenutnog reda rezultata.
 - [db_get_field_assoc_float](db_get_field_assoc_float): Dobij sadržaj polja kao float broj s navedenim imenom polja.
-- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za vezu SQLite databaze koja je dodijeljena sa s `db_query`.
+- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za skup rezultata SQLite upita koji vraća `db_query`.
 - [db_debug_openfiles](db_debug_openfiles): Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 - [db_debug_openresults](db_debug_openresults): Dobiva broj rezultata otvorene databaze.

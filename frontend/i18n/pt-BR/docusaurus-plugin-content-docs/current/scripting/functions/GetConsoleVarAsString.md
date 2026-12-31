@@ -36,7 +36,7 @@ public OnGameModeInit()
 
 :::note
 
-Quando _filterscripts_ ou _plugins_ são especificados como varname, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado.
+Quando _filterscripts_ ou _plugins_ são especificados como `cvar`, esta função retorna apenas o nome do primeiro filterscript ou plugin especificado.
 
 :::
 

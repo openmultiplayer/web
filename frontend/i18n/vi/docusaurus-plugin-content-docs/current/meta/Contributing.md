@@ -141,10 +141,10 @@ Nếu bảng có tiêu đề, chúng nằm ở phần trên:
   |          |                                |
   | -------- | ------------------------------ |
   | Sức Khỏe | Tình Trạng Động Cơ             |
-  | 650      | Không bị hỏng                  |
-  | 650-550  | Khói trắng                     |
-  | 550-390  | Khói xám                       |
-  | 390-250  | Khói đen                       |
+  | > 650    | Không bị hỏng                  |
+  | 550-650  | Khói trắng                     |
+  | 390-550  | Khói xám                       |
+  | 250-390  | Khói đen                       |
   | < 250    | Bị cháy (sẽ nổ trong vài giây) |
   ```
 
@@ -153,10 +153,10 @@ Nếu bảng có tiêu đề, chúng nằm ở phần trên:
   ```md
   | Sức Khỏe | Tình Trạng Động Cơ             |
   | -------- | ------------------------------ |
-  | 650      | Không bị hỏng                  |
-  | 650-550  | Khói trắng                     |
-  | 550-390  | Khói xám                       |
-  | 390-250  | Khói đen                       |
+  | > 650    | Không bị hỏng                  |
+  | 550-650  | Khói trắng                     |
+  | 390-550  | Khói xám                       |
+  | 250-390  | Khói đen                       |
   | < 250    | Bị cháy (sẽ nổ trong vài giây) |
   ```
 

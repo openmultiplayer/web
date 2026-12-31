@@ -27,18 +27,20 @@ Broj redaka u rezultatu.
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // Skup rezultata rezultata baze podataka
-    new DBResult:db_result_set = db_query("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // Ako je zbir rezultata rezultata baze podataka valjan
     if (db_result_set)
     {
         // Allocate some memory to store results
         new result[256];
+        new rows = db_num_rows(db_result_set);
+        printf("Broj redova: %d", rows);
 
         // Radi operacije
         do
         {
-            // Dodajte vrijednost iz polja "primjer" u varijablu povratne vrijednosti
+            // Spremite vrijednost polja "name" u "result"
             db_get_field_assoc(db_result_set, "name", result, sizeof result);
         }
 
@@ -106,7 +108,7 @@ public OnGameModeExit()
 
 :::warning
 
-Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći identifikator skupa rezultata pomoću [db_query](db_query).
 
 :::
 
@@ -126,6 +128,6 @@ Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš ser
 - [db_get_field_float](db_get_field_float): Dobijte sadržaj polja kao float broj s navedenim imenom iz trenutnog reda rezultata.
 - [db_get_field_assoc_float](db_get_field_assoc_float): Dobij sadržaj polja kao float broj s navedenim imenom polja.
 - [db_get_mem_handle](db_get_mem_handle): Dobij memorijski upravitelj za vezu SQLite databaze koja je otvorena s `db_open`.
-- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za vezu SQLite databaze koja je dodijeljena sa s `db_query`.
+- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za skup rezultata SQLite upita koji vraća `db_query`.
 - [db_debug_openfiles](db_debug_openfiles): Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 - [db_debug_openresults](db_debug_openresults): Dobiva broj rezultata otvorene databaze.

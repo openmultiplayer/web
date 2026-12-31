@@ -30,7 +30,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 240.0, "_");
     TextDrawFont(gMyTextdraw, TEXT_DRAW_FONT_MODEL_PREVIEW);
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBoxColor(gMyTextdraw, 0x000000FF);
     TextDrawTextSize(gMyTextdraw, 40.0, 40.0);
     TextDrawSetPreviewModel(gMyTextdraw, 411); // Display model 411 (Infernus)

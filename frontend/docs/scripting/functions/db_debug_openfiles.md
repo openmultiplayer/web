@@ -15,9 +15,17 @@ This function is deprecated. Please see [DB_GetDatabaseConnectionCount](DB_GetDa
 
 The function gets the number of open database connections for debugging purposes.
 
+The function has no parameters.
+
 ## Returns
 
 The number of open database connections.
+
+## Examples
+
+```pawn
+printf("Database connection count: %d", db_debug_openfiles());
+```
 
 ## Related Functions
 

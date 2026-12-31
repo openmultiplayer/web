@@ -13,7 +13,7 @@ tags: ["player", "textdraw", "playertextdraw"]
 | ----------------- | ----------------------------------------- |
 | playerid          | 要设置方框颜色的玩家文本绘图所属玩家的 ID |
 | PlayerText:textid | 要设置方框颜色的玩家文本绘图的 ID         |
-| boxColour         | 需要设置的方框颜色值（支持透明度）        |
+| boxColor          | 需要设置的方框颜色值（支持透明度）        |
 
 ## 返回值
 

@@ -26,7 +26,7 @@ new Text: gMyTextdraw;
 public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 425.0, "Ovo je primjer textdrawa");
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBackgroundColor(gMyTextdraw, 0xFFFFFFFF); // Postavlja pozadinu MyTextdraw-a u bijelu
     return 1;
 }
@@ -36,7 +36,7 @@ public OnGameModeInit()
 
 :::note
 
-Ako je TextDrawSetOutline korišten sa veličinom > 0, boja outline-a će se uklopiti sa bojom korištenom u TextDrawBackgroundColor. Mijenjanjem vrijednosti boje se čini kao da mijenja boju korištenu u TextDrawColor.
+Ako je [TextDrawSetOutline](TextDrawSetOutline) korišten sa veličinom > 0, boja outline-a će se uklopiti sa bojom korištenom u TextDrawBackgroundColor. Mijenjanjem vrijednosti boje se čini kao da mijenja boju korištenu u [TextDrawColor](TextDrawColor).
 
 :::
 

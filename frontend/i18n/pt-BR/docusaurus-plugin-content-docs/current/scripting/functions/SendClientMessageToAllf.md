@@ -18,17 +18,17 @@ A função [SendClientMessageToAll](SendClientMessageToAll) agora está integrad
 
 ## Descrição
 
-Exibe uma mensagem formatada no chat para todos os jogadores. Este é um equivalente multijogador de SendClientMessage.
+Exibe uma mensagem formatada no chat para todos os jogadores. Este é um equivalente multijogador de [SendClientMessage](SendClientMessage).
 
-| Nome | Descrição |
-| ----------------- | ------------------------------------------------- |
-| color | A cor da mensagem (formato hexadecimal 0xRRGGBBAA). |
-| const message[] | A mensagem a ser exibida (máximo de 144 caracteres).         |
-| \{Float, \_\}:... | Número indefinido de argumentos de qualquer tag |
+| Nome             | Descrição                                                |
+| ---------------- | -------------------------------------------------------- |
+| color            | A cor da mensagem (formato hexadecimal 0xRRGGBBAA).      |
+| const format[]   | A mensagem a ser exibida **(máximo de 144 caracteres)**. |
+| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.         |
 
 ## Retornos
 
-Esta função sempre retorna true (1).
+Esta função sempre retorna **true (1)**.
 
 ## Exemplos
 
@@ -46,3 +46,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
+## Bom saber
+
+:::warning
+
+Evite usar especificadores de formato em suas mensagens sem formatar a string enviada. Caso contrário, isso resultará em travamentos.
+
+:::
+
+## Funções Relacionadas
+
+- [SendClientMessage](SendClientMessage): Envie uma mensagem para um determinado jogador.
+- [SendPlayerMessageToAll](SendPlayerMessageToAll): Força um jogador a enviar texto para todos os jogadores.

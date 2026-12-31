@@ -15,9 +15,17 @@ This function is deprecated. Please see [DB_GetDatabaseResultSetCount](DB_GetDat
 
 The function gets the number of open database results.
 
+The function has no parameters.
+
 ## Returns
 
 The number of open database results.
+
+## Examples
+
+```pawn
+printf("Database result set count: %d", db_debug_openresults());
+```
 
 ## Related Functions
 

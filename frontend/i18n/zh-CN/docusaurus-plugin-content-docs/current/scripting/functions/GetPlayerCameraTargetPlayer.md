@@ -35,7 +35,7 @@ if (IsPlayerAdmin(playerTarget))
 :::warning
 
 - 此函数默认关闭以节省带宽。使用 [EnablePlayerCameraTarget](EnablePlayerCameraTarget) 为每个玩家启用。
-- 请勿与[GetPlayerTargetPlayer](GetPlayerTargetPlayer)混淆。GetPlayerTargetPlayer 返回玩家正在用武器**瞄准**的玩家 ID，而此函数返回玩家视角中心点所**指向**的玩家 ID
+- 请勿与[GetPlayerTargetPlayer](GetPlayerTargetPlayer)混淆。GetPlayerTargetPlayer 返回玩家正在用武器*瞄准*的玩家 ID，而此函数返回玩家**视角中心点**所*指向*的玩家 ID
 
 :::
 

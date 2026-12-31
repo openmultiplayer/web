@@ -18,7 +18,7 @@ tags: ["3dtextlabel"]
 
 ## 返回值
 
-此函数始终返回 true。
+3D 文本标签存在时返回 **true**，否则返回 **false**。
 
 ## 示例
 

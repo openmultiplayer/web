@@ -14,11 +14,11 @@ Makes an NPC navigate through predefined navigation nodes using the game's built
 | Name          | Description                                                            |
 | ------------- | ---------------------------------------------------------------------- |
 | npcid         | The ID of the NPC                                                      |
-| nodeId        | The ID of the node to navigate                                         |
-| moveType      | Movement type (default: NPC_MOVE_TYPE_JOG)                             |
-| Float:speed   | Movement speed (default: NPC_MOVE_SPEED_AUTO)                          |
+| nodeid        | The ID of the node to navigate                                         |
+| moveType      | Movement type (default: `NPC_MOVE_TYPE_AUTO`)                          |
+| Float:speed   | Movement speed (default: `NPC_MOVE_SPEED_AUTO`)                        |
 | Float:radius  | Radius around nodes to consider as reached (default: 0.0)              |
-| bool:setangle | Whether to update NPC's facing angle during navigation (default: true) |
+| bool:setAngle | Whether to update NPC's facing angle during navigation (default: true) |
 
 ## Returns
 

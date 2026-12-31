@@ -20,9 +20,9 @@ Execute uma verificação de memória no cliente.
 
 ## Retornos
 
-1: A função foi executada com sucesso.
+**1**: A função foi executada com sucesso.
 
-0: A função não foi executada. O jogador não está conectado.
+**0**: A função não foi executada. O jogador não está conectado.
 
 ## Exemplos
 

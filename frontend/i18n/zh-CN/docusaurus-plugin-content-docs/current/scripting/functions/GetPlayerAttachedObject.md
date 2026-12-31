@@ -31,7 +31,7 @@ tags: ["player", "object", "attachment"]
 
 ## 返回值
 
-总是返回 true。
+玩家不存在或无法获取其物体数据时返回 **false**，否则返回 **true**。
 
 ## 示例代码
 

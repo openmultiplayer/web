@@ -11,13 +11,13 @@ tags: ["npc", "movement", "path"]
 
 使 NPC 沿预定义路径移动，支持多种移动选项。
 
-| 参数            | 说明                                  |
-| --------------- | ------------------------------------- |
-| npcid           | NPC 的 ID                             |
-| pathid          | 要跟随的路径 ID                       |
-| moveType        | 移动类型（默认：NPC_MOVE_TYPE_JOG）   |
-| Float:moveSpeed | 移动速度（默认：NPC_MOVE_SPEED_AUTO） |
-| bool:reversed   | 是否反向跟随路径（默认：false）       |
+| 参数            | 说明                                    |
+| --------------- | --------------------------------------- |
+| npcid           | NPC 的 ID                               |
+| pathid          | 要跟随的路径 ID                         |
+| moveType        | 移动类型（默认：`NPC_MOVE_TYPE_AUTO`）  |
+| Float:moveSpeed | 移动速度（默认：`NPC_MOVE_SPEED_AUTO`） |
+| bool:reversed   | 是否反向跟随路径（默认：false）         |
 
 ## 返回值
 
@@ -34,11 +34,9 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (npcid == INVALID_NPC_ID)
             return SendClientMessage(playerid, 0xFF0000FF, "你没有在调试NPC。");
 
-        new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
-
-        if (NPC_IsValidPath(PlayerPatrolPath[playerid]))
+        if (NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK))
         {
-            NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK);
+            new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
             SendClientMessage(playerid, 0x00FF00FF, "NPC %d 开始巡逻路线，共 %d 个点", npcid, count);
 
             StopPlayerPatrolTimer(playerid);

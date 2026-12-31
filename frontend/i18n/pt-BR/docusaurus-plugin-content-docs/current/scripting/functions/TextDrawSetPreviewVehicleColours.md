@@ -12,11 +12,11 @@ tags: ["textdraw"]
 
 Se um modelo de veículo for usado em um textdraw de visualização 3D, isso definirá os dois valores de cores para esse veículo.
 
-| Nome | Descrição |
-| ----------- | ------------------------------------------------------------------ |
+| Nome        | Descrição                                                                       |
+| ----------- | ------------------------------------------------------------------------------- |
 | Text:textid | O ID do textdraw definido para exibir uma visualização do modelo de veículo 3D. |
-| colour1 | A cor primária ID para definir o veículo.                        |
-| colour2 | A cor secundária ID para definir o veículo.                      |
+| colour1     | A [cor primária ID](../resources/vehiclecolorid) para definir o veículo.        |
+| colour2     | A [cor secundária ID](../resources/vehiclecolorid) para definir o veículo.      |
 
 ## Retornos
 
@@ -31,7 +31,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 240.0, "_");
     TextDrawFont(gMyTextdraw, TEXT_DRAW_FONT_MODEL_PREVIEW);
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBoxColor(gMyTextdraw, 0x000000FF);
     TextDrawTextSize(gMyTextdraw, 40.0, 40.0);
     TextDrawSetPreviewModel(gMyTextdraw, 411); // Exibir modelo 411 (Infernus)

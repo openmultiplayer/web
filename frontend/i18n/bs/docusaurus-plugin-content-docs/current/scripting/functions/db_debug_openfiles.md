@@ -9,8 +9,17 @@ tags: ["sqlite"]
 
 Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 
-| Ime | Deskripcija |
-| --- | ----------- |
+Ova funkcija nema parametara.
+
+## Returns
+
+Broj otvorenih veza s bazom podataka.
+
+## Primjeri
+
+```pawn
+printf("Broj otvorenih veza: %d", db_debug_openfiles());
+```
 
 ## Srodne Funkcije
 
@@ -29,5 +38,5 @@ Dobiva broj otvorenih konekcija/veza databaza u svrhu otklanjanja pogrešaka.
 - [db_get_field_float](db_get_field_float): Dobijte sadržaj polja kao float broj s navedenim imenom iz trenutnog reda rezultata.
 - [db_get_field_assoc_float](db_get_field_assoc_float): Dobij sadržaj polja kao float broj s navedenim imenom polja.
 - [db_get_mem_handle](db_get_mem_handle): Dobij memorijski upravitelj za vezu SQLite databaze koja je otvorena s `db_open`.
-- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za vezu SQLite databaze koja je dodijeljena sa s `db_query`.
+- [db_get_result_mem_handle](db_get_result_mem_handle): Dobiva memorijski upravitelj za skup rezultata SQLite upita koji vraća `db_query`.
 - [db_debug_openresults](db_debug_openresults): Dobiva broj rezultata otvorene databaze.

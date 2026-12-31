@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: "Cancele o modo de edição de objetos para um jogador."
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 
@@ -18,7 +18,9 @@ Cancelar o modo de edição de objetos para um jogador
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+`true` - A função foi executada com sucesso.
+
+`false` - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 

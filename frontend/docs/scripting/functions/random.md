@@ -15,7 +15,7 @@ Get a [pseudo-random number](https://en.wikipedia.org/wiki/Pseudorandom_number_g
 
 ## Returns
 
-A random number ranging from 0 to max-1.
+A random number ranging from 0 to **max**-1.
 
 ## Examples
 

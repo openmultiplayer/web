@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## مقادیر برگشتی
 
-عمل ویژه بازیکن (مراجعه کنید به: [Special Actions](../resources/specialactions)).
+[عمل ویژه](../resources/specialactions) بازیکن.
 
 ## مثال‌ها
 

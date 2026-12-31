@@ -27,7 +27,7 @@ new PlayerText:MyTextdraw;
 public OnPlayerConnect(playerid)
 {
     MyTextdraw = CreatePlayerTextDraw(playerid, 320.0, 425.0, "This is an example textdraw");
-    PlayerTextDrawUseBox(playerid, MyTextdraw, 1);
+    PlayerTextDrawUseBox(playerid, MyTextdraw, true);
     PlayerTextDrawBackgroundColor(playerid, MyTextdraw, 0xFFFFFFFF); // Set the background color of MyTextdraw to white
     return 1;
 }
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-If PlayerTextDrawSetOutline is used with size > 0, the outline color will match the color used in PlayerTextDrawBackgroundColor. Changing the value of color seems to alter the color used in PlayerTextDrawColor
+If [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) is used with size > 0, the outline color will match the color used in PlayerTextDrawBackgroundColor. Changing the value of color seems to alter the color used in [PlayerTextDrawColor](PlayerTextDrawColor)
 
 :::
 

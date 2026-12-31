@@ -11,11 +11,11 @@ tags: ["textdraw"]
 
 当 3D 预览文本绘图使用载具模型时，设置该载具的两个颜色值。
 
-| 参数        | 说明                                      |
+| 参数          | 说明                                        |
 | ----------- | ----------------------------------------- |
-| Text:textid | 已设置为显示 3D 载具模型预览的文本绘图 ID |
-| colour1     | 要设置的主颜色 ID                         |
-| colour2     | 要设置的副颜色 ID                         |
+| Text:textid | 已设置为显示 3D 载具模型预览的文本绘图 ID                  |
+| colour1     | 要设置的[主颜色 ID](../resources/vehiclecolorid) |
+| colour2     | 要设置的[副颜色 ID](../resources/vehiclecolorid) |
 
 ## 返回值
 
@@ -30,7 +30,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 240.0, "_");
     TextDrawFont(gMyTextdraw, TEXT_DRAW_FONT_MODEL_PREVIEW);
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBoxColor(gMyTextdraw, 0x000000FF);
     TextDrawTextSize(gMyTextdraw, 40.0, 40.0);
     TextDrawSetPreviewModel(gMyTextdraw, 411); // 显示411号模型（Infernus）

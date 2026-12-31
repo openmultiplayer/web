@@ -16,7 +16,7 @@ Acest callback este apelat atunci când un jucător face clic pe un textdraw sau
 
 ## Returnări
 
-Este întotdeauna numit primul în filterscripts, așa că returnarea 1 acolo blochează și alte scripturi să-l vadă.
+Este întotdeauna numit primul în filterscripts, așa că returnarea **1** acolo blochează și alte scripturi să-l vadă.
 
 ## Exemple
 
@@ -32,9 +32,9 @@ public OnGameModeInit()
     TextDrawFont(gTextDraw, 1);
     TextDrawLetterSize(gTextDraw, 0.250000, 1.000000);
     TextDrawColor(gTextDraw, 0xffffffff);
-    TextDrawSetProportional(gTextDraw, 1);
+    TextDrawSetProportional(gTextDraw, true);
     TextDrawSetShadow(gTextDraw, 1);
-    TextDrawSetSelectable(gTextDraw, 1);
+    TextDrawSetSelectable(gTextDraw, true);
     return 1;
 }
 

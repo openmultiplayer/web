@@ -20,7 +20,7 @@ The skin id (0 if invalid)
 ## ตัวอย่าง
 
 ```pawn
-playerskin = GetPlayerSkin(playerid);
+new playerSkin = GetPlayerSkin(playerid);
 ```
 
 ## ควรรู้

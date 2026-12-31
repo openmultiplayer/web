@@ -9,11 +9,11 @@ tags: ["vehicle"]
 
 Promjena primarne i sekundarne boje vozila.
 
-| Ime       | Deskripcija                              |
-| --------- | ---------------------------------------- |
-| vehicleid | ID vozila za koje će se promijeniti boje |
-| color1    | Primarna boja vozila                     |
-| color2    | Sekundarna boja vozila                   |
+| Ime       | Deskripcija                                           |
+| --------- | ----------------------------------------------------- |
+| vehicleid | ID vozila za koje će se promijeniti boje              |
+| color1    | [Primarna boja](../resources/vehiclecolorid) vozila   |
+| color2    | [Sekundarna boja](../resources/vehiclecolorid) vozila |
 
 ## Returns
 
@@ -42,5 +42,6 @@ Neka vozilo imaju samo primarnu boju i nekim vozilima se boje ne mogu promjeniti
 
 ## Srodne Funkcije
 
+- [GetVehicleColours](GetVehicleColours): Dohvati boje vozila.
 - [ChangeVehiclePaintjob](ChangeVehiclePaintjob): Promjena paintjob-a na vozilu.
 - [OnVehicleRespray](../callbacks/OnVehicleRespray): Poziva se kada je vozilo preprskano.

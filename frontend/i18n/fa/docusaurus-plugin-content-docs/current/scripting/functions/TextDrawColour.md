@@ -35,6 +35,12 @@ public OnGameModeInit()
 
 ## خوب است بدانید
 
+:::tip
+
+همچنین می‌توانید از رنگ‌های Gametext در textdraw ها استفاده کنید.
+
+:::
+
 :::note
 
 اگه TextDraw قبلاً نشون داده شده، باید دوباره نشون داده بشه ([TextDrawShowForAll](TextDrawShowForAll)/[TextDrawShowForPlayer](TextDrawShowForPlayer)) تا تغییرات این تابع اعمال بشن.

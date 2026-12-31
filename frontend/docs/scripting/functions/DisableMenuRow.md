@@ -9,10 +9,10 @@ tags: ["menu"]
 
 Disable a specific row in a menu **for all players**. It will be greyed-out and can't be selected by players.
 
-| Name        | Description                                                                                                       |
-| ----------- | ----------------------------------------------------------------------------------------------------------------- |
-| Menu:menuid | The ID of the menu to disable a row of. Ensure this is valid, as an invalid menu ID will crash the entire server. |
-| row         | The ID of the row to disable (rows start at 0).                                                                   |
+| Name        | Description                                     |
+| ----------- | ----------------------------------------------- |
+| Menu:menuid | The ID of the menu to disable a row of.         |
+| row         | The ID of the row to disable (rows start at 0). |
 
 ## Returns
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         DisableMenuRow(WeaponMenu, 2); //Disable the "Minigun" row
         return 1;
     }
-    return 1;
+    return 0;
 }
 ```
 

@@ -19,7 +19,7 @@ Bir sunucu kuralı ekleyin.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Fonksiyon başarıyla çalıştırıldıysa true, aksi halde false döner.
+Fonksiyon başarıyla çalıştırıldıysa **true**, aksi halde **false** döner.
 
 ## Örnekler
 

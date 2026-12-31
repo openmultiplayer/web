@@ -17,7 +17,7 @@ Check if the player is using the open.mp launcher.
 
 ## Returns
 
-Returns 1 if the player is using the open.mp launcher, otherwise 0.
+Returns **1** if the player is using the open.mp launcher, otherwise **0**.
 
 ## Examples
 

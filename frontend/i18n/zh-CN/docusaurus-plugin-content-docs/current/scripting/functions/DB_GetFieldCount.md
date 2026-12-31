@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 此函数用于获取通过[DB_ExecuteQuery](DB_ExecuteQuery)分配的结果集中的字段总数。
 
-| 参数              | 说明                                                     |
-| ----------------- | -------------------------------------------------------- |
-| DBResult:dbresult | 查询结果句柄（由[DB_ExecuteQuery](DB_ExecuteQuery)返回） |
+| 参数            | 说明                                                     |
+| --------------- | -------------------------------------------------------- |
+| DBResult:result | 查询结果句柄（由[DB_ExecuteQuery](DB_ExecuteQuery)返回） |
 
 ## 返回值
 
@@ -132,7 +132,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用零以外的非法结果集句柄将导致服务器崩溃！请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
+请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
 
 :::
 

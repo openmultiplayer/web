@@ -17,7 +17,7 @@ Apelat atunci când un jucător previzualizează o vopsire a unui vehicul într-
 
 ## Returnări
 
-Este întotdeauna numit primul în modul de joc, astfel încât returnarea 0 acolo blochează alte filterscript-uri să-l vadă.
+Este întotdeauna numit primul în modul de joc, astfel încât returnarea **0** acolo blochează alte filterscript-uri să-l vadă.
 
 ## Exemple
 

@@ -9,10 +9,10 @@ tags: ["menu"]
 
 **为所有玩家**禁用菜单中的特定行。该行将显示为灰色且不可选择。
 
-| 参数        | 说明                                          |
-| ----------- | --------------------------------------------- |
-| Menu:menuid | 目标菜单 ID（无效的菜单 ID 会导致服务器崩溃） |
-| row         | 要禁用的行序号（从 0 开始计数）               |
+| 参数        | 说明                            |
+| ----------- | ------------------------------- |
+| Menu:menuid | 目标菜单 ID                     |
+| row         | 要禁用的行序号（从 0 开始计数） |
 
 ## 返回值
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
         DisableMenuRow(WeaponMenu, 2); // 禁用「Minigun」行
         return 1;
     }
-    return 1;
+    return 0;
 }
 ```
 

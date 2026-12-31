@@ -2,7 +2,7 @@
 title: EndObjectEditing
 sidebar_label: EndObjectEditing
 description: حالت ویرایش آبجکت را برای بازیکن لغو می‌کند.
-tags: ["object"]
+tags: ["player", "object"]
 ---
 
 <VersionWarn version='omp v1.1.0.2612' />
@@ -17,7 +17,9 @@ tags: ["object"]
 
 ## مقادیر بازگشتی
 
-این تابع مقدار مشخصی برنمی‌گرداند.
+`true` - تابع با موفقیت اجرا شد.
+
+`false` - تابع در اجرا ناموفق بود. بازیکن متصل نیست.
 
 ## مثال‌ها
 

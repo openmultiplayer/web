@@ -40,7 +40,7 @@ if (!strcmp(cmdtext, "/disableguns", true))
 
 :::warning
 
-Ruši se kada se proslijedi nevažeći ID meni-a.
+Ruši se kada se proslijedi nevažeći ID meni-a. (Ispravljeno u open.mp)
 
 :::
 

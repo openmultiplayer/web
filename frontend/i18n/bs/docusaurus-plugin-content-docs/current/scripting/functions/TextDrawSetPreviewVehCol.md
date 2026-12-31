@@ -12,8 +12,8 @@ Ako je model vozila korišten u 3D textdraw pregledu (3D preview textdraw), ovo 
 | Ime       | Deskripcija                                                                |
 | --------- | -------------------------------------------------------------------------- |
 | Text:text | ID textdrawa koji je postavljen za prikazivanje pregleda 3D modela vozila. |
-| color1    | ID primarne boje za postaviti vozilu.                                      |
-| color2    | ID sekundarne boje za postaviti vozilu.                                    |
+| color1    | [ID primarne boje](../resources/vehiclecolorid) za postaviti vozilu.       |
+| color2    | [ID sekundarne boje](../resources/vehiclecolorid) za postaviti vozilu.     |
 
 ## Returns
 
@@ -28,7 +28,7 @@ public OnGameModeInit()
 {
     gMyTextdraw = TextDrawCreate(320.0, 240.0, "_");
     TextDrawFont(gMyTextdraw, TEXT_DRAW_FONT_MODEL_PREVIEW);
-    TextDrawUseBox(gMyTextdraw, 1);
+    TextDrawUseBox(gMyTextdraw, true);
     TextDrawBoxColor(gMyTextdraw, 0x000000FF);
     TextDrawTextSize(gMyTextdraw, 40.0, 40.0);
     TextDrawSetPreviewModel(gMyTextdraw, 411); // Prikaži model 411 (Infernus)

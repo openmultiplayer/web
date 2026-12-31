@@ -1,7 +1,7 @@
 ---
 title: Map Icon Styles
 sidebar_label: Map Icon Styles
-description: A list of Map Icons
+description: A list of Map Icon Styles
 tags: ["map icon"]
 ---
 

@@ -9,11 +9,11 @@ tags: ["server", "console variable"]
 
 Get the string value of a console variable.
 
-| Name            | Description                                                  |
-| --------------- | ------------------------------------------------------------ |
-| const varname[] | The name of the string variable to get the value of.         |
-| buffer[]        | An array into which to store the value, passed by reference. |
-| len             | The length of the string that should be stored.              |
+| Name                  | Description                                                  |
+| --------------------- | ------------------------------------------------------------ |
+| const cvar[]          | The name of the string variable to get the value of.         |
+| buffer[]              | An array into which to store the value, passed by reference. |
+| len = sizeof (buffer) | The length of the string that should be stored.              |
 
 ## ส่งคืน
 
@@ -34,7 +34,7 @@ public OnGameModeInit()
 
 :::note
 
-When _filterscripts_ or _plugins_ are specified as the varname, this function only returns the name of the first specified filterscript or plugin.
+When _filterscripts_ or _plugins_ are specified as the `cvar`, this function only returns the name of the first specified filterscript or plugin.
 
 :::
 

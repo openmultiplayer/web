@@ -17,9 +17,9 @@ This functions allows you to toggle the drawing of player nametags, healthbars a
 
 ## ส่งคืน
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. This means the player is not connected.
+**0**: The function failed to execute. This means the player is not connected.
 
 ## ตัวอย่าง
 
@@ -27,7 +27,10 @@ This functions allows you to toggle the drawing of player nametags, healthbars a
 //The player who typed /nameoff will not be able to see any other players nametag.
 if (strcmp("/nameoff", cmdtext, true) == 0)
 {
-    for (new i = GetPlayerPoolSize(); i != -1; --i) ShowPlayerNameTagForPlayer(playerid, i, false);
+    for (new i = 0; i < MAX_PLAYERS; i++)
+    {
+        ShowPlayerNameTagForPlayer(playerid, i, false);
+    }
     GameTextForPlayer(playerid, "~W~Nametags ~R~off", 5000, 5);
     return 1;
 }

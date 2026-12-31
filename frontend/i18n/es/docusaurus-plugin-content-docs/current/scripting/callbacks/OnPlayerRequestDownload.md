@@ -18,9 +18,9 @@ Este callback se llama cuando un jugador solicita por descargas de modelos perso
 
 ## Devoluciones
 
-0 - Denegar la solicitud de descarga
+**0** - Denegar la solicitud de descarga
 
-1 - Aceptar la solicitud de descarga
+**1** - Aceptar la solicitud de descarga
 
 ## Ejemplos
 

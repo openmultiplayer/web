@@ -15,9 +15,9 @@ Destroy a gangzone.
 
 ## Returns
 
-1: The function executed successfully.
+**1**: The function executed successfully.
 
-0: The function failed to execute. The gangzone with the ID specified does not exist.
+**0**: The function failed to execute. The gangzone with the ID specified does not exist.
 
 ## Examples
 

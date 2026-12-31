@@ -17,7 +17,7 @@ Check if a property exists.
 
 ## Returns
 
-True if the property exists and false otherwise.
+**true** if the property exists and **false** otherwise.
 
 ## Examples
 

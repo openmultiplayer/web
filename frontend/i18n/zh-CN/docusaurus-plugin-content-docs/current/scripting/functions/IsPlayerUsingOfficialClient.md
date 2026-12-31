@@ -17,14 +17,14 @@ tags: ["player"]
 
 ## 返回值
 
-当玩家使用官方客户端时返回 1，否则返回 0
+当玩家使用官方客户端时返回 **1**，否则返回 **0**
 
 ## 示例代码
 
 ```pawn
 public OnPlayerConnect(playerid)
 {
-    if (IsPlayerUsingOfficialClient(playerid) == 0)
+    if (!IsPlayerUsingOfficialClient(playerid))
     {
         SendClientMessage(playerid, 0xFF0000FF, "[踢出]: 检测到你未使用官方SA-MP客户端！");
         Kick(playerid);

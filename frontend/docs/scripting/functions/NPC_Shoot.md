@@ -24,7 +24,7 @@ Makes an NPC fire a weapon shot.
 | Float:offsetY       | Y offset from the hit point                               |
 | Float:offsetZ       | Z offset from the hit point                               |
 | bool:isHit          | Whether the shot actually hits the target                 |
-| checkInBetweenFlags | Entity check flags (default: NPC_ENTITY_CHECK_ALL)        |
+| checkInBetweenFlags | Entity check flags (default: `NPC_ENTITY_CHECK_ALL`)      |
 
 ## Returns
 

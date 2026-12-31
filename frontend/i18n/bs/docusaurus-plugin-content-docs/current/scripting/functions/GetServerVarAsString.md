@@ -15,11 +15,11 @@ This function, as of 0.3.7 R2, is deprecated. Please see [GetConsoleVarAsString]
 
 Dobij string vrijednost server varijable.
 
-| Ime             | Deskripcija                                           |
-| --------------- | ----------------------------------------------------- |
-| const varname[] | Ime string varijable za dobiti vrijednost.            |
-| buffer[]        | Niz za pohraniti vrijednost, proslijeđeno referencom. |
-| len             | Dužina stringa koji će biti pohranjen.                |
+| Ime                   | Deskripcija                                           |
+| --------------------- | ----------------------------------------------------- |
+| const varname[]       | Ime string varijable za dobiti vrijednost.            |
+| buffer[]              | Niz za pohraniti vrijednost, proslijeđeno referencom. |
+| len = sizeof (buffer) | Dužina stringa koji će biti pohranjen.                |
 
 ## Returns
 
@@ -40,7 +40,7 @@ public OnGameModeInit()
 
 :::warning
 
-Kad su _filterscripts_ ili _plugins_ navedeni kao ime var, ova funkcija vraća samo ime prve navedene filterskripte ili plugina. Ovo je bug.
+Kad su _filterscripts_ ili _plugins_ navedeni kao ime `varname`, ova funkcija vraća samo ime prve navedene filterskripte ili plugina. Ovo je bug.
 
 :::
 
@@ -52,7 +52,7 @@ Napiši 'varlist' u server konzoli da prikažeš listu dostupnih server varijabl
 
 :::warning
 
-Korištenje ove funkcije na bilo čemu osim **stringa** (cijeli broj, bool ili float) ili **nepostojeće** varijable servera **srušit** će vaš server! Ovo je bug.
+Korištenje ove funkcije na bilo čemu osim **stringa** (cijeli broj, bool ili float) ili **nepostojeće** varijable servera **srušit** će vaš server! Ovo je bug. (Ispravljeno u open.mp)
 
 :::
 

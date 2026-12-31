@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 A função avança para a próxima linha do conjunto de resultados obtido com [DB_ExecuteQuery](DB_ExecuteQuery).
 
-| Nome              | Descrição                                                     |
-| ----------------- | ------------------------------------------------------------- |
-| DBResult:dbresult | O resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery). |
+| Nome            | Descrição                                                     |
+| --------------- | ------------------------------------------------------------- |
+| DBResult:result | O resultado retornado por [DB_ExecuteQuery](DB_ExecuteQuery). |
 
 ## retorno
 
@@ -24,7 +24,7 @@ Retorna **true** se o handle do resultado for válido e ainda não estiver na ú
 
 Examples_ListNames(DB:dbConnectionHandle)
 {
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     if (db_result_set)
     {

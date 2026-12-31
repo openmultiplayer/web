@@ -18,9 +18,9 @@ Allows a player to edit an object (position and rotation) using their mouse on a
 
 ## Returns
 
-`true` - The function executed successfully. Success is reported when a non-existent object is specified, but nothing will happen.
+`true` - The function executed successfully.
 
-`false` - The function failed to execute. The player is not connected.
+`false` - The function failed to execute. Player or object not valid.
 
 ## Examples
 
@@ -49,7 +49,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-You can move the camera while editing by pressing and holding the spacebar (or W in vehicle) and moving your mouse.
+You can move the camera while editing by pressing and holding the **spacebar** (or **W** in vehicle) and moving your mouse.
 
 :::
 
@@ -58,7 +58,7 @@ You can move the camera while editing by pressing and holding the spacebar (or W
 - [CreateObject](CreateObject): Create an object.
 - [DestroyObject](DestroyObject): Destroy an object.
 - [MoveObject](MoveObject): Move an object.
-- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit an object.
+- [BeginPlayerObjectEditing](BeginPlayerObjectEditing): Edit a player-object.
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [BeginObjectSelecting](BeginObjectSelecting): Select an object.
 - [EndObjectEditing](EndObjectEditing): Cancel the edition of an object.

@@ -31,7 +31,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
     new Float:ret;
 
     // مجموعه نتیجه پایگاه داده
-    new DBResult:db_result_set = db_query("SELECT `value` FROM `examples`");
+    new DBResult:db_result_set = db_query(dbConnectionHandle, "SELECT `value` FROM `examples`");
 
     // اگر مجموعه نتیجه پایگاه داده معتبر است
     if (db_result_set)
@@ -39,7 +39,7 @@ Float:Examples_CalculateSum(DB:dbConnectionHandle)
         // انجام عملیات ها
         do
         {
-            // اضافه کردن مقدار از فیلد "example" به متغیر مقدار بازگشتی
+            // اضافه کردن مقدار از فیلد "value" به متغیر مقدار بازگشتی
             ret += db_get_field_assoc_float(db_result_set, "value");
         }
 
@@ -110,7 +110,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره اتصال معتبر پایگاه داده از [db_query](db_query) استفاده کنید.
+استفاده از **دستگیره نامعتبر** غیر از صفر سرور شما را کراش می کند! برای دریافت دستگیره معتبر مجموعه نتایج از [db_query](db_query) استفاده کنید.
 
 :::
 

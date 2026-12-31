@@ -13,14 +13,14 @@ tags: ["player"]
 Alternar o modo fantasma do jogador.
 O modo fantasma desativa a colisão entre modelos de jogadores.
 
-| Nome | Descrição |
+| Nome        | Descrição                                      |
 | ----------- | ---------------------------------------------- |
-| playerid | O ID do jogador para alternar o modo fantasma. |
-| bool:toggle | true para ativar e false para desativar.         |
+| playerid    | O ID do jogador para alternar o modo fantasma. |
+| bool:enable | true para ativar e false para desativar.       |
 
 ## Retornos
 
-Esta função sempre retorna true.
+Retorna **true** se o jogador estiver conectado ou **false** caso contrário.
 
 ## Exemplos
 

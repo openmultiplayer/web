@@ -32,13 +32,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
         if (npcid == INVALID_NPC_ID)
             return SendClientMessage(playerid, 0xFF0000FF, "你没有在调试NPC。");
 
-        new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
-
-        if (NPC_IsValidPath(PlayerPatrolPath[playerid]))
+        if (NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK))
         {
-            NPC_MoveByPath(npcid, PlayerPatrolPath[playerid], NPC_MOVE_TYPE_WALK);
+            new count = NPC_GetPathPointCount(PlayerPatrolPath[playerid]);
             SendClientMessage(playerid, 0x00FF00FF, "NPC %d 开始巡逻路线，共 %d 个点", npcid, count);
 
+            StopPlayerPatrolTimer(playerid);
             PlayerPatrolTimer[playerid] = SetTimerEx("CheckPathProgress", 2000, true, "i", playerid);
         }
         else

@@ -14,7 +14,7 @@ Ajuste a cor de fundo de um player-textdraw.
 | ----------------- | --------------------------------------------------------------- |
 | playerid          | O ID do jogador cujo player-textdraw definirá a cor de fundo de |
 | PlayerText:textid | O ID do player-textdraw para definir a cor de fundo de          |
-| backgroundColour  | A cor com a qual o textdraw deve ser definido.                  |
+| backgroundColor   | A cor com a qual o textdraw deve ser definido.                  |
 
 ## Retornos
 
@@ -37,7 +37,7 @@ public OnPlayerConnect(playerid)
 
 :::note
 
-Se [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) for usado com tamanho > 0, a cor do contorno corresponderá à cor usada em PlayerTextDrawBackgroundColour. Alterar o valor da cor parece alterar a cor usada em [PlayerTextDrawColour](PlayerTextDrawColour).
+Se [PlayerTextDrawSetOutline](PlayerTextDrawSetOutline) for usado com tamanho > 0, a cor do contorno corresponderá à cor usada em PlayerTextDrawBackgroundColor. Alterar o valor da cor parece alterar a cor usada em [PlayerTextDrawColor](PlayerTextDrawColor).
 
 :::
 

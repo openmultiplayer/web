@@ -20,7 +20,7 @@ Obtenha a posição x/y da tela do menu.
 
 ## Retornos
 
-Esta função sempre retorna true.
+Retorna **true** se o menu existir ou **false** caso contrário.
 
 ## Exemplos
 

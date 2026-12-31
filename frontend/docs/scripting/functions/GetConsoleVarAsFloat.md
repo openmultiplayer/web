@@ -17,13 +17,13 @@ Get the float value of a console variable.
 
 The value of the specified console variable.
 
-0.0 if the specified console variable is not an integer or doesn't exist.
+0.0 if the specified console variable is not a float or doesn't exist.
 
 ## Examples
 
 ```pawn
-new Float:radius = GetConsoleVarAsInt("game.nametag_draw_radius");
-printf("Nametag Draw Radius: %i", radius);
+new Float:radius = GetConsoleVarAsFloat("game.nametag_draw_radius");
+printf("Nametag Draw Radius: %.2f", radius);
 ```
 
 ## Good to know

@@ -13,7 +13,7 @@ Sets the text color of a player-textdraw
 | ----------------- | ------------------------------------------------------- |
 | playerid          | The ID of the player who's textdraw to set the color of |
 | PlayerText:textid | The TextDraw to change.                                 |
-| textColour        | The color in hexadecimal format.                        |
+| textColor         | The color in hexadecimal format.                        |
 
 ## Returns
 

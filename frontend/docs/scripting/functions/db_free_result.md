@@ -21,7 +21,7 @@ Frees result memory allocated from [db_query](db_query).
 
 ## Returns
 
-Returns 1 if result set handle is valid, otherwise 0.
+Returns **1** if result set handle is valid, otherwise **0**.
 
 ## Examples
 

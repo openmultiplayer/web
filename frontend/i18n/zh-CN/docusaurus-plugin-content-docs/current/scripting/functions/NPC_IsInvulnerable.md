@@ -17,7 +17,7 @@ tags: ["npc", "invulnerable", "damage", "protection"]
 
 ## 返回值
 
-如果 NPC 免疫伤害则返回 true，否则返回 false。
+如果 NPC 免疫伤害则返回 **true**，否则返回 **false**。
 
 ## 示例
 

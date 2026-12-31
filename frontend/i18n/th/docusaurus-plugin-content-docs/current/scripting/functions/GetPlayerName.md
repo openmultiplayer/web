@@ -17,6 +17,8 @@ Get a player's name.
 
 ## ส่งคืน
 
+Returns the length of the player's name, or 0 if the player does not exist.
+
 The player's name is stored in the specified array.
 
 ## ตัวอย่าง

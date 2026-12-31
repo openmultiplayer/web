@@ -140,10 +140,10 @@ Se una tabella ha un header, va nella parte superiore:
   |         |                                       |
   | ------- | ------------------------------------- |
   | Vita    | Stato del motore                      |
-  | 650     | Non danneggiato                       |
-  | 650-550 | Fumo bianco                           |
-  | 550-390 | Fumo grigio                           |
-  | 390-250 | Fumo nero                             |
+  | > 650   | Non danneggiato                       |
+  | 550-650 | Fumo bianco                           |
+  | 390-550 | Fumo grigio                           |
+  | 250-390 | Fumo nero                             |
   | < 250   | In fiamme (esploderà successivamente) |
   ```
 
@@ -152,10 +152,10 @@ Se una tabella ha un header, va nella parte superiore:
   ```md
   | Vita    | Stato del motore                      |
   | ------- | ------------------------------------- |
-  | 650     | Non danneggiato                       |
-  | 650-550 | Fumo bianco                           |
-  | 550-390 | Fumo grigio                           |
-  | 390-250 | Fumo nero                             |
+  | > 650   | Non danneggiato                       |
+  | 550-650 | Fumo bianco                           |
+  | 390-550 | Fumo grigio                           |
+  | 250-390 | Fumo nero                             |
   | < 250   | In fiamme (esploderà successivamente) |
   ```
 

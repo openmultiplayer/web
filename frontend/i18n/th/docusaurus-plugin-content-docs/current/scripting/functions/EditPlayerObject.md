@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: Allows players to edit a player-object (position and rotation) with a GUI and their mouse.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## คำอธิบาย
@@ -16,9 +16,9 @@ Allows players to edit a player-object (position and rotation) with a GUI and th
 
 ## ส่งคืน
 
-**1**: The function executed successfully.
+`1`: The function executed successfully.
 
-**0**: The function failed to execute. Player or object not valid.
+`0`: The function failed to execute. Player or object not valid.
 
 ## ตัวอย่าง
 
@@ -57,3 +57,4 @@ You can move the camera while editing by pressing and holding the **spacebar** (
 - [EditAttachedObject](EditAttachedObject): Edit an attached object.
 - [SelectObject](SelectObject): Select an object.
 - [CancelEdit](CancelEdit): Cancel the edition of an object.
+- [EditObject](EditObject): Edit an object.

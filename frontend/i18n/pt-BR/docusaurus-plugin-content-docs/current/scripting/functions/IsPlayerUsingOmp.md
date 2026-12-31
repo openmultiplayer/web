@@ -18,7 +18,7 @@ Verifique se o jogador está usando o inicializador open.mp.
 
 ## Retornos
 
-Retorna 1 se o jogador estiver usando o inicializador open.mp, caso contrário, 0.
+Retorna **1** se o jogador estiver usando o inicializador open.mp, caso contrário, **0**.
 
 ## Exemplos
 

@@ -14,7 +14,7 @@ Define a cor da caixa de um textdraw ([PlayerTextDrawUseBox](PlayerTextDrawUseBo
 | ----------------- | -------------------------------------------------------- |
 | playerid          | O ID do jogador cujo textdraw definir a cor da caixa.    |
 | PlayerText:textid | O ID do textdraw do jogador para definir a cor da caixa. |
-| boxColour         | A cor a ser definida. Alfa (transparência) é compatível. |
+| boxColor          | A cor a ser definida. Alfa (transparência) é compatível. |
 
 ## Retornos
 

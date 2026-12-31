@@ -9,9 +9,9 @@ tags: ["sqlite"]
 
 此函数用于获取通过[DB_ExecuteQuery](DB_ExecuteQuery)执行的查询结果中的行数。
 
-| 参数              | 说明                                                     |
-| ----------------- | -------------------------------------------------------- |
-| DBResult:dbresult | 查询结果句柄（由[DB_ExecuteQuery](DB_ExecuteQuery)返回） |
+| 参数            | 说明                                                     |
+| --------------- | -------------------------------------------------------- |
+| DBResult:result | 查询结果句柄（由[DB_ExecuteQuery](DB_ExecuteQuery)返回） |
 
 ## 返回值
 
@@ -27,7 +27,7 @@ tags: ["sqlite"]
 Examples_CountVehicles(DB:dbConnectionHandle)
 {
     // 执行数据库查询
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `uid` FROM `vehicles`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `uid` FROM `vehicles`");
 
     // 验证数据库结果集句柄有效性
     if (db_result_set)
@@ -37,7 +37,7 @@ Examples_CountVehicles(DB:dbConnectionHandle)
         // 释放结果集
         DB_FreeResultSet(db_result_set);
 
-        return rowcount;
+        return row_count;
     }
     return 0;
 }
@@ -91,7 +91,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用零以外的非法结果集句柄将导致服务器崩溃！请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
+请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
 
 :::
 

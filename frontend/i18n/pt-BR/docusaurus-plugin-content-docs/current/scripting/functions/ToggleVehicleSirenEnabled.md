@@ -12,16 +12,16 @@ tags: ["vehicle"]
 
 Ligue ou desligue a sirene de um veículo.
 
-## Retornos
-
-Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
-
 ## Parâmetros
 
 | Nome | Descrição |
 | ------------ | ----------------------------- |
 | vehicleid | O ID do veículo.        |
 | bool:enabled | **true**: Ligado - **false**: Desligado |
+
+## Retornos
+
+Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
 
 ## Exemplos
 

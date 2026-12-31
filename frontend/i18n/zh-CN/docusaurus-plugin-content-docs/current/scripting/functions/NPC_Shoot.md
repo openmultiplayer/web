@@ -11,20 +11,20 @@ tags: ["npc", "weapon", "shooting", "combat"]
 
 让 NPC 开火射击。
 
-| 参数                | 说明                                       |
-| ------------------- | ------------------------------------------ |
-| npcid               | NPC 的 ID                                  |
-| weapon              | 用于射击的武器 ID                          |
-| hitId               | 被射击目标实体的 ID                        |
-| hitType             | 被击中的实体类型（玩家、NPC、载具等）      |
-| Float:endPointX     | 子弹终点的 X 坐标                          |
-| Float:endPointY     | 子弹终点的 Y 坐标                          |
-| Float:endPointZ     | 子弹终点的 Z 坐标                          |
-| Float:offsetX       | 距离击中点的 X 偏移                        |
-| Float:offsetY       | 距离击中点的 Y 偏移                        |
-| Float:offsetZ       | 距离击中点的 Z 偏移                        |
-| bool:isHit          | 射击是否实际击中目标                       |
-| checkInBetweenFlags | 实体检查标志（默认：NPC_ENTITY_CHECK_ALL） |
+| 参数                | 说明                                         |
+| ------------------- | -------------------------------------------- |
+| npcid               | NPC 的 ID                                    |
+| weapon              | 用于射击的武器 ID                            |
+| hitId               | 被射击目标实体的 ID                          |
+| hitType             | 被击中的实体类型（玩家、NPC、载具等）        |
+| Float:endPointX     | 子弹终点的 X 坐标                            |
+| Float:endPointY     | 子弹终点的 Y 坐标                            |
+| Float:endPointZ     | 子弹终点的 Z 坐标                            |
+| Float:offsetX       | 距离击中点的 X 偏移                          |
+| Float:offsetY       | 距离击中点的 Y 偏移                          |
+| Float:offsetZ       | 距离击中点的 Z 偏移                          |
+| bool:isHit          | 射击是否实际击中目标                         |
+| checkInBetweenFlags | 实体检查标志（默认：`NPC_ENTITY_CHECK_ALL`） |
 
 ## 返回值
 

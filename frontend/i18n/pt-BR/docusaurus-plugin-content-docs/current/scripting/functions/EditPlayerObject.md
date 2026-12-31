@@ -2,7 +2,7 @@
 title: EditPlayerObject
 sidebar_label: EditPlayerObject
 description: Permite que jogadores editem um objeto de jogador (posição e rotação) através de uma interface gráfica e mouse.
-tags: ["player"]
+tags: ["player", "object", "playerobject"]
 ---
 
 ## Descrição
@@ -16,9 +16,9 @@ Permite que um jogador edite um objeto criado para ele (objeto de jogador) ajust
 
 ## Retornos
 
-**1**: A função foi executada com sucesso.
+`1`: A função foi executada com sucesso.
 
-**0**: A função falhou ao executar (jogador ou objeto inválido).
+`0`: A função falhou ao executar (jogador ou objeto inválido).
 
 ## Exemplos
 
@@ -66,6 +66,7 @@ Durante a edição, você pode mover a câmera mantendo pressionada a **barra de
 - [EditAttachedObject](EditAttachedObject): Edita objetos anexados ao jogador
 - [SelectObject](SelectObject): Permite selecionar objetos no mundo
 - [CancelEdit](CancelEdit): Cancela o modo de edição atual
+- [EditObject](EditObject): Edita um objeto.
 
 ## Callbacks Relacionadas
 

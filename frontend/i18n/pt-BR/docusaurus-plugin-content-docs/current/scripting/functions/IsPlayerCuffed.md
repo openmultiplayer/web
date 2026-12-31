@@ -18,7 +18,7 @@ Verifica se a ação especial do jogador está algemada.
 
 ## Retornos
 
-Retorna true se o jogador estiver algemado, caso contrário, false.
+Retorna **true** se o jogador estiver algemado, caso contrário, **false**.
 
 ## Exemplos
 

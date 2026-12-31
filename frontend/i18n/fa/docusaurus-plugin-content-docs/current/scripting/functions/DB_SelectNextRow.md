@@ -10,8 +10,8 @@ tags: ["sqlite"]
 این تابع به ردیف بعدی مجموعه نتایج تخصیص یافته با [DB_ExecuteQuery](DB_ExecuteQuery) حرکت می‌کند.
 
 | نام               | توضیحات                                   |
-| ----------------- | ----------------------------------------- |
-| DBResult:dbresult | نتیجه [DB_ExecuteQuery](DB_ExecuteQuery). |
+| --------------- | ----------------------------------------- |
+| DBResult:result | نتیجه [DB_ExecuteQuery](DB_ExecuteQuery). |
 
 ## مقادیر بازگشتی
 
@@ -27,7 +27,7 @@ tags: ["sqlite"]
 Examples_ListNames(DB:dbConnectionHandle)
 {
     // مجموعه نتایج پایگاه داده
-    new DBResult:db_result_set = DB_ExecuteQuery("SELECT `name` FROM `examples`");
+    new DBResult:db_result_set = DB_ExecuteQuery(dbConnectionHandle, "SELECT `name` FROM `examples`");
 
     // اگر مجموعه نتایج پایگاه داده معتبر است
     if (db_result_set)
@@ -38,7 +38,7 @@ Examples_ListNames(DB:dbConnectionHandle)
         // انجام عملیات
         do
         {
-            // افزودن مقدار از فیلد "example" به متغیر مقدار بازگشتی
+            // ذخیره مقدار فیلد "name" در "result"
             DB_GetFieldStringByName(db_result_set, "name", result, sizeof result);
         }
 
@@ -106,7 +106,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از هندل نامعتبر غیر از صفر سرور شما را کرش خواهد کرد! یک هندل اتصال پایگاه داده معتبر با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کنید.
+برای دریافت هندل معتبر مجموعه نتایج از [DB_ExecuteQuery](DB_ExecuteQuery) استفاده کنید.
 
 :::
 
