@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["61833"],{55513(e){e.exports=JSON.parse('{"title":"\u067E\u0633\u062A\u200C\u0647\u0627\u06CC \u0627\u062E\u06CC\u0631","items":[]}')}}]);

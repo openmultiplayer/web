@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["73350"],{63971(e){e.exports=JSON.parse('{"metadata":{"permalink":"/zh-TW/blog","page":1,"postsPerPage":15,"totalPages":1,"totalCount":15,"blogDescription":"\u90E8\u843D\u683C","blogTitle":"\u90E8\u843D\u683C"}}')}}]);

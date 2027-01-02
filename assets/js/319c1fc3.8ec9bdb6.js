@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["12593"],{55723(e){e.exports=JSON.parse('{"tag":{"label":"changelog","permalink":"/docs/tags/changelog","allTagsPath":"/docs/tags","count":1,"items":[{"id":"changelog","title":"Changelog","description":"open.mp development progress and changelog.","permalink":"/docs/changelog"}],"unlisted":false}}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkomp_web=self.webpackChunkomp_web||[]).push([["1630"],{89901(e){e.exports=JSON.parse('{"metadata":{"permalink":"/ru/blog","page":1,"postsPerPage":15,"totalPages":1,"totalCount":15,"blogDescription":"\u0411\u043B\u043E\u0433","blogTitle":"\u0411\u043B\u043E\u0433"}}')}}]);
