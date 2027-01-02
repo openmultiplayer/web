@@ -19,11 +19,11 @@ tags: ["player", "pickup", "playerpickup"]
 | Float:x                          | مختصات X برای ایجاد پیکاپ.                                                      |
 | Float:y                          | مختصات Y برای ایجاد پیکاپ.                                                      |
 | Float:z                          | مختصات Z برای ایجاد پیکاپ.                                                      |
-| virtualWorld                     | ID دنیای مجازی پیکاپ. از -1 استفاده کنید تا پیکاپ در همه دنیاها نمایش داده شود. |
+| virtualWorld = 0                 | ID دنیای مجازی پیکاپ. از -1 استفاده کنید تا پیکاپ در همه دنیاها نمایش داده شود. |
 
 ## مقادیر بازگشتی
 
-ID player-pickup ایجاد شده، **-1** در صورت شکست (رسیدن به حداکثر پیکاپ).
+ID player-pickup ایجاد شده، **-1** در صورت شکست ([رسیدن به حداکثر پیکاپ](../resources/limits)).
 
 ## مثال‌ها
 
@@ -36,15 +36,23 @@ public OnPlayerConnect(playerid)
     // یک پیکاپ زره ایجاد کنید و ID را در 'PlayerPickupArmour[playerid]' ذخیره کنید
     return 1;
 }
+
+public OnPlayerPickUpPlayerPickup(playerid, pickupid)
+{
+    if (pickupid == PlayerPickupArmour[playerid])
+    {
+        DestroyPlayerPickup(playerid, pickupid);
+        PlayerPickupArmour[playerid] = INVALID_PICKUP;
+    }
+    return 1;
+}
 ```
 
 ## خوب است بدانید
 
 :::note
 
-- تنها نوع پیکاپی که می‌تواند از داخل وسیله نقلیه برداشته شود **14** است (به جز پیکاپ‌های خاص مثل bribes).
-- پیکاپ‌ها برای همه بازیکنان نمایش داده می‌شوند و توسط آن‌ها قابل برداشتن هستند.
-- ممکن است اگر DestroyPlayerPickup هنگام برداشتن پیکاپ استفاده شود، بیش از یک بازیکن بتواند پیکاپ را بردارد، به دلیل تاخیر. این را می‌توان با استفاده از متغیرها حل کرد.
+- تنها [نوع پیکاپی](../resources/pickuptypes) که می‌تواند از داخل وسیله نقلیه برداشته شود **14** است (به جز پیکاپ‌های خاص مثل bribes).
 - برخی از انواع پیکاپ با 'پاسخ‌های خودکار' همراه هستند، مثلاً استفاده از مدل M4 در پیکاپ خودکار به بازیکن سلاح و مقداری تیر می‌دهد.
 
 :::
@@ -63,7 +71,6 @@ public OnPlayerConnect(playerid)
 
 ## توابع مرتبط
 
-- [CreatePlayerPickup](CreatePlayerPickup): ایجاد پیکاپی که فقط برای یک بازیکن قابل مشاهده است.
 - [DestroyPlayerPickup](DestroyPlayerPickup): حذف یک player-pickup.
 - [IsValidPlayerPickup](IsValidPlayerPickup): بررسی معتبر بودن یک player-pickup.
 - [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): بررسی اینکه آیا player-pickup برای بازیکن stream شده است.

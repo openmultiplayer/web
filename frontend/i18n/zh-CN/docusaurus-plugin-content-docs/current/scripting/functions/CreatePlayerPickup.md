@@ -19,11 +19,11 @@ tags: ["player", "pickup", "playerpickup"]
 | Float:x                          | 拾取物创建的 X 坐标                                    |
 | Float:y                          | 拾取物创建的 Y 坐标                                    |
 | Float:z                          | 拾取物创建的 Z 坐标                                    |
-| virtualWorld                     | 拾取物所在的虚拟世界 ID。使用-1 表示在所有虚拟世界可见 |
+| virtualWorld = 0                 | 拾取物所在的虚拟世界 ID。使用-1 表示在所有虚拟世界可见 |
 
 ## 返回值
 
-返回创建的玩家拾取物 ID，失败时返回 **-1**（达到拾取物数量上限）。
+返回创建的玩家拾取物 ID，失败时返回 **-1**（达到[拾取物数量上限](../resources/limits)）。
 
 ## 示例
 
@@ -36,15 +36,23 @@ public OnPlayerConnect(playerid)
     // 创建护甲拾取物并将ID存储在'PlayerPickupArmour[playerid]'中
     return 1;
 }
+
+public OnPlayerPickUpPlayerPickup(playerid, pickupid)
+{
+    if (pickupid == PlayerPickupArmour[playerid])
+    {
+        DestroyPlayerPickup(playerid, pickupid);
+        PlayerPickupArmour[playerid] = INVALID_PICKUP;
+    }
+    return 1;
+}
 ```
 
 ## 值得了解
 
 :::note
 
-- 唯一可以在载具内拾取的类型是 **14**（特殊拾取物如贿赂物品除外）
-- 拾取物对所有玩家可见，并且所有玩家都可以拾取
-- 如果在拾取时使用 DestroyPlayerPickup，由于网络延迟可能导致多个玩家同时拾取。可通过变量机制规避此问题
+- 唯一可以在载具内拾取的[类型](../resources/pickuptypes)是 **14**（特殊拾取物如贿赂物品除外）
 - 某些拾取类型自带「自动响应」机制，例如使用 M4 模型会自动给予玩家该武器和弹药
 
 :::
@@ -63,7 +71,6 @@ public OnPlayerConnect(playerid)
 
 ## 相关函数
 
-- [CreatePlayerPickup](CreatePlayerPickup): 创建仅对单个玩家可见的拾取物
 - [DestroyPlayerPickup](DestroyPlayerPickup): 销毁玩家拾取物
 - [IsValidPlayerPickup](IsValidPlayerPickup): 验证玩家拾取物是否有效
 - [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): 检查玩家拾取物是否已流加载给玩家
