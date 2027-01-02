@@ -27,7 +27,7 @@ The ID of the created player gangzone, returns **-1** if not created
 
 ```pawn
 // This variable is used to store the id of the gangzone
-// so that we can use it throught the script
+// so that we can use it throughout the script
 new gGangZoneID[MAX_PLAYERS];
 
 public OnPlayerConnect(playerid)
