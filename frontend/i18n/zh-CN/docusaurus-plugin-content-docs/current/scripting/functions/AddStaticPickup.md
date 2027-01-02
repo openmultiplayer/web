@@ -16,7 +16,7 @@ tags: ["pickup"]
 | Float:x                          | 拾取物生成的 X 坐标                          |
 | Float:y                          | 拾取物生成的 Y 坐标                          |
 | Float:z                          | 拾取物生成的 Z 坐标                          |
-| virtualWorld                     | 生效的虚拟世界 ID，使用-1 表示全虚拟世界生效 |
+| virtualWorld = 0                 | 生效的虚拟世界 ID，使用-1 表示全虚拟世界生效 |
 
 ## 返回值
 

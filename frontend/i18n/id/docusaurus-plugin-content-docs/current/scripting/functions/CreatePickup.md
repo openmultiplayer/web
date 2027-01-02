@@ -20,7 +20,7 @@ Fungsi ini melakukan sama persis dengan AddStaticPickup, kecuali ia mengembalika
 
 ## Returns
 
-ID pickup yang dibuat, -1 saat gagal (batas maksimum pengambilan).
+ID pickup yang dibuat, **-1** saat gagal (batas maksimum pengambilan).
 
 ## Contoh
 
@@ -34,9 +34,15 @@ public OnGameModeInit()
     return 1;
 }
 
-// Later..
-DestroyPickup(pickup); // Contoh penggunaan dari pickup ID.
-pickup = 0; // Variable pickup perlu diatur ulang untuk menghindari konflik kedepannya.
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup)
+    {
+        DestroyPickup(pickup); // Contoh penggunaan dari pickup ID.
+        pickup = INVALID_PICKUP; // Variable pickup perlu diatur ulang untuk menghindari konflik kedepannya.
+    }
+    return 1;
+}
 ```
 
 ## Perlu diketahui
