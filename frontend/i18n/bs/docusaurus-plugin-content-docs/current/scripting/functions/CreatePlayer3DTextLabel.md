@@ -24,7 +24,7 @@ Kreira 3D Text Label samo za jednog određenog igrača.
 
 ## Returns
 
-ID novokreiranog 3D Text Labela, ili `INVALID_3DTEXT_ID` ako je dostignut **Player** 3D Text Label limit (`MAX_3DTEXT_PLAYER`).
+ID novokreiranog 3D Text Labela, ili `INVALID_PLAYER_3DTEXT_ID` ako je dostignut **Player** 3D Text Label limit (`MAX_3DTEXT_PLAYER`).
 
 ## Primjeri
 
@@ -49,9 +49,15 @@ if (strcmp(cmd, "/playerlabel", true) == 0)
 
 :::
 
+:::tip
+
+Upotrijebite ugrađivanje boja za više boja u tekstu.
+
+:::
+
 :::warning
 
-Ako je `text[]` prazan, server/clients pored teksta če možda crashati!
+Ako je `text[]` prazan, server/clients pored teksta če možda crashati! (Ispravljeno u open.mp)
 
 :::
 

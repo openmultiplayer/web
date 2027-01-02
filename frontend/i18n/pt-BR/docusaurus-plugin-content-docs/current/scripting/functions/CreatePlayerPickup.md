@@ -19,11 +19,11 @@ Cria um pickup que será visível apenas para um jogador.
 | Float:x                          | A coordenada X onde criar o pickup.                                                      |
 | Float:y                          | A coordenada Y onde criar o pickup.                                                      |
 | Float:z                          | A coordenada Z onde criar o pickup.                                                      |
-| virtualWorld                     | O ID do mundo virtual do pickup. Use -1 para fazer o pickup aparecer em todos os mundos. |
+| virtualWorld = 0                 | O ID do mundo virtual do pickup. Use -1 para fazer o pickup aparecer em todos os mundos. |
 
 ## Retorno
 
-O ID do pickup de jogador criado, **-1** em caso de falha (limite máximo de pickup).
+O ID do pickup de jogador criado, **-1** em caso de falha ([limite máximo de pickup](../resources/limits)).
 
 ## Exemplos
 
@@ -36,15 +36,23 @@ public OnPlayerConnect(playerid)
     // Cria um pickup de armadura e armazena o ID em 'PlayerPickupArmour[playerid]'
     return 1;
 }
+
+public OnPlayerPickUpPlayerPickup(playerid, pickupid)
+{
+    if (pickupid == PlayerPickupArmour[playerid])
+    {
+        DestroyPlayerPickup(playerid, pickupid);
+        PlayerPickupArmour[playerid] = INVALID_PICKUP;
+    }
+    return 1;
+}
 ```
 
 ## Bom saber
 
 :::note
 
-- O único tipo de pickup que pode ser coletado de dentro de um veículo é **14** (exceto para pickups especiais como propinas).
-- Pickups são mostrados para, e podem ser coletados por todos os jogadores.
-- É possível que se DestroyPlayerPickup for usado quando um pickup é coletado, mais de um jogador pode coletar o pickup, devido ao lag. Isso pode ser evitado através do uso de variáveis.
+- O único [tipo de pickup](../resources/pickuptypes) que pode ser coletado de dentro de um veículo é **14** (exceto para pickups especiais como propinas).
 - Certos tipos de pickup vêm com 'respostas automáticas', por exemplo usar um modelo M4 no pickup automaticamente dará ao jogador a arma e alguma munição.
 
 :::
@@ -63,7 +71,6 @@ Para pickups totalmente programados, o tipo 1 deve ser usado.
 
 ## Funções Relacionadas
 
-- [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que será visível apenas para um jogador.
 - [DestroyPlayerPickup](DestroyPlayerPickup): Destrói um pickup de jogador.
 - [IsValidPlayerPickup](IsValidPlayerPickup): Verifica se um pickup de jogador é válido.
 - [IsPlayerPickupStreamedIn](IsPlayerPickupStreamedIn): Verifica se um pickup de jogador está transmitido para o jogador.

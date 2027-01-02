@@ -1,13 +1,13 @@
 ---
 title: AddStaticVehicleEx
 sidebar_label: AddStaticVehicleEx
-description: Adds a 'static' vehicle (models are pre-loaded for players)to the gamemode.
+description: Adds a 'static' vehicle (models are pre-loaded for players) to the gamemode.
 tags: ["vehicle"]
 ---
 
 ## คำอธิบาย
 
-Adds a 'static' vehicle (models are pre-loaded for players)to the gamemode. Differs from AddStaticVehicle in only one way: allows a respawn time to be set for when the vehicle is left unoccupied by the driver.
+Adds a 'static' vehicle (models are pre-loaded for players) to the gamemode. Differs from AddStaticVehicle in only one way: allows a respawn time to be set for when the vehicle is left unoccupied by the driver.
 
 | Name                                  | Description                                                                                   |
 | ------------------------------------- | --------------------------------------------------------------------------------------------- |

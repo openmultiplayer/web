@@ -24,7 +24,7 @@ Tačno(**true**) na uspjehu, netačno(**false**) na neuspjehu.
 
 :::warning
 
-Ova funkcija ne radi u trenutnoj verziji SA:MP-a!
+Ova funkcija ne radi u trenutnoj verziji SA:MP-a! (Ispravljeno u open.mp)
 
 :::
 

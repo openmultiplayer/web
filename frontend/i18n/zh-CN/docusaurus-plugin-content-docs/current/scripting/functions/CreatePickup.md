@@ -16,11 +16,11 @@ tags: ["pickup"]
 | Float:x                          | X 轴坐标                                   |
 | Float:y                          | Y 轴坐标                                   |
 | Float:z                          | Z 轴坐标                                   |
-| virtualWorld                     | 所属虚拟世界 ID（-1 表示全可见）           |
+| virtualWorld = 0                 | 所属虚拟世界 ID（-1 表示全可见）           |
 
 ## 返回值
 
-返回创建的拾取物 ID，失败时返回 -1（[拾取物数量上限](../resources/limits)）。
+返回创建的拾取物 ID，失败时返回 **-1**（[拾取物数量上限](../resources/limits)）。
 
 ## 应用示例
 
@@ -34,16 +34,22 @@ public OnGameModeInit()
     return 1;
 }
 
-// 后续操作示例
-DestroyPickup(pickup_Armour); // 使用ID销毁拾取物
-pickup_Armour = 0; // 重置变量避免冲突
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup_Armour)
+    {
+        DestroyPickup(pickup_Armour); // 使用ID销毁拾取物
+        pickup_Armour = INVALID_PICKUP; // 重置变量避免冲突
+    }
+    return 1;
+}
 ```
 
 ## 值得了解
 
 :::note
 
-- 仅类型 **14** 的拾取物支持载具内拾取（特殊类型如贿赂物品例外）
+- 仅[类型](../resources/pickuptypes) **14** 的拾取物支持载具内拾取（特殊类型如贿赂物品例外）
 - 所有玩家可见且可拾取
 - 由于延迟，如果在拾取物被拾取的瞬间调用 [DestroyPickup](DestroyPickup)，可能出现多名玩家同时拾取同一个拾取物；可通过变量规避。
 - 某些拾取物类型带有「自动响应」，例如在拾取物中使用 M4 模型会自动给予玩家武器和部分弹药。

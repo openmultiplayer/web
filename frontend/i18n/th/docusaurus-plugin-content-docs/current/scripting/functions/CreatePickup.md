@@ -20,7 +20,7 @@ This function does exactly the same as AddStaticPickup, except it returns a pick
 
 ## ส่งคืน
 
-The ID of the created pickup, -1 on failure (pickup max limit).
+The ID of the created pickup, **-1** on failure (pickup max limit).
 
 ## ตัวอย่าง
 
@@ -34,9 +34,15 @@ public OnGameModeInit()
     return 1;
 }
 
-// Later..
-DestroyPickup(pickup); // Example of using the pickup ID
-pickup = 0; // pickup variable needs to be reset to avoid future conflicts
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup)
+    {
+        DestroyPickup(pickup); // Example of using the pickup ID
+        pickup = INVALID_PICKUP; // pickup variable needs to be reset to avoid future conflicts
+    }
+    return 1;
+}
 ```
 
 ## ควรรู้

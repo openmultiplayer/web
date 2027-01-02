@@ -65,8 +65,8 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::tip
 
-- 使用[颜色嵌入](../resources/colorslist#color-embedding)实现文本多色。
-- 要去除背景，可使用[透明度](../resources/colorslist#alpha-values-transparency)小于 0xFF 的颜色。
+- 使用[颜色嵌入](../resources/colorslist#颜色嵌入)实现文本多色。
+- 要去除背景，可使用[透明度](../resources/colorslist#透明度值)小于 0xFF 的颜色。
 
 :::
 

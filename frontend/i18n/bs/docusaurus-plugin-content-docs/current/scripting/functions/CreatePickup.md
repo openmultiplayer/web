@@ -20,7 +20,7 @@ Ova funkcija radi u potpunosti isto kao i [AddStaticPickup](AddStaticPickup), os
 
 ## Returns
 
-ID kreiranog pickupa, -1 ukoliko dođe do greške (pickup max limit).
+ID kreiranog pickupa, **-1** ukoliko dođe do greške (pickup max limit).
 
 ## Primjeri
 
@@ -34,9 +34,15 @@ public OnGameModeInit()
     return 1;
 }
 
-// Kasnije..
-DestroyPickup(pickup); // Primjer korištenja Pickup ID-a
-pickup = 0; // varijablu pickupa treba resetirati kako bi se izbjegli budući problemi
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup)
+    {
+        DestroyPickup(pickup); // Primjer korištenja Pickup ID-a
+        pickup = INVALID_PICKUP; // varijablu pickupa treba resetirati kako bi se izbjegli budući problemi
+    }
+    return 1;
+}
 ```
 
 ## Dobro je znati

@@ -41,8 +41,8 @@ public OnPlayerConnect(playerid)
                           ↓
              -------------* < MaxX
              |            |
-             |  帮派区域   |
-             |   中心点    |
+             |  帮派区域  |
+             |   中心点   |
              |            |
       MinX > *-------------
              ↑

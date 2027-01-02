@@ -20,7 +20,7 @@ tags: ["pickup"]
 
 ## Враћа
 
-ID kreiranog pickup-a, ili -1 ako ne uspe da ga kreira (pickup max limit).
+ID kreiranog pickup-a, ili **-1** ako ne uspe da ga kreira (pickup max limit).
 
 ## Примери
 
@@ -34,9 +34,15 @@ public OnGameModeInit()
     return 1;
 }
 
-// Касније..
-DestroyPickup(pickup); // Пример коришћења ID-a pickup-a ( уништавамо pickup )
-pickup = 0; // варијабла се мора ресетовати да би се избегло мешање са осталим
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup)
+    {
+        DestroyPickup(pickup); // Пример коришћења ID-a pickup-a ( уништавамо pickup )
+        pickup = INVALID_PICKUP; // варијабла се мора ресетовати да би се избегло мешање са осталим
+    }
+    return 1;
+}
 ```
 
 ## Добро је знати

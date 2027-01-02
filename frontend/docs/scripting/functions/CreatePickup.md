@@ -16,11 +16,11 @@ This function does exactly the same as [AddStaticPickup](AddStaticPickup), excep
 | Float:x                          | The X coordinate to create the pickup at.                                         |
 | Float:y                          | The Y coordinate to create the pickup at.                                         |
 | Float:z                          | The Z coordinate to create the pickup at.                                         |
-| virtualWorld                     | The virtual world ID of the pickup. Use -1 to make the pickup show in all worlds. |
+| virtualWorld = 0                 | The virtual world ID of the pickup. Use -1 to make the pickup show in all worlds. |
 
 ## Returns
 
-The ID of the created pickup, -1 on failure ([pickup max limit](../resources/limits)).
+The ID of the created pickup, **-1** on failure ([pickup max limit](../resources/limits)).
 
 ## Examples
 
@@ -30,13 +30,19 @@ new pickup_Armour; // Create a variable to store the pickup ID in
 public OnGameModeInit()
 {
     pickup_Armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191, -1);
-    // Create an armour pickup and store the ID in 'pickup'
+    // Create an armour pickup and store the ID in 'pickup_Armour'
     return 1;
 }
 
-// Later..
-DestroyPickup(pickup_Armour); // Example of using the pickup ID
-pickup_Armour = 0; // pickup variable needs to be reset to avoid future conflicts
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup_Armour)
+    {
+        DestroyPickup(pickup_Armour); // Example of using the pickup ID
+        pickup_Armour = INVALID_PICKUP; // pickup variable needs to be reset to avoid future conflicts
+    }
+    return 1;
+}
 ```
 
 ## Good to know

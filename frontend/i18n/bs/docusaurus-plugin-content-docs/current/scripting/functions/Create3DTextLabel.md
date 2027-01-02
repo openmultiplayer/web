@@ -35,7 +35,7 @@ ID novokreiranog 3D Text Labela, ili `INVALID_3DTEXT_ID` ako je dostignut 3D Tex
 ```pawn
 public OnGameModeInit()
 {
-    Create3DTextLabel("Ja sam na kordinatama:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, 0);
+    Create3DTextLabel("Ja sam na kordinatama:\n30.0, 40.0, 50.0", 0x008080FF, 30.0, 40.0, 50.0, 40.0, 0, false);
     return 1;
 }
 ```
@@ -56,7 +56,7 @@ Upotrijebite ugrađivanje boja za više boja u tekstu.
 
 :::warning
 
-- Ako je `text[]` prazan, server/clients pored teksta če možda crashati!
+- Ako je `text[]` prazan, server/clients pored teksta če možda crashati! (Ispravljeno u open.mp)
 - Ako je `VirtualWorld` postavljen na -1 tekst se neće pojaviti.
 
 :::

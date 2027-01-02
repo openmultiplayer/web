@@ -9,14 +9,14 @@ tags: ["pickup"]
 
 This function adds a 'static' pickup to the game. These pickups support weapons, health, armor etc., with the ability to function without scripting them (weapons/health/armor will be given automatically).
 
-| Name                             | Description                                                                         |
-| -------------------------------- | ----------------------------------------------------------------------------------- |
-| [model](../resources/pickupids)  | The model of the pickup.                                                            |
-| [type](../resources/pickuptypes) | The pickup type. Determines how the pickup responds when picked up.                 |
-| Float:x                          | The X coordinate to create the pickup at.                                           |
-| Float:y                          | The Y coordinate to create the pickup at.                                           |
-| Float:z                          | The Z coordinate to create the pickup at.                                           |
-| virtualWorld                     | The virtual world ID to put tht pickup in. Use -1 to show the pickup in all worlds. |
+| Name                             | Description                                                                       |
+| -------------------------------- | --------------------------------------------------------------------------------- |
+| [model](../resources/pickupids)  | The model of the pickup.                                                          |
+| [type](../resources/pickuptypes) | The pickup type. Determines how the pickup responds when picked up.               |
+| Float:x                          | The X coordinate to create the pickup at.                                         |
+| Float:y                          | The Y coordinate to create the pickup at.                                         |
+| Float:z                          | The Z coordinate to create the pickup at.                                         |
+| virtualWorld = 0                 | The virtual world ID of the pickup. Use -1 to make the pickup show in all worlds. |
 
 ## Returns
 

@@ -25,7 +25,7 @@ tags: ["player", "3dtextlabel"]
 
 ## 返回值
 
-成功返回**玩家** 3D 文本标签 ID，达到**玩家**标签上限（MAX_3DTEXT_PLAYER）时返回 INVALID_3DTEXT_ID。
+成功返回**玩家** 3D 文本标签 ID，达到**玩家**标签上限（MAX_3DTEXT_PLAYER）时返回 INVALID_PLAYER_3DTEXT_ID。
 
 ## 应用示例
 
@@ -57,6 +57,12 @@ public OnPlayerCommandText(playerid, cmdtext[])
 :::note
 
 观察模式下有效显示距离会显著缩短
+
+:::
+
+:::tip
+
+使用[颜色嵌入](../resources/colorslist#颜色嵌入)实现文本多色。
 
 :::
 

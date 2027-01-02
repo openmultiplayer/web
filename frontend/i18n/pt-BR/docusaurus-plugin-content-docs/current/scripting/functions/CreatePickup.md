@@ -16,11 +16,11 @@ Esta função faz exatamente o mesmo que [AddStaticPickup](AddStaticPickup), exc
 | Float:x                          | A coordenada X onde criar o pickup.                                                      |
 | Float:y                          | A coordenada Y onde criar o pickup.                                                      |
 | Float:z                          | A coordenada Z onde criar o pickup.                                                      |
-| virtualWorld                     | O ID do mundo virtual do pickup. Use -1 para fazer o pickup aparecer em todos os mundos. |
+| virtualWorld = 0                 | O ID do mundo virtual do pickup. Use -1 para fazer o pickup aparecer em todos os mundos. |
 
 ## Retorno
 
-O ID do pickup criado, -1 em caso de falha (limite máximo de pickup).
+O ID do pickup criado, **-1** em caso de falha ([limite máximo de pickup](../resources/limits)).
 
 ## Exemplos
 
@@ -30,13 +30,19 @@ new pickup_Armour; // Cria uma variável para armazenar o ID do pickup
 public OnGameModeInit()
 {
     pickup_Armour = CreatePickup(1242, 2, 1503.3359, 1432.3585, 10.1191, -1);
-    // Cria um pickup de armadura e armazena o ID em 'pickup'
+    // Cria um pickup de armadura e armazena o ID em 'pickup_Armour'
     return 1;
 }
 
-// Mais tarde..
-DestroyPickup(pickup_Armour); // Exemplo de uso do ID do pickup
-pickup_Armour = 0; // variável pickup precisa ser resetada para evitar conflitos futuros
+public OnPlayerPickUpPickup(playerid, pickupid)
+{
+    if (pickupid == pickup_Armour)
+    {
+        DestroyPickup(pickup_Armour); // Exemplo de uso do ID do pickup
+        pickup_Armour = INVALID_PICKUP; // variável pickup precisa ser resetada para evitar conflitos futuros
+    }
+    return 1;
+}
 ```
 
 ## Bom saber

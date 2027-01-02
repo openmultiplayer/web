@@ -24,7 +24,7 @@ Find a filename matching a pattern.
 
 :::warning
 
-This function does not work in the current SA:MP version!
+This function does not work in the current SA:MP version! (Fixed in open.mp)
 
 :::
 
