@@ -38,7 +38,7 @@ This monorepo contains the web services and documentation for open.mp and SA-MP.
 - `frontend/docs/` Wiki documentation for SA-MP and open.mp in Markdown format. Translations at `frontend/i18n/`.
 - `frontend/` [Docusaurus](https://docusaurus.io/) site for https://open.mp and its documentation. See [frontend/README.md](frontend/README.md) for a guide on contributing to the docs.
 - `prisma/` [Prisma](https://prisma.io/) database models for generating Go code and SQL migrations.
-- `app/` Backend API for server listings, accounts, etc.
+- `app/` Backend API for server listings and accounts. See the [HTTP API guide](app/transports/api/README.md) for endpoints and examples.
 
 ## Frontend Development
 
