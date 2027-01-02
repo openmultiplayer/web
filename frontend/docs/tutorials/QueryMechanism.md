@@ -6,6 +6,8 @@ tags: ["tutorial", "server", "networking"]
 
 ## Introduction
 
+For a website or bot that only needs cached server information, you can [use the open.mp HTTP API](ServerAPI). This guide covers direct UDP queries to a game server.
+
 The SA:MP Query Mechanism is nothing more than the mechanism for transmitting server statistics and information, such as name, ping, language, online players, etc...
 
 In this article I will document how this mechanism works, as well as teach you how to use it without needing the original client.
