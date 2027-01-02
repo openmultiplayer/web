@@ -34,7 +34,7 @@ import styles from "./index.module.css";
 
 // Update these when a new version is released.
 const LAUNCHER_VERSION = "v1.8.0";
-const SERVER_VERSION = "v1.6.7.3218";
+const SERVER_VERSION = "v1.7.1.3263";
 
 const socials = [
   {
