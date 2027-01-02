@@ -42,7 +42,7 @@ ApplyAnimation(playerid, "PED", "WALK_DRUNK", 4.1, 1, 1, 1, 1, 1, 1);
 
 :::warning
 
-Nevažeća biblioteka (library) animacije će crashovati igračevu igru.
+Nevažeća biblioteka (library) animacije će crashovati igračevu igru. (Ispravljeno u open.mp)
 
 :::
 

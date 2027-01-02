@@ -40,7 +40,7 @@ public message()
 
 :::warning
 
-- Intervali tajmera nisu tačni (otprilike 25% popusta). Postoje ispravci dostupni ovdje i ovdje.
+- Intervali tajmera nisu tačni (otprilike 25% popusta). Postoje ispravci dostupni [ovdje](https://sampforum.blast.hk/showthread.php?tid=289675) i [ovdje](https://sampforum.blast.hk/showthread.php?tid=650736).
 - Korištenje mnogih tajmera rezultirat će povećanom upotrebom memorije / procesora.
 
 :::

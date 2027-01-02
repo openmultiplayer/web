@@ -49,7 +49,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 :::warning
 
-Korištenjem nevažećeg ID-a komponente će da crashuje igraču igru. Za to ne postoje interne provjere.
+Korištenjem nevažećeg ID-a komponente će da crashuje igraču igru. (Ispravljeno u open.mp)
 
 :::
 

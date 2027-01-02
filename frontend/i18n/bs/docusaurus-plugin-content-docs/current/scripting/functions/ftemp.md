@@ -107,7 +107,7 @@ else
 
 :::warning
 
-Ova funkcija može srušiti poslužitelj kada nije kreiran pravi direktorij.
+Ova funkcija može srušiti poslužitelj kada nije kreiran pravi direktorij. (Ispravljeno u open.mp)
 
 :::
 

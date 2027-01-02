@@ -53,7 +53,7 @@ printf("I'm %c home", character); //-> I'm @ home
 
 :::warning
 
-Niz formata ili njegov izlaz ne smije prelaziti 1024 znaka. Sve što je duže od te dužine može dovesti do pada servera.
+Niz formata ili njegov izlaz ne smije prelaziti 1024 znaka. Sve što je duže od te dužine može dovesti do pada servera. (Ispravljeno u open.mp)
 
 :::
 
