@@ -20,6 +20,15 @@ const stringInside = {
   "color-code": /\{[0-9A-Fa-f]{6}\}/,
 };
 
+// Plain, packed (!"..."), raw (\"...") and packed raw strings, including line continuations.
+const pawnString = {
+  pattern: /(?:!\\|\\!|!|\\)?"(?:\\(?:\r\n|[\s\S])|[^"\\\r\n])*"/,
+  greedy: true,
+  inside: stringInside,
+};
+
+const pawnChar = { pattern: /'(?:\\(?:x[0-9A-Fa-f]+;?|[0-9]+;?|.)|[^'\\\r\n])'/, greedy: true };
+
 export default function prismIncludeLanguages(Prism: typeof PrismNamespace): void {
   originalIncludeLanguages(Prism);
 
@@ -29,14 +38,19 @@ export default function prismIncludeLanguages(Prism: typeof PrismNamespace): voi
       { pattern: /\/\/.*/, greedy: true },
     ],
     macro: {
-      pattern: /(^[\t ]*)#[\t ]*[a-z]+\b(?:[^\r\n\\/]|\/(?![*/])|\\(?:\r\n|[\s\S]))*/m,
+      // Match whole literals so only // and /* outside quotes end the directive.
+      pattern: new RegExp(
+        String.raw`(^[\t ]*)#[\t ]*[a-z]+\b(?:${pawnString.pattern.source}|${pawnChar.pattern.source}|[^\r\n\\/]|\/(?![*/])|\\(?:\r\n|[\s\S]))*`,
+        "m",
+      ),
       lookbehind: true,
       greedy: true,
       inside: {
         string: [
           { pattern: /^(#\s*(?:include|tryinclude)\s*)<[^>]*>/, lookbehind: true },
-          { pattern: /"(?:\\.|[^"\\\r\n])*"/, greedy: true, inside: stringInside },
+          pawnString,
         ],
+        char: pawnChar,
         directive: { pattern: /^#\s*[a-z]+/, alias: "keyword" },
         "macro-name": { pattern: /(^#\s*define\s+)[A-Za-z_@][\w@]*/, lookbehind: true, alias: "function" },
         "pragma-option": {
@@ -49,13 +63,8 @@ export default function prismIncludeLanguages(Prism: typeof PrismNamespace): voi
         number: /\b(?:0[xX][0-9A-Fa-f_]+|0[bB][01_]+|\d[\d_]*(?:\.\d[\d_]*)?(?:[eE][-+]?\d+)?)\b/,
       },
     },
-    string: {
-      // Plain, packed (!"..."), raw (\"...") and packed raw strings
-      pattern: /(?:!\\|\\!|!|\\)?"(?:\\.|[^"\\\r\n])*"/,
-      greedy: true,
-      inside: stringInside,
-    },
-    char: { pattern: /'(?:\\(?:x[0-9A-Fa-f]+;?|[0-9]+;?|.)|[^'\\\r\n])'/, greedy: true },
+    string: pawnString,
+    char: pawnChar,
     "class-name": [
       // Tags: built-in ones, {Tag, _}: groups, and any other name followed by a single colon,
       // except keywords (default:) and the constants after case (case SOME_STATE:).
