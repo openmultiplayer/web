@@ -10,7 +10,9 @@ The codebase follows idiomatic Go guidelines. Interfaces are preferred as a mean
 
 ### HTTP API
 
-The library of choice for HTTP routing etc is go-chi. In `src/api/` there is a directory for each API "Module" and the names of these must correspond to its respective API route except `legacy` because of how SA-MP legacy queries work.
+See the [HTTP API guide](transports/api/README.md) for public endpoints, request examples and response fields.
+
+The backend uses go-chi for HTTP routing. Each module in [`transports/api/`](transports/api/) has a directory named after its route, except `legacy`, which handles SA-MP client requests.
 
 Each handler goes in its own file, prefixed with `h_` followed by a simple description or HTTP method of what it does. The setup code for each API module lives in a file named `api.go`.
 
