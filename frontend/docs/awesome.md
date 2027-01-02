@@ -58,7 +58,7 @@ tags: ["community", "resources"]
 - **[mathutil](https://github.com/ScavengeSurvive/mathutil)** - A list of useful mathematical functions.
 - **[rotations.inc](https://github.com/sampctl/rotations.inc)** - A list of useful rotartion functions by Nero_3D's rotations.inc.
 - **[SA-MP Distance Functions](https://github.com/Y-Less/samp-distance)** - A list of useful distancing check functions.
-- **[New SA-MP callbacks](https://github.com/emmet-jones/New-SA-MP-callbacks)** - A list of useful new callback functions.
+- **[New-OMP-Callbacks](https://github.com/MoonLightHowling999/New-OMP-Callbacks)** - A collection of useful additional open.mp callbacks.
 - **[Alternative Dialogs](https://github.com/NexiusTailer/Alternative-Dialogs)** - Textdraw dialogs with a new design.
 - **[eSelection](https://github.com/TommyB123/eSelection)** - Adds the ability to create dynamic model selection menus in your SA-MP gamemodes.
 - **[mSelection](https://github.com/alextwothousand/mSelection)** - Same as eSelection, but different style.
