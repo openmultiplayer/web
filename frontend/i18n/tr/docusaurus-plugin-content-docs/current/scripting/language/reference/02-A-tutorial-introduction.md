@@ -1065,7 +1065,7 @@ Listeleme: turtle.p
 moveturtle(x, y)
 {
     gotoxy x, y
-    print '/*'
+    print '*'
     gotoxy x, y
 }
 ```
@@ -1345,7 +1345,7 @@ new bool: button_memo <red_wait, green_wait_interim, yellow_wait>
     switch (key)
     {
         case ' ': button_press
-        case '/*': mirt_detect
+        case '*': mirt_detect
     }
 }
 
